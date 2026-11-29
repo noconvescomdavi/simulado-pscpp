@@ -1,0 +1,132 @@
+{
+  "questions": [
+    {
+      "id": "MAN-665",
+      "question": "Um navio em mar de alheta aproxima-se da região de risco de surf-riding indicada pela IMO. Qual ação operacional reduz também a possibilidade de broaching-to?",
+      "options": [{"key":"A","text":"Aumentar a velocidade até igualar qualquer velocidade de onda."},{"key":"B","text":"Manter obrigatoriamente rumo e velocidade, pois broaching-to independe deles."},{"key":"C","text":"Alterar somente o calado, sem mudar o encontro com as ondas."},{"key":"D","text":"Colocar as ondas exatamente pela alheta e elevar a rotação."},{"key":"E","text":"Modificar a velocidade, o rumo ou ambos para sair da região perigosa indicada."}],
+      "correct_answer": "E",
+      "explanation": "A MSC.1/Circ.1228 orienta retirar a condição de rumo e velocidade da região perigosa de surf-riding; nela pode ocorrer broaching-to, com mudança súbita de aproamento e grande banda inesperada.",
+      "source": {"author":"INTERNATIONAL MARITIME ORGANIZATION (IMO)","title":"Revised guidance to the master for avoiding dangerous situations in adverse weather and sea conditions","edition":"MSC.1/Circ.1228, 2007","locator":"Annex, §§ 3.1.1 and 4.2.1 — Surf-riding and broaching-to, pp. 3 and 5"},
+      "provenance": {"technical_audit":{"baseline_commit":"47e62978d780297c7995692179568bb1f961090b","reason":"individual-source-audit-lote-111","reviewed_on":"2026-11-29"}}
+    },
+    {
+      "id": "MAN-666",
+      "question": "O período natural de rolamento de um navio é 12 s e o período de encontro das ondas também é 12 s. Qual risco a MSC.1/Circ.1228 associa diretamente a essa coincidência?",
+      "options": [{"key":"A","text":"Somente aumento da resistência friccional."},{"key":"B","text":"Eliminação do rolamento pela ressonância."},{"key":"C","text":"Excitação de grandes amplitudes de rolamento síncrono."},{"key":"D","text":"Surf-riding obrigatório, qualquer que seja o rumo."},{"key":"E","text":"Cavitação do propulsor por igualdade de períodos."}],
+      "correct_answer": "C",
+      "explanation": "O rolamento síncrono pode ser fortemente excitado quando o período de encontro coincide com o período natural de rolamento; a orientação manda evitar essa condição.",
+      "source": {"author":"INTERNATIONAL MARITIME ORGANIZATION (IMO)","title":"Revised guidance to the master for avoiding dangerous situations in adverse weather and sea conditions","edition":"MSC.1/Circ.1228, 2007","locator":"Annex, §§ 3.2 and 4.2.3.1 — Synchronous rolling, pp. 3 and 6"},
+      "provenance": {"technical_audit":{"baseline_commit":"47e62978d780297c7995692179568bb1f961090b","reason":"individual-source-audit-lote-111","reviewed_on":"2026-11-29"}}
+    },
+    {
+      "id": "MAN-667",
+      "question": "Um navio tem período natural de rolamento de 20 s e encontra ondas a cada 10 s. Segundo a MSC.1/Circ.1228, qual interpretação é tecnicamente correta?",
+      "options": [{"key":"A","text":"A condição TE ≈ 0,5 TR é uma das faixas que devem ser evitadas por risco de rolamento paramétrico."},{"key":"B","text":"A razão 1:0,5 elimina qualquer variação de estabilidade."},{"key":"C","text":"Somente TE = 2 TR pode produzir rolamento paramétrico."},{"key":"D","text":"A condição caracteriza necessariamente rolamento estático por carga excêntrica."},{"key":"E","text":"Períodos de encontro não participam do fenômeno."}],
+      "correct_answer": "A",
+      "explanation": "A circular identifica condições paramétricas quando TE se aproxima de TR ou de metade de TR. Com TR = 20 s e TE = 10 s, ocorre a segunda relação de risco.",
+      "source": {"author":"INTERNATIONAL MARITIME ORGANIZATION (IMO)","title":"Revised guidance to the master for avoiding dangerous situations in adverse weather and sea conditions","edition":"MSC.1/Circ.1228, 2007","locator":"Annex, §§ 3.3.1 and 4.2.3.2 — Parametric roll motions, pp. 3–4 and 6"},
+      "provenance": {"technical_audit":{"baseline_commit":"47e62978d780297c7995692179568bb1f961090b","reason":"individual-source-audit-lote-111","reviewed_on":"2026-11-29"}}
+    },
+    {
+      "id": "MAN-668",
+      "question": "Em ondas de comprimento médio superior a 0,8 L e altura significativa superior a 0,04 L, observam-se sinais de comportamento perigoso. Qual conduta corresponde à MSC.1/Circ.1228?",
+      "options": [{"key":"A","text":"Entrar na zona perigosa para reduzir o período de encontro."},{"key":"B","text":"Reduzir a velocidade ou alterar o rumo para evitar ataques sucessivos de ondas altas."},{"key":"C","text":"Aumentar a velocidade sem considerar rumo ou período de encontro."},{"key":"D","text":"Manter a condição, pois os limites citados só se aplicam em porto."},{"key":"E","text":"Alterar apenas o deslocamento por transferência de lastro."}],
+      "correct_answer": "B",
+      "explanation": "Com os limiares indicados e sinais perigosos, a circular recomenda não entrar na zona de risco; se nela estiver, deve-se reduzir a velocidade ou mudar o rumo para impedir ataques sucessivos.",
+      "source": {"author":"INTERNATIONAL MARITIME ORGANIZATION (IMO)","title":"Revised guidance to the master for avoiding dangerous situations in adverse weather and sea conditions","edition":"MSC.1/Circ.1228, 2007","locator":"Annex, § 4.2.2 — Successive high-wave attack, pp. 5–6"},
+      "provenance": {"technical_audit":{"baseline_commit":"47e62978d780297c7995692179568bb1f961090b","reason":"individual-source-audit-lote-111","reviewed_on":"2026-11-29"}}
+    },
+    {
+      "id": "MAN-669",
+      "question": "Antes do embarque do prático, o comandante atualiza um documento com calados, condição de carga, propulsão e equipamentos de manobra disponíveis. Qual documento e finalidade estão corretos?",
+      "options": [{"key":"A","text":"Wheelhouse poster, elaborado somente depois de ensaios especiais."},{"key":"B","text":"Pilot card, destinado a informar ao prático a condição atual do navio no embarque."},{"key":"C","text":"Manoeuvring booklet, limitado ao porto de registro."},{"key":"D","text":"Certificado de classe, usado para substituir a troca comandante–prático."},{"key":"E","text":"Diário de máquinas, destinado a dispensar dados de manobra."}],
+      "correct_answer": "B",
+      "explanation": "A A.601(15) atribui ao comandante o preenchimento do pilot card com a condição atual de carregamento, propulsão e equipamentos, para entrega ao prático no embarque, sem exigir ensaios especiais.",
+      "source": {"author":"INTERNATIONAL MARITIME ORGANIZATION (IMO)","title":"Provision and Display of Manoeuvring Information on Board Ships","edition":"Resolution A.601(15), 1987","locator":"Annex, § 3.1 — Pilot card, p. 4"},
+      "provenance": {"technical_audit":{"baseline_commit":"47e62978d780297c7995692179568bb1f961090b","reason":"individual-source-audit-lote-111","reviewed_on":"2026-11-29"}}
+    },
+    {
+      "id": "MAN-670",
+      "question": "O desempenho real difere do valor exposto por causa de vento, incrustação e nova condição de carregamento. Como a A.601(15) trata essa divergência no wheelhouse poster?",
+      "options": [{"key":"A","text":"Proíbe qualquer ressalva e torna o valor do poster absoluto."},{"key":"B","text":"Manda retirar permanentemente o poster do passadiço."},{"key":"C","text":"Considera apenas o vento e exclui casco e carregamento."},{"key":"D","text":"Reconhece que condições ambientais, do casco e de carregamento podem alterar o desempenho mostrado."},{"key":"E","text":"Determina substituir o poster pelo pilot card em todos os casos."}],
+      "correct_answer": "D",
+      "explanation": "O § 3.2 exige exposição permanente do poster e ressalva expressamente que o desempenho pode diferir por condições ambientais, do casco e de carregamento.",
+      "source": {"author":"INTERNATIONAL MARITIME ORGANIZATION (IMO)","title":"Provision and Display of Manoeuvring Information on Board Ships","edition":"Resolution A.601(15), 1987","locator":"Annex, § 3.2 — Wheelhouse poster, p. 4"},
+      "provenance": {"technical_audit":{"baseline_commit":"47e62978d780297c7995692179568bb1f961090b","reason":"individual-source-audit-lote-111","reviewed_on":"2026-11-29"}}
+    },
+    {
+      "id": "MAN-671",
+      "active": false,
+      "status": "quarantined",
+      "question": "Ao revisar o manoeuvring booklet, a equipe encontra dados estimados, resultados de ensaios e informações acrescentadas depois da entrada em serviço. Qual avaliação segue a A.601(15)?",
+      "options": [{"key":"A","text":"O booklet só pode reproduzir o nome e o porto de registro."},{"key":"B","text":"Todo dado estimado é proibido e nenhuma atualização posterior é admitida."},{"key":"C","text":"Resultados de ensaios pertencem apenas ao pilot card."},{"key":"D","text":"O booklet não pode incluir o conteúdo do wheelhouse poster."},{"key":"E","text":"A composição é compatível: parte pode ser estimada, parte deve vir de ensaios e o conteúdo pode ser suplementado ao longo da vida do navio."}],
+      "correct_answer": "E",
+      "explanation": "A resolução prevê informações abrangentes, incluindo as do poster; admite que a maior parte seja estimada, requer que algumas venham de ensaios e permite suplementação posterior. O item permanece inativo conforme o estado vigente.",
+      "source": {"author":"INTERNATIONAL MARITIME ORGANIZATION (IMO)","title":"Provision and Display of Manoeuvring Information on Board Ships","edition":"Resolution A.601(15), 1987","locator":"Annex, § 3.3 — Manoeuvring booklet, p. 4"},
+      "provenance": {"technical_audit":{"baseline_commit":"47e62978d780297c7995692179568bb1f961090b","reason":"individual-source-audit-lote-111-inactive-preserved","reviewed_on":"2026-11-29"}}
+    },
+    {
+      "id": "MAN-672",
+      "question": "Em velocidade constante, a resistência total medida é 800 kN e a velocidade é 10 m/s. Desprezadas perdas não mencionadas, qual potência efetiva corresponde à relação apresentada por Crenshaw?",
+      "options": [{"key":"A","text":"80 kW."},{"key":"B","text":"800 kW."},{"key":"C","text":"8 MW."},{"key":"D","text":"80 MW."},{"key":"E","text":"A potência é nula porque a aceleração é zero."}],
+      "correct_answer": "C",
+      "explanation": "Em regime constante, a força propulsora equilibra a resistência. A potência efetiva é força vezes velocidade: 800 kN × 10 m/s = 8.000 kW = 8 MW.",
+      "source": {"author":"CRENSHAW, Russell Sydnor","title":"Naval Shiphandling","edition":"4th ed., 1975","locator":"Chapter 2 — Forces Affecting the Ship, “Total resistance” and “The cube rule”, pp. 35–36"},
+      "provenance": {"technical_audit":{"baseline_commit":"47e62978d780297c7995692179568bb1f961090b","reason":"individual-source-audit-lote-111","reviewed_on":"2026-11-29"}}
+    },
+    {
+      "id": "MAN-673",
+      "question": "Ao comparar cascos novos e lisos, qual ordem de grandeza o PNA atribui à participação da resistência friccional na resistência total?",
+      "options": [{"key":"A","text":"Menos de 5% em qualquer navio."},{"key":"B","text":"Exatamente 100% em navios rápidos."},{"key":"C","text":"Cerca de 50% em navios lentos e zero em navios rápidos."},{"key":"D","text":"Cerca de 80–85% em navios lentos e até aproximadamente 50% em navios rápidos."},{"key":"E","text":"Uma parcela independente da área molhada e da condição superficial."}],
+      "correct_answer": "D",
+      "explanation": "O PNA informa 80–85% para navios lentos e até cerca de 50% para navios rápidos, mesmo com superfície lisa; rugosidade, corrosão e incrustação aumentam essa parcela.",
+      "source": {"author":"LEWIS, Edward V.","title":"Principles of Naval Architecture, Volume II — Resistance, Propulsion and Vibration","edition":"Second Revision, 1988","locator":"Chapter V, § 3.1 — Frictional Resistance: General, pp. 17–18"},
+      "provenance": {"technical_audit":{"baseline_commit":"47e62978d780297c7995692179568bb1f961090b","reason":"individual-source-audit-lote-111","reviewed_on":"2026-11-29"}}
+    },
+    {
+      "id": "MAN-674",
+      "question": "Por que a formação do sistema de ondas representa resistência para um navio de superfície em avanço uniforme?",
+      "options": [{"key":"A","text":"Porque o navio deve fornecer continuamente a energia irradiada pelas ondas, aparecendo uma resultante longitudinal de pressão contrária ao avanço."},{"key":"B","text":"Porque ondas eliminam toda pressão normal no casco."},{"key":"C","text":"Porque a resistência de ondas é apenas tensão tangencial viscosa."},{"key":"D","text":"Porque um corpo profundamente submerso gera o mesmo sistema de superfície."},{"key":"E","text":"Porque a energia das ondas surge sem trabalho do navio."}],
+      "correct_answer": "A",
+      "explanation": "O PNA relaciona a alteração da distribuição de pressões e a força resultante à energia necessária para manter o sistema de ondas gerado pelo casco.",
+      "source": {"author":"LEWIS, Edward V.","title":"Principles of Naval Architecture, Volume II — Resistance, Propulsion and Vibration","edition":"Second Revision, 1988","locator":"Chapter V, § 4.1 — Wave-Making Resistance: General, pp. 25–26"},
+      "provenance": {"technical_audit":{"baseline_commit":"47e62978d780297c7995692179568bb1f961090b","reason":"individual-source-audit-lote-111","reviewed_on":"2026-11-29"}}
+    },
+    {
+      "id": "MAN-675",
+      "question": "Em uma região de gradiente adverso de pressão, a camada-limite perde quantidade de movimento e se separa mais cedo. Qual efeito é coerente com Larsson e Raven?",
+      "options": [{"key":"A","text":"A esteira desaparece e a recuperação de pressão torna-se ideal."},{"key":"B","text":"A resistência viscosa de pressão necessariamente cai a zero."},{"key":"C","text":"A separação alarga a esteira, prejudica a recuperação de pressão e pode elevar a resistência viscosa de pressão."},{"key":"D","text":"Somente a resistência de ondas é afetada."},{"key":"E","text":"A forma do casco deixa de influenciar o escoamento."}],
+      "correct_answer": "C",
+      "explanation": "A separação impede recuperação adequada de pressão na popa e deixa uma região de baixa pressão/esteira, contribuindo para a parcela viscosa de pressão.",
+      "source": {"author":"LARSSON, Lars; RAVEN, Hoyte C.","title":"Ship Resistance and Flow","edition":"2010","locator":"Chapter 6, §§ 6.4.2 and 6.4.4 — Pressure variation and separation, pp. 59–61"},
+      "provenance": {"technical_audit":{"baseline_commit":"47e62978d780297c7995692179568bb1f961090b","reason":"individual-source-audit-lote-111","reviewed_on":"2026-11-29"}}
+    },
+    {
+      "id": "MAN-676",
+      "question": "Um modelo em escala 1:25 usa o mesmo fluido do navio. Para manter o mesmo número de Reynolds, desconsiderando outras limitações, como deve ser sua velocidade em relação à do navio?",
+      "options": [{"key":"A","text":"UM/US = 1/25."},{"key":"B","text":"UM/US = 25."},{"key":"C","text":"UM/US = 1/5."},{"key":"D","text":"UM/US = 1."},{"key":"E","text":"UM/US = 5."}],
+      "correct_answer": "B",
+      "explanation": "Como Rn = UL/ν e ν é o mesmo, reduzir L a 1/25 exige multiplicar U por 25 para conservar Reynolds, ilustrando o conflito prático de similaridade em modelos.",
+      "source": {"author":"LARSSON, Lars; RAVEN, Hoyte C.","title":"Ship Resistance and Flow","edition":"2010","locator":"Chapter 3, §§ 3.3.1–3.3.2 — Similarity Requirements and the Dilemma in Model Testing, pp. 11–13"},
+      "provenance": {"technical_audit":{"baseline_commit":"47e62978d780297c7995692179568bb1f961090b","reason":"individual-source-audit-lote-111","reviewed_on":"2026-11-29"}}
+    },
+    {
+      "id": "MAN-677",
+      "question": "Para similaridade de Froude, um modelo tem comprimento 1/100 do navio. Qual relação entre as velocidades preserva Fn = U/√(gL)?",
+      "options": [{"key":"A","text":"UM/US = 1/100."},{"key":"B","text":"UM/US = 1/10."},{"key":"C","text":"UM/US = 1."},{"key":"D","text":"UM/US = 10."},{"key":"E","text":"UM/US independe de LM/LS."}],
+      "correct_answer": "B",
+      "explanation": "Com Fn constante, U varia com √L. Para LM/LS = 1/100, UM/US = √(1/100) = 1/10.",
+      "source": {"author":"LARSSON, Lars; RAVEN, Hoyte C.","title":"Ship Resistance and Flow","edition":"2010","locator":"Chapter 3, § 3.3.1 — Similarity Requirements, pp. 11–12"},
+      "provenance": {"technical_audit":{"baseline_commit":"47e62978d780297c7995692179568bb1f961090b","reason":"individual-source-audit-lote-111","reviewed_on":"2026-11-29"}}
+    },
+    {
+      "id": "MAN-678",
+      "question": "Por que Larsson e Raven recomendam intervalo suficiente entre corridas consecutivas de um ensaio de resistência no tanque?",
+      "options": [{"key":"A","text":"Para impedir que o modelo assuma sinkage e trim livres."},{"key":"B","text":"Para mudar a escala geométrica entre cada velocidade."},{"key":"C","text":"Para manter no tanque as ondas da corrida anterior como referência."},{"key":"D","text":"Para permitir guinada livre durante a corrida seguinte."},{"key":"E","text":"Para que ondas e correntes geradas pela corrida anterior se dissipem e não contaminem a medição seguinte."}],
+      "correct_answer": "E",
+      "explanation": "A obra adverte que ondas e correntes residuais do reboque perturbam os resultados; por isso é necessário aguardar sua dissipação antes da próxima corrida.",
+      "source": {"author":"LARSSON, Lars; RAVEN, Hoyte C.","title":"Ship Resistance and Flow","edition":"2010","locator":"Chapter 8, § 8.2.1 — Model Resistance Tests: General, pp. 99–100"},
+      "provenance": {"technical_audit":{"baseline_commit":"47e62978d780297c7995692179568bb1f961090b","reason":"individual-source-audit-lote-111","reviewed_on":"2026-11-29"}}
+    }
+  ]
+}
