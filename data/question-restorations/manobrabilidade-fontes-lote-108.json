@@ -1,0 +1,214 @@
+{
+  "questions": [
+    {
+      "id": "MAN-623",
+      "question": "Um modelo geométrico reduzido é ensaiado na mesma água do navio real. Por que não se consegue, em geral, igualar simultaneamente os números de Froude e de Reynolds?",
+      "options": [
+        { "key": "A", "text": "Porque ambos os números independem da velocidade." },
+        { "key": "B", "text": "Porque a igualdade de Froude exige que modelo e navio tenham a mesma velocidade." },
+        { "key": "C", "text": "Porque a viscosidade cinemática desaparece no modelo." },
+        { "key": "D", "text": "Porque, na mesma água, a semelhança de Froude impõe ao modelo velocidade menor, enquanto a igualdade de Reynolds exigiria velocidade maior em razão do comprimento reduzido." },
+        { "key": "E", "text": "Porque o número de Reynolds depende somente da gravidade." }
+      ],
+      "correct_answer": "D",
+      "explanation": "Com a mesma viscosidade cinemática, Froude e Reynolds impõem leis de escala incompatíveis: a semelhança de Froude reduz a velocidade com a raiz da escala linear, enquanto Reynolds exigiria compensar o menor comprimento com velocidade maior. Na prática, preserva-se Froude e corrige-se o efeito viscoso.",
+      "source": { "author": "LARSSON, Lars; RAVEN, Hoyte C.", "title": "Ship Resistance and Flow", "edition": "2010", "locator": "Chapter 3, § 3.3.2 — Incompatibility of similarity laws, pp. 12–13" },
+      "provenance": { "technical_audit": { "baseline_commit": "c6aa0e6cc3da2e8ea60c690691e1c9461c4d3ff7", "reason": "individual-source-audit-lote-108", "reviewed_on": "2026-11-29" } }
+    },
+    {
+      "id": "MAN-624",
+      "question": "Um navio de 125 m será representado por um modelo de 5 m. Se a velocidade do navio é 15 m/s, qual velocidade do modelo conserva o número de Froude?",
+      "options": [
+        { "key": "A", "text": "0,6 m/s" },
+        { "key": "B", "text": "1,5 m/s" },
+        { "key": "C", "text": "3,0 m/s" },
+        { "key": "D", "text": "15 m/s" },
+        { "key": "E", "text": "75 m/s" }
+      ],
+      "correct_answer": "C",
+      "explanation": "A escala linear é 125/5 = 25. Em semelhança de Froude, VM = VS·√(LM/LS) = 15·√(1/25) = 3,0 m/s.",
+      "source": { "author": "LARSSON, Lars; RAVEN, Hoyte C.", "title": "Ship Resistance and Flow", "edition": "2010", "locator": "Chapter 3, § 3.3.1 — Froude similarity, pp. 11–12" },
+      "provenance": { "technical_audit": { "baseline_commit": "c6aa0e6cc3da2e8ea60c690691e1c9461c4d3ff7", "reason": "individual-source-audit-lote-108", "reviewed_on": "2026-11-29" } }
+    },
+    {
+      "id": "MAN-625",
+      "question": "Na extrapolação ITTC-78 de um ensaio de resistência, qual sequência representa corretamente o tratamento da parcela de ondas?",
+      "options": [
+        { "key": "A", "text": "Igualar diretamente o coeficiente total do modelo ao do navio, sem separar viscosidade." },
+        { "key": "B", "text": "Subtrair do modelo apenas a resistência do ar e desprezar o fator de forma." },
+        { "key": "C", "text": "Transportar para o navio o coeficiente friccional do modelo sem recalculá-lo." },
+        { "key": "D", "text": "Converter toda a resistência medida no modelo em resistência de ondas." },
+        { "key": "E", "text": "Obter CWM = CTM − (1+k)CFM, assumir CWS = CWM e recompor no navio a parcela viscosa com o coeficiente friccional de escala plena." }
+      ],
+      "correct_answer": "E",
+      "explanation": "O procedimento separa do coeficiente total medido no modelo a parcela viscosa com fator de forma. A parcela de ondas é levada à escala plena pela semelhança de Froude, e a parcela viscosa é recalculada com o Reynolds do navio.",
+      "source": { "author": "LARSSON, Lars; RAVEN, Hoyte C.", "title": "Ship Resistance and Flow", "edition": "2010", "locator": "Chapter 8, § 8.3.2 — ITTC-78 extrapolation method, pp. 101–103" },
+      "provenance": { "technical_audit": { "baseline_commit": "c6aa0e6cc3da2e8ea60c690691e1c9461c4d3ff7", "reason": "individual-source-audit-lote-108", "reviewed_on": "2026-11-29" } }
+    },
+    {
+      "id": "MAN-626",
+      "question": "Segundo Larsson e Raven, quando uma superfície rugosa ainda pode comportar-se como hidraulicamente lisa?",
+      "options": [
+        { "key": "A", "text": "Quando os elementos de rugosidade atravessam toda a camada limite." },
+        { "key": "B", "text": "Quando a velocidade do navio é nula, independentemente da rugosidade." },
+        { "key": "C", "text": "Quando a rugosidade aumenta a resistência de ondas e elimina o atrito." },
+        { "key": "D", "text": "Quando os elementos de rugosidade permanecem imersos na subcamada viscosa, atendendo aproximadamente a k·u*/ν < 5." },
+        { "key": "E", "text": "Quando k é maior que a espessura total da camada limite." }
+      ],
+      "correct_answer": "D",
+      "explanation": "A superfície é hidraulicamente lisa enquanto a rugosidade fica abrigada na subcamada viscosa e não perturba o escoamento externo; o texto apresenta o critério adimensional aproximado k·u*/ν < 5.",
+      "source": { "author": "LARSSON, Lars; RAVEN, Hoyte C.", "title": "Ship Resistance and Flow", "edition": "2010", "locator": "Chapter 6, § 6.8.3 — Hydraulically smooth surfaces, pp. 72–73" },
+      "provenance": { "technical_audit": { "baseline_commit": "c6aa0e6cc3da2e8ea60c690691e1c9461c4d3ff7", "reason": "individual-source-audit-lote-108", "reviewed_on": "2026-11-29" } }
+    },
+    {
+      "id": "MAN-627",
+      "question": "Por que a resistência de apêndices deve ser escalada separadamente da resistência do casco em ensaios com modelos?",
+      "options": [
+        { "key": "A", "text": "Porque é predominantemente viscosa e o Reynolds baseado na corda do apêndice difere do Reynolds do casco, exigindo relações próprias." },
+        { "key": "B", "text": "Porque apêndices produzem somente resistência de ondas." },
+        { "key": "C", "text": "Porque a resistência dos apêndices independe da geometria e do alinhamento." },
+        { "key": "D", "text": "Porque todos os apêndices têm Reynolds igual ao do comprimento do navio." },
+        { "key": "E", "text": "Porque a viscosidade atua no casco, mas não nos apêndices." }
+      ],
+      "correct_answer": "A",
+      "explanation": "A resistência de apêndices reúne atrito e perdas de pressão viscosas. Como a escala característica é normalmente a corda do apêndice, seu Reynolds e seu efeito de escala não coincidem com os do casco.",
+      "source": { "author": "LARSSON, Lars; RAVEN, Hoyte C.", "title": "Ship Resistance and Flow", "edition": "2010", "locator": "Chapter 7, § 7.2 — Appendage resistance, pp. 82–90" },
+      "provenance": { "technical_audit": { "baseline_commit": "c6aa0e6cc3da2e8ea60c690691e1c9461c4d3ff7", "reason": "individual-source-audit-lote-108", "reviewed_on": "2026-11-29" } }
+    },
+    {
+      "id": "MAN-628",
+      "question": "Mantidas a área projetada e a forma da superestrutura, o vento relativo passa de 15 para 30 nós. Qual efeito é esperado sobre a força do vento?",
+      "options": [
+        { "key": "A", "text": "Cai à metade." },
+        { "key": "B", "text": "Permanece igual." },
+        { "key": "C", "text": "Quadruplica." },
+        { "key": "D", "text": "Duplica." },
+        { "key": "E", "text": "Torna-se nula." }
+      ],
+      "correct_answer": "C",
+      "explanation": "Crenshaw relaciona a força do vento ao quadrado da velocidade relativa, além da área normal ao escoamento e da forma da superestrutura. Dobrar a velocidade, mantendo os demais fatores, quadruplica a força.",
+      "source": { "author": "CRENSHAW, Russell Sydnor", "title": "Naval Shiphandling", "edition": "4th ed., 1975", "locator": "Chapter 2 — Wind force, p. 37" },
+      "provenance": { "technical_audit": { "baseline_commit": "c6aa0e6cc3da2e8ea60c690691e1c9461c4d3ff7", "reason": "individual-source-audit-lote-108", "reviewed_on": "2026-11-29" } }
+    },
+    {
+      "id": "MAN-629",
+      "question": "Um propulsor comunica a uma vazão mássica de 200 kg/s um aumento axial de velocidade de 3 m/s. No modelo ideal de quantidade de movimento, qual empuxo resulta?",
+      "options": [
+        { "key": "A", "text": "66,7 N" },
+        { "key": "B", "text": "197 N" },
+        { "key": "C", "text": "203 N" },
+        { "key": "D", "text": "400 N" },
+        { "key": "E", "text": "600 N" }
+      ],
+      "correct_answer": "E",
+      "explanation": "Pelo balanço ideal de quantidade de movimento, T = ṁ·ΔV. Assim, T = 200×3 = 600 N.",
+      "source": { "author": "BERTRAM, Volker", "title": "Practical Ship Hydrodynamics", "edition": "2nd ed., 2012", "locator": "Chapter 2, § 2.3.2 — Momentum theory for propellers, pp. 47–49" },
+      "provenance": { "technical_audit": { "baseline_commit": "c6aa0e6cc3da2e8ea60c690691e1c9461c4d3ff7", "reason": "individual-source-audit-lote-108", "reviewed_on": "2026-11-29" } }
+    },
+    {
+      "id": "MAN-630",
+      "question": "Um hélice de diâmetro D = 4 m gira a n = 2 s⁻¹ e recebe velocidade média de avanço VA = 8 m/s. Qual é o número de avanço J?",
+      "options": [
+        { "key": "A", "text": "1,0" },
+        { "key": "B", "text": "2,0" },
+        { "key": "C", "text": "4,0" },
+        { "key": "D", "text": "8,0" },
+        { "key": "E", "text": "16,0" }
+      ],
+      "correct_answer": "A",
+      "explanation": "Bertram define J = VA/(nD). Logo, J = 8/(2×4) = 1,0.",
+      "source": { "author": "BERTRAM, Volker", "title": "Practical Ship Hydrodynamics", "edition": "2nd ed., 2012", "locator": "Chapter 2, § 2.2 — Propeller curves, Eq. (2.3), pp. 44–45" },
+      "provenance": { "technical_audit": { "baseline_commit": "c6aa0e6cc3da2e8ea60c690691e1c9461c4d3ff7", "reason": "individual-source-audit-lote-108", "reviewed_on": "2026-11-29" } }
+    },
+    {
+      "id": "MAN-631",
+      "question": "Para dois ensaios de hélice com a mesma massa específica, rotação e diâmetro, o empuxo dobra e o torque permanece constante. O que ocorre com KT e KQ?",
+      "options": [
+        { "key": "A", "text": "KT permanece constante e KQ dobra." },
+        { "key": "B", "text": "Ambos dobram." },
+        { "key": "C", "text": "Ambos permanecem constantes." },
+        { "key": "D", "text": "KT cai à metade e KQ dobra." },
+        { "key": "E", "text": "KT dobra e KQ permanece constante." }
+      ],
+      "correct_answer": "E",
+      "explanation": "Pelas definições KT = T/(ρn²D⁴) e KQ = Q/(ρn²D⁵), mantendo ρ, n e D, cada coeficiente varia diretamente com sua grandeza dimensional. Portanto, KT dobra e KQ não muda.",
+      "source": { "author": "BERTRAM, Volker", "title": "Practical Ship Hydrodynamics", "edition": "2nd ed., 2012", "locator": "Chapter 2, § 2.2 — Propeller curves, Eqs. (2.1)–(2.2), p. 44" },
+      "provenance": { "technical_audit": { "baseline_commit": "c6aa0e6cc3da2e8ea60c690691e1c9461c4d3ff7", "reason": "individual-source-audit-lote-108", "reviewed_on": "2026-11-29" } }
+    },
+    {
+      "id": "MAN-632",
+      "question": "Um navio avança a 10 m/s, enquanto a velocidade média efetiva de entrada no hélice é 8 m/s. Pela definição de Taylor, qual é a fração de esteira?",
+      "options": [
+        { "key": "A", "text": "0,02" },
+        { "key": "B", "text": "0,08" },
+        { "key": "C", "text": "0,10" },
+        { "key": "D", "text": "0,20" },
+        { "key": "E", "text": "0,80" }
+      ],
+      "correct_answer": "D",
+      "explanation": "Na definição de Taylor, w = (V−VA)/V. Assim, w = (10−8)/10 = 0,20.",
+      "source": { "author": "LEWIS, Edward V.", "title": "Principles of Naval Architecture, Volume II — Resistance, Propulsion and Vibration", "edition": "Second Revision, 1988", "locator": "Chapter VI, § 4.2 — Wake, pp. 154–160" },
+      "provenance": { "technical_audit": { "baseline_commit": "c6aa0e6cc3da2e8ea60c690691e1c9461c4d3ff7", "reason": "individual-source-audit-lote-108", "reviewed_on": "2026-11-29" } }
+    },
+    {
+      "id": "MAN-633",
+      "question": "Em autopropulsão, o hélice fornece T = 120 kN e a resistência de reboque correspondente é R = 100 kN. Qual é a fração de dedução de empuxo t?",
+      "options": [
+        { "key": "A", "text": "0,167, aproximadamente." },
+        { "key": "B", "text": "0,200, exatamente." },
+        { "key": "C", "text": "0,833, aproximadamente." },
+        { "key": "D", "text": "1,200, exatamente." },
+        { "key": "E", "text": "20,0." }
+      ],
+      "correct_answer": "A",
+      "explanation": "A relação é R = T(1−t), portanto t = 1−R/T = 1−100/120 = 0,1667. A diferença decorre da interação casco-hélice que aumenta a resistência efetiva na autopropulsão.",
+      "source": { "author": "LEWIS, Edward V.", "title": "Principles of Naval Architecture, Volume II — Resistance, Propulsion and Vibration", "edition": "Second Revision, 1988", "locator": "Chapter VI, § 4.5 — Augment of resistance and thrust deduction, p. 161" },
+      "provenance": { "technical_audit": { "baseline_commit": "c6aa0e6cc3da2e8ea60c690691e1c9461c4d3ff7", "reason": "individual-source-audit-lote-108", "reviewed_on": "2026-11-29" } }
+    },
+    {
+      "id": "MAN-634",
+      "question": "Sem alterar a rotação nem a geometria do hélice, qual mudança tende a aumentar a margem contra o início da cavitação?",
+      "options": [
+        { "key": "A", "text": "Reduzir a pressão ambiente sobre o hélice." },
+        { "key": "B", "text": "Elevar a temperatura da água até aumentar a pressão de vapor." },
+        { "key": "C", "text": "Aumentar a pressão ambiente, por exemplo com maior imersão do hélice." },
+        { "key": "D", "text": "Criar picos locais de velocidade e reduzir a pressão estática." },
+        { "key": "E", "text": "Diminuir a pressão local abaixo da pressão de vapor." }
+      ],
+      "correct_answer": "C",
+      "explanation": "A cavitação inicia quando a pressão local cai até níveis próximos da pressão de vapor. Maior pressão ambiente, como a proporcionada por maior imersão, eleva o número de cavitação e aumenta a margem antes da formação das cavidades.",
+      "source": { "author": "LEWIS, Edward V.", "title": "Principles of Naval Architecture, Volume II — Resistance, Propulsion and Vibration", "edition": "Second Revision, 1988", "locator": "Chapter VI, § 7.1 — The nature of cavitation, pp. 180–182" },
+      "provenance": { "technical_audit": { "baseline_commit": "c6aa0e6cc3da2e8ea60c690691e1c9461c4d3ff7", "reason": "individual-source-audit-lote-108", "reviewed_on": "2026-11-29" } }
+    },
+    {
+      "id": "MAN-635",
+      "question": "Uma balsa com motor principal não reversível precisa alternar frequentemente entre avante e ré. Qual operação é própria de um hélice de passo controlável?",
+      "options": [
+        { "key": "A", "text": "Parar o eixo e inverter mecanicamente o motor antes de cada mudança de empuxo." },
+        { "key": "B", "text": "Variar apenas o diâmetro das pás, mantendo o passo fixo." },
+        { "key": "C", "text": "Produzir empuxo a ré apenas com leme transversal." },
+        { "key": "D", "text": "Manter sempre o mesmo passo e controlar o empuxo somente pela área do leme." },
+        { "key": "E", "text": "Levar o passo através de zero até o passo reverso enquanto o eixo continua girando no mesmo sentido." }
+      ],
+      "correct_answer": "E",
+      "explanation": "No CPP, cada pá gira sobre seu eixo no cubo. O passo pode ser reduzido, zerado e revertido com o propulsor em movimento, permitindo empuxo a ré sem reverter o motor principal.",
+      "source": { "author": "LEWIS, Edward V.", "title": "Principles of Naval Architecture, Volume II — Resistance, Propulsion and Vibration", "edition": "Second Revision, 1988", "locator": "Chapter VI, § 10.6 — Controllable-pitch propellers, pp. 239–240" },
+      "provenance": { "technical_audit": { "baseline_commit": "c6aa0e6cc3da2e8ea60c690691e1c9461c4d3ff7", "reason": "individual-source-audit-lote-108", "reviewed_on": "2026-11-29" } }
+    },
+    {
+      "id": "MAN-636",
+      "question": "Qual característica distingue um par contra-rotativo de um par tandem de hélices coaxiais?",
+      "options": [
+        { "key": "A", "text": "No contra-rotativo, apenas o hélice de vante produz empuxo." },
+        { "key": "B", "text": "No tandem, os hélices giram sempre em eixos não coaxiais." },
+        { "key": "C", "text": "No contra-rotativo, os eixos giram em sentidos opostos para recuperar rotação da esteira; no tandem, ambos giram no mesmo sentido." },
+        { "key": "D", "text": "No contra-rotativo, o hélice de ré deve ter diâmetro maior que o de vante." },
+        { "key": "E", "text": "Não existe diferença hidrodinâmica nem mecânica entre os dois arranjos." }
+      ],
+      "correct_answer": "C",
+      "explanation": "No tandem, os dois hélices coaxiais giram no mesmo sentido e reforçam a rotação da esteira. No arranjo contra-rotativo, giram em sentidos opostos; o segundo recupera parte da energia rotacional, idealmente deixando pouca rotação a jusante.",
+      "source": { "author": "LEWIS, Edward V.", "title": "Principles of Naval Architecture, Volume II — Resistance, Propulsion and Vibration", "edition": "Second Revision, 1988", "locator": "Chapter VI, § 10.7 — Tandem and contrarotating propellers, pp. 240–242" },
+      "provenance": { "technical_audit": { "baseline_commit": "c6aa0e6cc3da2e8ea60c690691e1c9461c4d3ff7", "reason": "individual-source-audit-lote-108", "reviewed_on": "2026-11-29" } }
+    }
+  ]
+}
