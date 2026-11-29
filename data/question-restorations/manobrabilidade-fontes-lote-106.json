@@ -1,0 +1,290 @@
+{
+  "questions": [
+    {
+      "id": "MAN-596",
+      "question": "Após uma perturbação momentânea, um navio volta a seguir uma trajetória retilínea, paralela à original, mas permanece lateralmente deslocado. Qual classificação do PNA corresponde a esse comportamento?",
+      "options": [
+        { "key": "A", "text": "Instabilidade retilínea, pois o navio não retorna à posição geográfica inicial." },
+        { "key": "B", "text": "Estabilidade posicional, pois qualquer trajetória paralela conserva a posição original." },
+        { "key": "C", "text": "Estabilidade transversal estática, definida exclusivamente pela altura metacêntrica." },
+        { "key": "D", "text": "Estabilidade direcional, pois a trajetória final conserva a forma retilínea e a direção da trajetória inicial, embora não necessariamente sua posição transversal." },
+        { "key": "E", "text": "Ausência de estabilidade, pois somente o retorno exato à trajetória original pode ser considerado estável." }
+      ],
+      "correct_answer": "D",
+      "explanation": "O PNA distingue uma hierarquia de estabilidades. Na estabilidade direcional, a trajetória final mantém tanto o caráter retilíneo quanto a direção da trajetória inicial; o retorno à mesma posição transversal somente ocorre na estabilidade posicional.",
+      "source": {
+        "author": "LEWIS, Edward V.",
+        "title": "Principles of Naval Architecture, Volume III — Motions in Waves and Controllability",
+        "edition": "Second Revision, 1989",
+        "locator": "Chapter IX, § 3.1 — Definitions of Motion Stability, pp. 204–205"
+      },
+      "provenance": {
+        "technical_audit": {
+          "baseline_commit": "c1cd0b4d836b87076a14c098b19db002cded3937",
+          "reason": "individual-source-audit-lote-106",
+          "reviewed_on": "2026-11-29"
+        }
+      }
+    },
+    {
+      "id": "MAN-597",
+      "question": "No diagrama do ensaio espiral direto de Dieudonné, o ramo obtido ao reduzir o leme não coincide com o ramo obtido ao aumentá-lo, formando um laço de histerese. O que esse resultado indica?",
+      "options": [
+        { "key": "A", "text": "Que o navio é estável, porque qualquer laço comprova taxa de guinada nula com leme a meio." },
+        { "key": "B", "text": "Que o ensaio é inválido, pois os dois sentidos de variação do leme nunca podem produzir resultados diferentes." },
+        { "key": "C", "text": "Que o navio é instável com controles fixos; a altura e a largura do laço fornecem medidas do grau de instabilidade." },
+        { "key": "D", "text": "Que ocorreu apenas erro de velocidade, sem relação com estabilidade direcional." },
+        { "key": "E", "text": "Que a resistência de ondas superou o empuxo do propulsor." }
+      ],
+      "correct_answer": "C",
+      "explanation": "No PNA, uma curva única de taxa de guinada versus ângulo de leme caracteriza estabilidade retilínea com controles fixos. Dois ramos formando histerese caracterizam instabilidade; quanto maior o laço, maior o grau de instabilidade.",
+      "source": {
+        "author": "LEWIS, Edward V.",
+        "title": "Principles of Naval Architecture, Volume III — Motions in Waves and Controllability",
+        "edition": "Second Revision, 1989",
+        "locator": "Chapter IX, § 4.3 — The Dieudonné Spiral Maneuver, pp. 211–213"
+      },
+      "provenance": {
+        "technical_audit": {
+          "baseline_commit": "c1cd0b4d836b87076a14c098b19db002cded3937",
+          "reason": "individual-source-audit-lote-106",
+          "reviewed_on": "2026-11-29"
+        }
+      }
+    },
+    {
+      "id": "MAN-598",
+      "question": "Durante uma parada de emergência a partir de velocidade avante, qual balanço físico governa a desaceleração segundo o PNA?",
+      "options": [
+        { "key": "A", "text": "Somente o empuxo a ré atua; a resistência do casco e a massa adicionada são desprezíveis." },
+        { "key": "B", "text": "A resistência do casco e o empuxo a ré promovem a desaceleração, enquanto a inércia da massa do navio somada à massa adicionada se opõe à variação do movimento." },
+        { "key": "C", "text": "A resistência aumenta à medida que a velocidade cai e torna o empuxo a ré desnecessário perto da parada." },
+        { "key": "D", "text": "A desaceleração depende exclusivamente do ângulo de leme, sem contribuição do sistema propulsivo." },
+        { "key": "E", "text": "A massa adicionada atua no mesmo sentido do empuxo a ré e reduz a inércia efetiva." }
+      ],
+      "correct_answer": "B",
+      "explanation": "Lewis identifica dois agentes de parada: a resistência própria do navio, importante no início em maior velocidade, e o empuxo a ré. A resposta é resistida pela inércia da massa do navio mais a massa adicionada longitudinal; além disso, a resistência diminui rapidamente com a velocidade.",
+      "source": {
+        "author": "LEWIS, Edward V.",
+        "title": "Principles of Naval Architecture, Volume III — Motions in Waves and Controllability",
+        "edition": "Second Revision, 1989",
+        "locator": "Chapter IX, § 10.3 — Stopping Distances, pp. 263–267"
+      },
+      "provenance": {
+        "technical_audit": {
+          "baseline_commit": "c1cd0b4d836b87076a14c098b19db002cded3937",
+          "reason": "individual-source-audit-lote-106",
+          "reviewed_on": "2026-11-29"
+        }
+      }
+    },
+    {
+      "id": "MAN-599",
+      "question": "Por que o aumento de velocidade se torna progressivamente mais lento quando um navio se aproxima de sua velocidade máxima para uma dada condição de potência?",
+      "options": [
+        { "key": "A", "text": "Porque a resistência tende a zero e elimina a resultante avante." },
+        { "key": "B", "text": "Porque a massa adicionada torna-se negativa perto da velocidade máxima." },
+        { "key": "C", "text": "Porque o empuxo passa obrigatoriamente a atuar a ré antes do equilíbrio." },
+        { "key": "D", "text": "Porque a velocidade só pode variar em degraus instantâneos definidos pela rotação do eixo." },
+        { "key": "E", "text": "Porque a resistência se aproxima do empuxo disponível, reduzindo a força não equilibrada que produz aceleração." }
+      ],
+      "correct_answer": "E",
+      "explanation": "A força aceleradora é a diferença entre o empuxo líquido disponível e a resistência na mesma velocidade. Perto da velocidade máxima, a resistência se aproxima da curva de empuxo e sobra uma resultante cada vez menor para acelerar o conjunto de massa própria e massa adicionada.",
+      "source": {
+        "author": "LEWIS, Edward V.",
+        "title": "Principles of Naval Architecture, Volume III — Motions in Waves and Controllability",
+        "edition": "Second Revision, 1989",
+        "locator": "Chapter IX, § 10.2 — Acceleration Times, Distances, and Velocities, pp. 260–263"
+      },
+      "provenance": {
+        "technical_audit": {
+          "baseline_commit": "c1cd0b4d836b87076a14c098b19db002cded3937",
+          "reason": "individual-source-audit-lote-106",
+          "reviewed_on": "2026-11-29"
+        }
+      }
+    },
+    {
+      "id": "MAN-600",
+      "question": "Ao avaliar a capacidade de um navio sair a ré de um berço, por que o PNA não fixa uma única velocidade a ré obrigatória após percorrer um comprimento de navio?",
+      "options": [
+        { "key": "A", "text": "Porque a manobra a ré independe da condição hidrográfica e não admite critério operacional." },
+        { "key": "B", "text": "Porque o navio deve atingir sempre a mesma velocidade avante antes de iniciar o movimento a ré." },
+        { "key": "C", "text": "Porque somente o diâmetro tático pode ser usado para avaliar manobras junto ao cais." },
+        { "key": "D", "text": "Porque a velocidade a ré é determinada apenas pela potência nominal instalada, sem influência local." },
+        { "key": "E", "text": "Porque a experiência operacional e as condições hidrográficas particulares determinam qual velocidade a ré é desejável nesse percurso." }
+      ],
+      "correct_answer": "E",
+      "explanation": "Lewis relata que a velocidade a ré alcançada após um comprimento de navio pode servir como índice de saída do berço, mas a consulta a operadores não produziu um valor universal: a experiência e as condições hidrográficas locais governam o valor desejável.",
+      "source": {
+        "author": "LEWIS, Edward V.",
+        "title": "Principles of Naval Architecture, Volume III — Motions in Waves and Controllability",
+        "edition": "Second Revision, 1989",
+        "locator": "Chapter IX, § 10.9 — Backing Times, Distances, and Velocities, pp. 271–272"
+      },
+      "provenance": {
+        "technical_audit": {
+          "baseline_commit": "c1cd0b4d836b87076a14c098b19db002cded3937",
+          "reason": "individual-source-audit-lote-106",
+          "reviewed_on": "2026-11-29"
+        }
+      }
+    },
+    {
+      "id": "MAN-603",
+      "question": "Para um mesmo vento relativo, quais características fazem crescer diretamente seus efeitos sobre o controle do navio segundo o PNA?",
+      "options": [
+        { "key": "A", "text": "A área acima da água, o braço entre o centro da força aerodinâmica lateral e o LCG e os coeficientes de arrasto aerodinâmico." },
+        { "key": "B", "text": "Somente o calado e a área molhada abaixo da linha-d’água." },
+        { "key": "C", "text": "A redução da área exposta e a aproximação do centro de esforço ao LCG." },
+        { "key": "D", "text": "Exclusivamente a rotação do propulsor, independentemente do perfil emerso." },
+        { "key": "E", "text": "A massa adicionada longitudinal e a profundidade do canal, sem participação da área vélica." }
+      ],
+      "correct_answer": "A",
+      "explanation": "O PNA afirma que os efeitos de um dado vento crescem diretamente com a área acima da água, a distância entre o centro da área lateral e o LCG e os coeficientes de arrasto. Por isso navios de grande bordo livre são especialmente sensíveis em baixa velocidade.",
+      "source": {
+        "author": "LEWIS, Edward V.",
+        "title": "Principles of Naval Architecture, Volume III — Motions in Waves and Controllability",
+        "edition": "Second Revision, 1989",
+        "locator": "Chapter IX, § 12.2 — Dynamic Behavior in Wind, pp. 277–280"
+      },
+      "provenance": {
+        "technical_audit": {
+          "baseline_commit": "c1cd0b4d836b87076a14c098b19db002cded3937",
+          "reason": "individual-source-audit-lote-106",
+          "reviewed_on": "2026-11-29"
+        }
+      }
+    },
+    {
+      "id": "MAN-604",
+      "question": "Por que uma corrente não uniforme pode criar dificuldade especial para um navio descendo um rio ou canal com baixa velocidade sobre o fundo?",
+      "options": [
+        { "key": "A", "text": "Porque a corrente atua somente na obra morta e elimina o escoamento na obra viva." },
+        { "key": "B", "text": "Porque a baixa velocidade relativa através da água pode não gerar força suficiente no leme e no casco, sobretudo onde há gradientes de corrente, como em curvas." },
+        { "key": "C", "text": "Porque a velocidade relativa à água aumenta necessariamente ao dobro da velocidade sobre o fundo." },
+        { "key": "D", "text": "Porque toda corrente uniforme ou não uniforme torna a trajetória sobre o fundo idêntica à trajetória na água." },
+        { "key": "E", "text": "Porque o governo passa a depender apenas do vento, sem contribuição hidrodinâmica." }
+      ],
+      "correct_answer": "B",
+      "explanation": "O PNA trata a corrente pela velocidade relativa navio–água. Em águas restritas, velocidades operacionais baixas e correntes não uniformes são críticas; ao descer com baixa velocidade sobre o fundo, a velocidade através da água pode ser insuficiente para produzir forças adequadas no leme e no casco.",
+      "source": {
+        "author": "LEWIS, Edward V.",
+        "title": "Principles of Naval Architecture, Volume III — Motions in Waves and Controllability",
+        "edition": "Second Revision, 1989",
+        "locator": "Chapter IX, § 12.3 — Current Effects, pp. 280–281"
+      },
+      "provenance": {
+        "technical_audit": {
+          "baseline_commit": "c1cd0b4d836b87076a14c098b19db002cded3937",
+          "reason": "individual-source-audit-lote-106",
+          "reviewed_on": "2026-11-29"
+        }
+      }
+    },
+    {
+      "id": "MAN-605",
+      "question": "Nos ensaios em escala real do Esso Osaka citados pelo PNA, o que ocorreu com a parada quando a profundidade diminuiu?",
+      "options": [
+        { "key": "A", "text": "A distância de parada duplicou e o desvio de proa permaneceu constante." },
+        { "key": "B", "text": "A distância e o desvio lateral tornaram-se nulos em água rasa." },
+        { "key": "C", "text": "A distância de parada ficou em grande parte independente da profundidade, mas o desvio de proa aumentou de águas profundas para médias e rasas." },
+        { "key": "D", "text": "Somente a rotação do propulsor mudou; trajetória e proa não sofreram alteração." },
+        { "key": "E", "text": "A água rasa estabilizou totalmente a proa e impediu qualquer guinada durante a parada." }
+      ],
+      "correct_answer": "C",
+      "explanation": "Lewis registra que, nos ensaios do Esso Osaka, a distância de parada foi em grande parte independente da profundidade. Já o desvio de proa cresceu aproximadamente de 18° para 50° e 88° ao passar de água profunda para média e rasa.",
+      "source": {
+        "author": "LEWIS, Edward V.",
+        "title": "Principles of Naval Architecture, Volume III — Motions in Waves and Controllability",
+        "edition": "Second Revision, 1989",
+        "locator": "Chapter IX, § 13.2 — Shallow-Water Effects, pp. 289–291"
+      },
+      "provenance": {
+        "technical_audit": {
+          "baseline_commit": "c1cd0b4d836b87076a14c098b19db002cded3937",
+          "reason": "individual-source-audit-lote-106",
+          "reviewed_on": "2026-11-29"
+        }
+      }
+    },
+    {
+      "id": "MAN-606",
+      "question": "Nas curvas de afundamento e trim em águas restritas discutidas pelo PNA, qual tendência é indicada em relação ao número de Froude baseado na profundidade?",
+      "options": [
+        { "key": "A", "text": "Em regime subcrítico (Fn < 1), predomina o afundamento; em regime supercrítico (Fn > 1), o trim passa a ser predominante." },
+        { "key": "B", "text": "O trim é sempre nulo abaixo de Fn = 1 e o afundamento desaparece acima desse valor." },
+        { "key": "C", "text": "Afundamento e trim permanecem invariáveis com velocidade, profundidade e largura do canal." },
+        { "key": "D", "text": "Em regime subcrítico, o movimento vertical é obrigatoriamente para cima." },
+        { "key": "E", "text": "O número de Froude baseado na profundidade não participa da análise de squat." }
+      ],
+      "correct_answer": "A",
+      "explanation": "Na análise apresentada por Lewis, o afundamento domina nas velocidades subcríticas, enquanto o trim domina nas supercríticas. O squat é o movimento resultante do afundamento combinado com a rotação de trim.",
+      "source": {
+        "author": "LEWIS, Edward V.",
+        "title": "Principles of Naval Architecture, Volume III — Motions in Waves and Controllability",
+        "edition": "Second Revision, 1989",
+        "locator": "Chapter IX, § 13.5 — Sinkage and Trim, pp. 299–300"
+      },
+      "provenance": {
+        "technical_audit": {
+          "baseline_commit": "c1cd0b4d836b87076a14c098b19db002cded3937",
+          "reason": "individual-source-audit-lote-106",
+          "reviewed_on": "2026-11-29"
+        }
+      }
+    },
+    {
+      "id": "MAN-607",
+      "question": "Por que o PNA afirma que um navio no centro de um canal não possui estabilidade posicional com controles fixos em relação à linha central?",
+      "options": [
+        { "key": "A", "text": "Porque a linha central é uma posição de equilíbrio instável: pequenos deslocamentos laterais geram efeitos de margem, exigindo controle manual ou automático contínuo para manter a trajetória." },
+        { "key": "B", "text": "Porque o centro do canal produz sempre força lateral constante para boreste, mesmo sem perturbação." },
+        { "key": "C", "text": "Porque o leme perde toda a força em qualquer canal, independentemente da velocidade." },
+        { "key": "D", "text": "Porque a pressão entre o casco e as duas margens permanece assimétrica quando o navio está exatamente centralizado e paralelo." },
+        { "key": "E", "text": "Porque estabilidade posicional é uma propriedade exclusivamente aerodinâmica." }
+      ],
+      "correct_answer": "A",
+      "explanation": "Em canal simétrico, o navio exatamente centralizado e paralelo tem escoamento simétrico. Contudo, um pequeno afastamento quebra essa simetria e cria força e momento de margem; por isso a posição central é de equilíbrio instável e precisa ser mantida por controle.",
+      "source": {
+        "author": "LEWIS, Edward V.",
+        "title": "Principles of Naval Architecture, Volume III — Motions in Waves and Controllability",
+        "edition": "Second Revision, 1989",
+        "locator": "Chapter IX, § 13.3 — Effects of Narrow Channels, pp. 291–296"
+      },
+      "provenance": {
+        "technical_audit": {
+          "baseline_commit": "c1cd0b4d836b87076a14c098b19db002cded3937",
+          "reason": "individual-source-audit-lote-106",
+          "reviewed_on": "2026-11-29"
+        }
+      }
+    },
+    {
+      "id": "MAN-608",
+      "question": "Ao contrário da interação com uma margem longa e uniforme, de quais variáveis adicionais dependem as forças entre dois navios que passam próximos?",
+      "options": [
+        { "key": "A", "text": "Somente do calado do navio maior; as posições relativas não alteram as forças." },
+        { "key": "B", "text": "Apenas do sentido de rotação dos propulsores, independentemente da separação." },
+        { "key": "C", "text": "Da separação longitudinal e transversal, dos ângulos de guinada e dos tamanhos relativos dos navios." },
+        { "key": "D", "text": "Exclusivamente da distância transversal, como se o outro navio fosse uma margem de comprimento infinito." },
+        { "key": "E", "text": "Apenas dos sinais sonoros trocados durante a passagem." }
+      ],
+      "correct_answer": "C",
+      "explanation": "O PNA distingue a margem, tratada como longa e de seção constante, de outro navio. Na passagem próxima, as forças e momentos variam também com a posição longitudinal relativa, além da separação transversal, dos ângulos de guinada e dos tamanhos relativos.",
+      "source": {
+        "author": "LEWIS, Edward V.",
+        "title": "Principles of Naval Architecture, Volume III — Motions in Waves and Controllability",
+        "edition": "Second Revision, 1989",
+        "locator": "Chapter IX, § 13.4 — Interaction Between Two Vessels, pp. 296–299"
+      },
+      "provenance": {
+        "technical_audit": {
+          "baseline_commit": "c1cd0b4d836b87076a14c098b19db002cded3937",
+          "reason": "individual-source-audit-lote-106",
+          "reviewed_on": "2026-11-29"
+        }
+      }
+    }
+  ]
+}
