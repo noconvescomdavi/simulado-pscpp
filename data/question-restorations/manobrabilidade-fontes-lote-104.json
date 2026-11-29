@@ -1,0 +1,1220 @@
+{
+  "questions": [
+    {
+      "id": "MAN-557",
+      "subject": "Manobrabilidade do Navio",
+      "module": "5. Efeitos ambientais, águas rasas e interações",
+      "topic_code": "5.8",
+      "topic": "Cross-flow",
+      "difficulty": "Médio",
+      "style": "Aplicada",
+      "question": "No estudo da camada-limite tridimensional sobre o casco, o que caracteriza o cross-flow descrito por Larsson e Raven?",
+      "options": [
+        {
+          "key": "A",
+          "text": "É o escoamento exclusivamente longitudinal fora da camada-limite, sem componente transversal."
+        },
+        {
+          "key": "B",
+          "text": "É uma corrente transversal uniforme que conserva a mesma direção da parede até a borda da camada-limite."
+        },
+        {
+          "key": "C",
+          "text": "É a componente transversal gerada porque um gradiente lateral de pressão curva mais intensamente as linhas de corrente de menor velocidade dentro da camada-limite."
+        },
+        {
+          "key": "D",
+          "text": "É um fenômeno restrito à superfície livre, produzido somente pela gravidade."
+        },
+        {
+          "key": "E",
+          "text": "É a parcela aerodinâmica da resistência causada pelo vento aparente."
+        }
+      ],
+      "correct_answer": "C",
+      "explanation": "Larsson e Raven explicam que, numa camada-limite tridimensional, o gradiente de pressão transversal atua sobre velocidades menores junto à parede e curva mais fortemente as linhas de corrente internas. Surge assim o cross-flow; pela condição de não deslizamento, sua velocidade volta a zero na própria parede.",
+      "source": {
+        "author": "LARSSON, Lars; RAVEN, Hoyte C.",
+        "title": "Ship Resistance and Flow",
+        "edition": "2010",
+        "locator": "Chapter 6, § 6.6.1 — Cross-flow, pp. 62–63"
+      },
+      "tags": [
+        "cross-flow",
+        "camada-limite tridimensional",
+        "gradiente transversal de pressão",
+        "manobrabilidade",
+        "larsson-resistance",
+        "larsson-resistance::ch6"
+      ],
+      "taxonomy": {
+        "subject_id": "I",
+        "subject_slug": "manobrabilidade",
+        "bibliography_id": "larsson-resistance",
+        "chapter_id": "larsson-resistance::ch6",
+        "topic_id": "I-larsson-resistance-ch6-5-8-cross-flow",
+        "subtopic_id": null
+      },
+      "tracking": {
+        "subject_slug": "manobrabilidade",
+        "work": {
+          "id": "larsson-resistance",
+          "title": "LARSSON; RAVEN — Ship Resistance and Flow",
+          "author": "LARSSON, Lars; RAVEN, Hoyte C."
+        },
+        "chapter": {
+          "id": "larsson-resistance::ch6",
+          "number": "ch6",
+          "title": "Chapter 6 — Viscous Flow",
+          "label": "Chapter 6 — Viscous Flow"
+        },
+        "section": "Chapter 6, § 6.6.1 — Cross-flow",
+        "module": "5. Efeitos ambientais, águas rasas e interações",
+        "topic": {
+          "id": "I-larsson-resistance-ch6-5-8-cross-flow",
+          "title": "Cross-flow"
+        }
+      },
+      "provenance": {
+        "audit_restore": {
+          "baseline_commit": "0c35bf949bc40d0b00ecc8806b64d8d13f9824c3",
+          "reason": "restored-before-legacy-generators"
+        },
+        "technical_audit": {
+          "baseline_commit": "214bb517346fbfb4e70e0af6a13096b765bb3d8e",
+          "reason": "individual-source-audit-lote-104",
+          "reviewed_on": "2026-11-29"
+        }
+      }
+    },
+    {
+      "id": "MAN-568",
+      "subject": "Manobrabilidade do Navio",
+      "module": "1. Resistência do navio e métodos de obtenção",
+      "topic_code": "1.3",
+      "topic": "Resistência de ondas",
+      "difficulty": "Médio",
+      "style": "Conceitual",
+      "question": "Segundo o PNA, Volume II, qual descrição corresponde ao sistema de ondas produzido por um navio de superfície em movimento?",
+      "options": [
+        {
+          "key": "A",
+          "text": "Forma-se somente uma onda transversal isolada à vante do navio."
+        },
+        {
+          "key": "B",
+          "text": "As ondas permanecem fixas em relação à água e não transportam energia para longe do casco."
+        },
+        {
+          "key": "C",
+          "text": "O sistema é composto apenas por ondas divergentes, sem cristas transversais."
+        },
+        {
+          "key": "D",
+          "text": "As ondas de proa e de popa não podem interferir entre si."
+        },
+        {
+          "key": "E",
+          "text": "O padrão reúne ondas divergentes e transversais; a geração e a interferência desses sistemas contribuem para a resistência de ondas."
+        }
+      ],
+      "correct_answer": "E",
+      "explanation": "O PNA descreve sistemas divergentes e transversais associados principalmente à proa e à popa. A energia irradiada e a interferência entre esses sistemas estão ligadas à resistência de formação de ondas.",
+      "source": {
+        "author": "LEWIS, Edward V.",
+        "title": "Principles of Naval Architecture, Volume II — Resistance, Propulsion and Vibration",
+        "edition": "Second Revision, 1988",
+        "locator": "Chapter V, §§ 4.1–4.5 — Wave-Making Resistance, pp. 25–34"
+      },
+      "tags": [
+        "ondas",
+        "Froude",
+        "manobrabilidade",
+        "pna-v2",
+        "pna-v2::ch5-s4",
+        "resistencia-de-ondas"
+      ],
+      "taxonomy": {
+        "subject_id": "I",
+        "subject_slug": "manobrabilidade",
+        "bibliography_id": "pna-v2",
+        "chapter_id": "pna-v2::ch5-s4",
+        "topic_id": "I-pna-v2-ch5-s4-1-3-resistencia-de-ondas",
+        "subtopic_id": null
+      },
+      "tracking": {
+        "subject_slug": "manobrabilidade",
+        "work": {
+          "id": "pna-v2",
+          "title": "LEWIS — Principles of Naval Architecture, Volume II",
+          "author": "LEWIS, Edward V."
+        },
+        "chapter": {
+          "id": "pna-v2::ch5-s4",
+          "number": "ch5-s4",
+          "title": "Chapter V – Resistance — Section 4: Wave-Making Resistance",
+          "label": "Chapter V – Resistance — Section 4: Wave-Making Resistance"
+        },
+        "section": "Chapter V – Resistance — Section 4: Wave-Making Resistance",
+        "module": "1. Resistência do navio e métodos de obtenção",
+        "topic": {
+          "id": "I-pna-v2-ch5-s4-1-3-resistencia-de-ondas",
+          "title": "Resistência de ondas"
+        }
+      },
+      "provenance": {
+        "audit_restore": {
+          "baseline_commit": "0c35bf949bc40d0b00ecc8806b64d8d13f9824c3",
+          "reason": "restored-before-legacy-generators"
+        },
+        "technical_audit": {
+          "baseline_commit": "214bb517346fbfb4e70e0af6a13096b765bb3d8e",
+          "reason": "individual-source-audit-lote-104",
+          "reviewed_on": "2026-11-29"
+        }
+      }
+    },
+    {
+      "id": "MAN-569",
+      "subject": "Manobrabilidade do Navio",
+      "module": "1. Resistência do navio e métodos de obtenção",
+      "topic_code": "1.4",
+      "topic": "Resistência viscosa de pressão",
+      "difficulty": "Difícil",
+      "style": "Conceitual",
+      "question": "Na decomposição apresentada por Larsson e Raven, qual relação define corretamente a resistência viscosa de um corpo e o fator de forma?",
+      "options": [
+        {
+          "key": "A",
+          "text": "A resistência viscosa contém apenas a formação de ondas e independe da pressão no casco."
+        },
+        {
+          "key": "B",
+          "text": "O fator de forma é a razão entre a resistência de ondas e a resistência do ar."
+        },
+        {
+          "key": "C",
+          "text": "A resistência de pressão viscosa desaparece sempre que o escoamento é turbulento."
+        },
+        {
+          "key": "D",
+          "text": "O fator de forma compara exclusivamente duas placas planas com a mesma rugosidade."
+        },
+        {
+          "key": "E",
+          "text": "A resistência viscosa reúne atrito e resistência de pressão; o fator de forma relaciona essa soma ao atrito da placa plana equivalente."
+        }
+      ],
+      "correct_answer": "E",
+      "explanation": "A obra escreve CV = CF + CP e define 1+k = CV/CF0, em que CF é o atrito, CP a resistência de pressão viscosa e CF0 o atrito da placa plana equivalente. O fator de forma agrega os efeitos da forma sobre pressão e atrito.",
+      "source": {
+        "author": "LARSSON, Lars; RAVEN, Hoyte C.",
+        "title": "Ship Resistance and Flow",
+        "edition": "2010",
+        "locator": "Chapter 6, § 6.4.5 — Form Effects and Form Factor, pp. 61–62"
+      },
+      "tags": [
+        "separação",
+        "forma",
+        "manobrabilidade",
+        "larsson-resistance",
+        "larsson-resistance::ch6",
+        "resistencia-viscosa-de-pressao"
+      ],
+      "taxonomy": {
+        "subject_id": "I",
+        "subject_slug": "manobrabilidade",
+        "bibliography_id": "larsson-resistance",
+        "chapter_id": "larsson-resistance::ch6",
+        "topic_id": "I-larsson-resistance-ch6-1-4-resistencia-viscosa-de-pressao",
+        "subtopic_id": null
+      },
+      "tracking": {
+        "subject_slug": "manobrabilidade",
+        "work": {
+          "id": "larsson-resistance",
+          "title": "LARSSON & RAVEN — Ship Resistance and Flow",
+          "author": "LARSSON, Lars; RAVEN, Hoyte C."
+        },
+        "chapter": {
+          "id": "larsson-resistance::ch6",
+          "number": "ch6",
+          "title": "Chapter 6",
+          "label": "Chapter 6"
+        },
+        "section": "Chapter 6",
+        "module": "1. Resistência do navio e métodos de obtenção",
+        "topic": {
+          "id": "I-larsson-resistance-ch6-1-4-resistencia-viscosa-de-pressao",
+          "title": "Resistência viscosa de pressão"
+        }
+      },
+      "provenance": {
+        "audit_restore": {
+          "baseline_commit": "0c35bf949bc40d0b00ecc8806b64d8d13f9824c3",
+          "reason": "restored-before-legacy-generators"
+        },
+        "technical_audit": {
+          "baseline_commit": "214bb517346fbfb4e70e0af6a13096b765bb3d8e",
+          "reason": "individual-source-audit-lote-104",
+          "reviewed_on": "2026-11-29"
+        }
+      }
+    },
+    {
+      "id": "MAN-570",
+      "subject": "Manobrabilidade do Navio",
+      "module": "1. Resistência do navio e métodos de obtenção",
+      "topic_code": "1.5",
+      "topic": "Similaridade de Reynolds",
+      "difficulty": "Médio",
+      "style": "Conceitual",
+      "question": "Ao comparar modelo e navio, qual é a função da similaridade de Reynolds segundo Larsson e Raven?",
+      "options": [
+        {
+          "key": "A",
+          "text": "Reproduzir somente a ação da gravidade sobre a superfície livre."
+        },
+        {
+          "key": "B",
+          "text": "Manter idêntico o comprimento de onda, independentemente da viscosidade."
+        },
+        {
+          "key": "C",
+          "text": "Eliminar todos os efeitos de escala pela simples igualdade das velocidades."
+        },
+        {
+          "key": "D",
+          "text": "Reproduzir corretamente os efeitos viscosos; na prática, porém, não se consegue satisfazer simultaneamente Reynolds e Froude com modelo menor no mesmo fluido."
+        },
+        {
+          "key": "E",
+          "text": "Determinar apenas a pressão atmosférica sobre a obra morta."
+        }
+      ],
+      "correct_answer": "D",
+      "explanation": "O número de Reynolds governa os efeitos viscosos. Para um modelo menor no mesmo fluido, a velocidade exigida para igualar Reynolds conflita com a velocidade exigida para igualar Froude; por isso os ensaios usuais não satisfazem simultaneamente ambas as semelhanças.",
+      "source": {
+        "author": "LARSSON, Lars; RAVEN, Hoyte C.",
+        "title": "Ship Resistance and Flow",
+        "edition": "2010",
+        "locator": "Chapter 3, §§ 3.3.1–3.3.2 — Similarity Requirements and the Dilemma in Model Testing, pp. 11–13"
+      },
+      "tags": [
+        "Reynolds",
+        "similaridade",
+        "manobrabilidade",
+        "larsson-resistance",
+        "larsson-resistance::ch3",
+        "similaridade-de-reynolds"
+      ],
+      "taxonomy": {
+        "subject_id": "I",
+        "subject_slug": "manobrabilidade",
+        "bibliography_id": "larsson-resistance",
+        "chapter_id": "larsson-resistance::ch3",
+        "topic_id": "I-larsson-resistance-ch3-1-5-similaridade-de-reynolds",
+        "subtopic_id": null
+      },
+      "tracking": {
+        "subject_slug": "manobrabilidade",
+        "work": {
+          "id": "larsson-resistance",
+          "title": "LARSSON & RAVEN — Ship Resistance and Flow",
+          "author": "LARSSON, Lars; RAVEN, Hoyte C."
+        },
+        "chapter": {
+          "id": "larsson-resistance::ch3",
+          "number": "ch3",
+          "title": "Chapter 3",
+          "label": "Chapter 3"
+        },
+        "section": "Chapter 3",
+        "module": "1. Resistência do navio e métodos de obtenção",
+        "topic": {
+          "id": "I-larsson-resistance-ch3-1-5-similaridade-de-reynolds",
+          "title": "Similaridade de Reynolds"
+        }
+      },
+      "provenance": {
+        "audit_restore": {
+          "baseline_commit": "0c35bf949bc40d0b00ecc8806b64d8d13f9824c3",
+          "reason": "restored-before-legacy-generators"
+        },
+        "technical_audit": {
+          "baseline_commit": "214bb517346fbfb4e70e0af6a13096b765bb3d8e",
+          "reason": "individual-source-audit-lote-104",
+          "reviewed_on": "2026-11-29"
+        }
+      }
+    },
+    {
+      "id": "MAN-571",
+      "subject": "Manobrabilidade do Navio",
+      "module": "1. Resistência do navio e métodos de obtenção",
+      "topic_code": "1.6",
+      "topic": "Similaridade de Froude",
+      "difficulty": "Difícil",
+      "style": "Conceitual",
+      "question": "Para que o número de Froude deve ser mantido igual entre modelo e navio em um ensaio com superfície livre?",
+      "options": [
+        {
+          "key": "A",
+          "text": "Para igualar diretamente a viscosidade cinemática dos dois escoamentos."
+        },
+        {
+          "key": "B",
+          "text": "Para reproduzir a rugosidade absoluta do casco em escala real."
+        },
+        {
+          "key": "C",
+          "text": "Para representar corretamente o efeito da gravidade, o padrão de ondas e a parcela de resistência associada à sua geração."
+        },
+        {
+          "key": "D",
+          "text": "Para eliminar a necessidade de medir velocidade e resistência."
+        },
+        {
+          "key": "E",
+          "text": "Para tornar iguais os números de Reynolds e Weber automaticamente."
+        }
+      ],
+      "correct_answer": "C",
+      "explanation": "A igualdade do número de Froude preserva a relação entre inércia e gravidade na superfície livre. Assim, as ondas são corretamente escaladas e também a componente de resistência ligada à sua geração.",
+      "source": {
+        "author": "LARSSON, Lars; RAVEN, Hoyte C.",
+        "title": "Ship Resistance and Flow",
+        "edition": "2010",
+        "locator": "Chapter 3, § 3.3.1 — Similarity Requirements, pp. 11–12"
+      },
+      "tags": [
+        "Froude",
+        "ondas",
+        "manobrabilidade",
+        "larsson-resistance",
+        "larsson-resistance::ch3",
+        "similaridade-de-froude"
+      ],
+      "taxonomy": {
+        "subject_id": "I",
+        "subject_slug": "manobrabilidade",
+        "bibliography_id": "larsson-resistance",
+        "chapter_id": "larsson-resistance::ch3",
+        "topic_id": "I-larsson-resistance-ch3-1-6-similaridade-de-froude",
+        "subtopic_id": null
+      },
+      "tracking": {
+        "subject_slug": "manobrabilidade",
+        "work": {
+          "id": "larsson-resistance",
+          "title": "LARSSON & RAVEN — Ship Resistance and Flow",
+          "author": "LARSSON, Lars; RAVEN, Hoyte C."
+        },
+        "chapter": {
+          "id": "larsson-resistance::ch3",
+          "number": "ch3",
+          "title": "Chapter 3",
+          "label": "Chapter 3"
+        },
+        "section": "Chapter 3",
+        "module": "1. Resistência do navio e métodos de obtenção",
+        "topic": {
+          "id": "I-larsson-resistance-ch3-1-6-similaridade-de-froude",
+          "title": "Similaridade de Froude"
+        }
+      },
+      "provenance": {
+        "audit_restore": {
+          "baseline_commit": "0c35bf949bc40d0b00ecc8806b64d8d13f9824c3",
+          "reason": "restored-before-legacy-generators"
+        },
+        "technical_audit": {
+          "baseline_commit": "214bb517346fbfb4e70e0af6a13096b765bb3d8e",
+          "reason": "individual-source-audit-lote-104",
+          "reviewed_on": "2026-11-29"
+        }
+      }
+    },
+    {
+      "id": "MAN-572",
+      "subject": "Manobrabilidade do Navio",
+      "module": "1. Resistência do navio e métodos de obtenção",
+      "topic_code": "1.7",
+      "topic": "Ensaios de resistência",
+      "difficulty": "Médio",
+      "style": "Conceitual",
+      "question": "Como é conduzido o ensaio de resistência de um modelo descrito por Larsson e Raven?",
+      "options": [
+        {
+          "key": "A",
+          "text": "O modelo, lastrado e trimado, é ligado ao dinamômetro do carro de reboque, fica livre para adquirir afundamento e trim e tem velocidade e resistência registradas em várias corridas."
+        },
+        {
+          "key": "B",
+          "text": "O modelo permanece totalmente imobilizado e mede-se apenas a pressão atmosférica."
+        },
+        {
+          "key": "C",
+          "text": "O modelo navega sem ligação ao carro, e a resistência é inferida somente pela altura das ondas."
+        },
+        {
+          "key": "D",
+          "text": "Uma única corrida basta, pois a resistência não varia com a velocidade."
+        },
+        {
+          "key": "E",
+          "text": "Guinada, afundamento e trim devem ficar todos livres, sem qualquer guia."
+        }
+      ],
+      "correct_answer": "A",
+      "explanation": "No ensaio, o modelo é preparado para o deslocamento e a linha-d'água requeridos, conectado ao dinamômetro e rebocado a velocidade constante. Afundamento e trim ficam livres; a guinada é impedida. Corridas em velocidades diferentes produzem a curva resistência–velocidade.",
+      "source": {
+        "author": "LARSSON, Lars; RAVEN, Hoyte C.",
+        "title": "Ship Resistance and Flow",
+        "edition": "2010",
+        "locator": "Chapter 8, § 8.2.1 — Model Resistance Tests: General, pp. 99–100"
+      },
+      "tags": [
+        "modelo",
+        "ensaio",
+        "manobrabilidade",
+        "larsson-resistance",
+        "larsson-resistance::ch8",
+        "ensaios-de-resistencia"
+      ],
+      "taxonomy": {
+        "subject_id": "I",
+        "subject_slug": "manobrabilidade",
+        "bibliography_id": "larsson-resistance",
+        "chapter_id": "larsson-resistance::ch8",
+        "topic_id": "I-larsson-resistance-ch8-1-7-ensaios-de-resistencia",
+        "subtopic_id": null
+      },
+      "tracking": {
+        "subject_slug": "manobrabilidade",
+        "work": {
+          "id": "larsson-resistance",
+          "title": "LARSSON & RAVEN — Ship Resistance and Flow",
+          "author": "LARSSON, Lars; RAVEN, Hoyte C."
+        },
+        "chapter": {
+          "id": "larsson-resistance::ch8",
+          "number": "ch8",
+          "title": "Chapter 8",
+          "label": "Chapter 8"
+        },
+        "section": "Chapter 8",
+        "module": "1. Resistência do navio e métodos de obtenção",
+        "topic": {
+          "id": "I-larsson-resistance-ch8-1-7-ensaios-de-resistencia",
+          "title": "Ensaios de resistência"
+        }
+      },
+      "provenance": {
+        "audit_restore": {
+          "baseline_commit": "0c35bf949bc40d0b00ecc8806b64d8d13f9824c3",
+          "reason": "restored-before-legacy-generators"
+        },
+        "technical_audit": {
+          "baseline_commit": "214bb517346fbfb4e70e0af6a13096b765bb3d8e",
+          "reason": "individual-source-audit-lote-104",
+          "reviewed_on": "2026-11-29"
+        }
+      }
+    },
+    {
+      "id": "MAN-573",
+      "subject": "Manobrabilidade do Navio",
+      "module": "1. Resistência do navio e métodos de obtenção",
+      "topic_code": "1.8",
+      "topic": "Rugosidade",
+      "difficulty": "Difícil",
+      "style": "Conceitual",
+      "question": "Qual afirmação sobre a rugosidade do casco é sustentada por Larsson e Raven?",
+      "options": [
+        {
+          "key": "A",
+          "text": "Um casco de aço pintado permanece hidraulicamente liso durante toda a vida útil."
+        },
+        {
+          "key": "B",
+          "text": "Somente incrustações biológicas alteram a rugosidade; soldas e pintura não têm efeito."
+        },
+        {
+          "key": "C",
+          "text": "A rugosidade reduz o atrito porque antecipa obrigatoriamente o escoamento laminar."
+        },
+        {
+          "key": "D",
+          "text": "Chapas, juntas soldadas, camadas de tinta, deterioração e fouling podem aumentar a rugosidade e, consequentemente, a resistência de atrito."
+        },
+        {
+          "key": "E",
+          "text": "A rugosidade é relevante apenas para a resistência de ondas."
+        }
+      ],
+      "correct_answer": "D",
+      "explanation": "A obra enumera a condição das chapas, juntas de solda, pintura, deterioração e fouling como fontes de rugosidade. A caracterização da superfície é usada para estimar o acréscimo de atrito, chamado roughness allowance.",
+      "source": {
+        "author": "LARSSON, Lars; RAVEN, Hoyte C.",
+        "title": "Ship Resistance and Flow",
+        "edition": "2010",
+        "locator": "Chapter 6, §§ 6.8.1–6.8.4 — Roughness Allowance, pp. 70–74"
+      },
+      "tags": [
+        "rugosidade",
+        "atrito",
+        "manobrabilidade",
+        "larsson-resistance",
+        "larsson-resistance::ch6"
+      ],
+      "taxonomy": {
+        "subject_id": "I",
+        "subject_slug": "manobrabilidade",
+        "bibliography_id": "larsson-resistance",
+        "chapter_id": "larsson-resistance::ch6",
+        "topic_id": "I-larsson-resistance-ch6-1-8-rugosidade",
+        "subtopic_id": null
+      },
+      "tracking": {
+        "subject_slug": "manobrabilidade",
+        "work": {
+          "id": "larsson-resistance",
+          "title": "LARSSON & RAVEN — Ship Resistance and Flow",
+          "author": "LARSSON, Lars; RAVEN, Hoyte C."
+        },
+        "chapter": {
+          "id": "larsson-resistance::ch6",
+          "number": "ch6",
+          "title": "Chapter 6",
+          "label": "Chapter 6"
+        },
+        "section": "Chapter 6",
+        "module": "1. Resistência do navio e métodos de obtenção",
+        "topic": {
+          "id": "I-larsson-resistance-ch6-1-8-rugosidade",
+          "title": "Rugosidade"
+        }
+      },
+      "provenance": {
+        "audit_restore": {
+          "baseline_commit": "0c35bf949bc40d0b00ecc8806b64d8d13f9824c3",
+          "reason": "restored-before-legacy-generators"
+        },
+        "technical_audit": {
+          "baseline_commit": "214bb517346fbfb4e70e0af6a13096b765bb3d8e",
+          "reason": "individual-source-audit-lote-104",
+          "reviewed_on": "2026-11-29"
+        }
+      }
+    },
+    {
+      "id": "MAN-574",
+      "subject": "Manobrabilidade do Navio",
+      "module": "1. Resistência do navio e métodos de obtenção",
+      "topic_code": "1.9",
+      "topic": "Apêndices",
+      "difficulty": "Médio",
+      "style": "Conceitual",
+      "question": "Segundo Larsson e Raven, como deve ser classificada a resistência de apêndices como eixos expostos, suportes, lemes e quilhas?",
+      "options": [
+        {
+          "key": "A",
+          "text": "É de origem viscosa, composta por atrito e perdas de pressão viscosa, e seu escoamento é governado pelo número de Reynolds."
+        },
+        {
+          "key": "B",
+          "text": "É exclusivamente resistência de ondas e depende apenas do número de Froude."
+        },
+        {
+          "key": "C",
+          "text": "É sempre desprezível, inclusive em cascos planadores e veleiros."
+        },
+        {
+          "key": "D",
+          "text": "É puramente aerodinâmica porque os apêndices não ficam submersos."
+        },
+        {
+          "key": "E",
+          "text": "Independe da forma do apêndice e da separação do escoamento."
+        }
+      ],
+      "correct_answer": "A",
+      "explanation": "A seção de apêndices afirma explicitamente que essa resistência é viscosa: resulta do atrito e das perdas de pressão viscosa ao redor do apêndice. Por isso, o número de Reynolds governa o escoamento e a resistência.",
+      "source": {
+        "author": "LARSSON, Lars; RAVEN, Hoyte C.",
+        "title": "Ship Resistance and Flow",
+        "edition": "2010",
+        "locator": "Chapter 7, § 7.2 — Appendage Resistance, pp. 82–90"
+      },
+      "tags": [
+        "apêndices",
+        "resistência",
+        "manobrabilidade",
+        "larsson-resistance",
+        "larsson-resistance::ch7",
+        "apendices"
+      ],
+      "taxonomy": {
+        "subject_id": "I",
+        "subject_slug": "manobrabilidade",
+        "bibliography_id": "larsson-resistance",
+        "chapter_id": "larsson-resistance::ch7",
+        "topic_id": "I-larsson-resistance-ch7-1-9-apendices",
+        "subtopic_id": null
+      },
+      "tracking": {
+        "subject_slug": "manobrabilidade",
+        "work": {
+          "id": "larsson-resistance",
+          "title": "LARSSON & RAVEN — Ship Resistance and Flow",
+          "author": "LARSSON, Lars; RAVEN, Hoyte C."
+        },
+        "chapter": {
+          "id": "larsson-resistance::ch7",
+          "number": "ch7",
+          "title": "Chapter 7",
+          "label": "Chapter 7"
+        },
+        "section": "Chapter 7",
+        "module": "1. Resistência do navio e métodos de obtenção",
+        "topic": {
+          "id": "I-larsson-resistance-ch7-1-9-apendices",
+          "title": "Apêndices"
+        }
+      },
+      "provenance": {
+        "audit_restore": {
+          "baseline_commit": "0c35bf949bc40d0b00ecc8806b64d8d13f9824c3",
+          "reason": "restored-before-legacy-generators"
+        },
+        "technical_audit": {
+          "baseline_commit": "214bb517346fbfb4e70e0af6a13096b765bb3d8e",
+          "reason": "individual-source-audit-lote-104",
+          "reviewed_on": "2026-11-29"
+        }
+      }
+    },
+    {
+      "id": "MAN-575",
+      "subject": "Manobrabilidade do Navio",
+      "module": "1. Resistência do navio e métodos de obtenção",
+      "topic_code": "1.10",
+      "topic": "Resistência do ar",
+      "difficulty": "Médio",
+      "style": "Conceitual",
+      "question": "Que distinção Crenshaw faz entre a resistência do ar em calmaria e a resistência causada pelo vento relativo?",
+      "options": [
+        {
+          "key": "A",
+          "text": "Ambas são sempre nulas para navios de deslocamento."
+        },
+        {
+          "key": "B",
+          "text": "A resistência do ar em calmaria pode ser pequena, mas vento relativo forte pode consumir parcela relevante da potência; sua direção também pode exigir leme e aumentar o arrasto."
+        },
+        {
+          "key": "C",
+          "text": "Somente o vento pela popa aumenta a potência necessária."
+        },
+        {
+          "key": "D",
+          "text": "A direção do vento não altera forças nem momento sobre o navio."
+        },
+        {
+          "key": "E",
+          "text": "O efeito do vento depende apenas da área submersa do casco."
+        }
+      ],
+      "correct_answer": "B",
+      "explanation": "Crenshaw estima pequena a resistência do ar em calmaria para muitos navios, mas mostra que a velocidade relativa do vento pode elevar significativamente a potência necessária. Vento de través também exige correção de leme, acrescentando resistência.",
+      "source": {
+        "author": "CRENSHAW, Russell Sydnor",
+        "title": "Naval Shiphandling",
+        "edition": "4th ed., 1975",
+        "locator": "Chapter 2 — Air Resistance and Wind Resistance, pp. 33–34"
+      },
+      "tags": [
+        "vento",
+        "pressão dinâmica",
+        "manobrabilidade",
+        "crenshaw-naval-shiphandling",
+        "crenshaw-naval-shiphandling::ch2",
+        "resistencia-do-ar"
+      ],
+      "taxonomy": {
+        "subject_id": "I",
+        "subject_slug": "manobrabilidade",
+        "bibliography_id": "crenshaw-naval-shiphandling",
+        "chapter_id": "crenshaw-naval-shiphandling::ch2",
+        "topic_id": "I-crenshaw-naval-shiphandling-ch2-1-10-resistencia-do-ar",
+        "subtopic_id": null
+      },
+      "tracking": {
+        "subject_slug": "manobrabilidade",
+        "work": {
+          "id": "crenshaw-naval-shiphandling",
+          "title": "CRENSHAW — Naval Shiphandling, 4ª ed.",
+          "author": "CRENSHAW, Russell Sydnor"
+        },
+        "chapter": {
+          "id": "crenshaw-naval-shiphandling::ch2",
+          "number": "ch2",
+          "title": "Chapter 2 – Forces Affecting the Ship",
+          "label": "Chapter 2 – Forces Affecting the Ship"
+        },
+        "section": "Chapter 2 – Forces Affecting the Ship",
+        "module": "1. Resistência do navio e métodos de obtenção",
+        "topic": {
+          "id": "I-crenshaw-naval-shiphandling-ch2-1-10-resistencia-do-ar",
+          "title": "Resistência do ar"
+        }
+      },
+      "provenance": {
+        "audit_restore": {
+          "baseline_commit": "0c35bf949bc40d0b00ecc8806b64d8d13f9824c3",
+          "reason": "restored-before-legacy-generators"
+        },
+        "technical_audit": {
+          "baseline_commit": "214bb517346fbfb4e70e0af6a13096b765bb3d8e",
+          "reason": "individual-source-audit-lote-104",
+          "reviewed_on": "2026-11-29"
+        }
+      }
+    },
+    {
+      "id": "MAN-576",
+      "subject": "Manobrabilidade do Navio",
+      "module": "2. Propulsão do navio e propulsores",
+      "topic_code": "2.1",
+      "topic": "Empuxo do propulsor",
+      "difficulty": "Médio",
+      "style": "Conceitual",
+      "question": "Na teoria da quantidade de movimento apresentada por Bertram, como o propulsor produz empuxo?",
+      "options": [
+        {
+          "key": "A",
+          "text": "O disco atuador cria um salto de pressão e acelera axialmente o escoamento; o empuxo corresponde à variação da quantidade de movimento da água."
+        },
+        {
+          "key": "B",
+          "text": "O propulsor produz empuxo sem alterar velocidade, pressão ou quantidade de movimento."
+        },
+        {
+          "key": "C",
+          "text": "O empuxo é igual à resistência do ar sobre a obra morta."
+        },
+        {
+          "key": "D",
+          "text": "A teoria considera apenas velocidades transversais e ignora o fluxo axial."
+        },
+        {
+          "key": "E",
+          "text": "O empuxo surge da redução da quantidade de movimento a jusante."
+        }
+      ],
+      "correct_answer": "A",
+      "explanation": "Bertram modela o propulsor como disco atuador que cria um salto de pressão. O fluxo é acelerado de uA para uj e o empuxo é a taxa de variação da quantidade de movimento, T = ρuAAA(uj−uA).",
+      "source": {
+        "author": "BERTRAM, Volker",
+        "title": "Practical Ship Hydrodynamics",
+        "edition": "2nd ed., 2012",
+        "locator": "Chapter 2, § 2.3.2 — Momentum Theory, pp. 47–49"
+      },
+      "tags": [
+        "propulsor",
+        "empuxo",
+        "manobrabilidade",
+        "bertram",
+        "bertram::ch2",
+        "empuxo-do-propulsor"
+      ],
+      "taxonomy": {
+        "subject_id": "I",
+        "subject_slug": "manobrabilidade",
+        "bibliography_id": "bertram",
+        "chapter_id": "bertram::ch2",
+        "topic_id": "I-bertram-ch2-2-1-empuxo-do-propulsor",
+        "subtopic_id": null
+      },
+      "tracking": {
+        "subject_slug": "manobrabilidade",
+        "work": {
+          "id": "bertram",
+          "title": "BERTRAM — Practical Ship Hydrodynamics, 2ª ed.",
+          "author": "BERTRAM, Volker"
+        },
+        "chapter": {
+          "id": "bertram::ch2",
+          "number": "ch2",
+          "title": "Chapter 2 – Propellers",
+          "label": "Chapter 2 – Propellers"
+        },
+        "section": "Chapter 2 – Propellers",
+        "module": "2. Propulsão do navio e propulsores",
+        "topic": {
+          "id": "I-bertram-ch2-2-1-empuxo-do-propulsor",
+          "title": "Empuxo do propulsor"
+        }
+      },
+      "provenance": {
+        "audit_restore": {
+          "baseline_commit": "0c35bf949bc40d0b00ecc8806b64d8d13f9824c3",
+          "reason": "restored-before-legacy-generators"
+        },
+        "technical_audit": {
+          "baseline_commit": "214bb517346fbfb4e70e0af6a13096b765bb3d8e",
+          "reason": "individual-source-audit-lote-104",
+          "reviewed_on": "2026-11-29"
+        }
+      }
+    },
+    {
+      "id": "MAN-577",
+      "subject": "Manobrabilidade do Navio",
+      "module": "2. Propulsão do navio e propulsores",
+      "topic_code": "2.2",
+      "topic": "Avanço do hélice",
+      "difficulty": "Médio",
+      "style": "Conceitual",
+      "question": "Nos ensaios de água aberta descritos por Bertram, como é definido o número de avanço J do hélice?",
+      "options": [
+        {
+          "key": "A",
+          "text": "J é a razão entre a velocidade de avanço no disco e o produto da rotação pelo diâmetro: J = VA/(nD)."
+        },
+        {
+          "key": "B",
+          "text": "J é a razão entre empuxo e torque, sem participação da velocidade."
+        },
+        {
+          "key": "C",
+          "text": "J é igual ao número de pás multiplicado pelo passo."
+        },
+        {
+          "key": "D",
+          "text": "J depende apenas da densidade da água."
+        },
+        {
+          "key": "E",
+          "text": "J é a diferença entre a velocidade do navio e a velocidade do som."
+        }
+      ],
+      "correct_answer": "A",
+      "explanation": "Bertram usa J = VA/(nD), onde VA é a velocidade média de entrada ou avanço no propulsor, n a rotação por unidade de tempo e D o diâmetro. O parâmetro localiza o ponto de operação nas curvas de água aberta.",
+      "source": {
+        "author": "BERTRAM, Volker",
+        "title": "Practical Ship Hydrodynamics",
+        "edition": "2nd ed., 2012",
+        "locator": "Chapter 3, § 3.2.7 — ITTC 1978 Performance Prediction, eq. (3.41), pp. 89–91"
+      },
+      "tags": [
+        "hélice",
+        "razão de avanço",
+        "manobrabilidade",
+        "bertram",
+        "bertram::ch3",
+        "avanco-do-helice"
+      ],
+      "taxonomy": {
+        "subject_id": "I",
+        "subject_slug": "manobrabilidade",
+        "bibliography_id": "bertram",
+        "chapter_id": "bertram::ch3",
+        "topic_id": "I-bertram-ch3-2-2-avanco-do-helice",
+        "subtopic_id": null
+      },
+      "tracking": {
+        "subject_slug": "manobrabilidade",
+        "work": {
+          "id": "bertram",
+          "title": "BERTRAM — Practical Ship Hydrodynamics, 2ª ed.",
+          "author": "BERTRAM, Volker"
+        },
+        "chapter": {
+          "id": "bertram::ch3",
+          "number": "ch3",
+          "title": "Chapter 3 — Resistance and Propulsion",
+          "label": "Chapter 3 — Resistance and Propulsion"
+        },
+        "section": "Chapter 3, § 3.2.7 — ITTC 1978 Performance Prediction",
+        "module": "2. Propulsão do navio e propulsores",
+        "topic": {
+          "id": "I-bertram-ch3-2-2-avanco-do-helice",
+          "title": "Avanço do hélice"
+        }
+      },
+      "provenance": {
+        "audit_restore": {
+          "baseline_commit": "0c35bf949bc40d0b00ecc8806b64d8d13f9824c3",
+          "reason": "restored-before-legacy-generators"
+        },
+        "technical_audit": {
+          "baseline_commit": "214bb517346fbfb4e70e0af6a13096b765bb3d8e",
+          "reason": "individual-source-audit-lote-104",
+          "reviewed_on": "2026-11-29"
+        }
+      }
+    },
+    {
+      "id": "MAN-578",
+      "subject": "Manobrabilidade do Navio",
+      "module": "2. Propulsão do navio e propulsores",
+      "topic_code": "2.3",
+      "topic": "Coeficientes de hélice",
+      "difficulty": "Médio",
+      "style": "Conceitual",
+      "question": "Quais grandezas formam os coeficientes adimensionais de empuxo e torque usados por Bertram nas curvas de água aberta?",
+      "options": [
+        {
+          "key": "A",
+          "text": "KT = T/(ρnD) e KQ = Q/(ρnD), ambos lineares no diâmetro."
+        },
+        {
+          "key": "B",
+          "text": "KT = T/(ρn²D⁴) e KQ = Q/(ρn²D⁵), apresentados como funções do número de avanço J."
+        },
+        {
+          "key": "C",
+          "text": "KT e KQ dependem somente do número de pás."
+        },
+        {
+          "key": "D",
+          "text": "KT é o torque dividido pela potência e KQ é a velocidade dividida pelo passo."
+        },
+        {
+          "key": "E",
+          "text": "Os dois coeficientes têm dimensão de força."
+        }
+      ],
+      "correct_answer": "B",
+      "explanation": "A equação (3.41) adimensionaliza o empuxo por ρn²D⁴ e o torque por ρn²D⁵. Nos resultados de água aberta, KT e KQ são traçados em função do número de avanço J.",
+      "source": {
+        "author": "BERTRAM, Volker",
+        "title": "Practical Ship Hydrodynamics",
+        "edition": "2nd ed., 2012",
+        "locator": "Chapter 3, § 3.2.7 — ITTC 1978 Performance Prediction, eq. (3.41), pp. 89–91"
+      },
+      "tags": [
+        "hélice",
+        "coeficientes",
+        "manobrabilidade",
+        "bertram",
+        "bertram::ch3",
+        "coeficientes-de-helice"
+      ],
+      "taxonomy": {
+        "subject_id": "I",
+        "subject_slug": "manobrabilidade",
+        "bibliography_id": "bertram",
+        "chapter_id": "bertram::ch3",
+        "topic_id": "I-bertram-ch3-2-3-coeficientes-de-helice",
+        "subtopic_id": null
+      },
+      "tracking": {
+        "subject_slug": "manobrabilidade",
+        "work": {
+          "id": "bertram",
+          "title": "BERTRAM — Practical Ship Hydrodynamics, 2ª ed.",
+          "author": "BERTRAM, Volker"
+        },
+        "chapter": {
+          "id": "bertram::ch3",
+          "number": "ch3",
+          "title": "Chapter 3 — Resistance and Propulsion",
+          "label": "Chapter 3 — Resistance and Propulsion"
+        },
+        "section": "Chapter 3, § 3.2.7 — ITTC 1978 Performance Prediction",
+        "module": "2. Propulsão do navio e propulsores",
+        "topic": {
+          "id": "I-bertram-ch3-2-3-coeficientes-de-helice",
+          "title": "Coeficientes de hélice"
+        }
+      },
+      "provenance": {
+        "audit_restore": {
+          "baseline_commit": "0c35bf949bc40d0b00ecc8806b64d8d13f9824c3",
+          "reason": "restored-before-legacy-generators"
+        },
+        "technical_audit": {
+          "baseline_commit": "214bb517346fbfb4e70e0af6a13096b765bb3d8e",
+          "reason": "individual-source-audit-lote-104",
+          "reviewed_on": "2026-11-29"
+        }
+      }
+    },
+    {
+      "id": "MAN-579",
+      "subject": "Manobrabilidade do Navio",
+      "module": "2. Propulsão do navio e propulsores",
+      "topic_code": "2.4",
+      "topic": "Esteira",
+      "difficulty": "Médio",
+      "style": "Conceitual",
+      "question": "Como o PNA, Volume II, define o efeito da esteira do casco sobre a velocidade de avanço do propulsor?",
+      "options": [
+        {
+          "key": "A",
+          "text": "A água no plano do propulsor sempre se move para ré mais depressa que o navio."
+        },
+        {
+          "key": "B",
+          "text": "A esteira existe apenas quando o propulsor está parado."
+        },
+        {
+          "key": "C",
+          "text": "A velocidade de avanço VA é necessariamente maior que a velocidade V do navio."
+        },
+        {
+          "key": "D",
+          "text": "A esteira não altera as condições de entrada no propulsor."
+        },
+        {
+          "key": "E",
+          "text": "O movimento para vante da água na região da popa faz a velocidade de avanço VA ser menor que a velocidade V do navio."
+        }
+      ],
+      "correct_answer": "E",
+      "explanation": "O PNA chama de wake o movimento para vante da água na popa gerado pelo casco. Por isso o propulsor avança através da água a uma velocidade VA inferior à velocidade V do navio, relação expressa pela fração de esteira.",
+      "source": {
+        "author": "LEWIS, Edward V.",
+        "title": "Principles of Naval Architecture, Volume II — Resistance, Propulsion and Vibration",
+        "edition": "Second Revision, 1988",
+        "locator": "Chapter VI, §§ 4.1–4.2 — Interaction Between Hull and Propeller; Wake, pp. 154–160"
+      },
+      "tags": [
+        "esteira",
+        "interação casco-hélice",
+        "manobrabilidade",
+        "pna-v2",
+        "pna-v2::ch6-s4"
+      ],
+      "taxonomy": {
+        "subject_id": "I",
+        "subject_slug": "manobrabilidade",
+        "bibliography_id": "pna-v2",
+        "chapter_id": "pna-v2::ch6-s4",
+        "topic_id": "I-pna-v2-ch6-s4-2-4-esteira",
+        "subtopic_id": null
+      },
+      "tracking": {
+        "subject_slug": "manobrabilidade",
+        "work": {
+          "id": "pna-v2",
+          "title": "LEWIS — Principles of Naval Architecture, Volume II",
+          "author": "LEWIS, Edward V."
+        },
+        "chapter": {
+          "id": "pna-v2::ch6-s4",
+          "number": "ch6-s4",
+          "title": "Chapter VI – Propulsion — Section 4: Interaction between Hull and Propeller",
+          "label": "Chapter VI – Propulsion — Section 4: Interaction between Hull and Propeller"
+        },
+        "section": "Chapter VI – Propulsion — Section 4: Interaction between Hull and Propeller",
+        "module": "2. Propulsão do navio e propulsores",
+        "topic": {
+          "id": "I-pna-v2-ch6-s4-2-4-esteira",
+          "title": "Esteira"
+        }
+      },
+      "provenance": {
+        "audit_restore": {
+          "baseline_commit": "0c35bf949bc40d0b00ecc8806b64d8d13f9824c3",
+          "reason": "restored-before-legacy-generators"
+        },
+        "technical_audit": {
+          "baseline_commit": "214bb517346fbfb4e70e0af6a13096b765bb3d8e",
+          "reason": "individual-source-audit-lote-104",
+          "reviewed_on": "2026-11-29"
+        }
+      }
+    },
+    {
+      "id": "MAN-580",
+      "subject": "Manobrabilidade do Navio",
+      "module": "2. Propulsão do navio e propulsores",
+      "topic_code": "2.5",
+      "topic": "Dedução de empuxo",
+      "difficulty": "Difícil",
+      "style": "Conceitual",
+      "question": "Qual mecanismo explica a dedução de empuxo no PNA, Volume II?",
+      "options": [
+        {
+          "key": "A",
+          "text": "O propulsor aumenta a pressão na popa e reduz a resistência do casco rebocado."
+        },
+        {
+          "key": "B",
+          "text": "A dedução representa somente perdas mecânicas no eixo."
+        },
+        {
+          "key": "C",
+          "text": "Todo o empuxo produzido fica disponível para vencer a resistência de reboque, sem interação casco–hélice."
+        },
+        {
+          "key": "D",
+          "text": "Ao acelerar a água que chega ao propulsor, reduz-se parte da alta pressão na popa e sua componente para vante; a resistência aumenta e o empuxo necessário supera a resistência de reboque."
+        },
+        {
+          "key": "E",
+          "text": "A dedução de empuxo é idêntica à fração de esteira."
+        }
+      ],
+      "correct_answer": "D",
+      "explanation": "Sem propulsor, a alta pressão na popa possui componente para vante que reduz a resistência. A sucção e a aceleração produzidas pelo propulsor diminuem essa contribuição, elevando a resistência aparente. Por convenção, esse aumento é tratado como dedução do empuxo disponível.",
+      "source": {
+        "author": "LEWIS, Edward V.",
+        "title": "Principles of Naval Architecture, Volume II — Resistance, Propulsion and Vibration",
+        "edition": "Second Revision, 1988",
+        "locator": "Chapter VI, § 4.5 — Augment of Resistance and Thrust Deduction, p. 161"
+      },
+      "tags": [
+        "dedução de empuxo",
+        "interação",
+        "manobrabilidade",
+        "pna-v2",
+        "pna-v2::ch6-s4",
+        "deducao-de-empuxo"
+      ],
+      "taxonomy": {
+        "subject_id": "I",
+        "subject_slug": "manobrabilidade",
+        "bibliography_id": "pna-v2",
+        "chapter_id": "pna-v2::ch6-s4",
+        "topic_id": "I-pna-v2-ch6-s4-2-5-deducao-de-empuxo",
+        "subtopic_id": null
+      },
+      "tracking": {
+        "subject_slug": "manobrabilidade",
+        "work": {
+          "id": "pna-v2",
+          "title": "LEWIS — Principles of Naval Architecture, Volume II",
+          "author": "LEWIS, Edward V."
+        },
+        "chapter": {
+          "id": "pna-v2::ch6-s4",
+          "number": "ch6-s4",
+          "title": "Chapter VI – Propulsion — Section 4: Interaction between Hull and Propeller",
+          "label": "Chapter VI – Propulsion — Section 4: Interaction between Hull and Propeller"
+        },
+        "section": "Chapter VI – Propulsion — Section 4: Interaction between Hull and Propeller",
+        "module": "2. Propulsão do navio e propulsores",
+        "topic": {
+          "id": "I-pna-v2-ch6-s4-2-5-deducao-de-empuxo",
+          "title": "Dedução de empuxo"
+        }
+      },
+      "provenance": {
+        "audit_restore": {
+          "baseline_commit": "0c35bf949bc40d0b00ecc8806b64d8d13f9824c3",
+          "reason": "restored-before-legacy-generators"
+        },
+        "technical_audit": {
+          "baseline_commit": "214bb517346fbfb4e70e0af6a13096b765bb3d8e",
+          "reason": "individual-source-audit-lote-104",
+          "reviewed_on": "2026-11-29"
+        }
+      }
+    }
+  ]
+}
