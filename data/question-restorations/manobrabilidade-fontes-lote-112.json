@@ -1,0 +1,132 @@
+{
+  "questions": [
+    {
+      "id": "MAN-679",
+      "question": "Ao comparar o casco real com um modelo de superfície hidrodinamicamente lisa, qual efeito da rugosidade deve ser considerado na previsão de resistência em escala real?",
+      "options": [{"key":"A","text":"Ela altera somente a resistência de ondas."},{"key":"B","text":"Ela reduz necessariamente o atrito do casco."},{"key":"C","text":"Ela não produz efeito enquanto houver camada-limite."},{"key":"D","text":"Ela elimina a necessidade de correlação entre modelo e navio."},{"key":"E","text":"Acima do limite de superfície hidraulicamente lisa, ela aumenta o atrito e exige uma parcela de correção na extrapolação."}],
+      "correct_answer": "E",
+      "explanation": "Larsson e Raven distinguem modelos normalmente lisos de cascos reais: quando a rugosidade deixa de ficar contida na subcamada viscosa, o atrito aumenta. A extrapolação para escala real inclui uma roughness allowance; incrustação pode ampliar muito essa parcela.",
+      "source": {"author":"LARSSON, Lars; RAVEN, Hoyte C.","title":"Ship Resistance and Flow","edition":"2010","locator":"Chapter 4, § 4.1 — Components of resistance, p. 15; Chapter 6, §§ 6.8.3–6.8.4 — Hydraulically smooth surfaces and roughness allowance, pp. 73–74"},
+      "provenance": {"technical_audit":{"baseline_commit":"590b93cd4e919e08da69c90caf0fcac44b912720","reason":"individual-source-audit-lote-112","reviewed_on":"2026-11-29"}}
+    },
+    {
+      "id": "MAN-680",
+      "question": "Na estimativa da resistência de um navio apendiculado, por que não se deve tratar a contribuição dos apêndices como simples aumento de área molhada do casco nu?",
+      "options": [{"key":"A","text":"Porque todo apêndice reduz a resistência total."},{"key":"B","text":"Porque apêndices só influenciam a resistência aerodinâmica."},{"key":"C","text":"Porque a contribuição dos apêndices é independente de forma e alinhamento."},{"key":"D","text":"Porque, além do atrito próprio, forma, interferência com o casco, desalinhamento e sustentação podem acrescentar outras parcelas de resistência."},{"key":"E","text":"Porque apêndices não interagem com o escoamento do casco."}],
+      "correct_answer": "D",
+      "explanation": "O tratamento de Larsson e Raven inclui atrito, resistência de forma e interferência casco–apêndice. Quando há incidência ou sustentação, surgem ainda resistência induzida e efeitos dependentes do alinhamento; portanto, a área molhada isoladamente não basta.",
+      "source": {"author":"LARSSON, Lars; RAVEN, Hoyte C.","title":"Ship Resistance and Flow","edition":"2010","locator":"Chapter 7, § 7.2 — Appendage Resistance, especially § 7.2.1, pp. 82–90"},
+      "provenance": {"technical_audit":{"baseline_commit":"590b93cd4e919e08da69c90caf0fcac44b912720","reason":"individual-source-audit-lote-112","reviewed_on":"2026-11-29"}}
+    },
+    {
+      "id": "MAN-681",
+      "question": "Um navio avança a 10 nós contra vento verdadeiro de 20 nós, alinhado pela proa. Para avaliar a resistência do vento, qual velocidade deve governar o efeito sentido pelo navio?",
+      "options": [{"key":"A","text":"Somente os 10 nós de avanço."},{"key":"B","text":"Somente os 20 nós do vento verdadeiro."},{"key":"C","text":"Zero, pois as velocidades se anulam."},{"key":"D","text":"A diferença escalar de 10 nós."},{"key":"E","text":"O vento relativo de 30 nós, resultante do avanço contra o vento."}],
+      "correct_answer": "E",
+      "explanation": "Crenshaw usa exatamente o exemplo de um navio a 10 nós contra vento de 20 nós: o navio sente 30 nós de vento relativo. A direção também importa, e componente transversal pode exigir leme, acrescentando arrasto.",
+      "source": {"author":"CRENSHAW, Russell Sydnor","title":"Naval Shiphandling","edition":"4th ed., 1975","locator":"Chapter 2 — Forces Affecting the Ship, ‘Air resistance and wind resistance’, pp. 33–34"},
+      "provenance": {"technical_audit":{"baseline_commit":"590b93cd4e919e08da69c90caf0fcac44b912720","reason":"individual-source-audit-lote-112","reviewed_on":"2026-11-29"}}
+    },
+    {
+      "id": "MAN-682",
+      "question": "Segundo a descrição hidrodinâmica de Bertram, qual mecanismo imediato permite que as pás de um hélice produzam empuxo?",
+      "options": [{"key":"A","text":"Cada seção de pá trabalha como um perfil e desenvolve força de sustentação, cuja componente axial forma o empuxo."},{"key":"B","text":"A pressão hidrostática uniforme sobre as duas faces da pá."},{"key":"C","text":"A eliminação de toda velocidade relativa no disco."},{"key":"D","text":"Apenas o peso da água deslocada pelo hélice."},{"key":"E","text":"A resistência do eixo, sem ação das pás sobre o fluido."}],
+      "correct_answer": "A",
+      "explanation": "Bertram explica que as seções das pás se assemelham a perfis: forças locais de sustentação são geradas e sua resultante fornece empuxo. O processo envolve alteração do escoamento e reação do fluido, não pressão hidrostática uniforme.",
+      "source": {"author":"BERTRAM, Volker","title":"Practical Ship Hydrodynamics","edition":"2nd ed., 2012","locator":"Chapter 2, § 2.3.1 — Analysis of Propeller Flows: Overview of Methods, p. 46"},
+      "provenance": {"technical_audit":{"baseline_commit":"590b93cd4e919e08da69c90caf0fcac44b912720","reason":"individual-source-audit-lote-112","reviewed_on":"2026-11-29"}}
+    },
+    {
+      "id": "MAN-683",
+      "question": "Dois hélices têm a mesma rotação e o mesmo diâmetro. O primeiro recebe velocidade de avanço duas vezes maior que o segundo. O que ocorre com o coeficiente de avanço J = VA/(nD)?",
+      "options": [{"key":"A","text":"Permanece igual, pois J depende apenas do diâmetro."},{"key":"B","text":"Cai à metade."},{"key":"C","text":"Torna-se zero."},{"key":"D","text":"Quadruplica."},{"key":"E","text":"Duplica."}],
+      "correct_answer": "E",
+      "explanation": "Pela definição J = VA/(nD), mantendo-se n e D, J varia diretamente com a velocidade de avanço VA. Duplicar VA duplica J.",
+      "source": {"author":"BERTRAM, Volker","title":"Practical Ship Hydrodynamics","edition":"2nd ed., 2012","locator":"Chapter 2, § 2.2 — Open-Water Propeller Characteristics, equations (2.2)–(2.6), pp. 43–45"},
+      "provenance": {"technical_audit":{"baseline_commit":"590b93cd4e919e08da69c90caf0fcac44b912720","reason":"individual-source-audit-lote-112","reviewed_on":"2026-11-29"}}
+    },
+    {
+      "id": "MAN-684",
+      "question": "Para comparar resultados de ensaios em água aberta de hélices geometricamente semelhantes, quais grandezas adimensionais Bertram emprega para representar empuxo e torque?",
+      "options": [{"key":"A","text":"Apenas número de Froude e calado."},{"key":"B","text":"Velocidade em nós e potência em quilowatts, sem adimensionalização."},{"key":"C","text":"Os coeficientes KT e KQ, apresentados em função do coeficiente de avanço J."},{"key":"D","text":"Somente o coeficiente de bloco e a área vélica."},{"key":"E","text":"Pressão hidrostática e deslocamento, independentemente da rotação."}],
+      "correct_answer": "C",
+      "explanation": "As curvas de água aberta relacionam KT e KQ a J; as definições usam empuxo ou torque, densidade, rotação e diâmetro. Isso permite comparar desempenho em condições de semelhança.",
+      "source": {"author":"BERTRAM, Volker","title":"Practical Ship Hydrodynamics","edition":"2nd ed., 2012","locator":"Chapter 2, § 2.2 — Open-Water Propeller Characteristics, equations (2.2)–(2.5) and Fig. 2.3, pp. 43–45"},
+      "provenance": {"technical_audit":{"baseline_commit":"590b93cd4e919e08da69c90caf0fcac44b912720","reason":"individual-source-audit-lote-112","reviewed_on":"2026-11-29"}}
+    },
+    {
+      "id": "MAN-685",
+      "question": "Uma distribuição de velocidades é medida no plano do hélice com o propulsor ausente. Como o PNA classifica essa esteira e o que ocorre quando o hélice passa a operar?",
+      "options": [{"key":"A","text":"É esteira efetiva e permanece necessariamente inalterada."},{"key":"B","text":"É esteira de ondas e só existe em marcha a ré."},{"key":"C","text":"É fenômeno atmosférico sem relação com a propulsão."},{"key":"D","text":"É sempre uniforme e igual à velocidade do navio."},{"key":"E","text":"É a esteira nominal; a ação do hélice modifica o campo, distinguindo-a da esteira efetiva."}],
+      "correct_answer": "E",
+      "explanation": "O PNA chama de nominal a esteira medida sem o propulsor. A presença do hélice altera o escoamento; para análise propulsiva, essa interação conduz ao conceito de esteira efetiva.",
+      "source": {"author":"LEWIS, Edward V.","title":"Principles of Naval Architecture, Volume II — Resistance, Propulsion and Vibration","edition":"Second Revision, 1988","locator":"Chapter VI, § 4.2 — Wake, pp. 154–160"},
+      "provenance": {"technical_audit":{"baseline_commit":"590b93cd4e919e08da69c90caf0fcac44b912720","reason":"individual-source-audit-lote-112","reviewed_on":"2026-11-29"}}
+    },
+    {
+      "id": "MAN-686",
+      "question": "Em autopropulsão, por que o empuxo T requerido pelo hélice supera a resistência R do casco rebocado à mesma velocidade?",
+      "options": [{"key":"A","text":"Porque a ação do hélice altera as pressões na popa e aumenta a resistência aparente do casco; a diferença é representada pela dedução de empuxo."},{"key":"B","text":"Porque a dedução de empuxo é uma força aerodinâmica."},{"key":"C","text":"Porque o hélice elimina toda pressão na popa."},{"key":"D","text":"Porque não existe interação entre casco e hélice."},{"key":"E","text":"Porque T e R são, por definição, sempre iguais."}],
+      "correct_answer": "A",
+      "explanation": "O propulsor acelera o escoamento e modifica a distribuição de pressão na popa, criando o augment of resistance. A relação entre R e T é expressa pela fração de dedução de empuxo t.",
+      "source": {"author":"LEWIS, Edward V.","title":"Principles of Naval Architecture, Volume II — Resistance, Propulsion and Vibration","edition":"Second Revision, 1988","locator":"Chapter VI, § 4.5 — Augment of Resistance and Thrust Deduction, p. 161"},
+      "provenance": {"technical_audit":{"baseline_commit":"590b93cd4e919e08da69c90caf0fcac44b912720","reason":"individual-source-audit-lote-112","reviewed_on":"2026-11-29"}}
+    },
+    {
+      "id": "MAN-687",
+      "question": "Durante a operação de um hélice, a pressão local no dorso de uma pá cai até o limite de vaporização da água. Qual fenômeno e consequência são compatíveis com o PNA?",
+      "options": [{"key":"A","text":"Cavitação, com formação e colapso de cavidades de vapor, podendo causar erosão, ruído, vibração e perda de desempenho."},{"key":"B","text":"Ventilação obrigatória, sem formação de vapor."},{"key":"C","text":"Aumento hidrostático que impede qualquer cavidade."},{"key":"D","text":"Fenômeno sem efeito sobre empuxo ou material da pá."},{"key":"E","text":"Apenas entrada de ar atmosférico pela superfície livre."}],
+      "correct_answer": "A",
+      "explanation": "Cavitação surge quando a pressão local atinge condição compatível com a pressão de vapor. O colapso das cavidades e a alteração do escoamento explicam erosão, ruído, vibração e degradação de desempenho; não se confunde com ventilação.",
+      "source": {"author":"LEWIS, Edward V.","title":"Principles of Naval Architecture, Volume II — Resistance, Propulsion and Vibration","edition":"Second Revision, 1988","locator":"Chapter VI, §§ 7.1 and 7.6 — Nature and detrimental effects of cavitation, pp. 180–182 and 187–190"},
+      "provenance": {"technical_audit":{"baseline_commit":"590b93cd4e919e08da69c90caf0fcac44b912720","reason":"individual-source-audit-lote-112","reviewed_on":"2026-11-29"}}
+    },
+    {
+      "id": "MAN-688",
+      "question": "Qual característica operacional distingue um hélice de passo controlável de um hélice de passo fixo?",
+      "options": [{"key":"A","text":"O diâmetro das pás varia durante a manobra."},{"key":"B","text":"O eixo deixa de transmitir torque."},{"key":"C","text":"A reversão de empuxo exige sempre inverter a rotação do motor."},{"key":"D","text":"As pás podem girar em torno de seus eixos para variar o passo e até reverter o empuxo sem necessariamente inverter a rotação do eixo propulsor."},{"key":"E","text":"O passo geométrico permanece invariável em toda condição."}],
+      "correct_answer": "D",
+      "explanation": "No CPP, um mecanismo altera simultaneamente o ângulo das pás. Assim, o ponto de operação e o sentido do empuxo podem ser mudados mantendo-se o sentido de rotação do eixo.",
+      "source": {"author":"LEWIS, Edward V.","title":"Principles of Naval Architecture, Volume II — Resistance, Propulsion and Vibration","edition":"Second Revision, 1988","locator":"Chapter VI, § 10.6 — Controllable-Pitch Propellers, pp. 239–240"},
+      "provenance": {"technical_audit":{"baseline_commit":"590b93cd4e919e08da69c90caf0fcac44b912720","reason":"individual-source-audit-lote-112","reviewed_on":"2026-11-29"}}
+    },
+    {
+      "id": "MAN-689",
+      "active": false,
+      "status": "quarantined",
+      "question": "Qual finalidade hidrodinâmica fundamenta o emprego de dois hélices coaxiais girando em sentidos opostos?",
+      "options": [{"key":"A","text":"Eliminar o empuxo axial do conjunto."},{"key":"B","text":"Fazer ambos os rotores trabalharem sem interação."},{"key":"C","text":"Recuperar parte da energia rotacional deixada pelo hélice de vante, buscando reduzir a rotação residual na esteira após o segundo."},{"key":"D","text":"Obrigar ambos os hélices a girarem no mesmo sentido."},{"key":"E","text":"Substituir o escoamento axial por pressão hidrostática."}],
+      "correct_answer": "C",
+      "explanation": "O hélice de ré trabalha no escoamento do hélice de vante e gira no sentido contrário para recuperar energia rotacional; idealmente, a esteira após o segundo teria pouca ou nenhuma rotação. O item permanece inativo, preservando a quarentena vigente.",
+      "source": {"author":"LEWIS, Edward V.","title":"Principles of Naval Architecture, Volume II — Resistance, Propulsion and Vibration","edition":"Second Revision, 1988","locator":"Chapter VI, § 10.7 — Tandem and Contrarotating Propellers, pp. 240–242"},
+      "provenance": {"technical_audit":{"baseline_commit":"590b93cd4e919e08da69c90caf0fcac44b912720","reason":"individual-source-audit-lote-112-inactive-preserved","reviewed_on":"2026-11-29"}}
+    },
+    {
+      "id": "MAN-690",
+      "question": "Por que um propulsor cicloidal de eixo vertical é especialmente útil a uma embarcação que manobra em águas restritas?",
+      "options": [{"key":"A","text":"Porque produz somente empuxo longitudinal fixo."},{"key":"B","text":"Porque exige parar o motor antes de qualquer mudança de direção do empuxo."},{"key":"C","text":"Porque suas pás não mudam de orientação durante a rotação."},{"key":"D","text":"Porque o ajuste cíclico das pás permite orientar o empuxo para propulsionar, governar ou parar sem mudar o sentido de rotação do motor."},{"key":"E","text":"Porque funciona sem velocidade relativa entre pás e água."}],
+      "correct_answer": "D",
+      "explanation": "Nos arranjos de eixo vertical descritos pelo PNA, o mecanismo muda a orientação das pás ao longo do giro, permitindo variar a direção da resultante. Essa vetoração favorece grande poder de governo a baixa velocidade.",
+      "source": {"author":"LEWIS, Edward V.","title":"Principles of Naval Architecture, Volume II — Resistance, Propulsion and Vibration","edition":"Second Revision, 1988","locator":"Chapter VI, § 10.5 — Vertical-Axis Propellers, pp. 237–239"},
+      "provenance": {"technical_audit":{"baseline_commit":"590b93cd4e919e08da69c90caf0fcac44b912720","reason":"individual-source-audit-lote-112","reviewed_on":"2026-11-29"}}
+    },
+    {
+      "id": "MAN-691",
+      "question": "No sistema de propulsão a jato descrito pelo PNA, como o conjunto interno produz empuxo?",
+      "options": [{"key":"A","text":"Mantendo a água em repouso relativo durante toda a passagem."},{"key":"B","text":"Usando apenas o peso da água contida no duto."},{"key":"C","text":"Gerando força exclusivamente por pressão hidrostática."},{"key":"D","text":"Dependendo de ondas externas para mover o navio."},{"key":"E","text":"Uma bomba ou impulsor aspira água, acelera-a e a descarrega à ré com velocidade maior, produzindo reação sobre a embarcação."}],
+      "correct_answer": "E",
+      "explanation": "O waterjet é um dispositivo de reação: a água captada recebe aumento de quantidade de movimento e é descarregada à ré. O empuxo corresponde à reação associada a essa aceleração, com perdas adicionais na tomada, duto e bomba reais.",
+      "source": {"author":"LEWIS, Edward V.","title":"Principles of Naval Architecture, Volume II — Resistance, Propulsion and Vibration","edition":"Second Revision, 1988","locator":"Chapter VI, § 10.2 — Jet Propulsion, pp. 234–237"},
+      "provenance": {"technical_audit":{"baseline_commit":"590b93cd4e919e08da69c90caf0fcac44b912720","reason":"individual-source-audit-lote-112","reviewed_on":"2026-11-29"}}
+    },
+    {
+      "id": "MAN-692",
+      "question": "Ao aumentar o ângulo de ataque de um leme, observa-se crescimento da força normal até um ângulo crítico; depois, a força passa a diminuir. Qual interpretação corresponde ao PNA?",
+      "options": [{"key":"A","text":"A força do leme independe do escoamento relativo."},{"key":"B","text":"Trata-se apenas de efeito hidrostático, sem separação."},{"key":"C","text":"A densidade e a velocidade do escoamento não participam do fenômeno."},{"key":"D","text":"O avanço da separação culminou no estol do leme; além do ângulo crítico, elevar o ângulo pode reduzir a sustentação ou força normal."},{"key":"E","text":"A força deve continuar crescendo linearmente para qualquer ângulo."}],
+      "correct_answer": "D",
+      "explanation": "O PNA descreve o deslocamento da separação para vante à medida que o ângulo aumenta. No ângulo de estol ocorre descontinuidade na curva de sustentação/força normal, e aumentos posteriores podem reduzir essa força.",
+      "source": {"author":"LEWIS, Edward V.","title":"Principles of Naval Architecture, Volume III — Motions in Waves and Controllability","edition":"Second Revision, 1989","locator":"Chapter IX, §§ 14.1–14.2 — Geometry, Forces, and Moments; Flow Around a Ship's Rudder, pp. 300–304"},
+      "provenance": {"technical_audit":{"baseline_commit":"590b93cd4e919e08da69c90caf0fcac44b912720","reason":"individual-source-audit-lote-112","reviewed_on":"2026-11-29"}}
+    }
+  ]
+}
