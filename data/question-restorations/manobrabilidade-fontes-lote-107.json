@@ -1,0 +1,234 @@
+{
+  "questions": [
+    {
+      "id": "MAN-609",
+      "question": "Ao avaliar uma via navegável, qual critério é compatível com a caracterização de águas rasas e restritas adotada pelo PNA?",
+      "options": [
+        { "key": "A", "text": "Águas rasas existem apenas quando a profundidade é menor que o calado." },
+        { "key": "B", "text": "A razão profundidade/calado igual ou inferior a 3 já torna relevantes os efeitos de águas rasas; margens, canais, pilares e quebra-mares podem acrescentar restrição lateral." },
+        { "key": "C", "text": "A largura e a topografia do canal não alteram forças nem momentos hidrodinâmicos." },
+        { "key": "D", "text": "Uma via restrita é definida somente pela presença de corrente de maré." },
+        { "key": "E", "text": "Acima de uma razão profundidade/calado igual a 1, os efeitos de confinamento desaparecem." }
+      ],
+      "correct_answer": "B",
+      "explanation": "O PNA usa, para efeitos de manobra, a razão profundidade/calado de 3 ou menos como referência para águas rasas. Águas restritas também incluem canais estreitos, margens verticais ou salientes e áreas com pilares e quebra-mares que modificam as características ou exigências de manobra.",
+      "source": {
+        "author": "LEWIS, Edward V.",
+        "title": "Principles of Naval Architecture, Volume III — Motions in Waves and Controllability",
+        "edition": "Second Revision, 1989",
+        "locator": "Chapter IX, §§ 13.1–13.2 — Restricted Waters and Shallow-Water Effects, pp. 279–283"
+      },
+      "provenance": { "technical_audit": { "baseline_commit": "55e0bd92d85ad29c70c0a027fcb81afe8d3aa16e", "reason": "individual-source-audit-lote-107", "reviewed_on": "2026-11-29" } }
+    },
+    {
+      "id": "MAN-610",
+      "question": "Um navio desce um rio com corrente forte e aproxima-se de uma curva onde há gradientes espaciais e corrente transversal. Por que essa condição pode comprometer o controle, segundo o PNA?",
+      "options": [
+        { "key": "A", "text": "Porque a corrente transversal aumenta necessariamente a velocidade relativa na água e a força do leme." },
+        { "key": "B", "text": "Porque correntes só influenciam o navio quando ele está fundeado." },
+        { "key": "C", "text": "Porque a baixa velocidade relativa na água pode não gerar força suficiente no leme e no casco, enquanto os gradientes e a corrente transversal perturbam a trajetória." },
+        { "key": "D", "text": "Porque a velocidade sobre o fundo determina, sozinha, toda a força hidrodinâmica do leme." },
+        { "key": "E", "text": "Porque curvas fluviais eliminam as componentes laterais da corrente." }
+      ],
+      "correct_answer": "C",
+      "explanation": "O PNA destaca que correntes tornam-se importantes em águas restritas, sobretudo a jusante e em curvas. A pequena velocidade relativa na água pode ser insuficiente para desenvolver força adequada no leme e no casco, ao mesmo tempo que gradientes e cross-flows exigem controle adicional.",
+      "source": {
+        "author": "LEWIS, Edward V.",
+        "title": "Principles of Naval Architecture, Volume III — Motions in Waves and Controllability",
+        "edition": "Second Revision, 1989",
+        "locator": "Chapter IX, § 12.3 — Current, pp. 271–272"
+      },
+      "tags": ["cross-flow", "corrente transversal", "baixa velocidade relativa", "manobrabilidade", "pna-v3", "pna-v3::ch9-s12"],
+      "taxonomy": { "subject_id": "I", "subject_slug": "manobrabilidade", "bibliography_id": "pna-v3", "chapter_id": "pna-v3::ch9-s12", "topic_id": "I-pna-v3-ch9-s12-5-8-cross-flow", "subtopic_id": null },
+      "tracking": {
+        "subject_slug": "manobrabilidade",
+        "work": { "id": "pna-v3", "title": "LEWIS — Principles of Naval Architecture, Volume III", "author": "LEWIS, Edward V." },
+        "chapter": { "id": "pna-v3::ch9-s12", "number": "ch9-s12", "title": "Chapter IX — Section 12: Environmental Effects", "label": "Chapter IX — Section 12: Environmental Effects" },
+        "section": "Chapter IX — Section 12: Environmental Effects",
+        "module": "5. Efeitos ambientais, águas rasas e interações",
+        "topic": { "id": "I-pna-v3-ch9-s12-5-8-cross-flow", "title": "Cross-flow" }
+      },
+      "provenance": { "technical_audit": { "baseline_commit": "55e0bd92d85ad29c70c0a027fcb81afe8d3aa16e", "reason": "individual-source-audit-lote-107", "reviewed_on": "2026-11-29" } }
+    },
+    {
+      "id": "MAN-611",
+      "question": "Pela MSC.1/Circ.1228, qual combinação identifica a região em que podem ocorrer surf-riding e broaching-to e exige alteração de velocidade, rumo ou ambos?",
+      "options": [
+        { "key": "A", "text": "Ângulo de encontro entre 0° e 45°, independentemente da velocidade." },
+        { "key": "B", "text": "Ângulo de encontro entre 135° e 225° e velocidade superior ao limite indicado pela expressão da circular para o comprimento e o ângulo de encontro." },
+        { "key": "C", "text": "Somente mar exatamente de través, com o navio parado." },
+        { "key": "D", "text": "Qualquer ângulo, desde que o período de encontro seja inferior a um segundo." },
+        { "key": "E", "text": "Apenas mar de proa, quando a velocidade é inferior ao limite da circular." }
+      ],
+      "correct_answer": "B",
+      "explanation": "A orientação operacional da IMO delimita o encontro entre 135° e 225° e combina esse setor com um limite de velocidade dependente do comprimento do navio e do ângulo. Rumo, velocidade ou ambos devem ser levados para fora da região perigosa da figura 2.",
+      "source": { "author": "INTERNATIONAL MARITIME ORGANIZATION (IMO)", "title": "Revised guidance to the master for avoiding dangerous situations in adverse weather and sea conditions", "edition": "MSC.1/Circ.1228, 2007", "locator": "Annex, § 4.2.1 — For surf-riding and broaching-to, pp. 4–5" },
+      "provenance": { "technical_audit": { "baseline_commit": "55e0bd92d85ad29c70c0a027fcb81afe8d3aa16e", "reason": "individual-source-audit-lote-107", "reviewed_on": "2026-11-29" } }
+    },
+    {
+      "id": "MAN-612",
+      "question": "Qual sequência de efeitos explica o risco de emborcamento por broaching-to descrito na MSC.1/Circ.1228?",
+      "options": [
+        { "key": "A", "text": "Redução gradual da rotação do hélice, sem mudança de rumo ou banda." },
+        { "key": "B", "text": "Aumento uniforme do calado, seguido de perda total de flutuabilidade." },
+        { "key": "C", "text": "Movimento vertical regular, sem alteração do controle direcional." },
+        { "key": "D", "text": "Cavitação do leme seguida apenas de vibração longitudinal." },
+        { "key": "E", "text": "Mudança súbita de rumo acompanhada de grande inclinação inesperada, durante uma condição de surf-riding." }
+      ],
+      "correct_answer": "E",
+      "explanation": "A circular associa o broaching-to, possível durante surf-riding, a uma mudança súbita do rumo e a uma grande inclinação inesperada. É essa combinação que pode levar ao emborcamento.",
+      "source": { "author": "INTERNATIONAL MARITIME ORGANIZATION (IMO)", "title": "Revised guidance to the master for avoiding dangerous situations in adverse weather and sea conditions", "edition": "MSC.1/Circ.1228, 2007", "locator": "Annex, § 3.1.1 — Surf-riding and broaching-to, p. 3" },
+      "provenance": { "technical_audit": { "baseline_commit": "55e0bd92d85ad29c70c0a027fcb81afe8d3aa16e", "reason": "individual-source-audit-lote-107", "reviewed_on": "2026-11-29" } }
+    },
+    {
+      "id": "MAN-613",
+      "question": "Por que a MSC.1/Circ.1228 chama atenção para o rolamento síncrono em mar de popa ou de alheta quando a estabilidade transversal é marginal?",
+      "options": [
+        { "key": "A", "text": "Porque a estabilidade marginal reduz o período natural de rolamento a zero." },
+        { "key": "B", "text": "Porque o período de encontro deixa de depender de rumo e velocidade." },
+        { "key": "C", "text": "Porque a excitação síncrona exige sempre mar de proa." },
+        { "key": "D", "text": "Porque a estabilidade marginal impede qualquer oscilação transversal." },
+        { "key": "E", "text": "Porque a estabilidade marginal alonga o período natural de rolamento, permitindo que ele coincida com o período de encontro mais longo típico dessas direções de onda." }
+      ],
+      "correct_answer": "E",
+      "explanation": "Em mar de popa ou de alheta o período de encontro é mais longo. A estabilidade transversal marginal também alonga o período natural de rolamento, tornando possível a coincidência entre os períodos e a excitação de grandes amplitudes.",
+      "source": { "author": "INTERNATIONAL MARITIME ORGANIZATION (IMO)", "title": "Revised guidance to the master for avoiding dangerous situations in adverse weather and sea conditions", "edition": "MSC.1/Circ.1228, 2007", "locator": "Annex, § 3.2 — Synchronous rolling motion, p. 3" },
+      "provenance": { "technical_audit": { "baseline_commit": "55e0bd92d85ad29c70c0a027fcb81afe8d3aa16e", "reason": "individual-source-audit-lote-107", "reviewed_on": "2026-11-29" } }
+    },
+    {
+      "id": "MAN-614",
+      "question": "Quais relações entre período de encontro (TE) e período natural de rolamento (TR) a MSC.1/Circ.1228 manda evitar para reduzir o risco de rolamento paramétrico?",
+      "options": [
+        { "key": "A", "text": "Apenas TE muito maior que dez vezes TR." },
+        { "key": "B", "text": "TE próximo de TR e TE próximo de metade de TR." },
+        { "key": "C", "text": "Somente TE igual a duas vezes TR." },
+        { "key": "D", "text": "Qualquer TE diferente de TR, pois a desigualdade produz ressonância." },
+        { "key": "E", "text": "Nenhuma relação entre os períodos; basta controlar o calado." }
+      ],
+      "correct_answer": "B",
+      "explanation": "A circular descreve duas condições de rolamento paramétrico e orienta selecionar rumo e velocidade para evitar TE ≈ TR e TE ≈ 0,5 TR. Elas correspondem, respectivamente, às razões de encontro 1:1 e 1:0,5.",
+      "source": { "author": "INTERNATIONAL MARITIME ORGANIZATION (IMO)", "title": "Revised guidance to the master for avoiding dangerous situations in adverse weather and sea conditions", "edition": "MSC.1/Circ.1228, 2007", "locator": "Annex, §§ 3.3.1 and 4.2.3.2 — Parametric roll motions, pp. 3–4 and 6" },
+      "provenance": { "technical_audit": { "baseline_commit": "55e0bd92d85ad29c70c0a027fcb81afe8d3aa16e", "reason": "individual-source-audit-lote-107", "reviewed_on": "2026-11-29" } }
+    },
+    {
+      "id": "MAN-615",
+      "question": "Antes de aplicar a zona perigosa de ataques sucessivos de ondas altas da MSC.1/Circ.1228, quais limiares de mar devem estar simultaneamente presentes, além de indícios claros de comportamento perigoso do navio?",
+      "options": [
+        { "key": "A", "text": "Comprimento médio de onda menor que 0,2 L e altura significativa menor que 0,01 L." },
+        { "key": "B", "text": "Somente altura significativa maior que 0,10 L, qualquer que seja o comprimento de onda." },
+        { "key": "C", "text": "Comprimento médio de onda maior que 0,8 L e altura significativa maior que 0,04 L." },
+        { "key": "D", "text": "Período de encontro igual a zero e altura de onda menor que o calado." },
+        { "key": "E", "text": "A circular não estabelece limiares relacionados ao comprimento do navio." }
+      ],
+      "correct_answer": "C",
+      "explanation": "O § 4.2.2.1 usa λ médio > 0,8 L e altura significativa > 0,04 L, juntamente com sinais claros de comportamento perigoso. Na zona indicada, deve-se reduzir a velocidade ou alterar o rumo.",
+      "source": { "author": "INTERNATIONAL MARITIME ORGANIZATION (IMO)", "title": "Revised guidance to the master for avoiding dangerous situations in adverse weather and sea conditions", "edition": "MSC.1/Circ.1228, 2007", "locator": "Annex, § 4.2.2.1 — Successive high-wave attack, p. 5" },
+      "provenance": { "technical_audit": { "baseline_commit": "55e0bd92d85ad29c70c0a027fcb81afe8d3aa16e", "reason": "individual-source-audit-lote-107", "reviewed_on": "2026-11-29" } }
+    },
+    {
+      "id": "MAN-616",
+      "question": "O prático embarca e recebe o pilot card. Qual afirmação descreve corretamente a origem e a natureza das informações exigidas pela Resolução A.601(15)?",
+      "options": [
+        { "key": "A", "text": "O cartão deve ser preenchido pelo prático depois da manobra e conter somente dados históricos." },
+        { "key": "B", "text": "Todos os campos dependem de novos ensaios de manobra executados a cada embarque." },
+        { "key": "C", "text": "O cartão é preparado pelo estaleiro e não reflete carregamento nem equipamentos atuais." },
+        { "key": "D", "text": "O comandante o preenche para retratar a condição atual de carga, propulsão e equipamentos de manobra; seu uso não exige ensaios especiais naquele momento." },
+        { "key": "E", "text": "O cartão substitui o wheelhouse poster e o manoeuvring booklet em todos os navios." }
+      ],
+      "correct_answer": "D",
+      "explanation": "A A.601(15) determina que o pilot card seja preenchido pelo comandante e descreva a condição atual do navio quanto a carregamento, propulsão, equipamentos de manobra e outros equipamentos relevantes. O conteúdo pode ser usado sem ensaios especiais.",
+      "source": { "author": "INTERNATIONAL MARITIME ORGANIZATION (IMO)", "title": "Provision and Display of Manoeuvring Information on Board Ships", "edition": "Resolution A.601(15), 1987", "locator": "Annex, § 3.1 — Pilot card, p. 4" },
+      "provenance": { "technical_audit": { "baseline_commit": "55e0bd92d85ad29c70c0a027fcb81afe8d3aa16e", "reason": "individual-source-audit-lote-107", "reviewed_on": "2026-11-29" } }
+    },
+    {
+      "id": "MAN-617",
+      "question": "Ao consultar o wheelhouse poster, a equipe percebe diferença entre o desempenho real e o valor indicado. Qual interpretação é expressamente admitida pela Resolução A.601(15)?",
+      "options": [
+        { "key": "A", "text": "O desempenho real pode diferir devido às condições ambientais, do casco e de carregamento; o pôster deve permanecer exposto no passadiço e ter tamanho que facilite o uso." },
+        { "key": "B", "text": "Qualquer diferença prova que o pôster deve ser removido definitivamente." },
+        { "key": "C", "text": "Os valores do pôster são invariáveis e independem da condição do casco." },
+        { "key": "D", "text": "O pôster deve permanecer guardado e ser exibido apenas em docagem." },
+        { "key": "E", "text": "O documento contém somente dados administrativos, sem características de manobra." }
+      ],
+      "correct_answer": "A",
+      "explanation": "A resolução exige exibição permanente e fácil utilização, mas alerta que o desempenho efetivo pode diferir do apresentado em razão das condições ambientais, do casco e do carregamento.",
+      "source": { "author": "INTERNATIONAL MARITIME ORGANIZATION (IMO)", "title": "Provision and Display of Manoeuvring Information on Board Ships", "edition": "Resolution A.601(15), 1987", "locator": "Annex, § 3.2 — Wheelhouse poster, p. 4" },
+      "provenance": { "technical_audit": { "baseline_commit": "55e0bd92d85ad29c70c0a027fcb81afe8d3aa16e", "reason": "individual-source-audit-lote-107", "reviewed_on": "2026-11-29" } }
+    },
+    {
+      "id": "MAN-618",
+      "question": "Como a Resolução A.601(15) distingue a formação e a atualização do conteúdo do manoeuvring booklet?",
+      "options": [
+        { "key": "A", "text": "Ele incorpora o conteúdo do wheelhouse poster e outras informações; a maior parte pode ser estimada, algumas devem vir de ensaios e o conjunto pode ser suplementado ao longo da vida do navio." },
+        { "key": "B", "text": "Todo o conteúdo deve ser estimado, sendo proibidos resultados de ensaios." },
+        { "key": "C", "text": "Ele é fechado na construção e não pode receber informações posteriores." },
+        { "key": "D", "text": "Ele exclui deliberadamente as informações constantes do wheelhouse poster." },
+        { "key": "E", "text": "Somente o prático pode mantê-lo, fora do navio." }
+      ],
+      "correct_answer": "A",
+      "explanation": "O booklet deve conter os dados do pôster e outras informações abrangentes. A resolução admite estimativas para a maior parte, exige ensaios para algumas informações e permite suplementação durante a vida do navio.",
+      "source": { "author": "INTERNATIONAL MARITIME ORGANIZATION (IMO)", "title": "Provision and Display of Manoeuvring Information on Board Ships", "edition": "Resolution A.601(15), 1987", "locator": "Annex, § 3.3 — Manoeuvring booklet, p. 4" },
+      "provenance": { "technical_audit": { "baseline_commit": "55e0bd92d85ad29c70c0a027fcb81afe8d3aa16e", "reason": "individual-source-audit-lote-107", "reviewed_on": "2026-11-29" } }
+    },
+    {
+      "id": "MAN-619",
+      "question": "Ao entrar em águas rasas mantendo aumento de velocidade, que comportamento da resistência total é descrito por Crenshaw?",
+      "options": [
+        { "key": "A", "text": "A resistência permanece igual à de águas profundas porque o sistema de ondas não muda." },
+        { "key": "B", "text": "A resistência cai continuamente e o squat desaparece." },
+        { "key": "C", "text": "Os reforços do sistema de ondas e o squat surgem em velocidades menores, fazendo a resistência crescer mais rapidamente; a curva total resulta da combinação das parcelas de resistência." },
+        { "key": "D", "text": "Somente a resistência do ar é alterada pela profundidade." },
+        { "key": "E", "text": "A resistência total deixa de depender da forma do casco e da velocidade." }
+      ],
+      "correct_answer": "C",
+      "explanation": "Crenshaw explica que, em águas rasas, ondas de um dado regime têm maior comprimento; reforços severos e squat aparecem em velocidades menores. Por isso a resistência cresce mais rapidamente, compondo-se com as demais fontes na curva de resistência total.",
+      "source": { "author": "CRENSHAW, Russell Sydnor", "title": "Naval Shiphandling", "edition": "4th ed., 1975", "locator": "Chapter 2 — Shallow water effect and Total resistance, pp. 34–35" },
+      "provenance": { "technical_audit": { "baseline_commit": "55e0bd92d85ad29c70c0a027fcb81afe8d3aa16e", "reason": "individual-source-audit-lote-107", "reviewed_on": "2026-11-29" } }
+    },
+    {
+      "id": "MAN-620",
+      "question": "Na formulação prática apresentada no PNA para a resistência friccional de uma placa plana equivalente, qual conjunto de grandezas entra diretamente no cálculo?",
+      "options": [
+        { "key": "A", "text": "Coeficiente de atrito, massa específica da água, área molhada e o quadrado da velocidade do navio." },
+        { "key": "B", "text": "Somente deslocamento e comprimento entre perpendiculares." },
+        { "key": "C", "text": "Altura metacêntrica, boca e período de rolamento." },
+        { "key": "D", "text": "Área vélica e velocidade do vento aparente, sem grandezas da água." },
+        { "key": "E", "text": "Apenas número de Froude e altura das ondas geradas." }
+      ],
+      "correct_answer": "A",
+      "explanation": "O PNA expressa a resistência friccional pela forma RF = CF (ρ/2) S V². O coeficiente CF depende do regime e da rugosidade adotada, mas a expressão inclui diretamente massa específica, superfície molhada e velocidade ao quadrado.",
+      "source": { "author": "LEWIS, Edward V.", "title": "Principles of Naval Architecture, Volume II — Resistance, Propulsion and Vibration", "edition": "Second Revision, 1988", "locator": "Chapter V, § 3.1 — Frictional Resistance, pp. 17–18" },
+      "provenance": { "technical_audit": { "baseline_commit": "55e0bd92d85ad29c70c0a027fcb81afe8d3aa16e", "reason": "individual-source-audit-lote-107", "reviewed_on": "2026-11-29" } }
+    },
+    {
+      "id": "MAN-621",
+      "question": "Por que a resistência de formação de ondas pode apresentar 'humps' e 'hollows' quando a velocidade do navio varia?",
+      "options": [
+        { "key": "A", "text": "Porque a viscosidade da água alterna periodicamente entre zero e infinito." },
+        { "key": "B", "text": "Porque o deslocamento do navio muda instantaneamente a cada crista." },
+        { "key": "C", "text": "Porque a resistência do ar se transforma em resistência friccional." },
+        { "key": "D", "text": "Porque os sistemas de ondas gerados principalmente na proa e na popa podem reforçar-se ou cancelar-se parcialmente conforme sua relação de fase." },
+        { "key": "E", "text": "Porque o número de Froude não tem relação com o padrão de ondas." }
+      ],
+      "correct_answer": "D",
+      "explanation": "O PNA descreve a interferência entre os sistemas de ondas da proa e da popa. A mudança de velocidade altera comprimentos e fases relativas, produzindo reforço ou cancelamento parcial e, portanto, máximos e mínimos na curva de resistência de ondas.",
+      "source": { "author": "LEWIS, Edward V.", "title": "Principles of Naval Architecture, Volume II — Resistance, Propulsion and Vibration", "edition": "Second Revision, 1988", "locator": "Chapter V, §§ 4.1–4.5 — Wave-Making Resistance, pp. 25–34" },
+      "provenance": { "technical_audit": { "baseline_commit": "55e0bd92d85ad29c70c0a027fcb81afe8d3aa16e", "reason": "individual-source-audit-lote-107", "reviewed_on": "2026-11-29" } }
+    },
+    {
+      "id": "MAN-622",
+      "question": "Em um ensaio foram obtidos RF = 100 kN e k = 0,20. Assinale o par numérico coerente com a decomposição de Larsson e Raven para RV e kRF.",
+      "options": [
+        { "key": "A", "text": "Eliminando a resistência friccional e fazendo a resistência viscosa total igual a zero." },
+        { "key": "B", "text": "Convertendo toda a resistência viscosa em resistência de ondas." },
+        { "key": "C", "text": "Definindo k como a razão entre empuxo e deslocamento, sem relação com forma." },
+        { "key": "D", "text": "120 kN e 20 kN, respectivamente, pois RV = (1+k)RF e o acréscimo de forma é kRF." },
+        { "key": "E", "text": "Aplicando k apenas à resistência do ar acima da linha-d'água." }
+      ],
+      "correct_answer": "D",
+      "explanation": "Larsson e Raven usam o fator de forma para relacionar a resistência viscosa do corpo à resistência friccional de placa plana: RV = (1+k)RF. Assim, kRF representa o acréscimo viscoso associado à forma e à distribuição de pressão.",
+      "source": { "author": "LARSSON, Lars; RAVEN, Hoyte C.", "title": "Ship Resistance and Flow", "edition": "2010", "locator": "Chapter 6, § 6.4.5 — Form Effects and Form Factor, pp. 61–62" },
+      "provenance": { "technical_audit": { "baseline_commit": "55e0bd92d85ad29c70c0a027fcb81afe8d3aa16e", "reason": "individual-source-audit-lote-107", "reviewed_on": "2026-11-29" } }
+    }
+  ]
+}
