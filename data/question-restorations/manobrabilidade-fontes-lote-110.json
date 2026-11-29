@@ -1,0 +1,132 @@
+{
+  "questions": [
+    {
+      "id": "MAN-651",
+      "question": "Na análise de uma parada iniciada em velocidade de manobra, qual grandeza corresponde ao head reach definido pelo PNA?",
+      "options": [{"key":"A","text":"O maior afastamento transversal antes de 180° de guinada."},{"key":"B","text":"O tempo até a primeira rotação do hélice a ré."},{"key":"C","text":"A distância percorrida na direção original até o navio parar."},{"key":"D","text":"O diâmetro da trajetória curva durante a desaceleração."},{"key":"E","text":"A distância lateral entre o início e o repouso."}],
+      "correct_answer": "C",
+      "explanation": "Head reach é a distância, medida na direção original, percorrida até a parada; não se confunde com transferência ou diâmetro.",
+      "source": {"author":"LEWIS, Edward V.","title":"Principles of Naval Architecture, Volume III — Motions in Waves and Controllability","edition":"Second Revision, 1989","locator":"Chapter IX, § 10.3 — Stopping Distances, pp. 253–257"},
+      "provenance": {"technical_audit":{"baseline_commit":"73f759da1b710b862917a9729348c028bef8a412","reason":"individual-source-audit-lote-110","reviewed_on":"2026-11-29"}}
+    },
+    {
+      "id": "MAN-652",
+      "question": "Em certo instante da aceleração avante, há 900 kN de empuxo líquido e 600 kN de resistência. Qual interpretação segue a equação do PNA?",
+      "options": [{"key":"A","text":"A força aceleradora é 1.500 kN e independe da massa adicionada."},{"key":"B","text":"A força aceleradora é 300 kN; divide-se esse valor pela massa do navio mais a massa adicionada longitudinal."},{"key":"C","text":"A força aceleradora é 600 kN."},{"key":"D","text":"O navio está obrigatoriamente em equilíbrio."},{"key":"E","text":"A aceleração resulta do produto entre empuxo e resistência."}],
+      "correct_answer": "B",
+      "explanation": "A força aceleradora é empuxo líquido menos resistência: 300 kN. A inércia efetiva inclui massa do navio e massa adicionada longitudinal.",
+      "source": {"author":"LEWIS, Edward V.","title":"Principles of Naval Architecture, Volume III — Motions in Waves and Controllability","edition":"Second Revision, 1989","locator":"Chapter IX, § 10.2 — Acceleration Times, Distances, and Velocities, pp. 251–253, Eq. (88)"},
+      "provenance": {"technical_audit":{"baseline_commit":"73f759da1b710b862917a9729348c028bef8a412","reason":"individual-source-audit-lote-110","reviewed_on":"2026-11-29"}}
+    },
+    {
+      "id": "MAN-653",
+      "question": "Para avaliar a capacidade de sair de um berço em marcha a ré, qual índice prático é mencionado pelo PNA sem velocidade universal obrigatória?",
+      "options": [{"key":"A","text":"O diâmetro tático após duas voltas a ré."},{"key":"B","text":"A velocidade a ré alcançada após percorrer um comprimento de navio."},{"key":"C","text":"O avanço quando a proa muda 90°."},{"key":"D","text":"A rotação máxima antes de qualquer movimento."},{"key":"E","text":"A velocidade fixa de 12 nós para todos os portos."}],
+      "correct_answer": "B",
+      "explanation": "O PNA cita a velocidade a ré atingida após um comprimento de navio; o valor desejável depende da experiência e das condições hidrográficas.",
+      "source": {"author":"LEWIS, Edward V.","title":"Principles of Naval Architecture, Volume III — Motions in Waves and Controllability","edition":"Second Revision, 1989","locator":"Chapter IX, § 10.9 — Backing Times, Distances, and Velocities, pp. 262–263"},
+      "provenance": {"technical_audit":{"baseline_commit":"73f759da1b710b862917a9729348c028bef8a412","reason":"individual-source-audit-lote-110","reviewed_on":"2026-11-29"}}
+    },
+    {
+      "id": "MAN-654",
+      "question": "Uma prova padrão foi realizada em lastro e sem trim, em vez de plena carga no calado de verão e quilha paralela. O que determina a MSC.137(76)?",
+      "options": [{"key":"A","text":"Descartar automaticamente todos os resultados."},{"key":"B","text":"Aplicar as correções necessárias conforme as notas explicativas referidas pela resolução."},{"key":"C","text":"Comparar apenas o tempo de guinada."},{"key":"D","text":"Substituir a prova por bollard pull."},{"key":"E","text":"Aceitar sem ajuste porque o trim era nulo."}],
+      "correct_answer": "B",
+      "explanation": "O § 5.2.3 fixa plena carga e quilha paralela; o § 6.1 manda corrigir ensaios em condição diferente conforme as notas explicativas.",
+      "source": {"author":"INTERNATIONAL MARITIME ORGANIZATION (IMO)","title":"Standards for Ship Manoeuvrability","edition":"Resolution MSC.137(76), 4 Dec. 2002","locator":"Annex, § 5.2.3, p. 4, and § 6.1, p. 6"},
+      "provenance": {"technical_audit":{"baseline_commit":"73f759da1b710b862917a9729348c028bef8a412","reason":"individual-source-audit-lote-110","reviewed_on":"2026-11-29"}}
+    },
+    {
+      "id": "MAN-655",
+      "question": "Com 10° de leme, o navio percorreu 2,6 comprimentos até a proa desviar 10° do rumo original. Como fica a habilidade inicial de giro pela MSC.137(76)?",
+      "options": [{"key":"A","text":"Satisfatória, pois o limite é 5 L."},{"key":"B","text":"Satisfatória, pois o limite é 4,5 L."},{"key":"C","text":"Indeterminada sem uma guinada de 180°."},{"key":"D","text":"Indeterminada sem zigue-zague 20°/20°."},{"key":"E","text":"Insatisfatória, pois a distância não pode exceder 2,5 L."}],
+      "correct_answer": "E",
+      "explanation": "O critério limita a 2,5 L a distância até a proa mudar 10° com 10° de leme; 2,6 L excede o limite.",
+      "source": {"author":"INTERNATIONAL MARITIME ORGANIZATION (IMO)","title":"Standards for Ship Manoeuvrability","edition":"Resolution MSC.137(76), 4 Dec. 2002","locator":"Annex, § 5.3.2 — Initial turning ability, p. 5"},
+      "provenance": {"technical_audit":{"baseline_commit":"73f759da1b710b862917a9729348c028bef8a412","reason":"individual-source-audit-lote-110","reviewed_on":"2026-11-29"}}
+    },
+    {
+      "id": "MAN-656",
+      "question": "Dois navios têm velocidade, vento relativo, coeficientes aerodinâmicos e braços equivalentes. O navio B tem o dobro da área lateral exposta. Qual tendência decorre do PNA?",
+      "options": [{"key":"A","text":"O efeito em B será metade."},{"key":"B","text":"O efeito em B tenderá a ser o dobro."},{"key":"C","text":"As forças serão necessariamente iguais."},{"key":"D","text":"A área acima d'água não participa."},{"key":"E","text":"B ficará isento de momento de guinada."}],
+      "correct_answer": "B",
+      "explanation": "Mantidos os demais fatores, os efeitos do vento aumentam diretamente com a área acima d'água.",
+      "source": {"author":"LEWIS, Edward V.","title":"Principles of Naval Architecture, Volume III — Motions in Waves and Controllability","edition":"Second Revision, 1989","locator":"Chapter IX, § 12.2 — Dynamic Behavior in Wind, pp. 268–271, Eqs. (107–113)"},
+      "provenance": {"technical_audit":{"baseline_commit":"73f759da1b710b862917a9729348c028bef8a412","reason":"individual-source-audit-lote-110","reviewed_on":"2026-11-29"}}
+    },
+    {
+      "id": "MAN-657",
+      "question": "Um navio desce um rio com forte corrente e reduz muito a velocidade sobre o fundo antes de uma curva. Qual risco o PNA destaca?",
+      "options": [{"key":"A","text":"A corrente elimina a necessidade de força no leme."},{"key":"B","text":"A velocidade através da água sempre aumenta com a corrente de jusante."},{"key":"C","text":"Gradientes de corrente nunca afetam o controle."},{"key":"D","text":"A velocidade relativa na água pode ficar pequena demais para produzir força adequada no leme e no casco."},{"key":"E","text":"A baixa velocidade sobre o fundo garante pleno governo."}],
+      "correct_answer": "D",
+      "explanation": "Em rios e canais, baixa velocidade relativa através da água pode reduzir as forças disponíveis no leme e no casco.",
+      "source": {"author":"LEWIS, Edward V.","title":"Principles of Naval Architecture, Volume III — Motions in Waves and Controllability","edition":"Second Revision, 1989","locator":"Chapter IX, § 12.3 — Current Effects, pp. 271–272, Eqs. (114–115)"},
+      "provenance": {"technical_audit":{"baseline_commit":"73f759da1b710b862917a9729348c028bef8a412","reason":"individual-source-audit-lote-110","reviewed_on":"2026-11-29"}}
+    },
+    {
+      "id": "MAN-658",
+      "question": "Tomando a velocidade angular de giro em águas profundas como 100%, qual faixa o PNA apresenta para profundidade igual a 1,25 vez o calado?",
+      "options": [{"key":"A","text":"90% a 95%, sem alteração material do diâmetro."},{"key":"B","text":"50% a 60%, com aumento aproximado de 60% a 100% do diâmetro."},{"key":"C","text":"110% a 120%, com redução do diâmetro pela metade."},{"key":"D","text":"Exatamente 100%."},{"key":"E","text":"Zero."}],
+      "correct_answer": "B",
+      "explanation": "O PNA resume taxa de giro de 50% a 60% e aumento aproximado de 60% a 100% do diâmetro em 1,25 T.",
+      "source": {"author":"LEWIS, Edward V.","title":"Principles of Naval Architecture, Volume III — Motions in Waves and Controllability","edition":"Second Revision, 1989","locator":"Chapter IX, § 13.2 — Shallow-Water Effects, pp. 280–282, Figs. 100–103"},
+      "provenance": {"technical_audit":{"baseline_commit":"73f759da1b710b862917a9729348c028bef8a412","reason":"individual-source-audit-lote-110","reviewed_on":"2026-11-29"}}
+    },
+    {
+      "id": "MAN-659",
+      "question": "Um cálculo em canal prevê deslocamento vertical para baixo do centro de gravidade e rotação de proa para cima. Como o PNA denomina o movimento resultante?",
+      "options": [{"key":"A","text":"Squat, resultante do afundamento combinado com alteração de trim."},{"key":"B","text":"Somente trim."},{"key":"C","text":"Somente sinkage."},{"key":"D","text":"Diâmetro tático."},{"key":"E","text":"Broaching-to."}],
+      "correct_answer": "A",
+      "explanation": "Squat é o movimento resultante da combinação de sinkage com rotação de trim.",
+      "source": {"author":"LEWIS, Edward V.","title":"Principles of Naval Architecture, Volume III — Motions in Waves and Controllability","edition":"Second Revision, 1989","locator":"Chapter IX, § 13.5 — Sinkage and Trim, pp. 290–292, Figs. 117–120"},
+      "provenance": {"technical_audit":{"baseline_commit":"73f759da1b710b862917a9729348c028bef8a412","reason":"individual-source-audit-lote-110","reviewed_on":"2026-11-29"}}
+    },
+    {
+      "id": "MAN-660",
+      "question": "Um navio segue paralelo ao eixo de um canal, deslocado para perto da margem de boreste. Qual tendência combinada o PNA descreve?",
+      "options": [{"key":"A","text":"Força afastando o navio e proa girando para a margem."},{"key":"B","text":"Ausência de força e momento."},{"key":"C","text":"Força e momento apenas verticais."},{"key":"D","text":"Força atraindo para a margem próxima e momento girando a proa para a margem oposta."},{"key":"E","text":"Somente aumento uniforme da resistência."}],
+      "correct_answer": "D",
+      "explanation": "A assimetria de velocidade e pressão atrai o casco para a parede próxima e tende a afastar a proa dela.",
+      "source": {"author":"LEWIS, Edward V.","title":"Principles of Naval Architecture, Volume III — Motions in Waves and Controllability","edition":"Second Revision, 1989","locator":"Chapter IX, § 13.3 — Effects of Narrow Channels, pp. 282–286, Fig. 105"},
+      "provenance": {"technical_audit":{"baseline_commit":"73f759da1b710b862917a9729348c028bef8a412","reason":"individual-source-audit-lote-110","reviewed_on":"2026-11-29"}}
+    },
+    {
+      "id": "MAN-661",
+      "question": "Ao comparar passagem junto a uma margem uniforme com ultrapassagem próxima de outro navio, qual variável adicional torna o segundo problema dependente da posição relativa?",
+      "options": [{"key":"A","text":"A separação longitudinal, além da lateral, dos ângulos e tamanhos relativos."},{"key":"B","text":"Somente a profundidade do canal."},{"key":"C","text":"A cor dos cascos."},{"key":"D","text":"A pressão atmosférica."},{"key":"E","text":"Nenhuma; os problemas são idênticos."}],
+      "correct_answer": "A",
+      "explanation": "Entre dois navios, as forças variam também com a separação longitudinal e os tamanhos relativos.",
+      "source": {"author":"LEWIS, Edward V.","title":"Principles of Naval Architecture, Volume III — Motions in Waves and Controllability","edition":"Second Revision, 1989","locator":"Chapter IX, § 13.4 — Interaction Between Two Vessels, pp. 287–290, Figs. 113–116"},
+      "provenance": {"technical_audit":{"baseline_commit":"73f759da1b710b862917a9729348c028bef8a412","reason":"individual-source-audit-lote-110","reviewed_on":"2026-11-29"}}
+    },
+    {
+      "id": "MAN-662",
+      "question": "Por que um canal raso e estreito não deve ser tratado como água rasa de largura ilimitada?",
+      "options": [{"key":"A","text":"As margens anulam todas as forças e momentos."},{"key":"B","text":"A restrição lateral adicional altera ainda mais as derivadas hidrodinâmicas."},{"key":"C","text":"Apenas o vento passa a atuar."},{"key":"D","text":"A profundidade deixa de influenciar."},{"key":"E","text":"Canal estreito equivale a águas profundas."}],
+      "correct_answer": "B",
+      "explanation": "A restrição lateral adicional altera forças e momentos mais severamente que a restrição vertical isolada.",
+      "source": {"author":"LEWIS, Edward V.","title":"Principles of Naval Architecture, Volume III — Motions in Waves and Controllability","edition":"Second Revision, 1989","locator":"Chapter IX, § 13.3 — Effects of Narrow Channels, p. 282"},
+      "provenance": {"technical_audit":{"baseline_commit":"73f759da1b710b862917a9729348c028bef8a412","reason":"individual-source-audit-lote-110","reviewed_on":"2026-11-29"}}
+    },
+    {
+      "id": "MAN-663",
+      "question": "Ao preparar um simulador para entrada de porto onde tributários e maré produzem correntes transversais relevantes, qual dado o PNA indica como frequentemente necessário?",
+      "options": [{"key":"A","text":"Somente a corrente média do oceano aberto."},{"key":"B","text":"Apenas a velocidade do vento no mastro."},{"key":"C","text":"Uma única sondagem sem dados de corrente."},{"key":"D","text":"Um estudo detalhado do campo de correntes para representar os cross-flows locais."},{"key":"E","text":"Nenhum dado ambiental."}],
+      "correct_answer": "D",
+      "explanation": "O PNA requer frequentemente estudos detalhados de corrente quando entradas de porto ou tributários apresentam cross-flows significativos.",
+      "source": {"author":"LEWIS, Edward V.","title":"Principles of Naval Architecture, Volume III — Motions in Waves and Controllability","edition":"Second Revision, 1989","locator":"Chapter IX, § 12.3 — Current Effects, p. 272"},
+      "taxonomy": {"subject_id":"I","subject_slug":"manobrabilidade","bibliography_id":"pna-v3","chapter_id":"pna-v3::ch9-s12","topic_id":"I-pna-v3-ch9-s12-5-8-cross-flow","subtopic_id":null},
+      "tracking": {"subject_slug":"manobrabilidade","work":{"id":"pna-v3","title":"LEWIS — Principles of Naval Architecture, Volume III","author":"LEWIS, Edward V."},"chapter":{"id":"pna-v3::ch9-s12","number":"ch9-s12","title":"Chapter IX — Section 12: Effects of the Environment","label":"Chapter IX — Section 12: Effects of the Environment"},"section":"Chapter IX — Section 12: Effects of the Environment","module":"5. Efeitos ambientais, águas rasas e interações","topic":{"id":"I-pna-v3-ch9-s12-5-8-cross-flow","title":"Cross-flow"}},
+      "provenance": {"technical_audit":{"baseline_commit":"73f759da1b710b862917a9729348c028bef8a412","reason":"individual-source-audit-lote-110","reviewed_on":"2026-11-29","taxonomy_correction":"pna-v3::ch9-s3 -> pna-v3::ch9-s12"}}
+    },
+    {
+      "id": "MAN-664",
+      "question": "Em mar de popa ou alheta, o navio está na face anterior íngreme de uma onda alta e é acelerado até acompanhá-la. Como a MSC.1/Circ.1228 denomina a situação?",
+      "options": [{"key":"A","text":"Surf-riding, condição na qual pode ocorrer broaching-to."},{"key":"B","text":"Ressonância paramétrica exclusiva de mar de proa."},{"key":"C","text":"Cavitação do propulsor."},{"key":"D","text":"Perda síncrona causada apenas por onda pelo través."},{"key":"E","text":"Squat em canal."}],
+      "correct_answer": "A",
+      "explanation": "A circular define surf-riding como a aceleração do navio para cavalgar a onda; nessa situação pode ocorrer broaching-to.",
+      "source": {"author":"INTERNATIONAL MARITIME ORGANIZATION (IMO)","title":"Revised Guidance to the Master for Avoiding Dangerous Situations in Adverse Weather and Sea Conditions","edition":"MSC.1/Circ.1228, 11 Jan. 2007","locator":"Annex, § 3.1.1 — Surf-riding and broaching-to, p. 3"},
+      "provenance": {"technical_audit":{"baseline_commit":"73f759da1b710b862917a9729348c028bef8a412","reason":"individual-source-audit-lote-110","reviewed_on":"2026-11-29"}}
+    }
+  ]
+}
