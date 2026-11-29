@@ -1,0 +1,214 @@
+{
+  "questions": [
+    {
+      "id": "MAN-637",
+      "question": "Em um propulsor cicloidal de eixo vertical, deseja-se obter força transversal, a 90° da direção original de avanço, sem girar o conjunto propulsor. Qual ação é compatível com o PNA?",
+      "options": [
+        { "key": "A", "text": "Bloquear todas as pás paralelas ao disco." },
+        { "key": "B", "text": "Inverter obrigatoriamente o sentido de rotação do disco." },
+        { "key": "C", "text": "Eliminar a variação cíclica de incidência das pás." },
+        { "key": "D", "text": "Manter o mecanismo de comando na posição usada para força exclusivamente avante." },
+        { "key": "E", "text": "Reposicionar o mecanismo que comanda ciclicamente as pás para que a resultante atue transversalmente." }
+      ],
+      "correct_answer": "E",
+      "explanation": "No Voith-Schneider, a posição do ponto de comando das articulações pode ser alterada durante a operação. Essa mudança modifica ciclicamente a orientação das pás e permite dirigir a força resultante para vante, ré, transversalmente ou em direções intermediárias.",
+      "source": { "author": "LEWIS, Edward V.", "title": "Principles of Naval Architecture, Volume II — Resistance, Propulsion and Vibration", "edition": "Second Revision, 1988", "locator": "Chapter VI, § 10.5 — Vertical-Axis Propellers, pp. 237–239, Figs. 87–89" },
+      "provenance": { "technical_audit": { "baseline_commit": "b776c52c815da986839586bfa27e8082e3287586", "reason": "individual-source-audit-lote-109", "reviewed_on": "2026-11-29" } }
+    },
+    {
+      "id": "MAN-638",
+      "question": "Qual arranjo operacional reúne as vantagens de manobra atribuídas pelo PNA à propulsão por jato d'água?",
+      "options": [
+        { "key": "A", "text": "Descarga fixa a vante e ausência de controle da direção do jato." },
+        { "key": "B", "text": "Impelidor externo sem duto e sem possibilidade de desviar o fluxo." },
+        { "key": "C", "text": "Descarga somente vertical, usada apenas para sustentação hidrostática." },
+        { "key": "D", "text": "Descarga móvel funcionando como leme e, quando apta a produzir empuxo a ré, dispensa a reversão do motor." },
+        { "key": "E", "text": "Jato sem aceleração de água e sem reação sobre o casco." }
+      ],
+      "correct_answer": "D",
+      "explanation": "O PNA destaca como principal vantagem potencial a manobrabilidade obtida quando a descarga pode atuar como leme. Se o dispositivo também orienta o jato para produzir empuxo a ré, deixa de ser necessário reverter o acionamento principal.",
+      "source": { "author": "LEWIS, Edward V.", "title": "Principles of Naval Architecture, Volume II — Resistance, Propulsion and Vibration", "edition": "Second Revision, 1988", "locator": "Chapter VI, § 10.2 — Jet Propulsion, pp. 234–237" },
+      "provenance": { "technical_audit": { "baseline_commit": "b776c52c815da986839586bfa27e8082e3287586", "reason": "individual-source-audit-lote-109", "reviewed_on": "2026-11-29" } }
+    },
+    {
+      "id": "MAN-639",
+      "question": "Por que a força lateral calculada para um leme perfeitamente isolado pode subestimar a força observada no conjunto navio–leme?",
+      "options": [
+        { "key": "A", "text": "Porque a água não exerce força sobre o casco quando o leme é defletido." },
+        { "key": "B", "text": "Porque o centro de ação permanece obrigatoriamente no estoque do leme." },
+        { "key": "C", "text": "Porque a interação só reduz a força e desloca seu centro sempre para ré." },
+        { "key": "D", "text": "Porque a interação leme–casco pode aumentar a força lateral total e deslocar seu centro de ação para vante do centro de pressão do próprio leme." },
+        { "key": "E", "text": "Porque o cálculo isolado já inclui todas as interações com casco e propulsor." }
+      ],
+      "correct_answer": "D",
+      "explanation": "As equações do leme isolado são um caso especial. O PNA alerta que, em aplicações reais, a interação com o casco pode tornar a força lateral total do sistema maior e posicionar seu centro de ação à vante do centro de pressão do leme, até fora da própria superfície.",
+      "source": { "author": "LEWIS, Edward V.", "title": "Principles of Naval Architecture, Volume III — Motions in Waves and Controllability", "edition": "Second Revision, 1989", "locator": "Chapter IX, § 14.1 — Geometry, Forces, and Moments, pp. 300–302, Eqs. (121a–c)" },
+      "provenance": { "technical_audit": { "baseline_commit": "b776c52c815da986839586bfa27e8082e3287586", "reason": "individual-source-audit-lote-109", "reviewed_on": "2026-11-29" } }
+    },
+    {
+      "id": "MAN-640",
+      "question": "Dois lemes produzem a mesma força lateral de 100 kN. Seus centros de ação ficam, respectivamente, a 20 m e 40 m à ré da origem adotada. Desprezando outras interações, qual comparação é correta?",
+      "options": [
+        { "key": "A", "text": "Os momentos têm módulos de 2.000 e 4.000 kN·m; o segundo é o dobro por possuir braço longitudinal duas vezes maior." },
+        { "key": "B", "text": "Os dois momentos são iguais porque a força lateral é a mesma." },
+        { "key": "C", "text": "O primeiro momento é o dobro do segundo." },
+        { "key": "D", "text": "Nenhum deles produz momento de guinada." },
+        { "key": "E", "text": "O braço longitudinal não participa do cálculo do momento." }
+      ],
+      "correct_answer": "A",
+      "explanation": "O módulo do momento de guinada é o produto da força lateral pelo braço longitudinal. Assim, 100×20 = 2.000 kN·m e 100×40 = 4.000 kN·m, respeitados os sinais da convenção adotada.",
+      "source": { "author": "LEWIS, Edward V.", "title": "Principles of Naval Architecture, Volume III — Motions in Waves and Controllability", "edition": "Second Revision, 1989", "locator": "Chapter IX, § 14.1 — Geometry, Forces, and Moments, pp. 300–302, Eqs. (121a–c)" },
+      "provenance": { "technical_audit": { "baseline_commit": "b776c52c815da986839586bfa27e8082e3287586", "reason": "individual-source-audit-lote-109", "reviewed_on": "2026-11-29" } }
+    },
+    {
+      "id": "MAN-641",
+      "question": "Uma superfície de controle tem razão de aspecto geométrica igual a 1 e sua raiz está suficientemente próxima do casco para impedir o escoamento transversal pela raiz. Qual interpretação o PNA admite?",
+      "options": [
+        { "key": "A", "text": "A razão de aspecto efetiva torna-se zero." },
+        { "key": "B", "text": "O bloqueio da raiz duplica a área física da superfície." },
+        { "key": "C", "text": "A sustentação passa a independer do ângulo de ataque." },
+        { "key": "D", "text": "O efeito equivale sempre a reduzir pela metade a razão de aspecto." },
+        { "key": "E", "text": "A razão de aspecto efetiva pode ser tomada como 2, pelo efeito de imagem produzido pelo bloqueio do cross-flow na raiz." }
+      ],
+      "correct_answer": "E",
+      "explanation": "Quando o casco impede o cross-flow pela raiz, o PNA usa o conceito de imagem refletida da superfície. A sustentação corresponde à de uma superfície com razão de aspecto efetiva duas vezes a razão geométrica, sem duplicar sua área real.",
+      "source": { "author": "LEWIS, Edward V.", "title": "Principles of Naval Architecture, Volume III — Motions in Waves and Controllability", "edition": "Second Revision, 1989", "locator": "Chapter IX, § 14.4 — Effect of Aspect Ratio, pp. 307–311, Figs. 129–131" },
+      "provenance": { "technical_audit": { "baseline_commit": "b776c52c815da986839586bfa27e8082e3287586", "reason": "individual-source-audit-lote-109", "reviewed_on": "2026-11-29" } }
+    },
+    {
+      "id": "MAN-642",
+      "question": "Em ensaio de modelo de um navio de um hélice e um leme, que efeito de escala pode alterar a previsão da ação do jato do hélice sobre o leme?",
+      "options": [
+        { "key": "A", "text": "O Reynolds do modelo é maior e sempre reduz o escorregamento do hélice." },
+        { "key": "B", "text": "O menor Reynolds do modelo aumenta o arrasto relativo e exige maior razão de escorregamento, tornando o jato do hélice relativamente mais veloz que no navio real." },
+        { "key": "C", "text": "Modelo e navio têm necessariamente a mesma razão entre a velocidade do jato e a corrente livre." },
+        { "key": "D", "text": "O jato desaparece no modelo porque a gravidade não pode ser escalada." },
+        { "key": "E", "text": "A escala afeta apenas a pressão atmosférica e não o escoamento no leme." }
+      ],
+      "correct_answer": "B",
+      "explanation": "O PNA identifica um efeito de Reynolds: o modelo possui maior coeficiente de arrasto relativo e o propulsor deve operar com maior escorregamento. Por isso a velocidade do jato em relação à corrente livre pode ser maior no modelo, alterando a força prevista no leme.",
+      "source": { "author": "LEWIS, Edward V.", "title": "Principles of Naval Architecture, Volume III — Motions in Waves and Controllability", "edition": "Second Revision, 1989", "locator": "Chapter IX, § 14.3 — Scale Effects, pp. 304–307" },
+      "provenance": { "technical_audit": { "baseline_commit": "b776c52c815da986839586bfa27e8082e3287586", "reason": "individual-source-audit-lote-109", "reviewed_on": "2026-11-29" } }
+    },
+    {
+      "id": "MAN-643",
+      "question": "Um navio de pesquisa precisa manter controle com velocidade quase nula, quando o fluxo do propulsor principal sobre o leme é pequeno. Qual solução citada pelo PNA atua diretamente nessa limitação?",
+      "options": [
+        { "key": "A", "text": "Reduzir a área do leme para eliminar a força lateral." },
+        { "key": "B", "text": "Substituir o leme por uma placa fixa sem fonte própria de escoamento." },
+        { "key": "C", "text": "Parar todo propulsor auxiliar e depender apenas da corrente externa." },
+        { "key": "D", "text": "Aumentar somente a velocidade sobre o fundo, sem criar fluxo relativo na água." },
+        { "key": "E", "text": "Empregar leme ativo com motor e pequeno propulsor integrados, capaz de gerar fluxo e força de controle em baixa velocidade." }
+      ],
+      "correct_answer": "E",
+      "explanation": "O PNA descreve o leme ativo como uma superfície com motor submerso e propulsor incorporado. Ele é particularmente útil em baixa velocidade, justamente quando o fluxo do propulsor principal sobre o leme convencional é reduzido.",
+      "source": { "author": "LEWIS, Edward V.", "title": "Principles of Naval Architecture, Volume III — Motions in Waves and Controllability", "edition": "Second Revision, 1989", "locator": "Chapter IX, § 17.10 — Use of Other Control Devices, pp. 413–417, Fig. 252" },
+      "provenance": { "technical_audit": { "baseline_commit": "b776c52c815da986839586bfa27e8082e3287586", "reason": "individual-source-audit-lote-109", "reviewed_on": "2026-11-29" } }
+    },
+    {
+      "id": "MAN-644",
+      "question": "No círculo de giro, um navio apresenta avanço de 4,25 L e diâmetro tático de 5,25 L. Como fica a avaliação pelos critérios da MSC.137(76)?",
+      "options": [
+        { "key": "A", "text": "Atende aos dois critérios de capacidade de giro." },
+        { "key": "B", "text": "Falha somente no critério de avanço." },
+        { "key": "C", "text": "Atende somente ao critério de avanço." },
+        { "key": "D", "text": "Falha nos dois critérios de capacidade de giro." },
+        { "key": "E", "text": "A avaliação é indeterminada sem a boca moldada." }
+      ],
+      "correct_answer": "C",
+      "explanation": "A resolução limita o avanço a 4,5 comprimentos e o diâmetro tático a 5 comprimentos. Portanto, 4,25 L satisfaz o primeiro limite, enquanto 5,25 L excede o segundo.",
+      "source": { "author": "INTERNATIONAL MARITIME ORGANIZATION (IMO)", "title": "Standards for Ship Manoeuvrability", "edition": "Resolution MSC.137(76), 4 Dec. 2002", "locator": "Annex, § 5.3.1 — Turning ability, p. 5" },
+      "provenance": { "technical_audit": { "baseline_commit": "b776c52c815da986839586bfa27e8082e3287586", "reason": "individual-source-audit-lote-109", "reviewed_on": "2026-11-29" } }
+    },
+    {
+      "id": "MAN-645",
+      "question": "No ensaio de giro de um navio de comprimento L = 180 m, o ponto de meia-nau percorreu 720 m na direção do rumo inicial até a proa mudar 90°. Qual é o avanço e o resultado frente à MSC.137(76)?",
+      "options": [
+        { "key": "A", "text": "5,0 L; não atende." },
+        { "key": "B", "text": "4,0 L; atende ao limite de 4,5 L." },
+        { "key": "C", "text": "2,5 L; não atende." },
+        { "key": "D", "text": "4,5 L; não atende porque o limite é 4,0 L." },
+        { "key": "E", "text": "720 L; atende." }
+      ],
+      "correct_answer": "B",
+      "explanation": "O avanço é medido na direção do rumo inicial, do comando de leme até a mudança de 90° do rumo. A razão é 720/180 = 4,0 L, inferior ao máximo de 4,5 L.",
+      "source": { "author": "INTERNATIONAL MARITIME ORGANIZATION (IMO)", "title": "Standards for Ship Manoeuvrability", "edition": "Resolution MSC.137(76), 4 Dec. 2002", "locator": "Annex, §§ 4.2.3 and 5.3.1 — Advance and turning ability, pp. 3 and 5" },
+      "provenance": { "technical_audit": { "baseline_commit": "b776c52c815da986839586bfa27e8082e3287586", "reason": "individual-source-audit-lote-109", "reviewed_on": "2026-11-29" } }
+    },
+    {
+      "id": "MAN-646",
+      "question": "Um navio de 160 m apresenta deslocamento transversal de 760 m entre o comando de leme e a posição em que o rumo mudou 180°. Qual avaliação é correta?",
+      "options": [
+        { "key": "A", "text": "O valor é o avanço: 4,75 L, acima do limite." },
+        { "key": "B", "text": "O valor é o diâmetro de giro estacionário e não possui limite." },
+        { "key": "C", "text": "O valor é o transfer a 90°: 5,0 L." },
+        { "key": "D", "text": "O valor não pode ser normalizado pelo comprimento." },
+        { "key": "E", "text": "É o diâmetro tático: 4,75 L, portanto atende ao limite máximo de 5,0 L." }
+      ],
+      "correct_answer": "E",
+      "explanation": "A MSC.137(76) define o diâmetro tático como a distância perpendicular ao rumo inicial quando a proa mudou 180°. A razão 760/160 = 4,75 L atende ao máximo de 5 L.",
+      "source": { "author": "INTERNATIONAL MARITIME ORGANIZATION (IMO)", "title": "Standards for Ship Manoeuvrability", "edition": "Resolution MSC.137(76), 4 Dec. 2002", "locator": "Annex, §§ 4.2.4 and 5.3.1 — Tactical diameter and turning ability, pp. 3 and 5" },
+      "provenance": { "technical_audit": { "baseline_commit": "b776c52c815da986839586bfa27e8082e3287586", "reason": "individual-source-audit-lote-109", "reviewed_on": "2026-11-29" } }
+    },
+    {
+      "id": "MAN-647",
+      "question": "No teste 10°/10° iniciado com leme a boreste, qual sequência descreve corretamente o segundo execute e a resposta subsequente?",
+      "options": [
+        { "key": "A", "text": "O leme é mantido a boreste até o navio completar 180°." },
+        { "key": "B", "text": "Ao atingir 10° de rumo, o leme é colocado a meio e não volta a ser usado." },
+        { "key": "C", "text": "Ao atingir 10° de desvio, o leme é invertido para 10° a bombordo; o navio ainda guina por algum tempo no sentido inicial, com taxa decrescente, antes de responder ao leme invertido." },
+        { "key": "D", "text": "O leme é invertido somente quando a taxa de guinada chega exatamente a zero." },
+        { "key": "E", "text": "O segundo execute exige 20° de leme e 20° de desvio." }
+      ],
+      "correct_answer": "C",
+      "explanation": "Na variante 10°/10°, o leme é invertido quando o rumo alcança 10° de desvio. A inércia faz o navio continuar inicialmente no mesmo sentido, embora com taxa de guinada decrescente, até iniciar a guinada oposta.",
+      "source": { "author": "INTERNATIONAL MARITIME ORGANIZATION (IMO)", "title": "Standards for Ship Manoeuvrability", "edition": "Resolution MSC.137(76), 4 Dec. 2002", "locator": "Annex, § 4.2.6.2–.3 — 10°/10° zig-zag procedure, pp. 3–4" },
+      "provenance": { "technical_audit": { "baseline_commit": "b776c52c815da986839586bfa27e8082e3287586", "reason": "individual-source-audit-lote-109", "reviewed_on": "2026-11-29" } }
+    },
+    {
+      "id": "MAN-648",
+      "question": "No teste 10°/10°, o segundo execute ocorre a 10° de desvio, mas o navio continua guinando até alcançar 18° antes de inverter a tendência. Qual é o primeiro ângulo de overshoot?",
+      "options": [
+        { "key": "A", "text": "18°" },
+        { "key": "B", "text": "10°" },
+        { "key": "C", "text": "8°" },
+        { "key": "D", "text": "28°" },
+        { "key": "E", "text": "0°" }
+      ],
+      "correct_answer": "C",
+      "explanation": "O primeiro overshoot é o desvio adicional após o segundo execute. O navio passou do execute em 10° ao máximo de 18°, portanto o overshoot é 18°−10° = 8°.",
+      "source": { "author": "INTERNATIONAL MARITIME ORGANIZATION (IMO)", "title": "Standards for Ship Manoeuvrability", "edition": "Resolution MSC.137(76), 4 Dec. 2002", "locator": "Annex, § 4.2.7 — First overshoot angle, p. 4" },
+      "provenance": { "technical_audit": { "baseline_commit": "b776c52c815da986839586bfa27e8082e3287586", "reason": "individual-source-audit-lote-109", "reviewed_on": "2026-11-29" } }
+    },
+    {
+      "id": "MAN-649",
+      "question": "Após uma perturbação momentânea e sem ação de controle, o navio termina novamente em trajetória retilínea, porém com direção diferente da trajetória original. Qual classificação do PNA corresponde a esse resultado?",
+      "options": [
+        { "key": "A", "text": "Estabilidade posicional, pois voltou exatamente à mesma linha." },
+        { "key": "B", "text": "Estabilidade em linha reta, pois recuperou uma trajetória retilínea, mas não preservou sua direção." },
+        { "key": "C", "text": "Estabilidade direcional, pois preservou obrigatoriamente o rumo original." },
+        { "key": "D", "text": "Instabilidade transversal estática." },
+        { "key": "E", "text": "Ausência de qualquer forma de estabilidade." }
+      ],
+      "correct_answer": "B",
+      "explanation": "Na hierarquia do PNA, a estabilidade em linha reta conserva apenas o caráter retilíneo da trajetória final. A estabilidade direcional também exigiria conservar a direção; a posicional exigiria retornar à mesma linha transversal.",
+      "source": { "author": "LEWIS, Edward V.", "title": "Principles of Naval Architecture, Volume III — Motions in Waves and Controllability", "edition": "Second Revision, 1989", "locator": "Chapter IX, § 3.1 — Definitions of Motion Stability, pp. 204–205, Fig. 3" },
+      "provenance": { "technical_audit": { "baseline_commit": "b776c52c815da986839586bfa27e8082e3287586", "reason": "individual-source-audit-lote-109", "reviewed_on": "2026-11-29" } }
+    },
+    {
+      "id": "MAN-650",
+      "question": "Em um ensaio espiral direto, o operador muda o leme a cada 60 s sem esperar que a taxa de guinada estabilize. Surge um laço inclinado que sugere instabilidade. Qual conclusão técnica é correta?",
+      "options": [
+        { "key": "A", "text": "O laço comprova instabilidade, independentemente do tempo de estabilização." },
+        { "key": "B", "text": "A taxa de guinada não precisa entrar em regime em nenhum ponto do ensaio." },
+        { "key": "C", "text": "O ensaio espiral exige parar o navio entre cada ângulo de leme." },
+        { "key": "D", "text": "O intervalo insuficiente pode produzir histerese espúria e falsa indicação de instabilidade; é preciso manter cada ângulo até atingir condição aproximadamente estacionária." },
+        { "key": "E", "text": "A única correção possível é inverter permanentemente o propulsor." }
+      ],
+      "correct_answer": "D",
+      "explanation": "O PNA mostra que tempos fixos insuficientes entre deflexões podem criar um laço aparente mesmo em navio estável. Cada ponto requer tempo bastante para a taxa de guinada atingir regime; caso contrário, o resultado não diagnostica corretamente a estabilidade.",
+      "source": { "author": "LEWIS, Edward V.", "title": "Principles of Naval Architecture, Volume III — Motions in Waves and Controllability", "edition": "Second Revision, 1989", "locator": "Chapter IX, § 4.3 — The Dieudonné Spiral Maneuver, pp. 211–213, Fig. 15" },
+      "provenance": { "technical_audit": { "baseline_commit": "b776c52c815da986839586bfa27e8082e3287586", "reason": "individual-source-audit-lote-109", "reviewed_on": "2026-11-29" } }
+    }
+  ]
+}
