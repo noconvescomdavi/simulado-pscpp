@@ -1,0 +1,130 @@
+{
+  "questions": [
+    {
+      "id": "MAN-749",
+      "question": "Em manobra a pequena velocidade, por que elevar temporariamente a rotação do propulsor pode aumentar a ação de um leme convencional situado em sua esteira?",
+      "options": [{"key":"A","text":"Porque a rotação elimina a necessidade de ângulo de leme e produz apenas força longitudinal."},{"key":"B","text":"Porque aumenta a velocidade do escoamento sobre o leme e, com ela, a pressão dinâmica e a força de governo."},{"key":"C","text":"Porque reduz a velocidade local da água a zero e transforma o leme em superfície hidrostática."},{"key":"D","text":"Porque desloca o centro de gravidade do navio para a popa."},{"key":"E","text":"Porque a força do leme independe da velocidade do escoamento e depende somente de sua área."}],
+      "correct_answer": "B",
+      "explanation": "Bertram observa que um leme fora da esteira do propulsor é ineficaz com velocidade pequena ou nula. Quando o leme está no jato, elevar temporariamente a rotação aumenta a velocidade local sobre sua superfície e, portanto, a força hidrodinâmica disponível para governar.",
+      "source": {"author":"BERTRAM, Volker","title":"Practical Ship Hydrodynamics","edition":"2nd ed., 2012","locator":"Chapter 6, § 6.4.1 — General Remarks and Definitions, pp. 270–272"},
+      "provenance": {"technical_audit":{"baseline_commit":"6a2b5a63bdce49335af48d195f78e251763d58cc","reason":"individual-source-audit-lote-117","reviewed_on":"2026-11-30"}}
+    },
+    {
+      "id": "MAN-750",
+      "question": "Como deve ser executada a prova de círculo de giro definida na Resolução IMO MSC.137(76)?",
+      "options": [{"key":"A","text":"Somente para boreste, com 10° de leme e navio inicialmente parado."},{"key":"B","text":"Com máquinas a ré e leme a meio durante toda a prova."},{"key":"C","text":"Em qualquer rumo de aproximação, ainda que a guinada inicial não esteja estabilizada."},{"key":"D","text":"Para ambos os bordos, com 35° de leme ou o máximo admissível à velocidade de prova, após aproximação estabilizada com razão de guinada nula."},{"key":"E","text":"Alternando sucessivamente 10° de leme para cada bordo a cada desvio de 10° do rumo."}],
+      "correct_answer": "D",
+      "explanation": "A resolução define círculos de giro para boreste e bombordo, usando 35° de leme ou o maior ângulo permitido na velocidade de prova. A ordem é dada após aproximação em movimento retilíneo uniforme, com razão de guinada nula.",
+      "source": {"author":"INTERNATIONAL MARITIME ORGANIZATION","title":"Resolution MSC.137(76) — Standards for Ship Manoeuvrability","edition":"Adopted 4 December 2002","locator":"Annex, § 4.2.2, p. 3"},
+      "provenance": {"technical_audit":{"baseline_commit":"6a2b5a63bdce49335af48d195f78e251763d58cc","reason":"individual-source-audit-lote-117","reviewed_on":"2026-11-30"}}
+    },
+    {
+      "id": "MAN-751",
+      "question": "Na terminologia da Resolução IMO MSC.137(76), o que é o avanço medido na prova de giro?",
+      "options": [{"key":"A","text":"A distância transversal entre a trajetória original e a posição do navio ao completar 180° de mudança de rumo."},{"key":"B","text":"O comprimento total da trajetória percorrida até o navio parar."},{"key":"C","text":"A distância lateral medida quando o rumo muda 90°."},{"key":"D","text":"A distância, na direção do rumo original, percorrida pelo ponto a meia-nau desde a ordem de leme até a mudança de rumo de 90°."},{"key":"E","text":"A distância longitudinal percorrida entre duas ordens consecutivas do ensaio de zigue-zague."}],
+      "correct_answer": "D",
+      "explanation": "O avanço é uma medida longitudinal referida ao rumo original: acompanha-se o ponto a meia-nau desde o instante da ordem de leme até o momento em que o rumo do navio mudou 90°.",
+      "source": {"author":"INTERNATIONAL MARITIME ORGANIZATION","title":"Resolution MSC.137(76) — Standards for Ship Manoeuvrability","edition":"Adopted 4 December 2002","locator":"Annex, § 4.2.3, p. 3"},
+      "provenance": {"technical_audit":{"baseline_commit":"6a2b5a63bdce49335af48d195f78e251763d58cc","reason":"individual-source-audit-lote-117","reviewed_on":"2026-11-30"}}
+    },
+    {
+      "id": "MAN-752",
+      "question": "Como a Resolução IMO MSC.137(76) define o diâmetro tático?",
+      "options": [{"key":"A","text":"Como o raio instantâneo medido quando o navio muda 90° de rumo."},{"key":"B","text":"Como a distância total navegada ao longo da curva até completar uma volta."},{"key":"C","text":"Como a distância, no rumo original, até a mudança de 90°."},{"key":"D","text":"Como a distância, perpendicular ao rumo original, entre a posição da ordem de leme e a posição do ponto a meia-nau após 180° de mudança de rumo."},{"key":"E","text":"Como a largura máxima da esteira deixada pelo propulsor durante a prova."}],
+      "correct_answer": "D",
+      "explanation": "O diâmetro tático é a transferência transversal alcançada quando o rumo já mudou 180°. A medida é feita perpendicularmente ao rumo original, a partir da posição em que foi dada a ordem de leme.",
+      "source": {"author":"INTERNATIONAL MARITIME ORGANIZATION","title":"Resolution MSC.137(76) — Standards for Ship Manoeuvrability","edition":"Adopted 4 December 2002","locator":"Annex, § 4.2.4, p. 3"},
+      "provenance": {"technical_audit":{"baseline_commit":"6a2b5a63bdce49335af48d195f78e251763d58cc","reason":"individual-source-audit-lote-117","reviewed_on":"2026-11-30"}}
+    },
+    {
+      "id": "MAN-753",
+      "question": "Qual sequência caracteriza a prova de zigue-zague segundo a Resolução IMO MSC.137(76)?",
+      "options": [{"key":"A","text":"Aplicar alternadamente um ângulo conhecido de leme para cada bordo quando o navio atingir um desvio conhecido do rumo inicial."},{"key":"B","text":"Manter 35° de leme para um bordo até completar 360° e repetir para o outro."},{"key":"C","text":"Dar máquina toda a ré e manter o leme a meio até a parada."},{"key":"D","text":"Variar continuamente o leme sem esperar que o navio alcance qualquer ângulo de rumo."},{"key":"E","text":"Manter o mesmo ângulo de leme para o mesmo bordo em todas as execuções."}],
+      "correct_answer": "A",
+      "explanation": "No zigue-zague, um ângulo especificado de leme é aplicado alternadamente para boreste e bombordo. Cada reversão é comandada quando se alcança o desvio de rumo especificado em relação ao rumo inicial.",
+      "source": {"author":"INTERNATIONAL MARITIME ORGANIZATION","title":"Resolution MSC.137(76) — Standards for Ship Manoeuvrability","edition":"Adopted 4 December 2002","locator":"Annex, §§ 4.2.5–4.2.6, p. 3"},
+      "provenance": {"technical_audit":{"baseline_commit":"6a2b5a63bdce49335af48d195f78e251763d58cc","reason":"individual-source-audit-lote-117","reviewed_on":"2026-11-30"}}
+    },
+    {
+      "id": "MAN-754",
+      "question": "No ensaio de zigue-zague 10°/10°, o que a IMO denomina primeiro ângulo de ultrapassagem (first overshoot angle)?",
+      "options": [{"key":"A","text":"O ângulo de leme aplicado na primeira ordem do ensaio."},{"key":"B","text":"O desvio de rumo existente antes da primeira ordem de leme."},{"key":"C","text":"O desvio adicional de rumo além de 10° que ocorre depois da segunda ordem, até a guinada inverter de sentido."},{"key":"D","text":"A diferença entre os ângulos máximos de leme admissíveis a boreste e bombordo."},{"key":"E","text":"O ângulo total descrito pelo navio até completar uma volta."}],
+      "correct_answer": "C",
+      "explanation": "Depois que o rumo atinge 10° e o leme é invertido, o navio ainda continua guinando por algum tempo. O primeiro overshoot é o ângulo adicional além desses 10°, medido até a razão de guinada mudar de sinal.",
+      "source": {"author":"INTERNATIONAL MARITIME ORGANIZATION","title":"Resolution MSC.137(76) — Standards for Ship Manoeuvrability","edition":"Adopted 4 December 2002","locator":"Annex, §§ 4.2.6–4.2.7, pp. 3–4"},
+      "provenance": {"technical_audit":{"baseline_commit":"6a2b5a63bdce49335af48d195f78e251763d58cc","reason":"individual-source-audit-lote-117","reviewed_on":"2026-11-30"}}
+    },
+    {
+      "id": "MAN-755",
+      "question": "Na curva obtida pela manobra espiral de Dieudonné, qual resultado indica estabilidade direcional com os controles fixos?",
+      "options": [{"key":"A","text":"Uma grande malha de histerese, com diferentes razões de guinada para o mesmo ângulo de leme."},{"key":"B","text":"Ausência de razão de guinada para qualquer ângulo de leme."},{"key":"C","text":"Uma curva fechada cuja largura aumenta a cada passagem pelo leme a meio."},{"key":"D","text":"Razão de guinada independente do ângulo de leme aplicado."},{"key":"E","text":"Uma relação de valor único entre ângulo de leme e razão de guinada permanente, sem malha de histerese."}],
+      "correct_answer": "E",
+      "explanation": "No diagrama da espiral, um navio estável apresenta uma única razão de guinada permanente para cada ângulo de leme. Uma malha de histerese, ao contrário, caracteriza instabilidade, e sua largura e altura indicam o grau dessa instabilidade.",
+      "source": {"author":"LEWIS, Edward V. (ed.)","title":"Principles of Naval Architecture, Volume III — Motions in Waves and Controllability","edition":"Second Revision, 1989","locator":"Chapter IX, § 4.3 — The Dieudonné Spiral Maneuver, pp. 211–213"},
+      "provenance": {"technical_audit":{"baseline_commit":"6a2b5a63bdce49335af48d195f78e251763d58cc","reason":"individual-source-audit-lote-117","reviewed_on":"2026-11-30"}}
+    },
+    {
+      "id": "MAN-756",
+      "question": "Qual procedimento pertence à manobra espiral direta de Dieudonné descrita no PNA Volume III?",
+      "options": [{"key":"A","text":"Aplicar toda força a ré e medir somente a distância de parada."},{"key":"B","text":"Alternar 10° de leme sempre que o rumo desviar 10°, sem aguardar condição permanente."},{"key":"C","text":"Manter cada ângulo de leme até obter razão de guinada permanente, reduzi-lo em pequenos incrementos, varrer os dois bordos e plotar razão de guinada contra ângulo de leme."},{"key":"D","text":"Manter 35° de leme até completar um círculo e medir apenas o diâmetro tático."},{"key":"E","text":"Travar o leme a meio e variar exclusivamente a rotação do propulsor."}],
+      "correct_answer": "C",
+      "explanation": "A manobra começa com o navio estabilizado. Para cada ângulo de leme, aguarda-se a razão de guinada permanente; o ângulo é então reduzido em incrementos, a sequência atravessa ambos os bordos e retorna, permitindo construir a curva e detectar eventual histerese.",
+      "source": {"author":"LEWIS, Edward V. (ed.)","title":"Principles of Naval Architecture, Volume III — Motions in Waves and Controllability","edition":"Second Revision, 1989","locator":"Chapter IX, § 4.3 — The Dieudonné Spiral Maneuver, pp. 211–213"},
+      "provenance": {"technical_audit":{"baseline_commit":"6a2b5a63bdce49335af48d195f78e251763d58cc","reason":"individual-source-audit-lote-117","reviewed_on":"2026-11-30"}}
+    },
+    {
+      "id": "MAN-757",
+      "question": "Na análise de uma parada com potência a ré, quais forças e inércias determinam a desaceleração longitudinal do navio?",
+      "options": [{"key":"A","text":"Somente a resistência do ar e a massa estrutural, sem participação do propulsor."},{"key":"B","text":"A resistência do casco e o empuxo a ré atuam para desacelerar, enquanto a inércia envolve a massa do navio acrescida da massa adicionada longitudinal."},{"key":"C","text":"Apenas o empuxo a vante, porque a resistência do casco deixa de existir."},{"key":"D","text":"Somente a massa adicionada transversal e o momento de guinada."},{"key":"E","text":"A desaceleração independe da massa efetiva e é sempre constante."}],
+      "correct_answer": "B",
+      "explanation": "Durante a parada, resistência do casco e empuxo produzido para ré contribuem para reduzir a velocidade de avanço. Essas forças vencem a inércia associada à massa do navio e à massa adicionada na direção longitudinal.",
+      "source": {"author":"LEWIS, Edward V. (ed.)","title":"Principles of Naval Architecture, Volume III — Motions in Waves and Controllability","edition":"Second Revision, 1989","locator":"Chapter IX, § 10.3 — Stopping Distances, pp. 263–266"},
+      "provenance": {"technical_audit":{"baseline_commit":"6a2b5a63bdce49335af48d195f78e251763d58cc","reason":"individual-source-audit-lote-117","reviewed_on":"2026-11-30"}}
+    },
+    {
+      "id": "MAN-758",
+      "question": "Qual relação física governa a aceleração longitudinal de um navio, conforme o PNA Volume III?",
+      "options": [{"key":"A","text":"A aceleração é a soma do empuxo e da resistência dividida apenas pela massa estrutural."},{"key":"B","text":"A aceleração depende exclusivamente da rotação do eixo, sem influência da resistência."},{"key":"C","text":"A resistência auxilia o empuxo na aceleração a vante."},{"key":"D","text":"A massa adicionada não participa de movimentos longitudinais não permanentes."},{"key":"E","text":"A força aceleradora é o empuxo líquido disponível menos a resistência, e atua sobre a massa do navio acrescida da massa adicionada longitudinal."}],
+      "correct_answer": "E",
+      "explanation": "Em cada velocidade, a diferença entre o empuxo líquido disponível e a resistência é a força que acelera o navio. A massa efetiva inclui a massa do próprio navio e a parcela de água acelerada com ele, representada pela massa adicionada longitudinal.",
+      "source": {"author":"LEWIS, Edward V. (ed.)","title":"Principles of Naval Architecture, Volume III — Motions in Waves and Controllability","edition":"Second Revision, 1989","locator":"Chapter IX, § 10.2 — Acceleration Times and Distances, pp. 260–263"},
+      "provenance": {"technical_audit":{"baseline_commit":"6a2b5a63bdce49335af48d195f78e251763d58cc","reason":"individual-source-audit-lote-117","reviewed_on":"2026-11-30"}}
+    },
+    {
+      "id": "MAN-759",
+      "question": "No tratamento do PNA Volume III, o que caracteriza a marcha a ré (backing) a partir do repouso?",
+      "options": [{"key":"A","text":"É a desaceleração a vante feita sem qualquer empuxo do propulsor."},{"key":"B","text":"É a aceleração do navio do repouso para velocidade a ré; o propulsor opera com ângulo de ataque negativo e produz empuxo para ré."},{"key":"C","text":"É um ensaio de giro com 35° de leme e máquina a vante."},{"key":"D","text":"É o movimento residual a vante com propulsor em moinho livre."},{"key":"E","text":"É a manutenção do navio parado com empuxo a vante igual à resistência."}],
+      "correct_answer": "B",
+      "explanation": "O PNA separa backing de stopping e coasting. Na marcha a ré, o navio é acelerado do repouso para uma velocidade ou distância a ré, e as pás trabalham em condição de ângulo de ataque negativo para gerar empuxo nesse sentido.",
+      "source": {"author":"LEWIS, Edward V. (ed.)","title":"Principles of Naval Architecture, Volume III — Motions in Waves and Controllability","edition":"Second Revision, 1989","locator":"Chapter IX, §§ 10.1 and 10.9 — Introduction; Backing, pp. 260, 271–273"},
+      "provenance": {"technical_audit":{"baseline_commit":"6a2b5a63bdce49335af48d195f78e251763d58cc","reason":"individual-source-audit-lote-117","reviewed_on":"2026-11-30"}}
+    },
+    {
+      "id": "MAN-760",
+      "question": "Qual conjunto reúne condições de prova prescritas pela Resolução IMO MSC.137(76) para avaliar a manobrabilidade?",
+      "options": [{"key":"A","text":"Água rasa, vento forte, navio em lastro e qualquer velocidade de aproximação."},{"key":"B","text":"Somente uma execução para um bordo, com trim livre e razão de guinada inicial não controlada."},{"key":"C","text":"Água restrita, corrente transversal deliberada e deslocamento mínimo de serviço."},{"key":"D","text":"Água profunda e irrestrita, ambiente calmo, plena carga na linha de verão e sem trim, aproximação estabilizada e provas pertinentes para ambos os bordos."},{"key":"E","text":"Qualquer condição ambiental, desde que os resultados sejam medidos por GPS."}],
+      "correct_answer": "D",
+      "explanation": "A norma busca resultados comparáveis: água profunda e sem restrições, condições ambientais calmas, navio em plena carga na linha de verão e sem trim, aproximação estabilizada e execução das manobras aplicáveis para boreste e bombordo.",
+      "source": {"author":"INTERNATIONAL MARITIME ORGANIZATION","title":"Resolution MSC.137(76) — Standards for Ship Manoeuvrability","edition":"Adopted 4 December 2002","locator":"Annex, §§ 4.2.1 and 5.2, pp. 3–5"},
+      "provenance": {"technical_audit":{"baseline_commit":"6a2b5a63bdce49335af48d195f78e251763d58cc","reason":"individual-source-audit-lote-117","reviewed_on":"2026-11-30"}}
+    },
+    {
+      "id": "MAN-761",
+      "question": "Qual alternativa apresenta corretamente critérios numéricos da Resolução IMO MSC.137(76)?",
+      "options": [{"key":"A","text":"Avanço máximo de 5,5L, diâmetro tático máximo de 6L e parada sempre limitada a 10L."},{"key":"B","text":"Avanço máximo de 4L, diâmetro tático máximo de 4,5L e nenhuma limitação para a parada."},{"key":"C","text":"Avanço máximo de 5L e diâmetro tático máximo de 4,5L; a parada pode exceder 20L."},{"key":"D","text":"Avanço e diâmetro tático sem limites, desde que os ângulos de ultrapassagem sejam inferiores a 30°."},{"key":"E","text":"Avanço máximo de 4,5L, diâmetro tático máximo de 5L e alcance de parada em toda força a ré máximo de 15L, admitida modificação administrativa que nunca exceda 20L."}],
+      "correct_answer": "E",
+      "explanation": "A IMO limita o avanço a 4,5 comprimentos e o diâmetro tático a 5 comprimentos. Para a parada em toda força a ré, o alcance longitudinal é limitado a 15L; se a Administração modificar esse valor por características especiais, o limite não pode superar 20L.",
+      "source": {"author":"INTERNATIONAL MARITIME ORGANIZATION","title":"Resolution MSC.137(76) — Standards for Ship Manoeuvrability","edition":"Adopted 4 December 2002","locator":"Annex, § 5.3.2 and § 5.3.4, pp. 5–6"},
+      "provenance": {"technical_audit":{"baseline_commit":"6a2b5a63bdce49335af48d195f78e251763d58cc","reason":"individual-source-audit-lote-117","reviewed_on":"2026-11-30"}}
+    },
+    {
+      "id": "MAN-762",
+      "question": "Em que situação o vento tende a comprometer mais o controle direcional de um navio, segundo o PNA Volume III?",
+      "options": [{"key":"A","text":"Quando a velocidade do navio é pequena em relação ao vento relativo, sobretudo com grande área vélica, braço aerodinâmico e coeficientes de arrasto elevados."},{"key":"B","text":"Somente em alta velocidade, pois em baixa velocidade o vento não produz força nem momento."},{"key":"C","text":"Apenas quando o navio não possui área acima da linha d’água."},{"key":"D","text":"Quando a velocidade relativa do vento é nula, independentemente da geometria do navio."},{"key":"E","text":"Exclusivamente em marcha a ré, sem relação com área vélica ou posição do centro aerodinâmico."}],
+      "correct_answer": "A",
+      "explanation": "O PNA destaca que até vento moderado pode dificultar o controle de um navio lento, porque cresce a razão entre vento relativo e velocidade do navio. As forças e o momento aumentam ainda com a área projetada acima d’água, o braço em relação ao centro de gravidade e os coeficientes aerodinâmicos.",
+      "source": {"author":"LEWIS, Edward V. (ed.)","title":"Principles of Naval Architecture, Volume III — Motions in Waves and Controllability","edition":"Second Revision, 1989","locator":"Chapter IX, § 12.2 — Dynamic Behavior in Wind, pp. 277–279"},
+      "provenance": {"technical_audit":{"baseline_commit":"6a2b5a63bdce49335af48d195f78e251763d58cc","reason":"individual-source-audit-lote-117","reviewed_on":"2026-11-30"}}
+    }
+  ]
+}
