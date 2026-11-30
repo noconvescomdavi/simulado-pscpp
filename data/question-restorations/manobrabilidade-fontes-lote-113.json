@@ -1,0 +1,130 @@
+{
+  "questions": [
+    {
+      "id": "MAN-693",
+      "question": "Mantida a mesma força transversal produzida por um leme de popa, o que ocorre com o momento de guinada quando aumenta a distância longitudinal entre o ponto de aplicação dessa força e a origem de referência do navio?",
+      "options": [{"key":"A","text":"O momento aumenta, pois resulta do produto da força pelo braço longitudinal."},{"key":"B","text":"O momento diminui necessariamente à metade."},{"key":"C","text":"O momento permanece nulo, qualquer que seja o braço."},{"key":"D","text":"Apenas a força longitudinal é alterada."},{"key":"E","text":"A distância longitudinal não participa do momento de guinada."}],
+      "correct_answer": "A",
+      "explanation": "O PNA decompõe a ação do leme em forças e momentos. Uma força transversal aplicada afastada da origem produz momento de guinada proporcional ao respectivo braço longitudinal; para a mesma força, aumentar o braço aumenta o módulo do momento.",
+      "source": {"author":"LEWIS, Edward V.","title":"Principles of Naval Architecture, Volume III — Motions in Waves and Controllability","edition":"Second Revision, 1989","locator":"Chapter IX, § 14.1 — Geometry, Forces, and Moments, pp. 291–293"},
+      "provenance": {"technical_audit":{"baseline_commit":"fa2ec2d3fb6b7e8d4674cc7369789efebc2d8445","reason":"individual-source-audit-lote-113","reviewed_on":"2026-11-29"}}
+    },
+    {
+      "id": "MAN-694",
+      "question": "Para dois lemes geometricamente semelhantes, submetidos ao mesmo ângulo de ataque e sem mudança das demais condições, qual tendência o PNA associa ao aumento da razão de aspecto efetiva?",
+      "options": [{"key":"A","text":"Redução do escoamento transversal pelas extremidades e aumento da sustentação gerada para o mesmo ângulo de ataque."},{"key":"B","text":"Desaparecimento de toda força hidrodinâmica."},{"key":"C","text":"Aumento obrigatório do arrasto sem alteração da sustentação."},{"key":"D","text":"Conversão da sustentação em pressão hidrostática."},{"key":"E","text":"Independência completa entre razão de aspecto e curva de sustentação."}],
+      "correct_answer": "A",
+      "explanation": "Em uma superfície de razão de aspecto finita, o escoamento transversal pelas extremidades torna o campo tridimensional. O PNA afirma que esse efeito cresce quando o vão diminui e reduz a sustentação para um mesmo ângulo; portanto, maior razão de aspecto efetiva tende ao efeito oposto.",
+      "source": {"author":"LEWIS, Edward V.","title":"Principles of Naval Architecture, Volume III — Motions in Waves and Controllability","edition":"Second Revision, 1989","locator":"Chapter IX, § 14.4 — Effect of Aspect Ratio, pp. 298–302"},
+      "provenance": {"technical_audit":{"baseline_commit":"fa2ec2d3fb6b7e8d4674cc7369789efebc2d8445","reason":"individual-source-audit-lote-113","reviewed_on":"2026-11-29"}}
+    },
+    {
+      "id": "MAN-695",
+      "question": "Por que, em ensaios de modelo de um navio de um hélice e um leme situado na esteira acelerada do propulsor, deve-se reproduzir adequadamente a razão de escorregamento do hélice?",
+      "options": [{"key":"A","text":"Porque o leme deixa de receber qualquer escoamento quando o hélice gira."},{"key":"B","text":"Porque a velocidade local na esteira do hélice governa a força do leme; escorregamento incorreto pode superestimar sua força e seu momento."},{"key":"C","text":"Porque a razão de escorregamento altera somente a resistência aerodinâmica."},{"key":"D","text":"Porque o leme passa a atuar apenas por pressão hidrostática."},{"key":"E","text":"Porque a força do leme é independente do quadrado da velocidade local."}],
+      "correct_answer": "B",
+      "explanation": "O PNA mostra que um hélice de modelo excessivamente carregado acelera demasiadamente o escoamento que alcança o leme. Se a razão de escorregamento não for representativa, a força e o momento do leme no modelo podem ficar maiores que os correspondentes em escala real.",
+      "source": {"author":"LEWIS, Edward V.","title":"Principles of Naval Architecture, Volume III — Motions in Waves and Controllability","edition":"Second Revision, 1989","locator":"Chapter IX, § 7.2 — Scale Effects in Free-Running Tests, pp. 216–217; § 14.3 — Scale Effect on Control Surfaces, pp. 297–298"},
+      "provenance": {"technical_audit":{"baseline_commit":"fa2ec2d3fb6b7e8d4674cc7369789efebc2d8445","reason":"individual-source-audit-lote-113","reviewed_on":"2026-11-29"}}
+    },
+    {
+      "id": "MAN-696",
+      "question": "Um navio está parado ou avança muito lentamente, mas aumenta a rotação do hélice situado imediatamente a vante do leme. Qual resultado é compatível com Bertram?",
+      "options": [{"key":"A","text":"O leme perde necessariamente toda força por faltar velocidade do navio."},{"key":"B","text":"A rotação do hélice não altera o escoamento que chega ao leme."},{"key":"C","text":"A esteira acelerada do hélice pode gerar força substancial no leme, mesmo com pequena velocidade do navio."},{"key":"D","text":"Somente a pressão hidrostática passa a governar o leme."},{"key":"E","text":"A força do leme é inversamente proporcional ao quadrado da velocidade local."}],
+      "correct_answer": "C",
+      "explanation": "Bertram registra que o leme colocado na esteira do hélice recebe velocidade local aumentada e que sua força varia com o quadrado dessa velocidade. Por isso, elevar a rotação pode conservar força de governo substancial em navio parado ou lento.",
+      "source": {"author":"BERTRAM, Volker","title":"Practical Ship Hydrodynamics","edition":"2nd ed., 2012","locator":"Chapter 6, § 6.4.5 — Propeller–Rudder Interaction, pp. 283–288, especially pp. 283–284"},
+      "provenance": {"technical_audit":{"baseline_commit":"fa2ec2d3fb6b7e8d4674cc7369789efebc2d8445","reason":"individual-source-audit-lote-113","reviewed_on":"2026-11-29"}}
+    },
+    {
+      "id": "MAN-697",
+      "question": "Um navio abrangido pela MSC.137(76) sofre alteração estrutural que pode influenciar suas características de manobra. O que a norma exige quanto aos padrões de manobrabilidade?",
+      "options": [{"key":"A","text":"Nova verificação apenas se o comprimento ultrapassar 200 m."},{"key":"B","text":"A continuidade da conformidade deve ser verificada quando reparos, alterações ou modificações puderem influenciar a manobrabilidade."},{"key":"C","text":"Nenhuma verificação após a entrega do navio."},{"key":"D","text":"Somente inspeção visual do aparelho de governo."},{"key":"E","text":"Dispensa automática para navios-tanque químicos e gaseiros."}],
+      "correct_answer": "B",
+      "explanation": "O item 3.2 determina verificar a continuidade da conformidade dos navios abrangidos que passem por reparos, alterações ou modificações capazes de influenciar suas características de manobra. A abrangência geral consta do item 3.1.",
+      "source": {"author":"INTERNATIONAL MARITIME ORGANIZATION","title":"Resolution MSC.137(76) — Standards for Ship Manoeuvrability","edition":"adopted 4 December 2002","locator":"Annex, §§ 3.1–3.2, p. 2"},
+      "provenance": {"technical_audit":{"baseline_commit":"fa2ec2d3fb6b7e8d4674cc7369789efebc2d8445","reason":"individual-source-audit-lote-113","reviewed_on":"2026-11-29"}}
+    },
+    {
+      "id": "MAN-698",
+      "question": "Em uma curva para bombordo, o navio parte no rumo 000° e, ao atingir 270°, o ponto de referência está 370 m ao norte e 180 m a oeste do ponto em que se ordenou o leme. Qual é o avanço definido pela MSC.137(76)?",
+      "options": [{"key":"A","text":"370 m."},{"key":"B","text":"180 m."},{"key":"C","text":"550 m."},{"key":"D","text":"190 m."},{"key":"E","text":"A distância radial de 411,5 m."}],
+      "correct_answer": "A",
+      "explanation": "O avanço é a distância percorrida na direção do rumo original desde a ordem de leme até a mudança de rumo de 90°. Partindo para o norte, a componente na direção original é 370 m; os 180 m a oeste representam a transferência.",
+      "source": {"author":"INTERNATIONAL MARITIME ORGANIZATION","title":"Resolution MSC.137(76) — Standards for Ship Manoeuvrability","edition":"adopted 4 December 2002","locator":"Annex, § 4.2.3, p. 3"},
+      "provenance": {"technical_audit":{"baseline_commit":"fa2ec2d3fb6b7e8d4674cc7369789efebc2d8445","reason":"individual-source-audit-lote-113","reviewed_on":"2026-11-29"}}
+    },
+    {
+      "id": "MAN-699",
+      "question": "Um navio de comprimento L = 180 m apresenta diâmetro tático de 0,48 milha náutica. Considerando o limite da MSC.137(76), qual conclusão é correta?",
+      "options": [{"key":"A","text":"Não atende, pois o limite é 4,5 L."},{"key":"B","text":"Não atende, pois 0,48 milha equivale a 960 m."},{"key":"C","text":"Atende somente se o avanço for superior a 5 L."},{"key":"D","text":"Não é possível comparar milha náutica com comprimento do navio."},{"key":"E","text":"Atende: 0,48 milha equivale a cerca de 889 m, ou 4,94 L, dentro do máximo de 5 L."}],
+      "correct_answer": "E",
+      "explanation": "0,48 × 1.852 = 888,96 m; dividindo por 180 m, obtém-se aproximadamente 4,94 L. A MSC.137(76) limita o diâmetro tático a 5 L, enquanto 4,5 L é o limite distinto aplicável ao avanço.",
+      "source": {"author":"INTERNATIONAL MARITIME ORGANIZATION","title":"Resolution MSC.137(76) — Standards for Ship Manoeuvrability","edition":"adopted 4 December 2002","locator":"Annex, §§ 4.2.4 and 5.3.1, pp. 3 and 5"},
+      "provenance": {"technical_audit":{"baseline_commit":"fa2ec2d3fb6b7e8d4674cc7369789efebc2d8445","reason":"individual-source-audit-lote-113","reviewed_on":"2026-11-29"}}
+    },
+    {
+      "id": "MAN-700",
+      "question": "No ensaio de zigue-zague 10°/10° da MSC.137(76), qual grandeza determina o instante da segunda ordem de leme?",
+      "options": [{"key":"A","text":"A mudança do rumo sobre o fundo medida por GPS."},{"key":"B","text":"A mudança de proa indicada pelo giroscópio, ao atingir 10° em relação ao rumo inicial."},{"key":"C","text":"A transferência lateral igual a um comprimento."},{"key":"D","text":"A queda de velocidade para metade da inicial."},{"key":"E","text":"O diâmetro tático da curva anterior."}],
+      "correct_answer": "B",
+      "explanation": "O procedimento da MSC.137(76) usa a proa: após aplicar 10° de leme, a segunda ordem é dada quando a proa mudou 10° em relação à inicial. Não se usa o rumo sobre o fundo como gatilho desse passo.",
+      "source": {"author":"INTERNATIONAL MARITIME ORGANIZATION","title":"Resolution MSC.137(76) — Standards for Ship Manoeuvrability","edition":"adopted 4 December 2002","locator":"Annex, § 4.2.6.2, p. 4"},
+      "provenance": {"technical_audit":{"baseline_commit":"fa2ec2d3fb6b7e8d4674cc7369789efebc2d8445","reason":"individual-source-audit-lote-113","reviewed_on":"2026-11-29"}}
+    },
+    {
+      "id": "MAN-701",
+      "question": "No zigue-zague 10°/10°, um navio tem L/V = 20 s e primeiro ângulo de ultrapassagem de 16°. Como esse resultado se compara ao padrão da MSC.137(76)?",
+      "options": [{"key":"A","text":"Atende, pois o limite é sempre 20°."},{"key":"B","text":"Atende, pois o limite calculado é 16°."},{"key":"C","text":"Excede em 1° o limite de 15°, obtido por 5 + 0,5(L/V)."},{"key":"D","text":"Excede em 6° o limite de 10°."},{"key":"E","text":"Não há limite para L/V entre 10 s e 30 s."}],
+      "correct_answer": "C",
+      "explanation": "Para 10 s ≤ L/V < 30 s, o limite do primeiro ângulo de ultrapassagem é 5 + 0,5(L/V). Com L/V = 20 s, o máximo é 15°; o valor de 16° o ultrapassa em 1°.",
+      "source": {"author":"INTERNATIONAL MARITIME ORGANIZATION","title":"Resolution MSC.137(76) — Standards for Ship Manoeuvrability","edition":"adopted 4 December 2002","locator":"Annex, §§ 5.3.3.1.1–5.3.3.1.3, p. 5"},
+      "provenance": {"technical_audit":{"baseline_commit":"fa2ec2d3fb6b7e8d4674cc7369789efebc2d8445","reason":"individual-source-audit-lote-113","reviewed_on":"2026-11-29"}}
+    },
+    {
+      "id": "MAN-702",
+      "question": "Após pequena perturbação transversal, um navio mantém o leme fixo a meio. Qual comportamento caracteriza estabilidade retilínea com os controles fixos segundo o PNA?",
+      "options": [{"key":"A","text":"As velocidades transversal e angular crescem indefinidamente."},{"key":"B","text":"O navio precisa conservar exatamente a direção original."},{"key":"C","text":"As velocidades transversal e angular decaem e o navio retoma, eventualmente, uma nova trajetória retilínea."},{"key":"D","text":"O navio termina obrigatoriamente em curva de raio nulo."},{"key":"E","text":"A estabilidade depende apenas da velocidade do vento."}],
+      "correct_answer": "C",
+      "explanation": "Na solução linear apresentada pelo PNA, os dois índices de estabilidade negativos fazem as componentes transversal e de guinada tenderem a zero com o tempo. O navio volta a uma trajetória reta, que não precisa coincidir com a direção anterior à perturbação.",
+      "source": {"author":"LEWIS, Edward V.","title":"Principles of Naval Architecture, Volume III — Motions in Waves and Controllability","edition":"Second Revision, 1989","locator":"Chapter IX, §§ 4.1–4.2 — Stability Indexes and Stability Criterion, pp. 208–211"},
+      "provenance": {"technical_audit":{"baseline_commit":"fa2ec2d3fb6b7e8d4674cc7369789efebc2d8445","reason":"individual-source-audit-lote-113","reviewed_on":"2026-11-29"}}
+    },
+    {
+      "id": "MAN-703",
+      "question": "No ensaio espiral de Dieudonné, qual resultado indica instabilidade direcional com os controles fixos?",
+      "options": [{"key":"A","text":"Uma única relação linear sem laço nas proximidades da origem."},{"key":"B","text":"Velocidade angular nula para todo ângulo de leme."},{"key":"C","text":"Coincidência obrigatória entre avanço e diâmetro tático."},{"key":"D","text":"Um laço de histerese na relação entre ângulo de leme e velocidade angular estacionária."},{"key":"E","text":"Queda da rotação do hélice durante uma parada."}],
+      "correct_answer": "D",
+      "explanation": "O PNA usa a curva do ensaio espiral para distinguir estabilidade. Uma relação de valor único próxima à origem corresponde ao caso estável; o laço de histerese, cuja largura e altura medem o grau de instabilidade, caracteriza o caso instável.",
+      "source": {"author":"LEWIS, Edward V.","title":"Principles of Naval Architecture, Volume III — Motions in Waves and Controllability","edition":"Second Revision, 1989","locator":"Chapter IX, § 4.3 — The Dieudonné Spiral Maneuver, pp. 211–213"},
+      "provenance": {"technical_audit":{"baseline_commit":"fa2ec2d3fb6b7e8d4674cc7369789efebc2d8445","reason":"individual-source-audit-lote-113","reviewed_on":"2026-11-29"}}
+    },
+    {
+      "id": "MAN-704",
+      "question": "Durante uma parada em que o navio guina e percorre trajetória curva, quais grandezas o PNA considera especialmente úteis para descrever o deslocamento desde o início da manobra?",
+      "options": [{"key":"A","text":"As projeções longitudinal e transversal da trajetória, chamadas head reach e side reach."},{"key":"B","text":"Somente o comprimento total da trajetória curva."},{"key":"C","text":"Apenas o calado e a boca do navio."},{"key":"D","text":"Exclusivamente o diâmetro tático da curva de giro."},{"key":"E","text":"Somente a rotação instantânea do eixo."}],
+      "correct_answer": "A",
+      "explanation": "O PNA observa que a hipótese de parada retilínea frequentemente não se verifica. Quando há desvio, a distância segue a trajetória curva, mas suas projeções na direção inicial e na transversal — head reach e side reach — são índices de desempenho de maior interesse.",
+      "source": {"author":"LEWIS, Edward V.","title":"Principles of Naval Architecture, Volume III — Motions in Waves and Controllability","edition":"Second Revision, 1989","locator":"Chapter IX, § 10.1 — Introduction, p. 260"},
+      "provenance": {"technical_audit":{"baseline_commit":"fa2ec2d3fb6b7e8d4674cc7369789efebc2d8445","reason":"individual-source-audit-lote-113","reviewed_on":"2026-11-29"}}
+    },
+    {
+      "id": "MAN-705",
+      "question": "Na aceleração à vante, como o PNA define a força aceleradora disponível em uma determinada velocidade?",
+      "options": [{"key":"A","text":"Como a diferença entre o empuxo líquido disponível e a resistência do navio nessa velocidade."},{"key":"B","text":"Como a soma do peso do navio e da pressão atmosférica."},{"key":"C","text":"Como a resistência dividida pelo empuxo, sem considerar massa adicional."},{"key":"D","text":"Como uma constante independente da velocidade."},{"key":"E","text":"Como força exclusivamente transversal."}],
+      "correct_answer": "A",
+      "explanation": "O método apresentado no PNA toma, em cada velocidade, a diferença entre empuxo líquido disponível e resistência. Essa força não equilibrada, combinada com a massa do navio e a massa adicional longitudinal, determina a aceleração.",
+      "source": {"author":"LEWIS, Edward V.","title":"Principles of Naval Architecture, Volume III — Motions in Waves and Controllability","edition":"Second Revision, 1989","locator":"Chapter IX, § 10.2 — Acceleration Times, Distances, and Velocities, pp. 260–263, especially Fig. 57 and eq. (88)"},
+      "provenance": {"technical_audit":{"baseline_commit":"fa2ec2d3fb6b7e8d4674cc7369789efebc2d8445","reason":"individual-source-audit-lote-113","reviewed_on":"2026-11-29"}}
+    },
+    {
+      "id": "MAN-706",
+      "question": "Em marcha a ré ou durante a parada de um navio de um hélice direito, qual comportamento o PNA adverte que pode ocorrer, mesmo com o leme a meio?",
+      "options": [{"key":"A","text":"O navio mantém obrigatoriamente trajetória retilínea."},{"key":"B","text":"A rotação do hélice não produz qualquer tendência lateral."},{"key":"C","text":"A popa guina sempre para boreste, independentemente do sentido do hélice."},{"key":"D","text":"Somente o vento pode afastar o navio da linha reta."},{"key":"E","text":"A rotação do hélice pode tender a levar a popa para bombordo, embora outros efeitos possam inverter a guinada observada."}],
+      "correct_answer": "E",
+      "explanation": "O PNA assinala que, em navios de um hélice ou de múltiplos hélices unidirecionais, a rotação de hélice direito tende a deslocar a popa para bombordo durante parada ou marcha a ré. A própria fonte ressalva que outros fatores podem produzir desvio no sentido oposto.",
+      "source": {"author":"LEWIS, Edward V.","title":"Principles of Naval Architecture, Volume III — Motions in Waves and Controllability","edition":"Second Revision, 1989","locator":"Chapter IX, § 10.1 — Introduction, p. 260; § 10.9 — Backing Times, Distances, and Velocities, pp. 271–272"},
+      "provenance": {"technical_audit":{"baseline_commit":"fa2ec2d3fb6b7e8d4674cc7369789efebc2d8445","reason":"individual-source-audit-lote-113","reviewed_on":"2026-11-29"}}
+    }
+  ]
+}
