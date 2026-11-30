@@ -1,0 +1,136 @@
+{
+  "questions": [
+    {
+      "id": "MAN-721",
+      "question": "Em mar de proa ou de alheta, qual combinação caracteriza a zona de risco de ataques sucessivos de ondas indicada pela MSC.1/Circ.1228?",
+      "options": [{"key":"A","text":"Comprimento médio de onda maior que 0,8 L, altura significativa maior que 0,04 L e período de encontro entre aproximadamente 1,8 e 3,0 vezes o período médio de onda."},{"key":"B","text":"Comprimento médio de onda menor que 0,2 L, qualquer altura e período de encontro igual ao período natural de jogo."},{"key":"C","text":"Somente altura significativa maior que 0,04 L, independentemente de rumo, velocidade e comprimento de onda."},{"key":"D","text":"Mar estritamente de popa, com período de encontro nulo e comprimento de onda igual ao calado."},{"key":"E","text":"Qualquer mar em que o período de encontro seja menor que metade do período médio de onda."}],
+      "correct_answer": "A",
+      "explanation": "A circular associa ataques sucessivos de ondas a comprimento médio de onda superior a 0,8 L e altura significativa superior a 0,04 L. Para mar de proa ou alheta, a zona perigosa ocorre aproximadamente quando 1,8 TW < TE < 3,0 TW; a medida recomendada é reduzir a velocidade ou alterar o rumo.",
+      "source": {"author":"INTERNATIONAL MARITIME ORGANIZATION","title":"MSC.1/Circ.1228 — Revised Guidance to the Master for Avoiding Dangerous Situations in Adverse Weather and Sea Conditions","edition":"11 January 2007","locator":"Annex, § 4.2.2, pp. 5–6"},
+      "provenance": {"technical_audit":{"baseline_commit":"2974730ac94bc02d3a323a71789f3e39f46d0219","reason":"individual-source-audit-lote-115","reviewed_on":"2026-11-30"}}
+    },
+    {
+      "id": "MAN-722",
+      "question": "Segundo a Resolução IMO A.601(15), como deve ser preparado o pilot card entregue ao prático?",
+      "options": [{"key":"A","text":"Pelo prático, somente depois da primeira manobra no porto."},{"key":"B","text":"Pelo armador, com dados permanentes que independem da condição de carregamento."},{"key":"C","text":"Pela Administração, exclusivamente com resultados de provas especiais."},{"key":"D","text":"Pelo oficial de máquinas, sem registrar equipamentos de governo ou propulsão disponíveis."},{"key":"E","text":"Pelo comandante, com a condição atual de carregamento e os equipamentos de propulsão e manobra disponíveis, sem exigir provas especiais para preenchê-lo."}],
+      "correct_answer": "E",
+      "explanation": "O item 3.1 determina que o pilot card seja preenchido pelo comandante para informar ao prático a condição atual do navio quanto a carregamento, propulsão e equipamento de manobra; o preenchimento não exige provas especiais.",
+      "source": {"author":"INTERNATIONAL MARITIME ORGANIZATION","title":"Resolution A.601(15) — Provision and Display of Manoeuvring Information on Board Ships","edition":"adopted 19 November 1987","locator":"Annex, § 3.1, p. 3"},
+      "provenance": {"technical_audit":{"baseline_commit":"2974730ac94bc02d3a323a71789f3e39f46d0219","reason":"individual-source-audit-lote-115","reviewed_on":"2026-11-30"}}
+    },
+    {
+      "id": "MAN-723",
+      "question": "Qual descrição do wheelhouse poster está de acordo com a Resolução IMO A.601(15)?",
+      "options": [{"key":"A","text":"Documento guardado no escritório do armador e acessível apenas durante inspeções."},{"key":"B","text":"Quadro permanentemente exposto no passadiço, com particularidades gerais e características detalhadas de manobra, ressalvando que o desempenho real pode variar com ambiente, casco e carregamento."},{"key":"C","text":"Registro temporário elaborado pelo prático para substituir o pilot card."},{"key":"D","text":"Quadro limitado às dimensões principais, sem informações de parada ou giro."},{"key":"E","text":"Documento cujos valores são invariáveis, qualquer que seja a condição do navio."}],
+      "correct_answer": "B",
+      "explanation": "O wheelhouse poster deve permanecer exposto no passadiço e fornecer particularidades gerais e características detalhadas de manobra. A própria resolução adverte que o comportamento real pode diferir em razão das condições ambientais, do casco e do carregamento.",
+      "source": {"author":"INTERNATIONAL MARITIME ORGANIZATION","title":"Resolution A.601(15) — Provision and Display of Manoeuvring Information on Board Ships","edition":"adopted 19 November 1987","locator":"Annex, § 3.2, pp. 3–4"},
+      "provenance": {"technical_audit":{"baseline_commit":"2974730ac94bc02d3a323a71789f3e39f46d0219","reason":"individual-source-audit-lote-115","reviewed_on":"2026-11-30"}}
+    },
+    {
+      "id": "MAN-724",
+      "question": "O que distingue o manoeuvring booklet previsto pela Resolução IMO A.601(15)?",
+      "options": [{"key":"A","text":"Contém apenas os dados do pilot card e deve ser descartado ao fim de cada viagem."},{"key":"B","text":"Reúne somente valores estimados e não pode incorporar resultados de provas."},{"key":"C","text":"Substitui o wheelhouse poster, que deixa de ser exibido no passadiço."},{"key":"D","text":"Limita-se aos procedimentos de emergência do equipamento de governo."},{"key":"E","text":"Apresenta informações abrangentes de manobra, inclui os dados do wheelhouse poster e outros dados disponíveis, podendo ser suplementado ao longo da vida do navio."}],
+      "correct_answer": "E",
+      "explanation": "O item 3.3 define o booklet como repositório abrangente: inclui o conteúdo do poster e demais informações de manobra disponíveis. Parte dos dados pode ser estimada e parte obtida em provas, com possibilidade de complementação posterior.",
+      "source": {"author":"INTERNATIONAL MARITIME ORGANIZATION","title":"Resolution A.601(15) — Provision and Display of Manoeuvring Information on Board Ships","edition":"adopted 19 November 1987","locator":"Annex, § 3.3, p. 4"},
+      "provenance": {"technical_audit":{"baseline_commit":"2974730ac94bc02d3a323a71789f3e39f46d0219","reason":"individual-source-audit-lote-115","reviewed_on":"2026-11-30"}}
+    },
+    {
+      "id": "MAN-725",
+      "question": "Por que a chamada regra do cubo não pode ser empregada universalmente ao estimar o desempenho propulsivo de um navio?",
+      "options": [{"key":"A","text":"Porque a demanda de potência independe das forças que se opõem ao avanço."},{"key":"B","text":"Porque a potência corresponde à força resistente total multiplicada pela velocidade, e as parcelas dessa força não seguem todas a mesma lei ao longo de todas as faixas de operação."},{"key":"C","text":"Porque a força resistente varia sempre linearmente com a velocidade."},{"key":"D","text":"Porque a formação de ondas deixa de participar do balanço quando a velocidade aumenta."},{"key":"E","text":"Porque a regra é exata somente quando o navio navega em águas rasas."}],
+      "correct_answer": "B",
+      "explanation": "Crenshaw define a potência requerida como resistência total multiplicada pela velocidade. Como a resistência total é a soma de parcelas com comportamentos distintos, especialmente quando a resistência de ondas se torna importante, não existe uma regra cúbica universal.",
+      "source": {"author":"CRENSHAW, Russell Sydnor","title":"Naval Shiphandling","edition":"Fourth Edition, 1975","locator":"Chapter 2 — Resistance and Power, pp. 35–36"},
+      "provenance": {"technical_audit":{"baseline_commit":"2974730ac94bc02d3a323a71789f3e39f46d0219","reason":"individual-source-audit-lote-115","reviewed_on":"2026-11-30"}}
+    },
+    {
+      "id": "MAN-726",
+      "question": "Como o PNA Volume II caracteriza a resistência friccional do casco?",
+      "options": [{"key":"A","text":"Resulta das forças tangenciais do fluido sobre a superfície molhada e depende, entre outros fatores, da área molhada e da condição da superfície."},{"key":"B","text":"Resulta exclusivamente das pressões normais que sustentam o sistema de ondas."},{"key":"C","text":"É independente da rugosidade e do fouling."},{"key":"D","text":"Existe apenas quando o navio navega em águas rasas."},{"key":"E","text":"É nula em cascos de deslocamento a velocidade constante."}],
+      "correct_answer": "A",
+      "explanation": "A resistência friccional decorre das tensões tangenciais na superfície molhada. O PNA destaca sua dependência da área molhada e da condição superficial, cuja rugosidade, corrosão e incrustação podem aumentar o arrasto e alterar a esteira.",
+      "source": {"author":"LEWIS, Edward V. (ed.)","title":"Principles of Naval Architecture, Volume II — Resistance, Propulsion and Vibration","edition":"Second Revision, 1988","locator":"Chapter V, § 3.1 — General, pp. 17–18"},
+      "provenance": {"technical_audit":{"baseline_commit":"2974730ac94bc02d3a323a71789f3e39f46d0219","reason":"individual-source-audit-lote-115","reviewed_on":"2026-11-30"}}
+    },
+    {
+      "id": "MAN-727",
+      "question": "Segundo o PNA Volume II, o que é a resistência de formação de ondas de um navio de superfície?",
+      "options": [{"key":"A","text":"A soma das forças tangenciais de atrito sobre o casco."},{"key":"B","text":"Uma força transversal sem componente longitudinal."},{"key":"C","text":"A resistência produzida apenas por apêndices expostos."},{"key":"D","text":"Uma parcela que existe igualmente em um corpo profundamente submerso, longe da superfície livre, em fluido não viscoso."},{"key":"E","text":"A resultante longitudinal das pressões normais modificadas pela geração de ondas, cuja potência associada mantém o sistema de ondas."}],
+      "correct_answer": "E",
+      "explanation": "A proximidade da superfície livre faz a distribuição de pressões gerar ondas. A resultante longitudinal dessas pressões é a resistência de ondas, e a energia despendida contra ela corresponde à necessária para manter o sistema de ondas.",
+      "source": {"author":"LEWIS, Edward V. (ed.)","title":"Principles of Naval Architecture, Volume II — Resistance, Propulsion and Vibration","edition":"Second Revision, 1988","locator":"Chapter V, § 4.1 — General, pp. 25–26"},
+      "provenance": {"technical_audit":{"baseline_commit":"2974730ac94bc02d3a323a71789f3e39f46d0219","reason":"individual-source-audit-lote-115","reviewed_on":"2026-11-30"}}
+    },
+    {
+      "id": "MAN-728",
+      "question": "Qual mecanismo origina a resistência viscosa de pressão em um corpo afilado?",
+      "options": [{"key":"A","text":"A igualdade exata entre as pressões de proa e popa em escoamento real."},{"key":"B","text":"Somente a tensão tangencial integrada na superfície molhada."},{"key":"C","text":"A geração de ondas sem qualquer influência da camada-limite."},{"key":"D","text":"O deslocamento das linhas de corrente pela camada-limite, que reduz a recuperação de pressão na popa em relação ao escoamento invíscido."},{"key":"E","text":"A pressão atmosférica uniforme sobre o convés."}],
+      "correct_answer": "D",
+      "explanation": "A camada-limite desloca o escoamento externo e torna as linhas de corrente próximas à popa mais retas. A menor recuperação de pressão na região de popa rompe o equilíbrio do caso invíscido e produz a parcela de resistência viscosa de pressão.",
+      "source": {"author":"LARSSON, Lars; RAVEN, Hoyte C.","title":"Ship Resistance and Flow","edition":"2010","locator":"Chapter 6, § 6.4.1 — Pressure Distribution, pp. 58–59"},
+      "provenance": {"technical_audit":{"baseline_commit":"2974730ac94bc02d3a323a71789f3e39f46d0219","reason":"individual-source-audit-lote-115","reviewed_on":"2026-11-30"}}
+    },
+    {
+      "id": "MAN-729",
+      "question": "Para reproduzir corretamente os efeitos viscosos entre modelo e navio geometricamente semelhantes, qual condição de similaridade deve ser atendida?",
+      "options": [{"key":"A","text":"Igualdade do número de Reynolds, Rn = UL/ν, nas duas escalas."},{"key":"B","text":"Igualdade apenas do deslocamento em massa."},{"key":"C","text":"Igualdade do número de Froude, independentemente do número de Reynolds."},{"key":"D","text":"Igualdade da área molhada em unidades absolutas."},{"key":"E","text":"Igualdade da rotação do propulsor sem considerar comprimento ou viscosidade."}],
+      "correct_answer": "A",
+      "explanation": "O número de Reynolds é o parâmetro de similaridade que governa os efeitos viscosos nas equações de Navier–Stokes. Portanto, a reprodução exata desses efeitos requer o mesmo valor de UL/ν no modelo e no navio.",
+      "source": {"author":"LARSSON, Lars; RAVEN, Hoyte C.","title":"Ship Resistance and Flow","edition":"2010","locator":"Chapter 3, §§ 3.2–3.3.1 — Proof and Requirements of Similarity, pp. 10–12"},
+      "provenance": {"technical_audit":{"baseline_commit":"2974730ac94bc02d3a323a71789f3e39f46d0219","reason":"individual-source-audit-lote-115","reviewed_on":"2026-11-30"}}
+    },
+    {
+      "id": "MAN-730",
+      "question": "Qual condição assegura a escala correta dos efeitos da gravidade na superfície livre durante um ensaio com modelo?",
+      "options": [{"key":"A","text":"Manter a mesma velocidade dimensional no modelo e no navio."},{"key":"B","text":"Manter igual o número de Froude, Fn = U/√(gL), nas duas escalas."},{"key":"C","text":"Manter igual somente o número de Reynolds."},{"key":"D","text":"Usar modelo e navio com a mesma massa."},{"key":"E","text":"Eliminar a superfície livre do ensaio e conservar a mesma resistência de ondas."}],
+      "correct_answer": "B",
+      "explanation": "O número de Froude relaciona inércia e gravidade. Sua igualdade entre escalas é necessária para reproduzir corretamente as ondas de superfície livre e, por consequência, a parcela de resistência ligada à sua geração.",
+      "source": {"author":"LARSSON, Lars; RAVEN, Hoyte C.","title":"Ship Resistance and Flow","edition":"2010","locator":"Chapter 3, §§ 3.2–3.3.1 — Proof and Requirements of Similarity, pp. 10–12"},
+      "provenance": {"technical_audit":{"baseline_commit":"2974730ac94bc02d3a323a71789f3e39f46d0219","reason":"individual-source-audit-lote-115","reviewed_on":"2026-11-30"}}
+    },
+    {
+      "id": "MAN-731",
+      "active": false,
+      "status": "quarantined",
+      "module": "1. Resistência do navio e métodos de obtenção",
+      "topic": "Esteira nominal",
+      "question": "O que caracteriza a medição da esteira nominal no plano do propulsor?",
+      "options": [{"key":"A","text":"É realizada somente com o propulsor operando e mede apenas a componente axial."},{"key":"B","text":"É obtida exclusivamente por cálculo, sem medição de velocidades."},{"key":"C","text":"Mede apenas a pressão estática no plano de meia-nau."},{"key":"D","text":"É feita no modelo sem o propulsor, mede as componentes axial, radial e tangencial no plano do propulsor e indica as condições de influxo e o risco de cavitação."},{"key":"E","text":"Corresponde ao ensaio de resistência total com o modelo autopropelido."}],
+      "correct_answer": "D",
+      "explanation": "A esteira nominal é o campo de velocidades no local do propulsor medido sem o propulsor em operação. As três componentes são levantadas no plano do propulsor, oferecendo uma primeira indicação do influxo e do risco de cavitação.",
+      "source": {"author":"LARSSON, Lars; RAVEN, Hoyte C.","title":"Ship Resistance and Flow","edition":"2010","locator":"Chapter 8, § 8.4.2 — Wake Field/Flow Field Measurement, pp. 105–106"},
+      "taxonomy": {"subject_id":"I","subject_slug":"manobrabilidade","bibliography_id":"larsson-resistance","chapter_id":"larsson-resistance::ch8","topic_id":"I-larsson-resistance-ch8-1-9-esteira-nominal","subtopic_id":null},
+      "tracking": {"subject_slug":"manobrabilidade","work":{"id":"larsson-resistance","title":"LARSSON & RAVEN — Ship Resistance and Flow","author":"LARSSON, Lars; RAVEN, Hoyte C."},"chapter":{"id":"larsson-resistance::ch8","number":"ch8","title":"Chapter 8","label":"Chapter 8"},"section":"Chapter 8, § 8.4.2 — Wake Field/Flow Field Measurement","module":"1. Resistência do navio e métodos de obtenção","topic":{"id":"I-larsson-resistance-ch8-1-9-esteira-nominal","title":"Esteira nominal"}},
+      "provenance": {"technical_audit":{"baseline_commit":"2974730ac94bc02d3a323a71789f3e39f46d0219","reason":"individual-source-audit-lote-115-inactive-state-preserved","reviewed_on":"2026-11-30"}}
+    },
+    {
+      "id": "MAN-732",
+      "question": "Por que se aplica uma correção de rugosidade ao extrapolar a resistência de um modelo para o navio?",
+      "options": [{"key":"A","text":"Porque modelos bem acabados são sempre mais rugosos que o casco em serviço."},{"key":"B","text":"Porque a rugosidade altera apenas a resistência de ondas."},{"key":"C","text":"Porque corrosão e incrustação reduzem necessariamente o atrito."},{"key":"D","text":"Porque toda superfície real é hidraulicamente lisa em escala plena."},{"key":"E","text":"Porque modelos bem fabricados podem ser hidraulicamente lisos, enquanto o casco real apresenta rugosidade, pintura e possível fouling que elevam a resistência viscosa."}],
+      "correct_answer": "E",
+      "explanation": "A hipótese de superfície hidraulicamente lisa é adequada a muitos modelos, mas não ao navio real. Rugosidade de fabricação e pintura, corrosão e fouling alteram a camada-limite e podem acrescentar resistência considerável, justificando a allowance de rugosidade.",
+      "source": {"author":"LARSSON, Lars; RAVEN, Hoyte C.","title":"Ship Resistance and Flow","edition":"2010","locator":"Chapter 6, §§ 6.8–6.8.2 — Roughness Allowance, pp. 70–72"},
+      "provenance": {"technical_audit":{"baseline_commit":"2974730ac94bc02d3a323a71789f3e39f46d0219","reason":"individual-source-audit-lote-115","reviewed_on":"2026-11-30"}}
+    },
+    {
+      "id": "MAN-733",
+      "question": "Por que a resistência de apêndices deve ser tratada e escalada separadamente da resistência viscosa do casco?",
+      "options": [{"key":"A","text":"Porque apêndices não permanecem submersos durante a navegação."},{"key":"B","text":"Porque sua resistência é exclusivamente de formação de ondas."},{"key":"C","text":"Porque o número de Reynolds independe do comprimento característico."},{"key":"D","text":"Porque eixos, pés-de-galinha e outros apêndices têm comprimentos de corda menores, portanto números de Reynolds próprios, além de relações empíricas específicas para suas seções."},{"key":"E","text":"Porque apêndices não produzem resistência em navios de deslocamento."}],
+      "correct_answer": "D",
+      "explanation": "A parcela é principalmente viscosa, mas os comprimentos característicos dos apêndices produzem números de Reynolds bem menores que o do casco. Além disso, seções perfiladas exigem relações próprias; por isso, a fonte recomenda tratamento separado.",
+      "source": {"author":"LARSSON, Lars; RAVEN, Hoyte C.","title":"Ship Resistance and Flow","edition":"2010","locator":"Chapters 4 and 7, §§ 4.2 and 7.2–7.2.1, pp. 15–16 and 82–90"},
+      "provenance": {"technical_audit":{"baseline_commit":"2974730ac94bc02d3a323a71789f3e39f46d0219","reason":"individual-source-audit-lote-115","reviewed_on":"2026-11-30"}}
+    },
+    {
+      "id": "MAN-734",
+      "question": "Qual avaliação de Crenshaw diferencia a resistência do ar em calmaria da resistência causada pelo vento?",
+      "options": [{"key":"A","text":"Ambas são sempre desprezíveis, qualquer que seja o vento relativo."},{"key":"B","text":"A resistência do ar em calmaria supera sempre a resistência total da água."},{"key":"C","text":"Em velocidade máxima, a resistência simples do ar foi estimada em cerca de 1,5% a 3% da resistência da água, mas o vento relativo pode exigir potência relevante e sua componente transversal pode impor uso de leme e aumentar o arrasto."},{"key":"D","text":"A direção do vento não influencia a resistência ao avanço."},{"key":"E","text":"O vento de través reduz necessariamente o arrasto por dispensar ângulo de leme."}],
+      "correct_answer": "C",
+      "explanation": "Crenshaw trata a resistência simples do ar como parcela pequena em máxima velocidade, mas adverte que o vento não pode ser ignorado. Intensidade e direção do vento relativo importam, e a correção de rumo com leme diante de componente transversal acrescenta arrasto.",
+      "source": {"author":"CRENSHAW, Russell Sydnor","title":"Naval Shiphandling","edition":"Fourth Edition, 1975","locator":"Chapter 2 — Air Resistance and Wind Resistance, pp. 33–34"},
+      "provenance": {"technical_audit":{"baseline_commit":"2974730ac94bc02d3a323a71789f3e39f46d0219","reason":"individual-source-audit-lote-115","reviewed_on":"2026-11-30"}}
+    }
+  ]
+}
