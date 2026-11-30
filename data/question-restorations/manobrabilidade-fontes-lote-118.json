@@ -1,0 +1,133 @@
+{
+  "questions": [
+    {
+      "id": "MAN-763",
+      "question": "Por que uma corrente não uniforme em rio ou canal pode comprometer o governo de um navio que mantém pequena velocidade sobre o fundo?",
+      "options": [{"key":"A","text":"Porque a corrente elimina toda velocidade relativa entre o casco e a água, qualquer que seja o rumo."},{"key":"B","text":"Porque corrente atua somente nas obras mortas e não interfere nas forças do casco ou do leme."},{"key":"C","text":"Porque a velocidade sobre o fundo passa a ser necessariamente igual à velocidade através da água."},{"key":"D","text":"Porque gradientes de corrente aumentam sempre e de modo uniforme a autoridade do leme."},{"key":"E","text":"Porque gradientes locais alteram a velocidade relativa e, navegando a favor da corrente, a pequena velocidade através da água pode não gerar força suficiente no leme e no casco."}],
+      "correct_answer": "E",
+      "explanation": "O PNA trata a corrente pela velocidade relativa entre navio e água. Em rios, canais, curvas ou acessos com correntes não uniformes, um navio com pequena velocidade sobre o fundo pode ter velocidade ainda menor através da água quando segue a corrente; com isso, diminuem as forças hidrodinâmicas disponíveis para o controle.",
+      "source": {"author":"LEWIS, Edward V. (ed.)","title":"Principles of Naval Architecture, Volume III — Motions in Waves and Controllability","edition":"Second Revision, 1989","locator":"Chapter IX, § 12.3 — Current Effects, pp. 280–281"},
+      "provenance": {"technical_audit":{"baseline_commit":"2981396b6658f0e5b0fc2c224fc1232493abd529","reason":"individual-source-audit-lote-118","reviewed_on":"2026-11-30"}}
+    },
+    {
+      "id": "MAN-764",
+      "question": "Segundo os resultados de manobra em águas rasas reunidos no PNA Volume III, qual tendência ocorre quando a profundidade se aproxima de 1,25 vez o calado?",
+      "options": [{"key":"A","text":"A razão de guinada pode cair para cerca de 50% a 60% do valor de águas profundas, correspondendo aproximadamente a 60%–100% de aumento do diâmetro de giro."},{"key":"B","text":"A razão de guinada dobra e o diâmetro de giro é reduzido à metade."},{"key":"C","text":"A trajetória de giro permanece invariável, pois a profundidade só afeta a resistência longitudinal."},{"key":"D","text":"A água rasa elimina a transferência lateral e torna instantânea a resposta ao leme."},{"key":"E","text":"A profundidade reduz o diâmetro tático a zero quando a folga sob a quilha é pequena."}],
+      "correct_answer": "A",
+      "explanation": "Os ensaios e simulações citados pelo PNA mostram redução importante da razão de guinada com a diminuição da profundidade. Para profundidade próxima de 1,25T, são indicados cerca de 50%–60% da razão de águas profundas, equivalentes a aumento aproximado de 60%–100% no diâmetro de giro.",
+      "source": {"author":"LEWIS, Edward V. (ed.)","title":"Principles of Naval Architecture, Volume III — Motions in Waves and Controllability","edition":"Second Revision, 1989","locator":"Chapter IX, § 13.2 — Shallow-Water Effects, pp. 289–291"},
+      "provenance": {"technical_audit":{"baseline_commit":"2981396b6658f0e5b0fc2c224fc1232493abd529","reason":"individual-source-audit-lote-118","reviewed_on":"2026-11-30"}}
+    },
+    {
+      "id": "MAN-765",
+      "question": "Qual definição de squat corresponde à empregada pelo PNA Volume III na análise de canais rasos e restritos?",
+      "options": [{"key":"A","text":"É apenas o aumento estático de calado causado pelo embarque de carga."},{"key":"B","text":"É o movimento resultante do afundamento vertical do centro de gravidade combinado com a alteração dinâmica de trim durante o avanço."},{"key":"C","text":"É o ângulo de banda permanente provocado exclusivamente pelo vento."},{"key":"D","text":"É a transferência medida durante uma prova de círculo de giro."},{"key":"E","text":"É a redução do calado que ocorre obrigatoriamente quando a velocidade aumenta."}],
+      "correct_answer": "B",
+      "explanation": "O PNA define sinkage como o deslocamento vertical descendente do centro de gravidade e squat como o movimento resultante desse afundamento com a rotação de trim. O trim pode inclusive ocorrer pela proa em certas operações de baixa velocidade; portanto, squat não é mero acréscimo estático de carga.",
+      "source": {"author":"LEWIS, Edward V. (ed.)","title":"Principles of Naval Architecture, Volume III — Motions in Waves and Controllability","edition":"Second Revision, 1989","locator":"Chapter IX, § 13.5 — Sinkage and Trim, p. 299"},
+      "provenance": {"technical_audit":{"baseline_commit":"2981396b6658f0e5b0fc2c224fc1232493abd529","reason":"individual-source-audit-lote-118","reviewed_on":"2026-11-30"}}
+    },
+    {
+      "id": "MAN-766",
+      "question": "Um navio segue paralelo a um canal, porém deslocado de sua linha central e próximo de uma das margens. Qual combinação de efeitos é indicada pelo PNA Volume III?",
+      "options": [{"key":"A","text":"A simetria do escoamento permanece perfeita e não surge força nem momento."},{"key":"B","text":"A menor velocidade entre casco e margem próxima empurra o navio para o centro e leva a proa para a margem."},{"key":"C","text":"Surge somente uma força longitudinal, sem componente lateral ou momento de guinada."},{"key":"D","text":"A margem produz apenas efeito aerodinâmico sobre as obras mortas."},{"key":"E","text":"A maior velocidade entre o casco e a margem próxima atrai o navio para ela, enquanto o momento tende a afastar a proa da margem."}],
+      "correct_answer": "E",
+      "explanation": "Ao navegar fora do centro do canal, o fluxo acelera no espaço menor junto à margem próxima. A assimetria de pressão cria atração lateral para essa margem e um momento que tende a levar a proa para o lado oposto; ambos os efeitos crescem quando diminui a largura do canal.",
+      "source": {"author":"LEWIS, Edward V. (ed.)","title":"Principles of Naval Architecture, Volume III — Motions in Waves and Controllability","edition":"Second Revision, 1989","locator":"Chapter IX, § 13.3 — Effects of Narrow Channels, pp. 291–296"},
+      "provenance": {"technical_audit":{"baseline_commit":"2981396b6658f0e5b0fc2c224fc1232493abd529","reason":"individual-source-audit-lote-118","reviewed_on":"2026-11-30"}}
+    },
+    {
+      "id": "MAN-767",
+      "question": "Nos ensaios de interação entre dois navios em rumos paralelos apresentados no PNA Volume III, como velocidade e separação transversal influenciam as forças?",
+      "options": [{"key":"A","text":"As forças de interação aumentam fortemente com a velocidade e diminuem quando cresce a separação entre os navios."},{"key":"B","text":"As forças independem da velocidade e aumentam quando os navios se afastam."},{"key":"C","text":"A interação é sempre repulsiva e conserva a mesma intensidade em todas as posições relativas."},{"key":"D","text":"Somente o navio maior sofre força e momento; o menor não é afetado."},{"key":"E","text":"A distância longitudinal e a profundidade não influenciam as forças nem os momentos."}],
+      "correct_answer": "A",
+      "explanation": "Os resultados citados mostram forte dependência da velocidade — dobrá-la de 10 para 20 nós quadruplicaria as forças no caso examinado — e redução da interação com o aumento da separação transversal. Posição longitudinal, profundidade e dimensões relativas também participam.",
+      "source": {"author":"LEWIS, Edward V. (ed.)","title":"Principles of Naval Architecture, Volume III — Motions in Waves and Controllability","edition":"Second Revision, 1989","locator":"Chapter IX, § 13.4 — Interaction Between Two Vessels, pp. 296–299; figs. 113–116"},
+      "provenance": {"technical_audit":{"baseline_commit":"2981396b6658f0e5b0fc2c224fc1232493abd529","reason":"individual-source-audit-lote-118","reviewed_on":"2026-11-30"}}
+    },
+    {
+      "id": "MAN-768",
+      "question": "Por que manter um navio exatamente na linha central de um canal estreito exige ação contínua de controle, conforme o PNA Volume III?",
+      "options": [{"key":"A","text":"Porque o canal torna o navio posicionalmente estável e qualquer desvio retorna sozinho ao centro."},{"key":"B","text":"Porque a posição central é um equilíbrio instável: pequenos afastamentos quebram a simetria do escoamento e geram forças e momentos dependentes da distância às margens."},{"key":"C","text":"Porque o confinamento elimina as forças laterais e impede qualquer resposta do leme."},{"key":"D","text":"Porque somente o vento determina a posição transversal dentro do canal."},{"key":"E","text":"Porque a largura e a profundidade não alteram as derivadas hidrodinâmicas do navio."}],
+      "correct_answer": "B",
+      "explanation": "No centro de um canal simétrico existe simetria instantânea, mas não estabilidade posicional. Um pequeno afastamento altera as velocidades e pressões dos dois bordos; por isso, a trajetória central só é mantida por controle manual ou automático sensível à distância das margens.",
+      "source": {"author":"LEWIS, Edward V. (ed.)","title":"Principles of Naval Architecture, Volume III — Motions in Waves and Controllability","edition":"Second Revision, 1989","locator":"Chapter IX, § 13.3 — Effects of Narrow Channels, pp. 291–296"},
+      "provenance": {"technical_audit":{"baseline_commit":"2981396b6658f0e5b0fc2c224fc1232493abd529","reason":"individual-source-audit-lote-118","reviewed_on":"2026-11-30"}}
+    },
+    {
+      "id": "MAN-769",
+      "question": "Em um acesso portuário com tributários e maré, por que uma corrente transversal local deve ser representada no estudo de manobrabilidade?",
+      "options": [{"key":"A","text":"Porque cross-flow descreve somente o escoamento aerodinâmico nas obras mortas."},{"key":"B","text":"Porque correntes transversais são desprezíveis sempre que a velocidade sobre o fundo é pequena."},{"key":"C","text":"Porque o vetor local de corrente altera a velocidade relativa água-navio e pode produzir forças laterais e dificuldades de controle, sobretudo com baixa velocidade através da água."},{"key":"D","text":"Porque a corrente transversal elimina qualquer componente de força sobre o casco e o leme."},{"key":"E","text":"Porque a corrente modifica apenas a indicação do GPS, sem repercussão hidrodinâmica."}],
+      "correct_answer": "C",
+      "explanation": "O PNA recomenda modelagem detalhada de correntes em estudos de acessos e vias com tributários ou maré, inclusive onde existam cross-flows. Essas correntes modificam a velocidade relativa e podem reduzir ou alterar as forças de controle quando a velocidade através da água é baixa.",
+      "source": {"author":"LEWIS, Edward V. (ed.)","title":"Principles of Naval Architecture, Volume III — Motions in Waves and Controllability","edition":"Second Revision, 1989","locator":"Chapter IX, § 12.3 — Current Effects, pp. 280–281"},
+      "taxonomy": {"subject_id":"I","subject_slug":"manobrabilidade","bibliography_id":"pna-v3","chapter_id":"pna-v3::ch9-s12","topic_id":"I-pna-v3-ch9-s12-5-8-cross-flow","subtopic_id":null},
+      "tracking": {"subject_slug":"manobrabilidade","work":{"id":"pna-v3","title":"LEWIS — Principles of Naval Architecture, Volume III","author":"LEWIS, Edward V."},"chapter":{"id":"pna-v3::ch9-s12","number":"ch9-s12","title":"Chapter IX — Section 12: Effects of the Environment","label":"Chapter IX — Section 12: Effects of the Environment"},"section":"Chapter IX — Section 12: Effects of the Environment","module":"5. Efeitos ambientais, águas rasas e interações","topic":{"id":"I-pna-v3-ch9-s12-5-8-cross-flow","title":"Cross-flow"}},
+      "provenance": {"technical_audit":{"baseline_commit":"2981396b6658f0e5b0fc2c224fc1232493abd529","reason":"individual-source-audit-lote-118","reviewed_on":"2026-11-30","taxonomy_correction":"pna-v3::ch9-s3 -> pna-v3::ch9-s12"}}
+    },
+    {
+      "id": "MAN-770",
+      "question": "Qual situação caracteriza o início do surf-riding descrito na Circular IMO MSC.1/Circ.1228?",
+      "options": [{"key":"A","text":"O navio encontra ondas pela proa e reduz sua velocidade até ficar parado na cava."},{"key":"B","text":"O período natural de jogo coincide com o período de encontro, sem alteração da velocidade longitudinal."},{"key":"C","text":"A estabilidade aumenta quando a crista fica a meia-nau e impede qualquer aceleração."},{"key":"D","text":"O leme cavita em água calma e produz uma guinada constante."},{"key":"E","text":"Em mar de popa ou alheta, o navio fica na face anterior íngreme de uma onda alta, é acelerado e passa a acompanhar a onda."}],
+      "correct_answer": "E",
+      "explanation": "A circular define surf-riding como a aceleração do navio para cavalgar a onda quando ele se encontra na face anterior íngreme de uma onda alta em mar de popa ou alheta. A condição pode preceder o broaching-to.",
+      "source": {"author":"INTERNATIONAL MARITIME ORGANIZATION","title":"MSC.1/Circ.1228 — Revised Guidance to the Master for Avoiding Dangerous Situations in Adverse Weather and Sea Conditions","edition":"11 January 2007","locator":"Annex, § 3.1.1 — Surf-riding and broaching-to, p. 3"},
+      "provenance": {"technical_audit":{"baseline_commit":"2981396b6658f0e5b0fc2c224fc1232493abd529","reason":"individual-source-audit-lote-118","reviewed_on":"2026-11-30"}}
+    },
+    {
+      "id": "MAN-771",
+      "question": "Qual consequência define o broaching-to na Circular IMO MSC.1/Circ.1228?",
+      "options": [{"key":"A","text":"Uma oscilação exclusivamente vertical que não altera o rumo nem a banda."},{"key":"B","text":"A perda gradual de rotação do propulsor durante uma parada em água calma."},{"key":"C","text":"Uma redução uniforme do calado causada pelo aumento da velocidade."},{"key":"D","text":"Uma mudança súbita do rumo acompanhada de grande inclinação inesperada, com risco de emborcamento."},{"key":"E","text":"Uma guinada programada e totalmente controlada durante o círculo de giro."}],
+      "correct_answer": "D",
+      "explanation": "Segundo a IMO, o broaching-to pode ocorrer durante o surf-riding e põe o navio em risco de emborcamento devido à mudança súbita de rumo e à grande inclinação inesperada. Não é apenas uma oscilação vertical nem uma manobra comandada.",
+      "source": {"author":"INTERNATIONAL MARITIME ORGANIZATION","title":"MSC.1/Circ.1228 — Revised Guidance to the Master for Avoiding Dangerous Situations in Adverse Weather and Sea Conditions","edition":"11 January 2007","locator":"Annex, § 3.1.1 — Surf-riding and broaching-to, p. 3"},
+      "provenance": {"technical_audit":{"baseline_commit":"2981396b6658f0e5b0fc2c224fc1232493abd529","reason":"individual-source-audit-lote-118","reviewed_on":"2026-11-30"}}
+    },
+    {
+      "id": "MAN-772",
+      "question": "Quando a Circular IMO MSC.1/Circ.1228 considera possível a excitação de grandes amplitudes de rolamento síncrono?",
+      "options": [{"key":"A","text":"Quando o período de encontro é sempre muito menor que qualquer período próprio do navio."},{"key":"B","text":"Somente quando o navio está parado e não há ondas."},{"key":"C","text":"Quando a estabilidade transversal é máxima, independentemente do período das ondas."},{"key":"D","text":"Quando o período de encontro das ondas coincide ou fica muito próximo do período natural de rolamento do navio."},{"key":"E","text":"Quando o período natural de rolamento deixa de existir por causa do vento."}],
+      "correct_answer": "D",
+      "explanation": "O rolamento síncrono é uma ressonância: grandes movimentos podem ser excitados quando o período natural de rolamento coincide com o período de encontro das ondas. A orientação operacional manda evitar essa proximidade por ajuste de rumo e/ou velocidade.",
+      "source": {"author":"INTERNATIONAL MARITIME ORGANIZATION","title":"MSC.1/Circ.1228 — Revised Guidance to the Master for Avoiding Dangerous Situations in Adverse Weather and Sea Conditions","edition":"11 January 2007","locator":"Annex, § 3.2 and § 4.2.3.1, pp. 3 and 6"},
+      "provenance": {"technical_audit":{"baseline_commit":"2981396b6658f0e5b0fc2c224fc1232493abd529","reason":"individual-source-audit-lote-118","reviewed_on":"2026-11-30"}}
+    },
+    {
+      "id": "MAN-773",
+      "question": "Qual mecanismo é apontado pela Circular IMO MSC.1/Circ.1228 como causa do rolamento paramétrico de grande amplitude?",
+      "options": [{"key":"A","text":"A variação periódica da estabilidade entre as posições do navio na crista e na cava, em relações específicas entre período de encontro e período de rolamento."},{"key":"B","text":"Uma carga excêntrica fixa que produz somente banda estática, sem influência das ondas."},{"key":"C","text":"A falha exclusiva do leme, ainda que a estabilidade permaneça constante."},{"key":"D","text":"A coincidência entre velocidade do vento e rotação do propulsor."},{"key":"E","text":"A ausência completa de arfagem e de movimento vertical em mar de proa."}],
+      "correct_answer": "A",
+      "explanation": "A IMO atribui o rolamento paramétrico à variação de estabilidade entre crista e cava. São descritas condições com período de encontro aproximadamente igual ao período de rolamento e também próximo de metade dele, capazes de gerar grandes amplitudes.",
+      "source": {"author":"INTERNATIONAL MARITIME ORGANIZATION","title":"MSC.1/Circ.1228 — Revised Guidance to the Master for Avoiding Dangerous Situations in Adverse Weather and Sea Conditions","edition":"11 January 2007","locator":"Annex, § 3.3 and § 4.2.3.2, pp. 3–4 and 6"},
+      "provenance": {"technical_audit":{"baseline_commit":"2981396b6658f0e5b0fc2c224fc1232493abd529","reason":"individual-source-audit-lote-118","reviewed_on":"2026-11-30"}}
+    },
+    {
+      "id": "MAN-774",
+      "question": "Segundo a Circular IMO MSC.1/Circ.1228, qual ação é indicada ao entrar na zona de ataques sucessivos de ondas altas, com sinais claros de comportamento perigoso?",
+      "options": [{"key":"A","text":"Manter obrigatoriamente rumo e velocidade para atravessar a zona no menor tempo."},{"key":"B","text":"Aumentar sempre a velocidade até que o período de encontro seja nulo."},{"key":"C","text":"Reduzir a velocidade ou alterar o rumo para sair da zona perigosa e evitar os ataques sucessivos."},{"key":"D","text":"Parar o leme a meio, pois rumo e velocidade não alteram o período de encontro."},{"key":"E","text":"Ignorar a condição quando o comprimento médio das ondas exceder 0,8L."}],
+      "correct_answer": "C",
+      "explanation": "Para ondas com comprimento médio maior que 0,8L, altura significativa maior que 0,04L e sinais de comportamento perigoso, a circular recomenda não permanecer na zona indicada: deve-se reduzir a velocidade ou mudar o rumo para prevenir ataques sucessivos e seus efeitos combinados.",
+      "source": {"author":"INTERNATIONAL MARITIME ORGANIZATION","title":"MSC.1/Circ.1228 — Revised Guidance to the Master for Avoiding Dangerous Situations in Adverse Weather and Sea Conditions","edition":"11 January 2007","locator":"Annex, § 4.2.2.1 — For successive high-wave attack, p. 5"},
+      "provenance": {"technical_audit":{"baseline_commit":"2981396b6658f0e5b0fc2c224fc1232493abd529","reason":"individual-source-audit-lote-118","reviewed_on":"2026-11-30"}}
+    },
+    {
+      "id": "MAN-775",
+      "question": "De acordo com a Resolução IMO A.601(15), quem preenche o pilot card e que condição ele deve descrever ao prático?",
+      "options": [{"key":"A","text":"O estaleiro o preenche uma única vez, apenas com as dimensões de projeto."},{"key":"B","text":"O comandante o preenche para o embarque do prático, registrando a condição atual de carregamento, propulsão, equipamentos de manobra e outros equipamentos relevantes."},{"key":"C","text":"O prático o preenche após desembarcar, com dados exclusivos da carga."},{"key":"D","text":"A autoridade portuária o preenche para substituir cartas náuticas e publicações."},{"key":"E","text":"O oficial de máquinas o preenche somente depois de provas especiais de manobra."}],
+      "correct_answer": "B",
+      "explanation": "A A.601(15) determina que o pilot card seja preenchido pelo comandante e forneça ao prático, ao embarcar, a condição atual do navio quanto a carregamento, propulsão, equipamentos de manobra e demais equipamentos relevantes. Seu uso não exige realizar provas especiais naquele momento.",
+      "source": {"author":"INTERNATIONAL MARITIME ORGANIZATION","title":"Resolution A.601(15) — Provision and Display of Manoeuvring Information on Board Ships","edition":"Adopted 19 November 1987","locator":"Annex, § 3.1 — Pilot card (appendix 1), p. 4"},
+      "provenance": {"technical_audit":{"baseline_commit":"2981396b6658f0e5b0fc2c224fc1232493abd529","reason":"individual-source-audit-lote-118","reviewed_on":"2026-11-30"}}
+    },
+    {
+      "id": "MAN-776",
+      "active": false,
+      "question": "Qual exigência da Resolução IMO A.601(15) distingue o wheelhouse poster?",
+      "options": [{"key":"A","text":"Deve ficar arquivado fora do passadiço e conter somente o nome do navio."},{"key":"B","text":"Deve permanecer exposto no passadiço, em tamanho de fácil uso, com dados gerais e informações detalhadas das características de manobra."},{"key":"C","text":"Substitui o pilot card e dispensa informar a condição atual do navio ao prático."},{"key":"D","text":"Apresenta resultados imutáveis, que não variam com ambiente, casco ou carregamento."},{"key":"E","text":"É destinado apenas ao estaleiro e não deve ser consultado pelos navegadores."}],
+      "correct_answer": "B",
+      "explanation": "O wheelhouse poster deve ficar permanentemente exposto no passadiço, ser suficientemente grande para uso fácil e apresentar dados gerais e características detalhadas de manobra. A resolução adverte que o desempenho real pode diferir por condições ambientais, do casco e de carregamento.",
+      "source": {"author":"INTERNATIONAL MARITIME ORGANIZATION","title":"Resolution A.601(15) — Provision and Display of Manoeuvring Information on Board Ships","edition":"Adopted 19 November 1987","locator":"Annex, § 3.2 — Wheelhouse poster (appendix 2), p. 4"},
+      "provenance": {"technical_audit":{"baseline_commit":"2981396b6658f0e5b0fc2c224fc1232493abd529","reason":"individual-source-audit-lote-118","reviewed_on":"2026-11-30"}}
+    }
+  ]
+}
