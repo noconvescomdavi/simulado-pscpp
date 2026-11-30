@@ -1,0 +1,690 @@
+{
+  "questions": [
+    {
+      "id": "MAN-819",
+      "question": "Um navio segue paralelo ao eixo de um canal, porém deslocado para perto de uma das margens. Segundo o PNA III, qual combinação de efeitos tende a ocorrer?",
+      "options": [
+        {
+          "key": "A",
+          "text": "Sucção da proa para a margem próxima e guinada da popa para a margem oposta."
+        },
+        {
+          "key": "B",
+          "text": "Força para o centro do canal, sem momento de guinada."
+        },
+        {
+          "key": "C",
+          "text": "Força que aproxima o navio da margem e momento que tende a afastar a proa dessa margem."
+        },
+        {
+          "key": "D",
+          "text": "Apenas aumento uniforme de resistência, sem força lateral."
+        },
+        {
+          "key": "E",
+          "text": "Pressões simétricas, pois o rumo é paralelo ao eixo do canal."
+        }
+      ],
+      "correct_answer": "C",
+      "explanation": "Fora do eixo do canal, o escoamento acelera no espaço entre casco e margem próxima e diminui no lado oposto. O PNA III descreve uma força que atrai o navio para a margem próxima e, simultaneamente, um momento que tende a girar a proa para a margem oposta; ambos aumentam quando o canal se estreita.",
+      "source": {
+        "author": "LEWIS, Edward V. (ed.)",
+        "title": "Principles of Naval Architecture, Volume III — Motions in Waves and Controllability",
+        "edition": "Second Revision, 1989",
+        "locator": "Chapter IX, § 13.3 — Effects of Narrow Channels, pp. 282–283"
+      },
+      "provenance": {
+        "technical_audit": {
+          "baseline_commit": "b6b568c958874ee325a8a63c49e2b8dff76489db",
+          "reason": "individual-source-audit-lote-122",
+          "reviewed_on": "2026-11-30"
+        }
+      }
+    },
+    {
+      "id": "MAN-820",
+      "question": "Ao analisar a passagem próxima de dois navios, quais variáveis o PNA III acrescenta às usadas para representar a interação com uma margem contínua?",
+      "options": [
+        {
+          "key": "A",
+          "text": "Somente o calado do navio maior."
+        },
+        {
+          "key": "B",
+          "text": "Somente a velocidade do vento verdadeiro."
+        },
+        {
+          "key": "C",
+          "text": "Apenas o ângulo de leme do navio alcançador."
+        },
+        {
+          "key": "D",
+          "text": "Exclusivamente a profundidade sob a quilha."
+        },
+        {
+          "key": "E",
+          "text": "A separação longitudinal entre os navios, além da separação lateral, dos ângulos de guinada e dos tamanhos relativos."
+        }
+      ],
+      "correct_answer": "E",
+      "explanation": "Na interação navio-navio, as forças e os momentos variam não só com a distância lateral e os ângulos, mas também com a posição longitudinal relativa e os tamanhos dos navios. Por isso a fonte destaca os casos de ultrapassagem, encontro e passagem por navio parado ou amarrado.",
+      "source": {
+        "author": "LEWIS, Edward V. (ed.)",
+        "title": "Principles of Naval Architecture, Volume III — Motions in Waves and Controllability",
+        "edition": "Second Revision, 1989",
+        "locator": "Chapter IX, § 13.4 — Interaction Between Two Vessels, pp. 287–288"
+      },
+      "provenance": {
+        "technical_audit": {
+          "baseline_commit": "b6b568c958874ee325a8a63c49e2b8dff76489db",
+          "reason": "individual-source-audit-lote-122",
+          "reviewed_on": "2026-11-30"
+        }
+      }
+    },
+    {
+      "id": "MAN-821",
+      "question": "Um navio passa de água rasa sem restrição lateral para um canal igualmente raso, mas estreito. Qual alteração é indicada pelo PNA III?",
+      "options": [
+        {
+          "key": "A",
+          "text": "A restrição lateral elimina os efeitos da pouca profundidade."
+        },
+        {
+          "key": "B",
+          "text": "As derivadas hidrodinâmicas retornam aos valores de águas profundas."
+        },
+        {
+          "key": "C",
+          "text": "A restrição de largura altera as derivadas hidrodinâmicas ainda mais intensamente do que a pouca profundidade isolada."
+        },
+        {
+          "key": "D",
+          "text": "O escoamento volta a distribuir-se livremente sob o casco."
+        },
+        {
+          "key": "E",
+          "text": "Forças laterais e momentos deixam de depender da posição no canal."
+        }
+      ],
+      "correct_answer": "C",
+      "explanation": "A pouca profundidade restringe o escoamento sob o casco e altera forças, momentos e derivadas hidrodinâmicas. Quando também há restrição de largura, como em um canal, o PNA III afirma que essas derivadas são alteradas de forma ainda mais severa.",
+      "source": {
+        "author": "LEWIS, Edward V. (ed.)",
+        "title": "Principles of Naval Architecture, Volume III — Motions in Waves and Controllability",
+        "edition": "Second Revision, 1989",
+        "locator": "Chapter IX, § 13.3 — Effects of Narrow Channels, pp. 282–283"
+      },
+      "provenance": {
+        "technical_audit": {
+          "baseline_commit": "b6b568c958874ee325a8a63c49e2b8dff76489db",
+          "reason": "individual-source-audit-lote-122",
+          "reviewed_on": "2026-11-30"
+        }
+      }
+    },
+    {
+      "id": "MAN-822",
+      "question": "Nos ensaios de lemes semibalanceados com skeg citados pelo PNA III, qual efeito do cross-flow na popa durante uma guinada foi considerado?",
+      "options": [
+        {
+          "key": "A",
+          "text": "Ele anula o ângulo de ataque do leme móvel em qualquer condição."
+        },
+        {
+          "key": "B",
+          "text": "Ele atua apenas na resistência aerodinâmica acima da linha-d'água."
+        },
+        {
+          "key": "C",
+          "text": "Ele elimina o escoamento incidente no skeg."
+        },
+        {
+          "key": "D",
+          "text": "Ele reduz necessariamente a força do leme a zero."
+        },
+        {
+          "key": "E",
+          "text": "O ângulo de deriva produzido no leme aumenta o ângulo de ataque do leme móvel e também gera ângulo de incidência no skeg."
+        }
+      ],
+      "correct_answer": "E",
+      "explanation": "O PNA III descreve o cross-flow na popa durante a curva como origem de um ângulo de deriva no leme. No leme totalmente móvel, esse ângulo aumenta o ângulo de ataque; no conjunto com skeg, também produz incidência sobre a parte fixa.",
+      "source": {
+        "author": "LEWIS, Edward V. (ed.)",
+        "title": "Principles of Naval Architecture, Volume III — Motions in Waves and Controllability",
+        "edition": "Second Revision, 1989",
+        "locator": "Chapter IX, § 14.7 — Influence of Fixed Structure and Flapped Control Surfaces, pp. 315–316, Figs. 150–152"
+      },
+      "taxonomy": {
+        "subject_id": "I",
+        "subject_slug": "manobrabilidade",
+        "bibliography_id": "pna-v3",
+        "chapter_id": "pna-v3::ch9-s14",
+        "topic_id": "I-pna-v3-ch9-s14-cross-flow-popa",
+        "subtopic_id": null
+      },
+      "tracking": {
+        "subject_slug": "manobrabilidade",
+        "work": {
+          "id": "pna-v3",
+          "title": "LEWIS — Principles of Naval Architecture, Volume III",
+          "author": "LEWIS, Edward V."
+        },
+        "chapter": {
+          "id": "pna-v3::ch9-s14",
+          "number": "ch9-s14",
+          "title": "Chapter IX — Section 14: Hydrodynamics of Control Surfaces",
+          "label": "Chapter IX — Section 14: Hydrodynamics of Control Surfaces"
+        },
+        "section": "Chapter IX — Section 14: Hydrodynamics of Control Surfaces",
+        "module": "4. Controlabilidade e superfícies de governo",
+        "topic": {
+          "id": "I-pna-v3-ch9-s14-cross-flow-popa",
+          "title": "Cross-flow na popa e incidência no leme"
+        }
+      },
+      "provenance": {
+        "technical_audit": {
+          "baseline_commit": "b6b568c958874ee325a8a63c49e2b8dff76489db",
+          "reason": "individual-source-audit-lote-122",
+          "reviewed_on": "2026-11-30"
+        }
+      }
+    },
+    {
+      "id": "MAN-823",
+      "question": "Em mar de popa ou de alheta, quando a IMO caracteriza o início do fenômeno de surf-riding?",
+      "options": [
+        {
+          "key": "A",
+          "text": "Quando o navio permanece imóvel no cavado da onda."
+        },
+        {
+          "key": "B",
+          "text": "Quando o navio, situado na frente íngreme de uma onda alta, é acelerado e passa a acompanhar a onda."
+        },
+        {
+          "key": "C",
+          "text": "Sempre que o período natural de balanço coincide com o período de encontro."
+        },
+        {
+          "key": "D",
+          "text": "Quando uma onda de proa reduz a rotação do propulsor."
+        },
+        {
+          "key": "E",
+          "text": "Somente depois de ocorrer perda total do governo."
+        }
+      ],
+      "correct_answer": "B",
+      "explanation": "A MSC.1/Circ.1228 define surf-riding como a situação em que o navio, na frente íngreme de uma onda alta em mar de popa ou alheta, é acelerado e passa a cavalgar a onda. A circular alerta que essa condição pode anteceder o broaching-to.",
+      "source": {
+        "author": "INTERNATIONAL MARITIME ORGANIZATION (IMO)",
+        "title": "Revised Guidance to the Master for Avoiding Dangerous Situations in Adverse Weather and Sea Conditions",
+        "edition": "MSC.1/Circ.1228, 11 January 2007",
+        "locator": "Annex, § 3.1.1 — Surf-riding and broaching-to, p. 3"
+      },
+      "provenance": {
+        "technical_audit": {
+          "baseline_commit": "b6b568c958874ee325a8a63c49e2b8dff76489db",
+          "reason": "individual-source-audit-lote-122",
+          "reviewed_on": "2026-11-30"
+        }
+      }
+    },
+    {
+      "id": "MAN-824",
+      "question": "Qual sequência de consequências a MSC.1/Circ.1228 associa ao broaching-to durante surf-riding?",
+      "options": [
+        {
+          "key": "A",
+          "text": "Redução gradual da velocidade, sem alteração de rumo."
+        },
+        {
+          "key": "B",
+          "text": "Mudança súbita de rumo e grande adernamento inesperado, com risco de emborcamento."
+        },
+        {
+          "key": "C",
+          "text": "Oscilação apenas vertical, sem perda de controle direcional."
+        },
+        {
+          "key": "D",
+          "text": "Aumento de estabilidade por permanência prolongada na crista."
+        },
+        {
+          "key": "E",
+          "text": "Cavitação seguida necessariamente de parada do propulsor."
+        }
+      ],
+      "correct_answer": "B",
+      "explanation": "A circular informa que, durante o surf-riding, pode ocorrer broaching-to: uma mudança súbita do rumo acompanhada de grande adernamento inesperado, condição que expõe o navio ao risco de emborcamento.",
+      "source": {
+        "author": "INTERNATIONAL MARITIME ORGANIZATION (IMO)",
+        "title": "Revised Guidance to the Master for Avoiding Dangerous Situations in Adverse Weather and Sea Conditions",
+        "edition": "MSC.1/Circ.1228, 11 January 2007",
+        "locator": "Annex, § 3.1.1 — Surf-riding and broaching-to, p. 3"
+      },
+      "provenance": {
+        "technical_audit": {
+          "baseline_commit": "b6b568c958874ee325a8a63c49e2b8dff76489db",
+          "reason": "individual-source-audit-lote-122",
+          "reviewed_on": "2026-11-30"
+        }
+      }
+    },
+    {
+      "id": "MAN-825",
+      "question": "Em que condição a MSC.1/Circ.1228 prevê a excitação de grandes amplitudes de balanço síncrono?",
+      "options": [
+        {
+          "key": "A",
+          "text": "Quando o período natural de balanço do navio coincide com o período de encontro das ondas."
+        },
+        {
+          "key": "B",
+          "text": "Quando o período de encontro é sempre metade do período natural."
+        },
+        {
+          "key": "C",
+          "text": "Somente quando o navio está parado em águas abrigadas."
+        },
+        {
+          "key": "D",
+          "text": "Quando o comprimento da onda é menor que o calado."
+        },
+        {
+          "key": "E",
+          "text": "Quando não há estabilidade transversal."
+        }
+      ],
+      "correct_answer": "A",
+      "explanation": "O balanço síncrono é uma ressonância: grandes movimentos podem ser excitados quando o período natural de balanço do navio coincide com o período de encontro das ondas. A orientação operacional recomenda evitar essa coincidência por alteração adequada de rumo ou velocidade.",
+      "source": {
+        "author": "INTERNATIONAL MARITIME ORGANIZATION (IMO)",
+        "title": "Revised Guidance to the Master for Avoiding Dangerous Situations in Adverse Weather and Sea Conditions",
+        "edition": "MSC.1/Circ.1228, 11 January 2007",
+        "locator": "Annex, §§ 3.2 and 4.2.3.1, pp. 3 and 5–6"
+      },
+      "provenance": {
+        "technical_audit": {
+          "baseline_commit": "b6b568c958874ee325a8a63c49e2b8dff76489db",
+          "reason": "individual-source-audit-lote-122",
+          "reviewed_on": "2026-11-30"
+        }
+      }
+    },
+    {
+      "id": "MAN-826",
+      "question": "Segundo a MSC.1/Circ.1228, qual mecanismo está na origem do balanço paramétrico de grande amplitude?",
+      "options": [
+        {
+          "key": "A",
+          "text": "Falha intermitente do piloto automático."
+        },
+        {
+          "key": "B",
+          "text": "Variação cíclica da rotação do propulsor."
+        },
+        {
+          "key": "C",
+          "text": "Mudança periódica do vento aparente apenas."
+        },
+        {
+          "key": "D",
+          "text": "Deslocamento permanente de carga para um bordo."
+        },
+        {
+          "key": "E",
+          "text": "Variação da estabilidade entre as posições do navio na crista e no cavado das ondas."
+        }
+      ],
+      "correct_answer": "E",
+      "explanation": "A circular atribui o balanço paramétrico à variação da estabilidade entre a crista e o cavado. Ela descreve ressonâncias quando o período dessa variação se relaciona ao período de balanço, inclusive nas razões de encontro 1:1 e 1:0,5.",
+      "source": {
+        "author": "INTERNATIONAL MARITIME ORGANIZATION (IMO)",
+        "title": "Revised Guidance to the Master for Avoiding Dangerous Situations in Adverse Weather and Sea Conditions",
+        "edition": "MSC.1/Circ.1228, 11 January 2007",
+        "locator": "Annex, § 3.3.1 — Parametric roll motions, pp. 3–4"
+      },
+      "provenance": {
+        "technical_audit": {
+          "baseline_commit": "b6b568c958874ee325a8a63c49e2b8dff76489db",
+          "reason": "individual-source-audit-lote-122",
+          "reviewed_on": "2026-11-30"
+        }
+      }
+    },
+    {
+      "id": "MAN-827",
+      "question": "O navio entra na zona perigosa de ataques sucessivos de ondas descrita pela MSC.1/Circ.1228 e já apresenta sinais claros de comportamento anormal. Qual ação é recomendada?",
+      "options": [
+        {
+          "key": "A",
+          "text": "Aumentar simultaneamente velocidade e ângulo de encontro."
+        },
+        {
+          "key": "B",
+          "text": "Reduzir a velocidade ou alterar o rumo para sair da zona perigosa."
+        },
+        {
+          "key": "C",
+          "text": "Manter rigorosamente rumo e velocidade até cessarem os sinais."
+        },
+        {
+          "key": "D",
+          "text": "Governar para que o período de encontro permaneça no intervalo perigoso."
+        },
+        {
+          "key": "E",
+          "text": "Desconsiderar a condição se o navio ainda conservar propulsão."
+        }
+      ],
+      "correct_answer": "B",
+      "explanation": "Para comprimento médio de onda superior a 0,8 L, altura significativa superior a 0,04 L e sinais claros de comportamento perigoso, a orientação manda evitar a zona indicada. Se o navio já estiver nela, deve reduzir a velocidade ou alterar o rumo para prevenir ataques sucessivos capazes de induzir perda de estabilidade e ressonâncias de balanço.",
+      "source": {
+        "author": "INTERNATIONAL MARITIME ORGANIZATION (IMO)",
+        "title": "Revised Guidance to the Master for Avoiding Dangerous Situations in Adverse Weather and Sea Conditions",
+        "edition": "MSC.1/Circ.1228, 11 January 2007",
+        "locator": "Annex, §§ 4.2.2.1–4.2.2.2 — For successive high-wave attack, p. 5"
+      },
+      "provenance": {
+        "technical_audit": {
+          "baseline_commit": "b6b568c958874ee325a8a63c49e2b8dff76489db",
+          "reason": "individual-source-audit-lote-122",
+          "reviewed_on": "2026-11-30"
+        }
+      }
+    },
+    {
+      "id": "MAN-828",
+      "question": "Qual descrição corresponde ao pilot card previsto na Resolução IMO A.601(15)?",
+      "options": [
+        {
+          "key": "A",
+          "text": "Documento preenchido exclusivamente pelo prático após a desatracação."
+        },
+        {
+          "key": "B",
+          "text": "Resumo permanente de resultados históricos, sem relação com a condição atual."
+        },
+        {
+          "key": "C",
+          "text": "Ficha preenchida pelo comandante para entregar informações ao prático no embarque, refletindo a condição atual de carga, propulsão e equipamentos relevantes."
+        },
+        {
+          "key": "D",
+          "text": "Relatório que só pode ser elaborado após provas especiais de manobra."
+        },
+        {
+          "key": "E",
+          "text": "Substituto integral do wheelhouse poster e do manoeuvring booklet."
+        }
+      ],
+      "correct_answer": "C",
+      "explanation": "O item 3.1 estabelece que o comandante preenche o pilot card para informar o prático ao embarcar. A ficha descreve a condição atual de carregamento, propulsão, equipamentos de manobra e outros equipamentos relevantes, e pode ser usada sem provas especiais de manobra.",
+      "source": {
+        "author": "INTERNATIONAL MARITIME ORGANIZATION (IMO)",
+        "title": "Provision and Display of Manoeuvring Information on Board Ships",
+        "edition": "Resolution A.601(15), 19 November 1987",
+        "locator": "Annex, § 3.1 — Pilot card, resolution p. 4; Appendix 1"
+      },
+      "taxonomy": {
+        "subject_id": "I",
+        "subject_slug": "manobrabilidade",
+        "bibliography_id": "a601",
+        "chapter_id": "a601::s3",
+        "topic_id": "I-a601-s3-pilot-card",
+        "subtopic_id": null
+      },
+      "tracking": {
+        "subject_slug": "manobrabilidade",
+        "work": {
+          "id": "a601",
+          "title": "IMO Resolution A.601(15) — Provision and Display of Manoeuvring Information",
+          "author": "INTERNATIONAL MARITIME ORGANIZATION (IMO)"
+        },
+        "chapter": {
+          "id": "a601::s3",
+          "number": "s3",
+          "title": "3. Manoeuvring information",
+          "label": "3. Manoeuvring information"
+        },
+        "section": "3.1 Pilot card",
+        "module": "6. Mar adverso e informações de manobra a bordo",
+        "topic": {
+          "id": "I-a601-s3-pilot-card",
+          "title": "Pilot card"
+        }
+      },
+      "provenance": {
+        "technical_audit": {
+          "baseline_commit": "b6b568c958874ee325a8a63c49e2b8dff76489db",
+          "reason": "individual-source-audit-lote-122",
+          "reviewed_on": "2026-11-30"
+        }
+      }
+    },
+    {
+      "id": "MAN-829",
+      "question": "De acordo com a Resolução IMO A.601(15), como deve ser apresentado o wheelhouse poster?",
+      "options": [
+        {
+          "key": "A",
+          "text": "Guardado no arquivo de terra para consulta anual."
+        },
+        {
+          "key": "B",
+          "text": "Exibido apenas enquanto houver prático a bordo."
+        },
+        {
+          "key": "C",
+          "text": "Limitado às dimensões principais, sem dados de manobra."
+        },
+        {
+          "key": "D",
+          "text": "Substituído por comunicação verbal do comandante."
+        },
+        {
+          "key": "E",
+          "text": "Permanentemente exposto no passadiço, em tamanho que facilite o uso, com dados gerais e informações detalhadas das características de manobra."
+        }
+      ],
+      "correct_answer": "E",
+      "explanation": "O item 3.2 exige exposição permanente no passadiço, tamanho adequado ao uso e conteúdo com dados gerais e informações detalhadas sobre as características de manobra. A resolução também adverte que o desempenho real pode variar com ambiente, casco e carregamento.",
+      "source": {
+        "author": "INTERNATIONAL MARITIME ORGANIZATION (IMO)",
+        "title": "Provision and Display of Manoeuvring Information on Board Ships",
+        "edition": "Resolution A.601(15), 19 November 1987",
+        "locator": "Annex, § 3.2 — Wheelhouse poster, resolution p. 4; Appendix 2"
+      },
+      "taxonomy": {
+        "subject_id": "I",
+        "subject_slug": "manobrabilidade",
+        "bibliography_id": "a601",
+        "chapter_id": "a601::s3",
+        "topic_id": "I-a601-s3-wheelhouse-poster",
+        "subtopic_id": null
+      },
+      "tracking": {
+        "subject_slug": "manobrabilidade",
+        "work": {
+          "id": "a601",
+          "title": "IMO Resolution A.601(15) — Provision and Display of Manoeuvring Information",
+          "author": "INTERNATIONAL MARITIME ORGANIZATION (IMO)"
+        },
+        "chapter": {
+          "id": "a601::s3",
+          "number": "s3",
+          "title": "3. Manoeuvring information",
+          "label": "3. Manoeuvring information"
+        },
+        "section": "3.2 Wheelhouse poster",
+        "module": "6. Mar adverso e informações de manobra a bordo",
+        "topic": {
+          "id": "I-a601-s3-wheelhouse-poster",
+          "title": "Wheelhouse poster"
+        }
+      },
+      "provenance": {
+        "technical_audit": {
+          "baseline_commit": "b6b568c958874ee325a8a63c49e2b8dff76489db",
+          "reason": "individual-source-audit-lote-122",
+          "reviewed_on": "2026-11-30"
+        }
+      }
+    },
+    {
+      "id": "MAN-830",
+      "question": "Qual relação a Resolução IMO A.601(15) estabelece entre o manoeuvring booklet e o wheelhouse poster?",
+      "options": [
+        {
+          "key": "A",
+          "text": "O booklet contém somente certificados estatutários não exibidos no poster."
+        },
+        {
+          "key": "B",
+          "text": "O booklet inclui o conteúdo do poster e acrescenta informações de manobra mais abrangentes e outros dados relevantes."
+        },
+        {
+          "key": "C",
+          "text": "Os dois documentos devem conter apenas dados estimados, nunca resultados de provas."
+        },
+        {
+          "key": "D",
+          "text": "O booklet substitui a necessidade de manter qualquer informação no passadiço."
+        },
+        {
+          "key": "E",
+          "text": "O poster é mais detalhado que o booklet e contém todos os seus anexos."
+        }
+      ],
+      "correct_answer": "B",
+      "explanation": "O item 3.3 determina que o manoeuvring booklet permaneça a bordo e reúna detalhes abrangentes das características de manobra. Ele inclui as informações do wheelhouse poster e outras disponíveis; a maior parte pode ser estimada, mas algumas devem vir de provas, podendo o documento ser complementado durante a vida do navio.",
+      "source": {
+        "author": "INTERNATIONAL MARITIME ORGANIZATION (IMO)",
+        "title": "Provision and Display of Manoeuvring Information on Board Ships",
+        "edition": "Resolution A.601(15), 19 November 1987",
+        "locator": "Annex, § 3.3 — Manoeuvring booklet, resolution p. 4; Appendix 3"
+      },
+      "taxonomy": {
+        "subject_id": "I",
+        "subject_slug": "manobrabilidade",
+        "bibliography_id": "a601",
+        "chapter_id": "a601::s3",
+        "topic_id": "I-a601-s3-manoeuvring-booklet",
+        "subtopic_id": null
+      },
+      "tracking": {
+        "subject_slug": "manobrabilidade",
+        "work": {
+          "id": "a601",
+          "title": "IMO Resolution A.601(15) — Provision and Display of Manoeuvring Information",
+          "author": "INTERNATIONAL MARITIME ORGANIZATION (IMO)"
+        },
+        "chapter": {
+          "id": "a601::s3",
+          "number": "s3",
+          "title": "3. Manoeuvring information",
+          "label": "3. Manoeuvring information"
+        },
+        "section": "3.3 Manoeuvring booklet",
+        "module": "6. Mar adverso e informações de manobra a bordo",
+        "topic": {
+          "id": "I-a601-s3-manoeuvring-booklet",
+          "title": "Manoeuvring booklet"
+        }
+      },
+      "provenance": {
+        "technical_audit": {
+          "baseline_commit": "b6b568c958874ee325a8a63c49e2b8dff76489db",
+          "reason": "individual-source-audit-lote-122",
+          "reviewed_on": "2026-11-30"
+        }
+      }
+    },
+    {
+      "id": "MAN-831",
+      "question": "Uma força propulsora constante é aplicada a um navio inicialmente em repouso. Segundo Crenshaw, o que ocorre quando a resistência do fluido passa a equilibrar essa força?",
+      "options": [
+        {
+          "key": "A",
+          "text": "A aceleração aumenta indefinidamente."
+        },
+        {
+          "key": "B",
+          "text": "O navio perde instantaneamente toda a velocidade."
+        },
+        {
+          "key": "C",
+          "text": "Surge necessariamente um movimento angular crescente."
+        },
+        {
+          "key": "D",
+          "text": "A resistência deixa de atuar porque o navio entrou em regime."
+        },
+        {
+          "key": "E",
+          "text": "A aceleração cessa e o movimento prossegue com velocidade constante, caracterizando equilíbrio dinâmico."
+        }
+      ],
+      "correct_answer": "E",
+      "explanation": "Crenshaw explica que a força aplicada inicialmente acelera o navio; com o aumento do movimento, cresce a resistência do fluido. Quando essa resistência equilibra a força original, atinge-se um estado de equilíbrio e a velocidade do movimento torna-se constante.",
+      "source": {
+        "author": "CRENSHAW, Russell Sydnor",
+        "title": "Naval Shiphandling",
+        "edition": "Fourth Edition, 1975",
+        "locator": "Chapter 2 — Forces Affecting the Ship, Basic principles, p. 13"
+      },
+      "provenance": {
+        "technical_audit": {
+          "baseline_commit": "b6b568c958874ee325a8a63c49e2b8dff76489db",
+          "reason": "individual-source-audit-lote-122",
+          "reviewed_on": "2026-11-30"
+        }
+      }
+    },
+    {
+      "id": "MAN-832",
+      "question": "Qual distinção entre resistência friccional e resistência de formação de ondas é apresentada no PNA II?",
+      "options": [
+        {
+          "key": "A",
+          "text": "Ambas resultam somente de pressões normais no casco."
+        },
+        {
+          "key": "B",
+          "text": "A resistência friccional independe da superfície molhada."
+        },
+        {
+          "key": "C",
+          "text": "A resistência de ondas decorre de tensões tangenciais, enquanto a friccional decorre de pressão estática."
+        },
+        {
+          "key": "D",
+          "text": "A resistência friccional resulta das forças tangenciais do fluido sobre a superfície molhada; a resistência de ondas resulta da componente longitudinal das pressões normais alteradas pelo sistema de ondas."
+        },
+        {
+          "key": "E",
+          "text": "A resistência friccional desaparece em cascos rugosos."
+        }
+      ],
+      "correct_answer": "D",
+      "explanation": "O PNA II trata a resistência friccional como efeito das forças viscosas tangenciais na superfície molhada e mostra sua forte participação na resistência total. Em contraste, a resistência de formação de ondas é a resultante longitudinal das pressões normais modificadas pelo sistema de ondas.",
+      "source": {
+        "author": "LEWIS, Edward V. (ed.)",
+        "title": "Principles of Naval Architecture, Volume II — Resistance, Propulsion and Vibration",
+        "edition": "Second Revision, 1988",
+        "locator": "Chapter V, § 3.1 — Frictional Resistance, pp. 7–8; § 4.1 — Wave-Making Resistance, p. 25"
+      },
+      "provenance": {
+        "technical_audit": {
+          "baseline_commit": "b6b568c958874ee325a8a63c49e2b8dff76489db",
+          "reason": "individual-source-audit-lote-122",
+          "reviewed_on": "2026-11-30"
+        }
+      }
+    }
+  ]
+}
