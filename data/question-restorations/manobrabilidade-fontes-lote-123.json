@@ -1,0 +1,214 @@
+{
+  "questions": [
+    {
+      "id": "MAN-833",
+      "question": "Um casco é rebocado próximo à superfície livre e forma um sistema persistente de ondas. Segundo o PNA II, qual descrição identifica a resistência de formação de ondas?",
+      "options": [
+        { "key": "A", "text": "É a força de atrito tangencial causada exclusivamente pela rugosidade da superfície molhada." },
+        { "key": "B", "text": "É uma força hidrostática que só existe enquanto o navio está parado." },
+        { "key": "C", "text": "É a resistência aerodinâmica da parte emersa, transferida ao casco pela superestrutura." },
+        { "key": "D", "text": "É a componente longitudinal resultante das pressões normais alteradas pelo sistema de ondas gerado pelo casco em movimento." },
+        { "key": "E", "text": "É uma parcela independente da superfície livre e do número de Froude." }
+      ],
+      "correct_answer": "D",
+      "explanation": "O PNA II define a resistência de formação de ondas pela resultante longitudinal das pressões normais sobre o casco, modificadas pelo sistema de ondas criado pelo movimento próximo à superfície livre. Ela não se confunde com a resistência friccional, que decorre de tensões tangenciais.",
+      "source": { "author": "LEWIS, Edward V. (ed.)", "title": "Principles of Naval Architecture, Volume II — Resistance, Propulsion and Vibration", "edition": "Second Revision, 1988", "locator": "Chapter V, § 4.1 — Wave-Making Resistance, p. 25" },
+      "provenance": { "technical_audit": { "baseline_commit": "094eb9c92a19ab5c8da3b9d496ac3252440d8de1", "reason": "individual-source-audit-lote-123", "reviewed_on": "2026-11-30" } }
+    },
+    {
+      "id": "MAN-834",
+      "question": "Em um casco com forma de popa desfavorável, observa-se separação em bolha e grande perda de quantidade de movimento no escoamento. Qual efeito Larsson e Raven associam diretamente a essa condição?",
+      "options": [
+        { "key": "A", "text": "A resistência viscosa de pressão desaparece porque a pressão se torna uniforme." },
+        { "key": "B", "text": "A perda de pressão na popa é compensada integralmente pela redução do atrito." },
+        { "key": "C", "text": "O fenômeno altera apenas a resistência de ondas, sem afetar a parcela viscosa." },
+        { "key": "D", "text": "A recuperação de pressão sobre o casco é prejudicada e a resistência aumenta consideravelmente." },
+        { "key": "E", "text": "A separação reduz sempre a resistência total, qualquer que seja a forma do casco." }
+      ],
+      "correct_answer": "D",
+      "explanation": "Larsson e Raven explicam que a separação em bolha envolve grande perda de quantidade de movimento e pode causar aumento considerável de arrasto. O aumento decorre principalmente da perda de pressão sobre o casco; a eventual redução do atrito fornece apenas pequena compensação.",
+      "source": { "author": "LARSSON, Lars; RAVEN, Hoyte C.", "title": "Ship Resistance and Flow", "edition": "2010", "locator": "Chapter 6, § 6.7.3 — Effects on Viscous Resistance, pp. 68–69" },
+      "provenance": { "technical_audit": { "baseline_commit": "094eb9c92a19ab5c8da3b9d496ac3252440d8de1", "reason": "individual-source-audit-lote-123", "reviewed_on": "2026-11-30" } }
+    },
+    {
+      "id": "MAN-835",
+      "question": "Um modelo e o navio real são geometricamente semelhantes, mas seus números de Reynolds não são iguais. Qual requisito de similaridade deixa de ser atendido?",
+      "options": [
+        { "key": "A", "text": "A igualdade entre pressão atmosférica e pressão de vapor." },
+        { "key": "B", "text": "A semelhança geométrica das linhas do casco." },
+        { "key": "C", "text": "A igualdade do número de Froude e, portanto, da escala de ondas." },
+        { "key": "D", "text": "A conservação da massa no escoamento incompressível." },
+        { "key": "E", "text": "A similaridade dos efeitos viscosos, pois Rn = UL/ν deve ser igual nas duas escalas." }
+      ],
+      "correct_answer": "E",
+      "explanation": "Em Ship Resistance and Flow, a igualdade do número de Reynolds Rn = UL/ν é o requisito para reproduzir os efeitos da viscosidade entre modelo e navio. Se Rn difere, a similaridade viscosa não é preservada, ainda que o modelo seja geometricamente semelhante.",
+      "source": { "author": "LARSSON, Lars; RAVEN, Hoyte C.", "title": "Ship Resistance and Flow", "edition": "2010", "locator": "Chapter 3, § 3.3.1 — Summary of Requirements, pp. 11–12" },
+      "provenance": { "technical_audit": { "baseline_commit": "094eb9c92a19ab5c8da3b9d496ac3252440d8de1", "reason": "individual-source-audit-lote-123", "reviewed_on": "2026-11-30" } }
+    },
+    {
+      "id": "MAN-836",
+      "question": "Para que o padrão de ondas de um modelo seja geometricamente semelhante ao do navio, qual condição Larsson e Raven exigem?",
+      "options": [
+        { "key": "A", "text": "Igualar apenas o coeficiente de atrito das superfícies." },
+        { "key": "B", "text": "Usar a mesma velocidade linear no modelo e no navio, qualquer que seja a escala." },
+        { "key": "C", "text": "Igualar somente o número de Reynolds." },
+        { "key": "D", "text": "Eliminar a superfície livre durante o ensaio." },
+        { "key": "E", "text": "Manter o mesmo número de Froude, Fn = U/√(gL), nas duas escalas." }
+      ],
+      "correct_answer": "E",
+      "explanation": "A igualdade do número de Froude preserva a relação entre inércia e gravidade. Larsson e Raven indicam que, com Fn igual, as ondas são corretamente escaladas e a resistência de ondas pode ser escalada de forma correspondente.",
+      "source": { "author": "LARSSON, Lars; RAVEN, Hoyte C.", "title": "Ship Resistance and Flow", "edition": "2010", "locator": "Chapter 3, § 3.3.1 — Summary of Requirements, pp. 11–12" },
+      "provenance": { "technical_audit": { "baseline_commit": "094eb9c92a19ab5c8da3b9d496ac3252440d8de1", "reason": "individual-source-audit-lote-123", "reviewed_on": "2026-11-30" } }
+    },
+    {
+      "id": "MAN-837",
+      "question": "Em um ensaio de resistência em tanque, qual procedimento é compatível com a descrição de Larsson e Raven?",
+      "options": [
+        { "key": "A", "text": "Rebocar o modelo em várias velocidades constantes, permitindo afundamento e trim livres, para obter a curva de resistência." },
+        { "key": "B", "text": "Fixar afundamento e trim em todos os ensaios e medir somente uma velocidade." },
+        { "key": "C", "text": "Dar ao modelo a mesma massa absoluta do navio real." },
+        { "key": "D", "text": "Impedir qualquer formação de ondas para preservar a similaridade de Froude." },
+        { "key": "E", "text": "Desconsiderar a viscosidade e extrapolar diretamente a força medida pela razão de comprimentos." }
+      ],
+      "correct_answer": "A",
+      "explanation": "A fonte descreve o modelo lastrado ao deslocamento e trim prescritos, livre para afundar e trimar, com a guinada impedida. Ensaios em diferentes velocidades constantes fornecem a curva de resistência usada na previsão para escala real.",
+      "source": { "author": "LARSSON, Lars; RAVEN, Hoyte C.", "title": "Ship Resistance and Flow", "edition": "2010", "locator": "Chapter 8, § 8.2.1 — General, p. 99" },
+      "provenance": { "technical_audit": { "baseline_commit": "094eb9c92a19ab5c8da3b9d496ac3252440d8de1", "reason": "individual-source-audit-lote-123", "reviewed_on": "2026-11-30" } }
+    },
+    {
+      "id": "MAN-838",
+      "question": "Por que se aplica uma correção de rugosidade ao estimar a resistência do navio em escala real a partir de um modelo liso?",
+      "options": [
+        { "key": "A", "text": "Porque a rugosidade elimina a camada limite viscosa." },
+        { "key": "B", "text": "Porque todo casco em escala real é hidraulicamente mais liso que o modelo." },
+        { "key": "C", "text": "Porque soldas, deterioração da pintura e incrustações tornam o casco real mais rugoso e podem acrescentar resistência considerável." },
+        { "key": "D", "text": "Porque a rugosidade altera apenas as ondas, sem influenciar a parcela viscosa." },
+        { "key": "E", "text": "Porque a correção reduz obrigatoriamente a resistência prevista para o navio." }
+      ],
+      "correct_answer": "C",
+      "explanation": "Larsson e Raven observam que o casco real não é hidraulicamente liso: soldas, pintura deteriorada e incrustações elevam a rugosidade. A correspondente tolerância de rugosidade pode representar parcela considerável da resistência.",
+      "source": { "author": "LARSSON, Lars; RAVEN, Hoyte C.", "title": "Ship Resistance and Flow", "edition": "2010", "locator": "Chapter 6, § 6.8 — Roughness Allowance, pp. 70–75" },
+      "provenance": { "technical_audit": { "baseline_commit": "094eb9c92a19ab5c8da3b9d496ac3252440d8de1", "reason": "individual-source-audit-lote-123", "reviewed_on": "2026-11-30" } }
+    },
+    {
+      "id": "MAN-839",
+      "question": "Como Larsson e Raven caracterizam a resistência de eixos expostos, suportes e outros apêndices imersos?",
+      "options": [
+        { "key": "A", "text": "É sempre negativa e reduz a resistência do casco nu." },
+        { "key": "B", "text": "É exclusivamente resistência de ondas e independe da viscosidade." },
+        { "key": "C", "text": "É desprezível por definição em qualquer tipo de navio." },
+        { "key": "D", "text": "É governada apenas pelo número de Froude." },
+        { "key": "E", "text": "Pode ser considerável e tem origem viscosa, combinando atrito e perdas de pressão, com dependência do número de Reynolds." }
+      ],
+      "correct_answer": "E",
+      "explanation": "A resistência dos apêndices pode ser relevante. A fonte a relaciona a atrito e resistência viscosa de pressão; por essa origem viscosa, sua avaliação e extrapolação dependem do número de Reynolds.",
+      "source": { "author": "LARSSON, Lars; RAVEN, Hoyte C.", "title": "Ship Resistance and Flow", "edition": "2010", "locator": "Chapter 7, § 7.2 — Appendage Resistance, p. 82" },
+      "provenance": { "technical_audit": { "baseline_commit": "094eb9c92a19ab5c8da3b9d496ac3252440d8de1", "reason": "individual-source-audit-lote-123", "reviewed_on": "2026-11-30" } }
+    },
+    {
+      "id": "MAN-840",
+      "question": "Um navio avança a 10 nós diretamente contra um vento verdadeiro de 20 nós. Qual consequência é compatível com o exemplo de Crenshaw?",
+      "options": [
+        { "key": "A", "text": "O vento relativo longitudinal é nulo porque as velocidades se anulam." },
+        { "key": "B", "text": "O navio sente apenas 10 nós de vento relativo, iguais à sua velocidade." },
+        { "key": "C", "text": "A resistência do ar permanece sempre entre 1,5% e 3% da resistência da água, mesmo com vento." },
+        { "key": "D", "text": "O vento não afeta a potência requerida enquanto atuar pela proa." },
+        { "key": "E", "text": "O navio sente aproximadamente 30 nós de vento relativo, e a potência consumida para vencê-lo pode tornar-se importante." }
+      ],
+      "correct_answer": "E",
+      "explanation": "Crenshaw usa exatamente o caso de um navio a 10 nós contra vento de 20 nós: o vento relativo é de 30 nós e a resistência não pode ser desprezada, podendo consumir parcela expressiva da potência. O valor de 1,5% a 3% refere-se ao ar parado na velocidade máxima, não a esse vento de proa.",
+      "source": { "author": "CRENSHAW, Russell Sydnor", "title": "Naval Shiphandling", "edition": "Fourth Edition, 1975", "locator": "Chapter 2 — Forces Affecting the Ship, Air resistance, p. 34" },
+      "provenance": { "technical_audit": { "baseline_commit": "094eb9c92a19ab5c8da3b9d496ac3252440d8de1", "reason": "individual-source-audit-lote-123", "reviewed_on": "2026-11-30" } }
+    },
+    {
+      "id": "MAN-841",
+      "question": "Na teoria da quantidade de movimento apresentada por Bertram, como o disco atuador ideal produz empuxo?",
+      "options": [
+        { "key": "A", "text": "Sem alterar a velocidade nem a pressão do escoamento." },
+        { "key": "B", "text": "Por pressão hidrostática uniforme, sem fluxo através do disco." },
+        { "key": "C", "text": "Reduzindo a quantidade de movimento axial da água a jusante." },
+        { "key": "D", "text": "Criando um salto de pressão no plano do propulsor e acelerando axialmente o escoamento; o empuxo corresponde à variação da quantidade de movimento." },
+        { "key": "E", "text": "Apenas pela rotação tangencial da água, que a teoria unidimensional não considera." }
+      ],
+      "correct_answer": "D",
+      "explanation": "Bertram modela o propulsor como um disco atuador que cria um salto de pressão e acelera o fluxo axial. O empuxo é a taxa de variação da quantidade de movimento entre a entrada e a saída do tubo de corrente.",
+      "source": { "author": "BERTRAM, Volker", "title": "Practical Ship Hydrodynamics", "edition": "Second Edition, 2012", "locator": "Chapter 2, § 2.3.2 — Momentum Theory, pp. 48–49" },
+      "provenance": { "technical_audit": { "baseline_commit": "094eb9c92a19ab5c8da3b9d496ac3252440d8de1", "reason": "individual-source-audit-lote-123", "reviewed_on": "2026-11-30" } }
+    },
+    {
+      "id": "MAN-842",
+      "question": "Para um hélice com velocidade média de entrada VA, rotação n e diâmetro D, qual expressão Bertram emprega para a razão de avanço J?",
+      "options": [
+        { "key": "A", "text": "J = nD/VA" },
+        { "key": "B", "text": "J = VA/(nD)" },
+        { "key": "C", "text": "J = VA·n·D" },
+        { "key": "D", "text": "J = T/(ρn²D⁴)" },
+        { "key": "E", "text": "J = Q/(ρn²D⁵)" }
+      ],
+      "correct_answer": "B",
+      "explanation": "Bertram define a razão de avanço por J = VA/(nD), em que VA é a velocidade média de entrada no hélice, n é a rotação e D é o diâmetro. As expressões das alternativas D e E correspondem, respectivamente, aos coeficientes de empuxo e torque.",
+      "source": { "author": "BERTRAM, Volker", "title": "Practical Ship Hydrodynamics", "edition": "Second Edition, 2012", "locator": "Chapter 2, § 2.2 — Propeller Curves, pp. 44–45" },
+      "provenance": { "technical_audit": { "baseline_commit": "094eb9c92a19ab5c8da3b9d496ac3252440d8de1", "reason": "individual-source-audit-lote-123", "reviewed_on": "2026-11-30" } }
+    },
+    {
+      "id": "MAN-843",
+      "question": "Quais expressões adimensionais representam, respectivamente, os coeficientes de empuxo KT e de torque KQ de um hélice?",
+      "options": [
+        { "key": "A", "text": "KT = T/(ρnD²) e KQ = Q/(ρnD³)" },
+        { "key": "B", "text": "KT = T/(ρn²D⁵) e KQ = Q/(ρn²D⁴)" },
+        { "key": "C", "text": "KT = ρn²D⁴/T e KQ = ρn²D⁵/Q" },
+        { "key": "D", "text": "KT = T/(ρn²D⁴) e KQ = Q/(ρn²D⁵)" },
+        { "key": "E", "text": "KT = VA/(nD) e KQ = nD/VA" }
+      ],
+      "correct_answer": "D",
+      "explanation": "Em Practical Ship Hydrodynamics, o empuxo T é adimensionalizado por ρn²D⁴ e o torque Q por ρn²D⁵. Esses coeficientes são apresentados em função da razão de avanço J nas curvas de hélice em águas abertas.",
+      "source": { "author": "BERTRAM, Volker", "title": "Practical Ship Hydrodynamics", "edition": "Second Edition, 2012", "locator": "Chapter 2, § 2.2 — Propeller Curves, pp. 44–45" },
+      "provenance": { "technical_audit": { "baseline_commit": "094eb9c92a19ab5c8da3b9d496ac3252440d8de1", "reason": "individual-source-audit-lote-123", "reviewed_on": "2026-11-30" } }
+    },
+    {
+      "id": "MAN-844",
+      "question": "Segundo o PNA II, por que a velocidade de avanço do hélice pode ser menor que a velocidade do navio?",
+      "options": [
+        { "key": "A", "text": "Porque a velocidade no disco do hélice é sempre nula." },
+        { "key": "B", "text": "Porque o casco não interfere no escoamento que chega ao propulsor." },
+        { "key": "C", "text": "Porque a esteira é exclusivamente atmosférica." },
+        { "key": "D", "text": "Porque toda esteira de navio rápido é necessariamente negativa." },
+        { "key": "E", "text": "Porque a esteira do casco — formada por componentes friccional, potencial e de ondas — modifica a velocidade do escoamento na região do propulsor." }
+      ],
+      "correct_answer": "E",
+      "explanation": "O PNA II define a velocidade de esteira como a diferença entre a velocidade do navio e a velocidade de avanço. A esteira total resulta principalmente das componentes friccional, potencial e de ondas e, na maioria dos casos, é positiva, reduzindo a velocidade média que chega ao hélice.",
+      "source": { "author": "LEWIS, Edward V. (ed.)", "title": "Principles of Naval Architecture, Volume II — Resistance, Propulsion and Vibration", "edition": "Second Revision, 1988", "locator": "Chapter VI, § 4.2 — Wake, pp. 154–160" },
+      "provenance": { "technical_audit": { "baseline_commit": "094eb9c92a19ab5c8da3b9d496ac3252440d8de1", "reason": "individual-source-audit-lote-123", "reviewed_on": "2026-11-30" } }
+    },
+    {
+      "id": "MAN-845",
+      "question": "Por que, no casco autopropelido, o empuxo necessário é maior que a resistência medida com o mesmo casco rebocado à mesma velocidade?",
+      "options": [
+        { "key": "A", "text": "O hélice acelera a água na popa, reduz parte da pressão que antes produzia componente para vante e aumenta a resistência efetiva; essa diferença é tratada como dedução de empuxo." },
+        { "key": "B", "text": "O empuxo e a resistência rebocada são sempre idênticos, por definição." },
+        { "key": "C", "text": "A dedução ocorre apenas porque o hélice aumenta a pressão uniforme em toda a popa." },
+        { "key": "D", "text": "O propulsor não modifica a distribuição de pressões do casco." },
+        { "key": "E", "text": "O fenômeno é causado exclusivamente pela resistência do ar sobre a superestrutura." }
+      ],
+      "correct_answer": "A",
+      "explanation": "Ao rebocar o casco, a alta pressão na popa fornece uma componente para vante. O propulsor acelera o escoamento que entra no disco e reduz essa pressão; a componente favorável diminui e o empuxo necessário cresce. A prática representa esse aumento como uma dedução do empuxo disponível.",
+      "source": { "author": "LEWIS, Edward V. (ed.)", "title": "Principles of Naval Architecture, Volume II — Resistance, Propulsion and Vibration", "edition": "Second Revision, 1988", "locator": "Chapter VI, § 4.5 — Augment of Resistance and Thrust Deduction, p. 161" },
+      "provenance": { "technical_audit": { "baseline_commit": "094eb9c92a19ab5c8da3b9d496ac3252440d8de1", "reason": "individual-source-audit-lote-123", "reviewed_on": "2026-11-30" } }
+    },
+    {
+      "id": "MAN-846",
+      "question": "Qual conjunto descreve corretamente a origem e efeitos da cavitação em hélices, segundo o PNA II?",
+      "options": [
+        { "key": "A", "text": "A pressão local cai até permitir a formação de cavidades; o fenômeno pode causar perda de empuxo, ruído, vibração e erosão." },
+        { "key": "B", "text": "É apenas a entrada de ar atmosférico e não altera o desempenho do propulsor." },
+        { "key": "C", "text": "Surge quando a pressão local aumenta ilimitadamente e elimina bolhas." },
+        { "key": "D", "text": "Afeta somente a pintura do casco, sem produzir dano nas pás ou no leme." },
+        { "key": "E", "text": "Ocorre apenas em navios parados e desaparece quando o hélice gira." }
+      ],
+      "correct_answer": "A",
+      "explanation": "A cavitação começa quando a pressão local cai suficientemente para formar cavidades, em termos ideais perto da pressão de vapor, embora núcleos e gases dissolvidos possam antecipá-la. O PNA II relaciona o fenômeno a colapso do escoamento, perda de empuxo, ruído, vibração e erosão.",
+      "source": { "author": "LEWIS, Edward V. (ed.)", "title": "Principles of Naval Architecture, Volume II — Resistance, Propulsion and Vibration", "edition": "Second Revision, 1988", "locator": "Chapter VI, § 7.1 — The Nature of Cavitation, pp. 180–182; § 7.6 — Detrimental Effects of Cavitation, pp. 187–190" },
+      "provenance": { "technical_audit": { "baseline_commit": "094eb9c92a19ab5c8da3b9d496ac3252440d8de1", "reason": "individual-source-audit-lote-123", "reviewed_on": "2026-11-30" } }
+    }
+  ]
+}
