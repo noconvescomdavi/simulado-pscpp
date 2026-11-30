@@ -1,0 +1,401 @@
+{
+  "questions": [
+    {
+      "id": "MAN-808",
+      "question": "Após uma pequena perturbação, um navio volta a descrever uma trajetória retilínea paralela à inicial, mas não recupera a direção original. Segundo a classificação do PNA III, qual conclusão é correta?",
+      "options": [
+        {
+          "key": "A",
+          "text": "O navio possui estabilidade direcional, pois qualquer trajetória retilínea conserva a direção inicial."
+        },
+        {
+          "key": "B",
+          "text": "O navio possui estabilidade em linha reta, mas não estabilidade direcional, porque a trajetória final não conserva a direção inicial."
+        },
+        {
+          "key": "C",
+          "text": "O navio possui estabilidade posicional, ainda que não retorne à posição transversal original."
+        },
+        {
+          "key": "D",
+          "text": "O navio é necessariamente instável em linha reta, pois não retorna exatamente à derrota inicial."
+        },
+        {
+          "key": "E",
+          "text": "A situação caracteriza apenas estabilidade transversal estática."
+        }
+      ],
+      "correct_answer": "B",
+      "explanation": "O PNA III distingue níveis de estabilidade de movimento. Na estabilidade em linha reta, a trajetória final conserva a forma retilínea, mas pode assumir outra direção. A estabilidade direcional exige também que a trajetória final conserve a direção da trajetória inicial; a estabilidade posicional acrescenta o retorno à posição transversal original.",
+      "source": {
+        "author": "LEWIS, Edward V. (ed.)",
+        "title": "Principles of Naval Architecture, Volume III — Motions in Waves and Controllability",
+        "edition": "Second Revision, 1989",
+        "locator": "Chapter IX, § 3.1 — Definitions of Motion Stability, pp. 195–196"
+      },
+      "taxonomy": {
+        "subject_id": "I",
+        "subject_slug": "manobrabilidade",
+        "bibliography_id": "pna-v3",
+        "chapter_id": "pna-v3::ch9-s3",
+        "topic_id": "I-pna-v3-ch9-s3-estabilidade-direcional",
+        "subtopic_id": null
+      },
+      "tracking": {
+        "subject_slug": "manobrabilidade",
+        "work": {
+          "id": "pna-v3",
+          "title": "LEWIS — Principles of Naval Architecture, Volume III",
+          "author": "LEWIS, Edward V."
+        },
+        "chapter": {
+          "id": "pna-v3::ch9-s3",
+          "number": "ch9-s3",
+          "title": "Chapter IX — Section 3: Motion Stability",
+          "label": "Chapter IX — Section 3: Motion Stability"
+        },
+        "section": "Chapter IX — Section 3: Motion Stability",
+        "module": "4. Controlabilidade e padrões de manobrabilidade",
+        "topic": {
+          "id": "I-pna-v3-ch9-s3-estabilidade-direcional",
+          "title": "Estabilidade direcional"
+        }
+      },
+      "provenance": {
+        "technical_audit": {
+          "baseline_commit": "06063c33de4bd99590feee34c9fefc1c341271cf",
+          "reason": "individual-source-audit-lote-121",
+          "reviewed_on": "2026-11-30"
+        }
+      }
+    },
+    {
+      "id": "MAN-809",
+      "question": "No ensaio de espiral direta de Dieudonné, o gráfico da taxa de guinada em regime em função do ângulo de leme apresenta duas ramificações que formam um laço de histerese. O que esse resultado indica?",
+      "options": [
+        {
+          "key": "A",
+          "text": "Estabilidade em linha reta com controles fixos, independentemente do tamanho do laço."
+        },
+        {
+          "key": "B",
+          "text": "Que o ensaio mediu apenas a resistência de ondas do casco."
+        },
+        {
+          "key": "C",
+          "text": "Que a taxa de guinada deve ser nula para todo ângulo de leme."
+        },
+        {
+          "key": "D",
+          "text": "Instabilidade em linha reta com controles fixos; a altura e a largura do laço medem o grau de instabilidade."
+        },
+        {
+          "key": "E",
+          "text": "Cavitação do hélice durante todas as etapas do ensaio."
+        }
+      ],
+      "correct_answer": "D",
+      "explanation": "Na espiral direta, mantêm-se sucessivos ângulos de leme até a taxa de guinada atingir regime. Uma curva única na ida e na volta caracteriza estabilidade em linha reta com controles fixos. Duas ramificações formando histerese caracterizam instabilidade, e as dimensões do laço quantificam seu grau.",
+      "source": {
+        "author": "LEWIS, Edward V. (ed.)",
+        "title": "Principles of Naval Architecture, Volume III — Motions in Waves and Controllability",
+        "edition": "Second Revision, 1989",
+        "locator": "Chapter IX, § 4.3 — The Dieudonné Spiral Maneuver, pp. 211–212"
+      },
+      "provenance": {
+        "technical_audit": {
+          "baseline_commit": "06063c33de4bd99590feee34c9fefc1c341271cf",
+          "reason": "individual-source-audit-lote-121",
+          "reviewed_on": "2026-11-30"
+        }
+      }
+    },
+    {
+      "id": "MAN-810",
+      "question": "Durante uma prova de parada, a trajetória do navio se curva. Qual medida representa o head reach usado para avaliar a capacidade de parada?",
+      "options": [
+        {
+          "key": "A",
+          "text": "A soma de todos os segmentos percorridos ao longo da trajetória curva."
+        },
+        {
+          "key": "B",
+          "text": "A maior distância transversal alcançada durante a manobra."
+        },
+        {
+          "key": "C",
+          "text": "O diâmetro do círculo descrito depois da ordem de máquina."
+        },
+        {
+          "key": "D",
+          "text": "A projeção, na direção inicial do movimento, da distância percorrida até o navio parar."
+        },
+        {
+          "key": "E",
+          "text": "A distância entre a popa e o ponto de aplicação do leme."
+        }
+      ],
+      "correct_answer": "D",
+      "explanation": "Quando o navio se desvia durante a parada, a distância efetivamente percorrida segue uma curva. O PNA III define head reach como a distância avançada na direção original até a parada, isto é, a projeção longitudinal da trajetória; side reach é a projeção transversal.",
+      "source": {
+        "author": "LEWIS, Edward V. (ed.)",
+        "title": "Principles of Naval Architecture, Volume III — Motions in Waves and Controllability",
+        "edition": "Second Revision, 1989",
+        "locator": "Chapter IX, §§ 10.1 and 10.3 — Accelerating, Stopping, and Backing; Stopping Distances, pp. 251 and 254"
+      },
+      "provenance": {
+        "technical_audit": {
+          "baseline_commit": "06063c33de4bd99590feee34c9fefc1c341271cf",
+          "reason": "individual-source-audit-lote-121",
+          "reviewed_on": "2026-11-30"
+        }
+      }
+    },
+    {
+      "id": "MAN-811",
+      "question": "Em determinado instante de uma aceleração avante, o empuxo líquido disponível é 900 kN e a resistência do navio é 300 kN. A massa do navio somada à massa adicional longitudinal é 12.000 t. Desprezando outras forças, qual é a aceleração?",
+      "options": [
+        {
+          "key": "A",
+          "text": "0,025 m/s²."
+        },
+        {
+          "key": "B",
+          "text": "0,075 m/s²."
+        },
+        {
+          "key": "C",
+          "text": "0,050 m/s²."
+        },
+        {
+          "key": "D",
+          "text": "0,500 m/s²."
+        },
+        {
+          "key": "E",
+          "text": "5,000 m/s²."
+        }
+      ],
+      "correct_answer": "C",
+      "explanation": "A força aceleradora é a diferença entre empuxo líquido e resistência: 900 − 300 = 600 kN. Dividindo 600.000 N pela massa efetiva de 12.000.000 kg, obtém-se 0,050 m/s². A massa adicional longitudinal integra a inércia efetiva do movimento.",
+      "source": {
+        "author": "LEWIS, Edward V. (ed.)",
+        "title": "Principles of Naval Architecture, Volume III — Motions in Waves and Controllability",
+        "edition": "Second Revision, 1989",
+        "locator": "Chapter IX, § 10.2 — Acceleration Times, Distances, and Velocities, p. 252, eq. (88)"
+      },
+      "provenance": {
+        "technical_audit": {
+          "baseline_commit": "06063c33de4bd99590feee34c9fefc1c341271cf",
+          "reason": "individual-source-audit-lote-121",
+          "reviewed_on": "2026-11-30"
+        }
+      }
+    },
+    {
+      "id": "MAN-812",
+      "question": "Um navio de um hélice de passo fixo, destro, inicia movimento a ré em água calma. Qual tendência transversal é descrita pelo PNA III para a rotação do propulsor nessa condição?",
+      "options": [
+        {
+          "key": "A",
+          "text": "A popa tende a deslocar-se para bombordo, embora outros fatores possam contrariar essa tendência."
+        },
+        {
+          "key": "B",
+          "text": "A popa tende obrigatoriamente a boreste, sem influência de outros efeitos hidrodinâmicos."
+        },
+        {
+          "key": "C",
+          "text": "Não ocorre qualquer tendência de guinada durante movimento a ré."
+        },
+        {
+          "key": "D",
+          "text": "A proa e a popa deslocam-se lateralmente no mesmo sentido, sem rotação do navio."
+        },
+        {
+          "key": "E",
+          "text": "O comportamento a ré é idêntico ao avante para qualquer forma de casco e arranjo propulsivo."
+        }
+      ],
+      "correct_answer": "A",
+      "explanation": "O PNA III registra que, na parada ou no movimento a ré de navios de um hélice ou de múltiplos hélices girando no mesmo sentido, um propulsor destro tende a levar a popa para bombordo; um propulsor canhoto tende ao sentido oposto. A própria fonte ressalva que outros fatores podem inverter o resultado observado.",
+      "source": {
+        "author": "LEWIS, Edward V. (ed.)",
+        "title": "Principles of Naval Architecture, Volume III — Motions in Waves and Controllability",
+        "edition": "Second Revision, 1989",
+        "locator": "Chapter IX, § 10.1 — Accelerating, Stopping, and Backing, p. 251"
+      },
+      "provenance": {
+        "technical_audit": {
+          "baseline_commit": "06063c33de4bd99590feee34c9fefc1c341271cf",
+          "reason": "individual-source-audit-lote-121",
+          "reviewed_on": "2026-11-30"
+        }
+      }
+    },
+    {
+      "id": "MAN-815",
+      "question": "Dois navios recebem o mesmo vento relativo pelo través e têm coeficientes aerodinâmicos comparáveis. O navio X possui maior área lateral acima d’água e o centro dessa área fica mais afastado longitudinalmente do centro de gravidade. Qual efeito é esperado?",
+      "options": [
+        {
+          "key": "A",
+          "text": "Menor força lateral e menor momento de guinada em X."
+        },
+        {
+          "key": "B",
+          "text": "Somente força vertical, sem efeito sobre o governo."
+        },
+        {
+          "key": "C",
+          "text": "Ausência de diferença, pois a área exposta não entra nas forças aerodinâmicas."
+        },
+        {
+          "key": "D",
+          "text": "O vento relativo deixa de influenciar X por causa do maior braço longitudinal."
+        },
+        {
+          "key": "E",
+          "text": "Maior força lateral e, em geral, maior momento de guinada em X, exigindo mais ação de controle."
+        }
+      ],
+      "correct_answer": "E",
+      "explanation": "O efeito do vento cresce com a área acima d’água, com a distância longitudinal do centro de força aerodinâmica ao centro de gravidade e com os coeficientes aerodinâmicos. Em baixa velocidade do navio, a razão entre vento e velocidade do navio pode tornar o controle especialmente crítico.",
+      "source": {
+        "author": "LEWIS, Edward V. (ed.)",
+        "title": "Principles of Naval Architecture, Volume III — Motions in Waves and Controllability",
+        "edition": "Second Revision, 1989",
+        "locator": "Chapter IX, § 12.2 — Dynamic Behavior in Wind, pp. 268–270"
+      },
+      "provenance": {
+        "technical_audit": {
+          "baseline_commit": "06063c33de4bd99590feee34c9fefc1c341271cf",
+          "reason": "individual-source-audit-lote-121",
+          "reviewed_on": "2026-11-30"
+        }
+      }
+    },
+    {
+      "id": "MAN-816",
+      "question": "Um navio desce um rio com corrente forte e não uniforme. Para manter baixa velocidade sobre o fundo, reduz a velocidade através da água. Qual consequência de manobrabilidade deve ser considerada?",
+      "options": [
+        {
+          "key": "A",
+          "text": "A corrente deixa de influenciar o navio porque a velocidade sobre o fundo é pequena."
+        },
+        {
+          "key": "B",
+          "text": "A pequena velocidade relativa à água pode reduzir as forças no leme e no casco, enquanto gradientes de corrente alteram localmente o controle."
+        },
+        {
+          "key": "C",
+          "text": "A corrente atua somente nas obras mortas e não modifica forças hidrodinâmicas."
+        },
+        {
+          "key": "D",
+          "text": "Velocidade sobre o fundo e velocidade através da água tornam-se necessariamente iguais."
+        },
+        {
+          "key": "E",
+          "text": "Corrente uniforme ou não uniforme produz sempre os mesmos efeitos em qualquer trecho do rio."
+        }
+      ],
+      "correct_answer": "B",
+      "explanation": "A análise de corrente usa a velocidade do navio relativa à água. Em águas restritas, correntes não uniformes e seus gradientes podem ser importantes; ao descer com baixa velocidade sobre o fundo, a velocidade através da água pode ficar pequena demais para gerar força adequada no leme e no casco.",
+      "source": {
+        "author": "LEWIS, Edward V. (ed.)",
+        "title": "Principles of Naval Architecture, Volume III — Motions in Waves and Controllability",
+        "edition": "Second Revision, 1989",
+        "locator": "Chapter IX, § 12.3 — Current Effects, pp. 271–272"
+      },
+      "provenance": {
+        "technical_audit": {
+          "baseline_commit": "06063c33de4bd99590feee34c9fefc1c341271cf",
+          "reason": "individual-source-audit-lote-121",
+          "reviewed_on": "2026-11-30"
+        }
+      }
+    },
+    {
+      "id": "MAN-817",
+      "question": "Nos ensaios e simulações citados pelo PNA III, qual alteração pode ocorrer quando a razão profundidade/calado cai de condição profunda para aproximadamente 1,2?",
+      "options": [
+        {
+          "key": "A",
+          "text": "A restrição vertical deixa de alterar forças e momentos hidrodinâmicos."
+        },
+        {
+          "key": "B",
+          "text": "Apenas a resistência do ar muda; a trajetória de giro permanece invariável."
+        },
+        {
+          "key": "C",
+          "text": "O diâmetro de giro diminui obrigatoriamente para metade."
+        },
+        {
+          "key": "D",
+          "text": "O squat torna-se nulo porque o fundo limita o escoamento."
+        },
+        {
+          "key": "E",
+          "text": "A taxa de guinada pode diminuir e o diâmetro de giro aumentar substancialmente em relação à água profunda."
+        }
+      ],
+      "correct_answer": "E",
+      "explanation": "A restrição vertical modifica forças, momentos e derivadas hidrodinâmicas. Os resultados reunidos no PNA III mostram aumento substancial do diâmetro de giro em água rasa; para profundidade próxima de 1,25 vezes o calado, a taxa de guinada pode cair para cerca de 50–60% da de água profunda.",
+      "source": {
+        "author": "LEWIS, Edward V. (ed.)",
+        "title": "Principles of Naval Architecture, Volume III — Motions in Waves and Controllability",
+        "edition": "Second Revision, 1989",
+        "locator": "Chapter IX, §§ 13.1–13.2 — Vessel Waterway Interactions; Shallow-Water Effects, pp. 279–281"
+      },
+      "provenance": {
+        "technical_audit": {
+          "baseline_commit": "06063c33de4bd99590feee34c9fefc1c341271cf",
+          "reason": "individual-source-audit-lote-121",
+          "reviewed_on": "2026-11-30"
+        }
+      }
+    },
+    {
+      "id": "MAN-818",
+      "question": "Segundo a definição adotada pelo PNA III para águas rasas e restritas, o que constitui o squat do navio?",
+      "options": [
+        {
+          "key": "A",
+          "text": "Somente o aumento estático de calado causado por carga embarcada."
+        },
+        {
+          "key": "B",
+          "text": "A distância transversal percorrida durante a curva de giro."
+        },
+        {
+          "key": "C",
+          "text": "A banda causada exclusivamente por vento transversal."
+        },
+        {
+          "key": "D",
+          "text": "Apenas o afundamento uniforme, sem qualquer participação do trim."
+        },
+        {
+          "key": "E",
+          "text": "O movimento resultante do afundamento vertical e da rotação de trim; o trim pode inclusive ser de proa em certas condições."
+        }
+      ],
+      "correct_answer": "E",
+      "explanation": "Na seção sobre sinkage e trim, afundamento é o deslocamento vertical para baixo do centro de gravidade e trim positivo é a rotação de proa para cima. A fonte define squat como o movimento resultante do afundamento e dessa rotação, observando que o trim pode ser negativo, isto é, de proa, em operação de baixa velocidade em água rasa.",
+      "source": {
+        "author": "LEWIS, Edward V. (ed.)",
+        "title": "Principles of Naval Architecture, Volume III — Motions in Waves and Controllability",
+        "edition": "Second Revision, 1989",
+        "locator": "Chapter IX, § 13.5 — Sinkage and Trim, p. 290"
+      },
+      "provenance": {
+        "technical_audit": {
+          "baseline_commit": "06063c33de4bd99590feee34c9fefc1c341271cf",
+          "reason": "individual-source-audit-lote-121",
+          "reviewed_on": "2026-11-30"
+        }
+      }
+    }
+  ]
+}
