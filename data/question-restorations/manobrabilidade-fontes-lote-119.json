@@ -1,0 +1,130 @@
+{
+  "questions": [
+    {
+      "id": "MAN-777",
+      "question": "Qual conteúdo distingue o manoeuvring booklet previsto pela Resolução IMO A.601(15)?",
+      "options": [{"key":"A","text":"Somente os dados de calado e deslocamento existentes no instante do embarque do prático."},{"key":"B","text":"Apenas as dimensões principais do navio, sem resultados de provas ou estimativas."},{"key":"C","text":"Exclusivamente as limitações operacionais do porto de registro do navio."},{"key":"D","text":"Informações abrangentes sobre as características de manobra, incluindo as do wheelhouse poster e outros dados disponíveis, obtidos por estimativa ou por provas e atualizáveis durante a vida do navio."},{"key":"E","text":"Uma reprodução do diário de navegação destinada a substituir o pilot card."}],
+      "correct_answer": "D",
+      "explanation": "A A.601(15) exige que o manoeuvring booklet reúna detalhes abrangentes das características de manobra. Ele contém as informações do wheelhouse poster e outros dados disponíveis; parte pode ser estimada, parte obtida em provas, e o conteúdo pode ser complementado ao longo da vida do navio.",
+      "source": {"author":"INTERNATIONAL MARITIME ORGANIZATION","title":"Resolution A.601(15) — Provision and Display of Manoeuvring Information on Board Ships","edition":"Adopted 19 November 1987","locator":"Annex, § 3.3 — Manoeuvring booklet (appendix 3), p. 4"},
+      "provenance": {"technical_audit":{"baseline_commit":"a0d6b0c03bbfe265a9dbcafdfceab1f01116e82e","reason":"individual-source-audit-lote-119","reviewed_on":"2026-11-30"}}
+    },
+    {
+      "id": "MAN-778",
+      "question": "Ao avaliar a resistência total de um navio, qual interpretação é compatível com a síntese apresentada por Crenshaw?",
+      "options": [{"key":"A","text":"Ela corresponde somente à resistência friccional do casco e independe da profundidade."},{"key":"B","text":"Ela exclui a resistência de apêndices, do ar e de formação de ondas."},{"key":"C","text":"Em águas rasas, o squat reduz obrigatoriamente a resistência para qualquer velocidade."},{"key":"D","text":"Seus componentes permanecem constantes quando a velocidade varia."},{"key":"E","text":"Ela resulta da combinação das fontes de resistência; em águas rasas, a formação de ondas e o squat podem produzir aumento acentuado a partir de certa velocidade."}],
+      "correct_answer": "E",
+      "explanation": "Crenshaw apresenta a resistência total como a combinação das parcelas anteriormente discutidas. Em águas rasas, a restrição ao escoamento, a formação de ondas e o squat alteram a curva e podem causar crescimento abrupto da resistência com a velocidade.",
+      "source": {"author":"CRENSHAW, Russell Sydnor","title":"Naval Shiphandling","edition":"4th ed., 1975","locator":"Chapter 2 — Forces Affecting the Ship, Total resistance, pp. 34–35"},
+      "provenance": {"technical_audit":{"baseline_commit":"a0d6b0c03bbfe265a9dbcafdfceab1f01116e82e","reason":"individual-source-audit-lote-119","reviewed_on":"2026-11-30"}}
+    },
+    {
+      "id": "MAN-779",
+      "question": "Qual mecanismo físico origina a resistência friccional do casco em avanço?",
+      "options": [{"key":"A","text":"A pressão hidrostática uniforme, mesmo quando o navio está parado."},{"key":"B","text":"As tensões de cisalhamento viscoso exercidas pela água sobre a superfície molhada do casco."},{"key":"C","text":"Somente a energia transportada pelas ondas livres na superfície."},{"key":"D","text":"A resultante aerodinâmica nas obras mortas, sem participação da água."},{"key":"E","text":"A diferença entre deslocamento leve e deslocamento carregado."}],
+      "correct_answer": "B",
+      "explanation": "A resistência friccional decorre da viscosidade: a condição de aderência cria gradientes de velocidade na camada-limite e tensões tangenciais sobre a superfície molhada. Ela é distinta da resistência de ondas e da resistência do ar.",
+      "source": {"author":"LEWIS, Edward V. (ed.)","title":"Principles of Naval Architecture, Volume II — Resistance, Propulsion and Vibration","edition":"Second Revision, 1988","locator":"Chapter V, § 1.2 and § 3 — Types of Resistance; Frictional Resistance, pp. 3 and 19–39"},
+      "provenance": {"technical_audit":{"baseline_commit":"a0d6b0c03bbfe265a9dbcafdfceab1f01116e82e","reason":"individual-source-audit-lote-119","reviewed_on":"2026-11-30"}}
+    },
+    {
+      "id": "MAN-780",
+      "question": "Em regime permanente, qual relação energética explica a resistência de formação de ondas?",
+      "options": [{"key":"A","text":"A onda não transporta energia; por isso, não pode haver força longitudinal associada."},{"key":"B","text":"A resistência de ondas é idêntica à tensão de cisalhamento na superfície molhada."},{"key":"C","text":"O trabalho realizado pelo navio contra essa resistência fornece continuamente a energia irradiada pelo sistema de ondas."},{"key":"D","text":"Ela existe somente quando o casco está completamente submerso e longe da superfície."},{"key":"E","text":"Sua intensidade independe da velocidade e do número de Froude."}],
+      "correct_answer": "C",
+      "explanation": "O navio em avanço mantém um sistema de ondas que transporta energia para longe do casco. Em condição permanente, a potência associada à resistência de ondas deve suprir esse fluxo de energia; por isso, ela não se confunde com a parcela friccional.",
+      "source": {"author":"LEWIS, Edward V. (ed.)","title":"Principles of Naval Architecture, Volume II — Resistance, Propulsion and Vibration","edition":"Second Revision, 1988","locator":"Chapter V, § 1.2 and § 4 — Types of Resistance; Wave-Making Resistance"},
+      "provenance": {"technical_audit":{"baseline_commit":"a0d6b0c03bbfe265a9dbcafdfceab1f01116e82e","reason":"individual-source-audit-lote-119","reviewed_on":"2026-11-30"}}
+    },
+    {
+      "id": "MAN-781",
+      "question": "Por que a camada-limite pode produzir resistência viscosa de pressão mesmo em um casco de formas suaves?",
+      "options": [{"key":"A","text":"Porque a viscosidade torna a pressão idêntica na proa e na popa."},{"key":"B","text":"Porque o deslocamento da camada-limite modifica as linhas de corrente e reduz a recuperação de pressão na popa, deixando uma resultante longitudinal resistente."},{"key":"C","text":"Porque elimina o gradiente de velocidade junto à superfície molhada."},{"key":"D","text":"Porque transforma toda resistência viscosa em resistência aerodinâmica."},{"key":"E","text":"Porque impede a formação de esteira e de qualquer separação."}],
+      "correct_answer": "B",
+      "explanation": "A camada-limite desloca o escoamento externo e altera a distribuição de pressão em relação ao caso invíscido. A recuperação de pressão na região de popa fica menor, produzindo a parcela denominada resistência viscosa de pressão; separações podem agravá-la.",
+      "source": {"author":"LARSSON, Lars; RAVEN, Hoyte C.","title":"Ship Resistance and Flow","edition":"2010","locator":"Chapter 6, § 6.4.1 — Boundary Layer Displacement Effect, p. 59"},
+      "provenance": {"technical_audit":{"baseline_commit":"a0d6b0c03bbfe265a9dbcafdfceab1f01116e82e","reason":"individual-source-audit-lote-119","reviewed_on":"2026-11-30"}}
+    },
+    {
+      "id": "MAN-782",
+      "question": "Um casco de comprimento característico 100 m avança a 5 m/s em água com viscosidade cinemática de 1,0 × 10⁻⁶ m²/s. Qual é o número de Reynolds e o que ele representa?",
+      "options": [{"key":"A","text":"5 × 10⁻⁸; a razão entre gravidade e inércia."},{"key":"B","text":"5 × 10⁸; a razão entre efeitos de inércia e viscosidade."},{"key":"C","text":"20; a razão entre empuxo e resistência total."},{"key":"D","text":"500; a razão entre pressão atmosférica e hidrostática."},{"key":"E","text":"5 × 10⁶; a razão entre forças de onda e de vento."}],
+      "correct_answer": "B",
+      "explanation": "Pela definição Rn = UL/ν, resulta Rn = (5 × 100)/(1,0 × 10⁻⁶) = 5 × 10⁸. Igualdade de Reynolds é a condição de semelhança ligada aos efeitos viscosos; em ensaios navais ela normalmente não pode ser satisfeita simultaneamente com a igualdade de Froude.",
+      "source": {"author":"LARSSON, Lars; RAVEN, Hoyte C.","title":"Ship Resistance and Flow","edition":"2010","locator":"Chapter 3, § 3.2–3.3 — Reynolds Number; Flow Similarity, pp. 11–12"},
+      "provenance": {"technical_audit":{"baseline_commit":"a0d6b0c03bbfe265a9dbcafdfceab1f01116e82e","reason":"individual-source-audit-lote-119","reviewed_on":"2026-11-30"}}
+    },
+    {
+      "id": "MAN-783",
+      "question": "Um modelo geometricamente semelhante é construído na escala 1:100. Para reproduzir o número de Froude de um navio que opera a 10 m/s, qual deve ser aproximadamente a velocidade do modelo?",
+      "options": [{"key":"A","text":"0,01 m/s, pois a velocidade varia diretamente com o comprimento."},{"key":"B","text":"0,10 m/s, pois a velocidade varia com o quadrado do comprimento."},{"key":"C","text":"10 m/s, pois o número de Froude independe da escala."},{"key":"D","text":"100 m/s, para compensar o menor comprimento."},{"key":"E","text":"1,0 m/s, pois em igualdade de Froude a velocidade varia com a raiz quadrada do comprimento."}],
+      "correct_answer": "E",
+      "explanation": "Como Fn = U/√(gL), a igualdade de Froude exige Um/Us = √(Lm/Ls). Na escala 1:100, a razão de velocidades é 1:10; portanto, o modelo deve avançar a cerca de 1,0 m/s para reproduzir corretamente o padrão de ondas.",
+      "source": {"author":"LARSSON, Lars; RAVEN, Hoyte C.","title":"Ship Resistance and Flow","edition":"2010","locator":"Chapter 3, § 3.2–3.3 — Froude Number; Flow Similarity, pp. 11–12"},
+      "provenance": {"technical_audit":{"baseline_commit":"a0d6b0c03bbfe265a9dbcafdfceab1f01116e82e","reason":"individual-source-audit-lote-119","reviewed_on":"2026-11-30"}}
+    },
+    {
+      "id": "MAN-784",
+      "question": "Por que a previsão de resistência em escala real a partir de um ensaio de modelo separa componentes viscosos e de ondas?",
+      "options": [{"key":"A","text":"Porque o ensaio é realizado em igualdade de Froude para reproduzir as ondas, enquanto a diferença de Reynolds exige correção própria da parcela viscosa."},{"key":"B","text":"Porque modelo e navio podem ter simultaneamente Froude e Reynolds iguais usando a mesma água e qualquer escala."},{"key":"C","text":"Porque a resistência medida no modelo contém somente resistência do ar."},{"key":"D","text":"Porque a parcela de ondas é extrapolada pela igualdade de Reynolds."},{"key":"E","text":"Porque a viscosidade deixa de atuar em modelos rebocados."}],
+      "correct_answer": "A",
+      "explanation": "Os ensaios de resistência mantêm a semelhança de Froude para o escoamento com superfície livre. Como o Reynolds do modelo é muito menor que o do navio, a parcela viscosa não pode ser escalada pela mesma regra e precisa de tratamento e correção separados.",
+      "source": {"author":"LARSSON, Lars; RAVEN, Hoyte C.","title":"Ship Resistance and Flow","edition":"2010","locator":"Chapter 8, § 8.2–8.3 — Model Resistance Tests; Prediction of Full-Scale Effective Power, pp. 99–105"},
+      "provenance": {"technical_audit":{"baseline_commit":"a0d6b0c03bbfe265a9dbcafdfceab1f01116e82e","reason":"individual-source-audit-lote-119","reviewed_on":"2026-11-30"}}
+    },
+    {
+      "id": "MAN-785",
+      "question": "Qual efeito operacional se espera do aumento de rugosidade e incrustação na superfície molhada de um navio?",
+      "options": [{"key":"A","text":"Aumento da resistência viscosa e da potência necessária para manter a mesma velocidade."},{"key":"B","text":"Eliminação da camada-limite e redução garantida da resistência total."},{"key":"C","text":"Redução do cisalhamento na parede, independentemente do estado do revestimento."},{"key":"D","text":"Alteração apenas estética, sem efeito hidrodinâmico mensurável."},{"key":"E","text":"Diminuição obrigatória da esteira e aumento da velocidade sem potência adicional."}],
+      "correct_answer": "A",
+      "explanation": "Rugosidade de chapas, soldas, pintura deteriorada e, sobretudo, incrustação perturbam a camada-limite e elevam o atrito. A chamada roughness allowance pode ser considerável em escala real, aumentando resistência e consumo para uma mesma velocidade.",
+      "source": {"author":"LARSSON, Lars; RAVEN, Hoyte C.","title":"Ship Resistance and Flow","edition":"2010","locator":"Chapter 6, § 6.8–6.8.1 — Roughness Allowance; Roughness and Fouling on Ships, pp. 70–71"},
+      "provenance": {"technical_audit":{"baseline_commit":"a0d6b0c03bbfe265a9dbcafdfceab1f01116e82e","reason":"individual-source-audit-lote-119","reviewed_on":"2026-11-30"}}
+    },
+    {
+      "id": "MAN-786",
+      "question": "Ao estimar a resistência de apêndices como lemes, eixos e suportes, qual procedimento conceitual é correto?",
+      "options": [{"key":"A","text":"Desprezá-los sempre, pois estão imersos na camada-limite do casco."},{"key":"B","text":"Considerar as parcelas próprias de atrito e pressão e, quando aplicável, a resistência induzida de superfícies que geram sustentação, além da interação com o casco."},{"key":"C","text":"Somar somente a área projetada acima da linha-d'água."},{"key":"D","text":"Tratá-los exclusivamente como fonte de resistência de ondas, independentemente da profundidade."},{"key":"E","text":"Assumir que todo apêndice reduz a resistência total por definição."}],
+      "correct_answer": "B",
+      "explanation": "Apêndices possuem resistência viscosa própria, com contribuições de atrito e pressão. Superfícies submetidas a sustentação, como lemes com ângulo de ataque, também podem apresentar resistência induzida; a interação com o escoamento do casco deve ser considerada.",
+      "source": {"author":"LARSSON, Lars; RAVEN, Hoyte C.","title":"Ship Resistance and Flow","edition":"2010","locator":"Chapter 7, § 7.1–7.2 — Induced Resistance; Appendage Resistance, pp. 78–86"},
+      "provenance": {"technical_audit":{"baseline_commit":"a0d6b0c03bbfe265a9dbcafdfceab1f01116e82e","reason":"individual-source-audit-lote-119","reviewed_on":"2026-11-30"}}
+    },
+    {
+      "id": "MAN-787",
+      "question": "Um navio avança a 10 nós diretamente contra vento verdadeiro de 20 nós. Segundo o exemplo de Crenshaw, qual avaliação é correta?",
+      "options": [{"key":"A","text":"O vento relativo é nulo porque velocidade do navio e vento se cancelam."},{"key":"B","text":"O vento relativo é de cerca de 30 nós, e a resistência do vento pode exigir parcela importante da potência, chegando no exemplo a aproximadamente 20%."},{"key":"C","text":"O vento relativo é de 10 nós e atua somente abaixo da linha-d'água."},{"key":"D","text":"O vento relativo é de 20 nós e não produz resistência longitudinal."},{"key":"E","text":"O vento relativo é de 200 nós porque as velocidades devem ser multiplicadas."}],
+      "correct_answer": "B",
+      "explanation": "Com vento de proa, as velocidades se somam: 10 nós do navio contra 20 nós de vento resultam em aproximadamente 30 nós de vento relativo. Crenshaw usa esse caso para mostrar que a resistência aerodinâmica pode representar demanda significativa, chegando a cerca de 20% da potência no exemplo.",
+      "source": {"author":"CRENSHAW, Russell Sydnor","title":"Naval Shiphandling","edition":"4th ed., 1975","locator":"Chapter 2 — Forces Affecting the Ship, Air and wind resistance, p. 34"},
+      "provenance": {"technical_audit":{"baseline_commit":"a0d6b0c03bbfe265a9dbcafdfceab1f01116e82e","reason":"individual-source-audit-lote-119","reviewed_on":"2026-11-30"}}
+    },
+    {
+      "id": "MAN-788",
+      "question": "Qual mecanismo hidrodinâmico gera o empuxo de um propulsor convencional, segundo Bertram?",
+      "options": [{"key":"A","text":"Cada pá funciona como uma superfície sustentadora e as componentes axiais das forças de sustentação locais produzem o empuxo."},{"key":"B","text":"O empuxo decorre exclusivamente da pressão hidrostática, mesmo com o hélice parado."},{"key":"C","text":"As pás produzem somente arrasto tangencial, sem força axial."},{"key":"D","text":"O empuxo é criado pela resistência do ar nas obras mortas."},{"key":"E","text":"A rotação elimina a circulação e impede forças sobre as pás."}],
+      "correct_answer": "A",
+      "explanation": "Bertram descreve cada pá como submetida a forças locais de sustentação, idealmente com o menor arrasto possível. A composição das forças nas pás fornece a resultante axial — o empuxo — e o momento resistente associado ao torque.",
+      "source": {"author":"BERTRAM, Volker","title":"Practical Ship Hydrodynamics","edition":"2nd ed., 2012","locator":"Chapter 2, § 2.3.1 — Propeller Blade Sections, p. 46"},
+      "provenance": {"technical_audit":{"baseline_commit":"a0d6b0c03bbfe265a9dbcafdfceab1f01116e82e","reason":"individual-source-audit-lote-119","reviewed_on":"2026-11-30"}}
+    },
+    {
+      "id": "MAN-789",
+      "question": "Um hélice de 4 m de diâmetro gira a 2 rotações por segundo e recebe água com velocidade de avanço VA = 8 m/s. Qual é o coeficiente de avanço J?",
+      "options": [{"key":"A","text":"1,0"},{"key":"B","text":"0,25"},{"key":"C","text":"2,0"},{"key":"D","text":"4,0"},{"key":"E","text":"16,0"}],
+      "correct_answer": "A",
+      "explanation": "O coeficiente de avanço é J = VA/(nD). Substituindo VA = 8 m/s, n = 2 s⁻¹ e D = 4 m, obtém-se J = 8/(2 × 4) = 1,0. Esse parâmetro adimensional localiza o ponto de operação nas curvas de hélice.",
+      "source": {"author":"BERTRAM, Volker","title":"Practical Ship Hydrodynamics","edition":"2nd ed., 2012","locator":"Chapter 2, § 2.2 — Propeller Curves, p. 44"},
+      "provenance": {"technical_audit":{"baseline_commit":"a0d6b0c03bbfe265a9dbcafdfceab1f01116e82e","reason":"individual-source-audit-lote-119","reviewed_on":"2026-11-30"}}
+    },
+    {
+      "id": "MAN-790",
+      "question": "Quais expressões definem, respectivamente, os coeficientes adimensionais de empuxo e de torque de um hélice de diâmetro D, girando a n rotações por segundo em fluido de densidade ρ?",
+      "options": [{"key":"A","text":"KT = T/(ρ n D) e KQ = Q/(ρ n D)."},{"key":"B","text":"KT = T/(ρ n^2 D^2) e KQ = Q/(ρ n^2 D^2)."},{"key":"C","text":"KT = ρ n^2 D^4/T e KQ = ρ n^2 D^5/Q."},{"key":"D","text":"KT = T/(ρ n^2 D^4) e KQ = Q/(ρ n^2 D^5)."},{"key":"E","text":"KT = T/(ρ D^5) e KQ = Q/(ρ D^4)."}],
+      "correct_answer": "D",
+      "explanation": "As curvas de água livre usam KT = T/(ρ n^2 D^4) e KQ = Q/(ρ n^2 D^5), normalmente representados em função de J. A adimensionalização permite comparar desempenho, eficiência e ponto de operação de hélices de dimensões e rotações diferentes.",
+      "source": {"author":"BERTRAM, Volker","title":"Practical Ship Hydrodynamics","edition":"2nd ed., 2012","locator":"Chapter 2, § 2.2 — Propeller Curves, p. 44"},
+      "provenance": {"technical_audit":{"baseline_commit":"a0d6b0c03bbfe265a9dbcafdfceab1f01116e82e","reason":"individual-source-audit-lote-119","reviewed_on":"2026-11-30"}}
+    }
+  ]
+}
