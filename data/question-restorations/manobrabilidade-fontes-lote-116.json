@@ -1,0 +1,130 @@
+{
+  "questions": [
+    {
+      "id": "MAN-735",
+      "question": "Segundo Bertram, qual mecanismo hidrodinâmico explica diretamente a produção de empuxo por um propulsor de pás?",
+      "options": [{"key":"A","text":"Cada pá fica sujeita a forças locais de sustentação; a resultante axial dessas forças produz o empuxo."},{"key":"B","text":"O empuxo resulta apenas da pressão hidrostática sobre o cubo."},{"key":"C","text":"As pás produzem empuxo sem alterar pressão nem quantidade de movimento do escoamento."},{"key":"D","text":"O empuxo é a componente tangencial do torque resistente no eixo."},{"key":"E","text":"A força axial surge exclusivamente do atrito viscoso nas faces das pás."}],
+      "correct_answer": "A",
+      "explanation": "Bertram explica que cada seção da pá se comporta como um perfil e fica sujeita a sustentação local. A composição das forças das pás fornece o empuxo do propulsor; arrasto e perdas reduzem a eficiência, mas não substituem esse mecanismo.",
+      "source": {"author":"BERTRAM, Volker","title":"Practical Ship Hydrodynamics","edition":"2nd ed., 2012","locator":"Chapter 2, § 2.3.1 — Overview of Methods, pp. 46–47"},
+      "provenance": {"technical_audit":{"baseline_commit":"f1e4881499905601386c779af308061196da2aa6","reason":"individual-source-audit-lote-116","reviewed_on":"2026-11-30"}}
+    },
+    {
+      "id": "MAN-736",
+      "question": "Nas curvas de água aberta apresentadas por Bertram, como se define o número de avanço J do propulsor?",
+      "options": [{"key":"A","text":"J = nD/VA."},{"key":"B","text":"J = VA/(nD), sendo VA a velocidade média de influxo, n a rotação por unidade de tempo e D o diâmetro."},{"key":"C","text":"J = T/(ρn²D⁴)."},{"key":"D","text":"J = Q/(ρn²D⁵)."},{"key":"E","text":"J = P/D, independentemente da velocidade e da rotação."}],
+      "correct_answer": "B",
+      "explanation": "O número de avanço é J = VA/(nD). Ele relaciona a velocidade média de chegada da água ao disco com a velocidade característica de rotação nD e é a abscissa usual das curvas de água aberta.",
+      "source": {"author":"BERTRAM, Volker","title":"Practical Ship Hydrodynamics","edition":"2nd ed., 2012","locator":"Chapter 2, § 2.2 — Propeller Curves, p. 44"},
+      "provenance": {"technical_audit":{"baseline_commit":"f1e4881499905601386c779af308061196da2aa6","reason":"individual-source-audit-lote-116","reviewed_on":"2026-11-30"}}
+    },
+    {
+      "id": "MAN-737",
+      "question": "Qual alternativa reproduz corretamente os coeficientes adimensionais de empuxo e torque usados por Bertram nas curvas do propulsor?",
+      "options": [{"key":"A","text":"KT = T/(ρnD²) e KQ = Q/(ρnD³)."},{"key":"B","text":"KT = T/(ρVA²D²) e KQ = Q/(ρVA²D²)."},{"key":"C","text":"KT = T/(ρn²D⁴) e KQ = Q/(ρn²D⁵)."},{"key":"D","text":"KT = ρn²D⁴/T e KQ = ρn²D⁵/Q."},{"key":"E","text":"KT = T/Q e KQ = Q/T."}],
+      "correct_answer": "C",
+      "explanation": "Bertram adimensionaliza o empuxo por ρn²D⁴ e o torque por ρn²D⁵. A potência adicional de D no denominador de KQ decorre de torque ser força multiplicada por comprimento.",
+      "source": {"author":"BERTRAM, Volker","title":"Practical Ship Hydrodynamics","edition":"2nd ed., 2012","locator":"Chapter 2, § 2.2 — Propeller Curves, p. 44, eqs. (2.1)–(2.2)"},
+      "provenance": {"technical_audit":{"baseline_commit":"f1e4881499905601386c779af308061196da2aa6","reason":"individual-source-audit-lote-116","reviewed_on":"2026-11-30"}}
+    },
+    {
+      "id": "MAN-738",
+      "question": "Ao medir a esteira nominal no plano previsto para o propulsor, qual procedimento é descrito no PNA Volume II?",
+      "options": [{"key":"A","text":"Medir somente a pressão estática com o propulsor girando na rotação de serviço."},{"key":"B","text":"Medir apenas a componente radial e supor nulas as demais componentes."},{"key":"C","text":"Medir, sem o propulsor, as componentes axial, radial e tangencial da velocidade na vizinhança do disco e representar sua distribuição."},{"key":"D","text":"Determinar a esteira exclusivamente pela diferença entre torque entregue e potência efetiva."},{"key":"E","text":"Rebocar o modelo com o propulsor travado e considerar a velocidade uniforme em todo o disco."}],
+      "correct_answer": "C",
+      "explanation": "Para conhecer o padrão espacial da esteira, o PNA descreve a medição das componentes axial, radial e tangencial com tubos de Pitot na vizinhança da posição do propulsor. O levantamento permite traçar curvas de igual velocidade e evidencia a não uniformidade do influxo.",
+      "source": {"author":"LEWIS, Edward V. (ed.)","title":"Principles of Naval Architecture, Volume II — Resistance, Propulsion and Vibration","edition":"Second Revision, 1988","locator":"Chapter VI, § 4.2 — Wake, pp. 154–160"},
+      "provenance": {"technical_audit":{"baseline_commit":"f1e4881499905601386c779af308061196da2aa6","reason":"individual-source-audit-lote-116","reviewed_on":"2026-11-30"}}
+    },
+    {
+      "id": "MAN-739",
+      "question": "No tratamento da interação casco-propulsor pelo PNA Volume II, o que expressa a fração de dedução de empuxo t?",
+      "options": [{"key":"A","text":"A parcela do torque perdida exclusivamente por atrito no mancal."},{"key":"B","text":"A redução da rotação causada pela esteira, sem relação com a resistência do casco."},{"key":"C","text":"A parcela do empuxo do propulsor que não fica disponível para vencer a resistência; assim, o fator disponível é (1 − t)."},{"key":"D","text":"O aumento da eficiência de água aberta provocado pelo leme."},{"key":"E","text":"A razão entre velocidade do navio e velocidade periférica da ponta da pá."}],
+      "correct_answer": "C",
+      "explanation": "A ação do propulsor reduz parte da pressão favorável na popa e aumenta a força que precisa ser vencida. A prática representa esse efeito como uma dedução do empuxo T; t é a fração deduzida e (1 − t) é o fator de dedução de empuxo.",
+      "source": {"author":"LEWIS, Edward V. (ed.)","title":"Principles of Naval Architecture, Volume II — Resistance, Propulsion and Vibration","edition":"Second Revision, 1988","locator":"Chapter VI, § 4.5 — Augment of Resistance and Thrust Deduction, p. 161, eqs. (36)–(37)"},
+      "provenance": {"technical_audit":{"baseline_commit":"f1e4881499905601386c779af308061196da2aa6","reason":"individual-source-audit-lote-116","reviewed_on":"2026-11-30"}}
+    },
+    {
+      "id": "MAN-740",
+      "question": "Qual descrição da cavitação em propulsores está de acordo com o PNA Volume II?",
+      "options": [{"key":"A","text":"É o aumento contínuo do empuxo sem alteração do escoamento, qualquer que seja a rotação."},{"key":"B","text":"É um fenômeno restrito a hélices fora d’água e sem efeitos sobre ruído ou vibração."},{"key":"C","text":"É a formação de cavidades quando a pressão local se torna suficientemente baixa, podendo provocar ruído, vibração, erosão e perda de empuxo."},{"key":"D","text":"É a simples entrada de ar pela superfície, sempre independente da pressão local."},{"key":"E","text":"É uma condição desejável porque elimina a erosão em qualquer regime parcial."}],
+      "correct_answer": "C",
+      "explanation": "O PNA caracteriza a cavitação como ruptura do escoamento em regiões de baixa pressão, com formação de cavidades. Antes da perda severa de empuxo, o fenômeno pode se manifestar por ruído, vibração e erosão de pás, suportes e lemes.",
+      "source": {"author":"LEWIS, Edward V. (ed.)","title":"Principles of Naval Architecture, Volume II — Resistance, Propulsion and Vibration","edition":"Second Revision, 1988","locator":"Chapter VI, § 7.1 — The Nature of Cavitation, pp. 180–182"},
+      "provenance": {"technical_audit":{"baseline_commit":"f1e4881499905601386c779af308061196da2aa6","reason":"individual-source-audit-lote-116","reviewed_on":"2026-11-30"}}
+    },
+    {
+      "id": "MAN-741",
+      "question": "Qual característica operacional distingue o propulsor de passo controlável descrito no PNA Volume II?",
+      "options": [{"key":"A","text":"As pás são rigidamente fixadas ao cubo e o passo só pode ser alterado em dique."},{"key":"B","text":"O passo das pás pode ser alterado e até invertido durante a rotação, permitindo reverter o empuxo sem inverter o sentido de giro do eixo."},{"key":"C","text":"O diâmetro varia automaticamente, mas o passo permanece fixo."},{"key":"D","text":"A reversão do empuxo exige sempre parar e inverter o motor principal."},{"key":"E","text":"Todas as seções mantêm o mesmo passo geométrico, qualquer que seja o comando."}],
+      "correct_answer": "B",
+      "explanation": "As pás são montadas individualmente no cubo e giram em torno de seus eixos por um mecanismo interno. O passo pode ser mudado, inclusive para ré, enquanto o propulsor continua girando no mesmo sentido.",
+      "source": {"author":"LEWIS, Edward V. (ed.)","title":"Principles of Naval Architecture, Volume II — Resistance, Propulsion and Vibration","edition":"Second Revision, 1988","locator":"Chapter VI, § 10.6 — Controllable-Pitch Propellers, pp. 239–240"},
+      "provenance": {"technical_audit":{"baseline_commit":"f1e4881499905601386c779af308061196da2aa6","reason":"individual-source-audit-lote-116","reviewed_on":"2026-11-30"}}
+    },
+    {
+      "id": "MAN-742",
+      "question": "Qual é o princípio hidrodinâmico dos propulsores contra-rotativos apresentado no PNA Volume II?",
+      "options": [{"key":"A","text":"Duas hélices no mesmo eixo giram no mesmo sentido para aumentar a rotação residual da esteira."},{"key":"B","text":"A hélice de ré fica parada e atua apenas como um leme fixo."},{"key":"C","text":"As duas hélices trabalham lado a lado, sem interação entre suas esteiras."},{"key":"D","text":"A hélice posterior deve ter diâmetro maior para operar fora da esteira contraída."},{"key":"E","text":"Duas hélices coaxiais giram em sentidos opostos, e a posterior recupera parte da energia rotacional deixada pela anterior."}],
+      "correct_answer": "E",
+      "explanation": "No arranjo contra-rotativo, as hélices trabalham em eixos coaxiais de sentidos contrários. A hélice posterior atua na esteira contraída da anterior e busca recuperar sua energia rotacional; idealmente, não resta rotação após a segunda hélice.",
+      "source": {"author":"LEWIS, Edward V. (ed.)","title":"Principles of Naval Architecture, Volume II — Resistance, Propulsion and Vibration","edition":"Second Revision, 1988","locator":"Chapter VI, § 10.7 — Tandem and Contrarotating Propellers, pp. 240–242"},
+      "provenance": {"technical_audit":{"baseline_commit":"f1e4881499905601386c779af308061196da2aa6","reason":"individual-source-audit-lote-116","reviewed_on":"2026-11-30"}}
+    },
+    {
+      "id": "MAN-743",
+      "question": "Por que o PNA Volume II considera o propulsor cicloidal adequado a navios que operam em águas restritas?",
+      "options": [{"key":"A","text":"Porque só produz empuxo longitudinal e exige inverter o motor para governar."},{"key":"B","text":"Porque perde completamente a capacidade de empuxo em baixa velocidade."},{"key":"C","text":"Porque seu empuxo pode ser orientado para propulsão, governo e parada sem deter nem inverter a rotação do motor."},{"key":"D","text":"Porque não possui pás móveis nem mecanismo de controle de direção do empuxo."},{"key":"E","text":"Porque atua apenas acima da linha d’água, sem interação com o casco."}],
+      "correct_answer": "C",
+      "explanation": "O propulsor vertical/cicloidal pode direcionar o vetor de empuxo por meio do movimento das pás. Isso permite usar o mesmo dispositivo para propulsão, governo e parada sem mudar o sentido de rotação, vantagem importante em espaços confinados e a baixa velocidade.",
+      "source": {"author":"LEWIS, Edward V. (ed.)","title":"Principles of Naval Architecture, Volume II — Resistance, Propulsion and Vibration","edition":"Second Revision, 1988","locator":"Chapter VI, § 10.5 — Vertical-Axis Propellers, pp. 237–239"},
+      "provenance": {"technical_audit":{"baseline_commit":"f1e4881499905601386c779af308061196da2aa6","reason":"individual-source-audit-lote-116","reviewed_on":"2026-11-30"}}
+    },
+    {
+      "id": "MAN-744",
+      "question": "Como o PNA Volume II descreve o funcionamento básico da propulsão por jato d’água?",
+      "options": [{"key":"A","text":"Uma pá externa reduz a velocidade da água e o navio avança por pressão hidrostática."},{"key":"B","text":"Uma bomba ou impelidor interno aspira água, acelera-a e a descarrega pela popa; a reação à variação de quantidade de movimento produz o empuxo."},{"key":"C","text":"O sistema ejeta ar comprimido e não movimenta massa de água."},{"key":"D","text":"O empuxo independe da vazão e da diferença entre as velocidades de entrada e saída."},{"key":"E","text":"O jato é descarregado para vante durante a marcha normal para puxar o casco."}],
+      "correct_answer": "B",
+      "explanation": "No sistema descrito, os componentes móveis ficam dentro do casco. Água externa é admitida, acelerada por uma bomba ou impelidor e descarregada à ré com velocidade maior; a reação correspondente gera o empuxo.",
+      "source": {"author":"LEWIS, Edward V. (ed.)","title":"Principles of Naval Architecture, Volume II — Resistance, Propulsion and Vibration","edition":"Second Revision, 1988","locator":"Chapter VI, § 10.2 — Jet Propulsion, pp. 234–237"},
+      "provenance": {"technical_audit":{"baseline_commit":"f1e4881499905601386c779af308061196da2aa6","reason":"individual-source-audit-lote-116","reviewed_on":"2026-11-30"}}
+    },
+    {
+      "id": "MAN-745",
+      "question": "Segundo o PNA Volume III, qual é a função hidrodinâmica essencial de um leme defletido no escoamento?",
+      "options": [{"key":"A","text":"Eliminar toda força lateral e produzir somente arrasto axial."},{"key":"B","text":"Desenvolver uma força de controle pela orientação relativa ao escoamento; aplicada na popa, essa força cria o momento que inicia a rotação do navio."},{"key":"C","text":"Produzir torque no eixo propulsor sem força sobre o casco."},{"key":"D","text":"Alterar apenas o calado, sem influenciar a guinada."},{"key":"E","text":"Manter a força constante, independentemente da velocidade e do ângulo de ataque."}],
+      "correct_answer": "B",
+      "explanation": "A superfície de controle tem por função desenvolver força em consequência de sua orientação e movimento relativos à água. No leme de popa, a componente transversal e seu braço em relação ao navio produzem um momento de controle e iniciam a guinada.",
+      "source": {"author":"LEWIS, Edward V. (ed.)","title":"Principles of Naval Architecture, Volume III — Motions in Waves and Controllability","edition":"Second Revision, 1989","locator":"Chapter IX, § 14.1 — Geometry, Forces, and Moments, pp. 300–302"},
+      "provenance": {"technical_audit":{"baseline_commit":"f1e4881499905601386c779af308061196da2aa6","reason":"individual-source-audit-lote-116","reviewed_on":"2026-11-30"}}
+    },
+    {
+      "id": "MAN-746",
+      "question": "No dimensionamento do sistema de governo, como o PNA Volume III relaciona a força normal no leme ao torque hidrodinâmico no eixo da madre?",
+      "options": [{"key":"A","text":"O torque é igual à força normal dividida pela distância até o centro de pressão."},{"key":"B","text":"O torque depende apenas da área do leme, sem relação com a posição do centro de pressão."},{"key":"C","text":"O torque é o produto da força normal pela distância entre o centro de pressão e a linha de centro da madre."},{"key":"D","text":"O torque é sempre nulo quando o leme produz força lateral."},{"key":"E","text":"O braço é medido entre o centro de pressão do leme e o centro de gravidade do navio."}],
+      "correct_answer": "C",
+      "explanation": "A força hidrodinâmica resultante atua no centro de pressão. Para o torque na madre interessa a componente normal ao plano do leme multiplicada pela distância do centro de pressão à linha de centro da madre; a posição relativa também determina o sinal do momento.",
+      "source": {"author":"LEWIS, Edward V. (ed.)","title":"Principles of Naval Architecture, Volume III — Motions in Waves and Controllability","edition":"Second Revision, 1989","locator":"Chapter IX, § 14.1 — Geometry, Forces, and Moments, pp. 300–302, eq. (121d)"},
+      "provenance": {"technical_audit":{"baseline_commit":"f1e4881499905601386c779af308061196da2aa6","reason":"individual-source-audit-lote-116","reviewed_on":"2026-11-30"}}
+    },
+    {
+      "id": "MAN-747",
+      "question": "Qual efeito da razão de aspecto finita do leme é explicado no PNA Volume III?",
+      "options": [{"key":"A","text":"Impede qualquer escoamento transversal nas extremidades, reproduzindo exatamente uma asa infinita."},{"key":"B","text":"Elimina o arrasto induzido e torna a sustentação independente do ângulo de ataque."},{"key":"C","text":"Permite escoamento transversal da face de alta para a de baixa pressão nas extremidades, tornando o fluxo tridimensional e reduzindo a sustentação para dado ângulo de ataque."},{"key":"D","text":"Faz a sustentação aumentar sempre quando o vão diminui."},{"key":"E","text":"Afeta somente a resistência estrutural, sem efeito hidrodinâmico."}],
+      "correct_answer": "C",
+      "explanation": "Um leme de razão de aspecto finita apresenta fluxo transversal na raiz e na ponta, salvo quando a proximidade do casco bloqueia parte dele. Esse escoamento tridimensional e seus vórtices reduzem a sustentação em comparação com a superfície bidimensional para o mesmo ângulo de ataque.",
+      "source": {"author":"LEWIS, Edward V. (ed.)","title":"Principles of Naval Architecture, Volume III — Motions in Waves and Controllability","edition":"Second Revision, 1989","locator":"Chapter IX, § 14.4 — Effect of Aspect Ratio, pp. 307–310"},
+      "provenance": {"technical_audit":{"baseline_commit":"f1e4881499905601386c779af308061196da2aa6","reason":"individual-source-audit-lote-116","reviewed_on":"2026-11-30"}}
+    },
+    {
+      "id": "MAN-748",
+      "question": "O que ocorre com um leme instalado à ré e aproximadamente alinhado com o propulsor, segundo o PNA Volume III?",
+      "options": [{"key":"A","text":"A esteira do propulsor sempre reduz a velocidade local a zero."},{"key":"B","text":"O leme deixa de produzir força porque a água já passou pelo propulsor."},{"key":"C","text":"A velocidade local sobre o leme pode aumentar na esteira acelerada do propulsor, elevando sua força e efetividade em relação ao mesmo leme fora desse jato."},{"key":"D","text":"A força do leme torna-se independente da rotação e do escorregamento do propulsor."},{"key":"E","text":"O efeito limita-se ao torque da madre e não altera o momento de guinada do navio."}],
+      "correct_answer": "C",
+      "explanation": "O casco normalmente reduz a velocidade que chega ao leme, mas um leme à ré e alinhado com o propulsor recebe o escoamento acelerado de sua esteira. Como a força hidrodinâmica cresce com a velocidade local, o jato pode aumentar a autoridade do leme; por isso, o escorregamento do propulsor é relevante também em ensaios de manobra.",
+      "source": {"author":"LEWIS, Edward V. (ed.)","title":"Principles of Naval Architecture, Volume III — Motions in Waves and Controllability","edition":"Second Revision, 1989","locator":"Chapter IX, § 14.2 — Flow Around a Ship’s Rudder, pp. 302–304"},
+      "provenance": {"technical_audit":{"baseline_commit":"f1e4881499905601386c779af308061196da2aa6","reason":"individual-source-audit-lote-116","reviewed_on":"2026-11-30"}}
+    }
+  ]
+}
