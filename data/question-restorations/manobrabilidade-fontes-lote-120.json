@@ -1,0 +1,130 @@
+{
+  "questions": [
+    {
+      "id": "MAN-791",
+      "question": "Em uma prova de autopropulsão, mediram-se V = 12 m/s e VA = 9 m/s. Qual resultado corresponde à fração de esteira de Taylor?",
+      "options": [{"key":"A","text":"w = −0,25; a água chega ao hélice 25% mais rápida que o navio."},{"key":"B","text":"w = 0,25; a velocidade média de entrada no hélice é 25% menor que a velocidade do navio."},{"key":"C","text":"w = 0,75; a velocidade de esteira é igual à velocidade do navio."},{"key":"D","text":"w = 1,33; o casco não altera o escoamento no propulsor."},{"key":"E","text":"w = 3,0; a esteira é exclusivamente causada pelas ondas."}],
+      "correct_answer": "B",
+      "explanation": "Pela definição de Taylor, w = (12 − 9)/12 = 0,25. A esteira nominal resulta de componentes friccional, potencial e de ondas; por isso a velocidade média de avanço que chega ao propulsor pode ser menor que a velocidade do navio.",
+      "source": {"author":"LEWIS, Edward V. (ed.)","title":"Principles of Naval Architecture, Volume II — Resistance, Propulsion and Vibration","edition":"Second Revision, 1988","locator":"Chapter VI, § 4.1 — Wake, p. 146"},
+      "provenance": {"technical_audit":{"baseline_commit":"fba55d5750575fc2041dc4ccdacb30752904ebd6","reason":"individual-source-audit-lote-120","reviewed_on":"2026-11-30"}}
+    },
+    {
+      "id": "MAN-792",
+      "question": "Por que o empuxo T requerido por um navio autopropelido pode ser maior que a resistência R medida com o casco rebocado à mesma velocidade?",
+      "options": [{"key":"A","text":"Porque T e R são grandezas incompatíveis e nunca podem ser comparadas."},{"key":"B","text":"Porque a atuação do hélice aumenta obrigatoriamente a pressão de popa e reduz a resistência."},{"key":"C","text":"Porque o hélice altera o campo de pressão na popa, reduz a componente de pressão que auxiliava o avanço e produz um aumento de resistência expresso pela dedução de empuxo."},{"key":"D","text":"Porque a dedução de empuxo representa apenas a resistência do ar nas obras mortas."},{"key":"E","text":"Porque o propulsor elimina a interação entre casco e apêndices."}],
+      "correct_answer": "C",
+      "explanation": "Ao acelerar a água que chega ao hélice, o propulsor reduz parte da pressão elevada existente na popa do casco rebocado. A componente para vante diminui, a resistência efetiva aumenta e apenas T(1 − t) fica disponível para equilibrar a resistência, sendo t a fração de dedução de empuxo.",
+      "source": {"author":"LEWIS, Edward V. (ed.)","title":"Principles of Naval Architecture, Volume II — Resistance, Propulsion and Vibration","edition":"Second Revision, 1988","locator":"Chapter VI, § 4.5 — Augment of Resistance and Thrust Deduction, p. 152"},
+      "provenance": {"technical_audit":{"baseline_commit":"fba55d5750575fc2041dc4ccdacb30752904ebd6","reason":"individual-source-audit-lote-120","reviewed_on":"2026-11-30"}}
+    },
+    {
+      "id": "MAN-793",
+      "question": "Qual sequência descreve corretamente a cavitação de um hélice marinho?",
+      "options": [{"key":"A","text":"Aumento ilimitado da pressão local, condensação do líquido e ganho permanente de empuxo."},{"key":"B","text":"Entrada exclusiva de ar atmosférico, sem relação com pressão de vapor."},{"key":"C","text":"Queda da pressão local até a formação de cavidades de vapor, seguida de colapso em regiões de maior pressão, podendo causar ruído, vibração, erosão e perda de empuxo."},{"key":"D","text":"Separação viscosa sem formação de vapor e sem efeito sobre as pás."},{"key":"E","text":"Aquecimento uniforme da água até ebulição em todo o disco do hélice."}],
+      "correct_answer": "C",
+      "explanation": "Cavitação ocorre quando a pressão local cai suficientemente em relação à pressão de vapor. O colapso posterior das cavidades pode produzir ruído, vibração e erosão; em condição intensa há deterioração do escoamento e perda de empuxo.",
+      "source": {"author":"LEWIS, Edward V. (ed.)","title":"Principles of Naval Architecture, Volume II — Resistance, Propulsion and Vibration","edition":"Second Revision, 1988","locator":"Chapter VI, § 7.1 — The Nature of Cavitation, p. 171"},
+      "provenance": {"technical_audit":{"baseline_commit":"fba55d5750575fc2041dc4ccdacb30752904ebd6","reason":"individual-source-audit-lote-120","reviewed_on":"2026-11-30"}}
+    },
+    {
+      "id": "MAN-794",
+      "question": "Em um navio com hélice de passo controlável, qual ação permite passar de empuxo para vante a empuxo para ré sem inverter a rotação do eixo?",
+      "options": [{"key":"A","text":"Aumentar apenas o diâmetro do hélice durante a manobra."},{"key":"B","text":"Manter o ângulo das pás fixo e inverter obrigatoriamente a máquina principal."},{"key":"C","text":"Girar as pás em torno de seus eixos para atravessar a condição de passo nulo e assumir passo reverso, mantendo o sentido de rotação do eixo."},{"key":"D","text":"Fechar a admissão de água ao hélice até que a esteira desapareça."},{"key":"E","text":"Deslocar o cubo longitudinalmente sem alterar o ângulo das pás."}],
+      "correct_answer": "C",
+      "explanation": "No CPP, cada pá pode girar em torno do próprio eixo, variando o passo. Assim, o comando pode reduzir o empuxo, atravessar a condição aproximadamente nula e gerar empuxo reverso sem exigir a inversão do sentido de rotação do eixo.",
+      "source": {"author":"LEWIS, Edward V. (ed.)","title":"Principles of Naval Architecture, Volume II — Resistance, Propulsion and Vibration","edition":"Second Revision, 1988","locator":"Chapter VI, § 10.6 — Controllable-Pitch Propellers, pp. 230–231"},
+      "provenance": {"technical_audit":{"baseline_commit":"fba55d5750575fc2041dc4ccdacb30752904ebd6","reason":"individual-source-audit-lote-120","reviewed_on":"2026-11-30"}}
+    },
+    {
+      "id": "MAN-795",
+      "question": "Qual é o fundamento hidrodinâmico do ganho potencial de eficiência de propulsores coaxiais contra-rotativos?",
+      "options": [{"key":"A","text":"Eliminar a componente axial do escoamento e, portanto, o empuxo."},{"key":"B","text":"O rotor de ré gira no sentido oposto e pode recuperar parte da energia associada à rotação deixada no escoamento pelo rotor de vante."},{"key":"C","text":"Obrigar os dois rotores a girarem no mesmo sentido e à mesma rotação."},{"key":"D","text":"Impedir qualquer interação entre os rotores coaxiais."},{"key":"E","text":"Converter o conjunto em uma roda de pás lateral sem escorregamento."}],
+      "correct_answer": "B",
+      "explanation": "O primeiro rotor transmite ao escoamento quantidade de movimento axial e rotacional. O segundo, girando em sentido contrário, pode aproveitar parte dessa energia de rotação, embora o desempenho real dependa da interação entre os rotores e do ponto de projeto.",
+      "source": {"author":"LEWIS, Edward V. (ed.)","title":"Principles of Naval Architecture, Volume II — Resistance, Propulsion and Vibration","edition":"Second Revision, 1988","locator":"Chapter VI, § 10.7 — Tandem and Contrarotating Propellers, pp. 231–233"},
+      "provenance": {"technical_audit":{"baseline_commit":"fba55d5750575fc2041dc4ccdacb30752904ebd6","reason":"individual-source-audit-lote-120","reviewed_on":"2026-11-30"}}
+    },
+    {
+      "id": "MAN-796",
+      "question": "Como um propulsor cicloidal de eixo vertical controla rapidamente a direção do empuxo?",
+      "options": [{"key":"A","text":"Mantendo todas as pás imóveis em relação ao rotor."},{"key":"B","text":"Variando ciclicamente a orientação das pás durante cada volta, de modo que a resultante possa ser dirigida no plano horizontal."},{"key":"C","text":"Produzindo somente empuxo fixo para vante por meio de um eixo longitudinal."},{"key":"D","text":"Alterando apenas o diâmetro do rotor, sem variar o passo das pás."},{"key":"E","text":"Invertendo necessariamente a rotação da máquina para cada mudança de direção do empuxo."}],
+      "correct_answer": "B",
+      "explanation": "No propulsor de eixo vertical, as pás mudam de orientação durante a rotação. A cinemática cíclica permite variar a magnitude e a direção da resultante, característica útil para governar, parar e manobrar sem interromper ou inverter a rotação do rotor.",
+      "source": {"author":"LEWIS, Edward V. (ed.)","title":"Principles of Naval Architecture, Volume II — Resistance, Propulsion and Vibration","edition":"Second Revision, 1988","locator":"Chapter VI, § 10.5 — Vertical-Axis Propellers, pp. 228–230"},
+      "provenance": {"technical_audit":{"baseline_commit":"fba55d5750575fc2041dc4ccdacb30752904ebd6","reason":"individual-source-audit-lote-120","reviewed_on":"2026-11-30"}}
+    },
+    {
+      "id": "MAN-797",
+      "question": "Em um sistema de propulsão por jato d'água, de onde provém a força propulsiva resultante sobre o navio?",
+      "options": [{"key":"A","text":"Do peso estático da água armazenada no duto, sem descarga."},{"key":"B","text":"Somente da pressão atmosférica aplicada à tomada d'água."},{"key":"C","text":"Da formação de ondas externas, independentemente da vazão do jato."},{"key":"D","text":"Da eliminação de toda variação de quantidade de movimento no escoamento."},{"key":"E","text":"Da variação de quantidade de movimento da massa de água captada e acelerada pelo sistema, cuja reação fornece empuxo ao navio."}],
+      "correct_answer": "E",
+      "explanation": "O sistema admite uma vazão de água e a descarrega com maior velocidade. A mudança de quantidade de movimento do fluido produz a reação propulsiva; perdas na entrada, dutos, bomba e bocal afetam o desempenho real.",
+      "source": {"author":"LEWIS, Edward V. (ed.)","title":"Principles of Naval Architecture, Volume II — Resistance, Propulsion and Vibration","edition":"Second Revision, 1988","locator":"Chapter VI, § 10.2 — Jet Propulsion, pp. 225–227"},
+      "provenance": {"technical_audit":{"baseline_commit":"fba55d5750575fc2041dc4ccdacb30752904ebd6","reason":"individual-source-audit-lote-120","reviewed_on":"2026-11-30"}}
+    },
+    {
+      "id": "MAN-798",
+      "question": "Qual descrição representa corretamente a força hidrodinâmica resultante em um leme real com ângulo de ataque?",
+      "options": [{"key":"A","text":"É puramente hidrostática e existe com o navio e o fluido em repouso."},{"key":"B","text":"Independe da velocidade relativa e do ângulo de ataque."},{"key":"C","text":"Atua sempre exatamente paralela ao plano do leme, sem arrasto ou separação."},{"key":"D","text":"Resulta da distribuição de pressão e dos efeitos viscosos, podendo ser decomposta em sustentação, arrasto e componente transversal útil ao governo."},{"key":"E","text":"É determinada somente pela densidade do ar sobre as obras mortas."}],
+      "correct_answer": "D",
+      "explanation": "A orientação do leme no escoamento gera circulação e diferença de pressão. Em fluido real também há atrito e separação; a resultante pode ser decomposta em sustentação, arrasto e força transversal, esta última responsável pela ação de controle.",
+      "source": {"author":"LEWIS, Edward V. (ed.)","title":"Principles of Naval Architecture, Volume III — Motions in Waves and Controllability","edition":"Second Revision, 1989","locator":"Chapter IX, § 14.1 — Geometry, Forces, and Moments, pp. 291–293"},
+      "provenance": {"technical_audit":{"baseline_commit":"fba55d5750575fc2041dc4ccdacb30752904ebd6","reason":"individual-source-audit-lote-120","reviewed_on":"2026-11-30"}}
+    },
+    {
+      "id": "MAN-799",
+      "question": "Um leme produz força transversal de 200 kN, e a linha de ação dessa força está 40 m a ré do ponto de referência do navio. Desprezando outras forças, qual é o módulo do momento de guinada?",
+      "options": [{"key":"A","text":"5 kN·m"},{"key":"B","text":"8.000 kN·m"},{"key":"C","text":"240 kN·m"},{"key":"D","text":"4.000 kN·m"},{"key":"E","text":"80.000 kN·m"}],
+      "correct_answer": "B",
+      "explanation": "O momento é o produto da força pelo braço perpendicular: 200 kN × 40 m = 8.000 kN·m. A posição de ré do leme fornece um braço longo, permitindo que a força transversal produza momento de guinada significativo.",
+      "source": {"author":"LEWIS, Edward V. (ed.)","title":"Principles of Naval Architecture, Volume III — Motions in Waves and Controllability","edition":"Second Revision, 1989","locator":"Chapter IX, § 14.1 — Geometry, Forces, and Moments, pp. 291–292"},
+      "provenance": {"technical_audit":{"baseline_commit":"fba55d5750575fc2041dc4ccdacb30752904ebd6","reason":"individual-source-audit-lote-120","reviewed_on":"2026-11-30"}}
+    },
+    {
+      "id": "MAN-800",
+      "question": "Mantidos o perfil e o ângulo de ataque, qual efeito é associado à redução do alongamento efetivo de um leme?",
+      "options": [{"key":"A","text":"Desaparecimento do escoamento tridimensional nas extremidades."},{"key":"B","text":"Aumento relativo do escoamento transversal de ponta e redução da inclinação da curva de sustentação, com menor sustentação para o mesmo ângulo de ataque."},{"key":"C","text":"Transformação automática do leme em uma superfície bidimensional infinita."},{"key":"D","text":"Eliminação do arrasto induzido para qualquer geometria."},{"key":"E","text":"Ausência de influência sobre sustentação e arrasto."}],
+      "correct_answer": "B",
+      "explanation": "Em superfície de alongamento finito, o escoamento cruza as extremidades do lado de maior para o de menor pressão. Esse efeito tridimensional cresce quando o alongamento diminui e reduz a inclinação da curva de sustentação.",
+      "source": {"author":"LEWIS, Edward V. (ed.)","title":"Principles of Naval Architecture, Volume III — Motions in Waves and Controllability","edition":"Second Revision, 1989","locator":"Chapter IX, § 14.4 — Effect of Aspect Ratio, pp. 298–299"},
+      "provenance": {"technical_audit":{"baseline_commit":"fba55d5750575fc2041dc4ccdacb30752904ebd6","reason":"individual-source-audit-lote-120","reviewed_on":"2026-11-30"}}
+    },
+    {
+      "id": "MAN-801",
+      "question": "Por que um leme situado no jato do hélice pode conservar ação de governo quando a velocidade de avanço do navio é pequena, desde que o hélice esteja fornecendo empuxo?",
+      "options": [{"key":"A","text":"Porque o jato elimina toda força sobre o leme."},{"key":"B","text":"Porque a velocidade local no leme permanece obrigatoriamente igual à velocidade do navio."},{"key":"C","text":"Porque a força no leme independe da velocidade do escoamento."},{"key":"D","text":"Porque o hélice acelera o escoamento que alcança o leme, elevando a pressão dinâmica e a força disponível em relação a um leme fora do jato."},{"key":"E","text":"Porque o jato atua apenas acima da linha-d'água."}],
+      "correct_answer": "D",
+      "explanation": "O propulsor cria uma esteira acelerada. Como a força do leme depende fortemente da velocidade local do escoamento, um leme dentro desse jato pode desenvolver força apreciável mesmo com pequena velocidade do navio, embora a interação varie com carga e regime do hélice.",
+      "source": {"author":"LEWIS, Edward V. (ed.)","title":"Principles of Naval Architecture, Volume III — Motions in Waves and Controllability","edition":"Second Revision, 1989","locator":"Chapter IX, § 14.3–14.4 — Rudder flow, scale effects and propeller race, pp. 295–298"},
+      "provenance": {"technical_audit":{"baseline_commit":"fba55d5750575fc2041dc4ccdacb30752904ebd6","reason":"individual-source-audit-lote-120","reviewed_on":"2026-11-30"}}
+    },
+    {
+      "id": "MAN-802",
+      "question": "Durante a atracação, um navio está quase sem velocidade através da água, mas mantém hélice avante com rotação suficiente e leme no jato. Qual conclusão é tecnicamente correta?",
+      "options": [{"key":"A","text":"O leme pode produzir força relevante devido ao escoamento acelerado pelo hélice; fora do jato, um leme convencional seria pouco eficaz nessa condição."},{"key":"B","text":"Todo leme convencional mantém a mesma eficácia, esteja ou não no jato do hélice."},{"key":"C","text":"A força no leme aumenta quando a velocidade local tende a zero."},{"key":"D","text":"O leme no jato permanece igualmente eficaz durante uma parada com o hélice gerando escoamento reverso em qualquer arranjo."},{"key":"E","text":"A eficácia do leme independe da pressão dinâmica e da posição em relação ao propulsor."}],
+      "correct_answer": "A",
+      "explanation": "Bertram observa que lemes fora do jato são ineficazes com velocidade pequena ou nula, enquanto o aumento de rotação do hélice pode fornecer escoamento e força ao leme situado no jato. A fonte também ressalva que, durante a parada, essa ação não deve ser presumida.",
+      "source": {"author":"BERTRAM, Volker","title":"Practical Ship Hydrodynamics","edition":"2nd ed., 2012","locator":"Chapter 6, § 6.4 — Rudders; § 6.4.4 — Interaction of Rudder and Propeller, pp. 271 and 284"},
+      "provenance": {"technical_audit":{"baseline_commit":"fba55d5750575fc2041dc4ccdacb30752904ebd6","reason":"individual-source-audit-lote-120","reviewed_on":"2026-11-30"}}
+    },
+    {
+      "id": "MAN-803",
+      "question": "A prova de giro tem um traçado da trajetória da popa e um da meia-nau. Os dois traçados estão sincronizados com a ordem de leme. Qual deve ser usado para calcular as medidas padronizadas de giro?",
+      "options": [{"key":"A","text":"O traçado do ponto médio entre as perpendiculares."},{"key":"B","text":"O traçado da popa para ambas as medidas."},{"key":"C","text":"O traçado da popa para o avanço e o outro para o diâmetro."},{"key":"D","text":"Um traçado obtido pela média das duas curvas registradas."},{"key":"E","text":"O traçado que tiver a maior extensão total."}],
+      "correct_answer": "A",
+      "explanation": "O avanço e o diâmetro tático se referem à meia-nau, definida na linha de centro a meio caminho entre as perpendiculares. Os deslocamentos da popa diferem dos da meia-nau durante a rotação.",
+      "source": {"author":"INTERNATIONAL MARITIME ORGANIZATION (IMO)","title":"Resolution MSC.137(76) — Standards for Ship Manoeuvrability","edition":"Adopted 4 December 2002","locator":"Annex 6, p. 3, §§ 4.1.2 and 4.2.2–4.2.4"},
+      "provenance": {"technical_audit":{"baseline_commit":"fba55d5750575fc2041dc4ccdacb30752904ebd6","reason":"individual-source-recheck-lote-120","reviewed_on":"2026-11-30"}}
+    },
+    {
+      "id": "MAN-804",
+      "question": "Aos 90° de mudança de proa, a meia-nau está 630 m adiante e 180 m para o lado. A trajetória até esse ponto soma 720 m. Considerando L = 140 m, qual é o resultado do critério de avanço?",
+      "options": [{"key":"A","text":"Atende com margem de 450 m."},{"key":"B","text":"Excede o máximo em 90 m."},{"key":"C","text":"Fica 70 m abaixo do máximo."},{"key":"D","text":"Excede o máximo em 180 m."},{"key":"E","text":"Coincide com seu limite."}],
+      "correct_answer": "E",
+      "explanation": "A medida usa os 630 m longitudinais. Como 4,5 × 140 = 630 m, ela está exatamente no máximo permitido.",
+      "source": {"author":"INTERNATIONAL MARITIME ORGANIZATION (IMO)","title":"Resolution MSC.137(76) — Standards for Ship Manoeuvrability","edition":"Adopted 4 December 2002","locator":"Annex 6, p. 3, § 4.2.3, and p. 5, § 5.3.1"},
+      "provenance": {"technical_audit":{"baseline_commit":"fba55d5750575fc2041dc4ccdacb30752904ebd6","reason":"individual-source-recheck-lote-120","reviewed_on":"2026-11-30"}}
+    }
+  ]
+}
