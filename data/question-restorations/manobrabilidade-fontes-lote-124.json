@@ -1,0 +1,214 @@
+{
+  "questions": [
+    {
+      "id": "MAN-847",
+      "question": "Uma embarcação com hélice de passo controlável precisa passar de força avante para força a ré sem inverter o sentido de rotação do eixo. Como essa reversão é obtida?",
+      "options": [
+        { "key": "A", "text": "Invertendo o passo das pás por meio do mecanismo do cubo, enquanto o eixo continua girando no mesmo sentido." },
+        { "key": "B", "text": "Mantendo o passo e aumentando apenas a rotação avante." },
+        { "key": "C", "text": "Travando as pás na posição de passo máximo avante." },
+        { "key": "D", "text": "Invertendo obrigatoriamente o motor e o eixo antes de alterar o passo." },
+        { "key": "E", "text": "Fechando a descarga do propulsor para desviar o escoamento para vante." }
+      ],
+      "correct_answer": "A",
+      "explanation": "No hélice de passo controlável, cada pá é montada separadamente no cubo e seu ângulo pode ser alterado durante a rotação. A força a ré é obtida invertendo-se o passo das pás, sem necessidade de inverter o sentido do eixo, o que permite resposta mais rápida.",
+      "source": { "author": "LEWIS, Edward V. (ed.)", "title": "Principles of Naval Architecture, Volume II — Resistance, Propulsion and Vibration", "edition": "Second Revision, 1988", "locator": "Chapter VI, § 10.6 — Controllable-Pitch Propellers, pp. 230–231" },
+      "provenance": { "technical_audit": { "baseline_commit": "4ee373d5d51dab7658688ed7b8edc1f4557adef0", "reason": "individual-source-audit-lote-124", "reviewed_on": "2026-11-30" } }
+    },
+    {
+      "id": "MAN-848",
+      "question": "Em um conjunto de hélices contra-rotativas coaxiais, qual é a finalidade hidrodinâmica principal do hélice de ré?",
+      "options": [
+        { "key": "A", "text": "Recuperar parte da energia de rotação deixada na esteira pelo hélice de vante, reduzindo idealmente o redemoinho residual." },
+        { "key": "B", "text": "Aumentar deliberadamente a rotação da esteira para reduzir o empuxo total." },
+        { "key": "C", "text": "Funcionar somente como leme, sem produzir empuxo axial." },
+        { "key": "D", "text": "Eliminar a necessidade de eixos coaxiais e de engrenagens." },
+        { "key": "E", "text": "Operar sempre com o mesmo diâmetro e o mesmo sentido de rotação do hélice de vante." }
+      ],
+      "correct_answer": "A",
+      "explanation": "O primeiro hélice deixa energia cinética associada à rotação da esteira. O hélice posterior gira no sentido oposto para recuperar parte dessa energia e, no caso ideal, deixar pouca rotação após o segundo disco. A solução pode elevar a eficiência, embora exija transmissão, eixos coaxiais e vedação mais complexos.",
+      "source": { "author": "LEWIS, Edward V. (ed.)", "title": "Principles of Naval Architecture, Volume II — Resistance, Propulsion and Vibration", "edition": "Second Revision, 1988", "locator": "Chapter VI, § 10.7 — Tandem and Contrarotating Propellers, pp. 231–235" },
+      "provenance": { "technical_audit": { "baseline_commit": "4ee373d5d51dab7658688ed7b8edc1f4557adef0", "reason": "individual-source-audit-lote-124", "reviewed_on": "2026-11-30" } }
+    },
+    {
+      "id": "MAN-849",
+      "question": "O propulsor cicloidal de eixo vertical, como o Voith-Schneider, pode simultaneamente propulsar e governar a embarcação porque:",
+      "options": [
+        { "key": "A", "text": "suas pás permanecem com ângulo fixo e produzem empuxo apenas para ré." },
+        { "key": "B", "text": "o sentido do empuxo só pode ser alterado invertendo a rotação do rotor." },
+        { "key": "C", "text": "a orientação das pás varia ciclicamente, permitindo comandar a resultante de empuxo para avante, para ré ou transversalmente." },
+        { "key": "D", "text": "ele depende de um leme convencional para gerar qualquer componente transversal." },
+        { "key": "E", "text": "o rotor trabalha fora d'água e transmite força ao casco por atrito com o ar." }
+      ],
+      "correct_answer": "C",
+      "explanation": "Nos propulsores de eixo vertical, as pás descrevem uma trajetória circular e têm sua orientação variada ciclicamente. O ajuste do comando muda a direção e a intensidade da resultante, permitindo gerar empuxo avante, a ré ou transversal e, assim, propulsar e governar.",
+      "source": { "author": "LEWIS, Edward V. (ed.)", "title": "Principles of Naval Architecture, Volume II — Resistance, Propulsion and Vibration", "edition": "Second Revision, 1988", "locator": "Chapter VI, § 10.5 — Vertical-Axis Propellers, pp. 227–230" },
+      "provenance": { "technical_audit": { "baseline_commit": "4ee373d5d51dab7658688ed7b8edc1f4557adef0", "reason": "individual-source-audit-lote-124", "reviewed_on": "2026-11-30" } }
+    },
+    {
+      "id": "MAN-850",
+      "question": "Qual descrição representa corretamente o princípio de funcionamento de um sistema de propulsão por jato d'água?",
+      "options": [
+        { "key": "A", "text": "O sistema cria empuxo apenas pela pressão hidrostática, sem admitir nem descarregar água." },
+        { "key": "B", "text": "A água é descarregada para vante, e a reação impulsiona o navio para ré." },
+        { "key": "C", "text": "O empuxo independe da vazão mássica e da variação de velocidade do escoamento." },
+        { "key": "D", "text": "Uma bomba admite água, acelera-a e a descarrega para ré; o empuxo resulta da variação da quantidade de movimento do fluxo." },
+        { "key": "E", "text": "O sistema só funciona se um hélice externo girar em uma corrente sem confinamento." }
+      ],
+      "correct_answer": "D",
+      "explanation": "No jato d'água, uma bomba ou impelidor admite água e a descarrega para ré com velocidade maior. A reação à variação de quantidade de movimento do fluxo produz o empuxo sobre a embarcação.",
+      "source": { "author": "LEWIS, Edward V. (ed.)", "title": "Principles of Naval Architecture, Volume II — Resistance, Propulsion and Vibration", "edition": "Second Revision, 1988", "locator": "Chapter VI, § 10.2 — Jet Propulsion, pp. 226–227" },
+      "provenance": { "technical_audit": { "baseline_commit": "4ee373d5d51dab7658688ed7b8edc1f4557adef0", "reason": "individual-source-audit-lote-124", "reviewed_on": "2026-11-30" } }
+    },
+    {
+      "id": "MAN-851",
+      "question": "Mantidos o ângulo do leme, sua geometria e os coeficientes hidrodinâmicos, o que ocorre aproximadamente com a força hidrodinâmica no leme quando a velocidade do escoamento relativo dobra?",
+      "options": [
+        { "key": "A", "text": "Permanece constante." },
+        { "key": "B", "text": "Cai à metade." },
+        { "key": "C", "text": "Dobra." },
+        { "key": "D", "text": "Torna-se nula." },
+        { "key": "E", "text": "Quadruplica, pois a força varia aproximadamente com o quadrado da velocidade relativa." }
+      ],
+      "correct_answer": "E",
+      "explanation": "A força de sustentação de uma superfície de controle é proporcional à pressão dinâmica, ½ρV², multiplicada pela área e pelo coeficiente correspondente. Mantidas as demais grandezas, dobrar a velocidade relativa multiplica a força por quatro.",
+      "source": { "author": "LEWIS, Edward V. (ed.)", "title": "Principles of Naval Architecture, Volume III — Motions in Waves and Controllability", "edition": "Second Revision, 1989", "locator": "Chapter IX, § 14.1 — Geometry, Forces, and Moments, pp. 291–294" },
+      "provenance": { "technical_audit": { "baseline_commit": "4ee373d5d51dab7658688ed7b8edc1f4557adef0", "reason": "individual-source-audit-lote-124", "reviewed_on": "2026-11-30" } }
+    },
+    {
+      "id": "MAN-852",
+      "question": "Por que um leme instalado na popa produz momento de guinada sobre o centro de gravidade do navio?",
+      "options": [
+        { "key": "A", "text": "Porque sua força transversal atua a uma distância longitudinal do centro de gravidade, formando um braço de momento." },
+        { "key": "B", "text": "Porque a força do leme atua necessariamente através do centro de gravidade." },
+        { "key": "C", "text": "Porque o momento independe da posição longitudinal do leme." },
+        { "key": "D", "text": "Porque o leme cria apenas força longitudinal, sem componente transversal." },
+        { "key": "E", "text": "Porque a força hidrostática do leme desloca permanentemente o centro de gravidade." }
+      ],
+      "correct_answer": "A",
+      "explanation": "A deflexão do leme gera força transversal. Como a força atua na popa, afastada longitudinalmente do centro de gravidade, existe um braço que produz momento de guinada; em termos básicos, o momento é o produto da força pelo braço apropriado.",
+      "source": { "author": "LEWIS, Edward V. (ed.)", "title": "Principles of Naval Architecture, Volume III — Motions in Waves and Controllability", "edition": "Second Revision, 1989", "locator": "Chapter IX, § 14.1 — Geometry, Forces, and Moments, pp. 291–294" },
+      "provenance": { "technical_audit": { "baseline_commit": "4ee373d5d51dab7658688ed7b8edc1f4557adef0", "reason": "individual-source-audit-lote-124", "reviewed_on": "2026-11-30" } }
+    },
+    {
+      "id": "MAN-853",
+      "question": "Para dois lemes de mesma área, qual alteração geométrica tende a elevar o alongamento e a eficiência de sustentação antes da perda?",
+      "options": [
+        { "key": "A", "text": "Reduzir a envergadura e aumentar a corda." },
+        { "key": "B", "text": "Manter a envergadura nula e aumentar apenas a espessura." },
+        { "key": "C", "text": "Diminuir simultaneamente a envergadura e a área." },
+        { "key": "D", "text": "Aumentar a corda sem alterar a envergadura, reduzindo o alongamento." },
+        { "key": "E", "text": "Aumentar a envergadura e reduzir a corda, elevando a razão entre envergadura ao quadrado e área." }
+      ],
+      "correct_answer": "E",
+      "explanation": "O alongamento de uma superfície de controle relaciona a envergadura ao quadrado com a área. Para a mesma área, maior envergadura e menor corda aumentam o alongamento, modificando a inclinação da curva de sustentação, o ângulo de perda e a efetividade do leme.",
+      "source": { "author": "LEWIS, Edward V. (ed.)", "title": "Principles of Naval Architecture, Volume III — Motions in Waves and Controllability", "edition": "Second Revision, 1989", "locator": "Chapter IX, § 14.1–14.4 — Control-Surface Geometry and Hydrodynamic Characteristics, pp. 291–315" },
+      "provenance": { "technical_audit": { "baseline_commit": "4ee373d5d51dab7658688ed7b8edc1f4557adef0", "reason": "individual-source-audit-lote-124", "reviewed_on": "2026-11-30" } }
+    },
+    {
+      "id": "MAN-854",
+      "question": "Com o navio dando máquinas avante, por que um leme situado no jato do hélice pode produzir força significativa mesmo em baixa velocidade do casco?",
+      "options": [
+        { "key": "A", "text": "Porque o hélice acelera localmente o escoamento sobre o leme; a maior velocidade relativa eleva a pressão dinâmica e a força de controle." },
+        { "key": "B", "text": "Porque o jato do hélice elimina toda incidência sobre o leme." },
+        { "key": "C", "text": "Porque a força do leme depende apenas da velocidade do vento." },
+        { "key": "D", "text": "Porque a rotação do hélice torna a densidade da água igual a zero." },
+        { "key": "E", "text": "Porque o leme passa a atuar exclusivamente como freio longitudinal." }
+      ],
+      "correct_answer": "A",
+      "explanation": "O jato do hélice eleva a velocidade local que incide no leme. Como a força hidrodinâmica depende da pressão dinâmica, esse escoamento pode aumentar a ação de governo mesmo quando a velocidade do casco através da água ainda é baixa.",
+      "source": { "author": "LEWIS, Edward V. (ed.)", "title": "Principles of Naval Architecture, Volume III — Motions in Waves and Controllability", "edition": "Second Revision, 1989", "locator": "Chapter IX, § 17.9 — Effects of Propulsion Plant and Propellers, pp. 397–412; Fig. 250, p. 412" },
+      "provenance": { "technical_audit": { "baseline_commit": "4ee373d5d51dab7658688ed7b8edc1f4557adef0", "reason": "individual-source-audit-lote-124", "reviewed_on": "2026-11-30" } }
+    },
+    {
+      "id": "MAN-855",
+      "question": "Durante uma manobra em baixa velocidade, qual medida pode aumentar temporariamente a ação de um leme instalado no jato do hélice?",
+      "options": [
+        { "key": "A", "text": "Parar o hélice e esperar que o fluxo no leme desapareça." },
+        { "key": "B", "text": "Reduzir a rotação do hélice ao mínimo, qualquer que seja a situação." },
+        { "key": "C", "text": "Transferir o leme para fora do jato do hélice durante a manobra." },
+        { "key": "D", "text": "Aumentar a rotação avante do hélice para elevar o escoamento sobre o leme, observando os limites operacionais." },
+        { "key": "E", "text": "Usar o leme somente após o navio atingir velocidade de cruzeiro." }
+      ],
+      "correct_answer": "D",
+      "explanation": "Bertram observa que lemes fora do jato são ineficazes a velocidades pequenas ou nulas e que a efetividade insuficiente em baixa velocidade pode ser aumentada temporariamente elevando a rotação do hélice. Isso reforça o escoamento no leme quando ele está no jato; a medida não equivale a afirmar efetividade durante uma parada com hélice em reversão.",
+      "source": { "author": "BERTRAM, Volker", "title": "Practical Ship Hydrodynamics", "edition": "Second Edition, 2012", "locator": "Chapter 6, § 6.4.1 — General Remarks and Definitions, p. 270" },
+      "provenance": { "technical_audit": { "baseline_commit": "4ee373d5d51dab7658688ed7b8edc1f4557adef0", "reason": "individual-source-audit-lote-124", "reviewed_on": "2026-11-30" } }
+    },
+    {
+      "id": "MAN-856",
+      "question": "Segundo a Resolução MSC.137(76), como deve ser executada a manobra usada para avaliar a capacidade de giro do navio?",
+      "options": [
+        { "key": "A", "text": "Somente para bombordo, com 10° de leme e o navio inicialmente parado." },
+        { "key": "B", "text": "Com alternância de 10° de leme a cada desvio de 10° de aproamento." },
+        { "key": "C", "text": "Com máquinas a ré e o leme a meio durante toda a manobra." },
+        { "key": "D", "text": "Em qualquer velocidade, sem necessidade de rumo inicial estabilizado." },
+        { "key": "E", "text": "Para ambos os bordos, partindo de aproximação retilínea e velocidade de ensaio, com 35° de leme ou o máximo admissível." }
+      ],
+      "correct_answer": "E",
+      "explanation": "A norma define a turning circle maneuver para ambos os bordos, após aproximação estabilizada com razão de guinada nula, usando 35° de leme ou o máximo admissível na velocidade de ensaio. Nela são medidos, entre outros parâmetros, avanço e diâmetro tático.",
+      "source": { "author": "INTERNATIONAL MARITIME ORGANIZATION (IMO)", "title": "Standards for Ship Manoeuvrability", "edition": "Resolution MSC.137(76), 2002", "locator": "Annex 6, § 4.2.2 and § 5.3.1, pp. 3 and 5" },
+      "provenance": { "technical_audit": { "baseline_commit": "4ee373d5d51dab7658688ed7b8edc1f4557adef0", "reason": "individual-source-audit-lote-124", "reviewed_on": "2026-11-30" } }
+    },
+    {
+      "id": "MAN-857",
+      "question": "Na curva de giro definida pela Resolução MSC.137(76), o avanço é a distância percorrida:",
+      "options": [
+        { "key": "A", "text": "perpendicularmente ao rumo inicial até a mudança de aproamento de 180°." },
+        { "key": "B", "text": "na direção do rumo inicial, desde a ordem de leme até a mudança de aproamento de 90°." },
+        { "key": "C", "text": "ao longo da trajetória total até o navio completar 360°." },
+        { "key": "D", "text": "na direção do novo rumo, entre 90° e 180° de mudança de aproamento." },
+        { "key": "E", "text": "lateralmente, entre a primeira e a segunda reversão de leme no zigue-zague." }
+      ],
+      "correct_answer": "B",
+      "explanation": "A MSC.137(76) define avanço como a distância, na direção do rumo original, entre a posição em que o leme é comandado e a posição em que o aproamento mudou 90° em relação ao rumo inicial.",
+      "source": { "author": "INTERNATIONAL MARITIME ORGANIZATION (IMO)", "title": "Standards for Ship Manoeuvrability", "edition": "Resolution MSC.137(76), 2002", "locator": "Annex 6, § 4.2.3, p. 3" },
+      "provenance": { "technical_audit": { "baseline_commit": "4ee373d5d51dab7658688ed7b8edc1f4557adef0", "reason": "individual-source-audit-lote-124", "reviewed_on": "2026-11-30" } }
+    },
+    {
+      "id": "MAN-858",
+      "question": "Na curva de giro definida pela Resolução MSC.137(76), o diâmetro tático corresponde à distância:",
+      "options": [
+        { "key": "A", "text": "perpendicular ao rumo original, entre a posição da ordem de leme e a posição em que o aproamento mudou 180°." },
+        { "key": "B", "text": "na direção do rumo original até a mudança de aproamento de 90°." },
+        { "key": "C", "text": "total percorrida pelo centro de gravidade em uma volta completa." },
+        { "key": "D", "text": "entre os extremos laterais do navio antes da ordem de leme." },
+        { "key": "E", "text": "longitudinal medida durante a parada brusca." }
+      ],
+      "correct_answer": "A",
+      "explanation": "O diâmetro tático é medido perpendicularmente ao rumo original, desde a posição em que se aplica o leme até a posição em que o aproamento do navio mudou 180°.",
+      "source": { "author": "INTERNATIONAL MARITIME ORGANIZATION (IMO)", "title": "Standards for Ship Manoeuvrability", "edition": "Resolution MSC.137(76), 2002", "locator": "Annex 6, § 4.2.4, p. 3" },
+      "provenance": { "technical_audit": { "baseline_commit": "4ee373d5d51dab7658688ed7b8edc1f4557adef0", "reason": "individual-source-audit-lote-124", "reviewed_on": "2026-11-30" } }
+    },
+    {
+      "id": "MAN-859",
+      "question": "Qual procedimento caracteriza a manobra de zigue-zague segundo a Resolução MSC.137(76)?",
+      "options": [
+        { "key": "A", "text": "Manter o leme fixo a 35° até completar uma volta de 360°." },
+        { "key": "B", "text": "Aplicar alternadamente leme para cada bordo quando o aproamento atingir desvios previamente estabelecidos em relação ao rumo inicial." },
+        { "key": "C", "text": "Inverter o hélice em intervalos fixos, mantendo o leme a meio." },
+        { "key": "D", "text": "Executar somente uma ordem de leme e medir a distância de parada." },
+        { "key": "E", "text": "Alterar simultaneamente rumo, calado e deslocamento durante cada ordem." }
+      ],
+      "correct_answer": "B",
+      "explanation": "No zigue-zague, aplica-se uma quantidade conhecida de leme alternadamente para bombordo e boreste quando o aproamento alcança desvios de rumo especificados. No ensaio 10°/10°, por exemplo, a ordem é invertida quando o desvio de aproamento atinge 10°.",
+      "source": { "author": "INTERNATIONAL MARITIME ORGANIZATION (IMO)", "title": "Standards for Ship Manoeuvrability", "edition": "Resolution MSC.137(76), 2002", "locator": "Annex 6, § 4.2.5–4.2.6, pp. 3–4" },
+      "provenance": { "technical_audit": { "baseline_commit": "4ee373d5d51dab7658688ed7b8edc1f4557adef0", "reason": "individual-source-audit-lote-124", "reviewed_on": "2026-11-30" } }
+    },
+    {
+      "id": "MAN-860",
+      "question": "No ensaio de zigue-zague, o primeiro ângulo de overshoot é definido como:",
+      "options": [
+        { "key": "A", "text": "o ângulo de leme máximo atingido antes da primeira ordem." },
+        { "key": "B", "text": "a mudança total de aproamento entre o início e o fim da curva de giro de 360°." },
+        { "key": "C", "text": "o desvio lateral máximo medido perpendicularmente ao rumo inicial." },
+        { "key": "D", "text": "o desvio adicional de aproamento além do ângulo de execução, após a segunda ordem de leme e antes de a guinada ser contida." },
+        { "key": "E", "text": "a diferença entre avanço e diâmetro tático." }
+      ],
+      "correct_answer": "D",
+      "explanation": "Após a segunda ordem de leme do zigue-zague, o navio continua guinando por inércia antes de responder à reversão. O primeiro overshoot é o desvio adicional de aproamento além do ângulo de execução; o segundo é medido de modo análogo após a terceira ordem.",
+      "source": { "author": "INTERNATIONAL MARITIME ORGANIZATION (IMO)", "title": "Standards for Ship Manoeuvrability", "edition": "Resolution MSC.137(76), 2002", "locator": "Annex 6, § 4.2.7–4.2.8, p. 4" },
+      "provenance": { "technical_audit": { "baseline_commit": "4ee373d5d51dab7658688ed7b8edc1f4557adef0", "reason": "individual-source-audit-lote-124", "reviewed_on": "2026-11-30" } }
+    }
+  ]
+}
