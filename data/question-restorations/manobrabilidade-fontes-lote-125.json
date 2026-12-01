@@ -1,0 +1,214 @@
+{
+  "questions": [
+    {
+      "id": "MAN-861",
+      "question": "Após uma pequena perturbação, um navio com leme fixo a meio perde o rumo inicial, mas suas velocidades lateral e angular decaem até ele seguir uma nova trajetória retilínea. Como o PNA III classifica esse comportamento?",
+      "options": [
+        { "key": "A", "text": "Instabilidade posicional, porque o navio não retorna exatamente à posição inicial." },
+        { "key": "B", "text": "Estabilidade retilínea com controles fixos, pois a perturbação decai e uma trajetória reta é retomada, ainda que com direção diferente." },
+        { "key": "C", "text": "Estabilidade direcional com controles fixos, porque o rumo inicial foi necessariamente recuperado." },
+        { "key": "D", "text": "Estabilidade transversal estática, determinada exclusivamente pela altura metacêntrica." },
+        { "key": "E", "text": "Instabilidade dinâmica, porque toda mudança de direção implica divergência permanente." }
+      ],
+      "correct_answer": "B",
+      "explanation": "No plano horizontal, a estabilidade retilínea com controles fixos exige que as perturbações de deriva e guinada decaiam e que o navio retome algum movimento retilíneo. Ela não exige recuperar a direção nem a posição da trajetória original; essas exigências pertencem, respectivamente, à estabilidade direcional e à posicional.",
+      "source": { "author": "LEWIS, Edward V. (ed.)", "title": "Principles of Naval Architecture, Volume III — Motions in Waves and Controllability", "edition": "Second Revision, 1989", "locator": "Chapter IX, §§ 3.1–3.2 and 4.1 — Motion Stability and Stability Indexes, pp. 195–200, 208–209" },
+      "provenance": { "technical_audit": { "baseline_commit": "ebaaff5b058a1c2a7ad9c771b41f1e9214a44625", "reason": "individual-source-audit-lote-125", "reviewed_on": "2026-11-30" } }
+    },
+    {
+      "id": "MAN-862",
+      "question": "No ensaio espiral direto de Dieudonné, quais grandezas são relacionadas para revelar a estabilidade retilínea do navio?",
+      "options": [
+        { "key": "A", "text": "Rotação do hélice e resistência de ondas em regime transitório." },
+        { "key": "B", "text": "Calado e banda estática durante uma parada brusca." },
+        { "key": "C", "text": "Ângulo de leme mantido e taxa de guinada estabilizada, repetidos em incrementos para ambos os bordos." },
+        { "key": "D", "text": "Velocidade do vento e altura metacêntrica com o navio parado." },
+        { "key": "E", "text": "Avanço e diâmetro tático medidos somente com 35° de leme." }
+      ],
+      "correct_answer": "C",
+      "explanation": "O ensaio estabiliza o navio, aplica um ângulo de leme e aguarda uma taxa de guinada aproximadamente constante. O procedimento é repetido com pequenos incrementos de leme entre valores de boreste e bombordo; o gráfico da taxa de guinada em regime contra o ângulo do leme indica estabilidade ou histerese associada à instabilidade.",
+      "source": { "author": "LEWIS, Edward V. (ed.)", "title": "Principles of Naval Architecture, Volume III — Motions in Waves and Controllability", "edition": "Second Revision, 1989", "locator": "Chapter IX, § 4.3 — The Dieudonné Spiral Maneuver, pp. 211–213" },
+      "provenance": { "technical_audit": { "baseline_commit": "ebaaff5b058a1c2a7ad9c771b41f1e9214a44625", "reason": "individual-source-audit-lote-125", "reviewed_on": "2026-11-30" } }
+    },
+    {
+      "id": "MAN-863",
+      "question": "Em uma manobra de parada, qual grandeza o PNA III denomina head reach?",
+      "options": [
+        { "key": "A", "text": "A distância lateral máxima atingida no zigue-zague." },
+        { "key": "B", "text": "O comprimento total da trajetória curva até completar 360° de guinada." },
+        { "key": "C", "text": "O diâmetro medido perpendicularmente ao rumo inicial após 180° de guinada." },
+        { "key": "D", "text": "A distância avançada na direção do rumo original desde a ordem de parar até o navio ficar sem seguimento." },
+        { "key": "E", "text": "A distância percorrida a ré depois que o navio já parou na água." }
+      ],
+      "correct_answer": "D",
+      "explanation": "O PNA III define head reach como a distância, projetada na direção original, que o navio percorre para parar. Ela é um índice central da capacidade de parada e não se confunde com o comprimento da trajetória curva nem com as medidas da curva de giro.",
+      "source": { "author": "LEWIS, Edward V. (ed.)", "title": "Principles of Naval Architecture, Volume III — Motions in Waves and Controllability", "edition": "Second Revision, 1989", "locator": "Chapter IX, § 10.3 — Stopping Distances, pp. 263–267" },
+      "provenance": { "technical_audit": { "baseline_commit": "ebaaff5b058a1c2a7ad9c771b41f1e9214a44625", "reason": "individual-source-audit-lote-125", "reviewed_on": "2026-11-30" } }
+    },
+    {
+      "id": "MAN-864",
+      "question": "Durante uma aceleração avante, qual relação física determina a aceleração longitudinal instantânea do navio?",
+      "options": [
+        { "key": "A", "text": "Somente a rotação do motor, independentemente da resistência e da massa." },
+        { "key": "B", "text": "A soma do empuxo com a resistência dividida apenas pelo deslocamento hidrostático." },
+        { "key": "C", "text": "A resistência dividida pela massa adicionada, desprezando o empuxo." },
+        { "key": "D", "text": "A diferença entre empuxo líquido disponível e resistência, dividida pela massa efetiva formada pela massa do navio e sua massa adicionada longitudinal." },
+        { "key": "E", "text": "A velocidade final, que é atingida instantaneamente após a ordem de máquina." }
+      ],
+      "correct_answer": "D",
+      "explanation": "A força aceleradora é o saldo entre o empuxo líquido e a resistência na velocidade considerada. A aceleração resulta desse saldo dividido pela inércia longitudinal efetiva, que inclui a massa do navio e a massa adicionada da água.",
+      "source": { "author": "LEWIS, Edward V. (ed.)", "title": "Principles of Naval Architecture, Volume III — Motions in Waves and Controllability", "edition": "Second Revision, 1989", "locator": "Chapter IX, § 10.2 — Acceleration Times, Distances, and Velocities, pp. 260–263" },
+      "provenance": { "technical_audit": { "baseline_commit": "ebaaff5b058a1c2a7ad9c771b41f1e9214a44625", "reason": "individual-source-audit-lote-125", "reviewed_on": "2026-11-30" } }
+    },
+    {
+      "id": "MAN-865",
+      "question": "Um navio de um hélice de passo fixo, dextrógiro, inicia movimento a ré em água calma. Qual tendência o PNA III associa à ação transversal do hélice nessa condição?",
+      "options": [
+        { "key": "A", "text": "A popa tende a cair para bombordo; em hélice levógiro, a tendência correspondente é para boreste." },
+        { "key": "B", "text": "A popa permanece obrigatoriamente no plano diametral, qualquer que seja o sentido de rotação." },
+        { "key": "C", "text": "A popa tende sempre para boreste, inclusive com hélice levógiro." },
+        { "key": "D", "text": "O hélice não produz forças transversais durante a marcha a ré." },
+        { "key": "E", "text": "O navio adquire imediatamente a mesma estabilidade e o mesmo controle observados na marcha avante." }
+      ],
+      "correct_answer": "A",
+      "explanation": "Na parada ou marcha a ré de navios de um hélice, a rotação pode produzir força transversal importante. Para hélice dextrógiro, o PNA III registra tendência de a popa cair para bombordo; para hélice levógiro, a tendência se inverte. Vento, corrente e outros efeitos podem modificar o resultado real.",
+      "source": { "author": "LEWIS, Edward V. (ed.)", "title": "Principles of Naval Architecture, Volume III — Motions in Waves and Controllability", "edition": "Second Revision, 1989", "locator": "Chapter IX, § 10.1 — Accelerating, Stopping, and Backing: Introduction, pp. 260–261" },
+      "provenance": { "technical_audit": { "baseline_commit": "ebaaff5b058a1c2a7ad9c771b41f1e9214a44625", "reason": "individual-source-audit-lote-125", "reviewed_on": "2026-11-30" } }
+    },
+    {
+      "id": "MAN-866",
+      "question": "Qual conjunto reproduz as condições de referência da Resolução MSC.137(76) para os ensaios padronizados de manobrabilidade?",
+      "options": [
+        { "key": "A", "text": "Água rasa, mar agitado, lastro mínimo e aproximação com guinada constante." },
+        { "key": "B", "text": "Apenas bombordo, qualquer carregamento e velocidade escolhida após iniciar a manobra." },
+        { "key": "C", "text": "Canal estreito, vento transversal e navio com trim livre." },
+        { "key": "D", "text": "Somente boreste, água irrestrita e uso obrigatório de auxílios que não existam na operação normal." },
+        { "key": "E", "text": "Ambos os bordos, água profunda e irrestrita, ambiente calmo, plena carga em quilha paralela e aproximação estabilizada na velocidade de ensaio." }
+      ],
+      "correct_answer": "E",
+      "explanation": "A MSC.137(76) determina ensaios para os dois bordos, em água profunda e irrestrita, ambiente calmo, plena carga na linha de verão, sem trim, e aproximação estabilizada à velocidade de ensaio. Auxílios não contínua e prontamente disponíveis na operação normal não devem ser usados.",
+      "source": { "author": "INTERNATIONAL MARITIME ORGANIZATION (IMO)", "title": "Standards for Ship Manoeuvrability", "edition": "Resolution MSC.137(76), 2002", "locator": "Annex 6, §§ 5.1–5.2, p. 5" },
+      "provenance": { "technical_audit": { "baseline_commit": "ebaaff5b058a1c2a7ad9c771b41f1e9214a44625", "reason": "individual-source-audit-lote-125", "reviewed_on": "2026-11-30" } }
+    },
+    {
+      "id": "MAN-867",
+      "question": "Qual alternativa reúne corretamente limites da Resolução MSC.137(76) para capacidade de giro, giro inicial e parada?",
+      "options": [
+        { "key": "A", "text": "Avanço ≤ 4,5 L; diâmetro tático ≤ 5 L; com 10° de leme, percurso ≤ 2,5 L ao atingir 10° de mudança de rumo; track reach da parada a ré plena ≤ 15 L, salvo modificação administrativa limitada a 20 L." },
+        { "key": "B", "text": "Avanço ≤ 10 L; diâmetro tático ≤ 15 L; parada sempre ≤ 25 L." },
+        { "key": "C", "text": "Somente o diâmetro tático é limitado; giro inicial e parada não possuem critérios." },
+        { "key": "D", "text": "Avanço e diâmetro tático devem ser iguais e inferiores a 2,5 L." },
+        { "key": "E", "text": "Os critérios tratam apenas dos ângulos de banda e não incluem distância longitudinal." }
+      ],
+      "correct_answer": "A",
+      "explanation": "A norma limita o avanço a 4,5 comprimentos e o diâmetro tático a 5 comprimentos. No giro inicial com 10° de leme, o navio não deve avançar mais de 2,5 comprimentos ao mudar 10° de rumo. Na parada a ré plena, o track reach é limitado a 15 comprimentos, podendo a Administração admitir valor maior para grande deslocamento, nunca acima de 20.",
+      "source": { "author": "INTERNATIONAL MARITIME ORGANIZATION (IMO)", "title": "Standards for Ship Manoeuvrability", "edition": "Resolution MSC.137(76), 2002", "locator": "Annex 6, § 5.3.1–5.3.4, pp. 5–6" },
+      "provenance": { "technical_audit": { "baseline_commit": "ebaaff5b058a1c2a7ad9c771b41f1e9214a44625", "reason": "individual-source-audit-lote-125", "reviewed_on": "2026-11-30" } }
+    },
+    {
+      "id": "MAN-868",
+      "question": "Por que um vento moderado pode dificultar especialmente o controle de um navio com grande área vélica navegando devagar?",
+      "options": [
+        { "key": "A", "text": "Porque o vento relativo deixa de produzir força quando a velocidade do navio diminui." },
+        { "key": "B", "text": "Porque a ação do vento é sempre vertical e não gera momento de guinada." },
+        { "key": "C", "text": "Porque área acima d'água e posição do centro de pressão não participam das forças aerodinâmicas." },
+        { "key": "D", "text": "Porque cresce a razão entre vento relativo e velocidade do navio, enquanto área exposta, braço até o centro de gravidade e coeficientes aerodinâmicos determinam força lateral e momento." },
+        { "key": "E", "text": "Porque o leme produz força máxima mesmo sem velocidade relativa da água." }
+      ],
+      "correct_answer": "D",
+      "explanation": "O PNA III observa que o vento se torna importante quando sua velocidade é grande em relação à velocidade do navio. O efeito aumenta com a área acima d'água, o braço do centro aerodinâmico em relação ao centro de gravidade e os coeficientes de arrasto; por isso navios altos em baixa velocidade são particularmente sensíveis.",
+      "source": { "author": "LEWIS, Edward V. (ed.)", "title": "Principles of Naval Architecture, Volume III — Motions in Waves and Controllability", "edition": "Second Revision, 1989", "locator": "Chapter IX, § 12.2 — Dynamic Behavior in Wind, pp. 277–280" },
+      "provenance": { "technical_audit": { "baseline_commit": "ebaaff5b058a1c2a7ad9c771b41f1e9214a44625", "reason": "individual-source-audit-lote-125", "reviewed_on": "2026-11-30" } }
+    },
+    {
+      "id": "MAN-869",
+      "question": "Um navio desce um rio com corrente forte e não uniforme, mantendo pequena velocidade sobre o fundo. Qual risco de governo é descrito no PNA III?",
+      "options": [
+        { "key": "A", "text": "A velocidade através da água aumenta necessariamente até o máximo, elevando sempre a força do leme." },
+        { "key": "B", "text": "A velocidade relativa entre navio e água pode ficar pequena demais para produzir força adequada no leme e no casco, sobretudo onde há gradientes de corrente." },
+        { "key": "C", "text": "A corrente atua apenas na superestrutura e não interfere no escoamento submerso." },
+        { "key": "D", "text": "A velocidade sobre o fundo e a velocidade através da água são necessariamente idênticas." },
+        { "key": "E", "text": "Correntes não uniformes são irrelevantes em curvas de rios e canais." }
+      ],
+      "correct_answer": "B",
+      "explanation": "Os efeitos de corrente são tratados pela velocidade relativa entre o navio e a água. Em águas restritas, especialmente descendo rios ou canais com gradientes de corrente, uma pequena velocidade sobre o fundo pode corresponder a velocidade relativa insuficiente para desenvolver força de leme e forças hidrodinâmicas adequadas no casco.",
+      "source": { "author": "LEWIS, Edward V. (ed.)", "title": "Principles of Naval Architecture, Volume III — Motions in Waves and Controllability", "edition": "Second Revision, 1989", "locator": "Chapter IX, § 12.3 — Current Effects, pp. 280–281" },
+      "provenance": { "technical_audit": { "baseline_commit": "ebaaff5b058a1c2a7ad9c771b41f1e9214a44625", "reason": "individual-source-audit-lote-125", "reviewed_on": "2026-11-30" } }
+    },
+    {
+      "id": "MAN-870",
+      "question": "Comparado ao desempenho em água profunda, qual alteração o PNA III apresenta como típica para a curva de giro em água rasa?",
+      "options": [
+        { "key": "A", "text": "A profundidade reduzida altera forças e momentos hidrodinâmicos e pode aumentar substancialmente o diâmetro de giro." },
+        { "key": "B", "text": "A profundidade não modifica a trajetória nem os coeficientes de manobra." },
+        { "key": "C", "text": "O diâmetro de giro torna-se sempre nulo quando a relação profundidade/calado diminui." },
+        { "key": "D", "text": "Somente as forças aerodinâmicas mudam; o escoamento submerso permanece igual." },
+        { "key": "E", "text": "Toda redução de profundidade diminui obrigatoriamente o diâmetro de giro." }
+      ],
+      "correct_answer": "A",
+      "explanation": "A restrição vertical modifica o escoamento e as forças laterais e momentos. O PNA III compara ensaios e simulações e registra aumento substancial do diâmetro de giro em água rasa, efeito relevante para a segurança em portos e vias restritas.",
+      "source": { "author": "LEWIS, Edward V. (ed.)", "title": "Principles of Naval Architecture, Volume III — Motions in Waves and Controllability", "edition": "Second Revision, 1989", "locator": "Chapter IX, § 13.2 — Shallow-Water Effects, pp. 289–291" },
+      "provenance": { "technical_audit": { "baseline_commit": "ebaaff5b058a1c2a7ad9c771b41f1e9214a44625", "reason": "individual-source-audit-lote-125", "reviewed_on": "2026-11-30" } }
+    },
+    {
+      "id": "MAN-871",
+      "question": "Segundo o PNA III, o que representa o squat de um navio em águas rasas ou restritas?",
+      "options": [
+        { "key": "A", "text": "A banda estática causada exclusivamente pelo vento." },
+        { "key": "B", "text": "O aumento permanente de deslocamento devido ao embarque de carga." },
+        { "key": "C", "text": "O movimento vertical resultante do afundamento dinâmico e da alteração de trim produzidos pelo avanço do navio." },
+        { "key": "D", "text": "A distância lateral medida após 180° de guinada." },
+        { "key": "E", "text": "A oscilação de cabeceio em ondas, independente de profundidade e velocidade." }
+      ],
+      "correct_answer": "C",
+      "explanation": "A obra define sinkage como o deslocamento vertical para baixo do centro de gravidade e considera o squat como o movimento resultante do afundamento e da rotação de trim. A condição é dinâmica e depende do movimento em água limitada, não de carga adicional embarcada.",
+      "source": { "author": "LEWIS, Edward V. (ed.)", "title": "Principles of Naval Architecture, Volume III — Motions in Waves and Controllability", "edition": "Second Revision, 1989", "locator": "Chapter IX, § 13.5 — Sinkage and Trim, pp. 299–300" },
+      "provenance": { "technical_audit": { "baseline_commit": "ebaaff5b058a1c2a7ad9c771b41f1e9214a44625", "reason": "individual-source-audit-lote-125", "reviewed_on": "2026-11-30" } }
+    },
+    {
+      "id": "MAN-872",
+      "question": "Um navio segue paralelo, porém deslocado para perto de uma das margens de um canal simétrico. Qual tendência básica decorre da assimetria do escoamento?",
+      "options": [
+        { "key": "A", "text": "A pressão permanece simétrica e nenhuma força lateral ou momento aparece." },
+        { "key": "B", "text": "O navio é sempre afastado da margem e a proa gira necessariamente em direção a ela." },
+        { "key": "C", "text": "A interação é somente aerodinâmica e independe da distância à margem." },
+        { "key": "D", "text": "O escoamento mais veloz no espaço estreito tende a atrair o casco para a margem próxima, enquanto surge momento que tende a afastar a proa dessa margem." },
+        { "key": "E", "text": "O efeito só existe com o navio parado e sem corrente relativa." }
+      ],
+      "correct_answer": "D",
+      "explanation": "Próximo à margem, o fluxo é acelerado no espaço mais estreito e perde simetria. O PNA III descreve força lateral que atrai o navio para a margem próxima e momento de guinada que tende a lançar a proa para o lado oposto, combinação operacionalmente conhecida como sucção da popa e repulsão da proa.",
+      "source": { "author": "LEWIS, Edward V. (ed.)", "title": "Principles of Naval Architecture, Volume III — Motions in Waves and Controllability", "edition": "Second Revision, 1989", "locator": "Chapter IX, § 13.3 — Effects of Narrow Channels, pp. 291–296" },
+      "provenance": { "technical_audit": { "baseline_commit": "ebaaff5b058a1c2a7ad9c771b41f1e9214a44625", "reason": "individual-source-audit-lote-125", "reviewed_on": "2026-11-30" } }
+    },
+    {
+      "id": "MAN-873",
+      "question": "Por que dois navios que se encontram ou se ultrapassam em um canal restrito podem sofrer sucessivas tendências de atração e repulsão?",
+      "options": [
+        { "key": "A", "text": "Porque as forças entre cascos são constantes e independem da posição longitudinal relativa." },
+        { "key": "B", "text": "Porque a distribuição de pressão e velocidade ao redor dos cascos muda com a separação e com a posição longitudinal relativa, alterando forças laterais e momentos de guinada." },
+        { "key": "C", "text": "Porque apenas sinais sonoros transferem força de um navio ao outro." },
+        { "key": "D", "text": "Porque o efeito ocorre somente quando ambos estão parados." },
+        { "key": "E", "text": "Porque profundidade, velocidade e distância transversal não influenciam a interação." }
+      ],
+      "correct_answer": "B",
+      "explanation": "A passagem próxima modifica o escoamento entre e ao redor dos cascos. À medida que a posição longitudinal relativa muda, também mudam as distribuições de pressão, as forças laterais e os momentos, produzindo fases distintas de atração e repulsão durante encontro ou ultrapassagem.",
+      "source": { "author": "LEWIS, Edward V. (ed.)", "title": "Principles of Naval Architecture, Volume III — Motions in Waves and Controllability", "edition": "Second Revision, 1989", "locator": "Chapter IX, § 13.4 — Interaction Between Two Vessels, pp. 296–299" },
+      "provenance": { "technical_audit": { "baseline_commit": "ebaaff5b058a1c2a7ad9c771b41f1e9214a44625", "reason": "individual-source-audit-lote-125", "reviewed_on": "2026-11-30" } }
+    },
+    {
+      "id": "MAN-874",
+      "question": "Qual é a consequência hidrodinâmica de um canal ser restrito simultaneamente em profundidade e largura?",
+      "options": [
+        { "key": "A", "text": "A restrição lateral compensa integralmente a vertical e restaura as condições de mar aberto." },
+        { "key": "B", "text": "O escoamento ao redor e sob o casco fica mais confinado, podendo alterar os coeficientes de manobra mais intensamente que a água rasa de largura irrestrita." },
+        { "key": "C", "text": "A largura deixa de influenciar forças e momentos assim que o navio está em movimento." },
+        { "key": "D", "text": "Somente a resistência do ar se altera; as derivadas hidrodinâmicas permanecem constantes." },
+        { "key": "E", "text": "Não pode haver força lateral nem momento mesmo quando o navio está fora do eixo do canal." }
+      ],
+      "correct_answer": "B",
+      "explanation": "Em água rasa, parte do fluxo que passaria sob o casco é desviada para os lados. Se a largura também é limitada, o confinamento é ainda maior e as forças, momentos e derivadas de manobra podem sofrer alterações mais severas que em água rasa sem restrição lateral.",
+      "source": { "author": "LEWIS, Edward V. (ed.)", "title": "Principles of Naval Architecture, Volume III — Motions in Waves and Controllability", "edition": "Second Revision, 1989", "locator": "Chapter IX, § 13.3 — Effects of Narrow Channels, pp. 291–296" },
+      "provenance": { "technical_audit": { "baseline_commit": "ebaaff5b058a1c2a7ad9c771b41f1e9214a44625", "reason": "individual-source-audit-lote-125", "reviewed_on": "2026-11-30" } }
+    }
+  ]
+}
