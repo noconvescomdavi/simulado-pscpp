@@ -1,0 +1,67 @@
+{
+  "questions": [
+    {
+      "id": "MAN-875",
+      "question": "Em que condição o princípio de cross-flow drag é aplicável à estimativa da força transversal sobre o casco?",
+      "options": [
+        {"key":"A","text":"Somente quando o navio avança sem deriva e a velocidade lateral é nula."},
+        {"key":"B","text":"Somente em alta velocidade longitudinal, quando o ângulo de deriva é desprezível."},
+        {"key":"C","text":"Quando a velocidade lateral se aproxima da longitudinal e o ângulo de deriva é elevado, situação típica de manobras em baixa velocidade."},
+        {"key":"D","text":"Apenas quando a força transversal pode ser calculada sem integrar as contribuições ao longo do casco."},
+        {"key":"E","text":"Exclusivamente para estimar resistência aerodinâmica, sem relação com o escoamento da água."}
+      ],
+      "correct_answer": "C",
+      "explanation": "O princípio de cross-flow drag é empregado quando a componente lateral da velocidade se torna comparável à longitudinal, produzindo ângulos de deriva elevados — em geral superiores a 25°. A força lateral total é obtida integrando-se, ao longo do casco, as contribuições das seções expostas ao escoamento transversal.",
+      "source": {"author":"SANTOS, Edson Mesquita dos","title":"A manobrabilidade do navio no século 21","edition":"1. ed., 2021","locator":"Cap. 3, § 3.8, pp. 52–53"},
+      "tags": ["cross-flow","baixa velocidade","ângulo de deriva","manobrabilidade","santos-manobrabilidade","santos-manobrabilidade::ch3"],
+      "taxonomy": {"subject_id":"I","subject_slug":"manobrabilidade","bibliography_id":"santos-manobrabilidade","chapter_id":"santos-manobrabilidade::ch3","topic_id":"I-pna-v3-ch9-s3-5-8-cross-flow","subtopic_id":null},
+      "tracking": {"subject_slug":"manobrabilidade","work":{"id":"santos-manobrabilidade","title":"SANTOS — A Manobrabilidade do Navio no Século 21","author":"SANTOS, Edson Mesquita dos"},"chapter":{"id":"santos-manobrabilidade::ch3","number":"ch3","title":"Capítulo 3","label":"Capítulo 3"},"section":"Cap. 3, § 3.8, pp. 52–53","module":"5. Efeitos ambientais, águas rasas e interações","topic":{"id":"I-pna-v3-ch9-s3-5-8-cross-flow","title":"Cross-flow"}},
+      "provenance": {"technical_audit":{"baseline_commit":"2b9a32d72464306036120de98208829ef93eb557","reason":"individual-source-audit-lote-126","reviewed_on":"2026-12-01"}}
+    },
+    {
+      "id":"MAN-876",
+      "question":"Segundo a MSC.1/Circ.1228, qual situação caracteriza o surf-riding?",
+      "options":[{"key":"A","text":"O navio encontra ondas de proa e reduz sua velocidade até permanecer parado na cava."},{"key":"B","text":"O período natural de balanço coincide com o período de encontro das ondas."},{"key":"C","text":"Em mar de popa ou alheta, o navio é acelerado na frente íngreme de uma onda alta e passa a ser carregado por ela."},{"key":"D","text":"A estabilidade transversal varia duas vezes em cada período de balanço, sem aceleração longitudinal."},{"key":"E","text":"Uma onda de través provoca apenas uma guinada lenta, sem alteração da velocidade do navio."}],
+      "correct_answer":"C",
+      "explanation":"A circular define surf-riding como a situação, em mar de popa ou alheta, na qual o navio é acelerado na frente íngreme de uma onda alta e passa a ser carregado por ela. A condição pode preceder o broaching-to.",
+      "source":{"author":"INTERNATIONAL MARITIME ORGANIZATION (IMO)","title":"Revised guidance to the master for avoiding dangerous situations in adverse weather and sea conditions","edition":"MSC.1/Circ.1228, 2007","locator":"Annex, § 3.1.1, p. 3"},
+      "provenance":{"technical_audit":{"baseline_commit":"2b9a32d72464306036120de98208829ef93eb557","reason":"individual-source-audit-lote-126","reviewed_on":"2026-12-01"}}
+    },
+    {
+      "id":"MAN-877",
+      "question":"Qual descrição corresponde ao broaching-to associado ao surf-riding?",
+      "options":[{"key":"A","text":"Aumento regular do período de balanço, sem alteração do rumo."},{"key":"B","text":"Redução gradual da velocidade por ondas de proa, mantendo-se o navio governável."},{"key":"C","text":"Mudança súbita do rumo, frequentemente acompanhada de grande adernamento inesperado."},{"key":"D","text":"Oscilação puramente vertical causada por coincidência entre arfagem e cabeceio."},{"key":"E","text":"Variação lenta da estabilidade, sem guinada nem adernamento."}],
+      "correct_answer":"C",
+      "explanation":"A MSC.1/Circ.1228 descreve o broaching-to como mudança súbita do rumo do navio, que pode vir acompanhada de grande adernamento inesperado. É uma consequência perigosa possível do surf-riding.",
+      "source":{"author":"INTERNATIONAL MARITIME ORGANIZATION (IMO)","title":"Revised guidance to the master for avoiding dangerous situations in adverse weather and sea conditions","edition":"MSC.1/Circ.1228, 2007","locator":"Annex, § 3.1.1, p. 3"},
+      "provenance":{"technical_audit":{"baseline_commit":"2b9a32d72464306036120de98208829ef93eb557","reason":"individual-source-audit-lote-126","reviewed_on":"2026-12-01"}}
+    },
+    {
+      "id":"MAN-878",
+      "question":"Quando pode ocorrer balanço síncrono em mar de través?",
+      "options":[{"key":"A","text":"Quando o período de encontro é sempre metade do período natural de balanço."},{"key":"B","text":"Quando a velocidade do navio iguala a velocidade de propagação de uma onda de popa."},{"key":"C","text":"Quando o período natural de balanço do navio coincide com o período de encontro das ondas."},{"key":"D","text":"Quando a estabilidade varia sem que exista excitação periódica das ondas."},{"key":"E","text":"Quando o leme é mantido a meio e todas as oscilações são amortecidas."}],
+      "correct_answer":"C",
+      "explanation":"No balanço síncrono, o período de encontro das ondas coincide com o período natural de balanço do navio. A excitação repetida nessa frequência pode produzir grandes amplitudes de balanço.",
+      "source":{"author":"INTERNATIONAL MARITIME ORGANIZATION (IMO)","title":"Revised guidance to the master for avoiding dangerous situations in adverse weather and sea conditions","edition":"MSC.1/Circ.1228, 2007","locator":"Annex, § 3.2, p. 3"},
+      "provenance":{"technical_audit":{"baseline_commit":"2b9a32d72464306036120de98208829ef93eb557","reason":"individual-source-audit-lote-126","reviewed_on":"2026-12-01"}}
+    },
+    {
+      "id":"MAN-879",
+      "question":"Qual mecanismo distingue o balanço paramétrico?",
+      "options":[{"key":"A","text":"A aceleração do navio pela frente de uma onda, até que ele seja carregado por ela."},{"key":"B","text":"A coincidência obrigatória entre o período de encontro e o período natural de balanço, sem variação da estabilidade."},{"key":"C","text":"Variações periódicas da estabilidade quando cristas e cavas passam ao longo do casco, capazes de gerar grandes amplitudes de balanço."},{"key":"D","text":"A guinada súbita causada exclusivamente pela ação do leme."},{"key":"E","text":"A perda permanente de estabilidade por alagamento, independentemente das ondas."}],
+      "correct_answer":"C",
+      "explanation":"O balanço paramétrico decorre de variações periódicas da estabilidade à medida que cristas e cavas atravessam o casco. A circular destaca condições de ressonância quando o período de encontro se aproxima do período natural de balanço ou de sua metade.",
+      "source":{"author":"INTERNATIONAL MARITIME ORGANIZATION (IMO)","title":"Revised guidance to the master for avoiding dangerous situations in adverse weather and sea conditions","edition":"MSC.1/Circ.1228, 2007","locator":"Annex, §§ 3.3.1–3.3.3, pp. 3–4"},
+      "provenance":{"technical_audit":{"baseline_commit":"2b9a32d72464306036120de98208829ef93eb557","reason":"individual-source-audit-lote-126","reviewed_on":"2026-12-01"}}
+    },
+    {
+      "id":"MAN-880",
+      "question":"A MSC.1/Circ.1228 recomenda reduzir a velocidade ou alterar o rumo diante de ataques sucessivos de ondas altas quando:",
+      "options":[{"key":"A","text":"o comprimento médio das ondas for inferior a 0,5 L, qualquer que seja sua altura."},{"key":"B","text":"a altura significativa for inferior a 0,02 L e não houver comportamento perigoso."},{"key":"C","text":"as ondas vierem de través, sem considerar comprimento, altura ou resposta do navio."},{"key":"D","text":"o comprimento médio das ondas exceder 0,8 L, a altura significativa exceder 0,04 L e houver sinais de comportamento perigoso."},{"key":"E","text":"o período de encontro for nulo, ainda que o mar esteja calmo."}],
+      "correct_answer":"D",
+      "explanation":"A orientação aplica conjuntamente os limiares de comprimento médio superior a 0,8 L e altura significativa superior a 0,04 L, além da observação de comportamento perigoso. Nessa situação, deve-se reduzir a velocidade ou alterar o rumo.",
+      "source":{"author":"INTERNATIONAL MARITIME ORGANIZATION (IMO)","title":"Revised guidance to the master for avoiding dangerous situations in adverse weather and sea conditions","edition":"MSC.1/Circ.1228, 2007","locator":"Annex, § 4.2.2, p. 5"},
+      "provenance":{"technical_audit":{"baseline_commit":"2b9a32d72464306036120de98208829ef93eb557","reason":"individual-source-audit-lote-126","reviewed_on":"2026-12-01"}}
+    }
+  ]
+}
