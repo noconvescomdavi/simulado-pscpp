@@ -1,0 +1,2129 @@
+{
+  "audit": {
+    "batch": "Manobrabilidade lote 136",
+    "audit_id": "PSCPP-MAN-136",
+    "reviewed_on": "2026-12-02",
+    "baseline_main_sha": "871d945f866afd96693c5d98e23dc1d5319845b9",
+    "canonical_bank_path": "data/questions/manobrabilidade.json",
+    "canonical_bank_blob_sha": "7d91a960b5901e1595e723d0382ddd3693616a62",
+    "restoration_loader_path": "lib/question-restorations.js",
+    "restoration_loader_blob_sha": "17536f6f3a8fee87db097afddc10a62f2641c5ec",
+    "bibliography_catalog_path": "data/study/bibliography.js",
+    "bibliography_catalog_blob_sha": "a5ea1594cd479aa22e316ac3fe43497a4a9322fc",
+    "prior_override_chain": "manobrabilidade-01..05; MSC.137 lotes 01..38; editoriais lotes 39..90; auditorias individuais lotes 91..135",
+    "prior_served_layer": "canonical; nenhum override anterior encontrado para MAN-1007–MAN-1020",
+    "source_files": [
+      {
+        "library_file_id": "file_00000000511c820ea31acd96d6b1771c",
+        "title": "LARSSON & RAVEN — Ship Resistance and Flow",
+        "edition": "2010"
+      },
+      {
+        "library_file_id": "file_00000000ef94820e8f9ae0718efd9071",
+        "title": "LEWIS — Principles of Naval Architecture, Volume II",
+        "edition": "2nd Revision, 1988"
+      }
+    ],
+    "catalog_checks": [
+      {
+        "bibliography_id": "larsson-resistance",
+        "catalog_path": "data/study/bibliography.js",
+        "chapter_ids": [
+          "larsson-resistance::ch6",
+          "larsson-resistance::ch8"
+        ],
+        "catalog_sections": [
+          "ch6",
+          "ch8"
+        ],
+        "present": true
+      },
+      {
+        "bibliography_id": "pna-v2",
+        "catalog_path": "data/study/bibliography.js",
+        "chapter_ids": [
+          "pna-v2::ch6-s1",
+          "pna-v2::ch6-s2",
+          "pna-v2::ch6-s3",
+          "pna-v2::ch6-s4",
+          "pna-v2::ch6-s6",
+          "pna-v2::ch6-s7",
+          "pna-v2::ch6-s10"
+        ],
+        "catalog_sections": [
+          "ch6-s1",
+          "ch6-s2",
+          "ch6-s3",
+          "ch6-s4",
+          "ch6-s6",
+          "ch6-s7",
+          "ch6-s10"
+        ],
+        "page_ranges": {
+          "ch6-s3": {
+            "pageStart": 152,
+            "pageEnd": 154
+          },
+          "ch6-s4": {
+            "pageStart": 154,
+            "pageEnd": 162
+          }
+        },
+        "present": true
+      },
+      {
+        "path": "lib/question-restorations.js",
+        "loader": "manFontesLote136 included in auditedContentEdits.manobrabilidade",
+        "present": true
+      },
+      {
+        "path": "lib/question-banks-source.js",
+        "application": "applyContentEditorialRestoration before runtime bank generation",
+        "present": true
+      },
+      {
+        "path": "lib/question-catalog.js",
+        "runtime_outputs": [
+          "data/questions/runtime-question-catalog.json",
+          "data/questions/runtime-question-facets.json"
+        ],
+        "present": true
+      }
+    ],
+    "preserved_invariants": [
+      "IDs das questões inalterados",
+      "gabaritos inalterados",
+      "módulos e topic_code inalterados",
+      "taxonomia preservada em 13 itens; MAN-1014 corrigida de pna-v2::ch6-s2 para pna-v2::ch6-s3; topic_id mantido para preservar continuidade histórica",
+      "campos active/status inalterados; nenhum item reativado",
+      "histórico do aluno preservado",
+      "banco separado do Simulado PSCPP preservado"
+    ],
+    "records": [
+      {
+        "id": "MAN-1007",
+        "answer_before": "B",
+        "answer_after": "B",
+        "before_sha256": "58d3f5bcb09572d95ae4ac038aff153c919298faa8ef7baaff361df86b248b26",
+        "after_sha256": "d32c556c457bdd8202574203ef1f5ec8a14a40f18e2f2bf50b4e51bfeea5ca00",
+        "prior_served_layer": "canonical",
+        "served_layer_after": "data/question-restorations/manobrabilidade-fontes-lote-136.json",
+        "primary_locator": "Chapter 6, §6.4.4, printed pp. 60–61 (PDF pp. 79–80); §6.6.2, printed p. 63 (PDF p. 82).",
+        "related_ids_checked": [
+          "MAN-573",
+          "MAN-622",
+          "MAN-781"
+        ],
+        "result": "reviewed-and-corrected",
+        "source_evidence": "§6.4.4 descreve a separação sob gradiente adverso: a camada próxima à parede desacelera, a tensão cisalhante tende a zero e pode surgir escoamento reverso; §6.6.2 trata da separação tridimensional."
+      },
+      {
+        "id": "MAN-1008",
+        "answer_before": "C",
+        "answer_after": "C",
+        "before_sha256": "f7d78ce73345a050c37420d0df2fadff06ab9f81a4e2c1e89feeaccae4284c1d",
+        "after_sha256": "fff77ea95865d59fcb70b9a6a51b6a670125a61ebce8fb2d4ae3ee79b3795222",
+        "prior_served_layer": "canonical",
+        "served_layer_after": "data/question-restorations/manobrabilidade-fontes-lote-136.json",
+        "primary_locator": "Chapter 6, §6.2.3, printed p. 54 (PDF p. 73), equation (6.8).",
+        "related_ids_checked": [
+          "MAN-009",
+          "MAN-010",
+          "MAN-410"
+        ],
+        "result": "reviewed-and-corrected",
+        "source_evidence": "§6.2.3, p. 54, equação (6.8), define o coeficiente total de atrito a partir da integração da componente longitudinal do atrito local sobre a superfície molhada, normalizada pela pressão dinâmica e área de referência."
+      },
+      {
+        "id": "MAN-1009",
+        "answer_before": "D",
+        "answer_after": "D",
+        "before_sha256": "103ad3334e657d3b8cee5593d4776ce7aa401d3a1c7d35bac6b8d0a0126c73bf",
+        "after_sha256": "f96bac88b94de230b63c56880a85092f49bc5444100bae63c454f1d9d413542f",
+        "prior_served_layer": "canonical",
+        "served_layer_after": "data/question-restorations/manobrabilidade-fontes-lote-136.json",
+        "primary_locator": "Chapter 8, §8.4.2, printed pp. 105–106 (PDF pp. 125–126).",
+        "related_ids_checked": [
+          "MAN-097",
+          "MAN-360",
+          "MAN-466"
+        ],
+        "result": "reviewed-and-corrected",
+        "source_evidence": "§8.4.2 descreve a medição da esteira nominal no plano do propulsor por rake de tubos de Pitot e a decomposição das velocidades axial, radial e tangencial."
+      },
+      {
+        "id": "MAN-1010",
+        "answer_before": "E",
+        "answer_after": "E",
+        "before_sha256": "bf2f5b449fffc27b7ed6af9c19981bcded28c7ec304a8a2d6c620dd12568addd",
+        "after_sha256": "f6505254e4de7f84348f188a4a7d950bf5235a1dec2b51d053cafbee616b0f97",
+        "prior_served_layer": "canonical",
+        "served_layer_after": "data/question-restorations/manobrabilidade-fontes-lote-136.json",
+        "primary_locator": "Chapter 8, §8.2.1, printed pp. 99–100 (PDF pp. 119–120).",
+        "related_ids_checked": [
+          "MAN-413",
+          "MAN-572",
+          "MAN-837"
+        ],
+        "result": "reviewed-and-corrected",
+        "source_evidence": "§8.2.1 descreve o ensaio de resistência com modelo ajustado a deslocamento e trim, rebocado a velocidades constantes e com registro de velocidade, força, sinkage e trim em várias corridas."
+      },
+      {
+        "id": "MAN-1011",
+        "answer_before": "A",
+        "answer_after": "A",
+        "before_sha256": "ebd1036044d996675dc6d1b28267f22c97c468b4896c5893e11ada022817a408",
+        "after_sha256": "a98bc062b1a9abb27dd76d21dca2ca78aaff3e347511eddbc73d50c9a5c59ae7",
+        "prior_served_layer": "canonical",
+        "served_layer_after": "data/question-restorations/manobrabilidade-fontes-lote-136.json",
+        "primary_locator": "Chapter VI, §§2.1–2.3, catalog/TOC pp. 140–143 (supplied PDF pp. 140–143; running headers pp. 131–134).",
+        "related_ids_checked": [
+          "MAN-311",
+          "MAN-365",
+          "MAN-682"
+        ],
+        "result": "reviewed-and-corrected",
+        "source_evidence": "§§2.1–2.3 aplicam a relação impulso–quantidade de movimento; o empuxo resulta da taxa de variação da quantidade de movimento axial no volume de controle."
+      },
+      {
+        "id": "MAN-1012",
+        "answer_before": "B",
+        "answer_after": "B",
+        "before_sha256": "18cd5d12c3cdd0b25cd92686973122e4aeb9a75446b1cea0f89ad92897597140",
+        "after_sha256": "942acbda0405cc518cda4349311d5d1407b75375cf17bd1c46e510910772b9e9",
+        "prior_served_layer": "canonical",
+        "served_layer_after": "data/question-restorations/manobrabilidade-fontes-lote-136.json",
+        "primary_locator": "Chapter VI, §2.4, catalog/TOC pp. 142–143 (supplied PDF pp. 142–143; running headers pp. 133–134).",
+        "related_ids_checked": [
+          "MAN-1066",
+          "MAN-1120",
+          "MAN-1174"
+        ],
+        "result": "reviewed-and-corrected",
+        "source_evidence": "§2.4 identifica Q como torque do propulsor, momento da força em torno do eixo de rotação, associado à variação do momento angular."
+      },
+      {
+        "id": "MAN-1013",
+        "answer_before": "C",
+        "answer_after": "C",
+        "before_sha256": "0555328f0fa7989abcdad6e3c6dbe913d373c5d507213040b1d97f440333ed32",
+        "after_sha256": "8586e0325b9aaaf8e03d30a073427aaf0d45f356727acbcdbe3fb72baf78dfe7",
+        "prior_served_layer": "canonical",
+        "served_layer_after": "data/question-restorations/manobrabilidade-fontes-lote-136.json",
+        "primary_locator": "Chapter VI, §6.2, catalog/TOC pp. 173–174 (supplied PDF pp. 173–174; running headers pp. 164–165).",
+        "related_ids_checked": [
+          "MAN-1067",
+          "MAN-1121",
+          "MAN-1175"
+        ],
+        "result": "reviewed-and-corrected",
+        "source_evidence": "§6.2 estabelece a geometria helicoidal do passo; tan β = P/(2πr), portanto, para P fixo, a redução do raio em direção ao cubo aumenta β."
+      },
+      {
+        "id": "MAN-1014",
+        "answer_before": "D",
+        "answer_after": "D",
+        "before_sha256": "ef1ea4c9c66571146a8ad4ffc51351a0ca45d78ba138c7cac51f8b591d3db211",
+        "after_sha256": "1f87674b4b3a3cedd3a9fee9fcfb9cc619eea94df47069088eafc3aeb40c11f1",
+        "prior_served_layer": "canonical",
+        "served_layer_after": "data/question-restorations/manobrabilidade-fontes-lote-136.json",
+        "primary_locator": "Chapter VI, §§3.1–3.2, catalog/TOC pp. 152–154 (supplied PDF pp. 152–154; running headers pp. 143–145).",
+        "related_ids_checked": [
+          "MAN-1068",
+          "MAN-1122",
+          "MAN-1176"
+        ],
+        "result": "reviewed-and-corrected",
+        "source_evidence": "§§3.1–3.2 definem J = V_A/(nD) e usam J nas curvas de água aberta; com V_A e D constantes, aumentar n reduz J.",
+        "taxonomy_before": {
+          "chapter_id": "pna-v2::ch6-s2"
+        },
+        "taxonomy_after": {
+          "chapter_id": "pna-v2::ch6-s3"
+        },
+        "corrected_fields": [
+          "source.locator",
+          "provenance.source_audit.primary_source.locator",
+          "taxonomy.chapter_id",
+          "tracking.chapter",
+          "tracking.section",
+          "tags.chapter-reference"
+        ]
+      },
+      {
+        "id": "MAN-1015",
+        "answer_before": "E",
+        "answer_after": "E",
+        "before_sha256": "f91bc68a6b7d4866c0b8292f3797437218152a4fb06e3e75eeeef3c1bfb4013d",
+        "after_sha256": "b4a260059b3ba8e3cb8ddd1e2ea941ef8bed6ac88f70fe0835085b83e118642f",
+        "prior_served_layer": "canonical",
+        "served_layer_after": "data/question-restorations/manobrabilidade-fontes-lote-136.json",
+        "primary_locator": "Chapter VI, §7.1, catalog/TOC pp. 180–182 (supplied PDF pp. 180–182; running headers pp. 171–173).",
+        "related_ids_checked": [
+          "MAN-316",
+          "MAN-369",
+          "MAN-422"
+        ],
+        "result": "reviewed-and-corrected",
+        "source_evidence": "§7.1 descreve a cavitação desenvolvida no propulsor e suas consequências: perda de empuxo, ruído, vibração e erosão das pás."
+      },
+      {
+        "id": "MAN-1016",
+        "answer_before": "A",
+        "answer_after": "A",
+        "before_sha256": "7a39468475e38db9038ea02a199df9d25137952a81dd7fea3e8226f9022e4625",
+        "after_sha256": "97871264fde9404e56921e8f9d5156537b7c6a4e835af3c423453e2dd40d588f",
+        "prior_served_layer": "canonical",
+        "served_layer_after": "data/question-restorations/manobrabilidade-fontes-lote-136.json",
+        "primary_locator": "Chapter VI, §10.6, catalog/TOC p. 239 (supplied PDF p. 239; running header p. 230).",
+        "related_ids_checked": [
+          "MAN-370",
+          "MAN-372",
+          "MAN-426"
+        ],
+        "result": "reviewed-and-corrected",
+        "source_evidence": "§10.6 descreve o propulsor de passo controlável, cujas pás giram em torno dos próprios eixos no cubo para variar o passo."
+      },
+      {
+        "id": "MAN-1017",
+        "answer_before": "B",
+        "answer_after": "B",
+        "before_sha256": "bb7074a8e96aa38e88b42283203571331ff1ebd133d52585d4ce25f61d8cdd21",
+        "after_sha256": "225f9335430f7868fa699f8d150d4e864c155f1f436f3b249ef4a0534e753094",
+        "prior_served_layer": "canonical",
+        "served_layer_after": "data/question-restorations/manobrabilidade-fontes-lote-136.json",
+        "primary_locator": "Chapter VI, §§4.1–4.2, catalog/TOC pp. 154–155 (supplied PDF pp. 154–155; running headers pp. 145–146).",
+        "related_ids_checked": [
+          "MAN-367",
+          "MAN-420",
+          "MAN-421"
+        ],
+        "result": "reviewed-and-corrected",
+        "source_evidence": "§§4.1–4.2 explicam que o casco deixa uma esteira com movimento longitudinal para vante; em avanço normal, a velocidade de avanço V_A é menor que a velocidade do navio V."
+      },
+      {
+        "id": "MAN-1018",
+        "answer_before": "C",
+        "answer_after": "C",
+        "before_sha256": "af9782a448781e8c26cf50950e0be50907cc8c6e89b6ad1ef5099ec9176559ab",
+        "after_sha256": "1e18e25fe46a4d114a01352725c89bb45a06c0580eb5e7c1f747338f28481ab2",
+        "prior_served_layer": "canonical",
+        "served_layer_after": "data/question-restorations/manobrabilidade-fontes-lote-136.json",
+        "primary_locator": "Chapter VI, §4.5, catalog/TOC pp. 161–162 (supplied PDF pp. 161–162; running headers pp. 152–153).",
+        "related_ids_checked": [
+          "MAN-094",
+          "MAN-315",
+          "MAN-368"
+        ],
+        "result": "reviewed-and-corrected",
+        "source_evidence": "§4.5 define a fração de dedução de empuxo t = (T−R)/T, sendo R a resistência do casco quando rebocado; equivalentemente, R = T(1−t)."
+      },
+      {
+        "id": "MAN-1019",
+        "answer_before": "D",
+        "answer_after": "D",
+        "before_sha256": "466c58ba11b1980e1bc2338c9f974e2fd543e15ee2d2843025537dc5f44b88f2",
+        "after_sha256": "e61b4ba54ac621e08a3bb9dcabc6ae5d09020243a9802d95c1308196ffead755",
+        "prior_served_layer": "canonical",
+        "served_layer_after": "data/question-restorations/manobrabilidade-fontes-lote-136.json",
+        "primary_locator": "Chapter VI, §1.4, catalog/TOC p. 139 (supplied PDF p. 139; running header p. 130); supporting §4.7, catalog/TOC p. 161 (supplied PDF p. 162; running header p. 153).",
+        "related_ids_checked": [
+          "MAN-092",
+          "MAN-1073",
+          "MAN-1127"
+        ],
+        "result": "reviewed-and-corrected",
+        "source_evidence": "§1.4 define o coeficiente quase propulsivo como P_E/P_D; §4.7 o decompõe em η_H × η_R × η_O. A eficiência de transmissão do eixo é fator separado."
+      },
+      {
+        "id": "MAN-1020",
+        "answer_before": "E",
+        "answer_after": "E",
+        "before_sha256": "2a33f3399371903560f27ea78ff08ab0efbbc5807ea3467138c7120d520b7a1d",
+        "after_sha256": "e8add28d1f800b5db022461ffb5da7b2e5bf1fd558c6bdd72c1e2b8f4fb58629",
+        "prior_served_layer": "canonical",
+        "served_layer_after": "data/question-restorations/manobrabilidade-fontes-lote-136.json",
+        "primary_locator": "Chapter VI, §10.7, catalog/TOC pp. 240–242 (supplied PDF pp. 240–242; running headers pp. 231–233).",
+        "related_ids_checked": [
+          "MAN-318",
+          "MAN-371",
+          "MAN-373"
+        ],
+        "result": "reviewed-and-corrected",
+        "source_evidence": "§10.7 descreve propulsores contra-rotativos coaxiais; o propulsor de ré é menor para trabalhar na esteira contraída e, idealmente, remove a rotação residual do escoamento."
+      }
+    ],
+    "count": 14,
+    "result": "reviewed-and-corrected",
+    "bibliography_catalog_report_path": "reports/bibliography-catalog.json",
+    "bibliography_catalog_report_blob_sha": "6a94204b756e451db044e1066bc9a9e236fdb4be",
+    "question_catalog_path": "lib/question-catalog.js",
+    "question_catalog_blob_sha": "3641c8c182d060184672e4a0524df960f5f4a63b",
+    "question_taxonomy_path": "lib/question-taxonomy.js",
+    "question_taxonomy_blob_sha": "3cec7318366e1f3c521cd6dd52a1c98f1ef984af",
+    "question_filters_path": "lib/question-filters.js",
+    "question_filters_blob_sha": "33acbc43bb55efea1a43e0257fcac5939dc87615",
+    "runtime_question_banks_path": "data/questions/runtime-active-banks.json",
+    "runtime_question_banks_generator_path": "scripts/generate-runtime-question-banks.mjs",
+    "runtime_question_banks_generator_blob_sha": "a575db861cfea70108f708e5a9f722157cd72d10",
+    "runtime_question_catalog_path": "data/questions/runtime-question-catalog.json",
+    "runtime_question_facets_path": "data/questions/runtime-question-facets.json",
+    "runtime_question_catalog_generator_path": "scripts/generate-runtime-question-catalog.mjs",
+    "runtime_question_catalog_generator_blob_sha": "7eb179da51e861d74b82c2068887ce7fe11949ff",
+    "runtime_question_catalog_validator_path": "scripts/validate-runtime-question-catalog.mjs",
+    "runtime_question_catalog_validator_blob_sha": "3835b9479fd46faf950cd3b821a51000ca79d9a0",
+    "question_banks_source_path": "lib/question-banks-source.js",
+    "question_banks_source_blob_sha": "3557d2ebd8c5f6e6b17a68b9bb5d4deacb1a27ed",
+    "catalog_page_convention": "PNA Volume II: os intervalos do catálogo seguem a paginação do sumário; o cabeçalho corrido no PDF fornecido está 9 páginas abaixo. Os localizadores registram ambas as paginações.",
+    "hash_algorithm": "SHA-256(JSON.stringify(question), UTF-8)"
+  },
+  "questions": [
+    {
+      "id": "MAN-1007",
+      "subject": "Manobrabilidade do Navio",
+      "module": "1. Resistência do navio e métodos de obtenção",
+      "topic_code": "1.7",
+      "topic": "Separação do escoamento",
+      "difficulty": "Médio",
+      "style": "Conceitual",
+      "question": "Em um corpo hidrodinâmico, o escoamento junto à parede sofre recuperação de pressão em direção à popa. Qual condição caracteriza o início da separação da camada-limite?",
+      "options": [
+        {
+          "key": "A",
+          "text": "A tensão de cisalhamento na parede cresce sem limite e as linhas de corrente permanecem aderidas à superfície."
+        },
+        {
+          "key": "B",
+          "text": "O gradiente de pressão adverso desacelera o escoamento próximo à parede; a tensão de cisalhamento tende a zero e pode surgir escoamento reverso, fazendo as linhas de corrente deixarem a superfície."
+        },
+        {
+          "key": "C",
+          "text": "O gradiente de pressão favorável acelera o escoamento e provoca vaporização da água junto ao casco."
+        },
+        {
+          "key": "D",
+          "text": "A separação ocorre apenas quando a velocidade do escoamento externo é nula."
+        },
+        {
+          "key": "E",
+          "text": "A separação é definida pela formação de cavidades de vapor quando a pressão local atinge a pressão de vapor da água."
+        }
+      ],
+      "correct_answer": "B",
+      "explanation": "A alternativa B está correta. Um gradiente de pressão adverso suficientemente intenso desacelera os elementos fluidos próximos à superfície; quando o movimento longitudinal se anula, as linhas de corrente deixam o corpo e aparece uma zona de escoamento reverso. A fonte também descreve atrito de parede nulo na linha de separação. A é incompatível com o descolamento; C descreve incorretamente o efeito de um gradiente favorável; D restringe o fenômeno sem fundamento; E confunde separação com cavitação.",
+      "source": {
+        "author": "LARSSON, Lars; RAVEN, Hoyte C.",
+        "title": "Ship Resistance and Flow",
+        "edition": "2010",
+        "locator": "Chapter 6, §6.4.4, printed pp. 60–61 (PDF pp. 79–80); §6.6.2, printed p. 63 (PDF p. 82)."
+      },
+      "tags": [
+        "Resistência do navio e métodos de obtenção",
+        "Separação do escoamento",
+        "separação do escoamento",
+        "manobrabilidade",
+        "larsson-resistance",
+        "larsson-resistance::ch6",
+        "separacao-do-escoamento",
+        "pscpp-style-v5",
+        "formato-pscpp-conceitual-v5"
+      ],
+      "taxonomy": {
+        "subject_id": "I",
+        "subject_slug": "manobrabilidade",
+        "bibliography_id": "larsson-resistance",
+        "chapter_id": "larsson-resistance::ch6",
+        "topic_id": "I-larsson-resistance-ch6-1-7-separacao-do-escoamento",
+        "subtopic_id": null
+      },
+      "tracking": {
+        "subject_slug": "manobrabilidade",
+        "work": {
+          "id": "larsson-resistance",
+          "title": "LARSSON & RAVEN — Ship Resistance and Flow",
+          "author": "LARSSON, Lars; RAVEN, Hoyte C."
+        },
+        "chapter": {
+          "id": "larsson-resistance::ch6",
+          "number": "ch6",
+          "title": "Chapter 6",
+          "label": "Chapter 6"
+        },
+        "section": "Chapter 6 — §§6.4.4 and 6.6.2",
+        "module": "1. Resistência do navio e métodos de obtenção",
+        "topic": {
+          "id": "I-larsson-resistance-ch6-1-7-separacao-do-escoamento",
+          "title": "Separação do escoamento"
+        }
+      },
+      "question_type": "Conceitual",
+      "provenance": {
+        "method": "individual-source-audit",
+        "rewrite_reason": "stem-options-explanation-and-source-locator-correction",
+        "source_audit": {
+          "audit_id": "PSCPP-MAN-136",
+          "reviewed_on": "2026-12-02",
+          "baseline_main_sha": "871d945f866afd96693c5d98e23dc1d5319845b9",
+          "canonical_blob_sha": "7d91a960b5901e1595e723d0382ddd3693616a62",
+          "prior_served_layer": "canonical",
+          "prior_effective_record_sha256": "58d3f5bcb09572d95ae4ac038aff153c919298faa8ef7baaff361df86b248b26",
+          "primary_source": {
+            "author": "LARSSON, Lars; RAVEN, Hoyte C.",
+            "title": "Ship Resistance and Flow",
+            "edition": "2010",
+            "locator": "Chapter 6, §6.4.4, printed pp. 60–61 (PDF pp. 79–80); §6.6.2, printed p. 63 (PDF p. 82).",
+            "library_file_id": "file_00000000511c820ea31acd96d6b1771c"
+          },
+          "supporting_sources": [],
+          "related_ids_checked": [
+            "MAN-573",
+            "MAN-622",
+            "MAN-781"
+          ],
+          "fields_reviewed": [
+            "enunciado",
+            "alternativas",
+            "gabarito",
+            "justificativa",
+            "obra",
+            "edição",
+            "capítulo",
+            "seção",
+            "página",
+            "taxonomia",
+            "módulo",
+            "topic_code",
+            "camada servida",
+            "catálogo",
+            "duplicidade"
+          ],
+          "result": "reviewed-and-corrected",
+          "source_evidence": "§6.4.4 descreve a separação sob gradiente adverso: a camada próxima à parede desacelera, a tensão cisalhante tende a zero e pode surgir escoamento reverso; §6.6.2 trata da separação tridimensional."
+        }
+      }
+    },
+    {
+      "id": "MAN-1008",
+      "subject": "Manobrabilidade do Navio",
+      "module": "1. Resistência do navio e métodos de obtenção",
+      "topic_code": "1.8",
+      "topic": "Camada limite",
+      "difficulty": "Difícil",
+      "style": "Conceitual",
+      "question": "Na estimativa da resistência friccional a partir da camada-limite, como se obtém o coeficiente total de atrito do corpo?",
+      "options": [
+        {
+          "key": "A",
+          "text": "Somando apenas as pressões estáticas medidas na proa e na popa."
+        },
+        {
+          "key": "B",
+          "text": "Multiplicando o coeficiente local pelo comprimento do casco, sem integrar a superfície molhada."
+        },
+        {
+          "key": "C",
+          "text": "Integrando a componente longitudinal do atrito local ao longo da superfície do corpo e normalizando a força pela pressão dinâmica e pela área de referência."
+        },
+        {
+          "key": "D",
+          "text": "Considerando somente a espessura da camada-limite na seção mestra, independentemente do restante do casco."
+        },
+        {
+          "key": "E",
+          "text": "Usando apenas a velocidade do navio ao quadrado, sem considerar densidade, superfície ou tensão de cisalhamento."
+        }
+      ],
+      "correct_answer": "C",
+      "explanation": "A alternativa C está correta. O coeficiente local de atrito é relacionado à tensão de cisalhamento na parede; o coeficiente total resulta da integração da componente longitudinal do atrito local sobre a superfície do corpo e da normalização como coeficiente de força. A e D ignoram a distribuição superficial do cisalhamento; B substitui indevidamente a integração por um comprimento; E omite grandezas necessárias à definição.",
+      "source": {
+        "author": "LARSSON, Lars; RAVEN, Hoyte C.",
+        "title": "Ship Resistance and Flow",
+        "edition": "2010",
+        "locator": "Chapter 6, §6.2.3, printed p. 54 (PDF p. 73), equation (6.8)."
+      },
+      "tags": [
+        "Resistência do navio e métodos de obtenção",
+        "Camada limite",
+        "camada limite",
+        "manobrabilidade",
+        "larsson-resistance",
+        "larsson-resistance::ch6",
+        "camada-limite",
+        "pscpp-style-v5",
+        "formato-pscpp-conceitual-v5"
+      ],
+      "taxonomy": {
+        "subject_id": "I",
+        "subject_slug": "manobrabilidade",
+        "bibliography_id": "larsson-resistance",
+        "chapter_id": "larsson-resistance::ch6",
+        "topic_id": "I-larsson-resistance-ch6-1-8-camada-limite",
+        "subtopic_id": null
+      },
+      "tracking": {
+        "subject_slug": "manobrabilidade",
+        "work": {
+          "id": "larsson-resistance",
+          "title": "LARSSON & RAVEN — Ship Resistance and Flow",
+          "author": "LARSSON, Lars; RAVEN, Hoyte C."
+        },
+        "chapter": {
+          "id": "larsson-resistance::ch6",
+          "number": "ch6",
+          "title": "Chapter 6",
+          "label": "Chapter 6"
+        },
+        "section": "Chapter 6 — §6.2.3, equation (6.8)",
+        "module": "1. Resistência do navio e métodos de obtenção",
+        "topic": {
+          "id": "I-larsson-resistance-ch6-1-8-camada-limite",
+          "title": "Camada limite"
+        }
+      },
+      "question_type": "Conceitual",
+      "provenance": {
+        "method": "individual-source-audit",
+        "rewrite_reason": "stem-options-explanation-and-source-locator-correction",
+        "source_audit": {
+          "audit_id": "PSCPP-MAN-136",
+          "reviewed_on": "2026-12-02",
+          "baseline_main_sha": "871d945f866afd96693c5d98e23dc1d5319845b9",
+          "canonical_blob_sha": "7d91a960b5901e1595e723d0382ddd3693616a62",
+          "prior_served_layer": "canonical",
+          "prior_effective_record_sha256": "f7d78ce73345a050c37420d0df2fadff06ab9f81a4e2c1e89feeaccae4284c1d",
+          "primary_source": {
+            "author": "LARSSON, Lars; RAVEN, Hoyte C.",
+            "title": "Ship Resistance and Flow",
+            "edition": "2010",
+            "locator": "Chapter 6, §6.2.3, printed p. 54 (PDF p. 73), equation (6.8).",
+            "library_file_id": "file_00000000511c820ea31acd96d6b1771c"
+          },
+          "supporting_sources": [],
+          "related_ids_checked": [
+            "MAN-009",
+            "MAN-010",
+            "MAN-410"
+          ],
+          "fields_reviewed": [
+            "enunciado",
+            "alternativas",
+            "gabarito",
+            "justificativa",
+            "obra",
+            "edição",
+            "capítulo",
+            "seção",
+            "página",
+            "taxonomia",
+            "módulo",
+            "topic_code",
+            "camada servida",
+            "catálogo",
+            "duplicidade"
+          ],
+          "result": "reviewed-and-corrected",
+          "source_evidence": "§6.2.3, p. 54, equação (6.8), define o coeficiente total de atrito a partir da integração da componente longitudinal do atrito local sobre a superfície molhada, normalizada pela pressão dinâmica e área de referência."
+        }
+      }
+    },
+    {
+      "id": "MAN-1009",
+      "subject": "Manobrabilidade do Navio",
+      "module": "1. Resistência do navio e métodos de obtenção",
+      "topic_code": "1.9",
+      "topic": "Esteira nominal",
+      "difficulty": "Fácil",
+      "style": "Conceitual",
+      "question": "Em um ensaio de esteira nominal no tanque, com o modelo sem propulsor, quais componentes de velocidade são normalmente levantadas no plano do hélice?",
+      "options": [
+        {
+          "key": "A",
+          "text": "Somente a componente axial, pois as componentes transversais são desprezíveis por definição."
+        },
+        {
+          "key": "B",
+          "text": "As componentes axial e vertical, sem a componente tangencial."
+        },
+        {
+          "key": "C",
+          "text": "As componentes radial e tangencial, sem a componente axial."
+        },
+        {
+          "key": "D",
+          "text": "As componentes axial, radial e tangencial."
+        },
+        {
+          "key": "E",
+          "text": "Apenas a pressão estática e a temperatura da água no plano do propulsor."
+        }
+      ],
+      "correct_answer": "D",
+      "explanation": "A alternativa D está correta. A medição convencional do campo de esteira nominal determina o campo de velocidades na posição do propulsor com o modelo sem hélice; a varredura do plano do propulsor mede as três componentes: axial, radial e tangencial. A, B e C omitem componentes medidas; E não descreve uma medição de campo de velocidades.",
+      "source": {
+        "author": "LARSSON, Lars; RAVEN, Hoyte C.",
+        "title": "Ship Resistance and Flow",
+        "edition": "2010",
+        "locator": "Chapter 8, §8.4.2, printed pp. 105–106 (PDF pp. 125–126)."
+      },
+      "tags": [
+        "Resistência do navio e métodos de obtenção",
+        "Esteira nominal",
+        "esteira nominal",
+        "manobrabilidade",
+        "larsson-resistance",
+        "larsson-resistance::ch8",
+        "esteira-nominal",
+        "pscpp-style-v5",
+        "formato-pscpp-conceitual-v5"
+      ],
+      "taxonomy": {
+        "subject_id": "I",
+        "subject_slug": "manobrabilidade",
+        "bibliography_id": "larsson-resistance",
+        "chapter_id": "larsson-resistance::ch8",
+        "topic_id": "I-larsson-resistance-ch8-1-9-esteira-nominal",
+        "subtopic_id": null
+      },
+      "tracking": {
+        "subject_slug": "manobrabilidade",
+        "work": {
+          "id": "larsson-resistance",
+          "title": "LARSSON & RAVEN — Ship Resistance and Flow",
+          "author": "LARSSON, Lars; RAVEN, Hoyte C."
+        },
+        "chapter": {
+          "id": "larsson-resistance::ch8",
+          "number": "ch8",
+          "title": "Chapter 8",
+          "label": "Chapter 8"
+        },
+        "section": "Chapter 8 — §8.4.2",
+        "module": "1. Resistência do navio e métodos de obtenção",
+        "topic": {
+          "id": "I-larsson-resistance-ch8-1-9-esteira-nominal",
+          "title": "Esteira nominal"
+        }
+      },
+      "question_type": "Conceitual",
+      "provenance": {
+        "method": "individual-source-audit",
+        "rewrite_reason": "stem-options-explanation-and-source-locator-correction",
+        "source_audit": {
+          "audit_id": "PSCPP-MAN-136",
+          "reviewed_on": "2026-12-02",
+          "baseline_main_sha": "871d945f866afd96693c5d98e23dc1d5319845b9",
+          "canonical_blob_sha": "7d91a960b5901e1595e723d0382ddd3693616a62",
+          "prior_served_layer": "canonical",
+          "prior_effective_record_sha256": "103ad3334e657d3b8cee5593d4776ce7aa401d3a1c7d35bac6b8d0a0126c73bf",
+          "primary_source": {
+            "author": "LARSSON, Lars; RAVEN, Hoyte C.",
+            "title": "Ship Resistance and Flow",
+            "edition": "2010",
+            "locator": "Chapter 8, §8.4.2, printed pp. 105–106 (PDF pp. 125–126).",
+            "library_file_id": "file_00000000511c820ea31acd96d6b1771c"
+          },
+          "supporting_sources": [],
+          "related_ids_checked": [
+            "MAN-097",
+            "MAN-360",
+            "MAN-466"
+          ],
+          "fields_reviewed": [
+            "enunciado",
+            "alternativas",
+            "gabarito",
+            "justificativa",
+            "obra",
+            "edição",
+            "capítulo",
+            "seção",
+            "página",
+            "taxonomia",
+            "módulo",
+            "topic_code",
+            "camada servida",
+            "catálogo",
+            "duplicidade"
+          ],
+          "result": "reviewed-and-corrected",
+          "source_evidence": "§8.4.2 descreve a medição da esteira nominal no plano do propulsor por rake de tubos de Pitot e a decomposição das velocidades axial, radial e tangencial."
+        }
+      }
+    },
+    {
+      "id": "MAN-1010",
+      "subject": "Manobrabilidade do Navio",
+      "module": "1. Resistência do navio e métodos de obtenção",
+      "topic_code": "1.10",
+      "topic": "Ensaio de resistência",
+      "difficulty": "Médio",
+      "style": "Conceitual",
+      "question": "Em um ensaio de resistência de modelo, qual procedimento permite construir a curva de resistência em função da velocidade para um deslocamento e trim definidos?",
+      "options": [
+        {
+          "key": "A",
+          "text": "Operar o modelo autopropelido em rotação fixa e inferir a resistência apenas pelo torque do eixo."
+        },
+        {
+          "key": "B",
+          "text": "Manter o modelo rigidamente impedido de variar sinkage e trim, registrando somente a velocidade do carro."
+        },
+        {
+          "key": "C",
+          "text": "Executar um único ponto de velocidade e extrapolar toda a curva por proporcionalidade linear."
+        },
+        {
+          "key": "D",
+          "text": "Rebocar o modelo sem controlar deslocamento e linha d’água, usando somente a observação visual das ondas."
+        },
+        {
+          "key": "E",
+          "text": "Lastrear e ajustar o trim do modelo ao deslocamento e à linha d’água requeridos, rebocá-lo em diferentes velocidades constantes e registrar força de reboque, velocidade e sinkage/trim."
+        }
+      ],
+      "correct_answer": "E",
+      "explanation": "A alternativa E está correta. No ensaio de resistência, o modelo é preparado para o deslocamento e a linha d’água requeridos, ligado ao dinamômetro do carro e rebocado em velocidades constantes distintas. Registram-se velocidade e força de reboque, além do sinkage nas perpendiculares de vante e ré; vários pontos formam a curva resistência–velocidade. A descreve ensaio de autopropulsão; B impede movimentos que a fonte permite; C não produz uma curva medida; D elimina controles essenciais.",
+      "source": {
+        "author": "LARSSON, Lars; RAVEN, Hoyte C.",
+        "title": "Ship Resistance and Flow",
+        "edition": "2010",
+        "locator": "Chapter 8, §8.2.1, printed pp. 99–100 (PDF pp. 119–120)."
+      },
+      "tags": [
+        "Resistência do navio e métodos de obtenção",
+        "Ensaio de resistência",
+        "ensaio de resistência",
+        "manobrabilidade",
+        "larsson-resistance",
+        "larsson-resistance::ch8",
+        "ensaio-de-resistencia",
+        "pscpp-style-v5",
+        "formato-pscpp-conceitual-v5"
+      ],
+      "taxonomy": {
+        "subject_id": "I",
+        "subject_slug": "manobrabilidade",
+        "bibliography_id": "larsson-resistance",
+        "chapter_id": "larsson-resistance::ch8",
+        "topic_id": "I-larsson-resistance-ch8-1-10-ensaio-de-resistencia",
+        "subtopic_id": null
+      },
+      "tracking": {
+        "subject_slug": "manobrabilidade",
+        "work": {
+          "id": "larsson-resistance",
+          "title": "LARSSON & RAVEN — Ship Resistance and Flow",
+          "author": "LARSSON, Lars; RAVEN, Hoyte C."
+        },
+        "chapter": {
+          "id": "larsson-resistance::ch8",
+          "number": "ch8",
+          "title": "Chapter 8",
+          "label": "Chapter 8"
+        },
+        "section": "Chapter 8 — §8.2.1",
+        "module": "1. Resistência do navio e métodos de obtenção",
+        "topic": {
+          "id": "I-larsson-resistance-ch8-1-10-ensaio-de-resistencia",
+          "title": "Ensaio de resistência"
+        }
+      },
+      "question_type": "Conceitual",
+      "provenance": {
+        "method": "individual-source-audit",
+        "rewrite_reason": "stem-options-explanation-and-source-locator-correction",
+        "source_audit": {
+          "audit_id": "PSCPP-MAN-136",
+          "reviewed_on": "2026-12-02",
+          "baseline_main_sha": "871d945f866afd96693c5d98e23dc1d5319845b9",
+          "canonical_blob_sha": "7d91a960b5901e1595e723d0382ddd3693616a62",
+          "prior_served_layer": "canonical",
+          "prior_effective_record_sha256": "bf2f5b449fffc27b7ed6af9c19981bcded28c7ec304a8a2d6c620dd12568addd",
+          "primary_source": {
+            "author": "LARSSON, Lars; RAVEN, Hoyte C.",
+            "title": "Ship Resistance and Flow",
+            "edition": "2010",
+            "locator": "Chapter 8, §8.2.1, printed pp. 99–100 (PDF pp. 119–120).",
+            "library_file_id": "file_00000000511c820ea31acd96d6b1771c"
+          },
+          "supporting_sources": [],
+          "related_ids_checked": [
+            "MAN-413",
+            "MAN-572",
+            "MAN-837"
+          ],
+          "fields_reviewed": [
+            "enunciado",
+            "alternativas",
+            "gabarito",
+            "justificativa",
+            "obra",
+            "edição",
+            "capítulo",
+            "seção",
+            "página",
+            "taxonomia",
+            "módulo",
+            "topic_code",
+            "camada servida",
+            "catálogo",
+            "duplicidade"
+          ],
+          "result": "reviewed-and-corrected",
+          "source_evidence": "§8.2.1 descreve o ensaio de resistência com modelo ajustado a deslocamento e trim, rebocado a velocidades constantes e com registro de velocidade, força, sinkage e trim em várias corridas."
+        }
+      }
+    },
+    {
+      "id": "MAN-1011",
+      "subject": "Manobrabilidade do Navio",
+      "module": "2. Propulsão do navio e propulsores",
+      "topic_code": "2.11",
+      "topic": "Empuxo do propulsor",
+      "difficulty": "Médio",
+      "style": "Conceitual",
+      "question": "Na teoria de quantidade de movimento aplicada ao propulsor ideal, qual relação expressa o empuxo axial em termos da vazão mássica através do volume de controle e da variação da velocidade axial do escoamento?",
+      "options": [
+        {
+          "key": "A",
+          "text": "T = ṁ (V₂ − V₁), com o sinal definido segundo o sentido positivo adotado para o escoamento."
+        },
+        {
+          "key": "B",
+          "text": "T = ṁ (V₂ + V₁), independentemente dos sentidos das velocidades."
+        },
+        {
+          "key": "C",
+          "text": "T = 2πnQ, que representa o produto do torque pela velocidade angular."
+        },
+        {
+          "key": "D",
+          "text": "T = ρg∇, que representa apenas o empuxo hidrostático do navio."
+        },
+        {
+          "key": "E",
+          "text": "T = R_T(1 − t), que define a potência entregue ao propulsor."
+        }
+      ],
+      "correct_answer": "A",
+      "explanation": "A alternativa A está correta no volume de controle ideal: o empuxo axial corresponde à taxa de variação do momento linear axial, isto é, à vazão mássica multiplicada pela variação da velocidade axial entre as seções de entrada e saída, adotada a convenção de sinais. B usa a soma em vez da diferença; C é uma expressão de potência de eixo; D é uma relação hidrostática; E relaciona resistência e dedução de empuxo, não o balanço de quantidade de movimento.",
+      "source": {
+        "author": "LEWIS, Edward V.",
+        "title": "Principles of Naval Architecture, Volume II",
+        "edition": "2nd Revision, 1988",
+        "locator": "Chapter VI, §§2.1–2.3, catalog/TOC pp. 140–143 (supplied PDF pp. 140–143; running headers pp. 131–134)."
+      },
+      "tags": [
+        "Propulsão do navio e propulsores",
+        "Empuxo do propulsor",
+        "empuxo do propulsor",
+        "manobrabilidade",
+        "pna-v2",
+        "pna-v2::ch6-s2",
+        "empuxo-do-propulsor",
+        "pscpp-style-v5",
+        "formato-pscpp-conceitual-v5"
+      ],
+      "taxonomy": {
+        "subject_id": "I",
+        "subject_slug": "manobrabilidade",
+        "bibliography_id": "pna-v2",
+        "chapter_id": "pna-v2::ch6-s2",
+        "topic_id": "I-pna-v2-ch6-s2-2-11-empuxo-do-propulsor",
+        "subtopic_id": null
+      },
+      "tracking": {
+        "subject_slug": "manobrabilidade",
+        "work": {
+          "id": "pna-v2",
+          "title": "LEWIS — Principles of Naval Architecture, Volume II",
+          "author": "LEWIS, Edward V."
+        },
+        "chapter": {
+          "id": "pna-v2::ch6-s2",
+          "number": "ch6-s2",
+          "title": "Chapter VI – Propulsion — Section 2: Theory of Propeller Action",
+          "label": "Chapter VI – Propulsion — Section 2: Theory of Propeller Action"
+        },
+        "section": "Chapter VI — §§2.1–2.3",
+        "module": "2. Propulsão do navio e propulsores",
+        "topic": {
+          "id": "I-pna-v2-ch6-s2-2-11-empuxo-do-propulsor",
+          "title": "Empuxo do propulsor"
+        }
+      },
+      "question_type": "Conceitual",
+      "provenance": {
+        "method": "individual-source-audit",
+        "rewrite_reason": "stem-options-explanation-and-source-locator-correction",
+        "source_audit": {
+          "audit_id": "PSCPP-MAN-136",
+          "reviewed_on": "2026-12-02",
+          "baseline_main_sha": "871d945f866afd96693c5d98e23dc1d5319845b9",
+          "canonical_blob_sha": "7d91a960b5901e1595e723d0382ddd3693616a62",
+          "prior_served_layer": "canonical",
+          "prior_effective_record_sha256": "ebd1036044d996675dc6d1b28267f22c97c468b4896c5893e11ada022817a408",
+          "primary_source": {
+            "author": "LEWIS, Edward V.",
+            "title": "Principles of Naval Architecture, Volume II",
+            "edition": "2nd Revision, 1988",
+            "locator": "Chapter VI, §§2.1–2.3, catalog/TOC pp. 140–143 (supplied PDF pp. 140–143; running headers pp. 131–134).",
+            "library_file_id": "file_00000000ef94820e8f9ae0718efd9071"
+          },
+          "supporting_sources": [],
+          "related_ids_checked": [
+            "MAN-311",
+            "MAN-365",
+            "MAN-682"
+          ],
+          "fields_reviewed": [
+            "enunciado",
+            "alternativas",
+            "gabarito",
+            "justificativa",
+            "obra",
+            "edição",
+            "capítulo",
+            "seção",
+            "página",
+            "taxonomia",
+            "módulo",
+            "topic_code",
+            "camada servida",
+            "catálogo",
+            "duplicidade"
+          ],
+          "result": "reviewed-and-corrected",
+          "source_evidence": "§§2.1–2.3 aplicam a relação impulso–quantidade de movimento; o empuxo resulta da taxa de variação da quantidade de movimento axial no volume de controle."
+        }
+      }
+    },
+    {
+      "id": "MAN-1012",
+      "subject": "Manobrabilidade do Navio",
+      "module": "2. Propulsão do navio e propulsores",
+      "topic_code": "2.12",
+      "topic": "Torque do propulsor",
+      "difficulty": "Difícil",
+      "style": "Conceitual",
+      "question": "Na teoria do propulsor que inclui o movimento angular do escoamento, o símbolo Q representa qual grandeza?",
+      "options": [
+        {
+          "key": "A",
+          "text": "A força axial resultante sobre o casco, medida em quilonewtons."
+        },
+        {
+          "key": "B",
+          "text": "O momento de uma força em torno do eixo de rotação, associado à variação do momento angular."
+        },
+        {
+          "key": "C",
+          "text": "A vazão volumétrica que atravessa o disco do propulsor, medida em metros cúbicos por segundo."
+        },
+        {
+          "key": "D",
+          "text": "A razão entre a velocidade de avanço e o produto da rotação pelo diâmetro."
+        },
+        {
+          "key": "E",
+          "text": "A pressão estática média na face de sucção das pás."
+        }
+      ],
+      "correct_answer": "B",
+      "explanation": "A alternativa B está correta. Na formulação de movimento angular, Q é o torque ou momento de uma força em torno do eixo de rotação; o impulso angular Q·dt corresponde à variação do momento angular. A é força, C é vazão, D é a razão de avanço e E é pressão, grandezas distintas de torque.",
+      "source": {
+        "author": "LEWIS, Edward V.",
+        "title": "Principles of Naval Architecture, Volume II",
+        "edition": "2nd Revision, 1988",
+        "locator": "Chapter VI, §2.4, catalog/TOC pp. 142–143 (supplied PDF pp. 142–143; running headers pp. 133–134)."
+      },
+      "tags": [
+        "Propulsão do navio e propulsores",
+        "Torque do propulsor",
+        "torque do propulsor",
+        "manobrabilidade",
+        "pna-v2",
+        "pna-v2::ch6-s2",
+        "torque-do-propulsor",
+        "pscpp-style-v5",
+        "formato-pscpp-conceitual-v5"
+      ],
+      "taxonomy": {
+        "subject_id": "I",
+        "subject_slug": "manobrabilidade",
+        "bibliography_id": "pna-v2",
+        "chapter_id": "pna-v2::ch6-s2",
+        "topic_id": "I-pna-v2-ch6-s2-2-12-torque-do-propulsor",
+        "subtopic_id": null
+      },
+      "tracking": {
+        "subject_slug": "manobrabilidade",
+        "work": {
+          "id": "pna-v2",
+          "title": "LEWIS — Principles of Naval Architecture, Volume II",
+          "author": "LEWIS, Edward V."
+        },
+        "chapter": {
+          "id": "pna-v2::ch6-s2",
+          "number": "ch6-s2",
+          "title": "Chapter VI – Propulsion — Section 2: Theory of Propeller Action",
+          "label": "Chapter VI – Propulsion — Section 2: Theory of Propeller Action"
+        },
+        "section": "Chapter VI — §2.4",
+        "module": "2. Propulsão do navio e propulsores",
+        "topic": {
+          "id": "I-pna-v2-ch6-s2-2-12-torque-do-propulsor",
+          "title": "Torque do propulsor"
+        }
+      },
+      "question_type": "Conceitual",
+      "provenance": {
+        "method": "individual-source-audit",
+        "rewrite_reason": "stem-options-explanation-and-source-locator-correction",
+        "source_audit": {
+          "audit_id": "PSCPP-MAN-136",
+          "reviewed_on": "2026-12-02",
+          "baseline_main_sha": "871d945f866afd96693c5d98e23dc1d5319845b9",
+          "canonical_blob_sha": "7d91a960b5901e1595e723d0382ddd3693616a62",
+          "prior_served_layer": "canonical",
+          "prior_effective_record_sha256": "18cd5d12c3cdd0b25cd92686973122e4aeb9a75446b1cea0f89ad92897597140",
+          "primary_source": {
+            "author": "LEWIS, Edward V.",
+            "title": "Principles of Naval Architecture, Volume II",
+            "edition": "2nd Revision, 1988",
+            "locator": "Chapter VI, §2.4, catalog/TOC pp. 142–143 (supplied PDF pp. 142–143; running headers pp. 133–134).",
+            "library_file_id": "file_00000000ef94820e8f9ae0718efd9071"
+          },
+          "supporting_sources": [],
+          "related_ids_checked": [
+            "MAN-1066",
+            "MAN-1120",
+            "MAN-1174"
+          ],
+          "fields_reviewed": [
+            "enunciado",
+            "alternativas",
+            "gabarito",
+            "justificativa",
+            "obra",
+            "edição",
+            "capítulo",
+            "seção",
+            "página",
+            "taxonomia",
+            "módulo",
+            "topic_code",
+            "camada servida",
+            "catálogo",
+            "duplicidade"
+          ],
+          "result": "reviewed-and-corrected",
+          "source_evidence": "§2.4 identifica Q como torque do propulsor, momento da força em torno do eixo de rotação, associado à variação do momento angular."
+        }
+      }
+    },
+    {
+      "id": "MAN-1013",
+      "subject": "Manobrabilidade do Navio",
+      "module": "2. Propulsão do navio e propulsores",
+      "topic_code": "2.13",
+      "topic": "Passo geométrico",
+      "difficulty": "Fácil",
+      "style": "Conceitual",
+      "question": "Para uma hélice de passo geométrico constante P, como varia o ângulo de passo β de uma seção ao se deslocar do extremo da pá em direção ao cubo?",
+      "options": [
+        {
+          "key": "A",
+          "text": "Permanece rigorosamente constante em todos os raios, pois P não varia."
+        },
+        {
+          "key": "B",
+          "text": "Diminui em direção ao cubo, porque a circunferência percorrida em uma volta diminui."
+        },
+        {
+          "key": "C",
+          "text": "Aumenta em direção ao cubo, pois o mesmo avanço axial P corresponde a uma circunferência menor em raios menores."
+        },
+        {
+          "key": "D",
+          "text": "Torna-se nulo tanto na ponta quanto no cubo, independentemente da geometria."
+        },
+        {
+          "key": "E",
+          "text": "É determinado exclusivamente pela velocidade do navio, não pelo raio da seção."
+        }
+      ],
+      "correct_answer": "C",
+      "explanation": "A alternativa C está correta. Para uma hélice de passo geométrico constante, o avanço axial por volta permanece P, enquanto a distância circunferencial 2πr diminui quando se caminha da ponta para o cubo; por isso o ângulo de passo aumenta para raios menores. A confunde passo constante com ângulo constante; B inverte a relação; D e E não correspondem à geometria helicoidal descrita.",
+      "source": {
+        "author": "LEWIS, Edward V.",
+        "title": "Principles of Naval Architecture, Volume II",
+        "edition": "2nd Revision, 1988",
+        "locator": "Chapter VI, §6.2, catalog/TOC pp. 173–174 (supplied PDF pp. 173–174; running headers pp. 164–165)."
+      },
+      "tags": [
+        "Propulsão do navio e propulsores",
+        "Passo geométrico",
+        "passo geométrico",
+        "manobrabilidade",
+        "pna-v2",
+        "pna-v2::ch6-s6",
+        "passo-geometrico",
+        "pscpp-style-v5",
+        "formato-pscpp-conceitual-v5"
+      ],
+      "taxonomy": {
+        "subject_id": "I",
+        "subject_slug": "manobrabilidade",
+        "bibliography_id": "pna-v2",
+        "chapter_id": "pna-v2::ch6-s6",
+        "topic_id": "I-pna-v2-ch6-s6-2-13-passo-geometrico",
+        "subtopic_id": null
+      },
+      "tracking": {
+        "subject_slug": "manobrabilidade",
+        "work": {
+          "id": "pna-v2",
+          "title": "LEWIS — Principles of Naval Architecture, Volume II",
+          "author": "LEWIS, Edward V."
+        },
+        "chapter": {
+          "id": "pna-v2::ch6-s6",
+          "number": "ch6-s6",
+          "title": "Chapter VI – Propulsion — Section 6: Geometry of the Screw Propeller",
+          "label": "Chapter VI – Propulsion — Section 6: Geometry of the Screw Propeller"
+        },
+        "section": "Chapter VI — §6.2",
+        "module": "2. Propulsão do navio e propulsores",
+        "topic": {
+          "id": "I-pna-v2-ch6-s6-2-13-passo-geometrico",
+          "title": "Passo geométrico"
+        }
+      },
+      "question_type": "Conceitual",
+      "provenance": {
+        "method": "individual-source-audit",
+        "rewrite_reason": "stem-options-explanation-and-source-locator-correction",
+        "source_audit": {
+          "audit_id": "PSCPP-MAN-136",
+          "reviewed_on": "2026-12-02",
+          "baseline_main_sha": "871d945f866afd96693c5d98e23dc1d5319845b9",
+          "canonical_blob_sha": "7d91a960b5901e1595e723d0382ddd3693616a62",
+          "prior_served_layer": "canonical",
+          "prior_effective_record_sha256": "0555328f0fa7989abcdad6e3c6dbe913d373c5d507213040b1d97f440333ed32",
+          "primary_source": {
+            "author": "LEWIS, Edward V.",
+            "title": "Principles of Naval Architecture, Volume II",
+            "edition": "2nd Revision, 1988",
+            "locator": "Chapter VI, §6.2, catalog/TOC pp. 173–174 (supplied PDF pp. 173–174; running headers pp. 164–165).",
+            "library_file_id": "file_00000000ef94820e8f9ae0718efd9071"
+          },
+          "supporting_sources": [],
+          "related_ids_checked": [
+            "MAN-1067",
+            "MAN-1121",
+            "MAN-1175"
+          ],
+          "fields_reviewed": [
+            "enunciado",
+            "alternativas",
+            "gabarito",
+            "justificativa",
+            "obra",
+            "edição",
+            "capítulo",
+            "seção",
+            "página",
+            "taxonomia",
+            "módulo",
+            "topic_code",
+            "camada servida",
+            "catálogo",
+            "duplicidade"
+          ],
+          "result": "reviewed-and-corrected",
+          "source_evidence": "§6.2 estabelece a geometria helicoidal do passo; tan β = P/(2πr), portanto, para P fixo, a redução do raio em direção ao cubo aumenta β."
+        }
+      }
+    },
+    {
+      "id": "MAN-1014",
+      "subject": "Manobrabilidade do Navio",
+      "module": "2. Propulsão do navio e propulsores",
+      "topic_code": "2.14",
+      "topic": "Razão de avanço",
+      "difficulty": "Médio",
+      "style": "Conceitual",
+      "question": "Em um ensaio de água aberta, mantendo-se a velocidade de avanço V_A e o diâmetro D constantes, o que ocorre com a razão de avanço J = V_A/(nD) quando a rotação n aumenta?",
+      "options": [
+        {
+          "key": "A",
+          "text": "J aumenta na mesma proporção que n."
+        },
+        {
+          "key": "B",
+          "text": "J permanece constante porque depende apenas do diâmetro."
+        },
+        {
+          "key": "C",
+          "text": "J passa a ter unidade de comprimento por tempo."
+        },
+        {
+          "key": "D",
+          "text": "J diminui, pois nD aumenta enquanto V_A permanece constante."
+        },
+        {
+          "key": "E",
+          "text": "J torna-se independente de V_A e passa a representar a fração de dedução de empuxo."
+        }
+      ],
+      "correct_answer": "D",
+      "explanation": "A alternativa D está correta. A razão de avanço é adimensional e relaciona a velocidade de avanço ao produto da rotação pelo diâmetro; mantendo V_A e D constantes, o aumento de n eleva o denominador e reduz J. A inverte a dependência; B ignora n; C atribui unidade a uma razão adimensional; E confunde J com a dedução de empuxo.",
+      "source": {
+        "author": "LEWIS, Edward V.",
+        "title": "Principles of Naval Architecture, Volume II",
+        "edition": "2nd Revision, 1988",
+        "locator": "Chapter VI, §§3.1–3.2, catalog/TOC pp. 152–154 (supplied PDF pp. 152–154; running headers pp. 143–145)."
+      },
+      "tags": [
+        "Propulsão do navio e propulsores",
+        "Razão de avanço",
+        "razão de avanço",
+        "manobrabilidade",
+        "pna-v2",
+        "pna-v2::ch6-s3",
+        "razao-de-avanco",
+        "pscpp-style-v5",
+        "formato-pscpp-conceitual-v5"
+      ],
+      "taxonomy": {
+        "subject_id": "I",
+        "subject_slug": "manobrabilidade",
+        "bibliography_id": "pna-v2",
+        "chapter_id": "pna-v2::ch6-s3",
+        "topic_id": "I-pna-v2-ch6-s2-2-14-razao-de-avanco",
+        "subtopic_id": null
+      },
+      "tracking": {
+        "subject_slug": "manobrabilidade",
+        "work": {
+          "id": "pna-v2",
+          "title": "LEWIS — Principles of Naval Architecture, Volume II",
+          "author": "LEWIS, Edward V."
+        },
+        "chapter": {
+          "id": "pna-v2::ch6-s3",
+          "number": "ch6-s3",
+          "title": "Chapter VI – Propulsion — Section 3: Law of Similitude for Propellers",
+          "label": "Chapter VI – Propulsion — Section 3: Law of Similitude for Propellers"
+        },
+        "section": "Chapter VI – Propulsion — Section 3: Law of Similitude for Propellers",
+        "module": "2. Propulsão do navio e propulsores",
+        "topic": {
+          "id": "I-pna-v2-ch6-s2-2-14-razao-de-avanco",
+          "title": "Razão de avanço"
+        }
+      },
+      "question_type": "Conceitual",
+      "provenance": {
+        "method": "individual-source-audit",
+        "rewrite_reason": "stem-options-explanation-and-source-locator-correction",
+        "source_audit": {
+          "audit_id": "PSCPP-MAN-136",
+          "reviewed_on": "2026-12-02",
+          "baseline_main_sha": "871d945f866afd96693c5d98e23dc1d5319845b9",
+          "canonical_blob_sha": "7d91a960b5901e1595e723d0382ddd3693616a62",
+          "prior_served_layer": "canonical",
+          "prior_effective_record_sha256": "ef1ea4c9c66571146a8ad4ffc51351a0ca45d78ba138c7cac51f8b591d3db211",
+          "primary_source": {
+            "author": "LEWIS, Edward V.",
+            "title": "Principles of Naval Architecture, Volume II",
+            "edition": "2nd Revision, 1988",
+            "locator": "Chapter VI, §§3.1–3.2, catalog/TOC pp. 152–154 (supplied PDF pp. 152–154; running headers pp. 143–145).",
+            "library_file_id": "file_00000000ef94820e8f9ae0718efd9071"
+          },
+          "supporting_sources": [],
+          "related_ids_checked": [
+            "MAN-1068",
+            "MAN-1122",
+            "MAN-1176"
+          ],
+          "fields_reviewed": [
+            "enunciado",
+            "alternativas",
+            "gabarito",
+            "justificativa",
+            "obra",
+            "edição",
+            "capítulo",
+            "seção",
+            "página",
+            "taxonomia",
+            "módulo",
+            "topic_code",
+            "camada servida",
+            "catálogo",
+            "duplicidade"
+          ],
+          "result": "reviewed-and-corrected",
+          "source_evidence": "§§3.1–3.2 definem J = V_A/(nD) e usam J nas curvas de água aberta; com V_A e D constantes, aumentar n reduz J.",
+          "previous_taxonomy_chapter_id": "pna-v2::ch6-s2",
+          "current_taxonomy_chapter_id": "pna-v2::ch6-s3",
+          "taxonomy_topic_id_preserved": true
+        }
+      }
+    },
+    {
+      "id": "MAN-1015",
+      "subject": "Manobrabilidade do Navio",
+      "module": "2. Propulsão do navio e propulsores",
+      "topic_code": "2.15",
+      "topic": "Cavitação",
+      "difficulty": "Médio",
+      "style": "Conceitual",
+      "question": "Em um propulsor fortemente carregado, qual manifestação hidrodinâmica é característica de cavitação desenvolvida?",
+      "options": [
+        {
+          "key": "A",
+          "text": "Aumento estável da pressão local, sem formação de cavidades."
+        },
+        {
+          "key": "B",
+          "text": "Redução da viscosidade da água até eliminar o arrasto do propulsor."
+        },
+        {
+          "key": "C",
+          "text": "Desaparecimento do empuxo por perda de contato mecânico entre pá e eixo, sem alteração do escoamento."
+        },
+        {
+          "key": "D",
+          "text": "Somente formação de ar atmosférico na superfície livre, sem efeitos sobre as pás."
+        },
+        {
+          "key": "E",
+          "text": "Ruptura progressiva do escoamento com perda de empuxo, potencialmente acompanhada por ruído, vibração e erosão das pás."
+        }
+      ],
+      "correct_answer": "E",
+      "explanation": "A alternativa E está correta. A fonte descreve a cavitação em hélices muito carregadas como uma ruptura progressiva do escoamento, com consequente perda de empuxo; antes de um colapso severo, pode manifestar-se por ruído, vibração e erosão. A e B contradizem o fenômeno; C inventa uma falha mecânica; D confunde cavitação com entrada de ar.",
+      "source": {
+        "author": "LEWIS, Edward V.",
+        "title": "Principles of Naval Architecture, Volume II",
+        "edition": "2nd Revision, 1988",
+        "locator": "Chapter VI, §7.1, catalog/TOC pp. 180–182 (supplied PDF pp. 180–182; running headers pp. 171–173)."
+      },
+      "tags": [
+        "Propulsão do navio e propulsores",
+        "Cavitação",
+        "cavitação",
+        "manobrabilidade",
+        "pna-v2",
+        "pna-v2::ch6-s7",
+        "cavitacao",
+        "pscpp-style-v5",
+        "formato-pscpp-conceitual-v5"
+      ],
+      "taxonomy": {
+        "subject_id": "I",
+        "subject_slug": "manobrabilidade",
+        "bibliography_id": "pna-v2",
+        "chapter_id": "pna-v2::ch6-s7",
+        "topic_id": "I-pna-v2-ch6-s7-2-15-cavitacao",
+        "subtopic_id": null
+      },
+      "tracking": {
+        "subject_slug": "manobrabilidade",
+        "work": {
+          "id": "pna-v2",
+          "title": "LEWIS — Principles of Naval Architecture, Volume II",
+          "author": "LEWIS, Edward V."
+        },
+        "chapter": {
+          "id": "pna-v2::ch6-s7",
+          "number": "ch6-s7",
+          "title": "Chapter VI – Propulsion — Section 7: Cavitation",
+          "label": "Chapter VI – Propulsion — Section 7: Cavitation"
+        },
+        "section": "Chapter VI — §7.1",
+        "module": "2. Propulsão do navio e propulsores",
+        "topic": {
+          "id": "I-pna-v2-ch6-s7-2-15-cavitacao",
+          "title": "Cavitação"
+        }
+      },
+      "question_type": "Conceitual",
+      "provenance": {
+        "method": "individual-source-audit",
+        "rewrite_reason": "stem-options-explanation-and-source-locator-correction",
+        "source_audit": {
+          "audit_id": "PSCPP-MAN-136",
+          "reviewed_on": "2026-12-02",
+          "baseline_main_sha": "871d945f866afd96693c5d98e23dc1d5319845b9",
+          "canonical_blob_sha": "7d91a960b5901e1595e723d0382ddd3693616a62",
+          "prior_served_layer": "canonical",
+          "prior_effective_record_sha256": "f91bc68a6b7d4866c0b8292f3797437218152a4fb06e3e75eeeef3c1bfb4013d",
+          "primary_source": {
+            "author": "LEWIS, Edward V.",
+            "title": "Principles of Naval Architecture, Volume II",
+            "edition": "2nd Revision, 1988",
+            "locator": "Chapter VI, §7.1, catalog/TOC pp. 180–182 (supplied PDF pp. 180–182; running headers pp. 171–173).",
+            "library_file_id": "file_00000000ef94820e8f9ae0718efd9071"
+          },
+          "supporting_sources": [],
+          "related_ids_checked": [
+            "MAN-316",
+            "MAN-369",
+            "MAN-422"
+          ],
+          "fields_reviewed": [
+            "enunciado",
+            "alternativas",
+            "gabarito",
+            "justificativa",
+            "obra",
+            "edição",
+            "capítulo",
+            "seção",
+            "página",
+            "taxonomia",
+            "módulo",
+            "topic_code",
+            "camada servida",
+            "catálogo",
+            "duplicidade"
+          ],
+          "result": "reviewed-and-corrected",
+          "source_evidence": "§7.1 descreve a cavitação desenvolvida no propulsor e suas consequências: perda de empuxo, ruído, vibração e erosão das pás."
+        }
+      }
+    },
+    {
+      "id": "MAN-1016",
+      "subject": "Manobrabilidade do Navio",
+      "module": "2. Propulsão do navio e propulsores",
+      "topic_code": "2.16",
+      "topic": "Propulsor de passo controlável",
+      "difficulty": "Difícil",
+      "style": "Conceitual",
+      "question": "Qual característica construtiva distingue um propulsor de passo controlável?",
+      "options": [
+        {
+          "key": "A",
+          "text": "As pás são montadas separadamente no cubo, cada uma podendo girar em torno do próprio eixo para variar ou inverter o passo enquanto o propulsor opera, por mecanismo interno ao cubo."
+        },
+        {
+          "key": "B",
+          "text": "As pás são soldadas rigidamente ao cubo e o passo só muda com a substituição completa do propulsor."
+        },
+        {
+          "key": "C",
+          "text": "O passo é controlado exclusivamente pelo leme, sem mecanismo no propulsor."
+        },
+        {
+          "key": "D",
+          "text": "O cubo permanece fixo e apenas o diâmetro do hélice varia durante a marcha."
+        },
+        {
+          "key": "E",
+          "text": "A rotação do eixo precisa ser invertida mecanicamente sempre que se deseja inverter o empuxo."
+        }
+      ],
+      "correct_answer": "A",
+      "explanation": "A alternativa A está correta. No propulsor de passo controlável, cada pá é montada separadamente no cubo e gira em torno de seu próprio eixo; um mecanismo interno ao cubo altera ou inverte o passo com o propulsor em funcionamento. B descreve um propulsor de passo fixo; C e D atribuem o controle a componentes que não executam essa função; E ignora a possibilidade de inverter o empuxo pelo passo mantendo o sentido de rotação.",
+      "source": {
+        "author": "LEWIS, Edward V.",
+        "title": "Principles of Naval Architecture, Volume II",
+        "edition": "2nd Revision, 1988",
+        "locator": "Chapter VI, §10.6, catalog/TOC p. 239 (supplied PDF p. 239; running header p. 230)."
+      },
+      "tags": [
+        "Propulsão do navio e propulsores",
+        "Propulsor de passo controlável",
+        "propulsor de passo controlável",
+        "manobrabilidade",
+        "pna-v2",
+        "pna-v2::ch6-s10",
+        "propulsor-de-passo-controlavel",
+        "pscpp-style-v5",
+        "formato-pscpp-conceitual-v5"
+      ],
+      "taxonomy": {
+        "subject_id": "I",
+        "subject_slug": "manobrabilidade",
+        "bibliography_id": "pna-v2",
+        "chapter_id": "pna-v2::ch6-s10",
+        "topic_id": "I-pna-v2-ch6-s10-2-16-propulsor-de-passo-controlavel",
+        "subtopic_id": null
+      },
+      "tracking": {
+        "subject_slug": "manobrabilidade",
+        "work": {
+          "id": "pna-v2",
+          "title": "LEWIS — Principles of Naval Architecture, Volume II",
+          "author": "LEWIS, Edward V."
+        },
+        "chapter": {
+          "id": "pna-v2::ch6-s10",
+          "number": "ch6-s10",
+          "title": "Chapter VI – Propulsion — Section 10: Other propulsion devices",
+          "label": "Chapter VI – Propulsion — Section 10: Other propulsion devices"
+        },
+        "section": "Chapter VI — §10.6",
+        "module": "2. Propulsão do navio e propulsores",
+        "topic": {
+          "id": "I-pna-v2-ch6-s10-2-16-propulsor-de-passo-controlavel",
+          "title": "Propulsor de passo controlável"
+        }
+      },
+      "question_type": "Conceitual",
+      "provenance": {
+        "method": "individual-source-audit",
+        "rewrite_reason": "stem-options-explanation-and-source-locator-correction",
+        "source_audit": {
+          "audit_id": "PSCPP-MAN-136",
+          "reviewed_on": "2026-12-02",
+          "baseline_main_sha": "871d945f866afd96693c5d98e23dc1d5319845b9",
+          "canonical_blob_sha": "7d91a960b5901e1595e723d0382ddd3693616a62",
+          "prior_served_layer": "canonical",
+          "prior_effective_record_sha256": "7a39468475e38db9038ea02a199df9d25137952a81dd7fea3e8226f9022e4625",
+          "primary_source": {
+            "author": "LEWIS, Edward V.",
+            "title": "Principles of Naval Architecture, Volume II",
+            "edition": "2nd Revision, 1988",
+            "locator": "Chapter VI, §10.6, catalog/TOC p. 239 (supplied PDF p. 239; running header p. 230).",
+            "library_file_id": "file_00000000ef94820e8f9ae0718efd9071"
+          },
+          "supporting_sources": [],
+          "related_ids_checked": [
+            "MAN-370",
+            "MAN-372",
+            "MAN-426"
+          ],
+          "fields_reviewed": [
+            "enunciado",
+            "alternativas",
+            "gabarito",
+            "justificativa",
+            "obra",
+            "edição",
+            "capítulo",
+            "seção",
+            "página",
+            "taxonomia",
+            "módulo",
+            "topic_code",
+            "camada servida",
+            "catálogo",
+            "duplicidade"
+          ],
+          "result": "reviewed-and-corrected",
+          "source_evidence": "§10.6 descreve o propulsor de passo controlável, cujas pás giram em torno dos próprios eixos no cubo para variar o passo."
+        }
+      }
+    },
+    {
+      "id": "MAN-1017",
+      "subject": "Manobrabilidade do Navio",
+      "module": "2. Propulsão do navio e propulsores",
+      "topic_code": "2.17",
+      "topic": "Interação casco-propulsor",
+      "difficulty": "Fácil",
+      "style": "Conceitual",
+      "question": "Em um navio de hélice única, a água na região da popa pode apresentar velocidade longitudinal para vante em relação ao casco. Qual consequência essa esteira produz para a velocidade de avanço do propulsor?",
+      "options": [
+        {
+          "key": "A",
+          "text": "A velocidade de avanço V_A torna-se maior que a velocidade do navio V em qualquer condição."
+        },
+        {
+          "key": "B",
+          "text": "A hélice encontra água que já se desloca para vante; por isso, em esteira positiva, V_A é inferior a V."
+        },
+        {
+          "key": "C",
+          "text": "A velocidade de avanço passa a ser igual à rotação do eixo, sem depender do escoamento."
+        },
+        {
+          "key": "D",
+          "text": "A esteira elimina a interação entre casco e propulsor e torna o influxo uniforme."
+        },
+        {
+          "key": "E",
+          "text": "A velocidade de avanço é a velocidade do navio somada à velocidade tangencial da pá."
+        }
+      ],
+      "correct_answer": "B",
+      "explanation": "A alternativa B está correta. A esteira é a água que, na região da popa, já possui movimento para vante no referencial do navio. Assim, o propulsor avança relativamente à água a uma velocidade V_A menor que a velocidade do navio V quando a esteira é positiva. A inverte a relação; C confunde velocidade linear com rotação; D nega a interação; E mistura a velocidade de avanço com a velocidade tangencial da pá.",
+      "source": {
+        "author": "LEWIS, Edward V.",
+        "title": "Principles of Naval Architecture, Volume II",
+        "edition": "2nd Revision, 1988",
+        "locator": "Chapter VI, §§4.1–4.2, catalog/TOC pp. 154–155 (supplied PDF pp. 154–155; running headers pp. 145–146)."
+      },
+      "tags": [
+        "Propulsão do navio e propulsores",
+        "Interação casco-propulsor",
+        "interação casco-propulsor",
+        "manobrabilidade",
+        "pna-v2",
+        "pna-v2::ch6-s4",
+        "interacao-casco-propulsor",
+        "pscpp-style-v5",
+        "formato-pscpp-conceitual-v5"
+      ],
+      "taxonomy": {
+        "subject_id": "I",
+        "subject_slug": "manobrabilidade",
+        "bibliography_id": "pna-v2",
+        "chapter_id": "pna-v2::ch6-s4",
+        "topic_id": "I-pna-v2-ch6-s4-2-17-interacao-casco-propulsor",
+        "subtopic_id": null
+      },
+      "tracking": {
+        "subject_slug": "manobrabilidade",
+        "work": {
+          "id": "pna-v2",
+          "title": "LEWIS — Principles of Naval Architecture, Volume II",
+          "author": "LEWIS, Edward V."
+        },
+        "chapter": {
+          "id": "pna-v2::ch6-s4",
+          "number": "ch6-s4",
+          "title": "Chapter VI – Propulsion — Section 4: Interaction between Hull and Propeller",
+          "label": "Chapter VI – Propulsion — Section 4: Interaction between Hull and Propeller"
+        },
+        "section": "Chapter VI — §§4.1–4.2",
+        "module": "2. Propulsão do navio e propulsores",
+        "topic": {
+          "id": "I-pna-v2-ch6-s4-2-17-interacao-casco-propulsor",
+          "title": "Interação casco-propulsor"
+        }
+      },
+      "question_type": "Conceitual",
+      "provenance": {
+        "method": "individual-source-audit",
+        "rewrite_reason": "stem-options-explanation-and-source-locator-correction",
+        "source_audit": {
+          "audit_id": "PSCPP-MAN-136",
+          "reviewed_on": "2026-12-02",
+          "baseline_main_sha": "871d945f866afd96693c5d98e23dc1d5319845b9",
+          "canonical_blob_sha": "7d91a960b5901e1595e723d0382ddd3693616a62",
+          "prior_served_layer": "canonical",
+          "prior_effective_record_sha256": "bb7074a8e96aa38e88b42283203571331ff1ebd133d52585d4ce25f61d8cdd21",
+          "primary_source": {
+            "author": "LEWIS, Edward V.",
+            "title": "Principles of Naval Architecture, Volume II",
+            "edition": "2nd Revision, 1988",
+            "locator": "Chapter VI, §§4.1–4.2, catalog/TOC pp. 154–155 (supplied PDF pp. 154–155; running headers pp. 145–146).",
+            "library_file_id": "file_00000000ef94820e8f9ae0718efd9071"
+          },
+          "supporting_sources": [],
+          "related_ids_checked": [
+            "MAN-367",
+            "MAN-420",
+            "MAN-421"
+          ],
+          "fields_reviewed": [
+            "enunciado",
+            "alternativas",
+            "gabarito",
+            "justificativa",
+            "obra",
+            "edição",
+            "capítulo",
+            "seção",
+            "página",
+            "taxonomia",
+            "módulo",
+            "topic_code",
+            "camada servida",
+            "catálogo",
+            "duplicidade"
+          ],
+          "result": "reviewed-and-corrected",
+          "source_evidence": "§§4.1–4.2 explicam que o casco deixa uma esteira com movimento longitudinal para vante; em avanço normal, a velocidade de avanço V_A é menor que a velocidade do navio V."
+        }
+      }
+    },
+    {
+      "id": "MAN-1018",
+      "subject": "Manobrabilidade do Navio",
+      "module": "2. Propulsão do navio e propulsores",
+      "topic_code": "2.18",
+      "topic": "Dedução de empuxo",
+      "difficulty": "Médio",
+      "style": "Conceitual",
+      "question": "Adotando T como empuxo do propulsor e R_T como resistência do casco rebocado à mesma velocidade, qual expressão define a fração de dedução de empuxo t?",
+      "options": [
+        {
+          "key": "A",
+          "text": "t = R_T/T, sem considerar a diferença entre empuxo e resistência."
+        },
+        {
+          "key": "B",
+          "text": "t = (T + R_T)/T."
+        },
+        {
+          "key": "C",
+          "text": "t = (T − R_T)/T, de modo que R_T = T(1 − t)."
+        },
+        {
+          "key": "D",
+          "text": "t = Q/(2πn), que representa a potência entregue ao propulsor."
+        },
+        {
+          "key": "E",
+          "text": "t = V_A/V, que representa a fração de esteira."
+        }
+      ],
+      "correct_answer": "C",
+      "explanation": "A alternativa C está correta. A dedução de empuxo é a parcela do empuxo T que não fica disponível para vencer a resistência do casco rebocado; por definição, t = (T − R_T)/T e, portanto, R_T = T(1 − t). A e B não representam a diferença relativa; D é uma relação entre torque e rotação; E é uma definição de esteira, não de dedução de empuxo.",
+      "source": {
+        "author": "LEWIS, Edward V.",
+        "title": "Principles of Naval Architecture, Volume II",
+        "edition": "2nd Revision, 1988",
+        "locator": "Chapter VI, §4.5, catalog/TOC pp. 161–162 (supplied PDF pp. 161–162; running headers pp. 152–153)."
+      },
+      "tags": [
+        "Propulsão do navio e propulsores",
+        "Dedução de empuxo",
+        "dedução de empuxo",
+        "manobrabilidade",
+        "pna-v2",
+        "pna-v2::ch6-s4",
+        "deducao-de-empuxo",
+        "pscpp-style-v5",
+        "formato-pscpp-conceitual-v5"
+      ],
+      "taxonomy": {
+        "subject_id": "I",
+        "subject_slug": "manobrabilidade",
+        "bibliography_id": "pna-v2",
+        "chapter_id": "pna-v2::ch6-s4",
+        "topic_id": "I-pna-v2-ch6-s4-2-18-deducao-de-empuxo",
+        "subtopic_id": null
+      },
+      "tracking": {
+        "subject_slug": "manobrabilidade",
+        "work": {
+          "id": "pna-v2",
+          "title": "LEWIS — Principles of Naval Architecture, Volume II",
+          "author": "LEWIS, Edward V."
+        },
+        "chapter": {
+          "id": "pna-v2::ch6-s4",
+          "number": "ch6-s4",
+          "title": "Chapter VI – Propulsion — Section 4: Interaction between Hull and Propeller",
+          "label": "Chapter VI – Propulsion — Section 4: Interaction between Hull and Propeller"
+        },
+        "section": "Chapter VI — §4.5",
+        "module": "2. Propulsão do navio e propulsores",
+        "topic": {
+          "id": "I-pna-v2-ch6-s4-2-18-deducao-de-empuxo",
+          "title": "Dedução de empuxo"
+        }
+      },
+      "question_type": "Conceitual",
+      "provenance": {
+        "method": "individual-source-audit",
+        "rewrite_reason": "stem-options-explanation-and-source-locator-correction",
+        "source_audit": {
+          "audit_id": "PSCPP-MAN-136",
+          "reviewed_on": "2026-12-02",
+          "baseline_main_sha": "871d945f866afd96693c5d98e23dc1d5319845b9",
+          "canonical_blob_sha": "7d91a960b5901e1595e723d0382ddd3693616a62",
+          "prior_served_layer": "canonical",
+          "prior_effective_record_sha256": "af9782a448781e8c26cf50950e0be50907cc8c6e89b6ad1ef5099ec9176559ab",
+          "primary_source": {
+            "author": "LEWIS, Edward V.",
+            "title": "Principles of Naval Architecture, Volume II",
+            "edition": "2nd Revision, 1988",
+            "locator": "Chapter VI, §4.5, catalog/TOC pp. 161–162 (supplied PDF pp. 161–162; running headers pp. 152–153).",
+            "library_file_id": "file_00000000ef94820e8f9ae0718efd9071"
+          },
+          "supporting_sources": [],
+          "related_ids_checked": [
+            "MAN-094",
+            "MAN-315",
+            "MAN-368"
+          ],
+          "fields_reviewed": [
+            "enunciado",
+            "alternativas",
+            "gabarito",
+            "justificativa",
+            "obra",
+            "edição",
+            "capítulo",
+            "seção",
+            "página",
+            "taxonomia",
+            "módulo",
+            "topic_code",
+            "camada servida",
+            "catálogo",
+            "duplicidade"
+          ],
+          "result": "reviewed-and-corrected",
+          "source_evidence": "§4.5 define a fração de dedução de empuxo t = (T−R)/T, sendo R a resistência do casco quando rebocado; equivalentemente, R = T(1−t)."
+        }
+      }
+    },
+    {
+      "id": "MAN-1019",
+      "subject": "Manobrabilidade do Navio",
+      "module": "2. Propulsão do navio e propulsores",
+      "topic_code": "2.19",
+      "topic": "Eficiência propulsiva",
+      "difficulty": "Médio",
+      "style": "Conceitual",
+      "question": "No PNA, o coeficiente quase-propulsivo (QPC) é usado para avaliar a eficiência hidrodinâmica do conjunto. Qual razão ele representa?",
+      "options": [
+        {
+          "key": "A",
+          "text": "A potência indicada do motor dividida pela potência de freio."
+        },
+        {
+          "key": "B",
+          "text": "A potência entregue ao propulsor dividida pela potência absorvida pelo eixo, sem considerar a potência efetiva."
+        },
+        {
+          "key": "C",
+          "text": "O empuxo dividido pelo torque, independentemente da velocidade de avanço."
+        },
+        {
+          "key": "D",
+          "text": "A potência efetiva útil dividida pela potência realmente entregue ao propulsor; a eficiência propulsiva global ainda considera a eficiência de transmissão do eixo."
+        },
+        {
+          "key": "E",
+          "text": "A resistência do casco dividida pelo deslocamento, sem relação com a velocidade."
+        }
+      ],
+      "correct_answer": "D",
+      "explanation": "A alternativa D está correta. O PNA define o coeficiente quase-propulsivo como a razão entre a potência útil efetiva e a potência efetivamente entregue ao propulsor. A eficiência propulsiva global inclui também a eficiência de transmissão do eixo. A e B tratam de outras relações de potência; C mistura força e momento; E não é uma definição de eficiência.",
+      "source": {
+        "author": "LEWIS, Edward V.",
+        "title": "Principles of Naval Architecture, Volume II",
+        "edition": "2nd Revision, 1988",
+        "locator": "Chapter VI, §1.4, catalog/TOC p. 139 (supplied PDF p. 139; running header p. 130); supporting §4.7, catalog/TOC p. 161 (supplied PDF p. 162; running header p. 153)."
+      },
+      "tags": [
+        "Propulsão do navio e propulsores",
+        "Eficiência propulsiva",
+        "eficiência propulsiva",
+        "manobrabilidade",
+        "pna-v2",
+        "pna-v2::ch6-s1",
+        "eficiencia-propulsiva",
+        "pscpp-style-v5",
+        "formato-pscpp-conceitual-v5"
+      ],
+      "taxonomy": {
+        "subject_id": "I",
+        "subject_slug": "manobrabilidade",
+        "bibliography_id": "pna-v2",
+        "chapter_id": "pna-v2::ch6-s1",
+        "topic_id": "I-pna-v2-ch6-s1-2-19-eficiencia-propulsiva",
+        "subtopic_id": null
+      },
+      "tracking": {
+        "subject_slug": "manobrabilidade",
+        "work": {
+          "id": "pna-v2",
+          "title": "LEWIS — Principles of Naval Architecture, Volume II",
+          "author": "LEWIS, Edward V."
+        },
+        "chapter": {
+          "id": "pna-v2::ch6-s1",
+          "number": "ch6-s1",
+          "title": "Chapter VI – Propulsion — Section 1: Powering of Ships",
+          "label": "Chapter VI – Propulsion — Section 1: Powering of Ships"
+        },
+        "section": "Chapter VI — §1.4; supporting §4.7",
+        "module": "2. Propulsão do navio e propulsores",
+        "topic": {
+          "id": "I-pna-v2-ch6-s1-2-19-eficiencia-propulsiva",
+          "title": "Eficiência propulsiva"
+        }
+      },
+      "question_type": "Conceitual",
+      "provenance": {
+        "method": "individual-source-audit",
+        "rewrite_reason": "stem-options-explanation-and-source-locator-correction",
+        "source_audit": {
+          "audit_id": "PSCPP-MAN-136",
+          "reviewed_on": "2026-12-02",
+          "baseline_main_sha": "871d945f866afd96693c5d98e23dc1d5319845b9",
+          "canonical_blob_sha": "7d91a960b5901e1595e723d0382ddd3693616a62",
+          "prior_served_layer": "canonical",
+          "prior_effective_record_sha256": "466c58ba11b1980e1bc2338c9f974e2fd543e15ee2d2843025537dc5f44b88f2",
+          "primary_source": {
+            "author": "LEWIS, Edward V.",
+            "title": "Principles of Naval Architecture, Volume II",
+            "edition": "2nd Revision, 1988",
+            "locator": "Chapter VI, §1.4, catalog/TOC p. 139 (supplied PDF p. 139; running header p. 130); supporting §4.7, catalog/TOC p. 161 (supplied PDF p. 162; running header p. 153).",
+            "library_file_id": "file_00000000ef94820e8f9ae0718efd9071"
+          },
+          "supporting_sources": [
+            {
+              "author": "LEWIS, Edward V.",
+              "title": "Principles of Naval Architecture, Volume II",
+              "edition": "2nd Revision, 1988",
+              "locator": "Chapter VI, §4.7, catalog/TOC p. 161 (supplied PDF p. 162; running header p. 153).",
+              "library_file_id": "file_00000000ef94820e8f9ae0718efd9071"
+            }
+          ],
+          "related_ids_checked": [
+            "MAN-092",
+            "MAN-1073",
+            "MAN-1127"
+          ],
+          "fields_reviewed": [
+            "enunciado",
+            "alternativas",
+            "gabarito",
+            "justificativa",
+            "obra",
+            "edição",
+            "capítulo",
+            "seção",
+            "página",
+            "taxonomia",
+            "módulo",
+            "topic_code",
+            "camada servida",
+            "catálogo",
+            "duplicidade"
+          ],
+          "result": "reviewed-and-corrected",
+          "source_evidence": "§1.4 define o coeficiente quase propulsivo como P_E/P_D; §4.7 o decompõe em η_H × η_R × η_O. A eficiência de transmissão do eixo é fator separado."
+        }
+      }
+    },
+    {
+      "id": "MAN-1020",
+      "subject": "Manobrabilidade do Navio",
+      "module": "2. Propulsão do navio e propulsores",
+      "topic_code": "2.20",
+      "topic": "Propulsores contra-rotativos",
+      "difficulty": "Difícil",
+      "style": "Conceitual",
+      "question": "Em um conjunto de propulsores contra-rotativos coaxiais, por que o propulsor de ré costuma ter diâmetro menor e qual é o resultado ideal do escoamento após o segundo rotor?",
+      "options": [
+        {
+          "key": "A",
+          "text": "Porque o propulsor de ré deve operar fora da esteira do primeiro; o ideal é aumentar a rotação residual."
+        },
+        {
+          "key": "B",
+          "text": "Porque ambos os rotores giram no mesmo sentido e o segundo precisa compensar o passo."
+        },
+        {
+          "key": "C",
+          "text": "Porque o segundo rotor deve ter diâmetro maior para desacelerar o escoamento axial."
+        },
+        {
+          "key": "D",
+          "text": "Porque a finalidade é eliminar o empuxo axial e manter apenas o torque."
+        },
+        {
+          "key": "E",
+          "text": "Porque o jato do primeiro rotor se contrai; o segundo rotor menor se ajusta a essa esteira e, idealmente, remove a rotação residual do escoamento."
+        }
+      ],
+      "correct_answer": "E",
+      "explanation": "A alternativa E está correta. Em propulsores contra-rotativos, os eixos são coaxiais e giram em sentidos opostos para recuperar parte da energia rotacional da esteira do primeiro rotor. Como o jato se contrai, o propulsor de ré deve ter diâmetro menor; idealmente, não resta rotação no escoamento após o segundo rotor. A–D contradizem a disposição ou o objetivo descritos na fonte.",
+      "source": {
+        "author": "LEWIS, Edward V.",
+        "title": "Principles of Naval Architecture, Volume II",
+        "edition": "2nd Revision, 1988",
+        "locator": "Chapter VI, §10.7, catalog/TOC pp. 240–242 (supplied PDF pp. 240–242; running headers pp. 231–233)."
+      },
+      "tags": [
+        "Propulsão do navio e propulsores",
+        "Propulsores contra-rotativos",
+        "propulsores contra-rotativos",
+        "manobrabilidade",
+        "pna-v2",
+        "pna-v2::ch6-s10",
+        "propulsores-contra-rotativos",
+        "pscpp-style-v5",
+        "formato-pscpp-conceitual-v5"
+      ],
+      "taxonomy": {
+        "subject_id": "I",
+        "subject_slug": "manobrabilidade",
+        "bibliography_id": "pna-v2",
+        "chapter_id": "pna-v2::ch6-s10",
+        "topic_id": "I-pna-v2-ch6-s10-2-20-propulsores-contra-rotativos",
+        "subtopic_id": null
+      },
+      "tracking": {
+        "subject_slug": "manobrabilidade",
+        "work": {
+          "id": "pna-v2",
+          "title": "LEWIS — Principles of Naval Architecture, Volume II",
+          "author": "LEWIS, Edward V."
+        },
+        "chapter": {
+          "id": "pna-v2::ch6-s10",
+          "number": "ch6-s10",
+          "title": "Chapter VI – Propulsion — Section 10: Other propulsion devices",
+          "label": "Chapter VI – Propulsion — Section 10: Other propulsion devices"
+        },
+        "section": "Chapter VI — §10.7",
+        "module": "2. Propulsão do navio e propulsores",
+        "topic": {
+          "id": "I-pna-v2-ch6-s10-2-20-propulsores-contra-rotativos",
+          "title": "Propulsores contra-rotativos"
+        }
+      },
+      "question_type": "Conceitual",
+      "provenance": {
+        "method": "individual-source-audit",
+        "rewrite_reason": "stem-options-explanation-and-source-locator-correction",
+        "source_audit": {
+          "audit_id": "PSCPP-MAN-136",
+          "reviewed_on": "2026-12-02",
+          "baseline_main_sha": "871d945f866afd96693c5d98e23dc1d5319845b9",
+          "canonical_blob_sha": "7d91a960b5901e1595e723d0382ddd3693616a62",
+          "prior_served_layer": "canonical",
+          "prior_effective_record_sha256": "2a33f3399371903560f27ea78ff08ab0efbbc5807ea3467138c7120d520b7a1d",
+          "primary_source": {
+            "author": "LEWIS, Edward V.",
+            "title": "Principles of Naval Architecture, Volume II",
+            "edition": "2nd Revision, 1988",
+            "locator": "Chapter VI, §10.7, catalog/TOC pp. 240–242 (supplied PDF pp. 240–242; running headers pp. 231–233).",
+            "library_file_id": "file_00000000ef94820e8f9ae0718efd9071"
+          },
+          "supporting_sources": [],
+          "related_ids_checked": [
+            "MAN-318",
+            "MAN-371",
+            "MAN-373"
+          ],
+          "fields_reviewed": [
+            "enunciado",
+            "alternativas",
+            "gabarito",
+            "justificativa",
+            "obra",
+            "edição",
+            "capítulo",
+            "seção",
+            "página",
+            "taxonomia",
+            "módulo",
+            "topic_code",
+            "camada servida",
+            "catálogo",
+            "duplicidade"
+          ],
+          "result": "reviewed-and-corrected",
+          "source_evidence": "§10.7 descreve propulsores contra-rotativos coaxiais; o propulsor de ré é menor para trabalhar na esteira contraída e, idealmente, remove a rotação residual do escoamento."
+        }
+      }
+    }
+  ]
+}
