@@ -1,0 +1,1848 @@
+{
+  "schema": "estibordo-question-editorial-overrides/v1",
+  "audit": {
+    "id": "PSCPP-MAN-135",
+    "bank": "manobrabilidade",
+    "lot": 135,
+    "reviewed_on": "2026-12-02",
+    "baseline_main_sha": "d37d864bbac21bf4c06e104410184bac91054089",
+    "canonical_path": "data/questions/manobrabilidade.json",
+    "canonical_blob_sha": "7d91a960b5901e1595e723d0382ddd3693616a62",
+    "prior_restoration_path": "data/question-restorations/manobrabilidade-05.json",
+    "prior_restoration_blob_sha": "fb481e920ac5bf678172a4759ca9b6c689f7ae86",
+    "serving_loader_path": "lib/question-restorations.js",
+    "serving_loader_blob_sha": "d80247bd7ad93125d7266bf616c5330f8eb2e041",
+    "bibliography_path": "data/study/bibliography.js",
+    "bibliography_blob_sha": "21c75f90d33a4355ba632d4c9244a2e94b192b90",
+    "effective_record_hash_algorithm": "SHA-256 of UTF-8 JSON.stringify(record) parsed from main; original property order preserved",
+    "sources": [
+      {
+        "file": "LARSSON C. Ship resistance and flow..pdf",
+        "library_file_id": "file_00000000511c820ea31acd96d6b1771c",
+        "title": "Ship Resistance and Flow",
+        "edition": "2010"
+      },
+      {
+        "file": "Naval Shiphandling.pdf",
+        "library_file_id": "file_000000000f84820eb81fc2f39af35ba5",
+        "title": "Naval Shiphandling",
+        "edition": "4th ed., 1975"
+      },
+      {
+        "file": "PracticalShipHydrodynamics.pdf",
+        "library_file_id": "file_000000003f94820eb2c89dfffc5f4fee",
+        "title": "Practical Ship Hydrodynamics",
+        "edition": "2nd ed., 2012"
+      }
+    ],
+    "current_effective_records": [
+      {
+        "id": "MAN-993",
+        "current_layer": "manobrabilidade-05",
+        "canonical_record_sha256": "d3709aa45f1274e351185cb0a88b85352b0044b30c80c4e93edd329fdd5d0dd5",
+        "prior_effective_record_sha256": "578773192f12274bdd4a76d0a47e97fbab56055d87991d57f611b39890cc7c57",
+        "prior_served_topic": "Resistência viscosa de pressão",
+        "canonical_topic": "Camada limite",
+        "canonical_answer": "D",
+        "active_before_explicitly": true,
+        "source_locator": "Chapter 6, §§6.2.1–6.2.3, pp. 51–53; §6.7.1, p. 64.",
+        "override_record_sha256": "f79a809b68d8df4b5c569ac8b1e7a28e0fe14a6f7b27edf63f2768df9100ada2"
+      },
+      {
+        "id": "MAN-994",
+        "current_layer": "manobrabilidade-05",
+        "canonical_record_sha256": "7ed67bfdfb629e5e9f05ccf836206eece9a804fc2a547a1f92532b9cda316ba7",
+        "prior_effective_record_sha256": "b81d56c6d3ee6230cb95d65ec47096531e1418737ef779e6f15000f1a951f2de",
+        "prior_served_topic": "Similaridade de Reynolds",
+        "canonical_topic": "Número de Froude",
+        "canonical_answer": "A",
+        "active_before_explicitly": true,
+        "source_locator": "Chapter 3, §§3.3.1–3.3.2, printed pp. 11–13.",
+        "override_record_sha256": "c771b9c60a75a880261466dec30444a32bfac85b6533b2706d657be046da6d6e"
+      },
+      {
+        "id": "MAN-995",
+        "current_layer": "manobrabilidade-05",
+        "canonical_record_sha256": "b72bf91768690d30758e7b04ba36a47fbc951f6a41c1346b45af09ae50e56db5",
+        "prior_effective_record_sha256": "db2f97187a38aee35bf2e2459df68a7504bbde635c00ee7b09979603d26b6bd1",
+        "prior_served_topic": "Similaridade de Froude",
+        "canonical_topic": "Similitude de modelos",
+        "canonical_answer": "C",
+        "active_before_explicitly": true,
+        "source_locator": "Chapter 3, §3.1, printed p. 10; §§3.3.1–3.3.2, pp. 11–13.",
+        "override_record_sha256": "6b9f38c968aa199e6ad10b5f2e09ca591c9fa02b7906933db95c9ea5588a5a4f"
+      },
+      {
+        "id": "MAN-996",
+        "current_layer": "manobrabilidade-05",
+        "canonical_record_sha256": "0de83f45cbe000f6835dd88867942507dbbdb4a93230602231bcb13abbeb4b7f",
+        "prior_effective_record_sha256": "f3e1404ebf2d689bb4cba4ce00fedb079b4d38175e8001b7fe8e8d47ace53849",
+        "prior_served_topic": "Ensaios de resistência",
+        "canonical_topic": "Ensaio de resistência",
+        "canonical_answer": "B",
+        "active_before_explicitly": true,
+        "source_locator": "Chapter 8, §8.2.1, pp. 99–100.",
+        "override_record_sha256": "d24733b220ba23f5ab151529cf718039fefdc26fc07a26a660ae751ea45a9862"
+      },
+      {
+        "id": "MAN-997",
+        "current_layer": "manobrabilidade-05",
+        "canonical_record_sha256": "0e746b1257ec3ccfb34635d890d5983f9a76deef73bad73f1cd0e74101ecde3d",
+        "prior_effective_record_sha256": "8320df5b14eba59948cf7c40347275c3ef0a31394fb52a126dfa684a46ca0b2f",
+        "prior_served_topic": "Rugosidade",
+        "canonical_topic": "Separação do escoamento",
+        "canonical_answer": "D",
+        "active_before_explicitly": true,
+        "source_locator": "Chapter 6, §6.4.4, p. 60; §6.6.2, pp. 62–64.",
+        "override_record_sha256": "c15d8101b6dd11d2067f2c87ee39abc2dea2294d0cabbe534fb40779d3c9066f"
+      },
+      {
+        "id": "MAN-998",
+        "current_layer": "manobrabilidade-05",
+        "canonical_record_sha256": "44a545ca5923370fe0297b98f216e95dac6b80a875b51c151418ccf2e484ba44",
+        "prior_effective_record_sha256": "b427edf5af8a282a5d2a40056fba7358a23cd77ba20803498e10026cfcfe439d",
+        "prior_served_topic": "Apêndices",
+        "canonical_topic": "Apêndices",
+        "canonical_answer": "D",
+        "active_before_explicitly": true,
+        "source_locator": "Chapter 4, §4.2, printed p. 16; Chapter 7, §§7.2.1–7.2.2, pp. 82–90.",
+        "override_record_sha256": "89eba508d2e9ab9ee34b15ea962502550165e20cf319c648536139f998217767"
+      },
+      {
+        "id": "MAN-999",
+        "current_layer": "manobrabilidade-05",
+        "canonical_record_sha256": "f2296ce7613d6e538cba59343a60e261efff885cf6693a8d38af7e1198e7dc2b",
+        "prior_effective_record_sha256": "f365869ff03989d9481b8a51119104f2c96d53119f15f454cadde89a5144007e",
+        "prior_served_topic": "Resistência do ar",
+        "canonical_topic": "Condição de carga e vento",
+        "canonical_answer": "B",
+        "active_before_explicitly": true,
+        "source_locator": "Chapter 2 — Forces Affecting the Ship, Air Resistance and Wind Resistance, printed p. 34.",
+        "override_record_sha256": "5a98dc0c741ec5d77402c4700477f5076ec63a134691b6ae3dd5a88f600af658"
+      },
+      {
+        "id": "MAN-1000",
+        "current_layer": "manobrabilidade-05",
+        "canonical_record_sha256": "898d4faeaaf90c0a685c6c8023febd59eb4854dd59596020c52230c595a7662e",
+        "prior_effective_record_sha256": "90aedc9800af2c634c1d4fedebddae0fd26f19da691f2051e689640691cdfbf3",
+        "prior_served_topic": "Empuxo do propulsor",
+        "canonical_topic": "Sentido de rotação",
+        "canonical_answer": "A",
+        "active_before_explicitly": true,
+        "source_locator": "Chapter 2, §2.1, printed pp. 41–42.",
+        "override_record_sha256": "e3bb946570f44ade6480bf4fdd15103434221f8d4918262962494a0396f59110"
+      },
+      {
+        "id": "MAN-1001",
+        "current_layer": "canonical",
+        "canonical_record_sha256": "7b291a8a2925e49efe3059c56849190610a6aa4a67f6178068e832621b309648",
+        "prior_effective_record_sha256": "7b291a8a2925e49efe3059c56849190610a6aa4a67f6178068e832621b309648",
+        "prior_served_topic": "Resistência total",
+        "canonical_topic": "Resistência total",
+        "canonical_answer": "A",
+        "active_before_explicitly": true,
+        "source_locator": "Chapter 4, §§4.1.1–4.1.2, printed pp. 13–14; §4.2, p. 16.",
+        "override_record_sha256": "41481dbf66905581e61a1c6acb7c062b352c344de457593509f6193e51cd52bd"
+      },
+      {
+        "id": "MAN-1002",
+        "current_layer": "canonical",
+        "canonical_record_sha256": "403886b5623ba14cd79aaecfd19cc26a341ad65434f3c002b3cc42357c0e2bc5",
+        "prior_effective_record_sha256": "403886b5623ba14cd79aaecfd19cc26a341ad65434f3c002b3cc42357c0e2bc5",
+        "prior_served_topic": "Resistência friccional",
+        "canonical_topic": "Resistência friccional",
+        "canonical_answer": "B",
+        "active_before_explicitly": true,
+        "source_locator": "Chapter 6, §6.2.1, printed pp. 51–52; §6.3.4, pp. 56–57.",
+        "override_record_sha256": "dd0c399d8f8ecd1a0e12aa70c90853590e09ff0f15984fd89cbb63be3ed355f0"
+      },
+      {
+        "id": "MAN-1003",
+        "current_layer": "canonical",
+        "canonical_record_sha256": "3a6ba3148a7ebb44c6207882f5fdf71fbaaca3d057fd06e1df4edb80cb54aa02",
+        "prior_effective_record_sha256": "3a6ba3148a7ebb44c6207882f5fdf71fbaaca3d057fd06e1df4edb80cb54aa02",
+        "prior_served_topic": "Resistência de ondas",
+        "canonical_topic": "Resistência de ondas",
+        "canonical_answer": "C",
+        "active_before_explicitly": true,
+        "source_locator": "Chapter 5, §5.5, printed pp. 31–33.",
+        "override_record_sha256": "79a2dd98cc3a2808c0949caef1518de64015cef8accc53a8ebe18159113362fe"
+      },
+      {
+        "id": "MAN-1004",
+        "current_layer": "manobrabilidade-05",
+        "canonical_record_sha256": "abfe26c97255af7d6998fa299223ac6b5852cf226175dffb5cdc11ccba8bda81",
+        "prior_effective_record_sha256": "ec1ad1a91120b20fe41aa305b8ac9c50481af176971499e5313a11caaf9399b5",
+        "prior_served_topic": "Número de Reynolds",
+        "canonical_topic": "Número de Froude",
+        "canonical_answer": "D",
+        "active_before_explicitly": true,
+        "source_locator": "Chapter 3, §3.1, printed p. 10; §3.3.2, pp. 12–13; Chapter 8, §8.3.1, p. 101.",
+        "override_record_sha256": "85f2c3c8fa0c9caa5a6cd4b3468e49f86fa9167284d3a33385acddce786edc48"
+      },
+      {
+        "id": "MAN-1005",
+        "current_layer": "canonical",
+        "canonical_record_sha256": "893d403917bd8f5b8e72331742273cfcd355f27eab303cd314d9dd0a6a1e1c1f",
+        "prior_effective_record_sha256": "893d403917bd8f5b8e72331742273cfcd355f27eab303cd314d9dd0a6a1e1c1f",
+        "prior_served_topic": "Número de Froude",
+        "canonical_topic": "Número de Froude",
+        "canonical_answer": "E",
+        "active_before_explicitly": true,
+        "source_locator": "Chapter 3, §§3.3.1–3.3.2, printed pp. 11–13.",
+        "override_record_sha256": "6139dbb86e87a905e8819b776d41f0a0f8426c632b4808d83cefcb05860c184e"
+      },
+      {
+        "id": "MAN-1006",
+        "current_layer": "canonical",
+        "canonical_record_sha256": "56bd6fdf5734c72ce2b9436a6b7cac0068ee38f3c695560889b1391dafeeb220",
+        "prior_effective_record_sha256": "56bd6fdf5734c72ce2b9436a6b7cac0068ee38f3c695560889b1391dafeeb220",
+        "prior_served_topic": "Similitude de modelos",
+        "canonical_topic": "Similitude de modelos",
+        "canonical_answer": "A",
+        "active_before_explicitly": true,
+        "source_locator": "Chapter 8, §8.3.1, printed p. 101 (VM = VS√(LM/LS)); Chapter 3, §§3.3.1–3.3.2, pp. 11–13.",
+        "override_record_sha256": "5026a307e309aa94e2645c196b547aa5a089d60f8adf6358a544d14fee2a8032"
+      }
+    ],
+    "invariants": {
+      "ids_preserved": true,
+      "canonical_correct_answers_preserved": true,
+      "topic_code_preserved": true,
+      "taxonomy_preserved": true,
+      "module_preserved": true,
+      "explicit_activity_states_preserved": true,
+      "no_quarantine_reactivated": true,
+      "user_data_changed": false,
+      "separate_simulado_pscpp_bank_changed": false
+    }
+  },
+  "questions": [
+    {
+      "id": "MAN-993",
+      "subject": "Manobrabilidade do Navio",
+      "module": "1. Resistência do navio e métodos de obtenção",
+      "topic": "Camada limite",
+      "difficulty": "Difícil",
+      "style": "Assertivas I–IV",
+      "question_type": "Assertivas I–IV",
+      "taxonomy": {
+        "subject_id": "I",
+        "subject_slug": "manobrabilidade",
+        "bibliography_id": "larsson-resistance",
+        "chapter_id": "larsson-resistance::ch6",
+        "topic_id": "I-larsson-resistance-ch6-1-8-camada-limite",
+        "subtopic_id": null
+      },
+      "tracking": {
+        "subject_slug": "manobrabilidade",
+        "work": {
+          "id": "larsson-resistance",
+          "title": "LARSSON & RAVEN — Ship Resistance and Flow",
+          "author": "LARSSON, Lars; RAVEN, Hoyte C."
+        },
+        "chapter": {
+          "id": "larsson-resistance::ch6",
+          "number": "ch6",
+          "title": "Chapter 6",
+          "label": "Chapter 6"
+        },
+        "section": "Chapter 6 — §§6.2.1–6.2.3; §6.7.1.",
+        "module": "1. Resistência do navio e métodos de obtenção",
+        "topic": {
+          "id": "I-larsson-resistance-ch6-1-8-camada-limite",
+          "title": "Camada limite"
+        }
+      },
+      "source": {
+        "author": "LARSSON, Lars; RAVEN, Hoyte C.",
+        "title": "Ship Resistance and Flow",
+        "edition": "2010",
+        "locator": "Chapter 6, §§6.2.1–6.2.3, pp. 51–53; §6.7.1, p. 64."
+      },
+      "tags": [
+        "Resistência do navio e métodos de obtenção",
+        "Camada limite",
+        "camada limite",
+        "manobrabilidade",
+        "larsson-resistance",
+        "larsson-resistance::ch6",
+        "camada-limite",
+        "pscpp-style-v5",
+        "formato-pscpp-assertivas-v5"
+      ],
+      "provenance": {
+        "method": "individual-source-audit",
+        "derived_from_question_ids": [
+          "MAN-2952",
+          "MAN-3006",
+          "MAN-3108",
+          "MAN-3162"
+        ],
+        "benchmark": "PSCPP/DPC 2006, 2008, 2011, 2012 e 2023",
+        "replaces_question_id": "MAN-993",
+        "rewrite_reason": "residual-medium-quality-v5",
+        "source_audit": {
+          "audit_id": "PSCPP-MAN-135",
+          "reviewed_on": "2026-12-02",
+          "baseline_main_sha": "d37d864bbac21bf4c06e104410184bac91054089",
+          "canonical_blob_sha": "7d91a960b5901e1595e723d0382ddd3693616a62",
+          "prior_served_layer": "data/question-restorations/manobrabilidade-05.json",
+          "prior_effective_record_sha256": "578773192f12274bdd4a76d0a47e97fbab56055d87991d57f611b39890cc7c57",
+          "primary_source": {
+            "author": "LARSSON, Lars; RAVEN, Hoyte C.",
+            "title": "Ship Resistance and Flow",
+            "edition": "2010",
+            "locator": "Chapter 6, §§6.2.1–6.2.3, pp. 51–53; §6.7.1, p. 64."
+          },
+          "supporting_sources": [],
+          "fields_reviewed": [
+            "enunciado",
+            "alternativas",
+            "gabarito",
+            "justificativa",
+            "localizador",
+            "taxonomia",
+            "módulo",
+            "topic_code",
+            "camada servida",
+            "correspondência com catálogo"
+          ],
+          "result": "reviewed-and-corrected"
+        }
+      },
+      "topic_code": "PSCPP.V5.AST.00175",
+      "question": "Sobre a camada limite que se desenvolve ao longo do casco de um navio em movimento, analise as afirmativas:\nI) Os efeitos viscosos são desprezíveis junto à superfície do casco, onde a velocidade do fluido é igual à do escoamento externo.\nII) A espessura da camada limite tem a mesma ordem de grandeza do comprimento do navio.\nIII) Os gradientes de velocidade na camada limite produzem tensões de cisalhamento viscosas.\nIV) A camada limite e a esteira viscosa associada participam da resistência viscosa do navio.",
+      "options": [
+        {
+          "key": "A",
+          "text": "Apenas as afirmativas I e II são verdadeiras."
+        },
+        {
+          "key": "B",
+          "text": "Apenas as afirmativas I e III são verdadeiras."
+        },
+        {
+          "key": "C",
+          "text": "Apenas as afirmativas II e IV são verdadeiras."
+        },
+        {
+          "key": "D",
+          "text": "Apenas as afirmativas III e IV são verdadeiras."
+        },
+        {
+          "key": "E",
+          "text": "As afirmativas I, II, III e IV são verdadeiras."
+        }
+      ],
+      "correct_answer": "D",
+      "explanation": "I e II são falsas: a condição de não deslizamento e os gradientes de velocidade tornam os efeitos viscosos importantes junto à parede, e a camada limite é fina em relação às dimensões longitudinais do casco. III e IV são verdadeiras: os gradientes geram cisalhamento e a camada limite, juntamente com a esteira, integra o escoamento viscoso responsável pela resistência viscosa. Portanto, somente III e IV são verdadeiras (D)."
+    },
+    {
+      "id": "MAN-994",
+      "subject": "Manobrabilidade do Navio",
+      "module": "1. Resistência do navio e métodos de obtenção",
+      "topic": "Número de Froude",
+      "difficulty": "Difícil",
+      "style": "Sequência V/F",
+      "question_type": "Sequência V/F",
+      "taxonomy": {
+        "subject_id": "I",
+        "subject_slug": "manobrabilidade",
+        "bibliography_id": "larsson-resistance",
+        "chapter_id": "larsson-resistance::ch3",
+        "topic_id": "I-larsson-resistance-ch3-1-5-numero-de-froude",
+        "subtopic_id": null
+      },
+      "tracking": {
+        "subject_slug": "manobrabilidade",
+        "work": {
+          "id": "larsson-resistance",
+          "title": "LARSSON & RAVEN — Ship Resistance and Flow",
+          "author": "LARSSON, Lars; RAVEN, Hoyte C."
+        },
+        "chapter": {
+          "id": "larsson-resistance::ch3",
+          "number": "ch3",
+          "title": "Chapter 3",
+          "label": "Chapter 3"
+        },
+        "section": "Chapter 3 — §§3.3.1–3.3.2.",
+        "module": "1. Resistência do navio e métodos de obtenção",
+        "topic": {
+          "id": "I-larsson-resistance-ch3-1-5-numero-de-froude",
+          "title": "Número de Froude"
+        }
+      },
+      "source": {
+        "author": "LARSSON, Lars; RAVEN, Hoyte C.",
+        "title": "Ship Resistance and Flow",
+        "edition": "2010",
+        "locator": "Chapter 3, §§3.3.1–3.3.2, printed pp. 11–13."
+      },
+      "tags": [
+        "Resistência do navio e métodos de obtenção",
+        "Número de Froude",
+        "número de froude",
+        "manobrabilidade",
+        "larsson-resistance",
+        "larsson-resistance::ch3",
+        "numero-de-froude",
+        "pscpp-style-v5",
+        "formato-pscpp-vf-v5"
+      ],
+      "provenance": {
+        "method": "individual-source-audit",
+        "derived_from_question_ids": [
+          "MAN-2679",
+          "MAN-2733",
+          "MAN-2787",
+          "MAN-2841"
+        ],
+        "benchmark": "PSCPP/DPC 2006, 2008, 2011, 2012 e 2023",
+        "replaces_question_id": "MAN-994",
+        "rewrite_reason": "residual-medium-quality-v5",
+        "source_audit": {
+          "audit_id": "PSCPP-MAN-135",
+          "reviewed_on": "2026-12-02",
+          "baseline_main_sha": "d37d864bbac21bf4c06e104410184bac91054089",
+          "canonical_blob_sha": "7d91a960b5901e1595e723d0382ddd3693616a62",
+          "prior_served_layer": "data/question-restorations/manobrabilidade-05.json",
+          "prior_effective_record_sha256": "b81d56c6d3ee6230cb95d65ec47096531e1418737ef779e6f15000f1a951f2de",
+          "primary_source": {
+            "author": "LARSSON, Lars; RAVEN, Hoyte C.",
+            "title": "Ship Resistance and Flow",
+            "edition": "2010",
+            "locator": "Chapter 3, §§3.3.1–3.3.2, printed pp. 11–13."
+          },
+          "supporting_sources": [],
+          "fields_reviewed": [
+            "enunciado",
+            "alternativas",
+            "gabarito",
+            "justificativa",
+            "localizador",
+            "taxonomia",
+            "módulo",
+            "topic_code",
+            "camada servida",
+            "correspondência com catálogo"
+          ],
+          "result": "reviewed-and-corrected"
+        }
+      },
+      "topic_code": "PSCPP.V5.VF.00176",
+      "question": "Considere as proposições sobre o número de Froude e assinale a sequência correta de verdadeiro (V) ou falso (F):\nI) O número de Froude, Fn = V/√(gL), relaciona os efeitos de inércia e gravidade.\nII) A igualdade do número de Froude entre modelo e navio é o critério prático para reproduzir a escala dos fenômenos de ondas na superfície livre.\nIII) O número de Froude contém a viscosidade cinemática do fluido em sua definição.\nIV) Em modelos geometricamente reduzidos, a igualdade de Froude exige a mesma velocidade do navio em escala real.",
+      "options": [
+        {
+          "key": "A",
+          "text": "( V ) ( V ) ( F ) ( F )"
+        },
+        {
+          "key": "B",
+          "text": "( V ) ( F ) ( V ) ( F )"
+        },
+        {
+          "key": "C",
+          "text": "( F ) ( V ) ( F ) ( V )"
+        },
+        {
+          "key": "D",
+          "text": "( F ) ( F ) ( V ) ( V )"
+        },
+        {
+          "key": "E",
+          "text": "( V ) ( V ) ( V ) ( V )"
+        }
+      ],
+      "correct_answer": "A",
+      "explanation": "I e II são verdadeiras: Fn compara inércia e gravidade e, em presença de superfície livre, sua igualdade é necessária para a semelhança do padrão de ondas. III é falsa porque a viscosidade cinemática entra no número de Reynolds. IV é falsa porque, para manter Fn em escala geométrica reduzida, a velocidade do modelo também deve ser reduzida. Sequência V–V–F–F (A)."
+    },
+    {
+      "id": "MAN-995",
+      "subject": "Manobrabilidade do Navio",
+      "module": "1. Resistência do navio e métodos de obtenção",
+      "topic": "Similitude de modelos",
+      "difficulty": "Difícil",
+      "style": "Assinale a incorreta",
+      "question_type": "Assinale a incorreta",
+      "taxonomy": {
+        "subject_id": "I",
+        "subject_slug": "manobrabilidade",
+        "bibliography_id": "larsson-resistance",
+        "chapter_id": "larsson-resistance::ch3",
+        "topic_id": "I-larsson-resistance-ch3-1-6-similitude-de-modelos",
+        "subtopic_id": null
+      },
+      "tracking": {
+        "subject_slug": "manobrabilidade",
+        "work": {
+          "id": "larsson-resistance",
+          "title": "LARSSON & RAVEN — Ship Resistance and Flow",
+          "author": "LARSSON, Lars; RAVEN, Hoyte C."
+        },
+        "chapter": {
+          "id": "larsson-resistance::ch3",
+          "number": "ch3",
+          "title": "Chapter 3",
+          "label": "Chapter 3"
+        },
+        "section": "Chapter 3 — §3.1; §§3.3.1–3.3.2.",
+        "module": "1. Resistência do navio e métodos de obtenção",
+        "topic": {
+          "id": "I-larsson-resistance-ch3-1-6-similitude-de-modelos",
+          "title": "Similitude de modelos"
+        }
+      },
+      "source": {
+        "author": "LARSSON, Lars; RAVEN, Hoyte C.",
+        "title": "Ship Resistance and Flow",
+        "edition": "2010",
+        "locator": "Chapter 3, §3.1, printed p. 10; §§3.3.1–3.3.2, pp. 11–13."
+      },
+      "tags": [
+        "Resistência do navio e métodos de obtenção",
+        "Similitude de modelos",
+        "similitude de modelos",
+        "manobrabilidade",
+        "larsson-resistance",
+        "larsson-resistance::ch3",
+        "similitude-de-modelos",
+        "pscpp-style-v5",
+        "formato-pscpp-incorreta-v5"
+      ],
+      "provenance": {
+        "method": "individual-source-audit",
+        "derived_from_question_ids": [
+          "MAN-2788",
+          "MAN-2842",
+          "MAN-2896",
+          "MAN-2950",
+          "MAN-3004"
+        ],
+        "benchmark": "PSCPP/DPC 2006, 2008, 2011, 2012 e 2023",
+        "replaces_question_id": "MAN-995",
+        "rewrite_reason": "residual-medium-quality-v5",
+        "source_audit": {
+          "audit_id": "PSCPP-MAN-135",
+          "reviewed_on": "2026-12-02",
+          "baseline_main_sha": "d37d864bbac21bf4c06e104410184bac91054089",
+          "canonical_blob_sha": "7d91a960b5901e1595e723d0382ddd3693616a62",
+          "prior_served_layer": "data/question-restorations/manobrabilidade-05.json",
+          "prior_effective_record_sha256": "db2f97187a38aee35bf2e2459df68a7504bbde635c00ee7b09979603d26b6bd1",
+          "primary_source": {
+            "author": "LARSSON, Lars; RAVEN, Hoyte C.",
+            "title": "Ship Resistance and Flow",
+            "edition": "2010",
+            "locator": "Chapter 3, §3.1, printed p. 10; §§3.3.1–3.3.2, pp. 11–13."
+          },
+          "supporting_sources": [],
+          "fields_reviewed": [
+            "enunciado",
+            "alternativas",
+            "gabarito",
+            "justificativa",
+            "localizador",
+            "taxonomia",
+            "módulo",
+            "topic_code",
+            "camada servida",
+            "correspondência com catálogo"
+          ],
+          "result": "reviewed-and-corrected"
+        }
+      },
+      "topic_code": "PSCPP.V5.INC.00177",
+      "question": "Em ensaios de resistência de modelos de navios, considerando a similitude geométrica e dinâmica, assinale a alternativa INCORRETA:",
+      "options": [
+        {
+          "key": "A",
+          "text": "A similitude geométrica exige que as dimensões correspondentes do modelo e do navio mantenham a mesma proporção."
+        },
+        {
+          "key": "B",
+          "text": "A igualdade do número de Froude é empregada para reproduzir os efeitos de gravidade sobre a superfície livre e o padrão de ondas."
+        },
+        {
+          "key": "C",
+          "text": "Com o mesmo fluido e escala geométrica, é possível igualar simultaneamente os números de Reynolds e de Froude ajustando apenas a velocidade do modelo."
+        },
+        {
+          "key": "D",
+          "text": "Na prática, a resistência associada às ondas é escalada pelo critério de Froude, enquanto a parcela viscosa exige correção para a diferença de Reynolds."
+        },
+        {
+          "key": "E",
+          "text": "Em geral, com o mesmo fluido e escala geométrica, não se consegue satisfazer simultaneamente as condições de Reynolds e Froude por uma única escolha de velocidade."
+        }
+      ],
+      "correct_answer": "C",
+      "explanation": "A alternativa C é a incorreta. Com fluido e escala geométrica fixos, uma única velocidade de ensaio não permite igualar simultaneamente Reynolds e Froude: a igualdade de Froude requer velocidade de modelo menor, enquanto a igualdade de Reynolds exigiria velocidade maior. As demais alternativas descrevem a similitude geométrica e a prática de extrapolação por Froude com correção viscosa."
+    },
+    {
+      "id": "MAN-996",
+      "subject": "Manobrabilidade do Navio",
+      "module": "1. Resistência do navio e métodos de obtenção",
+      "topic": "Ensaio de resistência",
+      "difficulty": "Difícil",
+      "style": "Assertivas I–IV",
+      "question_type": "Assertivas I–IV",
+      "taxonomy": {
+        "subject_id": "I",
+        "subject_slug": "manobrabilidade",
+        "bibliography_id": "larsson-resistance",
+        "chapter_id": "larsson-resistance::ch8",
+        "topic_id": "I-larsson-resistance-ch8-1-10-ensaio-de-resistencia",
+        "subtopic_id": null
+      },
+      "tracking": {
+        "subject_slug": "manobrabilidade",
+        "work": {
+          "id": "larsson-resistance",
+          "title": "LARSSON & RAVEN — Ship Resistance and Flow",
+          "author": "LARSSON, Lars; RAVEN, Hoyte C."
+        },
+        "chapter": {
+          "id": "larsson-resistance::ch8",
+          "number": "ch8",
+          "title": "Chapter 8",
+          "label": "Chapter 8"
+        },
+        "section": "Chapter 8 — §8.2.1.",
+        "module": "1. Resistência do navio e métodos de obtenção",
+        "topic": {
+          "id": "I-larsson-resistance-ch8-1-10-ensaio-de-resistencia",
+          "title": "Ensaio de resistência"
+        }
+      },
+      "source": {
+        "author": "LARSSON, Lars; RAVEN, Hoyte C.",
+        "title": "Ship Resistance and Flow",
+        "edition": "2010",
+        "locator": "Chapter 8, §8.2.1, pp. 99–100."
+      },
+      "tags": [
+        "Resistência do navio e métodos de obtenção",
+        "Ensaio de resistência",
+        "ensaio de resistência",
+        "manobrabilidade",
+        "larsson-resistance",
+        "larsson-resistance::ch8",
+        "ensaio-de-resistencia",
+        "pscpp-style-v5",
+        "formato-pscpp-assertivas-v5"
+      ],
+      "provenance": {
+        "method": "individual-source-audit",
+        "derived_from_question_ids": [
+          "MAN-2630",
+          "MAN-2737",
+          "MAN-2792",
+          "MAN-2899"
+        ],
+        "benchmark": "PSCPP/DPC 2006, 2008, 2011, 2012 e 2023",
+        "replaces_question_id": "MAN-996",
+        "rewrite_reason": "residual-medium-quality-v5",
+        "source_audit": {
+          "audit_id": "PSCPP-MAN-135",
+          "reviewed_on": "2026-12-02",
+          "baseline_main_sha": "d37d864bbac21bf4c06e104410184bac91054089",
+          "canonical_blob_sha": "7d91a960b5901e1595e723d0382ddd3693616a62",
+          "prior_served_layer": "data/question-restorations/manobrabilidade-05.json",
+          "prior_effective_record_sha256": "f3e1404ebf2d689bb4cba4ce00fedb079b4d38175e8001b7fe8e8d47ace53849",
+          "primary_source": {
+            "author": "LARSSON, Lars; RAVEN, Hoyte C.",
+            "title": "Ship Resistance and Flow",
+            "edition": "2010",
+            "locator": "Chapter 8, §8.2.1, pp. 99–100."
+          },
+          "supporting_sources": [],
+          "fields_reviewed": [
+            "enunciado",
+            "alternativas",
+            "gabarito",
+            "justificativa",
+            "localizador",
+            "taxonomia",
+            "módulo",
+            "topic_code",
+            "camada servida",
+            "correspondência com catálogo"
+          ],
+          "result": "reviewed-and-corrected"
+        }
+      },
+      "topic_code": "PSCPP.V5.AST.00178",
+      "question": "Sobre o ensaio de resistência em tanque de provas, analise as afirmativas:\nI) O ensaio de resistência costuma ser o primeiro ensaio realizado com o modelo e fornece dados para estimar a resistência do navio em escala real.\nII) Durante o ensaio, o modelo fica livre para guinar, pois a força de reboque deve incluir a resistência de guinada.\nIII) Em cada corrida, registram-se a velocidade do carro de reboque e a força de resistência; também podem ser medidos o afundamento e o trim do modelo.\nIV) Para um mesmo deslocamento e trim, basta uma única corrida, pois a resistência não precisa ser observada em diferentes velocidades.",
+      "options": [
+        {
+          "key": "A",
+          "text": "Apenas as afirmativas I e II são verdadeiras."
+        },
+        {
+          "key": "B",
+          "text": "Apenas as afirmativas I e III são verdadeiras."
+        },
+        {
+          "key": "C",
+          "text": "Apenas as afirmativas II e IV são verdadeiras."
+        },
+        {
+          "key": "D",
+          "text": "Apenas as afirmativas III e IV são verdadeiras."
+        },
+        {
+          "key": "E",
+          "text": "As afirmativas I, II, III e IV são verdadeiras."
+        }
+      ],
+      "correct_answer": "B",
+      "explanation": "I e III são verdadeiras: o ensaio de resistência é normalmente o primeiro ensaio do modelo, e as corridas registram velocidade e força de reboque, frequentemente acompanhadas de medições de afundamento e trim. II é falsa porque guinada é impedida por guias; IV é falsa porque são feitas várias corridas em velocidades diferentes para obter a curva resistência–velocidade. Alternativa B."
+    },
+    {
+      "id": "MAN-997",
+      "subject": "Manobrabilidade do Navio",
+      "module": "1. Resistência do navio e métodos de obtenção",
+      "topic": "Separação do escoamento",
+      "difficulty": "Difícil",
+      "style": "Sequência V/F",
+      "question_type": "Sequência V/F",
+      "taxonomy": {
+        "subject_id": "I",
+        "subject_slug": "manobrabilidade",
+        "bibliography_id": "larsson-resistance",
+        "chapter_id": "larsson-resistance::ch6",
+        "topic_id": "I-larsson-resistance-ch6-1-7-separacao-do-escoamento",
+        "subtopic_id": null
+      },
+      "tracking": {
+        "subject_slug": "manobrabilidade",
+        "work": {
+          "id": "larsson-resistance",
+          "title": "LARSSON & RAVEN — Ship Resistance and Flow",
+          "author": "LARSSON, Lars; RAVEN, Hoyte C."
+        },
+        "chapter": {
+          "id": "larsson-resistance::ch6",
+          "number": "ch6",
+          "title": "Chapter 6",
+          "label": "Chapter 6"
+        },
+        "section": "Chapter 6 — §6.4.4; §6.6.2.",
+        "module": "1. Resistência do navio e métodos de obtenção",
+        "topic": {
+          "id": "I-larsson-resistance-ch6-1-7-separacao-do-escoamento",
+          "title": "Separação do escoamento"
+        }
+      },
+      "source": {
+        "author": "LARSSON, Lars; RAVEN, Hoyte C.",
+        "title": "Ship Resistance and Flow",
+        "edition": "2010",
+        "locator": "Chapter 6, §6.4.4, p. 60; §6.6.2, pp. 62–64."
+      },
+      "tags": [
+        "Resistência do navio e métodos de obtenção",
+        "Separação do escoamento",
+        "separação do escoamento",
+        "manobrabilidade",
+        "larsson-resistance",
+        "larsson-resistance::ch6",
+        "separacao-do-escoamento",
+        "pscpp-style-v5",
+        "formato-pscpp-vf-v5"
+      ],
+      "provenance": {
+        "method": "individual-source-audit",
+        "derived_from_question_ids": [
+          "MAN-3491",
+          "MAN-010",
+          "MAN-013",
+          "MAN-463"
+        ],
+        "benchmark": "PSCPP/DPC 2006, 2008, 2011, 2012 e 2023",
+        "replaces_question_id": "MAN-997",
+        "rewrite_reason": "residual-medium-quality-v5",
+        "source_audit": {
+          "audit_id": "PSCPP-MAN-135",
+          "reviewed_on": "2026-12-02",
+          "baseline_main_sha": "d37d864bbac21bf4c06e104410184bac91054089",
+          "canonical_blob_sha": "7d91a960b5901e1595e723d0382ddd3693616a62",
+          "prior_served_layer": "data/question-restorations/manobrabilidade-05.json",
+          "prior_effective_record_sha256": "8320df5b14eba59948cf7c40347275c3ef0a31394fb52a126dfa684a46ca0b2f",
+          "primary_source": {
+            "author": "LARSSON, Lars; RAVEN, Hoyte C.",
+            "title": "Ship Resistance and Flow",
+            "edition": "2010",
+            "locator": "Chapter 6, §6.4.4, p. 60; §6.6.2, pp. 62–64."
+          },
+          "supporting_sources": [],
+          "fields_reviewed": [
+            "enunciado",
+            "alternativas",
+            "gabarito",
+            "justificativa",
+            "localizador",
+            "taxonomia",
+            "módulo",
+            "topic_code",
+            "camada servida",
+            "correspondência com catálogo"
+          ],
+          "result": "reviewed-and-corrected"
+        }
+      },
+      "topic_code": "PSCPP.V5.VF.00179",
+      "question": "Considere as proposições sobre a separação do escoamento na camada limite e assinale a sequência correta de verdadeiro (V) ou falso (F):\nI) A separação do escoamento é um fenômeno que ocorre somente em fluido invíscido.\nII) Um gradiente de pressão adverso acelera o fluido junto à parede e, por isso, impede a separação.\nIII) Um gradiente de pressão adverso pode reduzir a velocidade do escoamento próximo à parede até provocar o descolamento da camada limite.\nIV) A separação pode formar uma esteira e aumentar a resistência de pressão ou de forma do corpo.",
+      "options": [
+        {
+          "key": "A",
+          "text": "( V ) ( V ) ( F ) ( F )"
+        },
+        {
+          "key": "B",
+          "text": "( V ) ( F ) ( V ) ( F )"
+        },
+        {
+          "key": "C",
+          "text": "( F ) ( V ) ( F ) ( V )"
+        },
+        {
+          "key": "D",
+          "text": "( F ) ( F ) ( V ) ( V )"
+        },
+        {
+          "key": "E",
+          "text": "( V ) ( V ) ( V ) ( V )"
+        }
+      ],
+      "correct_answer": "D",
+      "explanation": "I e II são falsas: a separação está ligada ao comportamento viscoso da camada limite, e um gradiente de pressão adverso desacelera — não acelera — o escoamento próximo à parede. III e IV são verdadeiras: o descolamento pode ocorrer sob gradiente adverso e produzir uma esteira com deficiência de pressão, elevando o arrasto de pressão. Sequência F–F–V–V (D)."
+    },
+    {
+      "id": "MAN-998",
+      "subject": "Manobrabilidade do Navio",
+      "module": "1. Resistência do navio e métodos de obtenção",
+      "topic": "Apêndices",
+      "difficulty": "Difícil",
+      "style": "Assertivas I–IV",
+      "question_type": "Assertivas I–IV",
+      "taxonomy": {
+        "subject_id": "I",
+        "subject_slug": "manobrabilidade",
+        "bibliography_id": "larsson-resistance",
+        "chapter_id": "larsson-resistance::ch7",
+        "topic_id": "I-larsson-resistance-ch7-1-9-apendices",
+        "subtopic_id": null
+      },
+      "tracking": {
+        "subject_slug": "manobrabilidade",
+        "work": {
+          "id": "larsson-resistance",
+          "title": "LARSSON & RAVEN — Ship Resistance and Flow",
+          "author": "LARSSON, Lars; RAVEN, Hoyte C."
+        },
+        "chapter": {
+          "id": "larsson-resistance::ch7",
+          "number": "ch7",
+          "title": "Chapter 7",
+          "label": "Chapter 7"
+        },
+        "section": "Chapter 4 — §4.2; Chapter 7 — §§7.2.1–7.2.2.",
+        "module": "1. Resistência do navio e métodos de obtenção",
+        "topic": {
+          "id": "I-larsson-resistance-ch7-1-9-apendices",
+          "title": "Apêndices"
+        }
+      },
+      "source": {
+        "author": "LARSSON, Lars; RAVEN, Hoyte C.",
+        "title": "Ship Resistance and Flow",
+        "edition": "2010",
+        "locator": "Chapter 4, §4.2, printed p. 16; Chapter 7, §§7.2.1–7.2.2, pp. 82–90."
+      },
+      "tags": [
+        "apêndices",
+        "resistência",
+        "manobrabilidade",
+        "larsson-resistance",
+        "larsson-resistance::ch7",
+        "apendices",
+        "pscpp-style-v5",
+        "formato-pscpp-assertivas-v5"
+      ],
+      "provenance": {
+        "method": "individual-source-audit",
+        "derived_from_question_ids": [
+          "MAN-945",
+          "MAN-3688",
+          "MAN-3691",
+          "MAN-3695"
+        ],
+        "benchmark": "PSCPP/DPC 2006, 2008, 2011, 2012 e 2023",
+        "replaces_question_id": "MAN-998",
+        "repair_reason": "duplicate-options-after-v5-generation",
+        "source_audit": {
+          "audit_id": "PSCPP-MAN-135",
+          "reviewed_on": "2026-12-02",
+          "baseline_main_sha": "d37d864bbac21bf4c06e104410184bac91054089",
+          "canonical_blob_sha": "7d91a960b5901e1595e723d0382ddd3693616a62",
+          "prior_served_layer": "data/question-restorations/manobrabilidade-05.json",
+          "prior_effective_record_sha256": "b427edf5af8a282a5d2a40056fba7358a23cd77ba20803498e10026cfcfe439d",
+          "primary_source": {
+            "author": "LARSSON, Lars; RAVEN, Hoyte C.",
+            "title": "Ship Resistance and Flow",
+            "edition": "2010",
+            "locator": "Chapter 4, §4.2, printed p. 16; Chapter 7, §§7.2.1–7.2.2, pp. 82–90."
+          },
+          "supporting_sources": [],
+          "fields_reviewed": [
+            "enunciado",
+            "alternativas",
+            "gabarito",
+            "justificativa",
+            "localizador",
+            "taxonomia",
+            "módulo",
+            "topic_code",
+            "camada servida",
+            "correspondência com catálogo"
+          ],
+          "result": "reviewed-and-corrected"
+        }
+      },
+      "topic_code": "PSCPP.V5.AST.20998",
+      "question": "Sobre a resistência dos apêndices do navio, analise as afirmativas:\nI) A resistência dos apêndices é exclusivamente devida à geração de ondas e não possui componente viscosa.\nII) O número de Reynolds baseado na corda de suportes e escoras é sempre igual ao número baseado no casco, dispensando escala própria.\nIII) A resistência dos apêndices é predominantemente de origem viscosa.\nIV) Como o número de Reynolds dos apêndices pode ser menor que o do casco, os efeitos de escala podem diferir e exigir extrapolação separada.",
+      "options": [
+        {
+          "key": "A",
+          "text": "Apenas as afirmativas I e II são verdadeiras."
+        },
+        {
+          "key": "B",
+          "text": "Apenas as afirmativas I e III são verdadeiras."
+        },
+        {
+          "key": "C",
+          "text": "Apenas as afirmativas II e IV são verdadeiras."
+        },
+        {
+          "key": "D",
+          "text": "Apenas as afirmativas III e IV são verdadeiras."
+        },
+        {
+          "key": "E",
+          "text": "As afirmativas I, II, III e IV são verdadeiras."
+        }
+      ],
+      "correct_answer": "D",
+      "explanation": "I e II são falsas. Larsson e Raven descrevem a resistência dos apêndices como principalmente viscosa e explicam que o Reynolds baseado na corda de suportes e escoras pode ser consideravelmente menor que o do casco, produzindo efeitos de escala diferentes. Assim, III e IV são verdadeiras (D)."
+    },
+    {
+      "id": "MAN-999",
+      "subject": "Manobrabilidade do Navio",
+      "module": "5. Efeitos ambientais, águas rasas e interações",
+      "topic": "Condição de carga e vento",
+      "difficulty": "Difícil",
+      "style": "Assertivas I–IV",
+      "question_type": "Assertivas I–IV",
+      "taxonomy": {
+        "subject_id": "I",
+        "subject_slug": "manobrabilidade",
+        "bibliography_id": "crenshaw-naval-shiphandling",
+        "chapter_id": "crenshaw-naval-shiphandling::ch2",
+        "topic_id": "I-crenshaw-naval-shiphandling-ch2-8-10-1-condicao-de-carga-e-vento",
+        "subtopic_id": null
+      },
+      "tracking": {
+        "subject_slug": "manobrabilidade",
+        "work": {
+          "id": "crenshaw-naval-shiphandling",
+          "title": "CRENSHAW — Naval Shiphandling, 4ª ed.",
+          "author": "CRENSHAW, Russell Sydnor"
+        },
+        "chapter": {
+          "id": "crenshaw-naval-shiphandling::ch2",
+          "number": "ch2",
+          "title": "Chapter 2 – Forces Affecting the Ship",
+          "label": "Chapter 2 – Forces Affecting the Ship"
+        },
+        "section": "Chapter 2 — Air Resistance and Wind Resistance, p. 34.",
+        "module": "5. Efeitos ambientais, águas rasas e interações",
+        "topic": {
+          "id": "I-crenshaw-naval-shiphandling-ch2-8-10-1-condicao-de-carga-e-vento",
+          "title": "Condição de carga e vento"
+        }
+      },
+      "source": {
+        "author": "CRENSHAW, Russell Sydnor",
+        "title": "Naval Shiphandling",
+        "edition": "4. ed., 1975",
+        "locator": "Chapter 2 — Forces Affecting the Ship, Air Resistance and Wind Resistance, printed p. 34."
+      },
+      "tags": [
+        "ambiente e águas restritas",
+        "manobrabilidade",
+        "crenshaw-naval-shiphandling",
+        "crenshaw-naval-shiphandling::ch2",
+        "condicao-de-carga-e-vento",
+        "pscpp-style-v5",
+        "formato-pscpp-assertivas-v5"
+      ],
+      "provenance": {
+        "method": "individual-source-audit",
+        "derived_from_question_ids": [
+          "MAN-244",
+          "MAN-248",
+          "MAN-310",
+          "MAN-884"
+        ],
+        "benchmark": "PSCPP/DPC 2006, 2008, 2011, 2012 e 2023",
+        "replaces_question_id": "MAN-999",
+        "rewrite_reason": "residual-medium-quality-v5",
+        "source_audit": {
+          "audit_id": "PSCPP-MAN-135",
+          "reviewed_on": "2026-12-02",
+          "baseline_main_sha": "d37d864bbac21bf4c06e104410184bac91054089",
+          "canonical_blob_sha": "7d91a960b5901e1595e723d0382ddd3693616a62",
+          "prior_served_layer": "data/question-restorations/manobrabilidade-05.json",
+          "prior_effective_record_sha256": "f365869ff03989d9481b8a51119104f2c96d53119f15f454cadde89a5144007e",
+          "primary_source": {
+            "author": "CRENSHAW, Russell Sydnor",
+            "title": "Naval Shiphandling",
+            "edition": "4. ed., 1975",
+            "locator": "Chapter 2 — Forces Affecting the Ship, Air Resistance and Wind Resistance, printed p. 34."
+          },
+          "supporting_sources": [
+            {
+              "author": "LARSSON, Lars; RAVEN, Hoyte C.",
+              "title": "Ship Resistance and Flow",
+              "edition": "2010",
+              "locator": "Chapter 4, §4.2, printed p. 16 — wind resistance for fully loaded containerships and frontal area facing the relative wind."
+            }
+          ],
+          "fields_reviewed": [
+            "enunciado",
+            "alternativas",
+            "gabarito",
+            "justificativa",
+            "localizador",
+            "taxonomia",
+            "módulo",
+            "topic_code",
+            "camada servida",
+            "correspondência com catálogo"
+          ],
+          "result": "reviewed-and-corrected"
+        }
+      },
+      "topic_code": "PSCPP.V5.AST.00181",
+      "question": "Sobre a condição de carga e a ação do vento sobre o navio, analise as afirmativas:\nI) Em um porta-contêineres totalmente carregado, a grande área frontal exposta ao vento relativo pode tornar a resistência do vento significativa.\nII) A resistência do vento depende somente do vento verdadeiro e não é influenciada pelo movimento do navio.\nIII) Um navio que segue a 10 nós contra um vento de proa de 20 nós sente vento relativo de 30 nós.\nIV) Um vento com componente de través não pode aumentar o arrasto, pois não exige correção de rumo pelo leme.",
+      "options": [
+        {
+          "key": "A",
+          "text": "Apenas as afirmativas I e II são verdadeiras."
+        },
+        {
+          "key": "B",
+          "text": "Apenas as afirmativas I e III são verdadeiras."
+        },
+        {
+          "key": "C",
+          "text": "Apenas as afirmativas II e IV são verdadeiras."
+        },
+        {
+          "key": "D",
+          "text": "Apenas as afirmativas III e IV são verdadeiras."
+        },
+        {
+          "key": "E",
+          "text": "As afirmativas I, II, III e IV são verdadeiras."
+        }
+      ],
+      "correct_answer": "B",
+      "explanation": "I e III são verdadeiras: a área frontal de um porta-contêineres carregado pode ser elevada e exposta a vento relativo, e um navio a 10 nós contra vento de proa de 20 nós experimenta 30 nós de vento relativo. II é falsa porque o movimento do navio compõe o vento relativo. IV é falsa porque a componente de través pode exigir uso do leme, cujo ângulo aumenta o arrasto. Alternativa B."
+    },
+    {
+      "id": "MAN-1000",
+      "subject": "Manobrabilidade do Navio",
+      "module": "2. Propulsão do navio e propulsores",
+      "topic": "Sentido de rotação",
+      "difficulty": "Difícil",
+      "style": "Assertivas I–IV",
+      "question_type": "Assertivas I–IV",
+      "taxonomy": {
+        "subject_id": "I",
+        "subject_slug": "manobrabilidade",
+        "bibliography_id": "bertram",
+        "chapter_id": "bertram::ch2",
+        "topic_id": "I-bertram-ch2-2-4-sentido-de-rotacao",
+        "subtopic_id": null
+      },
+      "tracking": {
+        "subject_slug": "manobrabilidade",
+        "work": {
+          "id": "bertram",
+          "title": "BERTRAM — Practical Ship Hydrodynamics, 2ª ed.",
+          "author": "BERTRAM, Volker"
+        },
+        "chapter": {
+          "id": "bertram::ch2",
+          "number": "ch2",
+          "title": "Chapter 2 – Propellers",
+          "label": "Chapter 2 – Propellers"
+        },
+        "section": "Chapter 2 — §2.1.",
+        "module": "2. Propulsão do navio e propulsores",
+        "topic": {
+          "id": "I-bertram-ch2-2-4-sentido-de-rotacao",
+          "title": "Sentido de rotação"
+        }
+      },
+      "source": {
+        "author": "BERTRAM, Volker",
+        "title": "Practical Ship Hydrodynamics",
+        "edition": "2. ed., 2012",
+        "locator": "Chapter 2, §2.1, printed pp. 41–42."
+      },
+      "tags": [
+        "propulsão",
+        "manobrabilidade",
+        "bertram",
+        "bertram::ch2",
+        "sentido-de-rotacao",
+        "pscpp-style-v3",
+        "formato-pscpp-assertivas"
+      ],
+      "provenance": {
+        "method": "individual-source-audit",
+        "derived_from_question_ids": [
+          "MAN-073",
+          "MAN-074",
+          "MAN-075",
+          "MAN-076"
+        ],
+        "benchmark": "PSCPP/DPC 2006, 2008, 2011, 2012 e 2023",
+        "replaces_question_id": "MAN-1000",
+        "rewrite_reason": "quality-audit-v2",
+        "source_audit": {
+          "audit_id": "PSCPP-MAN-135",
+          "reviewed_on": "2026-12-02",
+          "baseline_main_sha": "d37d864bbac21bf4c06e104410184bac91054089",
+          "canonical_blob_sha": "7d91a960b5901e1595e723d0382ddd3693616a62",
+          "prior_served_layer": "data/question-restorations/manobrabilidade-05.json",
+          "prior_effective_record_sha256": "90aedc9800af2c634c1d4fedebddae0fd26f19da691f2051e689640691cdfbf3",
+          "primary_source": {
+            "author": "BERTRAM, Volker",
+            "title": "Practical Ship Hydrodynamics",
+            "edition": "2. ed., 2012",
+            "locator": "Chapter 2, §2.1, printed pp. 41–42."
+          },
+          "supporting_sources": [],
+          "fields_reviewed": [
+            "enunciado",
+            "alternativas",
+            "gabarito",
+            "justificativa",
+            "localizador",
+            "taxonomia",
+            "módulo",
+            "topic_code",
+            "camada servida",
+            "correspondência com catálogo"
+          ],
+          "result": "reviewed-and-corrected"
+        }
+      },
+      "topic_code": "PSCPP.AST.0001",
+      "question": "Sobre o sentido de rotação e a geometria de hélices propulsoras, analise as afirmativas:\nI) Uma hélice que gira no sentido horário quando observada de vante para ré é, por essa convenção, uma hélice de passo direito.\nII) Em navios de dois hélices, é usual a hélice de boreste ser de passo direito e a de bombordo de passo esquerdo, com rotação para fora.\nIII) O passo geométrico da hélice é a distância entre o propulsor e o leme.\nIV) A área do disco do propulsor é A₀ = πD²/4, sendo D o diâmetro da hélice.",
+      "options": [
+        {
+          "key": "A",
+          "text": "Apenas as afirmativas II e IV são verdadeiras."
+        },
+        {
+          "key": "B",
+          "text": "Apenas as afirmativas I e III são verdadeiras."
+        },
+        {
+          "key": "C",
+          "text": "Apenas as afirmativas I e II são verdadeiras."
+        },
+        {
+          "key": "D",
+          "text": "Apenas as afirmativas III e IV são verdadeiras."
+        },
+        {
+          "key": "E",
+          "text": "As afirmativas I, II, III e IV são verdadeiras."
+        }
+      ],
+      "correct_answer": "A",
+      "explanation": "I é falsa porque Bertram define a hélice de passo direito pelo sentido horário observado de ré para vante; a observação de vante para ré inverte o sentido aparente. II é verdadeira: em navios de dois eixos, é usual a hélice de boreste ser direita e a de bombordo esquerda, girando para fora. III é falsa: o passo corresponde ao avanço axial ideal por volta, não à distância até o leme. IV é verdadeira: a área do disco é A₀ = πD²/4. Alternativa A."
+    },
+    {
+      "id": "MAN-1001",
+      "subject": "Manobrabilidade do Navio",
+      "module": "1. Resistência do navio e métodos de obtenção",
+      "topic_code": "1.1",
+      "topic": "Resistência total",
+      "difficulty": "Fácil",
+      "style": "Conceitual",
+      "question": "Em água calma e irrestrita, qual definição representa a resistência total ao avanço do navio?",
+      "options": [
+        {
+          "key": "A",
+          "text": "A resultante longitudinal das parcelas de resistência que se opõem ao avanço, incluindo componentes viscosas e de ondas e, conforme a condição, as parcelas de apêndices e de ar."
+        },
+        {
+          "key": "B",
+          "text": "Somente a resistência friccional do casco, excluídas as demais parcelas em qualquer condição."
+        },
+        {
+          "key": "C",
+          "text": "Somente a resistência causada pela geração de ondas na superfície livre."
+        },
+        {
+          "key": "D",
+          "text": "Uma força que existe apenas quando o navio está acelerando e desaparece em velocidade constante."
+        },
+        {
+          "key": "E",
+          "text": "A resistência aerodinâmica do navio, independentemente do escoamento na água."
+        }
+      ],
+      "correct_answer": "A",
+      "explanation": "A resistência total é a resultante das componentes longitudinais que se opõem ao avanço. A decomposição pode separar resistência viscosa, resistência de ondas e componentes adicionais, como apêndices e ar, conforme o caso; não se limita a uma única parcela. Alternativa A.",
+      "source": {
+        "author": "LARSSON, Lars; RAVEN, Hoyte C.",
+        "title": "Ship Resistance and Flow",
+        "edition": "2010",
+        "locator": "Chapter 4, §§4.1.1–4.1.2, printed pp. 13–14; §4.2, p. 16."
+      },
+      "tags": [
+        "Resistência do navio e métodos de obtenção",
+        "Resistência total",
+        "resistência total",
+        "manobrabilidade",
+        "larsson-resistance",
+        "larsson-resistance::ch4",
+        "resistencia-total"
+      ],
+      "taxonomy": {
+        "subject_id": "I",
+        "subject_slug": "manobrabilidade",
+        "bibliography_id": "larsson-resistance",
+        "chapter_id": "larsson-resistance::ch4",
+        "topic_id": "I-larsson-resistance-ch4-1-1-resistencia-total",
+        "subtopic_id": null
+      },
+      "tracking": {
+        "subject_slug": "manobrabilidade",
+        "work": {
+          "id": "larsson-resistance",
+          "title": "LARSSON & RAVEN — Ship Resistance and Flow",
+          "author": "LARSSON, Lars; RAVEN, Hoyte C."
+        },
+        "chapter": {
+          "id": "larsson-resistance::ch4",
+          "number": "ch4",
+          "title": "Chapter 4",
+          "label": "Chapter 4"
+        },
+        "section": "Chapter 4 — §§4.1.1–4.1.2; §4.2.",
+        "module": "1. Resistência do navio e métodos de obtenção",
+        "topic": {
+          "id": "I-larsson-resistance-ch4-1-1-resistencia-total",
+          "title": "Resistência total"
+        }
+      },
+      "provenance": {
+        "method": "individual-source-audit",
+        "source_audit": {
+          "audit_id": "PSCPP-MAN-135",
+          "reviewed_on": "2026-12-02",
+          "baseline_main_sha": "d37d864bbac21bf4c06e104410184bac91054089",
+          "canonical_blob_sha": "7d91a960b5901e1595e723d0382ddd3693616a62",
+          "prior_served_layer": "data/questions/manobrabilidade.json",
+          "prior_effective_record_sha256": "7b291a8a2925e49efe3059c56849190610a6aa4a67f6178068e832621b309648",
+          "primary_source": {
+            "author": "LARSSON, Lars; RAVEN, Hoyte C.",
+            "title": "Ship Resistance and Flow",
+            "edition": "2010",
+            "locator": "Chapter 4, §§4.1.1–4.1.2, printed pp. 13–14; §4.2, p. 16."
+          },
+          "supporting_sources": [],
+          "fields_reviewed": [
+            "enunciado",
+            "alternativas",
+            "gabarito",
+            "justificativa",
+            "localizador",
+            "taxonomia",
+            "módulo",
+            "topic_code",
+            "camada servida",
+            "correspondência com catálogo"
+          ],
+          "result": "reviewed-and-corrected"
+        }
+      }
+    },
+    {
+      "id": "MAN-1002",
+      "subject": "Manobrabilidade do Navio",
+      "module": "1. Resistência do navio e métodos de obtenção",
+      "topic_code": "1.2",
+      "topic": "Resistência friccional",
+      "difficulty": "Médio",
+      "style": "Conceitual",
+      "question": "Qual mecanismo físico origina a resistência friccional do casco quando o navio se desloca na água?",
+      "options": [
+        {
+          "key": "A",
+          "text": "A pressão hidrostática exercida pela coluna d’água, independentemente do movimento relativo."
+        },
+        {
+          "key": "B",
+          "text": "As tensões tangenciais viscosas desenvolvidas na superfície molhada pelo gradiente de velocidade da camada limite."
+        },
+        {
+          "key": "C",
+          "text": "A energia transferida exclusivamente para o sistema de ondas de superfície."
+        },
+        {
+          "key": "D",
+          "text": "A pressão do vento sobre a superestrutura acima da linha d’água."
+        },
+        {
+          "key": "E",
+          "text": "A diferença entre o empuxo propulsivo e a potência indicada do motor."
+        }
+      ],
+      "correct_answer": "B",
+      "explanation": "A resistência friccional decorre do cisalhamento viscoso na superfície molhada. O gradiente de velocidade na camada limite produz tensões tangenciais; a integração dessas tensões sobre a área molhada resulta na força de atrito. Alternativa B.",
+      "source": {
+        "author": "LARSSON, Lars; RAVEN, Hoyte C.",
+        "title": "Ship Resistance and Flow",
+        "edition": "2010",
+        "locator": "Chapter 6, §6.2.1, printed pp. 51–52; §6.3.4, pp. 56–57."
+      },
+      "tags": [
+        "Resistência do navio e métodos de obtenção",
+        "Resistência friccional",
+        "resistência friccional",
+        "manobrabilidade",
+        "larsson-resistance",
+        "larsson-resistance::ch6",
+        "resistencia-friccional"
+      ],
+      "taxonomy": {
+        "subject_id": "I",
+        "subject_slug": "manobrabilidade",
+        "bibliography_id": "larsson-resistance",
+        "chapter_id": "larsson-resistance::ch6",
+        "topic_id": "I-larsson-resistance-ch6-1-2-resistencia-friccional",
+        "subtopic_id": null
+      },
+      "tracking": {
+        "subject_slug": "manobrabilidade",
+        "work": {
+          "id": "larsson-resistance",
+          "title": "LARSSON & RAVEN — Ship Resistance and Flow",
+          "author": "LARSSON, Lars; RAVEN, Hoyte C."
+        },
+        "chapter": {
+          "id": "larsson-resistance::ch6",
+          "number": "ch6",
+          "title": "Chapter 6",
+          "label": "Chapter 6"
+        },
+        "section": "Chapter 6 — §6.2.1; §6.3.4.",
+        "module": "1. Resistência do navio e métodos de obtenção",
+        "topic": {
+          "id": "I-larsson-resistance-ch6-1-2-resistencia-friccional",
+          "title": "Resistência friccional"
+        }
+      },
+      "provenance": {
+        "method": "individual-source-audit",
+        "source_audit": {
+          "audit_id": "PSCPP-MAN-135",
+          "reviewed_on": "2026-12-02",
+          "baseline_main_sha": "d37d864bbac21bf4c06e104410184bac91054089",
+          "canonical_blob_sha": "7d91a960b5901e1595e723d0382ddd3693616a62",
+          "prior_served_layer": "data/questions/manobrabilidade.json",
+          "prior_effective_record_sha256": "403886b5623ba14cd79aaecfd19cc26a341ad65434f3c002b3cc42357c0e2bc5",
+          "primary_source": {
+            "author": "LARSSON, Lars; RAVEN, Hoyte C.",
+            "title": "Ship Resistance and Flow",
+            "edition": "2010",
+            "locator": "Chapter 6, §6.2.1, printed pp. 51–52; §6.3.4, pp. 56–57."
+          },
+          "supporting_sources": [],
+          "fields_reviewed": [
+            "enunciado",
+            "alternativas",
+            "gabarito",
+            "justificativa",
+            "localizador",
+            "taxonomia",
+            "módulo",
+            "topic_code",
+            "camada servida",
+            "correspondência com catálogo"
+          ],
+          "result": "reviewed-and-corrected"
+        }
+      }
+    },
+    {
+      "id": "MAN-1003",
+      "subject": "Manobrabilidade do Navio",
+      "module": "1. Resistência do navio e métodos de obtenção",
+      "topic_code": "1.3",
+      "topic": "Resistência de ondas",
+      "difficulty": "Médio",
+      "style": "Conceitual",
+      "question": "A resistência de ondas de um navio em água de profundidade não restritiva está associada principalmente a qual fenômeno?",
+      "options": [
+        {
+          "key": "A",
+          "text": "À rugosidade microscópica do casco e ao cisalhamento viscoso junto à parede."
+        },
+        {
+          "key": "B",
+          "text": "À perda de pressão provocada exclusivamente pela separação do escoamento na popa."
+        },
+        {
+          "key": "C",
+          "text": "À energia transportada pelo sistema de ondas livres gerado pelo movimento do navio na superfície."
+        },
+        {
+          "key": "D",
+          "text": "À cavitação nas pás do propulsor durante a operação em carga."
+        },
+        {
+          "key": "E",
+          "text": "À resistência aerodinâmica produzida pelo vento sobre a superestrutura."
+        }
+      ],
+      "correct_answer": "C",
+      "explanation": "A resistência de ondas está associada à geração do sistema de ondas na superfície livre e à energia que esse sistema transporta para longe do navio. Larsson e Raven distinguem a resistência de padrão de ondas e a parcela de quebra de ondas. Alternativa C.",
+      "source": {
+        "author": "LARSSON, Lars; RAVEN, Hoyte C.",
+        "title": "Ship Resistance and Flow",
+        "edition": "2010",
+        "locator": "Chapter 5, §5.5, printed pp. 31–33."
+      },
+      "tags": [
+        "Resistência do navio e métodos de obtenção",
+        "Resistência de ondas",
+        "resistência de ondas",
+        "manobrabilidade",
+        "larsson-resistance",
+        "larsson-resistance::ch5",
+        "resistencia-de-ondas"
+      ],
+      "taxonomy": {
+        "subject_id": "I",
+        "subject_slug": "manobrabilidade",
+        "bibliography_id": "larsson-resistance",
+        "chapter_id": "larsson-resistance::ch5",
+        "topic_id": "I-larsson-resistance-ch5-1-3-resistencia-de-ondas",
+        "subtopic_id": null
+      },
+      "tracking": {
+        "subject_slug": "manobrabilidade",
+        "work": {
+          "id": "larsson-resistance",
+          "title": "LARSSON & RAVEN — Ship Resistance and Flow",
+          "author": "LARSSON, Lars; RAVEN, Hoyte C."
+        },
+        "chapter": {
+          "id": "larsson-resistance::ch5",
+          "number": "ch5",
+          "title": "Chapter 5",
+          "label": "Chapter 5"
+        },
+        "section": "Chapter 5 — §5.5.",
+        "module": "1. Resistência do navio e métodos de obtenção",
+        "topic": {
+          "id": "I-larsson-resistance-ch5-1-3-resistencia-de-ondas",
+          "title": "Resistência de ondas"
+        }
+      },
+      "provenance": {
+        "method": "individual-source-audit",
+        "source_audit": {
+          "audit_id": "PSCPP-MAN-135",
+          "reviewed_on": "2026-12-02",
+          "baseline_main_sha": "d37d864bbac21bf4c06e104410184bac91054089",
+          "canonical_blob_sha": "7d91a960b5901e1595e723d0382ddd3693616a62",
+          "prior_served_layer": "data/questions/manobrabilidade.json",
+          "prior_effective_record_sha256": "3a6ba3148a7ebb44c6207882f5fdf71fbaaca3d057fd06e1df4edb80cb54aa02",
+          "primary_source": {
+            "author": "LARSSON, Lars; RAVEN, Hoyte C.",
+            "title": "Ship Resistance and Flow",
+            "edition": "2010",
+            "locator": "Chapter 5, §5.5, printed pp. 31–33."
+          },
+          "supporting_sources": [],
+          "fields_reviewed": [
+            "enunciado",
+            "alternativas",
+            "gabarito",
+            "justificativa",
+            "localizador",
+            "taxonomia",
+            "módulo",
+            "topic_code",
+            "camada servida",
+            "correspondência com catálogo"
+          ],
+          "result": "reviewed-and-corrected"
+        }
+      }
+    },
+    {
+      "id": "MAN-1004",
+      "subject": "Manobrabilidade do Navio",
+      "module": "1. Resistência do navio e métodos de obtenção",
+      "topic": "Número de Froude",
+      "difficulty": "Difícil",
+      "style": "Assertivas I–IV",
+      "question_type": "Assertivas I–IV",
+      "taxonomy": {
+        "subject_id": "I",
+        "subject_slug": "manobrabilidade",
+        "bibliography_id": "larsson-resistance",
+        "chapter_id": "larsson-resistance::ch3",
+        "topic_id": "I-larsson-resistance-ch3-5-3-2-numero-de-froude",
+        "subtopic_id": null
+      },
+      "tracking": {
+        "subject_slug": "manobrabilidade",
+        "work": {
+          "id": "larsson-resistance",
+          "title": "LARSSON & RAVEN — Ship Resistance and Flow",
+          "author": "LARSSON, Lars; RAVEN, Hoyte C."
+        },
+        "chapter": {
+          "id": "larsson-resistance::ch3",
+          "number": "ch3",
+          "title": "Chapter 3",
+          "label": "Chapter 3"
+        },
+        "section": "Chapter 3 — §3.1; §3.3.2; Chapter 8 — §8.3.1.",
+        "module": "1. Resistência do navio e métodos de obtenção",
+        "topic": {
+          "id": "I-larsson-resistance-ch3-5-3-2-numero-de-froude",
+          "title": "Número de Froude"
+        }
+      },
+      "source": {
+        "author": "LARSSON, Lars; RAVEN, Hoyte C.",
+        "title": "Ship Resistance and Flow",
+        "edition": "2010",
+        "locator": "Chapter 3, §3.1, printed p. 10; §3.3.2, pp. 12–13; Chapter 8, §8.3.1, p. 101."
+      },
+      "tags": [
+        "resistência do navio",
+        "manobrabilidade",
+        "larsson-resistance",
+        "larsson-resistance::ch3",
+        "numero-de-froude",
+        "pscpp-style-v4",
+        "formato-pscpp-assertivas-v4"
+      ],
+      "provenance": {
+        "method": "individual-source-audit",
+        "derived_from_question_ids": [
+          "MAN-021",
+          "MAN-025",
+          "MAN-029",
+          "MAN-306"
+        ],
+        "benchmark": "PSCPP/DPC 2006, 2008, 2011, 2012 e 2023",
+        "replaces_question_id": "MAN-1004",
+        "rewrite_reason": "residual-medium-quality-v4",
+        "source_audit": {
+          "audit_id": "PSCPP-MAN-135",
+          "reviewed_on": "2026-12-02",
+          "baseline_main_sha": "d37d864bbac21bf4c06e104410184bac91054089",
+          "canonical_blob_sha": "7d91a960b5901e1595e723d0382ddd3693616a62",
+          "prior_served_layer": "data/question-restorations/manobrabilidade-05.json",
+          "prior_effective_record_sha256": "ec1ad1a91120b20fe41aa305b8ac9c50481af176971499e5313a11caaf9399b5",
+          "primary_source": {
+            "author": "LARSSON, Lars; RAVEN, Hoyte C.",
+            "title": "Ship Resistance and Flow",
+            "edition": "2010",
+            "locator": "Chapter 3, §3.1, printed p. 10; §3.3.2, pp. 12–13; Chapter 8, §8.3.1, p. 101."
+          },
+          "supporting_sources": [],
+          "fields_reviewed": [
+            "enunciado",
+            "alternativas",
+            "gabarito",
+            "justificativa",
+            "localizador",
+            "taxonomia",
+            "módulo",
+            "topic_code",
+            "camada servida",
+            "correspondência com catálogo"
+          ],
+          "result": "reviewed-and-corrected"
+        }
+      },
+      "topic_code": "PSCPP.V4.AST.00001",
+      "question": "Considerando a similitude de modelos e o método de Froude, analise as afirmativas:\nI) O número de Froude é definido somente pelo número de Reynolds e não depende da gravidade.\nII) A similitude geométrica exige que modelo e navio tenham as mesmas propriedades térmicas do fluido.\nIII) No método de Froude, a resistência total é decomposta em resistência friccional e resistência residuária.\nIV) A igualdade do número de Froude entre modelo e navio permite escalar, com boa aproximação, a parcela de resistência associada à geração de ondas.",
+      "options": [
+        {
+          "key": "A",
+          "text": "Apenas as afirmativas I e II são verdadeiras."
+        },
+        {
+          "key": "B",
+          "text": "Apenas as afirmativas I e III são verdadeiras."
+        },
+        {
+          "key": "C",
+          "text": "Apenas as afirmativas II e IV são verdadeiras."
+        },
+        {
+          "key": "D",
+          "text": "Apenas as afirmativas III e IV são verdadeiras."
+        },
+        {
+          "key": "E",
+          "text": "As afirmativas I, II, III e IV são verdadeiras."
+        }
+      ],
+      "correct_answer": "D",
+      "explanation": "I e II são falsas: Fn depende da velocidade, da gravidade e de um comprimento característico; propriedades térmicas não definem similitude geométrica. III e IV são verdadeiras: o método clássico de Froude separa atrito e resistência residuária e utiliza a igualdade de Fn para preservar a semelhança da resistência de ondas. Alternativa D."
+    },
+    {
+      "id": "MAN-1005",
+      "subject": "Manobrabilidade do Navio",
+      "module": "1. Resistência do navio e métodos de obtenção",
+      "topic_code": "1.5",
+      "topic": "Número de Froude",
+      "difficulty": "Fácil",
+      "style": "Conceitual",
+      "question": "Em um ensaio de modelo de navio com superfície livre, manter o mesmo número de Froude do navio em escala real preserva principalmente a similitude de:",
+      "options": [
+        {
+          "key": "A",
+          "text": "Tensões viscosas e espessura da camada limite."
+        },
+        {
+          "key": "B",
+          "text": "Rugosidade absoluta da superfície do casco."
+        },
+        {
+          "key": "C",
+          "text": "Distribuição de pressão hidrostática em qualquer profundidade, sem relação com a velocidade."
+        },
+        {
+          "key": "D",
+          "text": "Cavitação do propulsor, independentemente do número de cavitação."
+        },
+        {
+          "key": "E",
+          "text": "Efeitos da gravidade sobre a superfície livre e o padrão de ondas gerado pelo navio."
+        }
+      ],
+      "correct_answer": "E",
+      "explanation": "O número de Froude relaciona inércia e gravidade. Com superfície livre, igualá-lo entre modelo e navio é o critério prático para reproduzir a escala dos fenômenos de onda; a similitude viscosa depende principalmente de Reynolds. Alternativa E.",
+      "source": {
+        "author": "LARSSON, Lars; RAVEN, Hoyte C.",
+        "title": "Ship Resistance and Flow",
+        "edition": "2010",
+        "locator": "Chapter 3, §§3.3.1–3.3.2, printed pp. 11–13."
+      },
+      "tags": [
+        "Resistência do navio e métodos de obtenção",
+        "Número de Froude",
+        "número de froude",
+        "manobrabilidade",
+        "larsson-resistance",
+        "larsson-resistance::ch3",
+        "numero-de-froude"
+      ],
+      "taxonomy": {
+        "subject_id": "I",
+        "subject_slug": "manobrabilidade",
+        "bibliography_id": "larsson-resistance",
+        "chapter_id": "larsson-resistance::ch3",
+        "topic_id": "I-larsson-resistance-ch3-1-5-numero-de-froude",
+        "subtopic_id": null
+      },
+      "tracking": {
+        "subject_slug": "manobrabilidade",
+        "work": {
+          "id": "larsson-resistance",
+          "title": "LARSSON & RAVEN — Ship Resistance and Flow",
+          "author": "LARSSON, Lars; RAVEN, Hoyte C."
+        },
+        "chapter": {
+          "id": "larsson-resistance::ch3",
+          "number": "ch3",
+          "title": "Chapter 3",
+          "label": "Chapter 3"
+        },
+        "section": "Chapter 3 — §§3.3.1–3.3.2.",
+        "module": "1. Resistência do navio e métodos de obtenção",
+        "topic": {
+          "id": "I-larsson-resistance-ch3-1-5-numero-de-froude",
+          "title": "Número de Froude"
+        }
+      },
+      "provenance": {
+        "method": "individual-source-audit",
+        "source_audit": {
+          "audit_id": "PSCPP-MAN-135",
+          "reviewed_on": "2026-12-02",
+          "baseline_main_sha": "d37d864bbac21bf4c06e104410184bac91054089",
+          "canonical_blob_sha": "7d91a960b5901e1595e723d0382ddd3693616a62",
+          "prior_served_layer": "data/questions/manobrabilidade.json",
+          "prior_effective_record_sha256": "893d403917bd8f5b8e72331742273cfcd355f27eab303cd314d9dd0a6a1e1c1f",
+          "primary_source": {
+            "author": "LARSSON, Lars; RAVEN, Hoyte C.",
+            "title": "Ship Resistance and Flow",
+            "edition": "2010",
+            "locator": "Chapter 3, §§3.3.1–3.3.2, printed pp. 11–13."
+          },
+          "supporting_sources": [],
+          "fields_reviewed": [
+            "enunciado",
+            "alternativas",
+            "gabarito",
+            "justificativa",
+            "localizador",
+            "taxonomia",
+            "módulo",
+            "topic_code",
+            "camada servida",
+            "correspondência com catálogo"
+          ],
+          "result": "reviewed-and-corrected"
+        }
+      }
+    },
+    {
+      "id": "MAN-1006",
+      "subject": "Manobrabilidade do Navio",
+      "module": "1. Resistência do navio e métodos de obtenção",
+      "topic_code": "1.6",
+      "topic": "Similitude de modelos",
+      "difficulty": "Médio",
+      "style": "Cálculo",
+      "question": "Um modelo de navio é construído na escala geométrica 1:25. Para reproduzir o mesmo número de Froude de um navio que navega a 15 nós, qual deve ser a velocidade de ensaio do modelo?",
+      "options": [
+        {
+          "key": "A",
+          "text": "3 nós."
+        },
+        {
+          "key": "B",
+          "text": "5 nós."
+        },
+        {
+          "key": "C",
+          "text": "7,5 nós."
+        },
+        {
+          "key": "D",
+          "text": "15 nós."
+        },
+        {
+          "key": "E",
+          "text": "25 nós."
+        }
+      ],
+      "correct_answer": "A",
+      "explanation": "Para manter o mesmo número de Froude, a velocidade escala com a raiz quadrada da escala geométrica: VM = VS × √(LM/LS). Como LM/LS = 1/25, VM = 15 × √(1/25) = 15/5 = 3 nós. Portanto, a alternativa A.",
+      "source": {
+        "author": "LARSSON, Lars; RAVEN, Hoyte C.",
+        "title": "Ship Resistance and Flow",
+        "edition": "2010",
+        "locator": "Chapter 8, §8.3.1, printed p. 101 (VM = VS√(LM/LS)); Chapter 3, §§3.3.1–3.3.2, pp. 11–13."
+      },
+      "tags": [
+        "Resistência do navio e métodos de obtenção",
+        "Similitude de modelos",
+        "similitude de modelos",
+        "número de froude",
+        "escala de velocidade",
+        "cálculo",
+        "manobrabilidade",
+        "larsson-resistance",
+        "larsson-resistance::ch3",
+        "similitude-de-modelos"
+      ],
+      "taxonomy": {
+        "subject_id": "I",
+        "subject_slug": "manobrabilidade",
+        "bibliography_id": "larsson-resistance",
+        "chapter_id": "larsson-resistance::ch3",
+        "topic_id": "I-larsson-resistance-ch3-1-6-similitude-de-modelos",
+        "subtopic_id": null
+      },
+      "tracking": {
+        "subject_slug": "manobrabilidade",
+        "work": {
+          "id": "larsson-resistance",
+          "title": "LARSSON & RAVEN — Ship Resistance and Flow",
+          "author": "LARSSON, Lars; RAVEN, Hoyte C."
+        },
+        "chapter": {
+          "id": "larsson-resistance::ch3",
+          "number": "ch3",
+          "title": "Chapter 3",
+          "label": "Chapter 3"
+        },
+        "section": "Chapter 8 — §8.3.1; Chapter 3 — §§3.3.1–3.3.2.",
+        "module": "1. Resistência do navio e métodos de obtenção",
+        "topic": {
+          "id": "I-larsson-resistance-ch3-1-6-similitude-de-modelos",
+          "title": "Similitude de modelos"
+        }
+      },
+      "provenance": {
+        "method": "individual-source-audit",
+        "source_audit": {
+          "audit_id": "PSCPP-MAN-135",
+          "reviewed_on": "2026-12-02",
+          "baseline_main_sha": "d37d864bbac21bf4c06e104410184bac91054089",
+          "canonical_blob_sha": "7d91a960b5901e1595e723d0382ddd3693616a62",
+          "prior_served_layer": "data/questions/manobrabilidade.json",
+          "prior_effective_record_sha256": "56bd6fdf5734c72ce2b9436a6b7cac0068ee38f3c695560889b1391dafeeb220",
+          "primary_source": {
+            "author": "LARSSON, Lars; RAVEN, Hoyte C.",
+            "title": "Ship Resistance and Flow",
+            "edition": "2010",
+            "locator": "Chapter 8, §8.3.1, printed p. 101 (VM = VS√(LM/LS)); Chapter 3, §§3.3.1–3.3.2, pp. 11–13."
+          },
+          "supporting_sources": [],
+          "fields_reviewed": [
+            "enunciado",
+            "alternativas",
+            "gabarito",
+            "justificativa",
+            "localizador",
+            "taxonomia",
+            "módulo",
+            "topic_code",
+            "camada servida",
+            "correspondência com catálogo",
+            "estilo"
+          ],
+          "result": "reviewed-and-corrected"
+        },
+        "rewrite_reason": "duplicate-concept-with-MAN-995; replaced by a distinct Froude speed-scale calculation"
+      }
+    }
+  ]
+}
