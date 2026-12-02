@@ -1,0 +1,550 @@
+{
+  "questions": [
+    {
+      "id": "MAN-951",
+      "topic": "Interação casco-propulsor",
+      "question": "Sobre a interação casco-propulsor, julgue as proposições e assinale a sequência correta:\nI) A interação casco-propulsor ocorre apenas em navios de dois eixos.\nII) O casco modifica o escoamento que chega ao hélice; por isso, a velocidade de avanço do hélice pode diferir da velocidade do navio.\nIII) A dedução de empuxo não participa da análise da propulsão do navio.\nIV) A ação do hélice altera o campo de pressão na região de popa e pode aumentar a resistência em relação ao casco rebocado.",
+      "options": [
+        {
+          "key": "A",
+          "text": "Apenas as afirmativas I e II são verdadeiras."
+        },
+        {
+          "key": "B",
+          "text": "Apenas as afirmativas I e III são verdadeiras."
+        },
+        {
+          "key": "C",
+          "text": "Apenas as afirmativas II e IV são verdadeiras."
+        },
+        {
+          "key": "D",
+          "text": "Apenas as afirmativas III e IV são verdadeiras."
+        },
+        {
+          "key": "E",
+          "text": "As afirmativas I, II, III e IV são verdadeiras."
+        }
+      ],
+      "correct_answer": "C",
+      "explanation": "I é falsa: a interação decorre da instalação do propulsor atrás do casco e não se limita a navios de dois eixos. II é verdadeira: a esteira altera a velocidade de avanço do hélice em relação à velocidade do navio. III é falsa: a dedução de empuxo integra a análise da interação propulsiva. IV é verdadeira: a aceleração da água pelo hélice reduz a contribuição favorável de pressão na popa e aumenta a resistência e o empuxo requerido. Portanto, apenas II e IV são verdadeiras (alternativa C).",
+      "source": {
+        "author": "LEWIS, Edward V. (ed.)",
+        "title": "Principles of Naval Architecture, Volume II — Resistance, Propulsion and Vibration",
+        "edition": "Second Revision (third edition), 1988",
+        "locator": "Chapter VI — Propulsion, §§4.1–4.5, PDF pp.154–161 (printed pp.145–152)"
+      },
+      "provenance": {
+        "technical_audit": {
+          "baseline_commit": "816268d5c19ac17724d0162be272442d1c5f06c3",
+          "reason": "individual-source-audit-lote-132",
+          "reviewed_on": "2026-12-02"
+        }
+      }
+    },
+    {
+      "id": "MAN-952",
+      "topic": "Cavitação de ponta",
+      "question": "Julgue as proposições sobre cavitação em hélices e assinale a sequência correta:\n( ) A cavitação de vórtice de ponta é causada exclusivamente pela rugosidade do casco na proa.\n( ) O PNA II inclui a cavitação de vórtice de ponta entre as formas de cavitação em hélices.\n( ) A cavitação não produz ruído, vibração ou erosão.\n( ) Em um hélice supercavitante, a cavidade pode cobrir todo o dorso da pá.",
+      "options": [
+        {
+          "key": "A",
+          "text": "( V ) ( V ) ( F ) ( F )"
+        },
+        {
+          "key": "B",
+          "text": "( V ) ( F ) ( V ) ( F )"
+        },
+        {
+          "key": "C",
+          "text": "( F ) ( V ) ( F ) ( V )"
+        },
+        {
+          "key": "D",
+          "text": "( F ) ( F ) ( V ) ( V )"
+        },
+        {
+          "key": "E",
+          "text": "( V ) ( V ) ( V ) ( V )"
+        }
+      ],
+      "correct_answer": "C",
+      "explanation": "A sequência é F, V, F, V. A cavitação de vórtice resulta de baixas pressões no núcleo do vórtice, não exclusivamente da rugosidade do casco. O PNA II enumera a cavitação de vórtice de ponta entre as formas observadas em hélices. A cavitação pode produzir ruído, vibração e erosão. No regime supercavitante, a cavidade pode cobrir todo o dorso da pá. Alternativa C.",
+      "source": {
+        "author": "LEWIS, Edward V. (ed.)",
+        "title": "Principles of Naval Architecture, Volume II — Resistance, Propulsion and Vibration",
+        "edition": "Second Revision (third edition), 1988",
+        "locator": "Chapter VI — Propulsion, §§7.1–7.2, PDF pp.180–183 (printed pp.171–174); §10.8, PDF p.242 (printed p.233)"
+      },
+      "provenance": {
+        "technical_audit": {
+          "baseline_commit": "816268d5c19ac17724d0162be272442d1c5f06c3",
+          "reason": "individual-source-audit-lote-132",
+          "reviewed_on": "2026-12-02"
+        }
+      }
+    },
+    {
+      "id": "MAN-953",
+      "topic": "Propulsor cicloidal",
+      "question": "Qual descrição corresponde ao princípio dos propulsores de eixo vertical discutidos no PNA II, §10.5?",
+      "options": [
+        {
+          "key": "A",
+          "text": "São hélices convencionais de eixo horizontal, com pás de passo fixo e sem possibilidade de orientar a resultante do empuxo."
+        },
+        {
+          "key": "B",
+          "text": "Empregam pás cuja orientação varia ciclicamente durante a rotação do conjunto, permitindo que a resultante do empuxo seja dirigida em diferentes sentidos."
+        },
+        {
+          "key": "C",
+          "text": "São formados obrigatoriamente por duas hélices coaxiais que giram em sentidos opostos."
+        },
+        {
+          "key": "D",
+          "text": "Produzem empuxo apenas no sentido longitudinal e exigem a reversão do motor para qualquer mudança de direção."
+        },
+        {
+          "key": "E",
+          "text": "Substituem as pás por uma roda de pás de eixo horizontal, sem ação hidrodinâmica de sustentação."
+        }
+      ],
+      "correct_answer": "B",
+      "explanation": "A alternativa B descreve o princípio dos propulsores de eixo vertical tratados na seção: a orientação das pás varia ciclicamente durante a rotação e a resultante das forças pode ser direcionada, inclusive transversalmente ao movimento do navio. As demais alternativas descrevem hélice convencional, arranjo contra-rotativo ou roda de pás, não o princípio cicloidal.",
+      "source": {
+        "author": "LEWIS, Edward V. (ed.)",
+        "title": "Principles of Naval Architecture, Volume II — Resistance, Propulsion and Vibration",
+        "edition": "Second Revision (third edition), 1988",
+        "locator": "Chapter VI — Propulsion, §10.5 — Vertical-Axis Propellers, PDF p.237 (printed p.228)"
+      },
+      "provenance": {
+        "technical_audit": {
+          "baseline_commit": "816268d5c19ac17724d0162be272442d1c5f06c3",
+          "reason": "individual-source-audit-lote-132",
+          "reviewed_on": "2026-12-02"
+        }
+      }
+    },
+    {
+      "id": "MAN-954",
+      "topic": "Propulsor de passo controlável",
+      "question": "Sobre o propulsor de passo controlável, analise as afirmativas e assinale a opção correta:\nI) As pás são montadas separadamente no cubo e seu passo pode ser alterado com o propulsor em funcionamento por um mecanismo interno.\nII) A reversão do passo pode fornecer empuxo a ré sem exigir a reversão do sentido de rotação do motor.\nIII) Em um propulsor de passo controlável, o passo das pás permanece necessariamente fixo durante toda a operação.\nIV) A alteração do passo só pode ocorrer depois que o propulsor é parado e o eixo tem seu sentido de rotação invertido.",
+      "options": [
+        {
+          "key": "A",
+          "text": "Apenas as afirmativas I e II são verdadeiras."
+        },
+        {
+          "key": "B",
+          "text": "Apenas as afirmativas I e III são verdadeiras."
+        },
+        {
+          "key": "C",
+          "text": "Apenas as afirmativas II e IV são verdadeiras."
+        },
+        {
+          "key": "D",
+          "text": "Apenas as afirmativas III e IV são verdadeiras."
+        },
+        {
+          "key": "E",
+          "text": "As afirmativas I, II, III e IV são verdadeiras."
+        }
+      ],
+      "correct_answer": "A",
+      "explanation": "I e II são verdadeiras: o mecanismo no cubo altera o passo durante a rotação e pode inverter o empuxo. III e IV são falsas: a possibilidade de alterar o passo em funcionamento é justamente a característica do CPP e permite obter empuxo a ré sem inverter a rotação do motor. Portanto, apenas I e II são verdadeiras (alternativa A).",
+      "source": {
+        "author": "LEWIS, Edward V. (ed.)",
+        "title": "Principles of Naval Architecture, Volume II — Resistance, Propulsion and Vibration",
+        "edition": "Second Revision (third edition), 1988",
+        "locator": "Chapter VI — Propulsion, §10.6 — Controllable-Pitch Propellers, PDF pp.239–240 (printed pp.230–231)"
+      },
+      "provenance": {
+        "technical_audit": {
+          "baseline_commit": "816268d5c19ac17724d0162be272442d1c5f06c3",
+          "reason": "individual-source-audit-lote-132",
+          "reviewed_on": "2026-12-02"
+        }
+      }
+    },
+    {
+      "id": "MAN-955",
+      "topic": "Propulsores contra-rotativos",
+      "question": "Julgue as proposições sobre propulsores contra-rotativos e assinale a sequência correta:\n( ) São dois propulsores montados no mesmo eixo e girando obrigatoriamente no mesmo sentido.\n( ) O propulsor de ré não interage com o escoamento produzido pelo propulsor de vante.\n( ) O arranjo contra-rotativo emprega eixos coaxiais que giram em sentidos opostos para recuperar parte da energia rotacional do escoamento.\n( ) Idealmente, a rotação residual do escoamento pode ser reduzida após a passagem pelo segundo propulsor.",
+      "options": [
+        {
+          "key": "A",
+          "text": "( V ) ( V ) ( F ) ( F )"
+        },
+        {
+          "key": "B",
+          "text": "( V ) ( F ) ( V ) ( F )"
+        },
+        {
+          "key": "C",
+          "text": "( F ) ( V ) ( F ) ( V )"
+        },
+        {
+          "key": "D",
+          "text": "( F ) ( F ) ( V ) ( V )"
+        },
+        {
+          "key": "E",
+          "text": "( V ) ( V ) ( V ) ( V )"
+        }
+      ],
+      "correct_answer": "D",
+      "explanation": "A sequência é F, F, V, V. Propulsores contra-rotativos trabalham em eixos coaxiais com rotações opostas; o segundo propulsor atua no escoamento do primeiro e busca recuperar parte de sua energia rotacional. O objetivo ideal é reduzir a rotação residual a jusante. Alternativa D.",
+      "source": {
+        "author": "LEWIS, Edward V. (ed.)",
+        "title": "Principles of Naval Architecture, Volume II — Resistance, Propulsion and Vibration",
+        "edition": "Second Revision (third edition), 1988",
+        "locator": "Chapter VI — Propulsion, §10.7 — Tandem and Contrarotating Propellers, PDF p.240 (printed p.231)"
+      },
+      "provenance": {
+        "technical_audit": {
+          "baseline_commit": "816268d5c19ac17724d0162be272442d1c5f06c3",
+          "reason": "individual-source-audit-lote-132",
+          "reviewed_on": "2026-12-02"
+        }
+      }
+    },
+    {
+      "id": "MAN-956",
+      "topic": "Propulsores contra-rotativos",
+      "question": "Considerando o PNA II, assinale a alternativa INCORRETA sobre propulsores contra-rotativos e propulsores de passo controlável.",
+      "options": [
+        {
+          "key": "A",
+          "text": "Propulsores contra-rotativos podem empregar eixos coaxiais que giram em sentidos opostos."
+        },
+        {
+          "key": "B",
+          "text": "O segundo propulsor pode recuperar parte da energia rotacional presente no escoamento do primeiro."
+        },
+        {
+          "key": "C",
+          "text": "Propulsores contra-rotativos são definidos por duas hélices que giram no mesmo sentido em um único eixo."
+        },
+        {
+          "key": "D",
+          "text": "Em um propulsor de passo controlável, o passo das pás pode ser alterado enquanto o propulsor está em funcionamento."
+        },
+        {
+          "key": "E",
+          "text": "A alteração do passo pode fornecer empuxo a ré sem que o motor precise inverter seu sentido de rotação."
+        }
+      ],
+      "correct_answer": "C",
+      "explanation": "A alternativa C é a única incorreta. O arranjo contra-rotativo usa propulsores coaxiais em sentidos de rotação opostos; a recuperação de energia rotacional é uma das finalidades do conjunto. As alternativas D e E descrevem corretamente o funcionamento do propulsor de passo controlável. Alternativa C.",
+      "source": {
+        "author": "LEWIS, Edward V. (ed.)",
+        "title": "Principles of Naval Architecture, Volume II — Resistance, Propulsion and Vibration",
+        "edition": "Second Revision (third edition), 1988",
+        "locator": "Chapter VI — Propulsion, §§10.6–10.7, PDF pp.239–240 (printed pp.230–231)"
+      },
+      "provenance": {
+        "technical_audit": {
+          "baseline_commit": "816268d5c19ac17724d0162be272442d1c5f06c3",
+          "reason": "individual-source-audit-lote-132",
+          "reviewed_on": "2026-12-02"
+        }
+      }
+    },
+    {
+      "id": "MAN-957",
+      "topic": "Leme compensado",
+      "question": "Sobre lemes e forças hidrodinâmicas de controle, analise as afirmativas e assinale a opção correta:\nI) A parte móvel de um leme compensado pode ter área à vante da linha de centro da madre, reduzindo o torque exigido no eixo do leme.\nII) A força de controle do leme é sempre nula quando o propulsor está em funcionamento.\nIII) O aumento do ângulo de ataque eleva a sustentação até que a separação do escoamento e o estol limitem o ganho e possam reduzir a força.\nIV) A interação casco-leme é sempre desprezível em navios reais.",
+      "options": [
+        {
+          "key": "A",
+          "text": "Apenas as afirmativas I e II são verdadeiras."
+        },
+        {
+          "key": "B",
+          "text": "Apenas as afirmativas I e III são verdadeiras."
+        },
+        {
+          "key": "C",
+          "text": "Apenas as afirmativas II e IV são verdadeiras."
+        },
+        {
+          "key": "D",
+          "text": "Apenas as afirmativas III e IV são verdadeiras."
+        },
+        {
+          "key": "E",
+          "text": "As afirmativas I, II, III e IV são verdadeiras."
+        }
+      ],
+      "correct_answer": "B",
+      "explanation": "I e III são verdadeiras. A área de compensação pode ficar à vante da madre para reduzir o torque, e o aumento do ângulo de ataque eleva a sustentação apenas até a região de estol. II é falsa porque o leme desenvolve força a partir do escoamento relativo, inclusive no jato do propulsor. IV é falsa: o PNA III registra interação significativa entre casco e leme em condições práticas. Alternativa B.",
+      "source": {
+        "author": "LEWIS, Edward V. (ed.)",
+        "title": "Principles of Naval Architecture, Volume III — Motions in Waves and Controllability",
+        "edition": "Second Revision (third edition), 1989",
+        "locator": "Chapter IX — Controllability, §§14.1, 14.2 and 14.7, PDF pp.300–302 and 319 (printed pp.291–293 and 310)"
+      },
+      "provenance": {
+        "technical_audit": {
+          "baseline_commit": "816268d5c19ac17724d0162be272442d1c5f06c3",
+          "reason": "individual-source-audit-lote-132",
+          "reviewed_on": "2026-12-02"
+        }
+      }
+    },
+    {
+      "id": "MAN-958",
+      "topic": "Escoamento do propulsor sobre o leme",
+      "question": "Julgue as proposições sobre o escoamento que chega ao leme e assinale a sequência correta:\n( ) O PNA III distingue as curvas de força normal em função do ângulo de ataque para um leme em corrente livre e para um leme no jato do propulsor.\n( ) O estol do leme é um fenômeno exclusivamente estrutural, sem relação com a separação do escoamento.\n( ) Em uma superfície de controle com razão de aspecto finita, o escoamento cruzado entre os lados de alta e baixa pressão pode reduzir a sustentação para um mesmo ângulo de ataque.\n( ) A interação casco-leme ocorre somente quando o navio navega em águas rasas.",
+      "options": [
+        {
+          "key": "A",
+          "text": "( V ) ( V ) ( F ) ( F )"
+        },
+        {
+          "key": "B",
+          "text": "( V ) ( F ) ( V ) ( F )"
+        },
+        {
+          "key": "C",
+          "text": "( F ) ( V ) ( F ) ( V )"
+        },
+        {
+          "key": "D",
+          "text": "( F ) ( F ) ( V ) ( V )"
+        },
+        {
+          "key": "E",
+          "text": "( V ) ( V ) ( V ) ( V )"
+        }
+      ],
+      "correct_answer": "B",
+      "explanation": "A sequência é V, F, V, F. O PNA III apresenta curvas distintas para o leme em corrente livre e no jato do propulsor. O estol é hidrodinâmico e decorre da separação do escoamento. A razão de aspecto finita permite escoamento cruzado e reduz a sustentação para um dado ângulo. A interação casco-leme também ocorre em condições práticas de águas profundas, não apenas em águas rasas. Alternativa B.",
+      "source": {
+        "author": "LEWIS, Edward V. (ed.)",
+        "title": "Principles of Naval Architecture, Volume III — Motions in Waves and Controllability",
+        "edition": "Second Revision (third edition), 1989",
+        "locator": "Chapter IX — Controllability, §§14.1, 14.2 and 14.4, PDF pp.301–302 and 307–308 (printed pp.292–293 and 298–299)"
+      },
+      "provenance": {
+        "technical_audit": {
+          "baseline_commit": "816268d5c19ac17724d0162be272442d1c5f06c3",
+          "reason": "individual-source-audit-lote-132",
+          "reviewed_on": "2026-12-02"
+        }
+      }
+    },
+    {
+      "id": "MAN-959",
+      "topic": "Escoamento do propulsor sobre o leme",
+      "question": "Considerando o PNA III, assinale a alternativa INCORRETA sobre o leme e sua interação com o casco e o propulsor.",
+      "options": [
+        {
+          "key": "A",
+          "text": "As características de força normal do leme devem distinguir a condição de corrente livre da condição no jato do propulsor."
+        },
+        {
+          "key": "B",
+          "text": "O estol corresponde a uma descontinuidade acentuada na curva de sustentação em função do ângulo de ataque, associada à separação do escoamento."
+        },
+        {
+          "key": "C",
+          "text": "A redução da razão de aspecto intensifica o escoamento cruzado e pode diminuir a sustentação para um mesmo ângulo de ataque."
+        },
+        {
+          "key": "D",
+          "text": "Em um leme compensado, a área de compensação fica obrigatoriamente a ré da linha de centro da madre e aumenta o torque no eixo."
+        },
+        {
+          "key": "E",
+          "text": "Em condições práticas, a interação entre casco e leme pode alterar a força total de controle e sua posição de aplicação em relação ao leme isolado."
+        }
+      ],
+      "correct_answer": "D",
+      "explanation": "A alternativa D é a única incorreta. O PNA III descreve a área de compensação à vante da linha de centro da madre, com a finalidade de reduzir o torque no leme. As demais alternativas correspondem às descrições de estol, razão de aspecto, escoamento no jato do propulsor e interação casco-leme. Alternativa D.",
+      "source": {
+        "author": "LEWIS, Edward V. (ed.)",
+        "title": "Principles of Naval Architecture, Volume III — Motions in Waves and Controllability",
+        "edition": "Second Revision (third edition), 1989",
+        "locator": "Chapter IX — Controllability, §§14.1, 14.2, 14.4 and 14.7, PDF pp.301–302, 307–308 and 319 (printed pp.292–293, 298–299 and 310)"
+      },
+      "provenance": {
+        "technical_audit": {
+          "baseline_commit": "816268d5c19ac17724d0162be272442d1c5f06c3",
+          "reason": "individual-source-audit-lote-132",
+          "reviewed_on": "2026-12-02"
+        }
+      }
+    },
+    {
+      "id": "MAN-960",
+      "topic": "Ângulo de leme",
+      "question": "Sobre o comportamento hidrodinâmico do leme, analise as afirmativas e assinale a opção correta:\nI) O aumento do ângulo de ataque eleva a sustentação até a região crítica de estol, após a qual a sustentação pode diminuir.\nII) Em condições práticas, a interação casco-leme altera a força total de controle e sua posição de aplicação em relação ao leme considerado isoladamente.\nIII) O momento hidrodinâmico em torno da madre do leme é medido em nós.\nIV) O jato do propulsor impede que ocorra estol no leme.",
+      "options": [
+        {
+          "key": "A",
+          "text": "Apenas as afirmativas I e II são verdadeiras."
+        },
+        {
+          "key": "B",
+          "text": "Apenas as afirmativas I e III são verdadeiras."
+        },
+        {
+          "key": "C",
+          "text": "Apenas as afirmativas II e IV são verdadeiras."
+        },
+        {
+          "key": "D",
+          "text": "Apenas as afirmativas III e IV são verdadeiras."
+        },
+        {
+          "key": "E",
+          "text": "As afirmativas I, II, III e IV são verdadeiras."
+        }
+      ],
+      "correct_answer": "A",
+      "explanation": "I e II são verdadeiras: a força do leme depende do ângulo de ataque e a interação com o casco altera a força e seu ponto de aplicação. III é falsa: momento é uma grandeza de força vezes distância, não uma velocidade. IV é falsa: o PNA III apresenta curvas com estol tanto para leme em corrente livre quanto para leme no jato do propulsor. Alternativa A.",
+      "source": {
+        "author": "LEWIS, Edward V. (ed.)",
+        "title": "Principles of Naval Architecture, Volume III — Motions in Waves and Controllability",
+        "edition": "Second Revision (third edition), 1989",
+        "locator": "Chapter IX — Controllability, §§14.1–14.2, PDF pp.301–302 (printed pp.292–293)"
+      },
+      "provenance": {
+        "technical_audit": {
+          "baseline_commit": "816268d5c19ac17724d0162be272442d1c5f06c3",
+          "reason": "individual-source-audit-lote-132",
+          "reviewed_on": "2026-12-02"
+        }
+      }
+    },
+    {
+      "id": "MAN-962",
+      "topic": "Zigue-zague",
+      "question": "Considerando a Resolução IMO MSC.137(76), assinale a alternativa INCORRETA sobre os ensaios padronizados de manobrabilidade.",
+      "options": [
+        {
+          "key": "A",
+          "text": "A manobra de giro padrão é executada somente para boreste."
+        },
+        {
+          "key": "B",
+          "text": "O avanço é a distância percorrida na direção do rumo original até a proa variar 90° após a ordem de leme."
+        },
+        {
+          "key": "C",
+          "text": "O diâmetro tático é a distância perpendicular ao rumo original quando a proa varia 180° após a ordem de leme."
+        },
+        {
+          "key": "D",
+          "text": "No ensaio de zigue-zague, uma quantidade conhecida de leme é aplicada alternadamente quando se atinge um desvio de proa conhecido."
+        },
+        {
+          "key": "E",
+          "text": "O ensaio de parada a toda força a ré determina o caminho percorrido desde a ordem de toda força a ré até o navio parar na água."
+        }
+      ],
+      "correct_answer": "A",
+      "explanation": "A alternativa A é a única incorreta: a resolução define a manobra de giro para boreste e bombordo, com 35° de leme ou o máximo permitido na velocidade de teste, após aproximação estável com taxa de guinada zero. As alternativas B–E correspondem às definições de avanço, diâmetro tático, zigue-zague e parada a toda força a ré. Alternativa A.",
+      "source": {
+        "author": "INTERNATIONAL MARITIME ORGANIZATION",
+        "title": "Standards for Ship Manoeuvrability",
+        "edition": "Resolution MSC.137(76), adopted 4 December 2002",
+        "locator": "Annex 6, §§4.2.2–4.2.5 and 4.2.10–4.2.11, PDF pp.4–5 (Annex pp.3–4)"
+      },
+      "provenance": {
+        "technical_audit": {
+          "baseline_commit": "816268d5c19ac17724d0162be272442d1c5f06c3",
+          "reason": "individual-source-audit-lote-132",
+          "reviewed_on": "2026-12-02"
+        }
+      }
+    },
+    {
+      "id": "MAN-963",
+      "topic": "Curva de giro",
+      "question": "Com base na Resolução IMO MSC.137(76), analise as afirmativas sobre a curva de giro e os ensaios associados e assinale a opção correta:\nI) A manobra de giro padrão é executada somente para boreste.\nII) O avanço é medido na direção do rumo original até a proa variar 180° após a ordem de leme.\nIII) O diâmetro tático é a distância transversal percorrida pelo ponto de meia-nau quando a proa varia 180° em relação ao rumo original.\nIV) No ensaio de zigue-zague, uma quantidade conhecida de leme é aplicada alternadamente quando se alcança um desvio de proa conhecido.",
+      "options": [
+        {
+          "key": "A",
+          "text": "Apenas as afirmativas I e II são verdadeiras."
+        },
+        {
+          "key": "B",
+          "text": "Apenas as afirmativas I e III são verdadeiras."
+        },
+        {
+          "key": "C",
+          "text": "Apenas as afirmativas II e IV são verdadeiras."
+        },
+        {
+          "key": "D",
+          "text": "Apenas as afirmativas III e IV são verdadeiras."
+        },
+        {
+          "key": "E",
+          "text": "As afirmativas I, II, III e IV são verdadeiras."
+        }
+      ],
+      "correct_answer": "D",
+      "explanation": "I e II são falsas: o giro padrão é realizado para ambos os bordos, e o avanço termina quando a proa varia 90°, não 180°. III e IV são verdadeiras: o diâmetro tático é medido perpendicularmente ao rumo original na variação de 180°, e o zigue-zague alterna uma quantidade conhecida de leme ao atingir desvios de proa definidos. Portanto, apenas III e IV são verdadeiras (alternativa D).",
+      "source": {
+        "author": "INTERNATIONAL MARITIME ORGANIZATION",
+        "title": "Standards for Ship Manoeuvrability",
+        "edition": "Resolution MSC.137(76), adopted 4 December 2002",
+        "locator": "Annex 6, §§4.2.2–4.2.5, PDF p.4 (Annex p.3)"
+      },
+      "provenance": {
+        "technical_audit": {
+          "baseline_commit": "816268d5c19ac17724d0162be272442d1c5f06c3",
+          "reason": "individual-source-audit-lote-132",
+          "reviewed_on": "2026-12-02"
+        }
+      }
+    },
+    {
+      "id": "MAN-964",
+      "topic": "Parada crash stop",
+      "question": "Julgue as proposições sobre o ensaio de parada a toda força a ré e o caminho de parada e assinale a sequência correta:\n( ) O ensaio determina o caminho percorrido desde a ordem de toda força a ré até o navio parar na água.\n( ) O caminho de parada termina no instante em que o propulsor começa a girar a ré, mesmo que o navio ainda tenha seguimento.\n( ) O caminho de parada é medido ao longo da trajetória do ponto de meia-nau, desde a posição da ordem de toda força a ré até a posição em que o navio para na água.\n( ) O ensaio de zigue-zague é uma prova de parada que mede a distância até o navio perder todo o seguimento.",
+      "options": [
+        {
+          "key": "A",
+          "text": "( V ) ( V ) ( F ) ( F )"
+        },
+        {
+          "key": "B",
+          "text": "( V ) ( F ) ( V ) ( F )"
+        },
+        {
+          "key": "C",
+          "text": "( F ) ( V ) ( F ) ( V )"
+        },
+        {
+          "key": "D",
+          "text": "( F ) ( F ) ( V ) ( V )"
+        },
+        {
+          "key": "E",
+          "text": "( V ) ( V ) ( V ) ( V )"
+        }
+      ],
+      "correct_answer": "B",
+      "explanation": "A sequência é V, F, V, F. A resolução define o ensaio de parada a toda força a ré como a determinação do track reach desde a ordem até o navio parar na água; o track reach é a distância ao longo da trajetória do ponto de meia-nau entre esses dois pontos. O início da rotação a ré não encerra a medição, e o ensaio de zigue-zague avalia resposta de governo, não parada. Alternativa B.",
+      "source": {
+        "author": "INTERNATIONAL MARITIME ORGANIZATION",
+        "title": "Standards for Ship Manoeuvrability",
+        "edition": "Resolution MSC.137(76), adopted 4 December 2002",
+        "locator": "Annex 6, §§4.2.5, 4.2.10–4.2.11, PDF pp.4–5 (Annex pp.3–4)"
+      },
+      "provenance": {
+        "technical_audit": {
+          "baseline_commit": "816268d5c19ac17724d0162be272442d1c5f06c3",
+          "reason": "individual-source-audit-lote-132",
+          "reviewed_on": "2026-12-02"
+        }
+      }
+    }
+  ]
+}
