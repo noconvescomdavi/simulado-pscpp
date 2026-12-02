@@ -1,0 +1,2239 @@
+{
+  "audit": {
+    "batch": "Manobrabilidade lote 137",
+    "audit_id": "PSCPP-MAN-137",
+    "reviewed_on": "2026-12-02",
+    "baseline_main_sha": "8a8851db83f7266e1b2d1d038170838cbc304049",
+    "canonical_bank_path": "data/questions/manobrabilidade.json",
+    "canonical_bank_blob_sha": "7d91a960b5901e1595e723d0382ddd3693616a62",
+    "restoration_loader_path": "lib/question-restorations.js",
+    "restoration_loader_blob_sha": "17536f6f3a8fee87db097afddc10a62f2641c5ec",
+    "prior_override_chain": "manobrabilidade-01..05; MSC.137 lotes 01..38; content edits 39..90; auditorias individuais 91..136",
+    "source_files": [
+      {
+        "title": "Principles of Naval Architecture, Volume III",
+        "edition": "Second Revision, 1989",
+        "library_file_id": "libfile_a1e618858e888191ad2c56aa36d4ad01",
+        "file_id": "file_00000000cc94820e96e089a66666040b",
+        "google_drive_file_id": "1Za6N1Cbbo6v_ZZ-g1UxFWQ82SLsMrOjp",
+        "checked_locators": [
+          "Chapter IX §14.1–14.4, printed pp.291–299 (PDF pp.300–308)",
+          "Chapter IX §14.6–14.7, printed pp.308–310 (PDF pp.317–319)"
+        ]
+      },
+      {
+        "title": "Standards for Ship Manoeuvrability",
+        "edition": "Resolution MSC.137(76), adopted 4 December 2002",
+        "official_url": "https://wwwcdn.imo.org/localresources/en/KnowledgeCentre/IndexofIMOResolutions/MSCResolutions/MSC.137(76).pdf",
+        "checked_locators": [
+          "Annex 6 §§4.2.2–4.2.9, pp.3–4",
+          "Annex 6 §5.3.1, p.5"
+        ]
+      },
+      {
+        "title": "Explanatory Notes to the Standards for Ship Manoeuvrability",
+        "edition": "MSC/Circ.1053, 16 December 2002",
+        "library_file_id": "libfile_ce7eae6d327881918b37f552bc7f4668",
+        "file_id": "file_00000000fcac820e841066229009ca48",
+        "filename": "MSC.1-Circ.1053.pdf",
+        "checked_locators": [
+          "Annex §1.2.3.1, p.4"
+        ]
+      }
+    ],
+    "records": [
+      {
+        "id": "MAN-1021",
+        "answer_before": "A",
+        "answer_after": "A",
+        "before_sha256": "eba0167a507234ac1315e2615c2e784a21ee38063d57c464dc5dc556299535cd",
+        "after_sha256": "249c2a4dbb9caf2be17cfc1492aef0f952d2095d9c48054a6c75c8874060a014",
+        "prior_served_layer": "canonical",
+        "served_layer_after": "data/question-restorations/manobrabilidade-fontes-lote-137.json",
+        "primary_locator": "Chapter IX, §14.1, printed pp. 291–292 (PDF pp. 300–301).",
+        "related_ids_checked": [
+          "MAN-957",
+          "MAN-960"
+        ],
+        "result": "reviewed-and-corrected",
+        "source_evidence": "PNA III §14.1 distingue sustentação e arrasto; a componente y da força resultante, normal ao eixo longitudinal do navio, é a força de controle e gera momento de guinada."
+      },
+      {
+        "id": "MAN-1022",
+        "answer_before": "B",
+        "answer_after": "B",
+        "before_sha256": "2757bb386699bb3537da62230edccc58ca1711330153f49d18ff23c14de7919b",
+        "after_sha256": "ed5d061bd5f5968a1d4ace5ae5e9dc0f7d87237d937a18bbf532712df023f8f9",
+        "prior_served_layer": "canonical",
+        "served_layer_after": "data/question-restorations/manobrabilidade-fontes-lote-137.json",
+        "primary_locator": "Chapter IX, §14.1, equations (121a)–(121c), printed p. 292 (PDF p. 301).",
+        "related_ids_checked": [
+          "MAN-960"
+        ],
+        "result": "reviewed-and-corrected",
+        "source_evidence": "PNA III §14.1, eqs. (121a)–(121c): a componente lateral aplicada no centro de pressão e sua coordenada longitudinal em relação à origem determinam o momento de controle; o torque na madre é uma grandeza distinta."
+      },
+      {
+        "id": "MAN-1023",
+        "answer_before": "C",
+        "answer_after": "C",
+        "before_sha256": "70160d11a311b4de9cbeacd3a4164d7d53d1981d4c3b36bc8de8241f1be7d906",
+        "after_sha256": "d2923071e1494393325644fe3e6e1afceada47a362d25156ea9760bef5a4c1c9",
+        "prior_served_layer": "canonical",
+        "served_layer_after": "data/question-restorations/manobrabilidade-fontes-lote-137.json",
+        "primary_locator": "Chapter IX, §§14.1 and 14.4, printed pp. 291 and 298–299 (PDF pp. 300 and 307–308).",
+        "related_ids_checked": [
+          "MAN-958"
+        ],
+        "result": "reviewed-and-corrected",
+        "source_evidence": "PNA III §14.4: em razão de aspecto finita, o escoamento cruzado sobre raiz e ponta reduz a sustentação; bloquear o escoamento na raiz eleva a razão de aspecto efetiva, podendo duplicá-la no modelo idealizado."
+      },
+      {
+        "id": "MAN-1024",
+        "answer_before": "D",
+        "answer_after": "D",
+        "before_sha256": "c749367976e4babe492d1dadbc8eff26c2f7f3e3875b40cfc08988d77af4c3ce",
+        "after_sha256": "dafaae14271aef66b49ecb77f403bfd7e314d76a4ac81f057dad1a2a8485994b",
+        "prior_served_layer": "canonical",
+        "served_layer_after": "data/question-restorations/manobrabilidade-fontes-lote-137.json",
+        "primary_locator": "Chapter IX, §14.2, printed pp. 294–295 (PDF pp. 303–304).",
+        "related_ids_checked": [
+          "MAN-957",
+          "MAN-960"
+        ],
+        "result": "reviewed-and-corrected",
+        "source_evidence": "PNA III §14.2: casco e apêndices alteram direção e velocidade do escoamento que chega ao leme; em curva, a incidência local não é simplesmente igual à deflexão geométrica."
+      },
+      {
+        "id": "MAN-1025",
+        "answer_before": "E",
+        "answer_after": "E",
+        "before_sha256": "a044e386011e4f1639851ac46537c0f7c485d8a6b9c84fd552f21ea79812d26c",
+        "after_sha256": "8b12253f21684b6bdcd6c36eadd1b40bebeaf75f3b8f0707c011f3eb5afd49f4",
+        "prior_served_layer": "canonical",
+        "served_layer_after": "data/question-restorations/manobrabilidade-fontes-lote-137.json",
+        "primary_locator": "Chapter IX, §14.2, printed p. 295 (PDF p. 304).",
+        "related_ids_checked": [
+          "MAN-958",
+          "MAN-960"
+        ],
+        "result": "reviewed-and-corrected",
+        "source_evidence": "PNA III §14.2: o jato do propulsor pode aumentar a velocidade local no leme; a esteira de popa é não uniforme e produz vetores de velocidade distintos ao longo da envergadura."
+      },
+      {
+        "id": "MAN-1026",
+        "answer_before": "A",
+        "answer_after": "A",
+        "before_sha256": "464c6e55851c67006e8f8ff0e7d456182b1ed5355e71363b7642fb7036e36854",
+        "after_sha256": "38c9fb08ff9474c879d637da4479469143099f4b9443dc06f7f85db1fb05caaf",
+        "prior_served_layer": "canonical",
+        "served_layer_after": "data/question-restorations/manobrabilidade-fontes-lote-137.json",
+        "primary_locator": "Chapter IX, §14.7, printed pp. 309–310 (PDF pp. 318–319).",
+        "related_ids_checked": [
+          "MAN-957",
+          "MAN-959"
+        ],
+        "result": "reviewed-and-corrected",
+        "source_evidence": "PNA III §14.7: a área de compensação à vante da madre reduz torque; em grandes deflexões, a folga entre parte fixa e móvel aumenta e pode reduzir a sustentação em relação à configuração sem folga."
+      },
+      {
+        "id": "MAN-1027",
+        "answer_before": "B",
+        "answer_after": "B",
+        "before_sha256": "cf94e92938ce5050252f3430906d1d3e385a3468a3b83601e8104bdc25277dc6",
+        "after_sha256": "f6434afaf783b4bdd618a4b801ec05ee6253fd4cd23730d91925dabe8bcf1d90",
+        "prior_served_layer": "canonical",
+        "served_layer_after": "data/question-restorations/manobrabilidade-fontes-lote-137.json",
+        "primary_locator": "Chapter IX, §14.6, printed pp. 308–309 (PDF pp. 317–318).",
+        "related_ids_checked": [
+          "MAN-958",
+          "MAN-959",
+          "MAN-960",
+          "MAN-1023"
+        ],
+        "result": "reviewed-and-corrected",
+        "source_evidence": "PNA III §14.6: a proximidade do casco bloqueia o escoamento cruzado na raiz e eleva a razão de aspecto efetiva em zero deflexão; a folga cresce com o ângulo e reduz essa razão efetiva."
+      },
+      {
+        "id": "MAN-1028",
+        "answer_before": "C",
+        "answer_after": "C",
+        "before_sha256": "fbde1a086b5cf18c2c2f0ea8dff092928d63f176893cc171b450861544bcae7a",
+        "after_sha256": "45be97f175a2e577315196295e8f3cc42fcaa5205050628899fb76c81e8dbee5",
+        "prior_served_layer": "canonical",
+        "served_layer_after": "data/question-restorations/manobrabilidade-fontes-lote-137.json",
+        "primary_locator": "Chapter IX, §14.3, printed pp. 295–296 (PDF pp. 304–305).",
+        "related_ids_checked": [
+          "MAN-957",
+          "MAN-958",
+          "MAN-959",
+          "MAN-960"
+        ],
+        "result": "reviewed-and-corrected",
+        "source_evidence": "PNA III §14.3: elevar o número de Reynolds tende a atrasar o ângulo de estol e aumentar a sustentação máxima; modelos em baixo Reynolds podem apresentar estol prematuro."
+      },
+      {
+        "id": "MAN-1029",
+        "answer_before": "D",
+        "answer_after": "D",
+        "before_sha256": "9cf879c8ed6fb969f2401488a889f35e29d7b3f9ddfbd4382c7ba48984beefed",
+        "after_sha256": "7d78355e4e545e8e0381f38d82bb123d10d06b6cd5476dfc78109011b1b5eab5",
+        "prior_served_layer": "data/question-restorations/manobrabilidade-msc137-lote-08.json",
+        "served_layer_after": "data/question-restorations/manobrabilidade-fontes-lote-137.json",
+        "primary_locator": "Annex 6, p. 5, §5.3.1.",
+        "related_ids_checked": [
+          "MAN-973"
+        ],
+        "result": "reviewed-and-corrected",
+        "source_evidence": "MSC.137(76), Annex 6 §5.3.1: advance ≤ 4,5 L e tactical diameter ≤ 5 L no ensaio de curva de giro."
+      },
+      {
+        "id": "MAN-1030",
+        "answer_before": "E",
+        "answer_after": "E",
+        "before_sha256": "5329ee90db03b120ef7b6098208b9ed65a5bb76fd97fc741e744a87706c730c3",
+        "after_sha256": "5322f079970a5729ade4975518e3cc58303cd8e6e913c7ac26276cd9df2a2719",
+        "prior_served_layer": "data/question-restorations/manobrabilidade-msc137-lote-08.json",
+        "served_layer_after": "data/question-restorations/manobrabilidade-fontes-lote-137.json",
+        "primary_locator": "Annex 6, p. 3, §4.2.3.",
+        "related_ids_checked": [
+          "MAN-966"
+        ],
+        "result": "reviewed-and-retained",
+        "source_evidence": "MSC.137(76), Annex 6 §4.2.3: advance é a distância na direção do rumo original, pelo ponto de meia-nau, desde a ordem do leme até a mudança de rumo de 90°."
+      },
+      {
+        "id": "MAN-1031",
+        "answer_before": "A",
+        "answer_after": "A",
+        "before_sha256": "850e36774b9b27ef0de2875e210c685ffaa5d56c1b70dfeabb6b7a09f6c22712",
+        "after_sha256": "0cd704b522c01794c040602599176eef9408c17428490b0710aea613220f5d60",
+        "prior_served_layer": "data/question-restorations/manobrabilidade-msc137-lote-08.json",
+        "served_layer_after": "data/question-restorations/manobrabilidade-fontes-lote-137.json",
+        "primary_locator": "Annex 6, p. 3, §4.2.4.",
+        "related_ids_checked": [
+          "MAN-972"
+        ],
+        "result": "reviewed-and-retained",
+        "source_evidence": "MSC.137(76), Annex 6 §4.2.4: tactical diameter é a distância pelo ponto de meia-nau até a mudança de rumo de 180°, medida perpendicularmente ao rumo original."
+      },
+      {
+        "id": "MAN-1032",
+        "answer_before": "B",
+        "answer_after": "B",
+        "before_sha256": "e850c75efca6d12674fd6bb330bca508b1df522f8fd618bb4f9096499cec80ef",
+        "after_sha256": "c3a302168ff6b898fcda268fba942d408eb3f5e8a6bf63e99874c7fcdf04b1b3",
+        "prior_served_layer": "data/question-restorations/manobrabilidade-msc137-lote-08.json",
+        "served_layer_after": "data/question-restorations/manobrabilidade-fontes-lote-137.json",
+        "primary_locator": "Annex 6, p. 4, §§4.2.6.1 and 5.2.",
+        "related_ids_checked": [
+          "MAN-965",
+          "MAN-973"
+        ],
+        "result": "reviewed-and-retained",
+        "source_evidence": "MSC.137(76), Annex 6 §§4.2.6.1 e 5.2: o zig-zag 10°/10° segue a sequência de execuções prescrita e os ensaios devem cobrir boreste e bombordo."
+      },
+      {
+        "id": "MAN-1033",
+        "answer_before": "C",
+        "answer_after": "C",
+        "before_sha256": "a2d6d1ecd30cd0ac6f00f2c1fe038cfb7cc055887aa3ad67d1b1e49162aec345",
+        "after_sha256": "75d6a7abac102c50fdffa8e6b16e644cb0a2bdf82528abfea5cde95abf5b5d9f",
+        "prior_served_layer": "data/question-restorations/manobrabilidade-msc137-lote-08.json",
+        "served_layer_after": "data/question-restorations/manobrabilidade-fontes-lote-137.json",
+        "primary_locator": "Annex 6, p. 4, §§4.2.6.2, 4.2.7 and 4.2.9.",
+        "related_ids_checked": [
+          "MAN-965",
+          "MAN-966"
+        ],
+        "result": "reviewed-and-retained",
+        "source_evidence": "MSC.137(76), Annex 6 §§4.2.6.2, 4.2.7 e 4.2.9: o primeiro overshoot é a mudança adicional de rumo após o segundo execute; o 20°/20° usa o mesmo procedimento com ângulos de 20°."
+      },
+      {
+        "id": "MAN-1034",
+        "answer_before": "D",
+        "answer_after": "D",
+        "before_sha256": "3a690b973f3eab85208ce13a00fa48f877785d5d5e0761570555889115dba12c",
+        "after_sha256": "20bb17cbd4c2d3ceb93e0e7f1142ba7189bef835c0ccf8927fb43229e7279189",
+        "prior_served_layer": "data/question-restorations/manobrabilidade-msc137-lote-08.json",
+        "served_layer_after": "data/question-restorations/manobrabilidade-fontes-lote-137.json",
+        "primary_locator": "Annex, p. 4, §1.2.3.1.",
+        "related_ids_checked": [
+          "MAN-967"
+        ],
+        "result": "reviewed-and-retained",
+        "source_evidence": "MSC/Circ.1053, Annex §1.2.3.1: estabilidade dinâmica inerente em linha reta ocorre quando, após pequena perturbação, o navio se estabelece em novo rumo retilíneo sem leme corretivo."
+      }
+    ],
+    "count": 14,
+    "catalog_checks": [
+      {
+        "bibliography_id": "pna-v3",
+        "catalog_path": "data/study/bibliography.js",
+        "catalog_blob_sha": "a5ea1594cd479aa22e316ac3fe43497a4a9322fc",
+        "chapter_ids": [
+          "pna-v3::ch9-s14"
+        ],
+        "page_range": {
+          "pageStart": 300,
+          "pageEnd": 324
+        },
+        "present": true
+      },
+      {
+        "bibliography_id": "msc137",
+        "catalog_path": "data/study/bibliography.js",
+        "catalog_blob_sha": "a5ea1594cd479aa22e316ac3fe43497a4a9322fc",
+        "chapter_ids": [
+          "msc137::annex6"
+        ],
+        "present": true
+      },
+      {
+        "bibliography_id": "msc1053",
+        "catalog_path": "data/study/bibliography.js",
+        "catalog_blob_sha": "a5ea1594cd479aa22e316ac3fe43497a4a9322fc",
+        "chapter_ids": [
+          "msc1053::ch1"
+        ],
+        "present": true
+      },
+      {
+        "path": "reports/bibliography-catalog.json",
+        "blob_sha": "6a94204b756e451db044e1066bc9a9e236fdb4be",
+        "entries_present": [
+          "pna-v3::ch9-s14",
+          "msc137::annex6",
+          "msc1053::ch1"
+        ]
+      },
+      {
+        "path": "lib/question-taxonomy.js",
+        "blob_sha": "3cec7318366e1f3c521cd6dd52a1c98f1ef984af",
+        "behavior": "valida bibliography_id e chapter_id contra o catálogo taxonômico; topic_id deve ser não vazio"
+      },
+      {
+        "path": "lib/question-filters.js",
+        "blob_sha": "33acbc43bb55efea1a43e0257fcac5939dc87615",
+        "behavior": "normaliza work_id/chapter_id/topic_id e constrói facets por obra, capítulo e módulo"
+      },
+      {
+        "path": "lib/question-catalog.js",
+        "blob_sha": "3641c8c182d060184672e4a0524df960f5f4a63b",
+        "behavior": "consome runtime-question-facets.json gerado no build"
+      },
+      {
+        "path": "lib/question-banks-source.js",
+        "blob_sha": "3557d2ebd8c5f6e6b17a68b9bb5d4deacb1a27ed",
+        "behavior": "aplica applyContentEditorialRestoration antes da filtragem isQuestionActive e geração do banco runtime"
+      },
+      {
+        "path": "scripts/generate-runtime-question-catalog.mjs",
+        "blob_sha": "7eb179da51e861d74b82c2068887ce7fe11949ff"
+      },
+      {
+        "path": "scripts/validate-runtime-question-catalog.mjs",
+        "blob_sha": "3835b9479fd46faf950cd3b821a51000ca79d9a0"
+      },
+      {
+        "generated_runtime_files": [
+          "data/questions/runtime-question-catalog.json",
+          "data/questions/runtime-question-facets.json"
+        ],
+        "note": "Não são versionados na main; são gerados/validados durante o build. Não foram editados manualmente."
+      }
+    ],
+    "preserved_invariants": [
+      "14 IDs preservados",
+      "14 gabaritos preservados",
+      "módulos, topic_code e topic_id estáveis preservados",
+      "chapter_id e bibliography_id permanecem compatíveis com o catálogo",
+      "active/status não alterados",
+      "histórico do aluno preservado",
+      "nenhum dado de usuário alterado",
+      "nenhum item em quarentena reativado",
+      "banco separado do Simulado PSCPP não alterado",
+      "nenhuma escrita no Neon"
+    ],
+    "static_validation": {
+      "ids_exact_and_unique": true,
+      "options_a_to_e_unique_texts": true,
+      "gabaritos_preserved": true,
+      "source_locators_present": true,
+      "records": [
+        {
+          "id": "MAN-1021",
+          "options": 5,
+          "unique_option_texts": 5,
+          "answer_exists": true,
+          "answer_preserved": true,
+          "locator_present": true
+        },
+        {
+          "id": "MAN-1022",
+          "options": 5,
+          "unique_option_texts": 5,
+          "answer_exists": true,
+          "answer_preserved": true,
+          "locator_present": true
+        },
+        {
+          "id": "MAN-1023",
+          "options": 5,
+          "unique_option_texts": 5,
+          "answer_exists": true,
+          "answer_preserved": true,
+          "locator_present": true
+        },
+        {
+          "id": "MAN-1024",
+          "options": 5,
+          "unique_option_texts": 5,
+          "answer_exists": true,
+          "answer_preserved": true,
+          "locator_present": true
+        },
+        {
+          "id": "MAN-1025",
+          "options": 5,
+          "unique_option_texts": 5,
+          "answer_exists": true,
+          "answer_preserved": true,
+          "locator_present": true
+        },
+        {
+          "id": "MAN-1026",
+          "options": 5,
+          "unique_option_texts": 5,
+          "answer_exists": true,
+          "answer_preserved": true,
+          "locator_present": true
+        },
+        {
+          "id": "MAN-1027",
+          "options": 5,
+          "unique_option_texts": 5,
+          "answer_exists": true,
+          "answer_preserved": true,
+          "locator_present": true
+        },
+        {
+          "id": "MAN-1028",
+          "options": 5,
+          "unique_option_texts": 5,
+          "answer_exists": true,
+          "answer_preserved": true,
+          "locator_present": true
+        },
+        {
+          "id": "MAN-1029",
+          "options": 5,
+          "unique_option_texts": 5,
+          "answer_exists": true,
+          "answer_preserved": true,
+          "locator_present": true
+        },
+        {
+          "id": "MAN-1030",
+          "options": 5,
+          "unique_option_texts": 5,
+          "answer_exists": true,
+          "answer_preserved": true,
+          "locator_present": true
+        },
+        {
+          "id": "MAN-1031",
+          "options": 5,
+          "unique_option_texts": 5,
+          "answer_exists": true,
+          "answer_preserved": true,
+          "locator_present": true
+        },
+        {
+          "id": "MAN-1032",
+          "options": 5,
+          "unique_option_texts": 5,
+          "answer_exists": true,
+          "answer_preserved": true,
+          "locator_present": true
+        },
+        {
+          "id": "MAN-1033",
+          "options": 5,
+          "unique_option_texts": 5,
+          "answer_exists": true,
+          "answer_preserved": true,
+          "locator_present": true
+        },
+        {
+          "id": "MAN-1034",
+          "options": 5,
+          "unique_option_texts": 5,
+          "answer_exists": true,
+          "answer_preserved": true,
+          "locator_present": true
+        }
+      ]
+    },
+    "duplicate_review": "MAN-1021–MAN-1028 foram cotejadas contra MAN-957–MAN-960: os novos itens isolam força lateral, braço do momento, efeito da razão de aspecto efetiva, incidência local, não uniformidade da race, folga do leme semibalanceado, efeito do casco sobre razão de aspecto e escala de Reynolds; não repetem as proposições gerais dos itens anteriores. MAN-1029 foi redirecionada para os limites de desempenho (não para o procedimento de aproximação de MAN-973). MAN-1030–MAN-1031 são aplicações numéricas distintas das definições de MAN-966/MAN-972; MAN-1032 trata da sequência complementar para o outro bordo; MAN-1033 é cálculo numérico do primeiro overshoot; MAN-1034 define estabilidade dinâmica inerente, enquanto MAN-967 trata do ensaio de espiral direta.",
+    "next_lot": "MAN-1035–MAN-1048, permanecendo em Manobrabilidade."
+  },
+  "questions": [
+    {
+      "id": "MAN-1021",
+      "subject": "Manobrabilidade do Navio",
+      "module": "3. Superfícies de controle - lemes",
+      "topic_code": "3.21",
+      "topic": "Força no leme",
+      "difficulty": "Fácil",
+      "style": "Conceitual",
+      "question": "Um leme de popa é defletido em relação ao escoamento. No modelo hidrodinâmico do PNA III, qual componente da força resultante fornece diretamente o controle horizontal do navio?",
+      "options": [
+        {
+          "key": "A",
+          "text": "A componente lateral, normal ao eixo longitudinal do navio; aplicada à ré, ela produz momento em torno do eixo vertical e provoca guinada."
+        },
+        {
+          "key": "B",
+          "text": "A componente longitudinal, paralela ao escoamento, pois ela altera apenas a resistência ao avanço."
+        },
+        {
+          "key": "C",
+          "text": "A pressão hidrostática uniforme, independente da velocidade e da deflexão do leme."
+        },
+        {
+          "key": "D",
+          "text": "A força axial do propulsor, que substitui a força hidrodinâmica produzida pelo leme."
+        },
+        {
+          "key": "E",
+          "text": "A componente de sustentação normal ao escoamento, sem qualquer projeção lateral sobre o eixo do navio."
+        }
+      ],
+      "correct_answer": "A",
+      "explanation": "A força hidrodinâmica real do leme pode ser decomposta em sustentação e arrasto. Para o governo horizontal, interessa a componente transversal ao eixo longitudinal do navio; aplicada na região de popa, ela produz momento em torno do eixo vertical. A força não é puramente hidrostática nem se limita à componente longitudinal.",
+      "source": {
+        "author": "LEWIS, Edward V.",
+        "title": "Principles of Naval Architecture, Volume III",
+        "edition": "Second Revision, 1989",
+        "locator": "Chapter IX, §14.1, printed pp. 291–292 (PDF pp. 300–301)."
+      },
+      "tags": [
+        "Superfícies de controle - lemes",
+        "Força no leme",
+        "força no leme",
+        "manobrabilidade",
+        "pna-v3",
+        "pna-v3::ch9-s14",
+        "forca-no-leme"
+      ],
+      "taxonomy": {
+        "subject_id": "I",
+        "subject_slug": "manobrabilidade",
+        "bibliography_id": "pna-v3",
+        "chapter_id": "pna-v3::ch9-s14",
+        "topic_id": "I-pna-v3-ch9-s14-3-21-forca-no-leme",
+        "subtopic_id": null
+      },
+      "tracking": {
+        "subject_slug": "manobrabilidade",
+        "work": {
+          "id": "pna-v3",
+          "title": "LEWIS — Principles of Naval Architecture, Volume III",
+          "author": "LEWIS, Edward V."
+        },
+        "chapter": {
+          "id": "pna-v3::ch9-s14",
+          "number": "ch9-s14",
+          "title": "Chapter IX — Section 14: Hydrodynamics of Control Surfaces",
+          "label": "Chapter IX — Section 14: Hydrodynamics of Control Surfaces"
+        },
+        "section": "Chapter IX — Section 14: Hydrodynamics of Control Surfaces",
+        "module": "3. Superfícies de controle - lemes",
+        "topic": {
+          "id": "I-pna-v3-ch9-s14-3-21-forca-no-leme",
+          "title": "Força no leme"
+        }
+      },
+      "provenance": {
+        "method": "individual-source-audit",
+        "rewrite_reason": "stem-options-explanation-and-source-locator-correction",
+        "source_audit": {
+          "audit_id": "PSCPP-MAN-137",
+          "reviewed_on": "2026-12-02",
+          "baseline_main_sha": "8a8851db83f7266e1b2d1d038170838cbc304049",
+          "canonical_blob_sha": "7d91a960b5901e1595e723d0382ddd3693616a62",
+          "prior_served_layer": "canonical",
+          "prior_effective_record_sha256": "eba0167a507234ac1315e2615c2e784a21ee38063d57c464dc5dc556299535cd",
+          "primary_source": {
+            "author": "LEWIS, Edward V.",
+            "title": "Principles of Naval Architecture, Volume III",
+            "edition": "Second Revision, 1989",
+            "library_file_id": "libfile_a1e618858e888191ad2c56aa36d4ad01",
+            "file_id": "file_00000000cc94820e96e089a66666040b",
+            "google_drive_file_id": "1Za6N1Cbbo6v_ZZ-g1UxFWQ82SLsMrOjp",
+            "filename": "Lewis E.V. Principles of Naval Architecture Second Revision Volume III, 1988.pdf",
+            "locator": "Chapter IX, §14.1, printed pp. 291–292 (PDF pp. 300–301)."
+          },
+          "supporting_sources": [],
+          "related_ids_checked": [
+            "MAN-957",
+            "MAN-960"
+          ],
+          "fields_reviewed": [
+            "enunciado",
+            "alternativas A–E",
+            "gabarito",
+            "justificativa",
+            "obra",
+            "edição",
+            "capítulo",
+            "seção",
+            "página impressa",
+            "página PDF",
+            "taxonomia",
+            "módulo",
+            "topic_code",
+            "camada servida",
+            "catálogo",
+            "duplicidade",
+            "resposta única",
+            "estado de atividade"
+          ],
+          "result": "reviewed-and-corrected",
+          "source_evidence": "PNA III §14.1 distingue sustentação e arrasto; a componente y da força resultante, normal ao eixo longitudinal do navio, é a força de controle e gera momento de guinada."
+        }
+      }
+    },
+    {
+      "id": "MAN-1022",
+      "subject": "Manobrabilidade do Navio",
+      "module": "3. Superfícies de controle - lemes",
+      "topic_code": "3.22",
+      "topic": "Momento de guinada do leme",
+      "difficulty": "Médio",
+      "style": "Conceitual",
+      "question": "No cálculo do momento de controle produzido por um leme de popa, por que a posição do centro de pressão em relação à origem do navio precisa ser considerada?",
+      "options": [
+        {
+          "key": "A",
+          "text": "Porque o momento depende apenas da área do leme e não da posição em que a força atua."
+        },
+        {
+          "key": "B",
+          "text": "Porque a componente lateral da força atua no centro de pressão e seu braço longitudinal em relação à origem determina o momento de guinada."
+        },
+        {
+          "key": "C",
+          "text": "Porque o momento de guinada é uma velocidade angular medida em nós."
+        },
+        {
+          "key": "D",
+          "text": "Porque o centro de pressão do leme coincide sempre com o centro de gravidade do navio."
+        },
+        {
+          "key": "E",
+          "text": "Porque o momento de controle do leme é idêntico ao torque transmitido pelo eixo propulsor."
+        }
+      ],
+      "correct_answer": "B",
+      "explanation": "O momento de controle é o momento da componente lateral da força do leme em relação ao eixo vertical de referência do navio. Assim, além da intensidade e do sentido da força, importa a coordenada longitudinal do centro de pressão. O torque hidrodinâmico em torno da madre do leme é outra grandeza, tratada separadamente no mesmo item do PNA III.",
+      "source": {
+        "author": "LEWIS, Edward V.",
+        "title": "Principles of Naval Architecture, Volume III",
+        "edition": "Second Revision, 1989",
+        "locator": "Chapter IX, §14.1, equations (121a)–(121c), printed p. 292 (PDF p. 301)."
+      },
+      "tags": [
+        "Superfícies de controle - lemes",
+        "Momento de guinada do leme",
+        "momento de guinada do leme",
+        "manobrabilidade",
+        "pna-v3",
+        "pna-v3::ch9-s14",
+        "momento-de-guinada-do-leme"
+      ],
+      "taxonomy": {
+        "subject_id": "I",
+        "subject_slug": "manobrabilidade",
+        "bibliography_id": "pna-v3",
+        "chapter_id": "pna-v3::ch9-s14",
+        "topic_id": "I-pna-v3-ch9-s14-3-22-momento-de-guinada-do-leme",
+        "subtopic_id": null
+      },
+      "tracking": {
+        "subject_slug": "manobrabilidade",
+        "work": {
+          "id": "pna-v3",
+          "title": "LEWIS — Principles of Naval Architecture, Volume III",
+          "author": "LEWIS, Edward V."
+        },
+        "chapter": {
+          "id": "pna-v3::ch9-s14",
+          "number": "ch9-s14",
+          "title": "Chapter IX — Section 14: Hydrodynamics of Control Surfaces",
+          "label": "Chapter IX — Section 14: Hydrodynamics of Control Surfaces"
+        },
+        "section": "Chapter IX — Section 14: Hydrodynamics of Control Surfaces",
+        "module": "3. Superfícies de controle - lemes",
+        "topic": {
+          "id": "I-pna-v3-ch9-s14-3-22-momento-de-guinada-do-leme",
+          "title": "Momento de guinada do leme"
+        }
+      },
+      "provenance": {
+        "method": "individual-source-audit",
+        "rewrite_reason": "stem-options-explanation-and-source-locator-correction",
+        "source_audit": {
+          "audit_id": "PSCPP-MAN-137",
+          "reviewed_on": "2026-12-02",
+          "baseline_main_sha": "8a8851db83f7266e1b2d1d038170838cbc304049",
+          "canonical_blob_sha": "7d91a960b5901e1595e723d0382ddd3693616a62",
+          "prior_served_layer": "canonical",
+          "prior_effective_record_sha256": "2757bb386699bb3537da62230edccc58ca1711330153f49d18ff23c14de7919b",
+          "primary_source": {
+            "author": "LEWIS, Edward V.",
+            "title": "Principles of Naval Architecture, Volume III",
+            "edition": "Second Revision, 1989",
+            "library_file_id": "libfile_a1e618858e888191ad2c56aa36d4ad01",
+            "file_id": "file_00000000cc94820e96e089a66666040b",
+            "google_drive_file_id": "1Za6N1Cbbo6v_ZZ-g1UxFWQ82SLsMrOjp",
+            "filename": "Lewis E.V. Principles of Naval Architecture Second Revision Volume III, 1988.pdf",
+            "locator": "Chapter IX, §14.1, equations (121a)–(121c), printed p. 292 (PDF p. 301)."
+          },
+          "supporting_sources": [],
+          "related_ids_checked": [
+            "MAN-960"
+          ],
+          "fields_reviewed": [
+            "enunciado",
+            "alternativas A–E",
+            "gabarito",
+            "justificativa",
+            "obra",
+            "edição",
+            "capítulo",
+            "seção",
+            "página impressa",
+            "página PDF",
+            "taxonomia",
+            "módulo",
+            "topic_code",
+            "camada servida",
+            "catálogo",
+            "duplicidade",
+            "resposta única",
+            "estado de atividade"
+          ],
+          "result": "reviewed-and-corrected",
+          "source_evidence": "PNA III §14.1, eqs. (121a)–(121c): a componente lateral aplicada no centro de pressão e sua coordenada longitudinal em relação à origem determinam o momento de controle; o torque na madre é uma grandeza distinta."
+        }
+      }
+    },
+    {
+      "id": "MAN-1023",
+      "subject": "Manobrabilidade do Navio",
+      "module": "3. Superfícies de controle - lemes",
+      "topic_code": "3.23",
+      "topic": "Razão de aspecto do leme",
+      "difficulty": "Médio",
+      "style": "Conceitual",
+      "question": "Em um leme de razão de aspecto geométrica finita, qual efeito o escoamento cruzado entre as faces de alta e baixa pressão tende a produzir?",
+      "options": [
+        {
+          "key": "A",
+          "text": "Eliminar o arrasto induzido e tornar o escoamento estritamente bidimensional em toda a superfície."
+        },
+        {
+          "key": "B",
+          "text": "Aumentar a sustentação sempre que a envergadura diminui."
+        },
+        {
+          "key": "C",
+          "text": "Reduzir a sustentação para um mesmo ângulo de ataque; se a raiz ficar efetivamente bloqueada pelo casco, a razão de aspecto efetiva pode aumentar."
+        },
+        {
+          "key": "D",
+          "text": "Tornar a sustentação independente da envergadura, da geometria e da posição da superfície."
+        },
+        {
+          "key": "E",
+          "text": "Converter a razão de aspecto em uma relação entre potência do motor e rotação do propulsor."
+        }
+      ],
+      "correct_answer": "C",
+      "explanation": "O PNA III explica que a razão de aspecto finita permite escoamento cruzado da região de alta pressão para a de baixa pressão pela raiz e pela ponta, reduzindo a sustentação para um mesmo ângulo de ataque. Quando a raiz é bloqueada por uma superfície limite, a razão de aspecto efetiva aumenta; no caso idealizado de groundboard, pode chegar ao dobro da geométrica.",
+      "source": {
+        "author": "LEWIS, Edward V.",
+        "title": "Principles of Naval Architecture, Volume III",
+        "edition": "Second Revision, 1989",
+        "locator": "Chapter IX, §§14.1 and 14.4, printed pp. 291 and 298–299 (PDF pp. 300 and 307–308)."
+      },
+      "tags": [
+        "Superfícies de controle - lemes",
+        "Razão de aspecto do leme",
+        "razão de aspecto do leme",
+        "manobrabilidade",
+        "pna-v3",
+        "pna-v3::ch9-s14",
+        "razao-de-aspecto-do-leme"
+      ],
+      "taxonomy": {
+        "subject_id": "I",
+        "subject_slug": "manobrabilidade",
+        "bibliography_id": "pna-v3",
+        "chapter_id": "pna-v3::ch9-s14",
+        "topic_id": "I-pna-v3-ch9-s14-3-23-razao-de-aspecto-do-leme",
+        "subtopic_id": null
+      },
+      "tracking": {
+        "subject_slug": "manobrabilidade",
+        "work": {
+          "id": "pna-v3",
+          "title": "LEWIS — Principles of Naval Architecture, Volume III",
+          "author": "LEWIS, Edward V."
+        },
+        "chapter": {
+          "id": "pna-v3::ch9-s14",
+          "number": "ch9-s14",
+          "title": "Chapter IX — Section 14: Hydrodynamics of Control Surfaces",
+          "label": "Chapter IX — Section 14: Hydrodynamics of Control Surfaces"
+        },
+        "section": "Chapter IX — Section 14: Hydrodynamics of Control Surfaces",
+        "module": "3. Superfícies de controle - lemes",
+        "topic": {
+          "id": "I-pna-v3-ch9-s14-3-23-razao-de-aspecto-do-leme",
+          "title": "Razão de aspecto do leme"
+        }
+      },
+      "provenance": {
+        "method": "individual-source-audit",
+        "rewrite_reason": "stem-options-explanation-and-source-locator-correction",
+        "source_audit": {
+          "audit_id": "PSCPP-MAN-137",
+          "reviewed_on": "2026-12-02",
+          "baseline_main_sha": "8a8851db83f7266e1b2d1d038170838cbc304049",
+          "canonical_blob_sha": "7d91a960b5901e1595e723d0382ddd3693616a62",
+          "prior_served_layer": "canonical",
+          "prior_effective_record_sha256": "70160d11a311b4de9cbeacd3a4164d7d53d1981d4c3b36bc8de8241f1be7d906",
+          "primary_source": {
+            "author": "LEWIS, Edward V.",
+            "title": "Principles of Naval Architecture, Volume III",
+            "edition": "Second Revision, 1989",
+            "library_file_id": "libfile_a1e618858e888191ad2c56aa36d4ad01",
+            "file_id": "file_00000000cc94820e96e089a66666040b",
+            "google_drive_file_id": "1Za6N1Cbbo6v_ZZ-g1UxFWQ82SLsMrOjp",
+            "filename": "Lewis E.V. Principles of Naval Architecture Second Revision Volume III, 1988.pdf",
+            "locator": "Chapter IX, §§14.1 and 14.4, printed pp. 291 and 298–299 (PDF pp. 300 and 307–308)."
+          },
+          "supporting_sources": [],
+          "related_ids_checked": [
+            "MAN-958"
+          ],
+          "fields_reviewed": [
+            "enunciado",
+            "alternativas A–E",
+            "gabarito",
+            "justificativa",
+            "obra",
+            "edição",
+            "capítulo",
+            "seção",
+            "página impressa",
+            "página PDF",
+            "taxonomia",
+            "módulo",
+            "topic_code",
+            "camada servida",
+            "catálogo",
+            "duplicidade",
+            "resposta única",
+            "estado de atividade"
+          ],
+          "result": "reviewed-and-corrected",
+          "source_evidence": "PNA III §14.4: em razão de aspecto finita, o escoamento cruzado sobre raiz e ponta reduz a sustentação; bloquear o escoamento na raiz eleva a razão de aspecto efetiva, podendo duplicá-la no modelo idealizado."
+        }
+      }
+    },
+    {
+      "id": "MAN-1024",
+      "subject": "Manobrabilidade do Navio",
+      "module": "3. Superfícies de controle - lemes",
+      "topic_code": "3.24",
+      "topic": "Ângulo de leme",
+      "difficulty": "Difícil",
+      "style": "Conceitual",
+      "question": "Em uma curva, o leme mantém a mesma deflexão geométrica, mas o casco e os apêndices alteram a direção do escoamento que chega à sua posição. Qual conclusão é correta?",
+      "options": [
+        {
+          "key": "A",
+          "text": "A incidência efetiva permanece igual à deflexão comandada, pois a direção do escoamento não interfere."
+        },
+        {
+          "key": "B",
+          "text": "A deflexão geométrica e o ângulo de ataque são sempre iguais em qualquer condição de manobra."
+        },
+        {
+          "key": "C",
+          "text": "O ângulo de ataque só existe quando o navio está parado e não há seguimento."
+        },
+        {
+          "key": "D",
+          "text": "O ângulo de ataque efetivo depende da orientação do leme em relação ao escoamento local; a esteira e a influência do casco podem modificá-lo mesmo com a mesma deflexão."
+        },
+        {
+          "key": "E",
+          "text": "A incidência é determinada apenas pela rotação do propulsor e independe da forma do casco."
+        }
+      ],
+      "correct_answer": "D",
+      "explanation": "A deflexão geométrica é medida em relação ao plano de referência do navio; o ângulo de ataque depende também da direção do escoamento relativo que chega ao leme. O casco, os apêndices, a deriva e a condição de curva alteram esse escoamento. Por isso, não se deve tratar ângulo de leme e ângulo de ataque como grandezas necessariamente iguais.",
+      "source": {
+        "author": "LEWIS, Edward V.",
+        "title": "Principles of Naval Architecture, Volume III",
+        "edition": "Second Revision, 1989",
+        "locator": "Chapter IX, §14.2, printed pp. 294–295 (PDF pp. 303–304)."
+      },
+      "tags": [
+        "Superfícies de controle - lemes",
+        "Ângulo de leme",
+        "ângulo de leme",
+        "manobrabilidade",
+        "pna-v3",
+        "pna-v3::ch9-s14",
+        "angulo-de-leme"
+      ],
+      "taxonomy": {
+        "subject_id": "I",
+        "subject_slug": "manobrabilidade",
+        "bibliography_id": "pna-v3",
+        "chapter_id": "pna-v3::ch9-s14",
+        "topic_id": "I-pna-v3-ch9-s14-3-24-angulo-de-leme",
+        "subtopic_id": null
+      },
+      "tracking": {
+        "subject_slug": "manobrabilidade",
+        "work": {
+          "id": "pna-v3",
+          "title": "LEWIS — Principles of Naval Architecture, Volume III",
+          "author": "LEWIS, Edward V."
+        },
+        "chapter": {
+          "id": "pna-v3::ch9-s14",
+          "number": "ch9-s14",
+          "title": "Chapter IX — Section 14: Hydrodynamics of Control Surfaces",
+          "label": "Chapter IX — Section 14: Hydrodynamics of Control Surfaces"
+        },
+        "section": "Chapter IX — Section 14: Hydrodynamics of Control Surfaces",
+        "module": "3. Superfícies de controle - lemes",
+        "topic": {
+          "id": "I-pna-v3-ch9-s14-3-24-angulo-de-leme",
+          "title": "Ângulo de leme"
+        }
+      },
+      "provenance": {
+        "method": "individual-source-audit",
+        "rewrite_reason": "stem-options-explanation-and-source-locator-correction",
+        "source_audit": {
+          "audit_id": "PSCPP-MAN-137",
+          "reviewed_on": "2026-12-02",
+          "baseline_main_sha": "8a8851db83f7266e1b2d1d038170838cbc304049",
+          "canonical_blob_sha": "7d91a960b5901e1595e723d0382ddd3693616a62",
+          "prior_served_layer": "canonical",
+          "prior_effective_record_sha256": "c749367976e4babe492d1dadbc8eff26c2f7f3e3875b40cfc08988d77af4c3ce",
+          "primary_source": {
+            "author": "LEWIS, Edward V.",
+            "title": "Principles of Naval Architecture, Volume III",
+            "edition": "Second Revision, 1989",
+            "library_file_id": "libfile_a1e618858e888191ad2c56aa36d4ad01",
+            "file_id": "file_00000000cc94820e96e089a66666040b",
+            "google_drive_file_id": "1Za6N1Cbbo6v_ZZ-g1UxFWQ82SLsMrOjp",
+            "filename": "Lewis E.V. Principles of Naval Architecture Second Revision Volume III, 1988.pdf",
+            "locator": "Chapter IX, §14.2, printed pp. 294–295 (PDF pp. 303–304)."
+          },
+          "supporting_sources": [],
+          "related_ids_checked": [
+            "MAN-957",
+            "MAN-960"
+          ],
+          "fields_reviewed": [
+            "enunciado",
+            "alternativas A–E",
+            "gabarito",
+            "justificativa",
+            "obra",
+            "edição",
+            "capítulo",
+            "seção",
+            "página impressa",
+            "página PDF",
+            "taxonomia",
+            "módulo",
+            "topic_code",
+            "camada servida",
+            "catálogo",
+            "duplicidade",
+            "resposta única",
+            "estado de atividade"
+          ],
+          "result": "reviewed-and-corrected",
+          "source_evidence": "PNA III §14.2: casco e apêndices alteram direção e velocidade do escoamento que chega ao leme; em curva, a incidência local não é simplesmente igual à deflexão geométrica."
+        }
+      }
+    },
+    {
+      "id": "MAN-1025",
+      "subject": "Manobrabilidade do Navio",
+      "module": "3. Superfícies de controle - lemes",
+      "topic_code": "3.25",
+      "topic": "Escoamento do propulsor sobre o leme",
+      "difficulty": "Fácil",
+      "style": "Conceitual",
+      "question": "Em um navio com leme localizado atrás de um hélice, qual característica do escoamento na esteira do propulsor deve ser considerada ao avaliar a força no leme?",
+      "options": [
+        {
+          "key": "A",
+          "text": "A velocidade no leme é sempre igual à velocidade do navio e uniforme em toda a envergadura."
+        },
+        {
+          "key": "B",
+          "text": "O jato do propulsor anula a influência do casco e elimina o arrasto do leme."
+        },
+        {
+          "key": "C",
+          "text": "A esteira é exclusivamente tangencial e não possui componente axial."
+        },
+        {
+          "key": "D",
+          "text": "A presença do hélice torna o leme imune à separação, à cavitação e à aeração."
+        },
+        {
+          "key": "E",
+          "text": "O jato pode elevar a velocidade local no leme, mas o campo de esteira é não uniforme e varia em direção e magnitude ao longo da superfície."
+        }
+      ],
+      "correct_answer": "E",
+      "explanation": "Quando o leme fica abaft do propulsor e aproximadamente alinhado com ele, a race pode elevar a velocidade local de entrada. Contudo, a esteira de popa não é uniforme: a direção e a magnitude da velocidade variam ao longo da envergadura, e a interação com casco e apêndices continua relevante para o desempenho do leme.",
+      "source": {
+        "author": "LEWIS, Edward V.",
+        "title": "Principles of Naval Architecture, Volume III",
+        "edition": "Second Revision, 1989",
+        "locator": "Chapter IX, §14.2, printed p. 295 (PDF p. 304)."
+      },
+      "tags": [
+        "Superfícies de controle - lemes",
+        "Escoamento do propulsor sobre o leme",
+        "escoamento do propulsor sobre o leme",
+        "manobrabilidade",
+        "pna-v3",
+        "pna-v3::ch9-s14",
+        "escoamento-do-propulsor-sobre-o-leme"
+      ],
+      "taxonomy": {
+        "subject_id": "I",
+        "subject_slug": "manobrabilidade",
+        "bibliography_id": "pna-v3",
+        "chapter_id": "pna-v3::ch9-s14",
+        "topic_id": "I-pna-v3-ch9-s14-3-25-escoamento-do-propulsor-sobre-o-leme",
+        "subtopic_id": null
+      },
+      "tracking": {
+        "subject_slug": "manobrabilidade",
+        "work": {
+          "id": "pna-v3",
+          "title": "LEWIS — Principles of Naval Architecture, Volume III",
+          "author": "LEWIS, Edward V."
+        },
+        "chapter": {
+          "id": "pna-v3::ch9-s14",
+          "number": "ch9-s14",
+          "title": "Chapter IX — Section 14: Hydrodynamics of Control Surfaces",
+          "label": "Chapter IX — Section 14: Hydrodynamics of Control Surfaces"
+        },
+        "section": "Chapter IX — Section 14: Hydrodynamics of Control Surfaces",
+        "module": "3. Superfícies de controle - lemes",
+        "topic": {
+          "id": "I-pna-v3-ch9-s14-3-25-escoamento-do-propulsor-sobre-o-leme",
+          "title": "Escoamento do propulsor sobre o leme"
+        }
+      },
+      "provenance": {
+        "method": "individual-source-audit",
+        "rewrite_reason": "stem-options-explanation-and-source-locator-correction",
+        "source_audit": {
+          "audit_id": "PSCPP-MAN-137",
+          "reviewed_on": "2026-12-02",
+          "baseline_main_sha": "8a8851db83f7266e1b2d1d038170838cbc304049",
+          "canonical_blob_sha": "7d91a960b5901e1595e723d0382ddd3693616a62",
+          "prior_served_layer": "canonical",
+          "prior_effective_record_sha256": "a044e386011e4f1639851ac46537c0f7c485d8a6b9c84fd552f21ea79812d26c",
+          "primary_source": {
+            "author": "LEWIS, Edward V.",
+            "title": "Principles of Naval Architecture, Volume III",
+            "edition": "Second Revision, 1989",
+            "library_file_id": "libfile_a1e618858e888191ad2c56aa36d4ad01",
+            "file_id": "file_00000000cc94820e96e089a66666040b",
+            "google_drive_file_id": "1Za6N1Cbbo6v_ZZ-g1UxFWQ82SLsMrOjp",
+            "filename": "Lewis E.V. Principles of Naval Architecture Second Revision Volume III, 1988.pdf",
+            "locator": "Chapter IX, §14.2, printed p. 295 (PDF p. 304)."
+          },
+          "supporting_sources": [],
+          "related_ids_checked": [
+            "MAN-958",
+            "MAN-960"
+          ],
+          "fields_reviewed": [
+            "enunciado",
+            "alternativas A–E",
+            "gabarito",
+            "justificativa",
+            "obra",
+            "edição",
+            "capítulo",
+            "seção",
+            "página impressa",
+            "página PDF",
+            "taxonomia",
+            "módulo",
+            "topic_code",
+            "camada servida",
+            "catálogo",
+            "duplicidade",
+            "resposta única",
+            "estado de atividade"
+          ],
+          "result": "reviewed-and-corrected",
+          "source_evidence": "PNA III §14.2: o jato do propulsor pode aumentar a velocidade local no leme; a esteira de popa é não uniforme e produz vetores de velocidade distintos ao longo da envergadura."
+        }
+      }
+    },
+    {
+      "id": "MAN-1026",
+      "subject": "Manobrabilidade do Navio",
+      "module": "3. Superfícies de controle - lemes",
+      "topic_code": "3.26",
+      "topic": "Leme compensado",
+      "difficulty": "Médio",
+      "style": "Conceitual",
+      "question": "Um leme semibalanceado combina uma parte fixa com uma parte móvel que possui área de compensação à vante da madre. Qual efeito adverso pode acompanhar essa solução quando o leme é defletido?",
+      "options": [
+        {
+          "key": "A",
+          "text": "A área à vante reduz o torque na madre, mas a folga entre a parte fixa e a móvel pode aumentar em grandes deflexões e penalizar a sustentação."
+        },
+        {
+          "key": "B",
+          "text": "A área de compensação elimina a necessidade de máquina do leme em qualquer condição."
+        },
+        {
+          "key": "C",
+          "text": "Toda a área da parte móvel fica obrigatoriamente a ré da madre e aumenta o torque."
+        },
+        {
+          "key": "D",
+          "text": "A parte fixa não influencia as forças nem os momentos desenvolvidos pelo conjunto."
+        },
+        {
+          "key": "E",
+          "text": "A compensação impede a separação do escoamento em qualquer ângulo de ataque."
+        }
+      ],
+      "correct_answer": "A",
+      "explanation": "A área de compensação situada à vante da madre reduz o momento hidrodinâmico exigido no eixo. Em uma combinação de estrutura fixa e parte móvel, porém, a folga entre as duas pode se ampliar em grandes ângulos. O PNA III relata que essa folga reduz a sustentação em relação à configuração sem compensação e sem a descontinuidade.",
+      "source": {
+        "author": "LEWIS, Edward V.",
+        "title": "Principles of Naval Architecture, Volume III",
+        "edition": "Second Revision, 1989",
+        "locator": "Chapter IX, §14.7, printed pp. 309–310 (PDF pp. 318–319)."
+      },
+      "tags": [
+        "Superfícies de controle - lemes",
+        "Leme compensado",
+        "leme compensado",
+        "manobrabilidade",
+        "pna-v3",
+        "pna-v3::ch9-s14",
+        "leme-compensado"
+      ],
+      "taxonomy": {
+        "subject_id": "I",
+        "subject_slug": "manobrabilidade",
+        "bibliography_id": "pna-v3",
+        "chapter_id": "pna-v3::ch9-s14",
+        "topic_id": "I-pna-v3-ch9-s14-3-26-leme-compensado",
+        "subtopic_id": null
+      },
+      "tracking": {
+        "subject_slug": "manobrabilidade",
+        "work": {
+          "id": "pna-v3",
+          "title": "LEWIS — Principles of Naval Architecture, Volume III",
+          "author": "LEWIS, Edward V."
+        },
+        "chapter": {
+          "id": "pna-v3::ch9-s14",
+          "number": "ch9-s14",
+          "title": "Chapter IX — Section 14: Hydrodynamics of Control Surfaces",
+          "label": "Chapter IX — Section 14: Hydrodynamics of Control Surfaces"
+        },
+        "section": "Chapter IX — Section 14: Hydrodynamics of Control Surfaces",
+        "module": "3. Superfícies de controle - lemes",
+        "topic": {
+          "id": "I-pna-v3-ch9-s14-3-26-leme-compensado",
+          "title": "Leme compensado"
+        }
+      },
+      "provenance": {
+        "method": "individual-source-audit",
+        "rewrite_reason": "stem-options-explanation-and-source-locator-correction",
+        "source_audit": {
+          "audit_id": "PSCPP-MAN-137",
+          "reviewed_on": "2026-12-02",
+          "baseline_main_sha": "8a8851db83f7266e1b2d1d038170838cbc304049",
+          "canonical_blob_sha": "7d91a960b5901e1595e723d0382ddd3693616a62",
+          "prior_served_layer": "canonical",
+          "prior_effective_record_sha256": "464c6e55851c67006e8f8ff0e7d456182b1ed5355e71363b7642fb7036e36854",
+          "primary_source": {
+            "author": "LEWIS, Edward V.",
+            "title": "Principles of Naval Architecture, Volume III",
+            "edition": "Second Revision, 1989",
+            "library_file_id": "libfile_a1e618858e888191ad2c56aa36d4ad01",
+            "file_id": "file_00000000cc94820e96e089a66666040b",
+            "google_drive_file_id": "1Za6N1Cbbo6v_ZZ-g1UxFWQ82SLsMrOjp",
+            "filename": "Lewis E.V. Principles of Naval Architecture Second Revision Volume III, 1988.pdf",
+            "locator": "Chapter IX, §14.7, printed pp. 309–310 (PDF pp. 318–319)."
+          },
+          "supporting_sources": [],
+          "related_ids_checked": [
+            "MAN-957",
+            "MAN-959"
+          ],
+          "fields_reviewed": [
+            "enunciado",
+            "alternativas A–E",
+            "gabarito",
+            "justificativa",
+            "obra",
+            "edição",
+            "capítulo",
+            "seção",
+            "página impressa",
+            "página PDF",
+            "taxonomia",
+            "módulo",
+            "topic_code",
+            "camada servida",
+            "catálogo",
+            "duplicidade",
+            "resposta única",
+            "estado de atividade"
+          ],
+          "result": "reviewed-and-corrected",
+          "source_evidence": "PNA III §14.7: a área de compensação à vante da madre reduz torque; em grandes deflexões, a folga entre parte fixa e móvel aumenta e pode reduzir a sustentação em relação à configuração sem folga."
+        }
+      }
+    },
+    {
+      "id": "MAN-1027",
+      "subject": "Manobrabilidade do Navio",
+      "module": "3. Superfícies de controle - lemes",
+      "topic_code": "3.27",
+      "topic": "Interação casco-leme",
+      "difficulty": "Médio",
+      "style": "Conceitual",
+      "question": "Em um leme instalado junto ao casco, por que a razão de aspecto efetiva pode diminuir quando o leme é defletido para ângulos maiores?",
+      "options": [
+        {
+          "key": "A",
+          "text": "Porque o casco deixa de bloquear o escoamento cruzado na raiz e a razão de aspecto geométrica passa a ser infinita."
+        },
+        {
+          "key": "B",
+          "text": "Porque a folga entre a raiz do leme e o casco tende a aumentar com a deflexão, permitindo mais escoamento cruzado e reduzindo a razão de aspecto efetiva."
+        },
+        {
+          "key": "C",
+          "text": "Porque a razão de aspecto efetiva depende apenas do comprimento do navio e não muda com o ângulo do leme."
+        },
+        {
+          "key": "D",
+          "text": "Porque o casco duplica a razão de aspecto efetiva em todos os ângulos, inclusive no estol."
+        },
+        {
+          "key": "E",
+          "text": "Porque a proximidade do casco impede qualquer alteração da distribuição de pressão sobre o leme."
+        }
+      ],
+      "correct_answer": "B",
+      "explanation": "A proximidade do casco pode bloquear parte do escoamento cruzado na raiz e elevar a razão de aspecto efetiva quando o leme está próximo de zero. Ao defletir, a folga entre a raiz e o casco aumenta; o bloqueio deixa de ser completo e a razão efetiva diminui. O PNA III apresenta ensaio em que ela cai de aproximadamente 2 em zero deflexão para 1,7 a 27° e 1,5 próximo do estol.",
+      "source": {
+        "author": "LEWIS, Edward V.",
+        "title": "Principles of Naval Architecture, Volume III",
+        "edition": "Second Revision, 1989",
+        "locator": "Chapter IX, §14.6, printed pp. 308–309 (PDF pp. 317–318)."
+      },
+      "tags": [
+        "Superfícies de controle - lemes",
+        "Interação casco-leme",
+        "interação casco-leme",
+        "manobrabilidade",
+        "pna-v3",
+        "pna-v3::ch9-s14",
+        "interacao-casco-leme"
+      ],
+      "taxonomy": {
+        "subject_id": "I",
+        "subject_slug": "manobrabilidade",
+        "bibliography_id": "pna-v3",
+        "chapter_id": "pna-v3::ch9-s14",
+        "topic_id": "I-pna-v3-ch9-s14-3-27-interacao-casco-leme",
+        "subtopic_id": null
+      },
+      "tracking": {
+        "subject_slug": "manobrabilidade",
+        "work": {
+          "id": "pna-v3",
+          "title": "LEWIS — Principles of Naval Architecture, Volume III",
+          "author": "LEWIS, Edward V."
+        },
+        "chapter": {
+          "id": "pna-v3::ch9-s14",
+          "number": "ch9-s14",
+          "title": "Chapter IX — Section 14: Hydrodynamics of Control Surfaces",
+          "label": "Chapter IX — Section 14: Hydrodynamics of Control Surfaces"
+        },
+        "section": "Chapter IX — Section 14: Hydrodynamics of Control Surfaces",
+        "module": "3. Superfícies de controle - lemes",
+        "topic": {
+          "id": "I-pna-v3-ch9-s14-3-27-interacao-casco-leme",
+          "title": "Interação casco-leme"
+        }
+      },
+      "provenance": {
+        "method": "individual-source-audit",
+        "rewrite_reason": "stem-options-explanation-and-source-locator-correction",
+        "source_audit": {
+          "audit_id": "PSCPP-MAN-137",
+          "reviewed_on": "2026-12-02",
+          "baseline_main_sha": "8a8851db83f7266e1b2d1d038170838cbc304049",
+          "canonical_blob_sha": "7d91a960b5901e1595e723d0382ddd3693616a62",
+          "prior_served_layer": "canonical",
+          "prior_effective_record_sha256": "cf94e92938ce5050252f3430906d1d3e385a3468a3b83601e8104bdc25277dc6",
+          "primary_source": {
+            "author": "LEWIS, Edward V.",
+            "title": "Principles of Naval Architecture, Volume III",
+            "edition": "Second Revision, 1989",
+            "library_file_id": "libfile_a1e618858e888191ad2c56aa36d4ad01",
+            "file_id": "file_00000000cc94820e96e089a66666040b",
+            "google_drive_file_id": "1Za6N1Cbbo6v_ZZ-g1UxFWQ82SLsMrOjp",
+            "filename": "Lewis E.V. Principles of Naval Architecture Second Revision Volume III, 1988.pdf",
+            "locator": "Chapter IX, §14.6, printed pp. 308–309 (PDF pp. 317–318)."
+          },
+          "supporting_sources": [],
+          "related_ids_checked": [
+            "MAN-958",
+            "MAN-959",
+            "MAN-960",
+            "MAN-1023"
+          ],
+          "fields_reviewed": [
+            "enunciado",
+            "alternativas A–E",
+            "gabarito",
+            "justificativa",
+            "obra",
+            "edição",
+            "capítulo",
+            "seção",
+            "página impressa",
+            "página PDF",
+            "taxonomia",
+            "módulo",
+            "topic_code",
+            "camada servida",
+            "catálogo",
+            "duplicidade",
+            "resposta única",
+            "estado de atividade"
+          ],
+          "result": "reviewed-and-corrected",
+          "source_evidence": "PNA III §14.6: a proximidade do casco bloqueia o escoamento cruzado na raiz e eleva a razão de aspecto efetiva em zero deflexão; a folga cresce com o ângulo e reduz essa razão efetiva."
+        }
+      }
+    },
+    {
+      "id": "MAN-1028",
+      "subject": "Manobrabilidade do Navio",
+      "module": "3. Superfícies de controle - lemes",
+      "topic_code": "3.28",
+      "topic": "Estol do leme",
+      "difficulty": "Difícil",
+      "style": "Conceitual",
+      "question": "Ao comparar ensaios de leme em modelo reduzido com o comportamento em escala real, qual efeito do número de Reynolds sobre o estol deve ser considerado?",
+      "options": [
+        {
+          "key": "A",
+          "text": "O baixo número de Reynolds do modelo sempre atrasa o estol e superestima a sustentação máxima do navio real."
+        },
+        {
+          "key": "B",
+          "text": "O número de Reynolds não altera o ângulo de estol nem o coeficiente máximo de sustentação."
+        },
+        {
+          "key": "C",
+          "text": "O aumento do número de Reynolds tende a elevar a sustentação máxima e a atrasar o ângulo de estol; modelos em baixo Reynolds podem apresentar estol prematuro."
+        },
+        {
+          "key": "D",
+          "text": "O estol depende exclusivamente da profundidade de submersão, sem relação com viscosidade ou rugosidade."
+        },
+        {
+          "key": "E",
+          "text": "A rugosidade superficial elimina os efeitos de escala e torna desnecessária a correlação entre modelo e navio."
+        }
+      ],
+      "correct_answer": "C",
+      "explanation": "O PNA III registra que, para as condições discutidas, o aumento do número de Reynolds eleva o coeficiente máximo de sustentação e retarda o ângulo de estol. Como os modelos operam em Reynolds muito menor que o navio real, podem separar o escoamento prematuramente e fornecer estimativas conservadoras da sustentação máxima.",
+      "source": {
+        "author": "LEWIS, Edward V.",
+        "title": "Principles of Naval Architecture, Volume III",
+        "edition": "Second Revision, 1989",
+        "locator": "Chapter IX, §14.3, printed pp. 295–296 (PDF pp. 304–305)."
+      },
+      "tags": [
+        "Superfícies de controle - lemes",
+        "Estol do leme",
+        "estol do leme",
+        "manobrabilidade",
+        "pna-v3",
+        "pna-v3::ch9-s14",
+        "estol-do-leme"
+      ],
+      "taxonomy": {
+        "subject_id": "I",
+        "subject_slug": "manobrabilidade",
+        "bibliography_id": "pna-v3",
+        "chapter_id": "pna-v3::ch9-s14",
+        "topic_id": "I-pna-v3-ch9-s14-3-28-estol-do-leme",
+        "subtopic_id": null
+      },
+      "tracking": {
+        "subject_slug": "manobrabilidade",
+        "work": {
+          "id": "pna-v3",
+          "title": "LEWIS — Principles of Naval Architecture, Volume III",
+          "author": "LEWIS, Edward V."
+        },
+        "chapter": {
+          "id": "pna-v3::ch9-s14",
+          "number": "ch9-s14",
+          "title": "Chapter IX — Section 14: Hydrodynamics of Control Surfaces",
+          "label": "Chapter IX — Section 14: Hydrodynamics of Control Surfaces"
+        },
+        "section": "Chapter IX — Section 14: Hydrodynamics of Control Surfaces",
+        "module": "3. Superfícies de controle - lemes",
+        "topic": {
+          "id": "I-pna-v3-ch9-s14-3-28-estol-do-leme",
+          "title": "Estol do leme"
+        }
+      },
+      "provenance": {
+        "method": "individual-source-audit",
+        "rewrite_reason": "stem-options-explanation-and-source-locator-correction",
+        "source_audit": {
+          "audit_id": "PSCPP-MAN-137",
+          "reviewed_on": "2026-12-02",
+          "baseline_main_sha": "8a8851db83f7266e1b2d1d038170838cbc304049",
+          "canonical_blob_sha": "7d91a960b5901e1595e723d0382ddd3693616a62",
+          "prior_served_layer": "canonical",
+          "prior_effective_record_sha256": "fbde1a086b5cf18c2c2f0ea8dff092928d63f176893cc171b450861544bcae7a",
+          "primary_source": {
+            "author": "LEWIS, Edward V.",
+            "title": "Principles of Naval Architecture, Volume III",
+            "edition": "Second Revision, 1989",
+            "library_file_id": "libfile_a1e618858e888191ad2c56aa36d4ad01",
+            "file_id": "file_00000000cc94820e96e089a66666040b",
+            "google_drive_file_id": "1Za6N1Cbbo6v_ZZ-g1UxFWQ82SLsMrOjp",
+            "filename": "Lewis E.V. Principles of Naval Architecture Second Revision Volume III, 1988.pdf",
+            "locator": "Chapter IX, §14.3, printed pp. 295–296 (PDF pp. 304–305)."
+          },
+          "supporting_sources": [],
+          "related_ids_checked": [
+            "MAN-957",
+            "MAN-958",
+            "MAN-959",
+            "MAN-960"
+          ],
+          "fields_reviewed": [
+            "enunciado",
+            "alternativas A–E",
+            "gabarito",
+            "justificativa",
+            "obra",
+            "edição",
+            "capítulo",
+            "seção",
+            "página impressa",
+            "página PDF",
+            "taxonomia",
+            "módulo",
+            "topic_code",
+            "camada servida",
+            "catálogo",
+            "duplicidade",
+            "resposta única",
+            "estado de atividade"
+          ],
+          "result": "reviewed-and-corrected",
+          "source_evidence": "PNA III §14.3: elevar o número de Reynolds tende a atrasar o ângulo de estol e aumentar a sustentação máxima; modelos em baixo Reynolds podem apresentar estol prematuro."
+        }
+      }
+    },
+    {
+      "id": "MAN-1029",
+      "subject": "Manobrabilidade do Navio",
+      "module": "4. Controlabilidade e padrões de manobrabilidade",
+      "topic_code": "4.29",
+      "topic": "Curva de giro",
+      "difficulty": "Fácil",
+      "style": "Normativa",
+      "question": "Na avaliação da capacidade de giro segundo a Resolução IMO MSC.137(76), quais limites devem ser atendidos no ensaio de curva de giro?",
+      "options": [
+        {
+          "key": "A",
+          "text": "Avanço não superior a 2,5 comprimentos do navio e diâmetro tático não superior a 4 comprimentos."
+        },
+        {
+          "key": "B",
+          "text": "Avanço não superior a 5 comprimentos do navio e diâmetro tático não superior a 4,5 comprimentos."
+        },
+        {
+          "key": "C",
+          "text": "Avanço não superior a 15 comprimentos do navio e diâmetro tático não superior a 20 comprimentos."
+        },
+        {
+          "key": "D",
+          "text": "Avanço não superior a 4,5 comprimentos do navio e diâmetro tático não superior a 5 comprimentos."
+        },
+        {
+          "key": "E",
+          "text": "Avanço não superior a 4,5 comprimentos do navio e diâmetro tático não superior a 10 comprimentos."
+        }
+      ],
+      "correct_answer": "D",
+      "explanation": "O critério IMO de capacidade de giro estabelece dois limites simultâneos: o avanço não deve exceder 4,5 comprimentos do navio e o diâmetro tático não deve exceder 5 comprimentos. Esses valores pertencem ao critério de desempenho da curva de giro, não à definição geométrica das grandezas.",
+      "source": {
+        "author": "INTERNATIONAL MARITIME ORGANIZATION (IMO)",
+        "title": "Standards for Ship Manoeuvrability",
+        "edition": "Resolution MSC.137(76), adopted 4 December 2002",
+        "locator": "Annex 6, p. 5, §5.3.1.",
+        "url": "https://wwwcdn.imo.org/localresources/en/KnowledgeCentre/IndexofIMOResolutions/MSCResolutions/MSC.137(76).pdf"
+      },
+      "tags": [
+        "Controlabilidade e padrões de manobrabilidade",
+        "Curva de giro",
+        "curva de giro",
+        "manobrabilidade",
+        "msc137",
+        "msc137::annex6",
+        "curva-de-giro"
+      ],
+      "taxonomy": {
+        "subject_id": "I",
+        "subject_slug": "manobrabilidade",
+        "bibliography_id": "msc137",
+        "chapter_id": "msc137::annex6",
+        "topic_id": "I-msc137-annex6-4-29-curva-de-giro",
+        "subtopic_id": null
+      },
+      "tracking": {
+        "subject_slug": "manobrabilidade",
+        "work": {
+          "id": "msc137",
+          "title": "IMO Resolution MSC.137(76) — Standards for Ship Manoeuvrability",
+          "author": "INTERNATIONAL MARITIME ORGANIZATION (IMO)"
+        },
+        "chapter": {
+          "id": "msc137::annex6",
+          "number": "annex6",
+          "title": "Annex 6 – Standards for Ship Manoeuvrability",
+          "label": "Annex 6 – Standards for Ship Manoeuvrability"
+        },
+        "section": "Annex 6 – Standards for Ship Manoeuvrability",
+        "module": "4. Controlabilidade e padrões de manobrabilidade",
+        "topic": {
+          "id": "I-msc137-annex6-4-29-curva-de-giro",
+          "title": "Curva de giro"
+        }
+      },
+      "provenance": {
+        "method": "individual-source-audit",
+        "rewrite_reason": "stem-options-explanation-and-source-locator-correction",
+        "source_audit": {
+          "audit_id": "PSCPP-MAN-137",
+          "reviewed_on": "2026-12-02",
+          "baseline_main_sha": "8a8851db83f7266e1b2d1d038170838cbc304049",
+          "canonical_blob_sha": "7d91a960b5901e1595e723d0382ddd3693616a62",
+          "prior_served_layer": "data/question-restorations/manobrabilidade-msc137-lote-08.json",
+          "prior_effective_record_sha256": "9cf879c8ed6fb969f2401488a889f35e29d7b3f9ddfbd4382c7ba48984beefed",
+          "primary_source": {
+            "author": "INTERNATIONAL MARITIME ORGANIZATION (IMO)",
+            "title": "Standards for Ship Manoeuvrability",
+            "edition": "Resolution MSC.137(76), adopted 4 December 2002",
+            "url": "https://wwwcdn.imo.org/localresources/en/KnowledgeCentre/IndexofIMOResolutions/MSCResolutions/MSC.137(76).pdf",
+            "domain": "imo.org",
+            "locator": "Annex 6, p. 5, §5.3.1."
+          },
+          "supporting_sources": [],
+          "related_ids_checked": [
+            "MAN-973"
+          ],
+          "fields_reviewed": [
+            "enunciado",
+            "alternativas A–E",
+            "gabarito",
+            "justificativa",
+            "obra",
+            "edição",
+            "capítulo",
+            "seção",
+            "página impressa",
+            "página PDF",
+            "taxonomia",
+            "módulo",
+            "topic_code",
+            "camada servida",
+            "catálogo",
+            "duplicidade",
+            "resposta única",
+            "estado de atividade"
+          ],
+          "result": "reviewed-and-corrected",
+          "source_evidence": "MSC.137(76), Annex 6 §5.3.1: advance ≤ 4,5 L e tactical diameter ≤ 5 L no ensaio de curva de giro."
+        }
+      }
+    },
+    {
+      "id": "MAN-1030",
+      "subject": "Manobrabilidade do Navio",
+      "module": "4. Controlabilidade e padrões de manobrabilidade",
+      "topic_code": "4.30",
+      "topic": "Avanço na curva de giro",
+      "difficulty": "Médio",
+      "style": "Normativa",
+      "question": "Em uma curva de giro, o ponto de meia-nau percorreu 405 m na direção do rumo original quando a proa variou 90°. No instante em que a proa variou 180°, a projeção longitudinal era 480 m; a maior projeção observada no gráfico foi 502 m. Qual valor deve ser registrado como avanço?",
+      "options": [
+        {
+          "key": "A",
+          "text": "480 m."
+        },
+        {
+          "key": "B",
+          "text": "502 m."
+        },
+        {
+          "key": "C",
+          "text": "75 m."
+        },
+        {
+          "key": "D",
+          "text": "97 m."
+        },
+        {
+          "key": "E",
+          "text": "405 m."
+        }
+      ],
+      "correct_answer": "E",
+      "explanation": "O avanço é a distância percorrida pelo ponto de meia-nau na direção do rumo original desde a ordem do leme até o instante em que a proa varia 90°. Portanto, o valor é 405 m; a projeção aos 180° e a máxima projeção do gráfico não definem o avanço.",
+      "source": {
+        "author": "INTERNATIONAL MARITIME ORGANIZATION (IMO)",
+        "title": "Standards for Ship Manoeuvrability",
+        "edition": "Resolution MSC.137(76), adopted 4 December 2002",
+        "locator": "Annex 6, p. 3, §4.2.3.",
+        "url": "https://wwwcdn.imo.org/localresources/en/KnowledgeCentre/IndexofIMOResolutions/MSCResolutions/MSC.137(76).pdf"
+      },
+      "tags": [
+        "Controlabilidade e padrões de manobrabilidade",
+        "Avanço na curva de giro",
+        "avanço na curva de giro",
+        "manobrabilidade",
+        "msc137",
+        "msc137::annex6",
+        "avanco-na-curva-de-giro"
+      ],
+      "taxonomy": {
+        "subject_id": "I",
+        "subject_slug": "manobrabilidade",
+        "bibliography_id": "msc137",
+        "chapter_id": "msc137::annex6",
+        "topic_id": "I-msc137-annex6-4-30-avanco-na-curva-de-giro",
+        "subtopic_id": null
+      },
+      "tracking": {
+        "subject_slug": "manobrabilidade",
+        "work": {
+          "id": "msc137",
+          "title": "IMO Resolution MSC.137(76) — Standards for Ship Manoeuvrability",
+          "author": "INTERNATIONAL MARITIME ORGANIZATION (IMO)"
+        },
+        "chapter": {
+          "id": "msc137::annex6",
+          "number": "annex6",
+          "title": "Annex 6 – Standards for Ship Manoeuvrability",
+          "label": "Annex 6 – Standards for Ship Manoeuvrability"
+        },
+        "section": "Annex 6 – Standards for Ship Manoeuvrability",
+        "module": "4. Controlabilidade e padrões de manobrabilidade",
+        "topic": {
+          "id": "I-msc137-annex6-4-30-avanco-na-curva-de-giro",
+          "title": "Avanço na curva de giro"
+        }
+      },
+      "provenance": {
+        "method": "individual-source-audit",
+        "rewrite_reason": "source-and-answer-retained-after-individual-review",
+        "source_audit": {
+          "audit_id": "PSCPP-MAN-137",
+          "reviewed_on": "2026-12-02",
+          "baseline_main_sha": "8a8851db83f7266e1b2d1d038170838cbc304049",
+          "canonical_blob_sha": "7d91a960b5901e1595e723d0382ddd3693616a62",
+          "prior_served_layer": "data/question-restorations/manobrabilidade-msc137-lote-08.json",
+          "prior_effective_record_sha256": "5329ee90db03b120ef7b6098208b9ed65a5bb76fd97fc741e744a87706c730c3",
+          "primary_source": {
+            "author": "INTERNATIONAL MARITIME ORGANIZATION (IMO)",
+            "title": "Standards for Ship Manoeuvrability",
+            "edition": "Resolution MSC.137(76), adopted 4 December 2002",
+            "url": "https://wwwcdn.imo.org/localresources/en/KnowledgeCentre/IndexofIMOResolutions/MSCResolutions/MSC.137(76).pdf",
+            "domain": "imo.org",
+            "locator": "Annex 6, p. 3, §4.2.3."
+          },
+          "supporting_sources": [],
+          "related_ids_checked": [
+            "MAN-966"
+          ],
+          "fields_reviewed": [
+            "enunciado",
+            "alternativas A–E",
+            "gabarito",
+            "justificativa",
+            "obra",
+            "edição",
+            "capítulo",
+            "seção",
+            "página impressa",
+            "página PDF",
+            "taxonomia",
+            "módulo",
+            "topic_code",
+            "camada servida",
+            "catálogo",
+            "duplicidade",
+            "resposta única",
+            "estado de atividade"
+          ],
+          "result": "reviewed-and-retained",
+          "source_evidence": "MSC.137(76), Annex 6 §4.2.3: advance é a distância na direção do rumo original, pelo ponto de meia-nau, desde a ordem do leme até a mudança de rumo de 90°."
+        }
+      }
+    },
+    {
+      "id": "MAN-1031",
+      "subject": "Manobrabilidade do Navio",
+      "module": "4. Controlabilidade e padrões de manobrabilidade",
+      "topic_code": "4.31",
+      "topic": "Diâmetro tático",
+      "difficulty": "Médio",
+      "style": "Normativa",
+      "question": "Uma curva para boreste começa com proa 270° verdadeiros. No instante em que a proa mudou 180°, o ponto de meia-nau estava 250 m a oeste e 700 m ao norte da posição em que foi dada a ordem do leme. Qual é o diâmetro tático?",
+      "options": [
+        {
+          "key": "A",
+          "text": "700 m."
+        },
+        {
+          "key": "B",
+          "text": "250 m."
+        },
+        {
+          "key": "C",
+          "text": "450 m."
+        },
+        {
+          "key": "D",
+          "text": "743 m."
+        },
+        {
+          "key": "E",
+          "text": "950 m."
+        }
+      ],
+      "correct_answer": "A",
+      "explanation": "O diâmetro tático é a distância transversal ao rumo original no instante em que a proa muda 180°. Como o rumo inicial é oeste, o eixo perpendicular é norte–sul; o deslocamento nessa direção é 700 m.",
+      "source": {
+        "author": "INTERNATIONAL MARITIME ORGANIZATION (IMO)",
+        "title": "Standards for Ship Manoeuvrability",
+        "edition": "Resolution MSC.137(76), adopted 4 December 2002",
+        "locator": "Annex 6, p. 3, §4.2.4.",
+        "url": "https://wwwcdn.imo.org/localresources/en/KnowledgeCentre/IndexofIMOResolutions/MSCResolutions/MSC.137(76).pdf"
+      },
+      "tags": [
+        "Controlabilidade e padrões de manobrabilidade",
+        "Diâmetro tático",
+        "diâmetro tático",
+        "manobrabilidade",
+        "msc137",
+        "msc137::annex6",
+        "diametro-tatico"
+      ],
+      "taxonomy": {
+        "subject_id": "I",
+        "subject_slug": "manobrabilidade",
+        "bibliography_id": "msc137",
+        "chapter_id": "msc137::annex6",
+        "topic_id": "I-msc137-annex6-4-31-diametro-tatico",
+        "subtopic_id": null
+      },
+      "tracking": {
+        "subject_slug": "manobrabilidade",
+        "work": {
+          "id": "msc137",
+          "title": "IMO Resolution MSC.137(76) — Standards for Ship Manoeuvrability",
+          "author": "INTERNATIONAL MARITIME ORGANIZATION (IMO)"
+        },
+        "chapter": {
+          "id": "msc137::annex6",
+          "number": "annex6",
+          "title": "Annex 6 – Standards for Ship Manoeuvrability",
+          "label": "Annex 6 – Standards for Ship Manoeuvrability"
+        },
+        "section": "Annex 6 – Standards for Ship Manoeuvrability",
+        "module": "4. Controlabilidade e padrões de manobrabilidade",
+        "topic": {
+          "id": "I-msc137-annex6-4-31-diametro-tatico",
+          "title": "Diâmetro tático"
+        }
+      },
+      "provenance": {
+        "method": "individual-source-audit",
+        "rewrite_reason": "source-and-answer-retained-after-individual-review",
+        "source_audit": {
+          "audit_id": "PSCPP-MAN-137",
+          "reviewed_on": "2026-12-02",
+          "baseline_main_sha": "8a8851db83f7266e1b2d1d038170838cbc304049",
+          "canonical_blob_sha": "7d91a960b5901e1595e723d0382ddd3693616a62",
+          "prior_served_layer": "data/question-restorations/manobrabilidade-msc137-lote-08.json",
+          "prior_effective_record_sha256": "850e36774b9b27ef0de2875e210c685ffaa5d56c1b70dfeabb6b7a09f6c22712",
+          "primary_source": {
+            "author": "INTERNATIONAL MARITIME ORGANIZATION (IMO)",
+            "title": "Standards for Ship Manoeuvrability",
+            "edition": "Resolution MSC.137(76), adopted 4 December 2002",
+            "url": "https://wwwcdn.imo.org/localresources/en/KnowledgeCentre/IndexofIMOResolutions/MSCResolutions/MSC.137(76).pdf",
+            "domain": "imo.org",
+            "locator": "Annex 6, p. 3, §4.2.4."
+          },
+          "supporting_sources": [],
+          "related_ids_checked": [
+            "MAN-972"
+          ],
+          "fields_reviewed": [
+            "enunciado",
+            "alternativas A–E",
+            "gabarito",
+            "justificativa",
+            "obra",
+            "edição",
+            "capítulo",
+            "seção",
+            "página impressa",
+            "página PDF",
+            "taxonomia",
+            "módulo",
+            "topic_code",
+            "camada servida",
+            "catálogo",
+            "duplicidade",
+            "resposta única",
+            "estado de atividade"
+          ],
+          "result": "reviewed-and-retained",
+          "source_evidence": "MSC.137(76), Annex 6 §4.2.4: tactical diameter é a distância pelo ponto de meia-nau até a mudança de rumo de 180°, medida perpendicularmente ao rumo original."
+        }
+      }
+    },
+    {
+      "id": "MAN-1032",
+      "subject": "Manobrabilidade do Navio",
+      "module": "4. Controlabilidade e padrões de manobrabilidade",
+      "topic_code": "4.32",
+      "topic": "Zigue-zague",
+      "difficulty": "Difícil",
+      "style": "Normativa",
+      "question": "A primeira sequência de um ensaio zig-zag 10°/10° foi iniciada com a primeira ordem de leme para boreste. Para cumprir a exigência de ensaios aos dois bordos, qual execução complementar deve ser realizada?",
+      "options": [
+        {
+          "key": "A",
+          "text": "Repetir a primeira ordem para boreste, mas em velocidade menor."
+        },
+        {
+          "key": "B",
+          "text": "Executar outra sequência com aproximação estabilizada e primeira ordem de leme para bombordo."
+        },
+        {
+          "key": "C",
+          "text": "Fazer uma curva contínua de 35° para bombordo, sem reversões."
+        },
+        {
+          "key": "D",
+          "text": "Inverter a primeira ordem somente depois de ocorrer o primeiro sobressinal."
+        },
+        {
+          "key": "E",
+          "text": "Manter o leme a meio durante toda a segunda prova."
+        }
+      ],
+      "correct_answer": "B",
+      "explanation": "A resolução define o procedimento do zig-zag por ordens alternadas e exige que os ensaios padronizados sejam conduzidos tanto para boreste quanto para bombordo. Assim, além da sequência iniciada a boreste, realiza-se a execução complementar iniciada a bombordo, com aproximação estabilizada.",
+      "source": {
+        "author": "INTERNATIONAL MARITIME ORGANIZATION (IMO)",
+        "title": "Standards for Ship Manoeuvrability",
+        "edition": "Resolution MSC.137(76), adopted 4 December 2002",
+        "locator": "Annex 6, p. 4, §§4.2.6.1 and 5.2.",
+        "url": "https://wwwcdn.imo.org/localresources/en/KnowledgeCentre/IndexofIMOResolutions/MSCResolutions/MSC.137(76).pdf"
+      },
+      "tags": [
+        "Controlabilidade e padrões de manobrabilidade",
+        "Zigue-zague",
+        "zigue-zague",
+        "manobrabilidade",
+        "msc137",
+        "msc137::annex6"
+      ],
+      "taxonomy": {
+        "subject_id": "I",
+        "subject_slug": "manobrabilidade",
+        "bibliography_id": "msc137",
+        "chapter_id": "msc137::annex6",
+        "topic_id": "I-msc137-annex6-4-32-zigue-zague",
+        "subtopic_id": null
+      },
+      "tracking": {
+        "subject_slug": "manobrabilidade",
+        "work": {
+          "id": "msc137",
+          "title": "IMO Resolution MSC.137(76) — Standards for Ship Manoeuvrability",
+          "author": "INTERNATIONAL MARITIME ORGANIZATION (IMO)"
+        },
+        "chapter": {
+          "id": "msc137::annex6",
+          "number": "annex6",
+          "title": "Annex 6 – Standards for Ship Manoeuvrability",
+          "label": "Annex 6 – Standards for Ship Manoeuvrability"
+        },
+        "section": "Annex 6 – Standards for Ship Manoeuvrability",
+        "module": "4. Controlabilidade e padrões de manobrabilidade",
+        "topic": {
+          "id": "I-msc137-annex6-4-32-zigue-zague",
+          "title": "Zigue-zague"
+        }
+      },
+      "provenance": {
+        "method": "individual-source-audit",
+        "rewrite_reason": "source-and-answer-retained-after-individual-review",
+        "source_audit": {
+          "audit_id": "PSCPP-MAN-137",
+          "reviewed_on": "2026-12-02",
+          "baseline_main_sha": "8a8851db83f7266e1b2d1d038170838cbc304049",
+          "canonical_blob_sha": "7d91a960b5901e1595e723d0382ddd3693616a62",
+          "prior_served_layer": "data/question-restorations/manobrabilidade-msc137-lote-08.json",
+          "prior_effective_record_sha256": "e850c75efca6d12674fd6bb330bca508b1df522f8fd618bb4f9096499cec80ef",
+          "primary_source": {
+            "author": "INTERNATIONAL MARITIME ORGANIZATION (IMO)",
+            "title": "Standards for Ship Manoeuvrability",
+            "edition": "Resolution MSC.137(76), adopted 4 December 2002",
+            "url": "https://wwwcdn.imo.org/localresources/en/KnowledgeCentre/IndexofIMOResolutions/MSCResolutions/MSC.137(76).pdf",
+            "domain": "imo.org",
+            "locator": "Annex 6, p. 4, §§4.2.6.1 and 5.2."
+          },
+          "supporting_sources": [],
+          "related_ids_checked": [
+            "MAN-965",
+            "MAN-973"
+          ],
+          "fields_reviewed": [
+            "enunciado",
+            "alternativas A–E",
+            "gabarito",
+            "justificativa",
+            "obra",
+            "edição",
+            "capítulo",
+            "seção",
+            "página impressa",
+            "página PDF",
+            "taxonomia",
+            "módulo",
+            "topic_code",
+            "camada servida",
+            "catálogo",
+            "duplicidade",
+            "resposta única",
+            "estado de atividade"
+          ],
+          "result": "reviewed-and-retained",
+          "source_evidence": "MSC.137(76), Annex 6 §§4.2.6.1 e 5.2: o zig-zag 10°/10° segue a sequência de execuções prescrita e os ensaios devem cobrir boreste e bombordo."
+        }
+      }
+    },
+    {
+      "id": "MAN-1033",
+      "subject": "Manobrabilidade do Navio",
+      "module": "4. Controlabilidade e padrões de manobrabilidade",
+      "topic_code": "4.33",
+      "topic": "Primeiro sobressinal",
+      "difficulty": "Fácil",
+      "style": "Normativa",
+      "question": "No zigue-zague 20°/20°, iniciado na proa 010°, a primeira inversão para bombordo ocorreu na proa 030°. A proa prosseguiu até 052° antes de voltar. Quanto vale o primeiro sobressinal?",
+      "options": [
+        {
+          "key": "A",
+          "text": "20°."
+        },
+        {
+          "key": "B",
+          "text": "42°."
+        },
+        {
+          "key": "C",
+          "text": "22°."
+        },
+        {
+          "key": "D",
+          "text": "52°."
+        },
+        {
+          "key": "E",
+          "text": "30°."
+        }
+      ],
+      "correct_answer": "C",
+      "explanation": "A medição começa na primeira inversão, que corresponde ao segundo comando. A variação adicional é 52° − 30° = 22°.",
+      "source": {
+        "author": "INTERNATIONAL MARITIME ORGANIZATION (IMO)",
+        "title": "Standards for Ship Manoeuvrability",
+        "edition": "Resolution MSC.137(76), adopted 4 December 2002",
+        "locator": "Annex 6, p. 4, §§4.2.6.2, 4.2.7 and 4.2.9.",
+        "url": "https://wwwcdn.imo.org/localresources/en/KnowledgeCentre/IndexofIMOResolutions/MSCResolutions/MSC.137(76).pdf"
+      },
+      "tags": [
+        "Controlabilidade e padrões de manobrabilidade",
+        "Primeiro sobressinal",
+        "primeiro sobressinal",
+        "manobrabilidade",
+        "msc137",
+        "msc137::annex6",
+        "primeiro-sobressinal"
+      ],
+      "taxonomy": {
+        "subject_id": "I",
+        "subject_slug": "manobrabilidade",
+        "bibliography_id": "msc137",
+        "chapter_id": "msc137::annex6",
+        "topic_id": "I-msc137-annex6-4-33-primeiro-sobressinal",
+        "subtopic_id": null
+      },
+      "tracking": {
+        "subject_slug": "manobrabilidade",
+        "work": {
+          "id": "msc137",
+          "title": "IMO Resolution MSC.137(76) — Standards for Ship Manoeuvrability",
+          "author": "INTERNATIONAL MARITIME ORGANIZATION (IMO)"
+        },
+        "chapter": {
+          "id": "msc137::annex6",
+          "number": "annex6",
+          "title": "Annex 6 – Standards for Ship Manoeuvrability",
+          "label": "Annex 6 – Standards for Ship Manoeuvrability"
+        },
+        "section": "Annex 6 – Standards for Ship Manoeuvrability",
+        "module": "4. Controlabilidade e padrões de manobrabilidade",
+        "topic": {
+          "id": "I-msc137-annex6-4-33-primeiro-sobressinal",
+          "title": "Primeiro sobressinal"
+        }
+      },
+      "provenance": {
+        "method": "individual-source-audit",
+        "rewrite_reason": "source-and-answer-retained-after-individual-review",
+        "source_audit": {
+          "audit_id": "PSCPP-MAN-137",
+          "reviewed_on": "2026-12-02",
+          "baseline_main_sha": "8a8851db83f7266e1b2d1d038170838cbc304049",
+          "canonical_blob_sha": "7d91a960b5901e1595e723d0382ddd3693616a62",
+          "prior_served_layer": "data/question-restorations/manobrabilidade-msc137-lote-08.json",
+          "prior_effective_record_sha256": "a2d6d1ecd30cd0ac6f00f2c1fe038cfb7cc055887aa3ad67d1b1e49162aec345",
+          "primary_source": {
+            "author": "INTERNATIONAL MARITIME ORGANIZATION (IMO)",
+            "title": "Standards for Ship Manoeuvrability",
+            "edition": "Resolution MSC.137(76), adopted 4 December 2002",
+            "url": "https://wwwcdn.imo.org/localresources/en/KnowledgeCentre/IndexofIMOResolutions/MSCResolutions/MSC.137(76).pdf",
+            "domain": "imo.org",
+            "locator": "Annex 6, p. 4, §§4.2.6.2, 4.2.7 and 4.2.9."
+          },
+          "supporting_sources": [],
+          "related_ids_checked": [
+            "MAN-965",
+            "MAN-966"
+          ],
+          "fields_reviewed": [
+            "enunciado",
+            "alternativas A–E",
+            "gabarito",
+            "justificativa",
+            "obra",
+            "edição",
+            "capítulo",
+            "seção",
+            "página impressa",
+            "página PDF",
+            "taxonomia",
+            "módulo",
+            "topic_code",
+            "camada servida",
+            "catálogo",
+            "duplicidade",
+            "resposta única",
+            "estado de atividade"
+          ],
+          "result": "reviewed-and-retained",
+          "source_evidence": "MSC.137(76), Annex 6 §§4.2.6.2, 4.2.7 e 4.2.9: o primeiro overshoot é a mudança adicional de rumo após o segundo execute; o 20°/20° usa o mesmo procedimento com ângulos de 20°."
+        }
+      }
+    },
+    {
+      "id": "MAN-1034",
+      "subject": "Manobrabilidade do Navio",
+      "module": "4. Controlabilidade e padrões de manobrabilidade",
+      "topic_code": "4.34",
+      "topic": "Estabilidade direcional",
+      "difficulty": "Médio",
+      "style": "Normativa",
+      "question": "Com os controles fixos, um navio em trajetória retilínea sofre uma pequena perturbação. Qual resposta indica estabilidade dinâmica inerente em linha reta?",
+      "options": [
+        {
+          "key": "A",
+          "text": "Retomar obrigatoriamente a mesma proa por meio de contraleme."
+        },
+        {
+          "key": "B",
+          "text": "Entrar em guinada permanente com o leme mantido neutro."
+        },
+        {
+          "key": "C",
+          "text": "Voltar à linha geométrica original apenas após várias correções de leme."
+        },
+        {
+          "key": "D",
+          "text": "Estabelecer por si uma nova trajetória retilínea, sem leme corretivo."
+        },
+        {
+          "key": "E",
+          "text": "Manter taxa de guinada constante diferente de zero indefinidamente."
+        }
+      ],
+      "correct_answer": "D",
+      "explanation": "A estabilidade inerente em linha reta aparece quando, após pequena perturbação, o navio converge a um novo movimento retilíneo sem ação corretiva de leme. A proa resultante pode diferir da original.",
+      "source": {
+        "author": "INTERNATIONAL MARITIME ORGANIZATION (IMO)",
+        "title": "Explanatory Notes to the Standards for Ship Manoeuvrability",
+        "edition": "MSC/Circ.1053, 16 December 2002",
+        "locator": "Annex, p. 4, §1.2.3.1."
+      },
+      "tags": [
+        "Controlabilidade e padrões de manobrabilidade",
+        "Estabilidade direcional",
+        "estabilidade direcional",
+        "manobrabilidade",
+        "msc1053",
+        "msc1053::ch1",
+        "estabilidade-direcional"
+      ],
+      "taxonomy": {
+        "subject_id": "I",
+        "subject_slug": "manobrabilidade",
+        "bibliography_id": "msc1053",
+        "chapter_id": "msc1053::ch1",
+        "topic_id": "I-msc137-annex6-4-34-estabilidade-direcional",
+        "subtopic_id": null
+      },
+      "tracking": {
+        "subject_slug": "manobrabilidade",
+        "work": {
+          "id": "msc1053",
+          "title": "IMO MSC/Circ.1053 — Explanatory Notes to Standards for Ship Manoeuvrability",
+          "author": "INTERNATIONAL MARITIME ORGANIZATION (IMO)"
+        },
+        "chapter": {
+          "id": "msc1053::ch1",
+          "number": "ch1",
+          "title": "Chapter 1 – General principles",
+          "label": "Chapter 1 – General principles"
+        },
+        "section": "Chapter 1 – General principles",
+        "module": "4. Controlabilidade e padrões de manobrabilidade",
+        "topic": {
+          "id": "I-msc137-annex6-4-34-estabilidade-direcional",
+          "title": "Estabilidade direcional"
+        }
+      },
+      "provenance": {
+        "method": "individual-source-audit",
+        "rewrite_reason": "source-and-answer-retained-after-individual-review",
+        "source_audit": {
+          "audit_id": "PSCPP-MAN-137",
+          "reviewed_on": "2026-12-02",
+          "baseline_main_sha": "8a8851db83f7266e1b2d1d038170838cbc304049",
+          "canonical_blob_sha": "7d91a960b5901e1595e723d0382ddd3693616a62",
+          "prior_served_layer": "data/question-restorations/manobrabilidade-msc137-lote-08.json",
+          "prior_effective_record_sha256": "3a690b973f3eab85208ce13a00fa48f877785d5d5e0761570555889115dba12c",
+          "primary_source": {
+            "author": "INTERNATIONAL MARITIME ORGANIZATION (IMO)",
+            "title": "Explanatory Notes to the Standards for Ship Manoeuvrability",
+            "edition": "MSC/Circ.1053, 16 December 2002",
+            "library_file_id": "libfile_ce7eae6d327881918b37f552bc7f4668",
+            "file_id": "file_00000000fcac820e841066229009ca48",
+            "filename": "MSC.1-Circ.1053.pdf",
+            "locator": "Annex, p. 4, §1.2.3.1."
+          },
+          "supporting_sources": [],
+          "related_ids_checked": [
+            "MAN-967"
+          ],
+          "fields_reviewed": [
+            "enunciado",
+            "alternativas A–E",
+            "gabarito",
+            "justificativa",
+            "obra",
+            "edição",
+            "capítulo",
+            "seção",
+            "página impressa",
+            "página PDF",
+            "taxonomia",
+            "módulo",
+            "topic_code",
+            "camada servida",
+            "catálogo",
+            "duplicidade",
+            "resposta única",
+            "estado de atividade"
+          ],
+          "result": "reviewed-and-retained",
+          "source_evidence": "MSC/Circ.1053, Annex §1.2.3.1: estabilidade dinâmica inerente em linha reta ocorre quando, após pequena perturbação, o navio se estabelece em novo rumo retilíneo sem leme corretivo.",
+          "topic_id_compatibility_note": "O topic_id histórico I-msc137-annex6-4-34-estabilidade-direcional foi mantido para não dividir o histórico do aluno; bibliography_id=msc1053 e chapter_id=msc1053::ch1 são os localizadores bibliográficos usados pelo catálogo e filtros."
+        }
+      }
+    }
+  ]
+}
