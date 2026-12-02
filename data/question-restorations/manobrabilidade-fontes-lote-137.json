@@ -7,7 +7,7 @@
     "canonical_bank_path": "data/questions/manobrabilidade.json",
     "canonical_bank_blob_sha": "7d91a960b5901e1595e723d0382ddd3693616a62",
     "restoration_loader_path": "lib/question-restorations.js",
-    "restoration_loader_blob_sha": "17536f6f3a8fee87db097afddc10a62f2641c5ec",
+    "restoration_loader_blob_sha": "1473f9e574e3d9cb3686203925c2db3888dc3007",
     "prior_override_chain": "manobrabilidade-01..05; MSC.137 lotes 01..38; content edits 39..90; auditorias individuais 91..136",
     "source_files": [
       {
@@ -78,15 +78,18 @@
         "answer_before": "C",
         "answer_after": "C",
         "before_sha256": "70160d11a311b4de9cbeacd3a4164d7d53d1981d4c3b36bc8de8241f1be7d906",
-        "after_sha256": "d2923071e1494393325644fe3e6e1afceada47a362d25156ea9760bef5a4c1c9",
+        "after_sha256": "e37c9f0a8a95087484c96d5c81b09be734708488841c09a51f74907526a8356e",
         "prior_served_layer": "canonical",
         "served_layer_after": "data/question-restorations/manobrabilidade-fontes-lote-137.json",
-        "primary_locator": "Chapter IX, §§14.1 and 14.4, printed pp. 291 and 298–299 (PDF pp. 300 and 307–308).",
+        "primary_locator": "Chapter IX, §14.4, printed pp. 298–299 (PDF pp. 307–308).",
         "related_ids_checked": [
-          "MAN-958"
+          "MAN-958",
+          "MAN-1027"
         ],
-        "result": "reviewed-and-corrected",
-        "source_evidence": "PNA III §14.4: em razão de aspecto finita, o escoamento cruzado sobre raiz e ponta reduz a sustentação; bloquear o escoamento na raiz eleva a razão de aspecto efetiva, podendo duplicá-la no modelo idealizado."
+        "result": "reviewed-and-rewritten-after-duplicate-finding",
+        "source_evidence": "PNA III §14.4: quando a raiz fica suficientemente próxima do casco para impedir todo o escoamento cruzado pela raiz, o coeficiente de sustentação para o mesmo ângulo de ataque corresponde ao de uma superfície com o dobro da razão de aspecto geométrica, no modelo idealizado de groundboard.",
+        "previous_after_sha256": "d2923071e1494393325644fe3e6e1afceada47a362d25156ea9760bef5a4c1c9",
+        "revision_reason": "Post-merge manual duplicate review found that the previous stem repeated the general finite-aspect-ratio crossflow/lift-reduction proposition already tested by MAN-958; the stem is now limited to root blockage and effective aspect ratio."
       },
       {
         "id": "MAN-1024",
@@ -475,8 +478,25 @@
         }
       ]
     },
-    "duplicate_review": "MAN-1021–MAN-1028 foram cotejadas contra MAN-957–MAN-960: os novos itens isolam força lateral, braço do momento, efeito da razão de aspecto efetiva, incidência local, não uniformidade da race, folga do leme semibalanceado, efeito do casco sobre razão de aspecto e escala de Reynolds; não repetem as proposições gerais dos itens anteriores. MAN-1029 foi redirecionada para os limites de desempenho (não para o procedimento de aproximação de MAN-973). MAN-1030–MAN-1031 são aplicações numéricas distintas das definições de MAN-966/MAN-972; MAN-1032 trata da sequência complementar para o outro bordo; MAN-1033 é cálculo numérico do primeiro overshoot; MAN-1034 define estabilidade dinâmica inerente, enquanto MAN-967 trata do ensaio de espiral direta.",
-    "next_lot": "MAN-1035–MAN-1048, permanecendo em Manobrabilidade."
+    "duplicate_review": "MAN-1021–MAN-1028 foram cotejadas contra MAN-957–MAN-960. A revisão manual posterior à integração identificou sobreposição parcial em MAN-1023: o enunciado original repetia a proposição geral de escoamento cruzado/queda de sustentação já avaliada em MAN-958. A revisão complementar refocalizou MAN-1023 exclusivamente no bloqueio do escoamento cruzado na raiz e no aumento da razão de aspecto efetiva, conforme PNA III §14.4. MAN-1027 permanece distinto por tratar da abertura de folga com a deflexão e da redução da razão de aspecto efetiva; MAN-1026 permanece distinto por tratar do compromisso entre compensação de torque e folga/perda de sustentação. MAN-1029 foi redirecionada para os limites de desempenho (não para o procedimento de aproximação de MAN-973). MAN-1030–MAN-1031 são aplicações numéricas distintas das definições de MAN-966/MAN-972; MAN-1032 trata da sequência complementar para o outro bordo; MAN-1033 é cálculo numérico do primeiro overshoot; MAN-1034 define estabilidade dinâmica inerente, enquanto MAN-967 trata do ensaio de espiral direta.",
+    "next_lot": "MAN-1035–MAN-1048, permanecendo em Manobrabilidade.",
+    "follow_up_revisions": [
+      {
+        "id": "MAN-1023",
+        "reviewed_on": "2026-12-02",
+        "baseline_main_sha": "c5fd3034d0190b1544bc809fc5c1a0179394b99a",
+        "previous_effective_record_sha256": "d2923071e1494393325644fe3e6e1afceada47a362d25156ea9760bef5a4c1c9",
+        "new_effective_record_sha256": "e37c9f0a8a95087484c96d5c81b09be734708488841c09a51f74907526a8356e",
+        "reason": "Partial duplicate with MAN-958: the original stem repeated the general finite-aspect-ratio crossflow/lift-reduction concept.",
+        "correction": "Stem and alternatives now isolate root blockage and the resulting increase in effective aspect ratio; correct option C preserved.",
+        "source_locator": "PNA III, Chapter IX §14.4, printed pp. 298–299 (PDF pp. 307–308).",
+        "related_ids_checked": [
+          "MAN-958",
+          "MAN-1027"
+        ],
+        "status": "corrected"
+      }
+    ]
   },
   "questions": [
     {
@@ -738,36 +758,36 @@
       "topic": "Razão de aspecto do leme",
       "difficulty": "Médio",
       "style": "Conceitual",
-      "question": "Em um leme de razão de aspecto geométrica finita, qual efeito o escoamento cruzado entre as faces de alta e baixa pressão tende a produzir?",
+      "question": "No ensaio de um leme de razão de aspecto geométrica finita, a raiz é instalada suficientemente próxima do casco para impedir o escoamento cruzado nessa região. Qual consequência o PNA III atribui a esse bloqueio?",
       "options": [
         {
           "key": "A",
-          "text": "Eliminar o arrasto induzido e tornar o escoamento estritamente bidimensional em toda a superfície."
+          "text": "Reduz a razão de aspecto efetiva, pois permite maior escoamento cruzado pela raiz."
         },
         {
           "key": "B",
-          "text": "Aumentar a sustentação sempre que a envergadura diminui."
+          "text": "Mantém a razão de aspecto efetiva igual à geométrica, porque o casco altera apenas o arrasto viscoso."
         },
         {
           "key": "C",
-          "text": "Reduzir a sustentação para um mesmo ângulo de ataque; se a raiz ficar efetivamente bloqueada pelo casco, a razão de aspecto efetiva pode aumentar."
+          "text": "Eleva a razão de aspecto efetiva; no modelo idealizado de uma superfície contra um groundboard, ela pode chegar ao dobro da geométrica."
         },
         {
           "key": "D",
-          "text": "Tornar a sustentação independente da envergadura, da geometria e da posição da superfície."
+          "text": "Elimina todo o escoamento tridimensional e garante sustentação independente do ângulo de ataque."
         },
         {
           "key": "E",
-          "text": "Converter a razão de aspecto em uma relação entre potência do motor e rotação do propulsor."
+          "text": "Aumenta a razão de aspecto geométrica, pois o casco passa a contar como envergadura física adicional."
         }
       ],
       "correct_answer": "C",
-      "explanation": "O PNA III explica que a razão de aspecto finita permite escoamento cruzado da região de alta pressão para a de baixa pressão pela raiz e pela ponta, reduzindo a sustentação para um mesmo ângulo de ataque. Quando a raiz é bloqueada por uma superfície limite, a razão de aspecto efetiva aumenta; no caso idealizado de groundboard, pode chegar ao dobro da geométrica.",
+      "explanation": "O PNA III, §14.4, explica que, se a raiz de uma superfície de controle estiver suficientemente próxima do casco para impedir todo o escoamento cruzado nessa região, o coeficiente de sustentação, para um dado ângulo de ataque, corresponde ao de uma superfície com o dobro da razão de aspecto geométrica. O groundboard é um modelo idealizado: o casco não aumenta a envergadura física nem elimina os efeitos da ponta.",
       "source": {
         "author": "LEWIS, Edward V.",
         "title": "Principles of Naval Architecture, Volume III",
         "edition": "Second Revision, 1989",
-        "locator": "Chapter IX, §§14.1 and 14.4, printed pp. 291 and 298–299 (PDF pp. 300 and 307–308)."
+        "locator": "Chapter IX, §14.4, printed pp. 298–299 (PDF pp. 307–308)."
       },
       "tags": [
         "Superfícies de controle - lemes",
@@ -808,14 +828,14 @@
       },
       "provenance": {
         "method": "individual-source-audit",
-        "rewrite_reason": "stem-options-explanation-and-source-locator-correction",
+        "rewrite_reason": "duplicate-reduction: stem refocused from the general finite-aspect-ratio crossflow effect already assessed by MAN-958 to the distinct root-blockage/effective-aspect-ratio effect",
         "source_audit": {
           "audit_id": "PSCPP-MAN-137",
           "reviewed_on": "2026-12-02",
-          "baseline_main_sha": "8a8851db83f7266e1b2d1d038170838cbc304049",
+          "baseline_main_sha": "c5fd3034d0190b1544bc809fc5c1a0179394b99a",
           "canonical_blob_sha": "7d91a960b5901e1595e723d0382ddd3693616a62",
-          "prior_served_layer": "canonical",
-          "prior_effective_record_sha256": "70160d11a311b4de9cbeacd3a4164d7d53d1981d4c3b36bc8de8241f1be7d906",
+          "prior_served_layer": "data/question-restorations/manobrabilidade-fontes-lote-137.json",
+          "prior_effective_record_sha256": "d2923071e1494393325644fe3e6e1afceada47a362d25156ea9760bef5a4c1c9",
           "primary_source": {
             "author": "LEWIS, Edward V.",
             "title": "Principles of Naval Architecture, Volume III",
@@ -824,11 +844,12 @@
             "file_id": "file_00000000cc94820e96e089a66666040b",
             "google_drive_file_id": "1Za6N1Cbbo6v_ZZ-g1UxFWQ82SLsMrOjp",
             "filename": "Lewis E.V. Principles of Naval Architecture Second Revision Volume III, 1988.pdf",
-            "locator": "Chapter IX, §§14.1 and 14.4, printed pp. 291 and 298–299 (PDF pp. 300 and 307–308)."
+            "locator": "Chapter IX, §14.4, printed pp. 298–299 (PDF pp. 307–308)."
           },
           "supporting_sources": [],
           "related_ids_checked": [
-            "MAN-958"
+            "MAN-958",
+            "MAN-1027"
           ],
           "fields_reviewed": [
             "enunciado",
@@ -850,8 +871,8 @@
             "resposta única",
             "estado de atividade"
           ],
-          "result": "reviewed-and-corrected",
-          "source_evidence": "PNA III §14.4: em razão de aspecto finita, o escoamento cruzado sobre raiz e ponta reduz a sustentação; bloquear o escoamento na raiz eleva a razão de aspecto efetiva, podendo duplicá-la no modelo idealizado."
+          "result": "reviewed-and-rewritten-after-duplicate-finding",
+          "source_evidence": "PNA III §14.4: quando a raiz fica suficientemente próxima do casco para impedir todo o escoamento cruzado pela raiz, o coeficiente de sustentação para o mesmo ângulo de ataque corresponde ao de uma superfície com o dobro da razão de aspecto geométrica, no modelo idealizado de groundboard."
         }
       }
     },
