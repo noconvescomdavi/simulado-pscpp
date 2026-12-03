@@ -1,6 +1,6 @@
 {
   "prefix": "PSCPP_Auditoria_Banco_a_Banco",
-  "checkpoint": "2026-12-03_Manobrabilidade_Lote139",
+  "checkpoint": "2026-12-03_Manobrabilidade_Lote139_update2",
   "bank": "Manobrabilidade",
   "batch": 139,
   "baseline_main_sha": "b3db0c3ddda46c7deb87ae239a0ef33f848c8341",
@@ -10,14 +10,17 @@
     "records": 4089,
     "record_reviewed": [
       "MAN-1036",
-      "MAN-1037"
+      "MAN-1037",
+      "MAN-1038",
+      "MAN-1039",
+      "MAN-1040"
     ]
   },
   "effective_service": {
     "restoration_path": "data/question-restorations/manobrabilidade-fontes-lote-139.json",
-    "restoration_blob_sha": "8f14e0d7b4aa7294f57ee60a6105d56e2e226711",
+    "restoration_blob_sha": "7cc0dd704edf3462e13e6fd2110325b48db31009",
     "loader_path": "lib/question-restorations.js",
-    "loader_blob_sha": "978ab050f84addeb15ffaab79bbe5285cb8c6822",
+    "loader_blob_sha": "7059879b745a273dcb5f13be051b7870cb7c3557",
     "catalog_path": "reports/bibliography-catalog.json",
     "catalog_blob_sha": "2ac17757ee52cc2c9b36156f2b07f9692c5d3744",
     "bibliography_path": "data/study/bibliography.js",
@@ -42,12 +45,12 @@
     "MAN-1037_MAN-1048": {
       "status": "partially_resolved",
       "corrected": [
-        "MAN-1037"
-      ],
-      "pending": [
+        "MAN-1037",
         "MAN-1038",
         "MAN-1039",
-        "MAN-1040",
+        "MAN-1040"
+      ],
+      "pending": [
         "MAN-1041",
         "MAN-1042",
         "MAN-1043",
@@ -57,16 +60,16 @@
         "MAN-1047",
         "MAN-1048"
       ],
-      "note": "MAN-1037 correction is separately detailed under MAN-1037; do not count it twice."
+      "note": "MAN-1037–MAN-1040 corrigidas na branch; não contar MAN-1037 duas vezes."
     },
     "MAN_1037": {
       "status": "corrected_in_PR_pending_runtime_validation",
       "answer_before": "B",
       "answer_after": "B",
-      "primary_source": "PNA III, Chapter IX, Section 10, §10.1, printed p.260",
+      "primary_source": "PNA III, Second Revision (third edition), 1989, Chapter IX §10.1, printed p.260",
       "source_evidence": "Backing = accelerating from rest to specified astern speed or distance; backing propeller = blades at negative angle of attack producing astern thrust.",
       "served_layer": "data/question-restorations/manobrabilidade-fontes-lote-139.json",
-      "note": "Rewritten stem, all five alternatives and explanation; corrected source/taxonomy to pna-v3::ch9-s10. Canonical ID, answer B, module, topic_code 4.37, and activity/history invariants preserved."
+      "note": "Edition corrected from 1988 to 1989 using title/copyright page; answer B preserved."
     },
     "MAN_1039": {
       "id": "MAN-1039",
@@ -74,7 +77,7 @@
       "answer_after": "D",
       "prior_served_layer": "canonical",
       "served_layer_after": "data/question-restorations/manobrabilidade-fontes-lote-139.json",
-      "primary_locator": "PNA III, Chapter IX, §12.2 Dynamic Behavior in Wind, printed pp. 268–271",
+      "primary_locator": "PNA III, Second Revision (third edition), 1989, Chapter IX, §12.2 Dynamic Behavior in Wind, printed pp.268–271",
       "result": "reviewed-and-corrected",
       "source_evidence": "Wind force/moment dependencies are stated in §12.2; equations (107)–(109) use relative wind velocity components and projected aerodynamic areas, while the text identifies above-water area, center-of-lateral-area arm to LCG and drag coefficients.",
       "correction": "Rebuilt the item around the specific dependencies of aerodynamic surge/sway force and yawing moment; answer D preserved.",
@@ -95,7 +98,21 @@
         "catálogo",
         "resposta única",
         "estado de atividade"
-      ]
+      ],
+      "source_edition": "1989, verified from title/copyright page",
+      "note": "Source edition metadata corrected to 1989; exact locator and answer D preserved."
+    },
+    "MAN_1040": {
+      "status": "corrected_in_branch_pending_checks",
+      "answer_before": "E",
+      "answer_after": "E",
+      "source": "PNA III, Second Revision (third edition), 1989, Chapter IX §12.3 Current Effects, printed p.272 (PDF p.281)",
+      "defect": "Templated stem/options and broad selected-sections locator; failed to distinguish current from wind and speed over ground from relative speed through water.",
+      "correction": "Rewrote stem and all five alternatives; explanation now distinguishes relative ship-water velocity, modest near-uniform open-ocean currents and nonuniform restricted-water current that may reduce rudder/hull forces. Corrected edition and locator. Preserved ID, answer E, module, topic_code 5.40 and taxonomy.",
+      "exact_duplicate_stems": 0,
+      "source_evidence": "Direct PDF page read: §12.3 treats current using relative velocity between ship and water. Local open-ocean surface currents are generally modest and nearly constant; nonuniform currents in rivers/canals can reduce through-water speed so rudder and hull forces may be inadequate.",
+      "primary_page": "Printed p.272; PDF p.281",
+      "static_checks": "five distinct options; answer key exists; 0 exact duplicate stems in canonical bank; catalog and bibliography entries present; loader imports lote 139 and includes it in auditedContentEdits."
     }
   },
   "tests": {
@@ -109,15 +126,14 @@
     "loader_import_and_audited_map_wired": true,
     "bibliography_entry_present": true,
     "catalog_entry_present": true,
-    "runtime_unit_tests": "pending GitHub Actions",
-    "filters_and_student_delivery": "pending CI/runtime test",
-    "regression_comparison": "pending CI against current main",
+    "runtime_unit_tests": "pending workflow completion",
+    "filters_and_student_delivery": "pending runtime test",
+    "regression_comparison": "pending workflow completion",
     "github_actions": {
-      "audit_main_question_banks": "SUCCESS",
-      "full_question_bank_audit": "SUCCESS",
-      "ci": "FAILURE",
-      "ci_failure": "ANV-0006 options hash mismatch in Complete assertion stems and shared component regression",
-      "baseline_comparison": "same step and identical actual/expected hashes on main run 47036549408; downstream build and HTTP smoke steps skipped"
+      "audit_main_question_banks": "IN_PROGRESS run 47097890893",
+      "full_question_bank_audit": "IN_PROGRESS run 47097890789",
+      "ci": "IN_PROGRESS run 47097890794",
+      "prior_baseline_failure": "ANV-0006 assertion hash mismatch reproduced on main; no bypass"
     },
     "man1037": {
       "source_pages_read": "PNA III §10.1 printed p.260 directly inspected from Library PDF text extraction",
@@ -125,11 +141,24 @@
       "answer_preserved": true,
       "options_distinct": true,
       "exact_duplicate_stems": 0,
-      "source_locator": "PNA III, Chapter IX, Section 10, §10.1, printed p.260",
+      "source_locator": "PNA III §10.1, printed p.260",
       "catalog_entry": "pna-v3 / ch9-s10 exists",
       "runtime_tests": "pending new GitHub Actions run",
       "filters_and_student_delivery": "pending new GitHub Actions run",
-      "regression_comparison": "pending new GitHub Actions run"
+      "regression_comparison": "pending new GitHub Actions run",
+      "edition": "1989 verified from title/copyright page"
+    },
+    "restoration_blob_sha": "7cc0dd704edf3462e13e6fd2110325b48db31009",
+    "man1039": {
+      "edition": "1989 verified from title/copyright page",
+      "source_locator": "PNA III §12.2, printed pp.268–271",
+      "answer_preserved": true
+    },
+    "man1040": {
+      "static_validation": "PASS",
+      "exact_duplicate_stems": 0,
+      "source": "PNA III §12.3, printed p.272/PDF p.281",
+      "runtime_and_filters": "pending"
     }
   },
   "invariants": [
@@ -147,20 +176,20 @@
     "url": "https://github.com/noconvescomdavi/simulado-pscpp/pull/402"
   },
   "production": {
-    "status": "unchanged_main",
+    "deployment_id": "dpl_HkzNv6SxobosrpxCDTcK6Y57fgfX",
+    "state": "READY",
     "sha": "b3db0c3ddda46c7deb87ae239a0ef33f848c8341",
-    "deployment": "dpl_HkzNv6SxobosrpxCDTcK6Y57fgfX",
-    "ready": true
+    "corrections_published": false
   },
   "cumulative_count": {
     "previous_checkpoint_data_not_reconciled_in_Library": "latest prefix checkpoint unavailable; library search surfaced Lote 95 and older; do not extrapolate total"
   },
-  "next_batch": "MAN-1040–MAN-1048",
+  "next_batch": "MAN-1041–MAN-1048; continue Manobrabilidade. Await GitHub checks and preview dpl_BQ6Hzd92jgsTKmdEYTi2VHdL1zES; do not merge before required validation gates.",
   "preview": {
-    "last_checked_sha": "fe92a54d5ebcbe1b84e2136d39e88a0a6ab8f19f",
-    "status": "READY",
-    "checks_conclusion": "failed",
-    "note": "CI failure; no merge"
+    "deployment_id": "dpl_BQ6Hzd92jgsTKmdEYTi2VHdL1zES",
+    "state": "BUILDING",
+    "sha": "96dcac31667f4d037d4cc43d7c1f51b8ac53870e",
+    "url": "https://estibordo-pscpp-5yk0x90pj-estibordo.vercel.app"
   },
   "latest_reconciliation": {
     "checked_at": "2026-12-03T06:38:44-03:00",
