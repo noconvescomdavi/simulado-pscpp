@@ -353,7 +353,7 @@
   "pr": {
     "number": 402,
     "state": "OPEN",
-    "head_sha": "ef039f634d6d99e539a85ba1bec755755485a7ce",
+    "head_sha": "d3d5a5f4d9619176fa2c948129da0ef92a5e2795",
     "merged": false,
     "url": "https://github.com/noconvescomdavi/simulado-pscpp/pull/402"
   },
@@ -366,7 +366,7 @@
   "cumulative_count": {
     "previous_checkpoint_data_not_reconciled_in_Library": "latest prefix checkpoint unavailable; library search surfaced Lote 95 and older; do not extrapolate total"
   },
-  "next_batch": "Remain in Manobrabilidade: first validate lot 140 via GitHub workflows and Vercel preview. Then individually review MAN-1052 using A.601(15) or another exact bibliographic source; do not advance to another bank.",
+  "next_batch": "Aguardar checks e preview para HEAD atualizado do PR #402. Depois revisar MAN-1052 com fonte primária adequada (A.601(15)); permanecer em Manobrabilidade.",
   "preview": {
     "deployment_id": "dpl_7jtBqo7G5M4Z6gddsWCTzCAeiipQ",
     "state": "BUILDING",
@@ -517,23 +517,23 @@
       {
         "id": "MAN-1049",
         "answer_before": "D",
-        "answer_after": "B",
+        "answer_after": "D",
         "source": "MSC.1/Circ.1228 Annex §§3.2, 4.2.3.1",
-        "finding": "reconstructed around TE≈TR and synchronous roll excitation; removed duplicated generic resonance distractor"
+        "finding": "reconstructed around TE≈TR and synchronous roll excitation; removed generic repeated resonance distractor; original key D retained"
       },
       {
         "id": "MAN-1050",
         "answer_before": "E",
-        "answer_after": "D",
+        "answer_after": "E",
         "source": "MSC.1/Circ.1228 Annex §§3.3.1–3.3.3, 4.2.3.2",
-        "finding": "reconstructed around parametric roll and TE≈0.5TR, including head/bow seas"
+        "finding": "reconstructed around parametric roll and TE≈0.5TR, including head/bow seas; original key E retained"
       },
       {
         "id": "MAN-1051",
         "answer_before": "A",
         "answer_after": "A",
         "source": "MSC.1/Circ.1228 Annex §§1.2, 2.1–2.3, 4.2.3.1–4.2.3.3",
-        "finding": "reconstructed operational guidance with ship-specific caution; no universal maneuver asserted"
+        "finding": "reconstructed operational guidance with ship-specific caution; original key A retained"
       }
     ],
     "implemented": true,
@@ -545,6 +545,12 @@
     "activity_states_changed": false,
     "simulado_pscpp_changed": false,
     "pending_source_dependency": "MAN-1052: MSC.1/Circ.1228 does not adequately support the stated pilot/manoeuvring information content; requires A.601(15) or exact bibliography source.",
-    "runtime": "Not yet validated; new commit triggers CI and preview."
+    "runtime": "Not yet validated; new commit triggers CI and preview.",
+    "answer_keys_preserved": true,
+    "implementation_commits": [
+      "ed5c0dd8729fdb3d917450b88b9c85d931ec9fa1",
+      "ef039f634d6d99e539a85ba1bec755755485a7ce",
+      "d3d5a5f4d9619176fa2c948129da0ef92a5e2795"
+    ]
   }
 }
