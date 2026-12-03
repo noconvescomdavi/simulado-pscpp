@@ -71,16 +71,8 @@
       "audit_main_question_banks": "SUCCESS",
       "full_question_bank_audit": "SUCCESS",
       "ci": "FAILURE",
-      "ci_failure": "Complete assertion stems and shared component regression: ANV-0006 option hash mismatch",
-      "baseline_comparison": {
-        "main_sha": "b3db0c3ddda46c7deb87ae239a0ef33f848c8341",
-        "run_id": 47036549408,
-        "pr_run_id": 47044188978,
-        "main_actual_hash": "6851ac73729f9fba2729b6a493534e40acdc19a5f83ef9408943a46460cc811f",
-        "pr_actual_hash": "6851ac73729f9fba2729b6a493534e40acdc19a5f83ef9408943a46460cc811f",
-        "expected_hash": "14b37be7dffcce990bed8f600c47de482e012ee7eb0e7d510d4a068326940454",
-        "conclusion": "same failure and same hashes on PR and base; no regression attributable to this patch."
-      }
+      "ci_failure": "ANV-0006 options hash mismatch in Complete assertion stems and shared component regression",
+      "baseline_comparison": "same step and identical actual/expected hashes on main run 47036549408; downstream build and HTTP smoke steps skipped"
     },
     "man1037": {
       "source_pages_read": "PNA III §10.1 printed p.260 directly inspected from Library PDF text extraction",
@@ -109,7 +101,9 @@
     "branch": "audit/manobrabilidade-lote-139-track-reach-20261203",
     "head_sha_before_checkpoint_update": "1061a3c9206d2490e8b3fce59651c959ee80deb7",
     "note": "PR aberto; head SHA será atualizado pelo commit deste checkpoint.",
-    "head_sha_before_man1037": "62f11898144d040df7e4020617506fbb5c2c89e0"
+    "head_sha_before_man1037": "62f11898144d040df7e4020617506fbb5c2c89e0",
+    "head_sha": "f65f9511cd44d0ef7f88ccce6ee94223eb00b187",
+    "merge": "not performed; CI fails on reproduced baseline mismatch and runtime/build/e2e stages skipped"
   },
   "production": {
     "status": "unchanged_main",
@@ -127,13 +121,43 @@
     "sha": "1061a3c9206d2490e8b3fce59651c959ee80deb7"
   },
   "latest_reconciliation": {
-    "checked_at": "2026-12-03T05:35:00-03:00",
+    "checked_at": "2026-12-03T05:40:00-03:00",
     "current_main_sha": "b3db0c3ddda46c7deb87ae239a0ef33f848c8341",
     "canonical_blob_sha": "7d91a960b5901e1595e723d0382ddd3693616a62",
-    "pr_402_state": "OPEN",
-    "man1037_status": "corrected in branch; validation pending",
-    "production_sha": "b3db0c3ddda46c7deb87ae239a0ef33f848c8341",
-    "production_state": "READY for prior main; does not include MAN-1037"
+    "pr_402": {
+      "state": "OPEN",
+      "head_sha": "f65f9511cd44d0ef7f88ccce6ee94223eb00b187",
+      "mergeable": false,
+      "merge": "not performed"
+    },
+    "workflows": {
+      "Audit Main Question Banks": "SUCCESS (run 47068533347)",
+      "Full Question Bank Audit": "SUCCESS (run 47068533219)",
+      "CI": "FAILURE (run 47068533232)"
+    },
+    "ci_comparison": {
+      "pr_run": 47068533232,
+      "main_baseline_run": 47036549408,
+      "failed_step": "Complete assertion stems and shared component regression",
+      "pr_and_main_actual_options_hash": "6851ac73729f9fba2729b6a493534e40acdc19a5f83ef9408943a46460cc811f",
+      "expected_options_hash": "14b37be7dffcce990bed8f600c47de482e012ee7eb0e7d510d4a068326940454",
+      "conclusion": "same ANV-0006 options-hash failure and same actual/expected hashes on PR and baseline main; downstream semantic, build and HTTP smoke steps skipped"
+    },
+    "preview": {
+      "deployment": "dpl_A6fV2JV5DM7KMuXzGeKwmSnrXZnb",
+      "state": "BUILDING",
+      "sha": "f65f9511cd44d0ef7f88ccce6ee94223eb00b187",
+      "url": "https://estibordo-pscpp-mqnjtx0ty-estibordo.vercel.app"
+    },
+    "production": {
+      "deployment": "dpl_HkzNv6SxobosrpxCDTcK6Y57fgfX",
+      "state": "READY",
+      "sha": "b3db0c3ddda46c7deb87ae239a0ef33f848c8341"
+    },
+    "library_checkpoint": "Latest visible Library checkpoint remains Lote130; upload of Lote139 failed with library_storage_limit_exceeded. Cumulative report is preserved in the GitHub PR branch.",
+    "pr_399": "OPEN; MAN-1023 duplicate issue remains unresolved",
+    "pr_401": "CLOSED as superseded; no merge",
+    "run_delta": "MAN-1037 individually corrected against PNA III §10.1 p.260 in the same Manobrabilidade restoration pack as MAN-1036. PR #402 checks: two audit workflows passed; CI fails on the same pre-existing ANV-0006 hash mismatch as main. Preview is still building; production remains on main without MAN-1036/1037."
   },
   "next_lot": "MAN-1038–MAN-1048; remain in Manobrabilidade."
 }
