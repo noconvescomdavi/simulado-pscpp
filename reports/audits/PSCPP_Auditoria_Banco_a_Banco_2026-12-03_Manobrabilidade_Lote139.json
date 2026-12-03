@@ -248,30 +248,27 @@
     "regression_comparison": "Exact ANV-0006 actual/expected hashes match main baseline run 47036549408",
     "github_actions": {
       "audit_main_question_banks": {
-        "run_id": 47098097220,
+        "run_id": 47109037830,
         "conclusion": "SUCCESS"
       },
       "full_question_bank_audit": {
-        "run_id": 47098097265,
+        "run_id": 47109037665,
         "conclusion": "SUCCESS"
       },
       "ci": {
-        "run_id": 47098097275,
-        "conclusion": "FAILURE"
-      },
-      "ci_failure": {
-        "step": "Complete assertion stems and shared component regression",
+        "run_id": 47109038025,
+        "conclusion": "FAILURE",
+        "failed_step": "Complete assertion stems and shared component regression",
         "question": "ANV-0006",
         "actual_hash": "6851ac73729f9fba2729b6a493534e40acdc19a5f83ef9408943a46460cc811f",
         "expected_hash": "14b37be7dffcce990bed8f600c47de482e012ee7eb0e7d510d4a068326940454",
         "baseline_run_id": 47036549408,
         "baseline_same_failure": true,
         "downstream_steps_skipped": [
-          "editorial quarantine",
-          "semantic audit",
-          "full runtime source audit",
-          "build",
-          "legislation notebook regression",
+          "Audit question semantics and terminology",
+          "Full runtime source audit",
+          "Build",
+          "Legislation notebook content and editorial regression",
           "HTTP smoke E2E"
         ]
       }
@@ -330,7 +327,9 @@
         "full_corpus_semantic_exhaustiveness": false,
         "exact_duplicate_stems": 0
       }
-    }
+    },
+    "runtime_and_filters": "NOT PROVEN: CI stopped at ANV-0006; downstream build and HTTP smoke E2E skipped.",
+    "baseline_comparison": "Exact ANV-0006 actual/expected hashes match both current PR run 47109038025 and baseline main run 47036549408. This is pre-existing, not introduced by MAN-1041–1048."
   },
   "invariants": [
     "canonical bank not modified",
@@ -350,18 +349,17 @@
     "deployment_id": "dpl_HkzNv6SxobosrpxCDTcK6Y57fgfX",
     "state": "READY",
     "sha": "b3db0c3ddda46c7deb87ae239a0ef33f848c8341",
-    "corrections_published": false,
-    "url": "https://estibordo-pscpp.vercel.app"
+    "corrections_published": false
   },
   "cumulative_count": {
     "previous_checkpoint_data_not_reconciled_in_Library": "latest prefix checkpoint unavailable; library search surfaced Lote 95 and older; do not extrapolate total"
   },
-  "next_batch": "Validar carregamento de MAN-1036–MAN-1048; não avançar para outro banco.",
+  "next_batch": "Retomar preview do SHA b65837e; obter validação de build/runtime/filtros/HTTP smoke sem contornar a falha preexistente ANV-0006; depois continuar MAN-1049.",
   "preview": {
-    "deployment_id": "dpl_8TJane3ynMPi1a7rR2ojM6v3FHgF",
-    "state": "READY",
-    "sha": "6f1bd1d6a88f43267415d6ac722d378c06db2eaf",
-    "url": "https://estibordo-pscpp-oq7lfvb8j-estibordo.vercel.app"
+    "deployment_id": "dpl_7jtBqo7G5M4Z6gddsWCTzCAeiipQ",
+    "state": "BUILDING",
+    "sha": "b65837e692740fc68e39d57fdc2e417e12a74cbe",
+    "url": "https://estibordo-pscpp-i58ivfy32-estibordo.vercel.app"
   },
   "latest_reconciliation": {
     "checked_at": "2026-12-03T08:32:20-03:00",
@@ -490,5 +488,10 @@
     ],
     "pending": [],
     "note": "MAN-1037–MAN-1048 corrigidas na branch; aguardam validação de runtime, CI e publicação."
+  },
+  "library_checkpoint": {
+    "status": "FAILED",
+    "error": "library_storage_limit_exceeded",
+    "fallback": "GitHub PR checkpoint retained; local JSON retained at /mnt/data."
   }
 }
