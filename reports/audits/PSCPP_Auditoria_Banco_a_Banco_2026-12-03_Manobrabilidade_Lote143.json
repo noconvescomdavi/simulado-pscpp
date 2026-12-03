@@ -1,0 +1,59 @@
+{
+  "title": "PSCPP_Auditoria_Banco_a_Banco_2026-12-03_Manobrabilidade_Lote143",
+  "repository": "noconvescomdavi/simulado-pscpp",
+  "branch": "audit/manobrabilidade-lote-139-track-reach-20261203",
+  "baseline_main_sha": "b3db0c3ddda46c7deb87ae239a0ef33f848c8341",
+  "prior_open_audit_pr": 402,
+  "prior_tracking_issues": [
+    253,
+    254,
+    255
+  ],
+  "canonical_bank": {
+    "path": "data/questions/manobrabilidade.json",
+    "blob_sha": "7d91a960b5901e1595e723d0382ddd3693616a62",
+    "records": 4089
+  },
+  "loader": {
+    "path": "lib/question-restorations.js",
+    "base_blob_sha": "4bfe46f8e3b8367d947d3a2f4ceb374564a58643"
+  },
+  "batch": {
+    "name": "Manobrabilidade lote 143",
+    "ids": [
+      "MAN-1624",
+      "MAN-1625",
+      "MAN-1626",
+      "MAN-1627"
+    ],
+    "source": "IMO Resolution MSC.137(76), Annex 6 §§4.2.3–4.2.8, printed pp.3–4",
+    "answers_preserved": {
+      "MAN-1624": "D",
+      "MAN-1625": "E",
+      "MAN-1626": "A",
+      "MAN-1627": "B"
+    }
+  },
+  "previous_checkpoint_library": "PSCPP_Auditoria_Banco_a_Banco_2026-12-01_Manobrabilidade_Lote130.json",
+  "previous_github_pr402_head": "211ead8dd7bc7cbe05b88a26bcc0e1da7296b079",
+  "tests": {
+    "audit_main": "success",
+    "full_question_bank_audit": "success",
+    "ci": "in_progress at last query",
+    "runtime": "pending",
+    "filters": "pending",
+    "duplicate_comparison": "pending"
+  },
+  "vercel": {
+    "deployment_id": "dpl_ECrgPEz3RGdkmuXSV8vG3D56tDB4",
+    "state": "BUILDING",
+    "sha": "ae544561a05a162d70754e5dd9ae41053a8f43a7"
+  },
+  "pending": [
+    "semantic duplicate comparison against all 4,089 items",
+    "MAN-1628–MAN-1633",
+    "runtime and filter validation",
+    "merge and production READY"
+  ],
+  "next_batch": "MAN-1628–MAN-1637; keep Manobrabilidade active"
+}
