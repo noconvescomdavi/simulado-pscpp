@@ -94,6 +94,35 @@
           "resposta única",
           "estado de atividade"
         ]
+      },
+      {
+        "id": "MAN-1039",
+        "answer_before": "D",
+        "answer_after": "D",
+        "prior_served_layer": "canonical",
+        "served_layer_after": "data/question-restorations/manobrabilidade-fontes-lote-139.json",
+        "primary_locator": "PNA III, Chapter IX, §12.2 Dynamic Behavior in Wind, printed pp. 268–271",
+        "result": "reviewed-and-corrected",
+        "source_evidence": "Wind force/moment dependencies are stated in §12.2; equations (107)–(109) use relative wind velocity components and projected aerodynamic areas, while the text identifies above-water area, center-of-lateral-area arm to LCG and drag coefficients.",
+        "correction": "Rebuilt the item around the specific dependencies of aerodynamic surge/sway force and yawing moment; answer D preserved.",
+        "fields_reviewed": [
+          "enunciado",
+          "alternativas A–E",
+          "gabarito",
+          "justificativa",
+          "obra",
+          "edição",
+          "capítulo",
+          "seção",
+          "página",
+          "taxonomia",
+          "módulo",
+          "topic_code",
+          "camada servida",
+          "catálogo",
+          "resposta única",
+          "estado de atividade"
+        ]
       }
     ],
     "preserved_invariants": [
@@ -121,9 +150,20 @@
         "catalog_entry_present": true,
         "bibliography_entry_present": true,
         "canonical_bank_unchanged": true
+      },
+      "man1039": {
+        "id_preserved": true,
+        "answer_preserved": true,
+        "options_a_to_e_distinct": true,
+        "answer_exists": true,
+        "exact_duplicate_stems": 0,
+        "source_locator_present": true,
+        "catalog_entry_present": false,
+        "bibliography_entry_present": true,
+        "canonical_bank_unchanged": true
       }
     },
-    "next_lot": "MAN-1039–MAN-1048; continuar em Manobrabilidade."
+    "next_lot": "MAN-1040–MAN-1048; continuar em Manobrabilidade."
   },
   "questions": [
     {
@@ -493,6 +533,131 @@
           "result": "reviewed-and-corrected",
           "source_evidence": "§5.2 requires trials to both port and starboard, in deep unrestricted water, calm environment, full load at summer load line draught, even keel, and steady approach at test speed. §5.1 restricts use of manoeuvring aids to those continuously and readily available in normal operation.",
           "answer_uniqueness": "C alone lists all §5.2 conditions and both trial directions; every distractor omits or contradicts at least one explicit condition."
+        }
+      }
+    },
+    {
+      "id": "MAN-1039",
+      "subject": "Manobrabilidade do Navio",
+      "module": "5. Efeitos ambientais, águas rasas e interações",
+      "topic_code": "5.39",
+      "topic": "Vento sobre o navio",
+      "difficulty": "Médio",
+      "style": "Conceitual",
+      "question": "Segundo Lewis, em Principles of Naval Architecture, Volume III, Chapter IX, §12.2, quais fatores determinam as forças e os momentos aerodinâmicos do vento sobre um navio?",
+      "options": [
+        {
+          "key": "A",
+          "text": "Apenas a componente longitudinal do vento, independentemente da velocidade relativa e da área exposta."
+        },
+        {
+          "key": "B",
+          "text": "Somente a área molhada do casco e o calado, sem influência da superestrutura ou da posição do centro de força."
+        },
+        {
+          "key": "C",
+          "text": "Exclusivamente a direção geográfica do vento; a velocidade relativa entre ar e navio não altera a intensidade das forças."
+        },
+        {
+          "key": "D",
+          "text": "A velocidade e a direção do vento relativo, as áreas aerodinâmicas expostas e seus coeficientes de arrasto; a posição do centro da força lateral também influencia o momento de guinada."
+        },
+        {
+          "key": "E",
+          "text": "O vento moderado é desprezível para o controle quando o navio avança lentamente, pois não produz momento de guinada relevante."
+        }
+      ],
+      "correct_answer": "D",
+      "explanation": "A seção 12.2 afirma que o vento pode dificultar o controle mesmo em velocidade baixa. A influência de um dado vento aumenta com a área acima d’água, a distância entre o centro da área lateral e o LCG e os coeficientes de arrasto aerodinâmico. As equações 107–109 incorporam forças aerodinâmicas de surge e sway e momento de guinada, usando componentes da velocidade do vento relativo e áreas aerodinâmicas projetadas. Portanto, D reúne os fatores físicos relevantes. A omite velocidade relativa e área; B ignora a área acima d’água e o braço da força; C elimina incorretamente a velocidade relativa; E contradiz a observação de que até vento moderado pode dificultar o controle de navio lento.",
+      "source": {
+        "author": "LEWIS, Edward V. (ed.)",
+        "title": "Principles of Naval Architecture, Volume III",
+        "edition": "Second Revision, 1988",
+        "locator": "Chapter IX — Controllability, Section 12 — Effects of the Environment, §12.2 Dynamic Behavior in Wind, printed pp. 268–271",
+        "url": "https://drive.google.com/file/d/1Za6N1Cbbo6v_ZZ-g1UxFWQ82SLsMrOjp/view"
+      },
+      "tags": [
+        "Efeitos ambientais, águas rasas e interações",
+        "Vento sobre o navio",
+        "vento sobre o navio",
+        "manobrabilidade",
+        "pna-v3",
+        "pna-v3::ch9-s12",
+        "vento-sobre-o-navio",
+        "vento relativo",
+        "forças aerodinâmicas",
+        "momento de guinada"
+      ],
+      "taxonomy": {
+        "subject_id": "I",
+        "subject_slug": "manobrabilidade",
+        "bibliography_id": "pna-v3",
+        "chapter_id": "pna-v3::ch9-s12",
+        "topic_id": "I-pna-v3-ch9-s12-5-39-vento-sobre-o-navio",
+        "subtopic_id": null
+      },
+      "tracking": {
+        "subject_slug": "manobrabilidade",
+        "work": {
+          "id": "pna-v3",
+          "title": "LEWIS — Principles of Naval Architecture, Volume III",
+          "author": "LEWIS, Edward V. (ed.)"
+        },
+        "chapter": {
+          "id": "pna-v3::ch9-s12",
+          "number": "ch9-s12",
+          "title": "Chapter IX — Section 12: Effects of the Environment",
+          "label": "Chapter IX — Section 12: Effects of the Environment"
+        },
+        "section": "§12.2 Dynamic Behavior in Wind, printed pp. 268–271",
+        "module": "5. Efeitos ambientais, águas rasas e interações",
+        "topic": {
+          "id": "I-pna-v3-ch9-s12-5-39-vento-sobre-o-navio",
+          "title": "Vento sobre o navio"
+        }
+      },
+      "provenance": {
+        "method": "individual-source-audit",
+        "rewrite_reason": "reconstructed-question-to-test-the-specific-wind-force-and-yaw-moment-dependencies-in-PNA-III-§12.2",
+        "source_audit": {
+          "audit_id": "PSCPP-MAN-139",
+          "reviewed_on": "2026-12-03",
+          "baseline_main_sha": "b3db0c3ddda46c7deb87ae239a0ef33f848c8341",
+          "canonical_blob_sha": "7d91a960b5901e1595e723d0382ddd3693616a62",
+          "prior_served_layer": "canonical",
+          "primary_source": {
+            "author": "LEWIS, Edward V. (ed.)",
+            "title": "Principles of Naval Architecture, Volume III",
+            "edition": "Second Revision, 1988",
+            "locator": "Chapter IX, §12.2 Dynamic Behavior in Wind, printed pp. 268–271",
+            "drive_file_id": "1Za6N1Cbbo6v_ZZ-g1UxFWQ82SLsMrOjp"
+          },
+          "supporting_sources": [],
+          "related_ids_checked": [
+            "MAN-1038",
+            "MAN-1040"
+          ],
+          "fields_reviewed": [
+            "enunciado",
+            "alternativas A–E",
+            "gabarito",
+            "justificativa",
+            "obra",
+            "edição",
+            "capítulo",
+            "seção",
+            "página",
+            "taxonomia",
+            "módulo",
+            "topic_code",
+            "camada servida",
+            "catálogo",
+            "resposta única",
+            "estado de atividade"
+          ],
+          "result": "reviewed-and-corrected",
+          "source_evidence": "§12.2 states that wind effects increase with above-water area, distance from the center of lateral area to the LCG, and aerodynamic drag coefficients. Equations (107)–(109) define aerodynamic surge and sway forces and yawing moment using relative wind velocity components and projected aerodynamic areas. The text also notes that even moderate wind can make a slow-moving ship difficult to control.",
+          "answer_uniqueness": "D alone includes relative wind velocity/direction, exposed aerodynamic areas and drag coefficients, plus the lateral-force moment arm. A, B and C omit governing variables; E contradicts the explicit low-speed warning."
         }
       }
     }
