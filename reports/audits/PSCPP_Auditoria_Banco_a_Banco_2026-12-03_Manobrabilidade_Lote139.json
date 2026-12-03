@@ -1,8 +1,8 @@
 {
   "prefix": "PSCPP_Auditoria_Banco_a_Banco",
-  "checkpoint": "2026-12-03_Manobrabilidade_Lote139_update3",
+  "checkpoint": "2026-12-03_Manobrabilidade_Lote141",
   "bank": "Manobrabilidade",
-  "batch": 139,
+  "batch": 141,
   "baseline_main_sha": "b3db0c3ddda46c7deb87ae239a0ef33f848c8341",
   "canonical": {
     "path": "data/questions/manobrabilidade.json",
@@ -341,7 +341,22 @@
     "runtime_and_filters": "NOT PROVEN: CI stopped at ANV-0006; downstream build and HTTP smoke E2E skipped.",
     "baseline_comparison": "Exact ANV-0006 actual/expected hashes match both current PR run 47109038025 and baseline main run 47036549408. This is pre-existing, not introduced by MAN-1041–1048.",
     "effective_delivery_pipeline": "PASS (static code path): source imports applyContentEditorialRestoration; collectActiveQuestionBanks maps every bank question through it; generator consumes collectActiveQuestionBanks and writes runtime-active-banks.json; question-banks.js reads runtime-active-banks.json. Not yet a completed build or HTTP smoke test.",
-    "catalog_and_bibliography": "PASS: catalog pna-v3/ch9-s13 and msc1228/s3 entries exist; bibliography.js contains both IDs."
+    "catalog_and_bibliography": "PASS: catalog pna-v3/ch9-s13 and msc1228/s3 entries exist; bibliography.js contains both IDs.",
+    "MAN1052_static": {
+      "canonical_json_parsed": true,
+      "original_answer_preserved": true,
+      "options_A_to_E_distinct": true,
+      "correct_option_unique_by_textual_source_cotejo": true,
+      "exact_duplicate_stem_check": "pending full bank script",
+      "source_pdf_pages_read": [
+        4,
+        5
+      ],
+      "catalog_entry_present": true,
+      "bibliography_entry_present": true,
+      "loader_import_and_audited_map_wired": true,
+      "runtime_and_filters": "pending CI/build/HTTP smoke"
+    }
   },
   "invariants": [
     "canonical bank not modified",
@@ -353,7 +368,7 @@
   "pr": {
     "number": 402,
     "state": "OPEN",
-    "head_sha": "d3d5a5f4d9619176fa2c948129da0ef92a5e2795",
+    "head_sha": "pending fetch after checkpoint commit",
     "merged": false,
     "url": "https://github.com/noconvescomdavi/simulado-pscpp/pull/402"
   },
@@ -366,7 +381,7 @@
   "cumulative_count": {
     "previous_checkpoint_data_not_reconciled_in_Library": "latest prefix checkpoint unavailable; library search surfaced Lote 95 and older; do not extrapolate total"
   },
-  "next_batch": "Aguardar checks e preview para HEAD atualizado do PR #402. Depois revisar MAN-1052 com fonte primária adequada (A.601(15)); permanecer em Manobrabilidade.",
+  "next_batch": "Aguardar checks do PR #402 e validar o preview para o HEAD do lote 141; depois continuar em MAN-1053.",
   "preview": {
     "deployment_id": "dpl_7jtBqo7G5M4Z6gddsWCTzCAeiipQ",
     "state": "BUILDING",
@@ -408,7 +423,7 @@
     "branch_head_after_lote140": "ef039f634d6d99e539a85ba1bec755755485a7ce",
     "library_latest_checkpoint": "PSCPP_Auditoria_Banco_a_Banco_2026-12-01_Manobrabilidade_Lote130.json"
   },
-  "next_lot": "MAN-1040–MAN-1048; continuar em Manobrabilidade.",
+  "next_lot": "MAN-1053 em diante; permanecer em Manobrabilidade.",
   "cumulative_progress": {
     "library_latest_checkpoint": "Lote130 (2026-12-01)",
     "current_lote139_reviewed": [
@@ -417,7 +432,10 @@
     ],
     "previous_claimed_total_not_revalidated": true,
     "verified_cumulative_total": null,
-    "reason": "No continuous ID/hash reconciliation from Library Lote130 through subsequent PRs in this run."
+    "reason": "No continuous ID/hash reconciliation from Library Lote130 through subsequent PRs in this run.",
+    "current_lote141_reviewed": [
+      "MAN-1052"
+    ]
   },
   "audit": {
     "records": [
@@ -544,13 +562,56 @@
     "canonical_bank_unchanged": true,
     "activity_states_changed": false,
     "simulado_pscpp_changed": false,
-    "pending_source_dependency": "MAN-1052: MSC.1/Circ.1228 does not adequately support the stated pilot/manoeuvring information content; requires A.601(15) or exact bibliography source.",
+    "pending_source_dependency": null,
     "runtime": "Not yet validated; new commit triggers CI and preview.",
     "answer_keys_preserved": true,
     "implementation_commits": [
       "ed5c0dd8729fdb3d917450b88b9c85d931ec9fa1",
       "ef039f634d6d99e539a85ba1bec755755485a7ce",
       "d3d5a5f4d9619176fa2c948129da0ef92a5e2795"
-    ]
+    ],
+    "source_dependency_resolved_by": "MAN-1052 now cites IMO Resolution A.601(15) in separate lote 141; lote 140 records MAN-1049–MAN-1051."
+  },
+  "MAN_1052": {
+    "id": "MAN-1052",
+    "status": "corrected_in_branch_pending_checks",
+    "answer_before": "B",
+    "answer_after": "B",
+    "primary_source": "IMO Resolution A.601(15), adopted 19 November 1987, issued 4 January 1988",
+    "primary_locator": "Annex §§1.2 e 3.1, páginas impressas 3–4",
+    "defect": "A questão remetia à MSC.1/Circ.1228 §§1, 3 e 4, que não fundamentava a finalidade e o conteúdo específico da Pilot Card.",
+    "correction": "Reescrito o enunciado e as cinco alternativas para distinguir Pilot Card (§3.1), Wheelhouse Poster (§3.2) e Manoeuvring Booklet (§3.3); justificativa explica os distratores. Gabarito B e ID preservados.",
+    "source_evidence": "§1.2 lista os três formatos. §3.1 determina que a Pilot Card seja preenchida pelo comandante, descreva a condição atual do navio quanto a carregamento, propulsão, equipamento de manobra e outros equipamentos relevantes; seu conteúdo pode ser utilizado sem ensaios especiais de manobra.",
+    "bibliography_id": "a601",
+    "chapter_id": "a601::s1",
+    "catalog_entry_present": true,
+    "bibliography_entry_present": true,
+    "served_layer_after": "data/question-restorations/manobrabilidade-fontes-lote-141.json via auditedContentEdits.manobrabilidade",
+    "runtime": "pending new CI and preview",
+    "canonical_bank_unchanged": true,
+    "activity_state_changed": false,
+    "simulado_pscpp_changed": false
+  },
+  "lote141": {
+    "records": [
+      {
+        "id": "MAN-1052",
+        "answer_before": "B",
+        "answer_after": "B",
+        "source": "IMO Resolution A.601(15), Annex §§1.2 and 3.1, printed pp.3–4",
+        "finding": "Replaced unsupported MSC.1/Circ.1228 citation with the primary resolution; distinguishes Pilot Card from wheelhouse poster and manoeuvring booklet; original key B retained."
+      }
+    ],
+    "implemented": true,
+    "files": [
+      "data/question-restorations/manobrabilidade-fontes-lote-141.json",
+      "lib/question-restorations.js"
+    ],
+    "canonical_bank_unchanged": true,
+    "activity_states_changed": false,
+    "simulado_pscpp_changed": false,
+    "runtime": "Pending checks and preview for current HEAD",
+    "answer_keys_preserved": true,
+    "source_dependency_resolved": true
   }
 }
