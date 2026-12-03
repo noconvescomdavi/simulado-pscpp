@@ -113,7 +113,7 @@
     "full_question_bank_audit": "SUCCESS",
     "ci": "FAILURE",
     "failure": "ANV-0006 / Complete assertion stems and shared component regression; obtained hash 6851ac73729f9fba2729b6a493534e40acdc19a5f83ef9408943a46460cc811f vs expected 14b37be7dffcce990bed8f600c47de482e012ee7eb0e7d510d4a068326940454; same mismatch reproduced on main run 47036549408.",
-    "current_batch_head_tests": "not yet started/observed",
+    "current_batch_head_tests": "Audit Main Question Banks SUCCESS (47154367558); Full Question Bank Audit SUCCESS (47154367205); CI FAILURE (47154367399), ANV-0006 same mismatch as prior main baseline",
     "runtime_filters_http_smoke": "not yet homologated"
   },
   "deployment": {
@@ -129,10 +129,10 @@
       "state": "READY",
       "url": "https://estibordo-pscpp.vercel.app"
     },
-    "current_batch_preview": "awaiting deployment lookup for latest branch head",
+    "current_batch_preview": "dpl_CEgqnVD7j1yq8wzcWxJwKLPYEi6o — BUILDING, SHA 0f34d40070d93754d4637e8e2864084df56f1d83",
     "production_contains_batch": false
   },
-  "next_batch": "MAN-1053–MAN-1054: resolve primary-source mismatch; then continue MAN-1057 onward. Do not begin Navegação em Águas Restritas until Manobrabilidade is completed.",
+  "next_batch": "Wait for preview READY; investigate ANV-0006 mismatch reproduced on main without changing its assertion; complete runtime/filter/HTTP smoke validation. Resolve MAN-1053–MAN-1054 primary-source dependencies before continuing MAN-1057 onward. Do not start Navegação em Águas Restritas until Manobrabilidade is complete.",
   "library_checkpoint": "attempt upload after creating local JSON; latest located prior checkpoint in Library is Lote 127; older large Lote 86 remains a detailed cumulative report.",
   "safety": [
     "No user data or learner history modified",
