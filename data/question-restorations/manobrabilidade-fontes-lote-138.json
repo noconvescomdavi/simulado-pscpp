@@ -1,0 +1,188 @@
+{
+  "audit": {
+    "batch": "Manobrabilidade lote 138",
+    "audit_id": "PSCPP-MAN-138",
+    "reviewed_on": "2026-12-03",
+    "baseline_main_sha": "c5fd3034d0190b1544bc809fc5c1a0179394b99a",
+    "canonical_bank_path": "data/questions/manobrabilidade.json",
+    "canonical_bank_blob_sha": "7d91a960b5901e1595e723d0382ddd3693616a62",
+    "restoration_loader_path": "lib/question-restorations.js",
+    "restoration_loader_blob_sha": "1473f9e574e3d9cb3686203925c2db3888dc3007",
+    "source_files": [
+      {
+        "title": "Explanatory Notes to the Standards for Ship Manoeuvrability",
+        "edition": "MSC/Circ.1053, 16 December 2002",
+        "library_file_id": "libfile_ce7eae6d327881918b37f552bc7f4668",
+        "filename": "MSC.1-Circ.1053.pdf",
+        "checked_locators": [
+          "Annex, Appendix 4 §1.2, printed p.29 (PDF p.31)",
+          "Appendix 4 §§2.1.1–2.1.5, printed pp.29–30 (PDF pp.31–32)"
+        ]
+      }
+    ],
+    "records": [
+      {
+        "id": "MAN-1035",
+        "answer_before": "E",
+        "answer_after": "E",
+        "prior_served_layer": "canonical",
+        "served_layer_after": "data/question-restorations/manobrabilidade-fontes-lote-138.json",
+        "primary_locator": "Annex, Appendix 4 — Additional Manoeuvres, §§1.2 and 2.1.1–2.1.5, printed pp.29–30 (PDF pp.31–32).",
+        "related_ids_checked": [
+          "MAN-911",
+          "MAN-912",
+          "MAN-913",
+          "MAN-967",
+          "MAN-1034"
+        ],
+        "result": "reviewed-and-corrected",
+        "source_evidence": "MSC/Circ.1053 Appendix 4 §1.2 classifies spiral manoeuvres as additional measures for more detailed dynamic-stability assessment; §2.1.1 defines the direct spiral as an orderly sequence of turning-circle tests yielding steady turning-rate versus rudder-angle data; §§2.1.4–2.1.5 describe incremental rudder changes and the spiral loop."
+      }
+    ],
+    "preserved_invariants": [
+      "ID MAN-1035 preservado",
+      "gabarito E preservado",
+      "module, topic_code, topic_id e estado de atividade preservados",
+      "histórico do aluno compatível",
+      "banco canônico não alterado",
+      "banco separado do Simulado PSCPP não alterado",
+      "nenhum dado de usuário ou Neon alterado",
+      "nenhuma questão em quarentena reativada"
+    ],
+    "static_validation": {
+      "ids_exact_and_unique": true,
+      "options_a_to_e_unique_texts": true,
+      "answer_exists": true,
+      "answer_preserved": true,
+      "source_locator_present": true
+    },
+    "next_lot": "MAN-1036–MAN-1048; continuar em Manobrabilidade."
+  },
+  "questions": [
+    {
+      "id": "MAN-1035",
+      "subject": "Manobrabilidade do Navio",
+      "module": "4. Controlabilidade e padrões de manobrabilidade",
+      "topic_code": "4.35",
+      "topic": "Curva espiral",
+      "difficulty": "Médio",
+      "style": "Normativa",
+      "question": "Quando os ensaios padronizados de zigue-zague indicam a necessidade de investigar com maior detalhe a estabilidade dinâmica do navio, qual é a finalidade da manobra de espiral direta?",
+      "options": [
+        {
+          "key": "A",
+          "text": "Determinar a resistência total do casco por meio de uma sequência de velocidades constantes e medições de potência no eixo."
+        },
+        {
+          "key": "B",
+          "text": "Identificar o início da cavitação no propulsor, variando a rotação sem alterar o ângulo do leme."
+        },
+        {
+          "key": "C",
+          "text": "Medir exclusivamente o avanço e o diâmetro tático de uma curva de giro padronizada."
+        },
+        {
+          "key": "D",
+          "text": "Substituir os ensaios de zigue-zague e dispensar a avaliação da resposta do navio aos dois bordos."
+        },
+        {
+          "key": "E",
+          "text": "Obter a relação entre taxa de guinada em regime e ângulo do leme, por meio de mudanças graduais do leme durante uma sequência de curvas, para avaliar a estabilidade dinâmica."
+        }
+      ],
+      "correct_answer": "E",
+      "explanation": "A MSC/Circ.1053 distingue os ensaios padronizados da investigação adicional. O Appendix 4, §1.2, recomenda uma manobra de espiral quando é necessária análise mais detalhada da estabilidade dinâmica. No ensaio direto, uma sequência ordenada de curvas com alterações graduais do leme permite medir valores estacionários de taxa de guinada para diferentes ângulos (§§2.1.1 e 2.1.4). Em navio dinamicamente instável, a resposta pode formar uma curva em laço, com mudança abrupta da taxa de guinada mesmo após o leme cruzar para o bordo oposto (§2.1.5).",
+      "source": {
+        "author": "INTERNATIONAL MARITIME ORGANIZATION (IMO)",
+        "title": "Explanatory Notes to the Standards for Ship Manoeuvrability",
+        "edition": "MSC/Circ.1053, 16 December 2002",
+        "locator": "Annex, Appendix 4 — Additional Manoeuvres, §§1.2 and 2.1.1–2.1.5, printed pp.29–30 (PDF pp.31–32)."
+      },
+      "tags": [
+        "Controlabilidade e padrões de manobrabilidade",
+        "Curva espiral",
+        "curva espiral",
+        "manobrabilidade",
+        "curva-espiral",
+        "msc1053",
+        "msc1053::app4"
+      ],
+      "taxonomy": {
+        "subject_id": "I",
+        "subject_slug": "manobrabilidade",
+        "bibliography_id": "msc1053",
+        "chapter_id": "msc1053::app4",
+        "topic_id": "I-msc137-annex6-4-35-curva-espiral",
+        "subtopic_id": null
+      },
+      "tracking": {
+        "subject_slug": "manobrabilidade",
+        "work": {
+          "id": "msc1053",
+          "title": "IMO MSC/Circ.1053 — Explanatory Notes to Standards for Ship Manoeuvrability",
+          "author": "INTERNATIONAL MARITIME ORGANIZATION (IMO)"
+        },
+        "chapter": {
+          "id": "msc1053::app4",
+          "number": "app4",
+          "title": "Appendix 4 – Additional manoeuvres",
+          "label": "Appendix 4 – Additional manoeuvres"
+        },
+        "section": "Annex — Appendix 4: Additional Manoeuvres",
+        "module": "4. Controlabilidade e padrões de manobrabilidade",
+        "topic": {
+          "id": "I-msc137-annex6-4-35-curva-espiral",
+          "title": "Curva espiral"
+        }
+      },
+      "provenance": {
+        "method": "individual-source-audit",
+        "rewrite_reason": "corrected-source-attribution-and-rebuilt-stem-options-and-explanation",
+        "source_audit": {
+          "audit_id": "PSCPP-MAN-138",
+          "reviewed_on": "2026-12-03",
+          "baseline_main_sha": "c5fd3034d0190b1544bc809fc5c1a0179394b99a",
+          "canonical_blob_sha": "7d91a960b5901e1595e723d0382ddd3693616a62",
+          "prior_served_layer": "canonical",
+          "primary_source": {
+            "author": "INTERNATIONAL MARITIME ORGANIZATION (IMO)",
+            "title": "Explanatory Notes to the Standards for Ship Manoeuvrability",
+            "edition": "MSC/Circ.1053, 16 December 2002",
+            "library_file_id": "libfile_ce7eae6d327881918b37f552bc7f4668",
+            "google_drive_file_id": null,
+            "filename": "MSC.1-Circ.1053.pdf",
+            "locator": "Annex, Appendix 4, §§1.2 and 2.1.1–2.1.5, printed pp.29–30 (PDF pp.31–32)."
+          },
+          "related_ids_checked": [
+            "MAN-911",
+            "MAN-912",
+            "MAN-913",
+            "MAN-967",
+            "MAN-1034"
+          ],
+          "fields_reviewed": [
+            "enunciado",
+            "alternativas A–E",
+            "gabarito",
+            "justificativa",
+            "obra",
+            "edição",
+            "capítulo",
+            "seção",
+            "página impressa",
+            "página PDF",
+            "taxonomia",
+            "módulo",
+            "topic_code",
+            "camada servida",
+            "catálogo",
+            "resposta única",
+            "estado de atividade"
+          ],
+          "result": "reviewed-and-corrected",
+          "source_evidence": "MSC/Circ.1053 Appendix 4 §1.2 classifies spiral manoeuvres as additional measures for more detailed dynamic-stability assessment; §2.1.1 defines the direct spiral as an orderly sequence of turning-circle tests yielding steady turning-rate versus rudder-angle data; §§2.1.4–2.1.5 describe incremental rudder changes and the spiral loop."
+        }
+      }
+    }
+  ]
+}
