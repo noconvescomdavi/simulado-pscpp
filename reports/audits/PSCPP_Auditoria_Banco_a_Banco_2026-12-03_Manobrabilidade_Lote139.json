@@ -67,6 +67,35 @@
       "source_evidence": "Backing = accelerating from rest to specified astern speed or distance; backing propeller = blades at negative angle of attack producing astern thrust.",
       "served_layer": "data/question-restorations/manobrabilidade-fontes-lote-139.json",
       "note": "Rewritten stem, all five alternatives and explanation; corrected source/taxonomy to pna-v3::ch9-s10. Canonical ID, answer B, module, topic_code 4.37, and activity/history invariants preserved."
+    },
+    "MAN_1039": {
+      "id": "MAN-1039",
+      "answer_before": "D",
+      "answer_after": "D",
+      "prior_served_layer": "canonical",
+      "served_layer_after": "data/question-restorations/manobrabilidade-fontes-lote-139.json",
+      "primary_locator": "PNA III, Chapter IX, §12.2 Dynamic Behavior in Wind, printed pp. 268–271",
+      "result": "reviewed-and-corrected",
+      "source_evidence": "Wind force/moment dependencies are stated in §12.2; equations (107)–(109) use relative wind velocity components and projected aerodynamic areas, while the text identifies above-water area, center-of-lateral-area arm to LCG and drag coefficients.",
+      "correction": "Rebuilt the item around the specific dependencies of aerodynamic surge/sway force and yawing moment; answer D preserved.",
+      "fields_reviewed": [
+        "enunciado",
+        "alternativas A–E",
+        "gabarito",
+        "justificativa",
+        "obra",
+        "edição",
+        "capítulo",
+        "seção",
+        "página",
+        "taxonomia",
+        "módulo",
+        "topic_code",
+        "camada servida",
+        "catálogo",
+        "resposta única",
+        "estado de atividade"
+      ]
     }
   },
   "tests": {
@@ -112,14 +141,10 @@
   ],
   "pr": {
     "number": 402,
-    "url": "https://github.com/noconvescomdavi/simulado-pscpp/pull/402",
     "state": "OPEN",
-    "branch": "audit/manobrabilidade-lote-139-track-reach-20261203",
-    "head_sha_before_checkpoint_update": "1061a3c9206d2490e8b3fce59651c959ee80deb7",
-    "note": "PR aberto; head SHA será atualizado pelo commit deste checkpoint.",
-    "head_sha_before_man1037": "62f11898144d040df7e4020617506fbb5c2c89e0",
-    "head_sha": "f65f9511cd44d0ef7f88ccce6ee94223eb00b187",
-    "merge": "not performed; CI fails on reproduced baseline mismatch and runtime/build/e2e stages skipped"
+    "head_sha": "fe92a54d5ebcbe1b84e2136d39e88a0a6ab8f19f",
+    "merged": false,
+    "url": "https://github.com/noconvescomdavi/simulado-pscpp/pull/402"
   },
   "production": {
     "status": "unchanged_main",
@@ -130,11 +155,12 @@
   "cumulative_count": {
     "previous_checkpoint_data_not_reconciled_in_Library": "latest prefix checkpoint unavailable; library search surfaced Lote 95 and older; do not extrapolate total"
   },
-  "next_batch": "MAN-1038–MAN-1048; remain in Manobrabilidade. MAN-1038 is a candidate for individual review against MSC.137(76), Annex §§5.2–5.3; no correction made in this execution.",
+  "next_batch": "MAN-1040–MAN-1048",
   "preview": {
-    "status": "BUILDING",
-    "deployment": "dpl_6kat4CZsqwXQeo2kYEW88ux8JXfV",
-    "sha": "1061a3c9206d2490e8b3fce59651c959ee80deb7"
+    "last_checked_sha": "fe92a54d5ebcbe1b84e2136d39e88a0a6ab8f19f",
+    "status": "READY",
+    "checks_conclusion": "failed",
+    "note": "CI failure; no merge"
   },
   "latest_reconciliation": {
     "checked_at": "2026-12-03T06:38:44-03:00",
@@ -146,7 +172,7 @@
     "production_state": "READY; corrections not integrated",
     "workflows": "new run pending"
   },
-  "next_lot": "MAN-1038–MAN-1048; remain in Manobrabilidade.",
+  "next_lot": "MAN-1040–MAN-1048; continuar em Manobrabilidade.",
   "cumulative_progress": {
     "library_latest_checkpoint": "Lote130 (2026-12-01)",
     "current_lote139_reviewed": [
@@ -169,6 +195,35 @@
         "result": "reviewed-and-corrected",
         "source_evidence": "§5.2 standard trial conditions and §5.1 restrictions on manoeuvring aids",
         "correction": "Rebuilt the stem and all five options around the explicit standard trial conditions; answer C preserved."
+      },
+      {
+        "id": "MAN-1039",
+        "answer_before": "D",
+        "answer_after": "D",
+        "prior_served_layer": "canonical",
+        "served_layer_after": "data/question-restorations/manobrabilidade-fontes-lote-139.json",
+        "primary_locator": "PNA III, Chapter IX, §12.2 Dynamic Behavior in Wind, printed pp. 268–271",
+        "result": "reviewed-and-corrected",
+        "source_evidence": "Wind force/moment dependencies are stated in §12.2; equations (107)–(109) use relative wind velocity components and projected aerodynamic areas, while the text identifies above-water area, center-of-lateral-area arm to LCG and drag coefficients.",
+        "correction": "Rebuilt the item around the specific dependencies of aerodynamic surge/sway force and yawing moment; answer D preserved.",
+        "fields_reviewed": [
+          "enunciado",
+          "alternativas A–E",
+          "gabarito",
+          "justificativa",
+          "obra",
+          "edição",
+          "capítulo",
+          "seção",
+          "página",
+          "taxonomia",
+          "módulo",
+          "topic_code",
+          "camada servida",
+          "catálogo",
+          "resposta única",
+          "estado de atividade"
+        ]
       }
     ],
     "static_validation": {
@@ -180,6 +235,17 @@
         "exact_duplicate_stems": 0,
         "source_locator_present": true,
         "catalog_entry_present": true,
+        "canonical_bank_unchanged": true
+      },
+      "man1039": {
+        "id_preserved": true,
+        "answer_preserved": true,
+        "options_a_to_e_distinct": true,
+        "answer_exists": true,
+        "exact_duplicate_stems": 0,
+        "source_locator_present": true,
+        "catalog_entry_present": false,
+        "bibliography_entry_present": true,
         "canonical_bank_unchanged": true
       }
     },
