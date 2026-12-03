@@ -1,0 +1,260 @@
+{
+  "audit": {
+    "batch": "Manobrabilidade lote 139",
+    "audit_id": "PSCPP-MAN-139",
+    "reviewed_on": "2026-12-03",
+    "baseline_main_sha": "b3db0c3ddda46c7deb87ae239a0ef33f848c8341",
+    "canonical_bank_path": "data/questions/manobrabilidade.json",
+    "canonical_bank_blob_sha": "7d91a960b5901e1595e723d0382ddd3693616a62",
+    "restoration_loader_path": "lib/question-restorations.js",
+    "baseline_loader_blob_sha": "a337a1ae264aec158c7e7926e7f331070b40e4a4",
+    "source_files": [
+      {
+        "title": "IMO Resolution MSC.137(76) — Standards for Ship Manoeuvrability",
+        "edition": "adopted 4 December 2002",
+        "url": "https://wwwcdn.imo.org/localresources/en/KnowledgeCentre/IndexofIMOResolutions/MSCResolutions/MSC.137%2876%29.pdf",
+        "checked_locators": [
+          "Annex §4.2.3, printed p.3 / PDF p.4",
+          "Annex §4.2.4, printed p.3 / PDF p.4",
+          "Annex §§4.2.5–4.2.6, printed pp.3–4 / PDF pp.4–5",
+          "Annex §§4.2.7–4.2.8, printed p.4 / PDF p.5"
+        ]
+      }
+    ],
+    "records": [
+      {
+        "id": "MAN-1624",
+        "answer_before": "D",
+        "answer_after": "D",
+        "result": "reviewed-and-corrected",
+        "primary_locator": "Annex 6, §4.2.3, printed p.3 (official IMO PDF p.4)",
+        "source_evidence": "A MSC.137(76), Anexo §4.2.3, define advance como a distância percorrida pelo ponto médio do navio na direção do rumo original, desde a posição em que a ordem de leme é dada até a posição em que a proa mudou 90°. A alternativa E descreve a direção de medição do diâmetro tático, associado à mudança de 180° (§4.2.4); A também confunde essa direção e esse marco. B descreve uma medida de parada, não o avanço da curva de giro. C é um ângulo, não uma distância."
+      },
+      {
+        "id": "MAN-1625",
+        "answer_before": "E",
+        "answer_after": "E",
+        "result": "reviewed-and-corrected",
+        "primary_locator": "Annex 6, §4.2.4, printed p.3 (official IMO PDF p.4)",
+        "source_evidence": "A MSC.137(76), Anexo §4.2.4, define tactical diameter como a distância percorrida pelo ponto médio do navio desde a posição da ordem de leme até a alteração de 180° da proa, medida perpendicularmente ao rumo original. A alternativa E reúne o ponto de referência, o marco angular e a direção de medição. As alternativas A–D descrevem grandezas que não são o diâmetro tático."
+      },
+      {
+        "id": "MAN-1626",
+        "answer_before": "A",
+        "answer_after": "A",
+        "result": "reviewed-and-corrected",
+        "primary_locator": "Annex 6, §§4.2.5–4.2.6, printed pp.3–4 (official IMO PDF pp.4–5)",
+        "source_evidence": "A MSC.137(76), Anexo §4.2.5, define o zigue-zague como a manobra em que uma quantidade conhecida de leme é aplicada alternadamente a cada bordo quando se alcança um desvio conhecido da proa em relação ao rumo original. O procedimento 10°/10° é detalhado no §4.2.6: após aproximação estável com razão de guinada zero, aplica-se 10° de leme e inverte-se quando a proa se desvia 10°. As alternativas B–E não descrevem essa sequência."
+      },
+      {
+        "id": "MAN-1627",
+        "answer_before": "B",
+        "answer_after": "B",
+        "result": "reviewed-and-corrected",
+        "primary_locator": "Annex 6, §§4.2.6–4.2.8, printed p.4 (official IMO PDF p.5)",
+        "source_evidence": "A MSC.137(76), Anexo §4.2.7, define o first overshoot angle como o desvio adicional de proa experimentado no ensaio de zigue-zague após a segunda execução (second execute). O §4.2.8 reserva ao segundo ângulo de sobressinal o desvio adicional após a terceira execução. Assim, B é a única alternativa que corresponde ao marco temporal e à grandeza definidos; A e C–E tratam de grandezas distintas."
+      }
+    ],
+    "limits": [
+      "Comparação semântica integral com todos os 4.089 itens ainda pendente.",
+      "Nenhuma alteração no banco canônico.",
+      "Nenhuma homologação de runtime, filtros ou produção nesta etapa."
+    ]
+  },
+  "schema_version": "1.0.0",
+  "subject": "manobrabilidade",
+  "questions": [
+    {
+      "id": "MAN-1624",
+      "question": "Durante a prova de giro, qual grandeza é denominada avanço (advance) pela IMO MSC.137(76)?",
+      "options": [
+        {
+          "key": "A",
+          "text": "A distância transversal ao rumo original quando a proa atinge 180° de alteração."
+        },
+        {
+          "key": "B",
+          "text": "A distância longitudinal percorrida desde a ordem de leme até a parada completa do navio."
+        },
+        {
+          "key": "C",
+          "text": "O ângulo entre o rumo original e o rumo instantâneo no instante de máxima razão de guinada."
+        },
+        {
+          "key": "D",
+          "text": "A distância percorrida pelo ponto médio do navio na direção do rumo original, desde a ordem de leme até a alteração de 90° da proa."
+        },
+        {
+          "key": "E",
+          "text": "A distância percorrida pelo ponto médio do navio perpendicularmente ao rumo original após a alteração de 180° da proa."
+        }
+      ],
+      "correct_answer": "D",
+      "explanation": "A MSC.137(76), Anexo §4.2.3, define advance como a distância percorrida pelo ponto médio do navio na direção do rumo original, desde a posição em que a ordem de leme é dada até a posição em que a proa mudou 90°. A alternativa E descreve a direção de medição do diâmetro tático, associado à mudança de 180° (§4.2.4); A também confunde essa direção e esse marco. B descreve uma medida de parada, não o avanço da curva de giro. C é um ângulo, não uma distância.",
+      "source": {
+        "author": "International Maritime Organization (IMO)",
+        "title": "Standards for Ship Manoeuvrability",
+        "edition": "Resolution MSC.137(76), adopted 4 December 2002",
+        "locator": "Annex 6, §4.2.3, printed p.3 (official IMO PDF p.4)"
+      },
+      "provenance": {
+        "method": "individual-source-audit",
+        "audit_batch": "Manobrabilidade lote 139",
+        "source_url": "https://wwwcdn.imo.org/localresources/en/KnowledgeCentre/IndexofIMOResolutions/MSCResolutions/MSC.137%2876%29.pdf#page=4"
+      },
+      "validation": {
+        "source_verified": true,
+        "key_verified": true,
+        "unique_answer_checked": true,
+        "duplicate_checked": "pending full-bank semantic comparison",
+        "verified_locator": true,
+        "verified_on": "2026-12-03",
+        "review": "Revisão individual cotejada com o texto oficial da IMO; IDs e gabaritos originais preservados."
+      }
+    },
+    {
+      "id": "MAN-1625",
+      "question": "Na curva de giro padronizada, como a IMO MSC.137(76) define o diâmetro tático (tactical diameter)?",
+      "options": [
+        {
+          "key": "A",
+          "text": "A menor profundidade de água em que o navio consegue completar a curva."
+        },
+        {
+          "key": "B",
+          "text": "A distância longitudinal percorrida durante o ensaio de parada a toda força a ré."
+        },
+        {
+          "key": "C",
+          "text": "O ângulo máximo de leme empregado na aproximação estabilizada."
+        },
+        {
+          "key": "D",
+          "text": "A rotação do propulsor registrada no instante em que a proa muda 180°."
+        },
+        {
+          "key": "E",
+          "text": "A distância percorrida pelo ponto médio do navio desde a ordem de leme até a alteração de 180° da proa, medida perpendicularmente ao rumo original."
+        }
+      ],
+      "correct_answer": "E",
+      "explanation": "A MSC.137(76), Anexo §4.2.4, define tactical diameter como a distância percorrida pelo ponto médio do navio desde a posição da ordem de leme até a alteração de 180° da proa, medida perpendicularmente ao rumo original. A alternativa E reúne o ponto de referência, o marco angular e a direção de medição. As alternativas A–D descrevem grandezas que não são o diâmetro tático.",
+      "source": {
+        "author": "International Maritime Organization (IMO)",
+        "title": "Standards for Ship Manoeuvrability",
+        "edition": "Resolution MSC.137(76), adopted 4 December 2002",
+        "locator": "Annex 6, §4.2.4, printed p.3 (official IMO PDF p.4)"
+      },
+      "provenance": {
+        "method": "individual-source-audit",
+        "audit_batch": "Manobrabilidade lote 139",
+        "source_url": "https://wwwcdn.imo.org/localresources/en/KnowledgeCentre/IndexofIMOResolutions/MSCResolutions/MSC.137%2876%29.pdf#page=4"
+      },
+      "validation": {
+        "source_verified": true,
+        "key_verified": true,
+        "unique_answer_checked": true,
+        "duplicate_checked": "pending full-bank semantic comparison",
+        "verified_locator": true,
+        "verified_on": "2026-12-03",
+        "review": "Revisão individual cotejada com o texto oficial da IMO; IDs e gabaritos originais preservados."
+      }
+    },
+    {
+      "id": "MAN-1626",
+      "question": "Qual descrição corresponde ao ensaio de zigue-zague (zig-zag test) definido na IMO MSC.137(76)?",
+      "options": [
+        {
+          "key": "A",
+          "text": "Aplica-se alternadamente uma quantidade conhecida de leme para cada bordo quando é atingido um desvio de proa conhecido em relação ao rumo original."
+        },
+        {
+          "key": "B",
+          "text": "Mantém-se o navio fundeado e alternam-se ordens de máquina para medir a resistência do casco."
+        },
+        {
+          "key": "C",
+          "text": "Mantém-se o leme a meio e mede-se exclusivamente a aceleração longitudinal."
+        },
+        {
+          "key": "D",
+          "text": "Executa-se uma única curva de 360° sem inversão do leme."
+        },
+        {
+          "key": "E",
+          "text": "Mede-se apenas o tempo necessário para inverter o aparelho de governo, sem considerar a resposta de rumo."
+        }
+      ],
+      "correct_answer": "A",
+      "explanation": "A MSC.137(76), Anexo §4.2.5, define o zigue-zague como a manobra em que uma quantidade conhecida de leme é aplicada alternadamente a cada bordo quando se alcança um desvio conhecido da proa em relação ao rumo original. O procedimento 10°/10° é detalhado no §4.2.6: após aproximação estável com razão de guinada zero, aplica-se 10° de leme e inverte-se quando a proa se desvia 10°. As alternativas B–E não descrevem essa sequência.",
+      "source": {
+        "author": "International Maritime Organization (IMO)",
+        "title": "Standards for Ship Manoeuvrability",
+        "edition": "Resolution MSC.137(76), adopted 4 December 2002",
+        "locator": "Annex 6, §§4.2.5–4.2.6, printed pp.3–4 (official IMO PDF pp.4–5)"
+      },
+      "provenance": {
+        "method": "individual-source-audit",
+        "audit_batch": "Manobrabilidade lote 139",
+        "source_url": "https://wwwcdn.imo.org/localresources/en/KnowledgeCentre/IndexofIMOResolutions/MSCResolutions/MSC.137%2876%29.pdf#page=4"
+      },
+      "validation": {
+        "source_verified": true,
+        "key_verified": true,
+        "unique_answer_checked": true,
+        "duplicate_checked": "pending full-bank semantic comparison",
+        "verified_locator": true,
+        "verified_on": "2026-12-03",
+        "review": "Revisão individual cotejada com o texto oficial da IMO; IDs e gabaritos originais preservados."
+      }
+    },
+    {
+      "id": "MAN-1627",
+      "question": "No ensaio de zigue-zague, qual evento define o primeiro ângulo de sobressinal (first overshoot angle) segundo a IMO MSC.137(76)?",
+      "options": [
+        {
+          "key": "A",
+          "text": "A inclinação transversal máxima do navio durante a primeira aplicação de leme."
+        },
+        {
+          "key": "B",
+          "text": "O desvio adicional de proa observado após a segunda execução (second execute) do leme no procedimento de zigue-zague."
+        },
+        {
+          "key": "C",
+          "text": "A distância longitudinal entre a ordem de leme e a parada completa."
+        },
+        {
+          "key": "D",
+          "text": "A rotação máxima do eixo propulsor após a primeira inversão de máquina."
+        },
+        {
+          "key": "E",
+          "text": "O calado dinâmico medido quando a proa cruza o rumo original."
+        }
+      ],
+      "correct_answer": "B",
+      "explanation": "A MSC.137(76), Anexo §4.2.7, define o first overshoot angle como o desvio adicional de proa experimentado no ensaio de zigue-zague após a segunda execução (second execute). O §4.2.8 reserva ao segundo ângulo de sobressinal o desvio adicional após a terceira execução. Assim, B é a única alternativa que corresponde ao marco temporal e à grandeza definidos; A e C–E tratam de grandezas distintas.",
+      "source": {
+        "author": "International Maritime Organization (IMO)",
+        "title": "Standards for Ship Manoeuvrability",
+        "edition": "Resolution MSC.137(76), adopted 4 December 2002",
+        "locator": "Annex 6, §§4.2.6–4.2.8, printed p.4 (official IMO PDF p.5)"
+      },
+      "provenance": {
+        "method": "individual-source-audit",
+        "audit_batch": "Manobrabilidade lote 139",
+        "source_url": "https://wwwcdn.imo.org/localresources/en/KnowledgeCentre/IndexofIMOResolutions/MSCResolutions/MSC.137%2876%29.pdf#page=5"
+      },
+      "validation": {
+        "source_verified": true,
+        "key_verified": true,
+        "unique_answer_checked": true,
+        "duplicate_checked": "pending full-bank semantic comparison",
+        "verified_locator": true,
+        "verified_on": "2026-12-03",
+        "review": "Revisão individual cotejada com o texto oficial da IMO; IDs e gabaritos originais preservados."
+      }
+    }
+  ]
+}
