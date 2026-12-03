@@ -1,0 +1,95 @@
+{
+  "prefixo": "PSCPP_Auditoria_Banco_a_Banco",
+  "data": "2026-12-03",
+  "rodada": "verificação pós-lote-143",
+  "banco_ativo": "Manobrabilidade",
+  "baseline_main_sha": "b3db0c3ddda46c7deb87ae239a0ef33f848c8341",
+  "branch": "audit/manobrabilidade-lote-139-track-reach-20261203",
+  "pr": {
+    "numero": 402,
+    "estado": "OPEN",
+    "merged": false,
+    "head_sha": "6d6a02751213fac22c1c78ab3ac18330b7ef49a1",
+    "merge_commit_teste": "f29ccafd0a967938cf515d318f791940d69704ca",
+    "mergeable_reportado": true
+  },
+  "banco_canonico": {
+    "path": "data/questions/manobrabilidade.json",
+    "blob_sha": "7d91a960b5901e1595e723d0382ddd3693616a62",
+    "registros": 4089,
+    "alterado": false
+  },
+  "restauracao_lote_143": {
+    "path": "data/question-restorations/manobrabilidade-fontes-lote-143.json",
+    "blob_sha": "3a2656026e883bf15145f00d8c20b06bd7595dc8",
+    "ids": [
+      "MAN-1624",
+      "MAN-1625",
+      "MAN-1626",
+      "MAN-1627"
+    ],
+    "gabaritos_preservados": [
+      "D",
+      "E",
+      "A",
+      "B"
+    ],
+    "fonte": "IMO MSC.137(76), Annex 6 §§4.2.9, 5.3.1 e 5.3.3.1",
+    "estado": "reformulados; pares candidatos localmente diferenciados, comparação semântica global pendente"
+  },
+  "loader": {
+    "path": "lib/question-restorations.js",
+    "blob_sha": "7d685b321b540e150a06de1c47c2340f697e75e7",
+    "importa_lote_143": true
+  },
+  "checks": {
+    "run_ci": 47177381699,
+    "ci": "FAILURE",
+    "job": 144506855043,
+    "etapa": "test:notebook-complete-stems",
+    "questao": "ANV-0006",
+    "hash_obtido": "6851ac73729f9fba2729b6a493534e40acdc19a5f83ef9408943a46460cc811f",
+    "hash_esperado": "14b37be7dffcce990bed8f600c47de482e012ee7eb0e7d510d4a068326940454",
+    "audit_full": {
+      "run": 47177381717,
+      "status": "SUCCESS"
+    },
+    "audit_main": {
+      "run": 47177381727,
+      "status": "SUCCESS"
+    },
+    "build": "SKIPPED após falha do CI",
+    "runtime_filtros_http_smoke": "não homologados"
+  },
+  "vercel": {
+    "preview_id": "dpl_A7o5pjbq6KYMFr5TfJsLsBk99U9c",
+    "preview_sha": "6d6a02751213fac22c1c78ab3ac18330b7ef49a1",
+    "preview": "READY",
+    "preview_url": "https://estibordo-pscpp-n3vy82znv-estibordo.vercel.app",
+    "production_id": "dpl_HkzNv6SxobosrpxCDTcK6Y57fgfX",
+    "production_sha": "b3db0c3ddda46c7deb87ae239a0ef33f848c8341",
+    "production": "READY; alterações do PR não publicadas"
+  },
+  "library": {
+    "ultimo_checkpoint_encontrado": "PSCPP_Auditoria_Banco_a_Banco_2026-11-27_Manobrabilidade_Lote95.json",
+    "pesquisa_recente": "não retornou checkpoints posteriores",
+    "upload": "não tentado nesta rodada; limite previamente reportado library_storage_limit_exceeded"
+  },
+  "salvaguardas": {
+    "banco_canonico_inalterado": true,
+    "dados_usuario_inalterados": true,
+    "historico_inalterado": true,
+    "estados_atividade_inalterados": true,
+    "banco_separado_simulado_pscpp_inalterado": true,
+    "quarentena_reativada": false
+  },
+  "pendencias": [
+    "ANV-0006: falha de asserção reproduzida em execuções anteriores da main; não enfraquecer o teste",
+    "Build/runtime/filtros/HTTP smoke não executados porque CI interrompeu antes dessas etapas; endpoint preview não acessível pelo verificador web",
+    "Comparação semântica global dos 4.089 registros",
+    "Retomar lote MAN-1628–MAN-1637 após leitura dos registros e fontes primárias"
+  ],
+  "proximo_lote": "MAN-1628–MAN-1637",
+  "fila_concluida": false,
+  "pausar_automacao": false
+}
