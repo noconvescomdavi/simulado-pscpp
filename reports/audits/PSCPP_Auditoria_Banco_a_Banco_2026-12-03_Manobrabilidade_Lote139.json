@@ -138,34 +138,13 @@
   },
   "latest_reconciliation": {
     "checked_at": "2026-12-03T06:38:44-03:00",
-    "current_main_sha": "b3db0c3ddda46c7deb87ae239a0ef33f848c8341",
+    "main_sha": "b3db0c3ddda46c7deb87ae239a0ef33f848c8341",
     "canonical_bank_blob_sha": "7d91a960b5901e1595e723d0382ddd3693616a62",
-    "canonical_records": 4089,
-    "pr_402": {
-      "state": "OPEN",
-      "head_sha": "b215f990ecc2f05aa65733557a953e2e3519933e",
-      "mergeable": true,
-      "merged": false
-    },
-    "workflows": {
-      "Audit Main Question Banks": "SUCCESS run 47068969871",
-      "Full Question Bank Audit": "SUCCESS run 47068969894",
-      "CI": "FAILURE run 47068969941; same baseline ANV-0006 options-hash mismatch; downstream build/HTTP smoke skipped"
-    },
-    "preview": {
-      "deployment": "dpl_2hbPPNpSos7HgtjyNU2oUpXzzdgj",
-      "state": "READY",
-      "sha": "b215f990ecc2f05aa65733557a953e2e3519933e",
-      "url": "https://estibordo-pscpp-ls4qazhgi-estibordo.vercel.app"
-    },
-    "production": {
-      "deployment": "dpl_HkzNv6SxobosrpxCDTcK6Y57fgfX",
-      "state": "READY",
-      "sha": "b3db0c3ddda46c7deb87ae239a0ef33f848c8341",
-      "contains_corrections": false
-    },
-    "merge": "not performed; required CI failure and skipped downstream runtime checks prevent evidence of regression-free integration",
-    "next_action": "Keep Manobrabilidade active; validate runtime/filter behavior through a successful CI path or explicit baseline remediation; then continue MAN-1038 onward."
+    "pr_402_head_after_update": "7a0ab73c5678dd722cd0ccc229f9d9887ed8e86f",
+    "preview_for_new_head": "awaiting deployment",
+    "production_sha": "b3db0c3ddda46c7deb87ae239a0ef33f848c8341",
+    "production_state": "READY; corrections not integrated",
+    "workflows": "new run pending"
   },
   "next_lot": "MAN-1038–MAN-1048; remain in Manobrabilidade.",
   "cumulative_progress": {
@@ -177,5 +156,33 @@
     "previous_claimed_total_not_revalidated": true,
     "verified_cumulative_total": null,
     "reason": "No continuous ID/hash reconciliation from Library Lote130 through subsequent PRs in this run."
+  },
+  "audit": {
+    "records": [
+      {
+        "id": "MAN-1038",
+        "answer_before": "C",
+        "answer_after": "C",
+        "prior_served_layer": "canonical",
+        "served_layer_after": "data/question-restorations/manobrabilidade-fontes-lote-139.json",
+        "primary_locator": "IMO MSC.137(76), Annex 6, §§5.1–5.2, printed p.4",
+        "result": "reviewed-and-corrected",
+        "source_evidence": "§5.2 standard trial conditions and §5.1 restrictions on manoeuvring aids",
+        "correction": "Rebuilt the stem and all five options around the explicit standard trial conditions; answer C preserved."
+      }
+    ],
+    "static_validation": {
+      "man1038": {
+        "id_preserved": true,
+        "answer_preserved": true,
+        "options_A_to_E_distinct": true,
+        "answer_exists": true,
+        "exact_duplicate_stems": 0,
+        "source_locator_present": true,
+        "catalog_entry_present": true,
+        "canonical_bank_unchanged": true
+      }
+    },
+    "next_lot": "MAN-1039–MAN-1048; continuar em Manobrabilidade."
   }
 }
