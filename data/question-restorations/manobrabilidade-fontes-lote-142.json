@@ -1,0 +1,234 @@
+{
+  "questions": [
+    {
+      "id": "MAN-1055",
+      "subject": "Manobrabilidade do Navio",
+      "module": "1. Resistência do navio e métodos de obtenção",
+      "topic_code": "1.1",
+      "topic": "Resistência total",
+      "difficulty": "Médio",
+      "style": "Conceitual",
+      "question": "Segundo o PNA, como se define a resistência total de um navio em água calma, para uma velocidade determinada?",
+      "options": [
+        {
+          "key": "A",
+          "text": "É apenas a parcela de resistência associada à formação do sistema de ondas na superfície livre."
+        },
+        {
+          "key": "B",
+          "text": "É a potência efetiva necessária para manter o navio em movimento, expressa como força."
+        },
+        {
+          "key": "C",
+          "text": "É somente a resistência friccional do casco, excluídas as demais parcelas hidrodinâmicas e aerodinâmicas."
+        },
+        {
+          "key": "D",
+          "text": "É a força medida exclusivamente quando o navio é rebocado em corrente, incluindo a interferência do rebocador."
+        },
+        {
+          "key": "E",
+          "text": "É a força necessária para rebocar o navio à velocidade considerada em água calma, sem interferência do navio rebocador; resulta de diferentes componentes que interagem entre si."
+        }
+      ],
+      "correct_answer": "E",
+      "explanation": "O PNA, Capítulo V, §1.2, define a resistência de um navio a uma dada velocidade como a força necessária para rebocá-lo nessa velocidade em água calma, supondo inexistente a interferência do navio rebocador. O texto denomina essa grandeza resistência do casco nu quando não há apêndices e explica que a resistência total reúne componentes como atrito, formação de ondas, vórtices/separação e resistência do ar. A alternativa E reproduz a definição e a condição de ensaio; A e C reduzem a grandeza a uma única parcela; B confunde força com potência efetiva; D introduz corrente e interferência que não pertencem à definição.",
+      "source": {
+        "author": "VAN MANEN, J.D.; VAN OOSSANEN, P. (em LEWIS, E.V., ed.)",
+        "title": "Principles of Naval Architecture, Volume II",
+        "edition": "Second Revision, 1988",
+        "locator": "Chapter V — Resistance, Section 1, §1.2 Types of Resistance, página impressa 2"
+      },
+      "tags": [
+        "Resistência do navio e métodos de obtenção",
+        "Resistência total",
+        "resistência total",
+        "manobrabilidade",
+        "pna-v2",
+        "pna-v2::ch5-s1",
+        "resistencia-total"
+      ],
+      "taxonomy": {
+        "subject_id": "I",
+        "subject_slug": "manobrabilidade",
+        "bibliography_id": "pna-v2",
+        "chapter_id": "pna-v2::ch5-s1",
+        "topic_id": "I-pna-v2-ch5-s1-1-1-resistencia-total",
+        "subtopic_id": null
+      },
+      "tracking": {
+        "subject_slug": "manobrabilidade",
+        "work": {
+          "id": "pna-v2",
+          "title": "LEWIS — Principles of Naval Architecture, Volume II",
+          "author": "LEWIS, E.V. (ed.); VAN MANEN, J.D.; VAN OOSSANEN, P."
+        },
+        "chapter": {
+          "id": "pna-v2::ch5-s1",
+          "number": "ch5-s1",
+          "title": "Chapter V — Resistance — Section 1: Introduction",
+          "label": "Chapter V — Resistance — Section 1: Introduction"
+        },
+        "section": "Chapter V, Section 1, §1.2 Types of Resistance",
+        "module": "1. Resistência do navio e métodos de obtenção",
+        "topic": {
+          "id": "I-pna-v2-ch5-s1-1-1-resistencia-total",
+          "title": "Resistência total"
+        }
+      },
+      "provenance": {
+        "method": "individual-source-audit",
+        "source_audit": {
+          "audit_id": "PSCPP-MAN-142",
+          "reviewed_on": "2026-12-03",
+          "baseline_main_sha": "b3db0c3ddda46c7deb87ae239a0ef33f848c8341",
+          "canonical_blob_sha": "7d91a960b5901e1595e723d0382ddd3693616a62",
+          "prior_served_layer": "canonical",
+          "primary_source": {
+            "author": "VAN MANEN, J.D.; VAN OOSSANEN, P. (em LEWIS, E.V., ed.)",
+            "title": "Principles of Naval Architecture, Volume II",
+            "edition": "Second Revision, 1988",
+            "locator": "Chapter V, Section 1, §1.2, printed p.2",
+            "library_file_id": "file_00000000ef94820e8f9ae0718efd9071"
+          },
+          "fields_reviewed": [
+            "enunciado",
+            "alternativas A–E",
+            "gabarito",
+            "justificativa",
+            "obra",
+            "edição",
+            "capítulo",
+            "seção",
+            "página",
+            "taxonomia",
+            "módulo",
+            "topic_code",
+            "camada servida",
+            "catálogo",
+            "resposta única",
+            "estado de atividade"
+          ],
+          "result": "reviewed-and-corrected",
+          "source_evidence": "§1.2 defines resistance at a given speed as the force required to tow the ship at that speed in smooth water, assuming no interference from the towing ship; it identifies frictional, wave-making, eddy and air components.",
+          "answer_uniqueness": "E é a única alternativa que reproduz a definição e a condição de água calma sem interferência do rebocador."
+        }
+      }
+    },
+    {
+      "id": "MAN-1056",
+      "subject": "Manobrabilidade do Navio",
+      "module": "1. Resistência do navio e métodos de obtenção",
+      "topic_code": "1.2",
+      "topic": "Resistência friccional",
+      "difficulty": "Difícil",
+      "style": "Aplicada",
+      "question": "Na formulação da resistência friccional de uma placa, qual parâmetro adimensional é usado para correlacionar o coeficiente de resistência com o regime do escoamento?",
+      "options": [
+        {
+          "key": "A",
+          "text": "O número de Reynolds, VL/ν, pois o coeficiente de resistência friccional é tratado como função desse parâmetro; os regimes laminar e turbulento apresentam relações distintas."
+        },
+        {
+          "key": "B",
+          "text": "O número de Froude, V/√(gL), exclusivamente, pois a resistência friccional decorre da energia transferida ao sistema de ondas."
+        },
+        {
+          "key": "C",
+          "text": "A razão entre calado e boca, independentemente da velocidade, viscosidade e comprimento da placa."
+        },
+        {
+          "key": "D",
+          "text": "O coeficiente de resistência de ondas, que é idêntico ao coeficiente friccional em qualquer regime."
+        },
+        {
+          "key": "E",
+          "text": "A pressão hidrostática absoluta, sem relação com viscosidade ou gradiente de velocidade junto à superfície."
+        }
+      ],
+      "correct_answer": "A",
+      "explanation": "O PNA, Capítulo V, §3.3, descreve as formulações bidimensionais da resistência friccional. O texto relaciona o coeficiente friccional CF ao número de Reynolds, VL/ν, e distingue o comportamento laminar do turbulento: no regime laminar, a relação de Blasius é apresentada em função de Reynolds; no turbulento, são discutidas formulações próprias, como a de Prandtl–von Kármán e a de Schoenherr. O número de Froude está associado à similitude da resistência de formação de ondas, não substituindo o parâmetro de Reynolds para a resistência friccional.",
+      "source": {
+        "author": "VAN MANEN, J.D.; VAN OOSSANEN, P. (em LEWIS, E.V., ed.)",
+        "title": "Principles of Naval Architecture, Volume II",
+        "edition": "Second Revision, 1988",
+        "locator": "Chapter V — Resistance, Section 3, §3.3 Two-dimensional Frictional Resistance Formulations, páginas impressas 9–10"
+      },
+      "tags": [
+        "Resistência do navio e métodos de obtenção",
+        "Resistência friccional",
+        "resistência friccional",
+        "manobrabilidade",
+        "pna-v2",
+        "pna-v2::ch5-s3",
+        "resistencia-friccional"
+      ],
+      "taxonomy": {
+        "subject_id": "I",
+        "subject_slug": "manobrabilidade",
+        "bibliography_id": "pna-v2",
+        "chapter_id": "pna-v2::ch5-s3",
+        "topic_id": "I-pna-v2-ch5-s3-1-2-resistencia-friccional",
+        "subtopic_id": null
+      },
+      "tracking": {
+        "subject_slug": "manobrabilidade",
+        "work": {
+          "id": "pna-v2",
+          "title": "LEWIS — Principles of Naval Architecture, Volume II",
+          "author": "LEWIS, E.V. (ed.); VAN MANEN, J.D.; VAN OOSSANEN, P."
+        },
+        "chapter": {
+          "id": "pna-v2::ch5-s3",
+          "number": "ch5-s3",
+          "title": "Chapter V — Resistance — Section 3: Frictional Resistance",
+          "label": "Chapter V — Resistance — Section 3: Frictional Resistance"
+        },
+        "section": "Chapter V, Section 3, §3.3 Two-dimensional Frictional Resistance Formulations",
+        "module": "1. Resistência do navio e métodos de obtenção",
+        "topic": {
+          "id": "I-pna-v2-ch5-s3-1-2-resistencia-friccional",
+          "title": "Resistência friccional"
+        }
+      },
+      "provenance": {
+        "method": "individual-source-audit",
+        "source_audit": {
+          "audit_id": "PSCPP-MAN-142",
+          "reviewed_on": "2026-12-03",
+          "baseline_main_sha": "b3db0c3ddda46c7deb87ae239a0ef33f848c8341",
+          "canonical_blob_sha": "7d91a960b5901e1595e723d0382ddd3693616a62",
+          "prior_served_layer": "canonical",
+          "primary_source": {
+            "author": "VAN MANEN, J.D.; VAN OOSSANEN, P. (em LEWIS, E.V., ed.)",
+            "title": "Principles of Naval Architecture, Volume II",
+            "edition": "Second Revision, 1988",
+            "locator": "Chapter V, Section 3, §3.3, printed pp.9–10",
+            "library_file_id": "file_00000000ef94820e8f9ae0718efd9071"
+          },
+          "fields_reviewed": [
+            "enunciado",
+            "alternativas A–E",
+            "gabarito",
+            "justificativa",
+            "obra",
+            "edição",
+            "capítulo",
+            "seção",
+            "página",
+            "taxonomia",
+            "módulo",
+            "topic_code",
+            "camada servida",
+            "catálogo",
+            "resposta única",
+            "estado de atividade"
+          ],
+          "result": "reviewed-and-corrected",
+          "source_evidence": "§3.3 discusses the Reynolds-number dependence of frictional resistance coefficients and distinct laminar and turbulent formulations, including Blasius and Prandtl–von Kármán/Schoenherr.",
+          "answer_uniqueness": "A é a única alternativa que identifica Reynolds VL/ν e a distinção de formulações laminar/turbulenta."
+        }
+      }
+    }
+  ]
+}
