@@ -1,0 +1,78 @@
+{
+  "prefix": "PSCPP_Auditoria_Banco_a_Banco",
+  "checkpoint": "2026-12-03_Manobrabilidade_Lote139",
+  "bank": "Manobrabilidade",
+  "batch": 139,
+  "baseline_main_sha": "b3db0c3ddda46c7deb87ae239a0ef33f848c8341",
+  "canonical": {
+    "path": "data/questions/manobrabilidade.json",
+    "blob_sha": "7d91a960b5901e1595e723d0382ddd3693616a62",
+    "records": 4089,
+    "record_reviewed": "MAN-1036"
+  },
+  "effective_service": {
+    "restoration_path": "data/question-restorations/manobrabilidade-fontes-lote-139.json",
+    "restoration_blob_sha": "80bf8dc38b4a12cf4dd9762025c89e21d3e52b4d",
+    "loader_path": "lib/question-restorations.js",
+    "loader_blob_sha": "7059879b745a273dcb5f13be051b7870cb7c3557",
+    "catalog_path": "reports/bibliography-catalog.json",
+    "catalog_blob_sha": "2ac17757ee52cc2c9b36156f2b07f9692c5d3744",
+    "bibliography_path": "data/study/bibliography.js",
+    "bibliography_blob_sha": "e5ab2901f77987859aa4148b8b08189a508e7472"
+  },
+  "records": {
+    "MAN-1035": {
+      "status": "merged_and_production_verified",
+      "pr": 400,
+      "merge_sha": "b3db0c3ddda46c7deb87ae239a0ef33f848c8341",
+      "answer": "E",
+      "note": "Correction MSC/Circ.1053 Appendix 4 §§1.2 and 2.1.1–2.1.5."
+    },
+    "MAN-1036": {
+      "status": "corrected_in_branch_pending_PR_checks",
+      "answer_before": "A",
+      "answer_after": "A",
+      "exact_duplicate_stems": 0,
+      "source": "IMO Resolution MSC.137(76), Annex 6, p.4, §§4.2.10–4.2.11",
+      "evidence": "§4.2.10 defines full astern stopping test interval; §4.2.11 defines track reach along path of midship point."
+    },
+    "MAN-1037_MAN-1048": {
+      "status": "pending_individual_review",
+      "dependency": "PNA III primary pages and IMO MSC.1/Circ.1228 relevant clauses must be read per item."
+    }
+  },
+  "tests": {
+    "canonical_json_parsed": true,
+    "canonical_records": 4089,
+    "ids_and_answers_preserved": true,
+    "options_A_to_E_distinct": true,
+    "correct_option_unique": true,
+    "exact_duplicate_stems": 0,
+    "restoration_json_parsed": true,
+    "loader_import_and_audited_map_wired": true,
+    "bibliography_entry_present": true,
+    "catalog_entry_present": true,
+    "runtime_unit_tests": "pending GitHub Actions",
+    "filters_and_student_delivery": "pending CI/runtime test",
+    "regression_comparison": "pending CI against current main"
+  },
+  "invariants": [
+    "canonical bank not modified",
+    "separate Simulado PSCPP bank not modified",
+    "user data and history not modified",
+    "activity state not changed",
+    "quarantined questions not reactivated"
+  ],
+  "pr": {
+    "status": "not_yet_opened",
+    "branch": "audit/manobrabilidade-lote-139-track-reach-20261203"
+  },
+  "production": {
+    "status": "unchanged_main",
+    "sha": "b3db0c3ddda46c7deb87ae239a0ef33f848c8341"
+  },
+  "cumulative_count": {
+    "previous_checkpoint_data_not_reconciled_in_Library": "latest prefix checkpoint unavailable; library search surfaced Lote 95 and older; do not extrapolate total"
+  },
+  "next_batch": "MAN-1037–MAN-1048; remain in Manobrabilidade."
+}
