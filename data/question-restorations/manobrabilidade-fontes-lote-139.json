@@ -1,0 +1,173 @@
+{
+  "audit": {
+    "batch": "Manobrabilidade lote 139",
+    "audit_id": "PSCPP-MAN-139",
+    "reviewed_on": "2026-12-03",
+    "baseline_main_sha": "b3db0c3ddda46c7deb87ae239a0ef33f848c8341",
+    "canonical_bank_path": "data/questions/manobrabilidade.json",
+    "canonical_bank_blob_sha": "7d91a960b5901e1595e723d0382ddd3693616a62",
+    "restoration_loader_path": "lib/question-restorations.js",
+    "restoration_loader_blob_sha": "a337a1ae264aec158c7e7926e7f331070b40e4a4",
+    "source_files": [
+      {
+        "title": "Standards for Ship Manoeuvrability",
+        "edition": "IMO Resolution MSC.137(76), adopted 4 December 2002",
+        "library_file_id": "libfile_4204f03a4600819186f244531e3be755",
+        "filename": "MSC.137(76).pdf",
+        "checked_locators": [
+          "Annex 6 §4.2.10, printed p.4 (PDF p.5)",
+          "Annex 6 §4.2.11, printed p.4 (PDF p.5)",
+          "Annex 6 §5.3.4, printed p.5 (PDF p.6)"
+        ]
+      }
+    ],
+    "records": [
+      {
+        "id": "MAN-1036",
+        "answer_before": "A",
+        "answer_after": "A",
+        "prior_served_layer": "canonical",
+        "served_layer_after": "data/question-restorations/manobrabilidade-fontes-lote-139.json",
+        "primary_locator": "Annex 6 §§4.2.10–4.2.11 and §5.3.4; printed pp.4–5 (PDF pp.5–6).",
+        "result": "reviewed-and-corrected",
+        "source_evidence": "§4.2.10 defines the full astern stopping test's measured result; §4.2.11 defines track reach along the path of the midship point; §5.3.4 gives the 15L normal criterion and the limited 20L allowance for large-displacement ships."
+      }
+    ],
+    "preserved_invariants": [
+      "ID MAN-1036 preserved",
+      "gabarito A preserved",
+      "module, topic_code and stable topic_id preserved",
+      "activity state preserved",
+      "canonical bank unchanged",
+      "separate Simulado PSCPP bank unchanged",
+      "no user data or Neon changed",
+      "no quarantined question reactivated"
+    ],
+    "static_validation": {
+      "ids_exact_and_unique": true,
+      "options_a_to_e_unique_texts": true,
+      "answer_exists": true,
+      "answer_preserved": true,
+      "source_locator_present": true
+    }
+  },
+  "questions": [
+    {
+      "id": "MAN-1036",
+      "subject": "Manobrabilidade do Navio",
+      "module": "4. Controlabilidade e padrões de manobrabilidade",
+      "topic_code": "4.36",
+      "topic": "Parada crash stop",
+      "difficulty": "Difícil",
+      "style": "Normativa",
+      "question": "No ensaio full astern stopping test da IMO MSC.137(76), o navio recebe a ordem de máquina a toda força a ré. Qual definição corresponde ao track reach medido nesse ensaio?",
+      "options": [
+        {
+          "key": "A",
+          "text": "É a distância ao longo da trajetória descrita pelo ponto médio do navio, desde a posição em que foi dada a ordem de toda força a ré até a posição em que o navio para na água."
+        },
+        {
+          "key": "B",
+          "text": "É a distância em linha reta entre a posição inicial e a posição final, independentemente da trajetória efetivamente percorrida pelo navio."
+        },
+        {
+          "key": "C",
+          "text": "É o intervalo de tempo entre a ordem de toda força a ré e a parada completa do navio."
+        },
+        {
+          "key": "D",
+          "text": "É a distância percorrida pela proa, medida a partir do instante em que o propulsor começa a produzir empuxo a ré."
+        },
+        {
+          "key": "E",
+          "text": "É a distância longitudinal entre o ponto médio do navio e o ponto em que a proa alcança 180° de mudança de rumo."
+        }
+      ],
+      "correct_answer": "A",
+      "explanation": "A MSC.137(76), Annex 6, §4.2.10, define o full astern stopping test como o ensaio que determina o track reach desde a emissão da ordem de toda força a ré até o navio parar na água. O §4.2.11 define a grandeza como a distância ao longo da trajetória descrita pelo ponto médio do navio entre essas duas posições; portanto, não é tempo, distância retilínea nem deslocamento da proa. O critério de desempenho está no §5.3.4: em regra, o track reach não deve exceder 15 comprimentos do navio, admitindo-se modificação administrativa para navios de grande deslocamento, sem ultrapassar 20 comprimentos.",
+      "source": {
+        "author": "INTERNATIONAL MARITIME ORGANIZATION (IMO)",
+        "title": "Standards for Ship Manoeuvrability",
+        "edition": "Resolution MSC.137(76), adopted 4 December 2002",
+        "locator": "Annex 6, §§4.2.10–4.2.11 and §5.3.4; printed pp.4–5 (PDF pp.5–6)."
+      },
+      "tags": [
+        "Controlabilidade e padrões de manobrabilidade",
+        "Parada crash stop",
+        "parada crash stop",
+        "manobrabilidade",
+        "msc137",
+        "msc137::annex6",
+        "parada-crash-stop",
+        "track-reach",
+        "full-astern-stopping-test"
+      ],
+      "taxonomy": {
+        "subject_id": "I",
+        "subject_slug": "manobrabilidade",
+        "bibliography_id": "msc137",
+        "chapter_id": "msc137::annex6",
+        "topic_id": "I-msc137-annex6-4-36-parada-crash-stop",
+        "subtopic_id": null
+      },
+      "tracking": {
+        "subject_slug": "manobrabilidade",
+        "work": {
+          "id": "msc137",
+          "title": "IMO Resolution MSC.137(76) — Standards for Ship Manoeuvrability",
+          "author": "INTERNATIONAL MARITIME ORGANIZATION (IMO)"
+        },
+        "chapter": {
+          "id": "msc137::annex6",
+          "number": "annex6",
+          "title": "Annex 6 – Standards for Ship Manoeuvrability",
+          "label": "Annex 6 – Standards for Ship Manoeuvrability"
+        },
+        "section": "Annex 6, §§4.2.10–4.2.11 and §5.3.4",
+        "module": "4. Controlabilidade e padrões de manobrabilidade",
+        "topic": {
+          "id": "I-msc137-annex6-4-36-parada-crash-stop",
+          "title": "Parada crash stop"
+        }
+      },
+      "provenance": {
+        "method": "individual-source-audit",
+        "rewrite_reason": "replace generic crash-stop wording with the exact IMO definition of track reach",
+        "source_audit": {
+          "audit_id": "PSCPP-MAN-139",
+          "reviewed_on": "2026-12-03",
+          "baseline_main_sha": "b3db0c3ddda46c7deb87ae239a0ef33f848c8341",
+          "canonical_blob_sha": "7d91a960b5901e1595e723d0382ddd3693616a62",
+          "prior_served_layer": "canonical",
+          "primary_source": {
+            "author": "INTERNATIONAL MARITIME ORGANIZATION (IMO)",
+            "title": "Standards for Ship Manoeuvrability",
+            "edition": "Resolution MSC.137(76), adopted 4 December 2002",
+            "library_file_id": "libfile_4204f03a4600819186f244531e3be755",
+            "filename": "MSC.137(76).pdf",
+            "locator": "Annex 6 §§4.2.10–4.2.11 and §5.3.4; printed pp.4–5 (PDF pp.5–6)."
+          },
+          "fields_reviewed": [
+            "enunciado",
+            "alternativas A–E",
+            "gabarito",
+            "justificativa",
+            "obra",
+            "edição",
+            "seção",
+            "páginas",
+            "taxonomia",
+            "módulo",
+            "topic_code",
+            "topic_id",
+            "resposta única",
+            "camada servida",
+            "estado de atividade"
+          ],
+          "result": "reviewed-and-corrected",
+          "source_evidence": "§4.2.10 states the full astern stopping test determines track reach from the full astern order until the ship stops in the water; §4.2.11 defines track reach as distance along the path described by the ship's midship point between those positions; §5.3.4 sets the normal stopping criterion at 15 ship lengths, with an Administration allowance for large-displacement ships not exceeding 20 ship lengths."
+        }
+      }
+    }
+  ]
+}
