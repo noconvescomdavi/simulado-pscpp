@@ -65,6 +65,35 @@
           "resposta única",
           "estado de atividade"
         ]
+      },
+      {
+        "id": "MAN-1038",
+        "answer_before": "C",
+        "answer_after": "C",
+        "prior_served_layer": "canonical",
+        "served_layer_after": "data/question-restorations/manobrabilidade-fontes-lote-139.json",
+        "primary_locator": "Annex 6, §§5.1–5.2, printed p.4",
+        "result": "reviewed-and-corrected",
+        "source_evidence": "§5.2 specifies both trial directions, deep unrestricted water, calm environment, full load at summer load line draught, even keel and steady approach at test speed; §5.1 governs manoeuvring aids.",
+        "correction": "Replaced generic stem/options/explanation with an item testing the exact standard trial conditions; answer C preserved.",
+        "fields_reviewed": [
+          "enunciado",
+          "alternativas A–E",
+          "gabarito",
+          "justificativa",
+          "obra",
+          "edição",
+          "capítulo",
+          "seção",
+          "página",
+          "taxonomia",
+          "módulo",
+          "topic_code",
+          "camada servida",
+          "catálogo",
+          "resposta única",
+          "estado de atividade"
+        ]
       }
     ],
     "preserved_invariants": [
@@ -94,7 +123,7 @@
         "canonical_bank_unchanged": true
       }
     },
-    "next_lot": "MAN-1038–MAN-1048; continuar em Manobrabilidade."
+    "next_lot": "MAN-1039–MAN-1048; continuar em Manobrabilidade."
   },
   "questions": [
     {
@@ -339,6 +368,131 @@
           "result": "reviewed-and-corrected",
           "source_evidence": "PNA III Chapter IX §10.1 printed p.260 defines backing as accelerating from rest to a specified astern speed or distance; defines a backing propeller as blades turning with negative angle of attack to produce astern thrust. It separately defines stopping and coasting.",
           "answer_uniqueness": "B alone states both definitions. A restates stopping; C restates coasting; D confuses machinery rotation with the ship maneuver; E incorrectly treats straight-line motion as mandatory."
+        }
+      }
+    },
+    {
+      "id": "MAN-1038",
+      "subject": "Manobrabilidade do Navio",
+      "module": "4. Controlabilidade e padrões de manobrabilidade",
+      "topic_code": "4.38",
+      "topic": "Critérios IMO",
+      "difficulty": "Médio",
+      "style": "Normativa",
+      "question": "Segundo a IMO Resolution MSC.137(76), Annex 6, §5.2, em quais condições devem ser conduzidos os ensaios de manobrabilidade para avaliar o desempenho de um navio?",
+      "options": [
+        {
+          "key": "A",
+          "text": "Em águas rasas e confinadas, com vento e corrente representativos, em condição de lastro e com aproximação variável."
+        },
+        {
+          "key": "B",
+          "text": "Somente a boreste, em águas profundas, com o navio em qualquer calado, desde que a velocidade seja mantida constante."
+        },
+        {
+          "key": "C",
+          "text": "A ambos os bordos, em águas profundas e irrestritas, ambiente calmo, plena carga no calado de verão e quilha plana, com aproximação estabilizada à velocidade de ensaio."
+        },
+        {
+          "key": "D",
+          "text": "A ambos os bordos, em águas restritas, condição de lastro e aproximação após uma guinada, para reproduzir a operação portuária."
+        },
+        {
+          "key": "E",
+          "text": "Em águas profundas, mas apenas a um bordo, com auxílio de manobra não disponível continuamente na operação normal e sem requisito de aproximação estabilizada."
+        }
+      ],
+      "correct_answer": "C",
+      "explanation": "A MSC.137(76), Annex 6, §5.2, determina ensaios de manobra a boreste e a bombordo, em águas profundas e irrestritas, ambiente calmo, plena carga correspondente ao calado da linha de carga de verão, quilha plana e aproximação estabilizada à velocidade de ensaio. O §5.1 ainda determina que as manobras padronizadas não usem auxílios que não estejam contínua e prontamente disponíveis na operação normal. A alternativa C reúne as condições do §5.2. A e D substituem condições padronizadas por águas restritas e outros estados de carregamento; B e E omitem a realização em ambos os bordos e/ou a aproximação estabilizada.",
+      "source": {
+        "author": "INTERNATIONAL MARITIME ORGANIZATION (IMO)",
+        "title": "Standards for Ship Manoeuvrability",
+        "edition": "Resolution MSC.137(76), adopted 4 December 2002",
+        "locator": "Annex 6, §§5.1–5.2, printed p.4",
+        "url": "https://wwwcdn.imo.org/localresources/en/KnowledgeCentre/IndexofIMOResolutions/MSCResolutions/MSC.137%2876%29.pdf#page=5"
+      },
+      "tags": [
+        "Controlabilidade e padrões de manobrabilidade",
+        "Critérios IMO",
+        "critérios imo",
+        "manobrabilidade",
+        "msc137",
+        "msc137::annex6",
+        "criterios-imo",
+        "condicoes-de-ensaio"
+      ],
+      "taxonomy": {
+        "subject_id": "I",
+        "subject_slug": "manobrabilidade",
+        "bibliography_id": "msc137",
+        "chapter_id": "msc137::annex6",
+        "topic_id": "I-msc137-annex6-4-38-criterios-imo",
+        "subtopic_id": null
+      },
+      "tracking": {
+        "subject_slug": "manobrabilidade",
+        "work": {
+          "id": "msc137",
+          "title": "IMO Resolution MSC.137(76) — Standards for Ship Manoeuvrability",
+          "author": "INTERNATIONAL MARITIME ORGANIZATION (IMO)"
+        },
+        "chapter": {
+          "id": "msc137::annex6",
+          "number": "annex6",
+          "title": "Annex 6 — Standards for Ship Manoeuvrability",
+          "label": "Annex 6 — Standards for Ship Manoeuvrability"
+        },
+        "section": "Annex 6 — §§5.1–5.2",
+        "module": "4. Controlabilidade e padrões de manobrabilidade",
+        "topic": {
+          "id": "I-msc137-annex6-4-38-criterios-imo",
+          "title": "Critérios IMO"
+        }
+      },
+      "provenance": {
+        "method": "individual-source-audit",
+        "rewrite_reason": "enunciado genérico substituído por questão objetiva sobre condições padronizadas de ensaio diretamente especificadas pela IMO",
+        "source_audit": {
+          "audit_id": "PSCPP-MAN-139",
+          "reviewed_on": "2026-12-03",
+          "baseline_main_sha": "b3db0c3ddda46c7deb87ae239a0ef33f848c8341",
+          "canonical_blob_sha": "7d91a960b5901e1595e723d0382ddd3693616a62",
+          "prior_served_layer": "canonical",
+          "primary_source": {
+            "author": "INTERNATIONAL MARITIME ORGANIZATION (IMO)",
+            "title": "Standards for Ship Manoeuvrability",
+            "edition": "Resolution MSC.137(76), adopted 4 December 2002",
+            "url": "https://wwwcdn.imo.org/localresources/en/KnowledgeCentre/IndexofIMOResolutions/MSCResolutions/MSC.137%2876%29.pdf",
+            "domain": "imo.org",
+            "locator": "Annex 6, §§5.1–5.2, printed p.4"
+          },
+          "supporting_sources": [],
+          "related_ids_checked": [
+            "MAN-1036",
+            "MAN-1037",
+            "MAN-1039"
+          ],
+          "fields_reviewed": [
+            "enunciado",
+            "alternativas A–E",
+            "gabarito",
+            "justificativa",
+            "obra",
+            "edição",
+            "capítulo",
+            "seção",
+            "página",
+            "taxonomia",
+            "módulo",
+            "topic_code",
+            "camada servida",
+            "catálogo",
+            "resposta única",
+            "estado de atividade"
+          ],
+          "result": "reviewed-and-corrected",
+          "source_evidence": "§5.2 requires trials to both port and starboard, in deep unrestricted water, calm environment, full load at summer load line draught, even keel, and steady approach at test speed. §5.1 restricts use of manoeuvring aids to those continuously and readily available in normal operation.",
+          "answer_uniqueness": "C alone lists all §5.2 conditions and both trial directions; every distractor omits or contradicts at least one explicit condition."
         }
       }
     }
