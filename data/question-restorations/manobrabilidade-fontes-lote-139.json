@@ -24,6 +24,16 @@
         "checked_locators": [
           "Chapter IX, Section 10, §10.1 Introduction, printed p.260"
         ]
+      },
+      {
+        "title": "Principles of Naval Architecture, Volume III",
+        "edition": "Second Revision (third edition), first printing November 1989",
+        "google_drive_id": "1Za6N1Cbbo6v_ZZ-g1UxFWQ82SLsMrOjp",
+        "library_file_id": "file_00000000cc94820e96e089a66666040b",
+        "checked_locators": [
+          "Chapter IX, §12.3 Current Effects, printed p.272 (PDF p.281)",
+          "Title/copyright page: Second Revision (third edition), copyright 1989; first printing November 1989"
+        ]
       }
     ],
     "records": [
@@ -123,6 +133,36 @@
           "resposta única",
           "estado de atividade"
         ]
+      },
+      {
+        "id": "MAN-1040",
+        "answer_before": "E",
+        "answer_after": "E",
+        "prior_served_layer": "canonical",
+        "served_layer_after": "data/question-restorations/manobrabilidade-fontes-lote-139.json",
+        "primary_locator": "Chapter IX — Controllability, §12.3 Current Effects, printed p.272 (PDF p.281)",
+        "result": "reviewed-and-corrected",
+        "source_evidence": "§12.3 specifies relative ship-water velocity; modest nearly constant local open-ocean currents generally pose no controllability problem, while significant nonuniform current in restricted waters can reduce through-water speed and available rudder/hull forces.",
+        "correction": "Rebuilt stem and all five alternatives around §12.3; replaced generic explanation with explicit treatment of relative velocity, open-ocean versus restricted-water current, and distractor analysis. Preserved answer E, ID, module, topic_code, taxonomy and activity state.",
+        "fields_reviewed": [
+          "enunciado",
+          "alternativas A–E",
+          "gabarito",
+          "justificativa",
+          "obra",
+          "edição",
+          "capítulo",
+          "seção",
+          "página impressa",
+          "página PDF",
+          "taxonomia",
+          "módulo",
+          "topic_code",
+          "camada servida",
+          "catálogo",
+          "resposta única",
+          "estado de atividade"
+        ]
       }
     ],
     "preserved_invariants": [
@@ -161,9 +201,19 @@
         "catalog_entry_present": false,
         "bibliography_entry_present": true,
         "canonical_bank_unchanged": true
+      },
+      "man1040": {
+        "id_preserved": true,
+        "answer_preserved": true,
+        "options_a_to_e_distinct": true,
+        "answer_exists": true,
+        "source_locator_present": true,
+        "catalog_entry_present": true,
+        "bibliography_entry_present": true,
+        "exact_duplicate_stems": 0
       }
     },
-    "next_lot": "MAN-1040–MAN-1048; continuar em Manobrabilidade."
+    "next_lot": "MAN-1041–MAN-1048; continuar em Manobrabilidade."
   },
   "questions": [
     {
@@ -326,7 +376,7 @@
       "source": {
         "author": "LEWIS, Edward V. (ed.)",
         "title": "Principles of Naval Architecture, Volume III",
-        "edition": "Second Revision, 1988",
+        "edition": "Second Revision (third edition), 1989",
         "locator": "Chapter IX — Controllability, Section 10 — Accelerating, Stopping, and Backing, §10.1 Introduction, printed p. 260",
         "url": "https://drive.google.com/file/d/1Za6N1Cbbo6v_ZZ-g1UxFWQ82SLsMrOjp/view"
       },
@@ -379,7 +429,7 @@
           "primary_source": {
             "author": "LEWIS, Edward V. (ed.)",
             "title": "Principles of Naval Architecture, Volume III",
-            "edition": "Second Revision, 1988",
+            "edition": "Second Revision (third edition), 1989",
             "locator": "Chapter IX, Section 10, §10.1 Introduction, printed p. 260",
             "drive_file_id": "1Za6N1Cbbo6v_ZZ-g1UxFWQ82SLsMrOjp"
           },
@@ -572,7 +622,7 @@
       "source": {
         "author": "LEWIS, Edward V. (ed.)",
         "title": "Principles of Naval Architecture, Volume III",
-        "edition": "Second Revision, 1988",
+        "edition": "Second Revision (third edition), 1989",
         "locator": "Chapter IX — Controllability, Section 12 — Effects of the Environment, §12.2 Dynamic Behavior in Wind, printed pp. 268–271",
         "url": "https://drive.google.com/file/d/1Za6N1Cbbo6v_ZZ-g1UxFWQ82SLsMrOjp/view"
       },
@@ -628,7 +678,7 @@
           "primary_source": {
             "author": "LEWIS, Edward V. (ed.)",
             "title": "Principles of Naval Architecture, Volume III",
-            "edition": "Second Revision, 1988",
+            "edition": "Second Revision (third edition), 1989",
             "locator": "Chapter IX, §12.2 Dynamic Behavior in Wind, printed pp. 268–271",
             "drive_file_id": "1Za6N1Cbbo6v_ZZ-g1UxFWQ82SLsMrOjp"
           },
@@ -658,6 +708,130 @@
           "result": "reviewed-and-corrected",
           "source_evidence": "§12.2 states that wind effects increase with above-water area, distance from the center of lateral area to the LCG, and aerodynamic drag coefficients. Equations (107)–(109) define aerodynamic surge and sway forces and yawing moment using relative wind velocity components and projected aerodynamic areas. The text also notes that even moderate wind can make a slow-moving ship difficult to control.",
           "answer_uniqueness": "D alone includes relative wind velocity/direction, exposed aerodynamic areas and drag coefficients, plus the lateral-force moment arm. A, B and C omit governing variables; E contradicts the explicit low-speed warning."
+        }
+      }
+    },
+    {
+      "id": "MAN-1040",
+      "subject": "Manobrabilidade do Navio",
+      "module": "5. Efeitos ambientais, águas rasas e interações",
+      "topic_code": "5.40",
+      "topic": "Corrente",
+      "difficulty": "Difícil",
+      "style": "Conceitual",
+      "question": "Segundo Lewis, como a corrente deve ser incorporada à análise da controlabilidade de um navio?",
+      "options": [
+        {
+          "key": "A",
+          "text": "A velocidade sobre o fundo deve ser usada diretamente como velocidade do escoamento relativo ao casco, sem subtrair o vetor da corrente."
+        },
+        {
+          "key": "B",
+          "text": "A corrente superficial uniforme em mar aberto sempre provoca dificuldade importante de governo, mesmo quando sua intensidade é pequena e o navio mantém velocidade relativa à água adequada."
+        },
+        {
+          "key": "C",
+          "text": "A corrente deve ser tratada como força aerodinâmica, pois sua influência independe da densidade e da velocidade relativa entre navio e água."
+        },
+        {
+          "key": "D",
+          "text": "A corrente só precisa ser considerada quando o navio está parado; em movimento, seus efeitos desaparecem da análise de controlabilidade."
+        },
+        {
+          "key": "E",
+          "text": "A análise deve considerar a velocidade relativa entre navio e água; correntes superficiais quase uniformes em mar aberto geralmente não criam dificuldade relevante, enquanto correntes não uniformes em rios ou canais podem reduzir a velocidade através da água e a força disponível no leme e no casco."
+        }
+      ],
+      "correct_answer": "E",
+      "explanation": "Lewis distingue o efeito da corrente do efeito do vento. A análise de controlabilidade utiliza a velocidade relativa entre o navio e a água (§12.3). Correntes superficiais locais em mar aberto tendem a ser modestas e aproximadamente constantes no plano horizontal, não apresentando, em geral, dificuldade de controlabilidade. Em águas restritas, porém, correntes significativas e não uniformes — especialmente em curvas de rios ou canais — podem reduzir a velocidade relativa através da água; em baixa velocidade sobre o fundo, essa velocidade pode ser insuficiente para desenvolver força adequada no leme e no casco. A alternativa E reúne essas condições. A confunde velocidade sobre o fundo com velocidade relativa à água; B transforma um efeito geralmente pequeno em regra universal; C confunde corrente com vento; D contradiz a aplicação explícita da corrente a navios em movimento.",
+      "source": {
+        "author": "LEWIS, Edward V. (ed.)",
+        "title": "Principles of Naval Architecture, Volume III",
+        "edition": "Second Revision (third edition), first printing November 1989",
+        "locator": "Chapter IX — Controllability, §12.3 Current Effects, printed p.272 (PDF p.281)",
+        "url": "https://drive.google.com/file/d/1Za6N1Cbbo6v_ZZ-g1UxFWQ82SLsMrOjp/view"
+      },
+      "tags": [
+        "Efeitos ambientais, águas rasas e interações",
+        "Corrente",
+        "corrente",
+        "manobrabilidade",
+        "pna-v3",
+        "pna-v3::ch9-s12",
+        "current-effects",
+        "velocidade-relativa-navio-agua"
+      ],
+      "taxonomy": {
+        "subject_id": "I",
+        "subject_slug": "manobrabilidade",
+        "bibliography_id": "pna-v3",
+        "chapter_id": "pna-v3::ch9-s12",
+        "topic_id": "I-pna-v3-ch9-s12-5-40-corrente",
+        "subtopic_id": null
+      },
+      "tracking": {
+        "subject_slug": "manobrabilidade",
+        "work": {
+          "id": "pna-v3",
+          "title": "LEWIS — Principles of Naval Architecture, Volume III",
+          "author": "LEWIS, Edward V. (ed.)"
+        },
+        "chapter": {
+          "id": "pna-v3::ch9-s12",
+          "number": "ch9-s12",
+          "title": "Chapter IX — Section 12: Effects of the Environment",
+          "label": "Chapter IX — Section 12: Effects of the Environment"
+        },
+        "section": "§12.3 Current Effects, printed p.272",
+        "module": "5. Efeitos ambientais, águas rasas e interações",
+        "topic": {
+          "id": "I-pna-v3-ch9-s12-5-40-corrente",
+          "title": "Corrente"
+        }
+      },
+      "provenance": {
+        "method": "individual-source-audit",
+        "rewrite_reason": "removed templated stem and generic alternatives; corrected edition metadata and replaced broad selected-sections locator with exact current-effects section",
+        "source_audit": {
+          "audit_id": "PSCPP-MAN-139",
+          "reviewed_on": "2026-12-03",
+          "baseline_main_sha": "b3db0c3ddda46c7deb87ae239a0ef33f848c8341",
+          "canonical_blob_sha": "7d91a960b5901e1595e723d0382ddd3693616a62",
+          "prior_served_layer": "canonical",
+          "primary_source": {
+            "author": "LEWIS, Edward V. (ed.)",
+            "title": "Principles of Naval Architecture, Volume III",
+            "edition": "Second Revision (third edition), first printing November 1989",
+            "locator": "Chapter IX — Controllability, §12.3 Current Effects, printed p.272 (PDF p.281)",
+            "drive_file_id": "1Za6N1Cbbo6v_ZZ-g1UxFWQ82SLsMrOjp",
+            "library_file_id": "libfile_a1e618858e888191ad2c56aa36d4ad01"
+          },
+          "related_ids_checked": [
+            "MAN-1039",
+            "MAN-1041"
+          ],
+          "fields_reviewed": [
+            "enunciado",
+            "alternativas A–E",
+            "gabarito",
+            "justificativa",
+            "obra",
+            "edição",
+            "capítulo",
+            "seção",
+            "página impressa",
+            "página PDF",
+            "taxonomia",
+            "módulo",
+            "topic_code",
+            "camada servida",
+            "catálogo",
+            "resposta única",
+            "estado de atividade"
+          ],
+          "result": "reviewed-and-corrected",
+          "source_evidence": "PNA III §12.3 states that controllability analysis treats current through ship-water relative velocity. Local open-ocean surface currents are generally modest and nearly constant; nonuniform currents in restricted waters, particularly bends in rivers/canals, can reduce through-water speed so that rudder and hull forces are inadequate.",
+          "answer_uniqueness": "E alone combines the correct relative-velocity treatment with the distinction between modest near-uniform open-ocean current and nonuniform restricted-water current. A confuses speed over ground and speed through water; B overstates the open-ocean effect; C confuses current with wind; D contradicts §12.3."
         }
       }
     }
