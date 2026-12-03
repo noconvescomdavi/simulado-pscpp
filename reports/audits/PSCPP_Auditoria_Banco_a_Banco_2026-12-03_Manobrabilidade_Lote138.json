@@ -1,0 +1,108 @@
+{
+  "audit_id": "PSCPP-MAN-138",
+  "reviewed_on": "2026-12-03",
+  "baseline_main_sha": "c5fd3034d0190b1544bc809fc5c1a0179394b99a",
+  "batch": "Manobrabilidade MAN-1035–MAN-1048",
+  "technically_corrected_in_this_pr": [
+    "MAN-1035"
+  ],
+  "reviewed_but_not_homologated": [
+    "MAN-1036",
+    "MAN-1037",
+    "MAN-1038",
+    "MAN-1039",
+    "MAN-1040",
+    "MAN-1041",
+    "MAN-1042",
+    "MAN-1043",
+    "MAN-1044",
+    "MAN-1045",
+    "MAN-1046",
+    "MAN-1047",
+    "MAN-1048"
+  ],
+  "findings": [
+    {
+      "id": "MAN-1035",
+      "before_answer": "E",
+      "after_answer": "E",
+      "defect": "MSC.137(76) Annex 6 Sections 1–6 did not support the direct-spiral method; the source locator was overbroad and the question used templated stem/options/explanation.",
+      "correction": "Rewrote stem, A–E options and explanation; corrected work/edition/locator and taxonomy to msc1053::app4; retained ID, answer, module, topic_code, topic_id and activity state.",
+      "source": "IMO MSC/Circ.1053 (16 Dec 2002), Annex Appendix 4 §§1.2, 2.1.1–2.1.5, printed pp.29–30 (PDF pp.31–32).",
+      "evidence": "§1.2 makes spiral manoeuvre an additional measure for detailed dynamic-stability assessment; §2.1.1 defines direct spiral as orderly turning-circle sequence to obtain steady yaw-rate/rudder-angle relation; §§2.1.4–2.1.5 describe incremental rudder changes and spiral loop."
+    }
+  ],
+  "pending_findings": {
+    "MAN_1036": "MSC.137(76) Annex 6 §§4.2.10–4.2.11 and §5.3.4: exact item-level source mapping pending.",
+    "MAN_1037": "PNA III Chapter IX §10.9, printed p.271: backing dynamics and broad rudder/propeller-flow claim require full cotejo.",
+    "MAN_1038": "MSC.137(76) Annex 6 §§4.2 and 5.2–5.3: narrow locator and claim mapping pending.",
+    "MAN_1039": "PNA III Chapter IX §12.2, printed pp.277–280.",
+    "MAN_1040": "PNA III Chapter IX §12.3, printed p.280 onward.",
+    "MAN_1041": "PNA III Chapter IX §13.2, printed pp.289–291.",
+    "MAN_1042": "PNA III Chapter IX §13.5, printed p.299; distinguish sinkage from trim.",
+    "MAN_1043": "PNA III Chapter IX §13.3, printed pp.291–296.",
+    "MAN_1044": "PNA III Chapter IX §13.4, printed pp.296–299.",
+    "MAN_1045": "PNA III Chapter IX §§13.1 and 13.3.",
+    "MAN_1046": "PNA III Chapter IX §§13.2 and 13.5.",
+    "MAN_1047": "IMO MSC.1/Circ.1228 Annex §3.1.1, printed p.3.",
+    "MAN_1048": "IMO MSC.1/Circ.1228 Annex §3.1.1, printed p.3."
+  },
+  "static_checks": {
+    "override_has_one_question": true,
+    "id_preserved": true,
+    "answer_preserved": true,
+    "five_options": true,
+    "unique_option_texts": true,
+    "answer_key_exists": true,
+    "source_locator": true,
+    "new_override_imported": true,
+    "new_override_in_effective_map": true,
+    "runtime_catalog_has_app4": true,
+    "report_catalog_has_app4": true,
+    "canonical_unchanged": true
+  },
+  "pr": 400,
+  "branch": "audit/manobrabilidade-lote-138-spiral-source-20261203",
+  "pr_head_sha": "0bd6bb81d533e1f45cb7b3716b8ec310ffeb314e",
+  "ci": {
+    "audit_main": "success",
+    "full_audit": "success",
+    "ci": "failure",
+    "failed_step": "Complete assertion stems and shared component regression",
+    "baseline_run": 46949487088,
+    "pr_run": 47029867778,
+    "exact_failure": "Options changed: ANV-0006; actual 6851ac73729f9fba2729b6a493534e40acdc19a5f83ef9408943a46460cc811f; expected 14b37be7dffcce990bed8f600c47de482e012ee7eb0e7d510d4a068326940454",
+    "baseline_same_failure": true
+  },
+  "preview": {
+    "deployment_id": "dpl_CP7SGXSRM75Xd1ryX4CsVGghRoFk",
+    "state": "BUILDING",
+    "sha": "0bd6bb81d533e1f45cb7b3716b8ec310ffeb314e"
+  },
+  "production": {
+    "deployment_id": "dpl_6RzcAwfx8V6Mo1xbEW82fRSYKv2q",
+    "state": "READY",
+    "sha": "c5fd3034d0190b1544bc809fc5c1a0179394b99a"
+  },
+  "cumulative": {
+    "total": 4577,
+    "reviewed": 1915,
+    "pending": 2662,
+    "percent": 41.84,
+    "base_checkpoint": "Lote130",
+    "merged_prs": [
+      392,
+      393,
+      394,
+      395,
+      396,
+      397,
+      398
+    ],
+    "unique_ids_added": 97,
+    "overlap": [
+      "MAN-961"
+    ]
+  },
+  "next": "Continue MAN-1036–MAN-1048 in Manobrabilidade; do not advance to Navegação until bank review is complete."
+}
