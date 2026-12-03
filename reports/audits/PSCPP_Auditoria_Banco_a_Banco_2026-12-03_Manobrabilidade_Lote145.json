@@ -91,8 +91,8 @@
     ],
     "status": "revisão individual parcial; nenhuma alteração editorial aplicada",
     "findings": {
-      "MAN-1628": "Enunciado-modelo genérico; fonte indicada MSC.137(76) não é localizador suficiente para estabilidade direcional. Fonte mais específica mapeada: PNA Vol. III, Cap. IX §4.1, pp. impressas 199–201.",
-      "MAN-1629": "Enunciado-modelo genérico; curva espiral requer cotejo específico. Fonte mapeada: PNA Vol. III, Cap. IX §4.3, pp. impressas 202–203.",
+      "MAN-1628": "Corrigida no lote 145: PNA III Cap. IX §3.1, pp.195–196; distinção Case I/II/IV; gabarito C preservado.",
+      "MAN-1629": "Corrigida no lote 145: PNA III Cap. IX §4.3, pp.202–203; procedimento espiral direto; gabarito D preservado.",
       "MAN-1630": "Questão composta com quatro assertivas; §§4–6 amplos não sustentam cada proposição individualmente. Requer sublocalizador e verificação de resposta única.",
       "MAN-1631": "Enunciado-modelo genérico; movimento a ré requer distinguir backing, parada e interação propulsor-casco. PNA Vol. III, Cap. IX §10.1, p. impressa aprox. 251.",
       "MAN-1632": "Enunciado-modelo genérico; critérios IMO devem ser vinculados às condições de aplicação e critérios específicos. MSC.137(76), Anexo 6 §§5.2–5.3.",
@@ -119,7 +119,12 @@
     "ci": "FAILURE",
     "failure": "ANV-0006 / test:notebook-complete-stems; obtained 6851ac73729f9fba2729b6a493534e40acdc19a5f83ef9408943a46460cc811f; expected 14b37be7dffcce990bed8f600c47de482e012ee7eb0e7d510d4a068326940454",
     "baseline": "Falha já reproduzida anteriormente na main; não foi corrigida nem contornada nesta execução.",
-    "runtime_filters_http": "não homologados"
+    "runtime_filters_http": "não homologados",
+    "latest_code_commits": [
+      "14fff8bae6b9b544f598aa81536ff9a0a253a27f",
+      "8818e04a995163bf3c1899fb9ec64f69fd2aae8a"
+    ],
+    "validation_status": "GitHub Actions disparadas pelos commits; aguardar resultados. Auditorias estáticas prévias success; CI failure anterior ANV-0006 baseline."
   },
   "vercel": {
     "preview": {
@@ -133,7 +138,8 @@
       "sha": "b3db0c3ddda46c7deb87ae239a0ef33f848c8341",
       "state": "READY",
       "corrections_published": false
-    }
+    },
+    "latest_code_deployment": "Aguardando consulta do deployment para o novo HEAD"
   },
   "library": {
     "latest_checkpoint_found": "PSCPP_Auditoria_Banco_a_Banco_2026-11-29_Manobrabilidade_Lote103.json",
@@ -147,7 +153,36 @@
     "separate_simulado_bank_changed": false,
     "quarantine_reactivated": false
   },
-  "next_batch": "Revisar MAN-1628–MAN-1637 individualmente nas páginas exatas do PNA III; reconstruir enunciado, alternativas e justificativas somente após conferir resposta única e duplicidades. Em paralelo, resolver a fonte específica de MAN-1053/1054. Permanecer em Manobrabilidade.",
+  "next_batch": "Concluir revisão individual de MAN-1630–MAN-1637; resolver MAN-1053–MAN-1054; não avançar para outro banco.",
   "queue_complete": false,
-  "pause_automation": false
+  "pause_automation": false,
+  "current_corrections": {
+    "status": "two individual corrections implemented; technical source and unique answer checked; duplicate comparison remains pending",
+    "file": "data/question-restorations/manobrabilidade-fontes-lote-145.json",
+    "blob_sha": "f8c8018e4828529fa278967d3a4c8dac68c7bf24",
+    "loader_path": "lib/question-restorations.js",
+    "loader_blob_sha": "55ad9543672b7dd7e496705d6838e079beb0fee0",
+    "ids": {
+      "MAN-1628": {
+        "answer_before": "C",
+        "answer_after": "C",
+        "defect": "generic template stem, inaccurate broad IMO source and taxonomy not aligned with the concept",
+        "correction": "rewritten to test the precise distinction between straight-line/dynamic stability (Case I), directional stability (Case II) and positional stability (Case IV); source corrected to PNA III Chapter IX §3.1 printed pp.195–196, with §3.2 qualification; taxonomy pna-v3::ch9-s3; module/topic_code/ID/key preserved",
+        "unique_answer": "C"
+      },
+      "MAN-1629": {
+        "answer_before": "D",
+        "answer_after": "D",
+        "defect": "generic template stem, broad IMO locator and distractors did not distinguish direct spiral from other trials",
+        "correction": "rewritten to test the direct Dieudonné spiral procedure and steady yaw-rate/rudder-angle relationship; distractors contrast zig-zag, Bech reverse spiral, pullout and turning circle; source PNA III Chapter IX §4.3 printed pp.202–203; taxonomy pna-v3::ch9-s4; module/topic_code/ID/key preserved",
+        "unique_answer": "D"
+      }
+    },
+    "source": "Lewis (ed.), Principles of Naval Architecture, Volume III, Second Revision; Library PDF file_00000000cc94820e96e089a66666040b; directly read PDF pp.203–214, printed pp.194–205. Drive: https://drive.google.com/file/d/1Za6N1Cbbo6v_ZZ-g1UxFWQ82SLsMrOjp/view",
+    "limits": [
+      "Exact/semantic duplicate scan against all 4,089 items not completed; validation duplicate_checked=false.",
+      "MAN-1630–MAN-1637 remain pending individual review.",
+      "MAN-1053–MAN-1054 remain pending source dependency."
+    ]
+  }
 }
