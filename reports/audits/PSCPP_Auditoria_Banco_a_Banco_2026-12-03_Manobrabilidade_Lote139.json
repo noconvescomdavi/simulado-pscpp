@@ -40,8 +40,24 @@
       "evidence": "§4.2.10 defines full astern stopping test interval; §4.2.11 defines track reach along path of midship point."
     },
     "MAN-1037_MAN-1048": {
-      "status": "pending_individual_review",
-      "dependency": "PNA III primary pages and IMO MSC.1/Circ.1228 relevant clauses must be read per item."
+      "status": "partially_resolved",
+      "corrected": [
+        "MAN-1037"
+      ],
+      "pending": [
+        "MAN-1038",
+        "MAN-1039",
+        "MAN-1040",
+        "MAN-1041",
+        "MAN-1042",
+        "MAN-1043",
+        "MAN-1044",
+        "MAN-1045",
+        "MAN-1046",
+        "MAN-1047",
+        "MAN-1048"
+      ],
+      "note": "MAN-1037 correction is separately detailed under MAN-1037; do not count it twice."
     },
     "MAN_1037": {
       "status": "corrected_in_PR_pending_runtime_validation",
@@ -114,50 +130,52 @@
   "cumulative_count": {
     "previous_checkpoint_data_not_reconciled_in_Library": "latest prefix checkpoint unavailable; library search surfaced Lote 95 and older; do not extrapolate total"
   },
-  "next_batch": "MAN-1037–MAN-1048; remain in Manobrabilidade.",
+  "next_batch": "MAN-1038–MAN-1048; remain in Manobrabilidade. MAN-1038 is a candidate for individual review against MSC.137(76), Annex §§5.2–5.3; no correction made in this execution.",
   "preview": {
     "status": "BUILDING",
     "deployment": "dpl_6kat4CZsqwXQeo2kYEW88ux8JXfV",
     "sha": "1061a3c9206d2490e8b3fce59651c959ee80deb7"
   },
   "latest_reconciliation": {
-    "checked_at": "2026-12-03T05:40:00-03:00",
+    "checked_at": "2026-12-03T06:38:44-03:00",
     "current_main_sha": "b3db0c3ddda46c7deb87ae239a0ef33f848c8341",
-    "canonical_blob_sha": "7d91a960b5901e1595e723d0382ddd3693616a62",
+    "canonical_bank_blob_sha": "7d91a960b5901e1595e723d0382ddd3693616a62",
+    "canonical_records": 4089,
     "pr_402": {
       "state": "OPEN",
-      "head_sha": "f65f9511cd44d0ef7f88ccce6ee94223eb00b187",
-      "mergeable": false,
-      "merge": "not performed"
+      "head_sha": "b215f990ecc2f05aa65733557a953e2e3519933e",
+      "mergeable": true,
+      "merged": false
     },
     "workflows": {
-      "Audit Main Question Banks": "SUCCESS (run 47068533347)",
-      "Full Question Bank Audit": "SUCCESS (run 47068533219)",
-      "CI": "FAILURE (run 47068533232)"
-    },
-    "ci_comparison": {
-      "pr_run": 47068533232,
-      "main_baseline_run": 47036549408,
-      "failed_step": "Complete assertion stems and shared component regression",
-      "pr_and_main_actual_options_hash": "6851ac73729f9fba2729b6a493534e40acdc19a5f83ef9408943a46460cc811f",
-      "expected_options_hash": "14b37be7dffcce990bed8f600c47de482e012ee7eb0e7d510d4a068326940454",
-      "conclusion": "same ANV-0006 options-hash failure and same actual/expected hashes on PR and baseline main; downstream semantic, build and HTTP smoke steps skipped"
+      "Audit Main Question Banks": "SUCCESS run 47068969871",
+      "Full Question Bank Audit": "SUCCESS run 47068969894",
+      "CI": "FAILURE run 47068969941; same baseline ANV-0006 options-hash mismatch; downstream build/HTTP smoke skipped"
     },
     "preview": {
-      "deployment": "dpl_A6fV2JV5DM7KMuXzGeKwmSnrXZnb",
-      "state": "BUILDING",
-      "sha": "f65f9511cd44d0ef7f88ccce6ee94223eb00b187",
-      "url": "https://estibordo-pscpp-mqnjtx0ty-estibordo.vercel.app"
+      "deployment": "dpl_2hbPPNpSos7HgtjyNU2oUpXzzdgj",
+      "state": "READY",
+      "sha": "b215f990ecc2f05aa65733557a953e2e3519933e",
+      "url": "https://estibordo-pscpp-ls4qazhgi-estibordo.vercel.app"
     },
     "production": {
       "deployment": "dpl_HkzNv6SxobosrpxCDTcK6Y57fgfX",
       "state": "READY",
-      "sha": "b3db0c3ddda46c7deb87ae239a0ef33f848c8341"
+      "sha": "b3db0c3ddda46c7deb87ae239a0ef33f848c8341",
+      "contains_corrections": false
     },
-    "library_checkpoint": "Latest visible Library checkpoint remains Lote130; upload of Lote139 failed with library_storage_limit_exceeded. Cumulative report is preserved in the GitHub PR branch.",
-    "pr_399": "OPEN; MAN-1023 duplicate issue remains unresolved",
-    "pr_401": "CLOSED as superseded; no merge",
-    "run_delta": "MAN-1037 individually corrected against PNA III §10.1 p.260 in the same Manobrabilidade restoration pack as MAN-1036. PR #402 checks: two audit workflows passed; CI fails on the same pre-existing ANV-0006 hash mismatch as main. Preview is still building; production remains on main without MAN-1036/1037."
+    "merge": "not performed; required CI failure and skipped downstream runtime checks prevent evidence of regression-free integration",
+    "next_action": "Keep Manobrabilidade active; validate runtime/filter behavior through a successful CI path or explicit baseline remediation; then continue MAN-1038 onward."
   },
-  "next_lot": "MAN-1038–MAN-1048; remain in Manobrabilidade."
+  "next_lot": "MAN-1038–MAN-1048; remain in Manobrabilidade.",
+  "cumulative_progress": {
+    "library_latest_checkpoint": "Lote130 (2026-12-01)",
+    "current_lote139_reviewed": [
+      "MAN-1036",
+      "MAN-1037"
+    ],
+    "previous_claimed_total_not_revalidated": true,
+    "verified_cumulative_total": null,
+    "reason": "No continuous ID/hash reconciliation from Library Lote130 through subsequent PRs in this run."
+  }
 }
