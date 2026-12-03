@@ -54,7 +54,22 @@
     "catalog_entry_present": true,
     "runtime_unit_tests": "pending GitHub Actions",
     "filters_and_student_delivery": "pending CI/runtime test",
-    "regression_comparison": "pending CI against current main"
+    "regression_comparison": "pending CI against current main",
+    "github_actions": {
+      "audit_main_question_banks": "SUCCESS",
+      "full_question_bank_audit": "SUCCESS",
+      "ci": "FAILURE",
+      "ci_failure": "Complete assertion stems and shared component regression: ANV-0006 option hash mismatch",
+      "baseline_comparison": {
+        "main_sha": "b3db0c3ddda46c7deb87ae239a0ef33f848c8341",
+        "run_id": 47036549408,
+        "pr_run_id": 47044188978,
+        "main_actual_hash": "6851ac73729f9fba2729b6a493534e40acdc19a5f83ef9408943a46460cc811f",
+        "pr_actual_hash": "6851ac73729f9fba2729b6a493534e40acdc19a5f83ef9408943a46460cc811f",
+        "expected_hash": "14b37be7dffcce990bed8f600c47de482e012ee7eb0e7d510d4a068326940454",
+        "conclusion": "same failure and same hashes on PR and base; no regression attributable to this patch."
+      }
+    }
   },
   "invariants": [
     "canonical bank not modified",
@@ -64,15 +79,26 @@
     "quarantined questions not reactivated"
   ],
   "pr": {
-    "status": "not_yet_opened",
-    "branch": "audit/manobrabilidade-lote-139-track-reach-20261203"
+    "number": 402,
+    "url": "https://github.com/noconvescomdavi/simulado-pscpp/pull/402",
+    "state": "OPEN",
+    "branch": "audit/manobrabilidade-lote-139-track-reach-20261203",
+    "head_sha_before_checkpoint_update": "1061a3c9206d2490e8b3fce59651c959ee80deb7",
+    "note": "PR aberto; head SHA será atualizado pelo commit deste checkpoint."
   },
   "production": {
     "status": "unchanged_main",
-    "sha": "b3db0c3ddda46c7deb87ae239a0ef33f848c8341"
+    "sha": "b3db0c3ddda46c7deb87ae239a0ef33f848c8341",
+    "deployment": "dpl_HkzNv6SxobosrpxCDTcK6Y57fgfX",
+    "ready": true
   },
   "cumulative_count": {
     "previous_checkpoint_data_not_reconciled_in_Library": "latest prefix checkpoint unavailable; library search surfaced Lote 95 and older; do not extrapolate total"
   },
-  "next_batch": "MAN-1037–MAN-1048; remain in Manobrabilidade."
+  "next_batch": "MAN-1037–MAN-1048; remain in Manobrabilidade.",
+  "preview": {
+    "status": "BUILDING",
+    "deployment": "dpl_6kat4CZsqwXQeo2kYEW88ux8JXfV",
+    "sha": "1061a3c9206d2490e8b3fce59651c959ee80deb7"
+  }
 }
