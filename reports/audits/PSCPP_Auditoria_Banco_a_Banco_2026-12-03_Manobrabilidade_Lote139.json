@@ -32,7 +32,17 @@
     "catalog_path": "reports/bibliography-catalog.json",
     "catalog_blob_sha": "2ac17757ee52cc2c9b36156f2b07f9692c5d3744",
     "bibliography_path": "data/study/bibliography.js",
-    "bibliography_blob_sha": "e5ab2901f77987859aa4148b8b08189a508e7472"
+    "bibliography_blob_sha": "e5ab2901f77987859aa4148b8b08189a508e7472",
+    "runtime_pipeline": {
+      "source": "lib/question-banks-source.js",
+      "builder": "collectActiveQuestionBanks()",
+      "editorial_map": "applyContentEditorialRestoration(subject, question)",
+      "map_source": "lib/question-restorations.js → auditedContentEdits.manobrabilidade",
+      "runtime_generator": "scripts/generate-runtime-question-banks.mjs",
+      "generated_output": "data/questions/runtime-active-banks.json",
+      "consumer": "lib/question-banks.js",
+      "verification": "imports and call chain inspected on PR branch; runtime build/student HTTP delivery still pending"
+    }
   },
   "records": {
     "MAN-1035": {
@@ -329,7 +339,9 @@
       }
     },
     "runtime_and_filters": "NOT PROVEN: CI stopped at ANV-0006; downstream build and HTTP smoke E2E skipped.",
-    "baseline_comparison": "Exact ANV-0006 actual/expected hashes match both current PR run 47109038025 and baseline main run 47036549408. This is pre-existing, not introduced by MAN-1041–1048."
+    "baseline_comparison": "Exact ANV-0006 actual/expected hashes match both current PR run 47109038025 and baseline main run 47036549408. This is pre-existing, not introduced by MAN-1041–1048.",
+    "effective_delivery_pipeline": "PASS (static code path): source imports applyContentEditorialRestoration; collectActiveQuestionBanks maps every bank question through it; generator consumes collectActiveQuestionBanks and writes runtime-active-banks.json; question-banks.js reads runtime-active-banks.json. Not yet a completed build or HTTP smoke test.",
+    "catalog_and_bibliography": "PASS: catalog pna-v3/ch9-s13 and msc1228/s3 entries exist; bibliography.js contains both IDs."
   },
   "invariants": [
     "canonical bank not modified",
@@ -354,7 +366,7 @@
   "cumulative_count": {
     "previous_checkpoint_data_not_reconciled_in_Library": "latest prefix checkpoint unavailable; library search surfaced Lote 95 and older; do not extrapolate total"
   },
-  "next_batch": "Retomar preview do SHA b65837e; obter validação de build/runtime/filtros/HTTP smoke sem contornar a falha preexistente ANV-0006; depois continuar MAN-1049.",
+  "next_batch": "Retomar CI e deployment do último SHA do PR #402; confirmar runtime build, filtros e HTTP smoke antes de merge; depois continuar MAN-1049.",
   "preview": {
     "deployment_id": "dpl_7jtBqo7G5M4Z6gddsWCTzCAeiipQ",
     "state": "BUILDING",
