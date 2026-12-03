@@ -1,6 +1,6 @@
 {
   "prefix": "PSCPP_Auditoria_Banco_a_Banco",
-  "checkpoint": "2026-12-03_Manobrabilidade_Lote139_update2",
+  "checkpoint": "2026-12-03_Manobrabilidade_Lote139_update3",
   "bank": "Manobrabilidade",
   "batch": 139,
   "baseline_main_sha": "b3db0c3ddda46c7deb87ae239a0ef33f848c8341",
@@ -126,14 +126,38 @@
     "loader_import_and_audited_map_wired": true,
     "bibliography_entry_present": true,
     "catalog_entry_present": true,
-    "runtime_unit_tests": "pending workflow completion",
-    "filters_and_student_delivery": "pending runtime test",
-    "regression_comparison": "pending workflow completion",
+    "runtime_unit_tests": "NOT RUN: CI stopped at reproduced historical ANV-0006 failure",
+    "filters_and_student_delivery": "NOT PROVEN: downstream runtime and HTTP smoke steps skipped",
+    "regression_comparison": "Exact ANV-0006 actual/expected hashes match main baseline run 47036549408",
     "github_actions": {
-      "audit_main_question_banks": "IN_PROGRESS run 47097890893",
-      "full_question_bank_audit": "IN_PROGRESS run 47097890789",
-      "ci": "IN_PROGRESS run 47097890794",
-      "prior_baseline_failure": "ANV-0006 assertion hash mismatch reproduced on main; no bypass"
+      "audit_main_question_banks": {
+        "run_id": 47098097220,
+        "conclusion": "SUCCESS"
+      },
+      "full_question_bank_audit": {
+        "run_id": 47098097265,
+        "conclusion": "SUCCESS"
+      },
+      "ci": {
+        "run_id": 47098097275,
+        "conclusion": "FAILURE"
+      },
+      "ci_failure": {
+        "step": "Complete assertion stems and shared component regression",
+        "question": "ANV-0006",
+        "actual_hash": "6851ac73729f9fba2729b6a493534e40acdc19a5f83ef9408943a46460cc811f",
+        "expected_hash": "14b37be7dffcce990bed8f600c47de482e012ee7eb0e7d510d4a068326940454",
+        "baseline_run_id": 47036549408,
+        "baseline_same_failure": true,
+        "downstream_steps_skipped": [
+          "editorial quarantine",
+          "semantic audit",
+          "full runtime source audit",
+          "build",
+          "legislation notebook regression",
+          "HTTP smoke E2E"
+        ]
+      }
     },
     "man1037": {
       "source_pages_read": "PNA III §10.1 printed p.260 directly inspected from Library PDF text extraction",
@@ -179,27 +203,48 @@
     "deployment_id": "dpl_HkzNv6SxobosrpxCDTcK6Y57fgfX",
     "state": "READY",
     "sha": "b3db0c3ddda46c7deb87ae239a0ef33f848c8341",
-    "corrections_published": false
+    "corrections_published": false,
+    "url": "https://estibordo-pscpp.vercel.app"
   },
   "cumulative_count": {
     "previous_checkpoint_data_not_reconciled_in_Library": "latest prefix checkpoint unavailable; library search surfaced Lote 95 and older; do not extrapolate total"
   },
-  "next_batch": "MAN-1041–MAN-1048; continue Manobrabilidade. Await GitHub checks and preview dpl_BQ6Hzd92jgsTKmdEYTi2VHdL1zES; do not merge before required validation gates.",
+  "next_batch": "MAN-1041–MAN-1048; continue Manobrabilidade. CI historical ANV-0006 failure blocks merge; do not bypass. Runtime/filter validation remains pending.",
   "preview": {
-    "deployment_id": "dpl_BQ6Hzd92jgsTKmdEYTi2VHdL1zES",
-    "state": "BUILDING",
-    "sha": "96dcac31667f4d037d4cc43d7c1f51b8ac53870e",
-    "url": "https://estibordo-pscpp-5yk0x90pj-estibordo.vercel.app"
+    "deployment_id": "dpl_8TJane3ynMPi1a7rR2ojM6v3FHgF",
+    "state": "READY",
+    "sha": "6f1bd1d6a88f43267415d6ac722d378c06db2eaf",
+    "url": "https://estibordo-pscpp-oq7lfvb8j-estibordo.vercel.app"
   },
   "latest_reconciliation": {
-    "checked_at": "2026-12-03T06:38:44-03:00",
+    "checked_at": "2026-12-03T08:32:20-03:00",
     "main_sha": "b3db0c3ddda46c7deb87ae239a0ef33f848c8341",
-    "canonical_bank_blob_sha": "7d91a960b5901e1595e723d0382ddd3693616a62",
-    "pr_402_head_after_update": "7a0ab73c5678dd722cd0ccc229f9d9887ed8e86f",
-    "preview_for_new_head": "awaiting deployment",
-    "production_sha": "b3db0c3ddda46c7deb87ae239a0ef33f848c8341",
-    "production_state": "READY; corrections not integrated",
-    "workflows": "new run pending"
+    "canonical_blob_sha": "7d91a960b5901e1595e723d0382ddd3693616a62",
+    "restoration_blob_sha": "7cc0dd704edf3462e13e6fd2110325b48db31009",
+    "loader_blob_sha": "7059879b745a273dcb5f13be051b7870cb7c3557",
+    "branch_head_sha": "6f1bd1d6a88f43267415d6ac722d378c06db2eaf",
+    "pr_number": 402,
+    "pr_state": "OPEN",
+    "pr_mergeable": true,
+    "reviewed_ids": [
+      "MAN-1036",
+      "MAN-1037",
+      "MAN-1038",
+      "MAN-1039",
+      "MAN-1040"
+    ],
+    "pending_ids": [
+      "MAN-1041",
+      "MAN-1042",
+      "MAN-1043",
+      "MAN-1044",
+      "MAN-1045",
+      "MAN-1046",
+      "MAN-1047",
+      "MAN-1048"
+    ],
+    "edition_correction": "PNA III title/copyright page: Second Revision (third edition), copyright 1989, first printing November 1989; MAN-1037 and MAN-1039 metadata corrected.",
+    "runtime_delivery": "Not proven: CI stops before build and HTTP smoke E2E."
   },
   "next_lot": "MAN-1040–MAN-1048; continuar em Manobrabilidade.",
   "cumulative_progress": {
