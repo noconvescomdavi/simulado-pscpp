@@ -58,7 +58,8 @@
     "limits": [
       "Comparação semântica integral com todos os 4.089 itens ainda pendente.",
       "Nenhuma alteração no banco canônico.",
-      "Nenhuma homologação de runtime, filtros ou produção nesta etapa."
+      "Nenhuma homologação de runtime, filtros ou produção nesta etapa.",
+      "Comparação lexical com o banco canônico encontrou candidatos fortes de duplicidade: MAN-1624/MAN-190; MAN-1625/MAN-191; MAN-1626/MAN-329 e MAN-202; MAN-1627/MAN-330 e MAN-203. Os quatro itens não estão liberados para homologação/merge até diferenciação editorial ou decisão de quarentena."
     ]
   },
   "schema_version": "1.0.0",
@@ -106,10 +107,13 @@
         "source_verified": true,
         "key_verified": true,
         "unique_answer_checked": true,
-        "duplicate_checked": "pending full-bank semantic comparison",
+        "duplicate_checked": false,
         "verified_locator": true,
         "verified_on": "2026-12-03",
-        "review": "Revisão individual cotejada com o texto oficial da IMO; IDs e gabaritos originais preservados."
+        "review": "Revisão individual cotejada com o texto oficial da IMO; IDs e gabaritos originais preservados.",
+        "duplicate_candidates": [
+          "MAN-190"
+        ]
       }
     },
     {
@@ -154,10 +158,13 @@
         "source_verified": true,
         "key_verified": true,
         "unique_answer_checked": true,
-        "duplicate_checked": "pending full-bank semantic comparison",
+        "duplicate_checked": false,
         "verified_locator": true,
         "verified_on": "2026-12-03",
-        "review": "Revisão individual cotejada com o texto oficial da IMO; IDs e gabaritos originais preservados."
+        "review": "Revisão individual cotejada com o texto oficial da IMO; IDs e gabaritos originais preservados.",
+        "duplicate_candidates": [
+          "MAN-191"
+        ]
       }
     },
     {
@@ -202,10 +209,14 @@
         "source_verified": true,
         "key_verified": true,
         "unique_answer_checked": true,
-        "duplicate_checked": "pending full-bank semantic comparison",
+        "duplicate_checked": false,
         "verified_locator": true,
         "verified_on": "2026-12-03",
-        "review": "Revisão individual cotejada com o texto oficial da IMO; IDs e gabaritos originais preservados."
+        "review": "Revisão individual cotejada com o texto oficial da IMO; IDs e gabaritos originais preservados.",
+        "duplicate_candidates": [
+          "MAN-329",
+          "MAN-202"
+        ]
       }
     },
     {
@@ -250,10 +261,14 @@
         "source_verified": true,
         "key_verified": true,
         "unique_answer_checked": true,
-        "duplicate_checked": "pending full-bank semantic comparison",
+        "duplicate_checked": false,
         "verified_locator": true,
         "verified_on": "2026-12-03",
-        "review": "Revisão individual cotejada com o texto oficial da IMO; IDs e gabaritos originais preservados."
+        "review": "Revisão individual cotejada com o texto oficial da IMO; IDs e gabaritos originais preservados.",
+        "duplicate_candidates": [
+          "MAN-330",
+          "MAN-203"
+        ]
       }
     }
   ]
