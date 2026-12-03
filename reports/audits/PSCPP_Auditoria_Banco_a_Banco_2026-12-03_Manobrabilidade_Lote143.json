@@ -42,7 +42,7 @@
     "ci": "in_progress at last query",
     "runtime": "pending",
     "filters": "pending",
-    "duplicate_comparison": "pending"
+    "duplicate_comparison": "lexical candidate scan performed; semantic duplicates unresolved"
   },
   "vercel": {
     "deployment_id": "dpl_ECrgPEz3RGdkmuXSV8vG3D56tDB4",
@@ -53,7 +53,38 @@
     "semantic duplicate comparison against all 4,089 items",
     "MAN-1628–MAN-1633",
     "runtime and filter validation",
-    "merge and production READY"
+    "merge and production READY",
+    "resolve duplicate candidates for MAN-1624–1627 before merge"
   ],
-  "next_batch": "MAN-1628–MAN-1637; keep Manobrabilidade active"
+  "next_batch": "MAN-1628–MAN-1637; keep Manobrabilidade active",
+  "duplicate_review": {
+    "status": "candidates-found; unresolved",
+    "pairs": [
+      [
+        "MAN-1624",
+        "MAN-190"
+      ],
+      [
+        "MAN-1625",
+        "MAN-191"
+      ],
+      [
+        "MAN-1626",
+        "MAN-329"
+      ],
+      [
+        "MAN-1626",
+        "MAN-202"
+      ],
+      [
+        "MAN-1627",
+        "MAN-330"
+      ],
+      [
+        "MAN-1627",
+        "MAN-203"
+      ]
+    ],
+    "decision": "No merge until items are made non-duplicative or appropriately handled; no activity/quarantine state changed."
+  }
 }
