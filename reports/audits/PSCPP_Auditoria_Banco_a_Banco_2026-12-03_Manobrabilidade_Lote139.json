@@ -207,7 +207,29 @@
       "exact_duplicate_stems": 0,
       "all_five_options_distinct": true,
       "answer_keys_preserved": true,
-      "canonical_bank_unchanged": true
+      "canonical_bank_unchanged": true,
+      "semantic_overlap_review": {
+        "candidates": [
+          "MAN-711",
+          "MAN-712",
+          "MAN-713",
+          "MAN-714",
+          "MAN-715",
+          "MAN-717",
+          "MAN-718"
+        ],
+        "resolutions": {
+          "MAN-1041": "redesenhada para h/T=2.5 e 90–95%/5–10%, distinta de MAN-711 (h/T≈1.25)",
+          "MAN-1042": "redesenhada para trim negativo em baixa velocidade, distinta da definição geral de squat de MAN-712",
+          "MAN-1043": "redesenhada para simetria no eixo central, distinta da atração fora do centro em MAN-713",
+          "MAN-1044": "redesenhada para posições 3 e 5 e reversão rápida do leme, distinta das variáveis gerais em MAN-714",
+          "MAN-1045": "redesenhada para dependência dos derivados Yy0/Ny0 com a largura do canal, distinta do efeito combinado raso/estreito em MAN-715",
+          "MAN-1046": "redesenhada para dominância de sinkage/trim em Fn subcrítico/supercrítico",
+          "MAN-1047": "redesenhada para combinação do setor angular e limiar de velocidade, distinta da ação preventiva de MAN-717",
+          "MAN-1048": "redesenhada para o alcance modal de 'may occur', distinguindo possibilidade de inevitabilidade e fenômenos distintos de MAN-718"
+        },
+        "residual": "Triagem lexical de candidatos realizada; não equivale a prova de ausência de duplicidade semântica em todo o banco."
+      }
     }
   },
   "tests": {
@@ -293,7 +315,21 @@
       "runtime_and_filters": "pending",
       "ci": "pending after new commit",
       "student_delivery": "pending",
-      "source_metadata_reconciled": true
+      "source_metadata_reconciled": true,
+      "semantic_overlap": {
+        "candidate_ids": [
+          "MAN-711",
+          "MAN-712",
+          "MAN-713",
+          "MAN-714",
+          "MAN-715",
+          "MAN-717",
+          "MAN-718"
+        ],
+        "revisions_applied": true,
+        "full_corpus_semantic_exhaustiveness": false,
+        "exact_duplicate_stems": 0
+      }
     }
   },
   "invariants": [
