@@ -100,5 +100,34 @@
     "status": "BUILDING",
     "deployment": "dpl_6kat4CZsqwXQeo2kYEW88ux8JXfV",
     "sha": "1061a3c9206d2490e8b3fce59651c959ee80deb7"
+  },
+  "latest_reconciliation": {
+    "checked_at": "2026-12-03T03:34:00-03:00",
+    "current_main_sha": "b3db0c3ddda46c7deb87ae239a0ef33f848c8341",
+    "pr_402_head_sha": "e741c695878cde0e68ab2f47083cd976175b2192",
+    "workflows": {
+      "Audit Main Question Banks": "completed/success",
+      "Full Question Bank Audit": "completed/success",
+      "CI": "completed/failure; same ANV-0006 options-hash mismatch observed on baseline main"
+    },
+    "preview": {
+      "deployment": "dpl_Bfn7rbSPLzyPfbJzSubce4w8Cq3g",
+      "state": "READY",
+      "sha": "e741c695878cde0e68ab2f47083cd976175b2192",
+      "url": "https://estibordo-pscpp-a45er9n85-estibordo.vercel.app"
+    },
+    "production": {
+      "deployment": "dpl_HkzNv6SxobosrpxCDTcK6Y57fgfX",
+      "state": "READY",
+      "sha": "b3db0c3ddda46c7deb87ae239a0ef33f848c8341"
+    },
+    "pr_merge": "not performed; CI general remains failed and no evidence of required-gate waiver",
+    "library_checkpoint": "latest visible library checkpoint is Lote130; no Lote139 file found in Library. Lote139 report is durable in this PR branch.",
+    "next_individual_review": {
+      "id": "MAN-1037",
+      "source_dependency": "The canonical question cites MSC.137(76) Annex 6 §§1–6, but this resolution does not establish the stated general claim about reverse-flow effects on hull, propeller and rudder. Library contains prior extracted PNA III Chapter IX §§10.1 and 10.9 evidence and non-primary shiphandling references; exact PNA pages must be read before technical approval or correction.",
+      "result": "not approved; no change"
+    },
+    "run_delta": "No new question was homologated or corrected in this run. MAN-1036 remains corrected in PR #402; preview is READY; production remains on MAN-1035."
   }
 }
