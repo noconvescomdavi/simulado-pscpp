@@ -1,0 +1,113 @@
+{
+  "checkpoint_prefix": "PSCPP_Auditoria_Banco_a_Banco",
+  "reviewed_on": "2026-12-03",
+  "bank": "Manobrabilidade",
+  "lot": 139,
+  "baseline_main_sha": "b3db0c3ddda46c7deb87ae239a0ef33f848c8341",
+  "canonical_bank": {
+    "path": "data/questions/manobrabilidade.json",
+    "blob_sha": "7d91a960b5901e1595e723d0382ddd3693616a62",
+    "records": 4089
+  },
+  "serving_layers": {
+    "override": "data/question-restorations/manobrabilidade-fontes-lote-139.json",
+    "loader": "lib/question-restorations.js",
+    "catalog_bibliography_id": "msc137::annex6",
+    "canonical_bank_modified": false
+  },
+  "prior_prs": [
+    {
+      "number": 400,
+      "status": "MERGED",
+      "merge_sha": "b3db0c3ddda46c7deb87ae239a0ef33f848c8341",
+      "id": "MAN-1035",
+      "url": "https://github.com/noconvescomdavi/simulado-pscpp/pull/400"
+    },
+    {
+      "number": 399,
+      "status": "OPEN",
+      "id": "MAN-1023",
+      "url": "https://github.com/noconvescomdavi/simulado-pscpp/pull/399"
+    }
+  ],
+  "technical_review": [
+    {
+      "id": "MAN-1035",
+      "status": "corrected_and_merged",
+      "answer": "E",
+      "source": "IMO MSC/Circ.1053 Annex Appendix 4 §§1.2, 2.1.1–2.1.5",
+      "merge_sha": "b3db0c3ddda46c7deb87ae239a0ef33f848c8341"
+    },
+    {
+      "id": "MAN-1036",
+      "status": "corrected_in_pr",
+      "answer": "A",
+      "source": "IMO MSC.137(76) Annex 6 §§4.2.10–4.2.11 and §5.3.4; printed pp.4–5 (PDF pp.5–6)",
+      "evidence": "§4.2.10 defines the full-astern test and measured track reach; §4.2.11 defines it along the path of the midship point; §5.3.4 sets the normal 15L limit and permits an Administration modification for large-displacement ships, never above 20L."
+    },
+    {
+      "id": "MAN-1037",
+      "status": "pending",
+      "dependency": "PNA Volume III Chapter IX §10.9 and exact primary-source cotejo"
+    },
+    {
+      "id": "MAN-1038",
+      "status": "pending",
+      "dependency": "MSC.137(76) Annex 6 §§4.2 and 5.2–5.3"
+    },
+    {
+      "ids": "MAN-1039–MAN-1046",
+      "status": "pending",
+      "dependency": "PNA Volume III Chapter IX §§12.2–12.3 and 13.1–13.5"
+    },
+    {
+      "ids": "MAN-1047–MAN-1048",
+      "status": "pending",
+      "dependency": "IMO MSC.1/Circ.1228 Annex §3.1.1"
+    }
+  ],
+  "preserved": {
+    "ids": true,
+    "answers": true,
+    "module": true,
+    "topic_code": true,
+    "topic_id": true,
+    "activity_state": true,
+    "student_history": true,
+    "canonical_bank": true,
+    "separate_simulado_pscpp_bank": true,
+    "user_data_changed": false,
+    "neon_changed": false,
+    "quarantine_reactivated": false
+  },
+  "tests": {
+    "static": {
+      "exactly_one_record": true,
+      "options_A_to_E": true,
+      "unique_option_texts": true,
+      "answer_exists": true,
+      "answer_preserved": true,
+      "primary_locator_present": true,
+      "loader_import_and_map_registration": true,
+      "catalog_entry_already_exists": true,
+      "canonical_unchanged": true
+    },
+    "github_pending": "PR checks not yet available"
+  },
+  "deployments": {
+    "production_main_prior": {
+      "deployment_id": "dpl_6RzcAwfx8V6Mo1xbEW82fRSYKv2q",
+      "sha": "c5fd3034d0190b1544bc809fc5c1a0179394b99a",
+      "state": "READY"
+    },
+    "pr400": {
+      "deployment_id": "dpl_GJL62F6Sp3PtPs1wXos761mAk8uy",
+      "sha": "9e427c1794ef1e678b4d9eac4a5b65268fcc9334",
+      "state": "READY"
+    },
+    "merged_sha": "b3db0c3ddda46c7deb87ae239a0ef33f848c8341",
+    "merged_production_deployment_id": "dpl_HkzNv6SxobosrpxCDTcK6Y57fgfX",
+    "merged_production_state": "BUILDING"
+  },
+  "next_lot": "Continue Manobrabilidade with MAN-1037–MAN-1048 after PR #401 checks and production confirmation; do not advance to Navegação yet."
+}
