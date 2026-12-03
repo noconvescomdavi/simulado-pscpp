@@ -1,123 +1,33 @@
 {
-  "checkpoint_prefix": "PSCPP_Auditoria_Banco_a_Banco",
-  "created_at": "2026-12-01T16:56:00-03:00",
-  "bank": "Manobrabilidade",
-  "lot": 130,
-  "previous_checkpoint": {
-    "library_file_id": "libfile_1f7f4ecf10788191b125b4ec59ed8dc4",
-    "filename": "PSCPP_Auditoria_Banco_a_Banco_2026-12-01_Manobrabilidade_Lote129.json"
-  },
-  "repository": "noconvescomdavi/simulado-pscpp",
-  "baseline_main_sha": "b8b8604d17bbc30bb3fbbd3e9d3b8342436a45b6",
-  "branch": "audit/manobrabilidade-lote-130",
-  "branch_head_sha": "2b3529fb156307e4757b3caa7be14b5190e43303",
-  "pull_request": {
-    "number": 391,
-    "url": "https://github.com/noconvescomdavi/simulado-pscpp/pull/391",
-    "status": "merged",
-    "merge_method": "squash",
-    "merged_main_sha": "add5295065a8b0b35a7dc155c2fccdcc98c70735"
-  },
-  "scope": {
-    "canonical_bank": "data/questions/manobrabilidade.json",
-    "effective_override": "data/question-restorations/manobrabilidade-fontes-lote-130.json",
-    "serving_assembly": "lib/question-restorations.js",
-    "ids": ["MAN-923", "MAN-924", "MAN-925", "MAN-926", "MAN-927", "MAN-928", "MAN-929", "MAN-930", "MAN-931", "MAN-932", "MAN-933", "MAN-934", "MAN-935", "MAN-936"],
-    "preserved": ["id", "correct_answer", "activity_state", "student_history_compatibility"],
-    "simulado_pscpp_separate_bank_changed": false,
-    "user_data_changed": false,
-    "quarantine_reactivated": false
-  },
-  "sources": [
-    {
-      "title": "Principles of Naval Architecture, Volume III — Motions in Waves and Controllability",
-      "edition": "Second Revision, 1989",
-      "google_drive_id": "1Za6N1Cbbo6v_ZZ-g1UxFWQ82SLsMrOjp",
-      "sha256": "a3f71b6a879abab0734168335b13626a04a5cf12f9b030be41f0b1921ecb54dc",
-      "checked_locators": ["Chapter IX §13.2 pp. 280–282", "§13.3 pp. 282–285", "§13.4 pp. 286–290", "§13.5 pp. 290–292", "§16.7 pp. 352–354, eqs. 134–136"]
-    },
-    {
-      "title": "Revised Guidance to the Master for Avoiding Dangerous Situations in Adverse Weather and Sea Conditions",
-      "edition": "IMO MSC.1/Circ.1228, 11 January 2007",
-      "google_drive_id": "17AT9hwKHkq0LHbL1hhncqk8ONPArtsLT",
-      "size_bytes": 477104,
-      "sha256": null,
-      "hash_note": "Hash não obtido nesta execução; não inferido.",
-      "checked_locators": ["Annex §3.1.1", "§3.2", "§3.3.1", "§4.2.2.1", "§4.2.3"]
-    },
-    {
-      "title": "Provision and Display of Manoeuvring Information on Board Ships",
-      "edition": "IMO Resolution A.601(15), adopted 19 November 1987",
-      "google_drive_id": "1YAukZ8Es7aldMLhEnHC2bAT35Z5rf5X6",
-      "size_bytes": 3103102,
-      "sha256": null,
-      "hash_note": "Hash não obtido nesta execução; não inferido.",
-      "checked_locators": ["Annex §§1–3", "Appendices 1–3"]
-    }
-  ],
-  "technical_review": [
-    {"id":"MAN-923","answer":"C","effective_record_sha256":"7f182adbfe28325f2c3be36a31207b15b9b288397b9730f261d5593560c7bab1","evidence":"PNA III §13.2 pp.280–282: profundidade 1,25T reduz taxa de guinada a 50–60% e aumenta diâmetro em 60–100%.","result":"corrected"},
-    {"id":"MAN-924","answer":"E","effective_record_sha256":"d77cf26666845fb66ac370e9ccc7bd5c5c26d754d4d2b24b66a9f9cd1c596a72","evidence":"PNA III §13.5 pp.290–292: squat é o movimento resultante do afundamento combinado com rotação de trim.","result":"corrected"},
-    {"id":"MAN-925","answer":"C","effective_record_sha256":"fc4456137788427308b576dd852b522bff46ec8258ace1cd85e2ddc61bed934b","evidence":"PNA III §13.3 pp.282–285, fig.105: sucção para a margem próxima e momento que afasta a proa.","result":"corrected"},
-    {"id":"MAN-926","answer":"A","effective_record_sha256":"9831c1c1d55dbab364b5e80979a0a803b5ad0bf6716814d4509b4953330fb512","evidence":"PNA III §13.4 pp.286–290: interação depende das separações longitudinal/lateral, ângulos e dimensões relativas.","result":"corrected"},
-    {"id":"MAN-927","answer":"D","effective_record_sha256":"e4cf33b71cae0164ba9d6bb81285da3b3c2e193f406734adfef0acfae93127e1","evidence":"PNA III §13.3 pp.282–285: confinamento lateral soma-se à restrição vertical e agrava forças/momentos.","result":"corrected"},
-    {"id":"MAN-928","answer":"B","effective_record_sha256":"37ae94f391fb9a56f5bed725c19e35453e3770cbdedaf7d0a7c52949f94dcaf7","evidence":"PNA III §16.7 pp.352–354, eqs.134–136: cross-flow representa termos não lineares de força lateral e guinada.","result":"corrected"},
-    {"id":"MAN-929","answer":"D","effective_record_sha256":"df138db1e5ea4d57dc581dd91d33156bcb807089b1cd024d687fc9de1a12e63a","evidence":"MSC.1/Circ.1228 §3.1.1: aceleração na frente íngreme de onda alta em mar de popa/alheta até cavalgar a onda.","result":"corrected"},
-    {"id":"MAN-930","answer":"D","effective_record_sha256":"5769890e1c5895bff3b63218adcfb7a80eb9aaee42c459ddf39f2ee3f20b70d9","evidence":"MSC.1/Circ.1228 §3.1.1: broaching-to envolve mudança súbita de rumo, grande inclinação e risco de emborcamento.","result":"corrected"},
-    {"id":"MAN-931","answer":"E","effective_record_sha256":"3571d4cb84b8e0fbf0db49c5066695124ca7bd47e591ab7ec4677780e50c8fe7","evidence":"MSC.1/Circ.1228 §§3.2 e 4.2.3.1: rolamento síncrono quando período natural coincide com período de encontro.","result":"corrected"},
-    {"id":"MAN-932","answer":"A","effective_record_sha256":"843fdf74929fb7ca481d10631e8fe18e89f71588a71165d8caf5d26cf5dd001b","evidence":"MSC.1/Circ.1228 §§3.3.1 e 4.2.3.2: razões 1:1 e 1:0,5 entre encontro e período natural.","result":"corrected"},
-    {"id":"MAN-933","answer":"E","effective_record_sha256":"8ade766749b65414e69443e5de5bd233ccec9f10e600d11b6839df56a9b0a36b","evidence":"MSC.1/Circ.1228 §4.2.2.1: reduzir velocidade ou mudar rumo para sair da zona de ataques sucessivos.","result":"corrected"},
-    {"id":"MAN-934","answer":"B","effective_record_sha256":"d1f4fe9671fd8e29ffff54d62363ff8134c14521acf31b1e94d8786cbb69aee2","evidence":"IMO A.601(15) §3.1 e apêndice 1: pilot card informa ao prático a condição atual do navio.","result":"corrected"},
-    {"id":"MAN-935","answer":"C","effective_record_sha256":"a5e005f259d98096c002de189051aa8db5eaffa47f61fcc4baa6932938203e67","evidence":"IMO A.601(15) §3.2 e apêndice 2: poster permanente no passadiço, com ressalva de variação de desempenho.","result":"corrected"},
-    {"id":"MAN-936","answer":"C","effective_record_sha256":"f9689af1468a1486ebe575c9ad0f6373eeade2d3ac40bf752c8471adf19c2114","evidence":"IMO A.601(15) §3.3 e apêndice 3: livreto abrangente, disponível a bordo e complementável ao longo da vida.","result":"corrected"}
-  ],
-  "tests": {
-    "question_structure": "PASS — 14538 questões, 0 erros estruturais e 0 enunciados ambíguos",
-    "taxonomy_master": "PASS — 0 novas violações; base histórica: 1327 ativas e 464 em quarentena",
-    "pscpp_runtime": "PASS — 1515 questões; 254 oficiais fiéis",
-    "cadernos_runtime": "PASS — 12157 questões",
-    "catalog_and_filters": "PASS — 9 bancos, 12157 questões; equivalência aprovada",
-    "fixed_simulado_matrix": "PASS",
-    "audit_main": "PASS — 499 achados, 0 críticos",
-    "clean_full_audit": "PASS sem regressão — 2548 achados históricos, 0 críticos; mesmos 820 localizadores, 1483 duplicidades, 244 genéricas e 1 oficial preservada da base",
-    "complete_stems": "PASS — 0 pendentes",
-    "editorial_runtime": "PASS — 13672 registros, 0 artefatos",
-    "repeat_policy": "PASS — 8/8",
-    "build": "PASS — Next.js 15.5.25; 101 páginas estáticas; somente avisos históricos de Autoprefixer",
-    "historical_failures_reproduced_on_baseline": [
-      "validate:taxonomy:arte-naval — falhas históricas de rastreabilidade",
-      "Complete assertion stems/shared component — hash histórico de opções de ANV-0006: atual 6851ac73729f9fba2729b6a493534e40acdc19a5f83ef9408943a46460cc811f versus esperado 14b37be7dffcce990bed8f600c47de482e012ee7eb0e7d510d4a068326940454"
-    ],
-    "github_actions": {
-      "Audit Main Question Banks": "success",
-      "Full Question Bank Audit": "success",
-      "CI": "failure somente na falha histórica reproduzida de ANV-0006; passos anteriores, incluindo validação dos bancos, passaram"
-    }
-  },
-  "deployment": {
-    "project": "estibordo/estibordo-pscpp",
-    "production_deployment_id": "dpl_G3YmrNnd7xgURi9crr71emXiPMZL",
-    "production_url": "https://estibordo-pscpp.vercel.app",
-    "git_sha": "add5295065a8b0b35a7dc155c2fccdcc98c70735",
-    "state": "READY",
-    "ready_at_epoch_ms": 1796154923951,
-    "alias_error": null,
-    "health": {"status":200,"ok":true,"service":"estibordo","database":"ok","latency_ms":849,"timestamp":"2026-12-01T19:55:54.627Z"}
-  },
-  "cumulative_progress": {
-    "total_current": 4577,
-    "technically_reviewed": 1818,
-    "pending": 2759,
-    "reviewed_percent": 39.7203,
-    "active": {"total":4104,"reviewed":1789,"pending":2315,"reviewed_percent":43.5916},
-    "inactive": {"total":473,"reviewed":29,"pending":444,"reviewed_percent":6.1311}
-  },
-  "next_lot": {
-    "bank": "Manobrabilidade",
-    "ids": ["MAN-937", "MAN-938", "MAN-939", "MAN-940", "MAN-941", "MAN-942", "MAN-943", "MAN-944", "MAN-945", "MAN-946", "MAN-947", "MAN-948", "MAN-949", "MAN-950"],
-    "status": "pending individual technical review",
-    "reconciled_on_sha": "add5295065a8b0b35a7dc155c2fccdcc98c70735",
-    "activity": "14 ativos",
-    "observed_defects": "enunciados repetitivos, fragmentos sem sentido e combinações genéricas; nenhuma aprovação técnica antecipada"
-  }
+  "prefixo":"PSCPP_Auditoria_Banco_a_Banco",
+  "data":"2026-12-03",
+  "rodada":"continuidade apos lote 143; revisao individual MAN-1628 a MAN-1637",
+  "banco_ativo":"Manobrabilidade",
+  "repository":"noconvescomdavi/simulado-pscpp",
+  "main_sha":"b3db0c3ddda46c7deb87ae239a0ef33f848c8341",
+  "branch":"audit/manobrabilidade-lote-139-track-reach-20261203",
+  "audited_code_head":"7e7b0bdf082781eb385afec283fe3526241e1319",
+  "pr":{"number":402,"state":"open","merged":false,"mergeable":true},
+  "canonical_bank":{"path":"data/questions/manobrabilidade.json","blob_sha":"7d91a960b5901e1595e723d0382ddd3693616a62","records":4089,"unchanged":true},
+  "loader":{"path":"lib/question-restorations.js","blob_sha":"7d685b321b540e150a06de1c47c2340f697e75e7","imports_lot_143":true},
+  "lot_143":{"path":"data/question-restorations/manobrabilidade-fontes-lote-143.json","blob_sha":"3a2656026e883bf15145f00d8c20b06bd7595dc8","ids":["MAN-1624","MAN-1625","MAN-1626","MAN-1627"],"answers_preserved":["D","E","A","B"],"status":"reformulated; six local duplicate candidate pairs differentiated; global scan pending"},
+  "batch_144":{"ids":["MAN-1628","MAN-1629","MAN-1630","MAN-1631","MAN-1632","MAN-1633","MAN-1634","MAN-1635","MAN-1636","MAN-1637"],"status":"read individually; source mapping partial; not homologated; no edits","findings":{
+    "MAN-1628":"Malformed boilerplate; PNA III Ch IX §4.1, printed pp.199-201; reconstruct around controls-fixed/course stability indexes.",
+    "MAN-1629":"Malformed boilerplate; PNA III Ch IX §4.3, printed pp.202-203; spiral trial and steady yaw rate vs rudder angle.",
+    "MAN-1630":"Composite four assertions; broad Annex citation insufficient; each statement needs exact sublocator and duplicate review.",
+    "MAN-1631":"Astern motion; PNA III Ch IX §10.1, printed p.251; stem malformed and claim too broad.",
+    "MAN-1632":"IMO criteria; MSC.137(76) Annex 6 §§5.2-5.3; exact trial-condition context required.",
+    "MAN-1633":"Wind forces/moments; PNA III Ch IX §12.2, printed pp.268-271; stem and distractors need validation.",
+    "MAN-1634":"Current; PNA III Ch IX §12.3, printed p.272; answer D overstates uniform-current effect; distinguish through-water from over-ground motion.",
+    "MAN-1635":"Shallow water; PNA III Ch IX §13.2, printed pp.278-282; stem malformed and explanation broad.",
+    "MAN-1636":"Squat; PNA III Ch IX §13.5, printed pp.290 onward; answer A broadly correct but needs exact conditions.",
+    "MAN-1637":"Bank effect; PNA III Ch IX §13.3; stem/distractors need reconstruction and precise locator."
+  },"source":"Lewis (ed.), Principles of Naval Architecture, Volume III, Second Revision (1988/1989 printing), Library PDF; sections read directly. Related evidence map PSCPP_BLOCO_081_FRAGMENTACAO_PNAIII_5_ITENS_20261026_PROPOSTAS.json"},
+  "workflows":{"head":"7e7b0bdf082781eb385afec283fe3526241e1319","audit_main":{"run":47186979455,"result":"success"},"full_audit":{"run":47186979680,"result":"success"},"ci":{"run":47186979473,"result":"failure","cause":"ANV-0006 test:notebook-complete-stems; obtained 6851ac73729f9fba2729b6a493534e40acdc19a5f83ef9408943a46460cc811f vs expected 14b37be7dffcce990bed8f600c47de482e012ee7eb0e7d510d4a068326940454"},"build_runtime_filters_http_smoke":"not homologated"},
+  "vercel":{"preview_id":"dpl_G5D2qiRPeADpJT2o4AuJREayLnGL","preview_sha":"7e7b0bdf082781eb385afec283fe3526241e1319","preview_state":"READY","preview_url":"https://estibordo-pscpp-gi1hzc1ka-estibordo.vercel.app","production_id":"dpl_HkzNv6SxobosrpxCDTcK6Y57fgfX","production_sha":"b3db0c3ddda46c7deb87ae239a0ef33f848c8341","production_state":"READY; PR corrections not published"},
+  "library":{"latest_found":"PSCPP_Auditoria_Banco_a_Banco_2026-12-01_Manobrabilidade_Lote130.json","upload_attempt":"library_storage_limit_exceeded"},
+  "safeguards":{"canonical_bank_unchanged":true,"user_data_unchanged":true,"student_history_unchanged":true,"activity_states_unchanged":true,"separate_simulado_bank_unchanged":true,"quarantine_reactivated":false},
+  "next_batch":"Correct and verify MAN-1628–MAN-1637 individually against exact source passages and answer uniqueness; then MAN-1638 onward. Do not merge until CI and runtime/filter/HTTP validation gates pass.",
+  "queue_complete":false,
+  "pause_automation":false
 }
