@@ -8,13 +8,16 @@
     "path": "data/questions/manobrabilidade.json",
     "blob_sha": "7d91a960b5901e1595e723d0382ddd3693616a62",
     "records": 4089,
-    "record_reviewed": "MAN-1036"
+    "record_reviewed": [
+      "MAN-1036",
+      "MAN-1037"
+    ]
   },
   "effective_service": {
     "restoration_path": "data/question-restorations/manobrabilidade-fontes-lote-139.json",
-    "restoration_blob_sha": "80bf8dc38b4a12cf4dd9762025c89e21d3e52b4d",
+    "restoration_blob_sha": "8f14e0d7b4aa7294f57ee60a6105d56e2e226711",
     "loader_path": "lib/question-restorations.js",
-    "loader_blob_sha": "7059879b745a273dcb5f13be051b7870cb7c3557",
+    "loader_blob_sha": "978ab050f84addeb15ffaab79bbe5285cb8c6822",
     "catalog_path": "reports/bibliography-catalog.json",
     "catalog_blob_sha": "2ac17757ee52cc2c9b36156f2b07f9692c5d3744",
     "bibliography_path": "data/study/bibliography.js",
@@ -39,6 +42,15 @@
     "MAN-1037_MAN-1048": {
       "status": "pending_individual_review",
       "dependency": "PNA III primary pages and IMO MSC.1/Circ.1228 relevant clauses must be read per item."
+    },
+    "MAN_1037": {
+      "status": "corrected_in_PR_pending_runtime_validation",
+      "answer_before": "B",
+      "answer_after": "B",
+      "primary_source": "PNA III, Chapter IX, Section 10, §10.1, printed p.260",
+      "source_evidence": "Backing = accelerating from rest to specified astern speed or distance; backing propeller = blades at negative angle of attack producing astern thrust.",
+      "served_layer": "data/question-restorations/manobrabilidade-fontes-lote-139.json",
+      "note": "Rewritten stem, all five alternatives and explanation; corrected source/taxonomy to pna-v3::ch9-s10. Canonical ID, answer B, module, topic_code 4.37, and activity/history invariants preserved."
     }
   },
   "tests": {
@@ -69,6 +81,18 @@
         "expected_hash": "14b37be7dffcce990bed8f600c47de482e012ee7eb0e7d510d4a068326940454",
         "conclusion": "same failure and same hashes on PR and base; no regression attributable to this patch."
       }
+    },
+    "man1037": {
+      "source_pages_read": "PNA III §10.1 printed p.260 directly inspected from Library PDF text extraction",
+      "canonical_json_parsed": true,
+      "answer_preserved": true,
+      "options_distinct": true,
+      "exact_duplicate_stems": 0,
+      "source_locator": "PNA III, Chapter IX, Section 10, §10.1, printed p.260",
+      "catalog_entry": "pna-v3 / ch9-s10 exists",
+      "runtime_tests": "pending new GitHub Actions run",
+      "filters_and_student_delivery": "pending new GitHub Actions run",
+      "regression_comparison": "pending new GitHub Actions run"
     }
   },
   "invariants": [
@@ -84,7 +108,8 @@
     "state": "OPEN",
     "branch": "audit/manobrabilidade-lote-139-track-reach-20261203",
     "head_sha_before_checkpoint_update": "1061a3c9206d2490e8b3fce59651c959ee80deb7",
-    "note": "PR aberto; head SHA será atualizado pelo commit deste checkpoint."
+    "note": "PR aberto; head SHA será atualizado pelo commit deste checkpoint.",
+    "head_sha_before_man1037": "62f11898144d040df7e4020617506fbb5c2c89e0"
   },
   "production": {
     "status": "unchanged_main",
@@ -102,44 +127,13 @@
     "sha": "1061a3c9206d2490e8b3fce59651c959ee80deb7"
   },
   "latest_reconciliation": {
-    "checked_at": "2026-12-03T04:40:21-03:00",
+    "checked_at": "2026-12-03T05:35:00-03:00",
     "current_main_sha": "b3db0c3ddda46c7deb87ae239a0ef33f848c8341",
     "canonical_blob_sha": "7d91a960b5901e1595e723d0382ddd3693616a62",
-    "pr_402": {
-      "state": "OPEN",
-      "head_sha": "d1dc36de00458b78678f6d9ce9e305df97595ebe",
-      "audit_main_question_banks": "SUCCESS",
-      "full_question_bank_audit": "SUCCESS",
-      "ci": "FAILURE"
-    },
-    "ci_comparison": {
-      "pr_run": 47051249776,
-      "main_run": 47036549408,
-      "failed_step": "Complete assertion stems and shared component regression",
-      "conclusion": "same failed step on PR and base; all later validation/build/e2e steps skipped"
-    },
-    "preview": {
-      "deployment": "dpl_7cjq3yqsKtBUKBga8Y3jCXb9XVGP",
-      "state": "READY",
-      "sha": "d1dc36de00458b78678f6d9ce9e305df97595ebe",
-      "url": "https://estibordo-pscpp-bohworauy-estibordo.vercel.app"
-    },
-    "production": {
-      "deployment": "dpl_HkzNv6SxobosrpxCDTcK6Y57fgfX",
-      "state": "READY",
-      "sha": "b3db0c3ddda46c7deb87ae239a0ef33f848c8341"
-    },
-    "duplicate_pr_cleanup": {
-      "pr_401": "CLOSED as superseded by PR #402; no merge; duplicate correction MAN-1036"
-    },
-    "pr_399": "OPEN and not mergeable; MAN-1023 duplicate fix still pending",
-    "library_checkpoint": "Latest Library checkpoint by metadata is Lote130; attempted compact upload failed with library_storage_limit_exceeded. Current cumulative report remains in this PR branch.",
-    "man1037_review": {
-      "status": "NOT_HOMOLOGATED",
-      "canonical_answer": "B",
-      "library_evidence": "PNA III Chapter IX §§10.1 and 10.9 excerpts indicate backing is treated separately from stopping and forward acceleration; §10.9 discusses backing times, distances and velocities.",
-      "limitation": "Only extracted Library text/snippets were available in this run; primary PDF pages/figures were not directly inspected. The cited source does not substantiate the entire broad claim about flow over hull, propeller and rudder or validate all distractors. No correction applied."
-    },
-    "run_delta": "No new question was homologated. PR #401 was closed as duplicate; PR #402 remains open. MAN-1035 remains in production; MAN-1036 remains in PR preview only."
-  }
+    "pr_402_state": "OPEN",
+    "man1037_status": "corrected in branch; validation pending",
+    "production_sha": "b3db0c3ddda46c7deb87ae239a0ef33f848c8341",
+    "production_state": "READY for prior main; does not include MAN-1037"
+  },
+  "next_lot": "MAN-1038–MAN-1048; remain in Manobrabilidade."
 }
