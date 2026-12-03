@@ -102,32 +102,44 @@
     "sha": "1061a3c9206d2490e8b3fce59651c959ee80deb7"
   },
   "latest_reconciliation": {
-    "checked_at": "2026-12-03T03:34:00-03:00",
+    "checked_at": "2026-12-03T04:40:21-03:00",
     "current_main_sha": "b3db0c3ddda46c7deb87ae239a0ef33f848c8341",
-    "pr_402_head_sha": "e741c695878cde0e68ab2f47083cd976175b2192",
-    "workflows": {
-      "Audit Main Question Banks": "completed/success",
-      "Full Question Bank Audit": "completed/success",
-      "CI": "completed/failure; same ANV-0006 options-hash mismatch observed on baseline main"
+    "canonical_blob_sha": "7d91a960b5901e1595e723d0382ddd3693616a62",
+    "pr_402": {
+      "state": "OPEN",
+      "head_sha": "d1dc36de00458b78678f6d9ce9e305df97595ebe",
+      "audit_main_question_banks": "SUCCESS",
+      "full_question_bank_audit": "SUCCESS",
+      "ci": "FAILURE"
+    },
+    "ci_comparison": {
+      "pr_run": 47051249776,
+      "main_run": 47036549408,
+      "failed_step": "Complete assertion stems and shared component regression",
+      "conclusion": "same failed step on PR and base; all later validation/build/e2e steps skipped"
     },
     "preview": {
-      "deployment": "dpl_Bfn7rbSPLzyPfbJzSubce4w8Cq3g",
+      "deployment": "dpl_7cjq3yqsKtBUKBga8Y3jCXb9XVGP",
       "state": "READY",
-      "sha": "e741c695878cde0e68ab2f47083cd976175b2192",
-      "url": "https://estibordo-pscpp-a45er9n85-estibordo.vercel.app"
+      "sha": "d1dc36de00458b78678f6d9ce9e305df97595ebe",
+      "url": "https://estibordo-pscpp-bohworauy-estibordo.vercel.app"
     },
     "production": {
       "deployment": "dpl_HkzNv6SxobosrpxCDTcK6Y57fgfX",
       "state": "READY",
       "sha": "b3db0c3ddda46c7deb87ae239a0ef33f848c8341"
     },
-    "pr_merge": "not performed; CI general remains failed and no evidence of required-gate waiver",
-    "library_checkpoint": "latest visible library checkpoint is Lote130; no Lote139 file found in Library. Lote139 report is durable in this PR branch.",
-    "next_individual_review": {
-      "id": "MAN-1037",
-      "source_dependency": "The canonical question cites MSC.137(76) Annex 6 §§1–6, but this resolution does not establish the stated general claim about reverse-flow effects on hull, propeller and rudder. Library contains prior extracted PNA III Chapter IX §§10.1 and 10.9 evidence and non-primary shiphandling references; exact PNA pages must be read before technical approval or correction.",
-      "result": "not approved; no change"
+    "duplicate_pr_cleanup": {
+      "pr_401": "CLOSED as superseded by PR #402; no merge; duplicate correction MAN-1036"
     },
-    "run_delta": "No new question was homologated or corrected in this run. MAN-1036 remains corrected in PR #402; preview is READY; production remains on MAN-1035."
+    "pr_399": "OPEN and not mergeable; MAN-1023 duplicate fix still pending",
+    "library_checkpoint": "Latest Library checkpoint by metadata is Lote130; attempted compact upload failed with library_storage_limit_exceeded. Current cumulative report remains in this PR branch.",
+    "man1037_review": {
+      "status": "NOT_HOMOLOGATED",
+      "canonical_answer": "B",
+      "library_evidence": "PNA III Chapter IX §§10.1 and 10.9 excerpts indicate backing is treated separately from stopping and forward acceleration; §10.9 discusses backing times, distances and velocities.",
+      "limitation": "Only extracted Library text/snippets were available in this run; primary PDF pages/figures were not directly inspected. The cited source does not substantiate the entire broad claim about flow over hull, propeller and rudder or validate all distractors. No correction applied."
+    },
+    "run_delta": "No new question was homologated. PR #401 was closed as duplicate; PR #402 remains open. MAN-1035 remains in production; MAN-1036 remains in PR preview only."
   }
 }
