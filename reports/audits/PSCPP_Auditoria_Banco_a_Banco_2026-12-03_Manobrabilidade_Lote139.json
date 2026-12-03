@@ -258,29 +258,22 @@
     "regression_comparison": "Exact ANV-0006 actual/expected hashes match main baseline run 47036549408",
     "github_actions": {
       "audit_main_question_banks": {
-        "run_id": 47109037830,
+        "run_id": 47142334474,
         "conclusion": "SUCCESS"
       },
       "full_question_bank_audit": {
-        "run_id": 47109037665,
+        "run_id": 47142330153,
         "conclusion": "SUCCESS"
       },
       "ci": {
-        "run_id": 47109038025,
+        "run_id": 47142330086,
         "conclusion": "FAILURE",
         "failed_step": "Complete assertion stems and shared component regression",
         "question": "ANV-0006",
         "actual_hash": "6851ac73729f9fba2729b6a493534e40acdc19a5f83ef9408943a46460cc811f",
         "expected_hash": "14b37be7dffcce990bed8f600c47de482e012ee7eb0e7d510d4a068326940454",
         "baseline_run_id": 47036549408,
-        "baseline_same_failure": true,
-        "downstream_steps_skipped": [
-          "Audit question semantics and terminology",
-          "Full runtime source audit",
-          "Build",
-          "Legislation notebook content and editorial regression",
-          "HTTP smoke E2E"
-        ]
+        "baseline_same_failure": true
       }
     },
     "man1037": {
@@ -338,7 +331,7 @@
         "exact_duplicate_stems": 0
       }
     },
-    "runtime_and_filters": "NOT PROVEN: CI stopped at ANV-0006; downstream build and HTTP smoke E2E skipped.",
+    "runtime_and_filters": "NOT PROVEN: CI stops at reproduced baseline ANV-0006 failure; runtime, build and HTTP smoke were not completed.",
     "baseline_comparison": "Exact ANV-0006 actual/expected hashes match both current PR run 47109038025 and baseline main run 47036549408. This is pre-existing, not introduced by MAN-1041–1048.",
     "effective_delivery_pipeline": "PASS (static code path): source imports applyContentEditorialRestoration; collectActiveQuestionBanks maps every bank question through it; generator consumes collectActiveQuestionBanks and writes runtime-active-banks.json; question-banks.js reads runtime-active-banks.json. Not yet a completed build or HTTP smoke test.",
     "catalog_and_bibliography": "PASS: catalog pna-v3/ch9-s13 and msc1228/s3 entries exist; bibliography.js contains both IDs.",
@@ -368,7 +361,7 @@
   "pr": {
     "number": 402,
     "state": "OPEN",
-    "head_sha": "pending fetch after checkpoint commit",
+    "head_sha": "2ecf05f8297eaafd6bd41ffc83f32de676037b2e",
     "merged": false,
     "url": "https://github.com/noconvescomdavi/simulado-pscpp/pull/402"
   },
@@ -381,12 +374,12 @@
   "cumulative_count": {
     "previous_checkpoint_data_not_reconciled_in_Library": "latest prefix checkpoint unavailable; library search surfaced Lote 95 and older; do not extrapolate total"
   },
-  "next_batch": "Aguardar checks do PR #402 e validar o preview para o HEAD do lote 141; depois continuar em MAN-1053.",
+  "next_batch": "MAN-1053 onward; remain in Manobrabilidade. Monitor the next preview after the checkpoint update and continue only after checks.",
   "preview": {
-    "deployment_id": "dpl_7jtBqo7G5M4Z6gddsWCTzCAeiipQ",
-    "state": "BUILDING",
-    "sha": "b65837e692740fc68e39d57fdc2e417e12a74cbe",
-    "url": "https://estibordo-pscpp-i58ivfy32-estibordo.vercel.app"
+    "deployment_id": "dpl_QgEwz9px1dnEDWJfKfAgC7NsxV9H",
+    "state": "READY",
+    "sha": "2ecf05f8297eaafd6bd41ffc83f32de676037b2e",
+    "url": "https://estibordo-pscpp-h9qjvidk1-estibordo.vercel.app"
   },
   "latest_reconciliation": {
     "checked_at": "2026-12-03T08:32:20-03:00",
@@ -525,9 +518,8 @@
     "note": "MAN-1037–MAN-1048 corrigidas na branch; aguardam validação de runtime, CI e publicação."
   },
   "library_checkpoint": {
-    "status": "FAILED",
-    "error": "library_storage_limit_exceeded",
-    "fallback": "GitHub cumulative checkpoint retained in PR #402; previous Library Lote130 retained."
+    "latest_found": "PSCPP_Auditoria_Banco_a_Banco_2026-12-01_Manobrabilidade_Lote130.json",
+    "upload_status": "FAILED: library_storage_limit_exceeded"
   },
   "data": "2026-12-03",
   "lote140": {
