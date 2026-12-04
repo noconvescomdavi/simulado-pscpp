@@ -15,7 +15,7 @@
     "pr": 402,
     "branch": "audit/manobrabilidade-lote-139-track-reach-20261203",
     "previous_checkpoint_head": "51df69ac80fb215cff8b9e4a2e34001c2eecc306",
-    "new_head": "8b4240d9b432fe656f4cac0d77682b1888195e9d",
+    "new_head": "a512d9adc54da91c1643df929accc01b1107f357",
     "base": "main",
     "open": true,
     "latest_confirmed_library_checkpoint": "PSCPP_Auditoria_Banco_a_Banco_2026-11-30_Manobrabilidade_Lote125.json"
@@ -53,7 +53,9 @@
     "restoration_commit": "9acc715e110ae367ce98fdc40ae5fd9ba77f1ac8",
     "loader": "lib/question-restorations.js",
     "loader_commit": "8b4240d9b432fe656f4cac0d77682b1888195e9d",
-    "catalog_blob_sha": "2ac17757ee52cc2c9b36156f2b07f9692c5d3744"
+    "catalog_blob_sha": "2ac17757ee52cc2c9b36156f2b07f9692c5d3744",
+    "report": "reports/audits/PSCPP_Auditoria_Banco_a_Banco_2026-12-04_Manobrabilidade_Lote157.md",
+    "report_commit": "a512d9adc54da91c1643df929accc01b1107f357"
   },
   "validation": {
     "source_pdf_read": true,
@@ -72,12 +74,37 @@
     "global_duplicate_audit": "pending"
   },
   "ci": {
-    "new_head_workflow_runs": "pending readback",
-    "baseline_comparison": "pending current baseline rerun"
+    "new_head_workflow_runs": {
+      "ci": 47299932093,
+      "status": "in_progress",
+      "last_observed_step": "Complete assertion stems and shared component regression"
+    },
+    "audits": {
+      "main_question_banks": {
+        "run": 47299932233,
+        "result": "success"
+      },
+      "full_question_bank_audit": {
+        "run": 47299932095,
+        "result": "success"
+      }
+    },
+    "baseline": {
+      "main_sha": "b3db0c3ddda46c7deb87ae239a0ef33f848c8341",
+      "run": 47036549408,
+      "result": "failure",
+      "same_failed_job": "Complete assertion stems and shared component regression",
+      "classification": "baseline failure exists; detailed failure-signature comparison still pending"
+    }
   },
   "deployment": {
     "project": "estibordo-pscpp",
-    "new_head_preview": "pending Vercel readback",
+    "new_head_preview": {
+      "deployment_id": "dpl_6oetF6yzrQXHEagcoX5CnYwS4PTr",
+      "state": "QUEUED",
+      "sha": "275603f0bca4aa3bf7b1b13c73287c29cf548b42",
+      "url": "https://estibordo-pscpp-5fmvyndo2-estibordo.vercel.app"
+    },
     "production": {
       "sha": "b3db0c3ddda46c7deb87ae239a0ef33f848c8341",
       "state": "previous main READY",
