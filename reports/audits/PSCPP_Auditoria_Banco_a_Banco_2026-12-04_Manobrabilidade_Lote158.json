@@ -20,7 +20,8 @@
     "name": "audit/manobrabilidade-lote-139-track-reach-20261203",
     "previous_head": "3ad759ceca3e1171de4a3416a0b04ba486f9f028",
     "batch_158_commit": "94b51c5f51edd175ca31508358bdb59cf1850aed",
-    "loader_commit": "96ff728359354c51a92f69d24adea3ef24960de3"
+    "loader_commit": "96ff728359354c51a92f69d24adea3ef24960de3",
+    "head_sha": "fbcf311f98fd4897daf5ae7bf303618c88840176"
   },
   "pr": {
     "number": 402,
@@ -86,18 +87,30 @@
     "unique_option_keys": 5,
     "unique_supported_answer": true,
     "loader_import_and_map_updated": true,
-    "runtime_build": "pending",
+    "runtime_build": "Preview deployment READY; independent runtime smoke not confirmed",
     "filters": "pending",
-    "http_smoke": "pending",
+    "http_smoke": "not confirmed; preview host inaccessible through web inspection",
     "semantic_duplicate_check": "MAN-1642 reframed to §4.2.1 operational guidance; MAN-558/559 remain definitions/phenomena; full-bank comparison pending"
   },
   "ci": {
-    "previous_head": "3ad759ceca3e1171de4a3416a0b04ba486f9f028",
-    "audit_main_question_banks": "SUCCESS",
-    "full_question_bank_audit": "SUCCESS",
-    "ci": "FAILURE",
+    "run": 47308651360,
+    "status": "FAILURE",
     "failed_step": "Complete assertion stems and shared component regression",
-    "comparison_to_main": "not yet established for current failure signature; earlier PR body references ANV-0006 baseline but this run's main comparison logs not inspected"
+    "failure": "Options changed: ANV-0006",
+    "actual_hash": "6851ac73729f9fba2729b6a493534e40acdc19a5f83ef9408943a46460cc811f",
+    "expected_hash": "14b37be7dffcce990bed8f600c47de482e012ee7eb0e7d510d4a068326940454",
+    "main_baseline_run": 47036549408,
+    "baseline_comparison": "Identical failed step, ANV-0006 and identical actual/expected hashes on main baseline; pre-existing, not attributable to batch 158.",
+    "audits": {
+      "audit_main_question_banks": {
+        "run": 47308651435,
+        "result": "SUCCESS"
+      },
+      "full_question_bank_audit": {
+        "run": 47308651364,
+        "result": "SUCCESS"
+      }
+    }
   },
   "deployment": {
     "project": "estibordo-pscpp",
@@ -113,7 +126,14 @@
       "sha": "b3db0c3ddda46c7deb87ae239a0ef33f848c8341",
       "contains_batch_158": false
     },
-    "new_head_deployment": "not yet observed"
+    "new_head_deployment": "not yet observed",
+    "new_head_preview": {
+      "id": "dpl_Bb5f7GiJA6hB2jdxSiRxmDuFDBZS",
+      "state": "READY",
+      "sha": "fbcf311f98fd4897daf5ae7bf303618c88840176",
+      "url": "https://estibordo-pscpp-9q9rkihwc-estibordo.vercel.app",
+      "target": "preview"
+    }
   },
   "protections": {
     "merge": "not performed; CI failure and runtime/filter/HTTP validations pending",
@@ -125,5 +145,10 @@
     "quarantined_items_reactivated": false
   },
   "latest_confirmed_library_checkpoint": "PSCPP_Auditoria_Banco_a_Banco_2026-11-30_Manobrabilidade_Lote125.json",
-  "next_batch": "Manobrabilidade remains active. Verify CI for new head, compare failure signature with main baseline, wait for preview, run build/runtime/filter/HTTP smoke, then continue next pending IDs. Do not advance to Navegação until Manobrabilidade is complete."
+  "next_batch": "Manobrabilidade remains active. Verify CI for new head, compare failure signature with main baseline, wait for preview, run build/runtime/filter/HTTP smoke, then continue next pending IDs. Do not advance to Navegação until Manobrabilidade is complete.",
+  "reconciliation": {
+    "tested_pr_head": "fbcf311f98fd4897daf5ae7bf303618c88840176",
+    "pr_open": true,
+    "main_unchanged": true
+  }
 }
