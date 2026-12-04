@@ -70,7 +70,9 @@
     "simulado_pscpp_modified": false,
     "user_data_modified": false,
     "history_or_activity_modified": false,
-    "quarantine_reactivated": false
+    "quarantine_reactivated": false,
+    "branch_head_before_checkpoint_refresh": "a3ffa7de52f1ccdff998588c319b8888783121c2",
+    "pr_state": "open draft; no merge"
   },
   "prs": {
     "402": "open; requires restoration-path/hash reconciliation",
@@ -79,17 +81,19 @@
     "406": "open draft; contains lots 160 and 161"
   },
   "tests": {
-    "audit_main_question_banks": "SUCCESS run 47389992941",
-    "full_question_bank_audit": "SUCCESS run 47389994199",
-    "ci": "IN_PROGRESS run 47389993466",
-    "runtime_filters_http_smoke": "pending",
-    "baseline_note": "Previous HEAD CI failed at ANV-0006; same failure existed in main reference run 47036549408. Current HEAD not yet concluded."
+    "audit_main_question_banks": "SUCCESS; run 47389992941",
+    "full_question_bank_audit": "SUCCESS; run 47389994199",
+    "ci": "FAILURE; run 47389993466; validate job failed at Complete assertion stems and shared component regression: ANV-0006 options hash actual 6851ac73729f9fba2729b6a493534e40acdc19a5f83ef9408943a46460cc811f vs expected 14b37be7dffcce990bed8f600c47de482e012ee7eb0e7d510d4a068326940454. Main reference run 47036549408 had the same ANV-0006 mismatch; classify as pre-existing, not regression. Do not change test to force pass.",
+    "runtime_filters_http_smoke": "Runtime bank generation completed in CI (12157 caderno questions generated); subsequent complete-stem assertion failed and skipped remaining validation/build/HTTP smoke. Static serving chain verified in lib/question-banks-source.js, lib/question-restorations.js, scripts/generate-runtime-question-banks.mjs and lib/question-banks.js. Runtime filters and HTTP smoke remain pending.",
+    "baseline_note": "Previous HEAD CI failed at ANV-0006; same failure existed in main reference run 47036549408. Current HEAD not yet concluded.",
+    "baseline": "The ANV-0006 hash mismatch is identical to main reference run 47036549408; no evidence attributes it to MAN-1055 or lot 161."
   },
   "deployment": {
     "preview": {
-      "id": "dpl_3xU4ky649DqS5838jDfvqDrd3dzJ",
-      "sha": "7f6ec34cf85b4dc1727d4449cfeff7bea681d146",
-      "state": "QUEUED"
+      "id": "dpl_9nBEDsjTFSZpcbV66VjDFCT5MhNR",
+      "sha": "a3ffa7de52f1ccdff998588c319b8888783121c2",
+      "state": "QUEUED",
+      "inspector_url": "https://vercel.com/estibordo/estibordo-pscpp/9nBEDsjTFSZpcbV66VjDFCT5MhNR"
     },
     "production": {
       "id": "dpl_HkzNv6SxobosrpxCDTcK6Y57fgfX",
