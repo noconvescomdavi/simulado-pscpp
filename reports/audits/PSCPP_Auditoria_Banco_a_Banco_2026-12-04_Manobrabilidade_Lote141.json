@@ -44,23 +44,53 @@
   "source_url": "https://wwwcdn.imo.org/localresources/en/KnowledgeCentre/IndexofIMOResolutions/AssemblyDocuments/A.601(15).pdf",
   "implementation": {
     "branch": "audit/manobrabilidade-a601-man775-776-20261204",
-    "head_sha": "db6168b12c309cc0b98c1444450276ed89d68b64",
+    "head_sha": "40e04932063b9d9a6c3cadf47fd7d13cde07c942",
     "restoration_path": "data/question-restorations/manobrabilidade-fontes-lote-141-a601.json",
-    "restoration_blob_sha": "pending readback",
+    "restoration_blob_sha": "06cc0b1d961f228c458d909f093a30175d640a19",
     "loader_path": "lib/question-restorations.js",
     "loader_blob_sha": "72e381ead11fb64801b601cd82b06087b6c521fa",
-    "pr": "to be created",
+    "pr": 405,
     "main_untouched": true,
     "separate_simulado_untouched": true,
     "user_data_untouched": true,
     "activity_states_preserved": true,
-    "quarantine_reactivated": false
+    "quarantine_reactivated": false,
+    "pr_url": "https://github.com/noconvescomdavi/simulado-pscpp/pull/405"
   },
   "tests": {
     "static_review": "Two IDs found uniquely in canonical bank; both original answer keys B retained; five unique option keys A–E; single keyed alternative B maps to supported truth pattern V-F-V-F.",
-    "github_actions": "pending PR creation",
+    "github_actions": "pending first readback",
     "build_runtime_filters_http": "pending",
-    "baseline_comparison": "pending"
+    "baseline_comparison": "pending",
+    "static_readback": {
+      "ids": [
+        "MAN-775",
+        "MAN-776"
+      ],
+      "unique": true,
+      "keys": [
+        [
+          "A",
+          "B",
+          "C",
+          "D",
+          "E"
+        ],
+        [
+          "A",
+          "B",
+          "C",
+          "D",
+          "E"
+        ]
+      ],
+      "keys_unique": true,
+      "answer_exists": true,
+      "imported": true,
+      "served": true,
+      "blob": "06cc0b1d961f228c458d909f093a30175d640a19",
+      "loader_blob": "72e381ead11fb64801b601cd82b06087b6c521fa"
+    }
   },
   "other_prs": {
     "pr402": "open; separate Manobrabilidade corrections MAN-1036–MAN-1052; overlapping restoration filenames 139–141 require reconciliation before integration",
@@ -70,7 +100,7 @@
     "production_sha": "b3db0c3ddda46c7deb87ae239a0ef33f848c8341",
     "production_state": "READY",
     "production_contains_this_batch": false,
-    "preview": "pending for new branch"
+    "preview": "pending lookup"
   },
   "cumulative_progress": {
     "prior_technically_reviewed": 1644,
