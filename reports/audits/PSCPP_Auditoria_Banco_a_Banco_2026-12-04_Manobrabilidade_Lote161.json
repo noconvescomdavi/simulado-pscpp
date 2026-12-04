@@ -1,0 +1,104 @@
+{
+  "checkpoint_prefix": "PSCPP_Auditoria_Banco_a_Banco",
+  "checkpoint_version": 161,
+  "created_at": "2026-12-04T14:40:17-03:00",
+  "bank": "Manobrabilidade",
+  "repository": "noconvescomdavi/simulado-pscpp",
+  "main": {
+    "sha": "b3db0c3ddda46c7deb87ae239a0ef33f848c8341",
+    "canonical_path": "data/questions/manobrabilidade.json",
+    "canonical_blob_sha": "7d91a960b5901e1595e723d0382ddd3693616a62",
+    "records": 4089,
+    "loader_path": "lib/question-restorations.js",
+    "loader_blob_sha": "a337a1ae264aec158c7e7926e7f331070b40e4a4",
+    "catalog_path": "reports/bibliography-catalog.json",
+    "catalog_blob_sha": "2ac17757ee52cc2c9b36156f2b07f9692c5d3744"
+  },
+  "library_reconciliation": {
+    "latest_checkpoint_found": "PSCPP_Auditoria_Banco_a_Banco_2026-11-30_Manobrabilidade_Lote124.json",
+    "library_file_id": "libfile_a33b5d3453f881918d23d3e3b626c9a6",
+    "modified_at": "2026-12-01T01:53:14Z",
+    "new_library_upload": "failed: library_storage_limit_exceeded"
+  },
+  "reviewed": [
+    {
+      "id": "MAN-1055",
+      "answer_before": "E",
+      "answer_after": "E",
+      "source": "Larsson & Raven, Ship Resistance and Flow, SNAME 2010 first printing",
+      "library_file_id": "libfile_83c1469604488191bc3b4078df807934",
+      "locator": "Chapter 4 §4.1.1 Eq. (4.1), printed p.13; §4.1.2, printed pp.13–14",
+      "finding": "Original broad locator Chapters 1–8 and generic template replaced by a specific question on decomposition: viscous resistance (flat-plate friction, roughness, form effect on friction, form effect on pressure) and wave resistance (wave pattern and wave breaking).",
+      "taxonomy": "larsson-resistance::ch4 already exists in catalog",
+      "status": "corrected in restoration; pending CI/runtime/production"
+    }
+  ],
+  "duplicate_candidates": {
+    "status": "partial lexical inspection only; not full semantic approval",
+    "ids": [
+      "MAN-1001",
+      "MAN-1109",
+      "MAN-1163",
+      "MAN-1217",
+      "MAN-1271",
+      "MAN-1325",
+      "MAN-1379",
+      "MAN-1433",
+      "MAN-1487",
+      "MAN-1541",
+      "MAN-1595"
+    ],
+    "finding": "Near-template definition, explanation and distractors with context wrappers and answer permutations. MAN-1055 now tests the distinct Chapter 4 §4.1.2 decomposition. Remaining candidates pending individual review."
+  },
+  "implementation": {
+    "branch": "audit/manobrabilidade-condicoes-ensaios-lote160-20261204",
+    "pr": 406,
+    "pr_url": "https://github.com/noconvescomdavi/simulado-pscpp/pull/406",
+    "base_sha": "b3db0c3ddda46c7deb87ae239a0ef33f848c8341",
+    "head_sha": "7f6ec34cf85b4dc1727d4449cfeff7bea681d146",
+    "restoration_path": "data/question-restorations/manobrabilidade-fontes-lote-161.json",
+    "restoration_blob_sha": "8b0cc329cd9ca37eb29b42e1a383af011483f565",
+    "loader_blob_sha": "4108b5c82a15b621b93427e818ab3e8e6e218ca5",
+    "serving_chain": [
+      "lib/question-banks-source.js applies applyQuestionRestorations and applyContentEditorialRestoration",
+      "collectActiveQuestionBanks generates caderno banks and filters by activity state",
+      "scripts/generate-runtime-question-banks.mjs writes data/questions/runtime-active-banks.json",
+      "lib/question-banks.js consumes runtime-active-banks.json; SIMULADO PSCPP uses separate pscpp-exam-bank"
+    ],
+    "canonical_modified": false,
+    "catalog_modified": false,
+    "simulado_pscpp_modified": false,
+    "user_data_modified": false,
+    "history_or_activity_modified": false,
+    "quarantine_reactivated": false
+  },
+  "prs": {
+    "402": "open; requires restoration-path/hash reconciliation",
+    "404": "open; competing restoration path",
+    "405": "closed unmerged; duplicate with merged PR379",
+    "406": "open draft; contains lots 160 and 161"
+  },
+  "tests": {
+    "audit_main_question_banks": "SUCCESS run 47389992941",
+    "full_question_bank_audit": "SUCCESS run 47389994199",
+    "ci": "IN_PROGRESS run 47389993466",
+    "runtime_filters_http_smoke": "pending",
+    "baseline_note": "Previous HEAD CI failed at ANV-0006; same failure existed in main reference run 47036549408. Current HEAD not yet concluded."
+  },
+  "deployment": {
+    "preview": {
+      "id": "dpl_3xU4ky649DqS5838jDfvqDrd3dzJ",
+      "sha": "7f6ec34cf85b4dc1727d4449cfeff7bea681d146",
+      "state": "QUEUED"
+    },
+    "production": {
+      "id": "dpl_HkzNv6SxobosrpxCDTcK6Y57fgfX",
+      "sha": "b3db0c3ddda46c7deb87ae239a0ef33f848c8341",
+      "state": "READY"
+    },
+    "corrections_published": false
+  },
+  "next_batch": "Continue Manobrabilidade with MAN-1056; individually inspect the duplicate candidate family; wait for CI and preview READY, then validate runtime generation, filters, served content and HTTP smoke. Reconcile PRs 402/404/406 before merge. Do not begin Navegação em Águas Restritas until Manobrabilidade is complete and production verified.",
+  "queue_complete": false,
+  "automation_should_pause": false
+}
