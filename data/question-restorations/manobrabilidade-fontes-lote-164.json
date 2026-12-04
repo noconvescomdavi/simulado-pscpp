@@ -1,0 +1,107 @@
+{
+  "audit": {
+    "batch": "Manobrabilidade lote 164",
+    "audit_id": "PSCPP-MAN-164",
+    "reviewed_on": "2026-12-04",
+    "baseline_main_sha": "b3db0c3ddda46c7deb87ae239a0ef33f848c8341",
+    "canonical_bank_path": "data/questions/manobrabilidade.json",
+    "canonical_bank_blob_sha": "7d91a960b5901e1595e723d0382ddd3693616a62",
+    "source_files": [
+      {
+        "title": "LARSSON, Lars; RAVEN, Hoyte C. — Ship Resistance and Flow",
+        "edition": "SNAME, 2010, first printing",
+        "library_file_id": "file_00000000511c820ea31acd96d6b1771c",
+        "filename": "LARSSON C. Ship resistance and flow..pdf",
+        "evidence": [
+          "Chapter 3 §3.2, Eq. (3.11), printed p.11: Rn = UL/ν appears as the dimensionless parameter in the governing equations.",
+          "Chapter 3 §3.3.1, printed p.11: Reynolds number must be the same at model and full scales for the effect of viscosity to be correct.",
+          "Chapter 3 §3.3.2, printed pp.11–12: Reynolds, Froude and Weber requirements cannot all be satisfied simultaneously in ordinary model testing."
+        ]
+      }
+    ]
+  },
+  "questions": [
+    {
+      "id": "MAN-1058",
+      "subject": "Manobrabilidade do Navio",
+      "module": "1. Resistência do navio e métodos de obtenção",
+      "topic_code": "1.4",
+      "topic": "Número de Reynolds",
+      "difficulty": "Médio",
+      "style": "Conceitual",
+      "question": "Segundo Larsson e Raven, qual condição relativa ao número de Reynolds deve ser satisfeita em ensaios com modelos para reproduzir corretamente os efeitos da viscosidade?",
+      "options": [
+        {
+          "key": "A",
+          "text": "O número de Reynolds deve ser reduzido no modelo, pois a viscosidade deixa de influenciar o escoamento em escala reduzida."
+        },
+        {
+          "key": "B",
+          "text": "O número de Reynolds deve variar livremente, pois somente a semelhança geométrica determina a semelhança dinâmica."
+        },
+        {
+          "key": "C",
+          "text": "O número de Reynolds deve ser igual no modelo e no navio, pois essa condição reproduz corretamente os efeitos da viscosidade."
+        },
+        {
+          "key": "D",
+          "text": "O número de Reynolds deve ser substituído pelo número de Froude, que representa simultaneamente os efeitos viscosos e gravitacionais."
+        },
+        {
+          "key": "E",
+          "text": "O número de Reynolds deve ser mantido constante apenas quando não houver superfície livre, sendo irrelevante para o escoamento viscoso."
+        }
+      ],
+      "correct_answer": "C",
+      "explanation": "Larsson e Raven definem Rn = UL/ν na análise adimensional das equações de movimento (§3.2, Eq. 3.11). Na síntese dos requisitos de semelhança, afirmam que o número de Reynolds deve ser igual nas duas escalas para que o efeito da viscosidade seja corretamente reproduzido (§3.3.1). A discussão seguinte esclarece que, na prática, não é possível satisfazer simultaneamente os requisitos de Reynolds, Froude e Weber em modelos de escala geométrica menor (§3.3.2). Portanto, a alternativa C expressa o requisito teórico, não a afirmação de que ele seja sempre alcançado no ensaio.",
+      "source": {
+        "author": "LARSSON, Lars; RAVEN, Hoyte C.",
+        "title": "Ship Resistance and Flow",
+        "edition": "SNAME, 2010, first printing",
+        "locator": "Chapter 3, §3.2, Eq. (3.11), printed p.11; §3.3.1, printed p.11; practical limitation in §3.3.2, printed pp.11–12"
+      },
+      "tags": [
+        "número de Reynolds",
+        "semelhança dinâmica",
+        "semelhança viscosa",
+        "manobrabilidade",
+        "larsson-resistance",
+        "larsson-resistance::ch3"
+      ],
+      "taxonomy": {
+        "subject_id": "I",
+        "subject_slug": "manobrabilidade",
+        "bibliography_id": "larsson-resistance",
+        "chapter_id": "larsson-resistance::ch3",
+        "topic_id": "I-larsson-resistance-ch3-1-4-numero-de-reynolds",
+        "subtopic_id": null
+      },
+      "tracking": {
+        "subject_slug": "manobrabilidade",
+        "work": {
+          "id": "larsson-resistance",
+          "title": "LARSSON & RAVEN — Ship Resistance and Flow",
+          "author": "LARSSON, Lars; RAVEN, Hoyte C."
+        },
+        "chapter": {
+          "id": "larsson-resistance::ch3",
+          "number": "ch3",
+          "title": "Chapter 3 — Similarity",
+          "label": "Chapter 3 — Similarity"
+        },
+        "section": "§3.2 Eq. (3.11) and §3.3.1, printed p.11; §3.3.2, printed pp.11–12",
+        "module": "1. Resistência do navio e métodos de obtenção",
+        "topic": {
+          "id": "I-larsson-resistance-ch3-1-4-numero-de-reynolds",
+          "title": "Número de Reynolds"
+        }
+      },
+      "provenance": {
+        "audit_restore": {
+          "batch": 164,
+          "reason": "individual-primary-source-review; replaced-generic-stem-and-chapter-only-locator"
+        }
+      }
+    }
+  ]
+}
