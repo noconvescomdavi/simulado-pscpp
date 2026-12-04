@@ -1,0 +1,108 @@
+{
+  "audit": {
+    "batch": "Manobrabilidade lote 166",
+    "audit_id": "PSCPP-MAN-166",
+    "reviewed_on": "2026-12-04",
+    "baseline_main_sha": "b3db0c3ddda46c7deb87ae239a0ef33f848c8341",
+    "canonical_bank_path": "data/questions/manobrabilidade.json",
+    "canonical_bank_blob_sha": "7d91a960b5901e1595e723d0382ddd3693616a62",
+    "source_files": [
+      {
+        "title": "LARSSON, Lars; RAVEN, Hoyte C. — Ship Resistance and Flow",
+        "edition": "SNAME, 2010, first printing",
+        "library_file_id": "file_00000000511c820ea31acd96d6b1771c",
+        "filename": "LARSSON C. Ship resistance and flow..pdf",
+        "evidence": [
+          "Chapter 3 §3.3.1, printed pp.11–12: geometric similarity is required; Reynolds must match for viscous effects; Froude must match for gravity effects on the free surface; Weber for surface tension.",
+          "Chapter 3 §3.3.2, printed p.12: with a smaller geometrically similar model in the same test fluid, the model speed needed for correct Froude is lower than ship speed, while correct Reynolds and Weber require higher speed; all requirements cannot be met simultaneously in ordinary model testing.",
+          "Chapter 3 §3.3.2, printed p.12: practical solution is to satisfy Froude and correct the main errors caused by incorrect Reynolds."
+        ]
+      }
+    ]
+  },
+  "questions": [
+    {
+      "id": "MAN-1060",
+      "subject": "Manobrabilidade do Navio",
+      "module": "1. Resistência do navio e métodos de obtenção",
+      "topic_code": "1.6",
+      "topic": "Similitude de modelos",
+      "difficulty": "Difícil",
+      "style": "Conceitual",
+      "question": "Em ensaios convencionais de resistência com modelo geometricamente semelhante, menor que o navio e usando o mesmo fluido, por que não se consegue reproduzir simultaneamente os números de Reynolds e de Froude?",
+      "options": [
+        {
+          "key": "A",
+          "text": "Porque a igualdade de Reynolds exige velocidade do modelo menor que a do navio, enquanto a igualdade de Froude exige velocidade maior."
+        },
+        {
+          "key": "B",
+          "text": "Porque Reynolds e Froude dependem exclusivamente da densidade do fluido, que não pode ser alterada entre escalas."
+        },
+        {
+          "key": "C",
+          "text": "Porque a igualdade de Froude elimina a necessidade de semelhança geométrica e torna o número de Reynolds constante."
+        },
+        {
+          "key": "D",
+          "text": "Porque a igualdade de Reynolds e a de Froude são equivalentes quando modelo e navio têm a mesma forma."
+        },
+        {
+          "key": "E",
+          "text": "Porque, para a escala geométrica menor e o mesmo fluido, a velocidade necessária para igualar Froude é menor, enquanto a necessária para igualar Reynolds é maior."
+        }
+      ],
+      "correct_answer": "E",
+      "explanation": "Larsson e Raven mostram que, com o mesmo fluido e um modelo geometricamente semelhante de menor comprimento, as condições de escala entram em conflito: para igualar o número de Froude, a velocidade do modelo deve ser menor que a do navio; para igualar Reynolds, deve ser maior (§3.3.2, p.12). Assim, não é possível satisfazer simultaneamente esses requisitos no ensaio convencional. A solução prática para ensaios de resistência é preservar Froude para escalar corretamente os efeitos da gravidade e as ondas, corrigindo os principais efeitos do Reynolds não reproduzido (§3.3.2, p.12). A alternativa E expressa essa incompatibilidade.",
+      "source": {
+        "author": "LARSSON, Lars; RAVEN, Hoyte C.",
+        "title": "Ship Resistance and Flow",
+        "edition": "SNAME, 2010, first printing",
+        "locator": "Chapter 3, §3.3.1, printed pp.11–12; §3.3.2, printed p.12"
+      },
+      "tags": [
+        "similitude de modelos",
+        "número de Reynolds",
+        "número de Froude",
+        "escala geométrica",
+        "ensaios de resistência",
+        "larsson-resistance",
+        "larsson-resistance::ch3"
+      ],
+      "taxonomy": {
+        "subject_id": "I",
+        "subject_slug": "manobrabilidade",
+        "bibliography_id": "larsson-resistance",
+        "chapter_id": "larsson-resistance::ch3",
+        "topic_id": "I-larsson-resistance-ch3-1-6-similitude-de-modelos",
+        "subtopic_id": null
+      },
+      "tracking": {
+        "subject_slug": "manobrabilidade",
+        "work": {
+          "id": "larsson-resistance",
+          "title": "LARSSON & RAVEN — Ship Resistance and Flow",
+          "author": "LARSSON, Lars; RAVEN, Hoyte C."
+        },
+        "chapter": {
+          "id": "larsson-resistance::ch3",
+          "number": "ch3",
+          "title": "Chapter 3 — Similarity",
+          "label": "Chapter 3 — Similarity"
+        },
+        "section": "§3.3.1, printed pp.11–12; §3.3.2, printed p.12",
+        "module": "1. Resistência do navio e métodos de obtenção",
+        "topic": {
+          "id": "I-larsson-resistance-ch3-1-6-similitude-de-modelos",
+          "title": "Similitude de modelos"
+        }
+      },
+      "provenance": {
+        "audit_restore": {
+          "batch": 166,
+          "reason": "individual-primary-source-review; replaced-generic-stem-implausible-distractors-and-chapter-only-locator"
+        }
+      }
+    }
+  ]
+}
