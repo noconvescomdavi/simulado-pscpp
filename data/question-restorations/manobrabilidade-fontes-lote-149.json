@@ -1,0 +1,65 @@
+{
+  "schema_version": "1.0",
+  "bank": "manobrabilidade",
+  "audit_batch": 149,
+  "source": "Lewis, Principles of Naval Architecture, Volume III, Chapter IX §12.2",
+  "questions": [
+    {
+      "id": "MAN-1633",
+      "question": "Segundo Lewis, em Principles of Naval Architecture, Volume III, Chapter IX, §12.2, quais fatores fazem aumentar diretamente os efeitos de um dado vento sobre o navio?",
+      "options": [
+        {
+          "key": "A",
+          "text": "A área molhada do casco, a distância vertical entre a quilha e o centro de gravidade e o coeficiente de resistência ao avanço."
+        },
+        {
+          "key": "B",
+          "text": "A área acima da linha-d'água, a distância entre o centro da área lateral e o centro de gravidade longitudinal (LCG), e os coeficientes de arrasto aerodinâmico."
+        },
+        {
+          "key": "C",
+          "text": "A área do leme, o diâmetro do hélice e a profundidade da água sob a quilha."
+        },
+        {
+          "key": "D",
+          "text": "O deslocamento, a altura metacêntrica transversal e a amplitude das ondas incidentes."
+        },
+        {
+          "key": "E",
+          "text": "A velocidade sobre o fundo, o ângulo de deriva da corrente e a largura do canal."
+        }
+      ],
+      "correct_answer": "B",
+      "explanation": "O §12.2 afirma que os efeitos de um dado vento aumentam em razão direta de três fatores: área acima da água, distância do centro da área lateral ao LCG e coeficientes de arrasto aerodinâmico. A troca por área molhada e parâmetros de estabilidade em A não corresponde aos fatores enumerados; C mistura elementos de propulsão, governo e folga sob a quilha; D introduz deslocamento, GM e ondas, que não compõem a relação indicada; E mistura velocidade sobre o fundo e corrente, não os fatores aerodinâmicos listados. O texto também modela forças aerodinâmicas de surge e sway e momento de guinada a partir das componentes da velocidade relativa do vento. Esta questão cobra especificamente os fatores geométricos/aerodinâmicos de amplificação, e não apenas a existência de força e momento por vento.",
+      "source": {
+        "author": "LEWIS, Edward V. (ed.)",
+        "title": "Principles of Naval Architecture, Second Revision, Volume III — Motions in Waves and Controllability",
+        "edition": "Second Revision (third edition), first printing November 1989",
+        "locator": "Chapter IX — Controllability, §12.2 Dynamic Behavior in Wind, p.269"
+      },
+      "provenance": {
+        "method": "individual-primary-source-audit",
+        "audit_batch": "Manobrabilidade lote 149",
+        "source_library_file": "Lewis E.V. Principles of Naval Architecture Second Revision Volume III, 1988.pdf",
+        "source_url": "Google Drive/Biblioteca: libfile_a1e618858e888191ad2c56aa36d4ad01"
+      },
+      "validation": {
+        "source_verified": true,
+        "key_verified": true,
+        "unique_answer_checked": true,
+        "duplicate_checked": true,
+        "verified_locator": true,
+        "verified_on": "2026-12-03",
+        "review": "O enunciado foi diferenciado de MAN-815: MAN-815 aborda qualitativamente força/momento em função de velocidade relativa, direção e áreas expostas; MAN-1633 passa a cobrar os três fatores explicitamente enumerados no §12.2. Cinco alternativas mutuamente distintas; somente B reproduz os três fatores da fonte."
+      },
+      "taxonomy": {
+        "subject_id": "I",
+        "subject_slug": "manobrabilidade",
+        "bibliography_id": "pna-v3",
+        "chapter_id": "pna-v3::ch9-s12",
+        "topic_id": "I-pna-v3-ch9-s12-wind-effects",
+        "subtopic_id": "ch9-s12-2-dynamic-behavior-in-wind"
+      }
+    }
+  ]
+}

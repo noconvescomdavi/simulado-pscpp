@@ -1,0 +1,310 @@
+{
+  "audit": {
+    "batch": "Manobrabilidade lote 143",
+    "audit_id": "PSCPP-MAN-143",
+    "reviewed_on": "2026-12-03",
+    "baseline_main_sha": "b3db0c3ddda46c7deb87ae239a0ef33f848c8341",
+    "canonical_bank_path": "data/questions/manobrabilidade.json",
+    "canonical_bank_blob_sha": "7d91a960b5901e1595e723d0382ddd3693616a62",
+    "restoration_loader_path": "lib/question-restorations.js",
+    "baseline_loader_blob_sha": "a337a1ae264aec158c7e7926e7f331070b40e4a4",
+    "source_files": [
+      {
+        "title": "IMO Resolution MSC.137(76) — Standards for Ship Manoeuvrability",
+        "edition": "adopted 4 December 2002",
+        "url": "https://wwwcdn.imo.org/localresources/en/KnowledgeCentre/IndexofIMOResolutions/MSCResolutions/MSC.137%2876%29.pdf",
+        "checked_locators": [
+          "Annex §4.2.3, printed p.3 / PDF p.4 (referência histórica da revisão, não mais usada nas questões finais)",
+          "Annex §4.2.4, printed p.3 / PDF p.4 (referência histórica da revisão, não mais usada nas questões finais)",
+          "Annex §4.2.9, printed p.4 / PDF p.5",
+          "Annex §5.3.1, printed p.5 / PDF p.6",
+          "Annex §5.3.3.1, printed p.5 / PDF p.6"
+        ]
+      }
+    ],
+    "records": [
+      {
+        "id": "MAN-1624",
+        "answer_before": "D",
+        "answer_after": "D",
+        "result": "reviewed-and-reframed-to-distinct-assessment-objective",
+        "primary_locator": "Annex 6, §5.3.1, printed p.5 (official IMO PDF p.6)",
+        "source_evidence": "O limite normativo para advance é 4,5 L na turning circle manoeuvre. O item agora cobra o critério de aceitação, enquanto MAN-190 cobra a definição geométrica. A alternativa D é única."
+      },
+      {
+        "id": "MAN-1625",
+        "answer_before": "E",
+        "answer_after": "E",
+        "result": "reviewed-and-reframed-to-distinct-assessment-objective",
+        "primary_locator": "Annex 6, §5.3.1, printed p.5 (official IMO PDF p.6)",
+        "source_evidence": "O limite normativo para tactical diameter é 5 L. O item agora cobra o critério de aceitação, enquanto MAN-191 cobra a definição geométrica. A alternativa E é única."
+      },
+      {
+        "id": "MAN-1626",
+        "answer_before": "A",
+        "answer_after": "A",
+        "result": "reviewed-and-reframed-to-distinct-assessment-objective",
+        "primary_locator": "Annex 6, §4.2.9, printed p.4 (official IMO PDF p.5)",
+        "source_evidence": "O ensaio 20°/20° reutiliza o procedimento 10°/10° substituindo ambos os ângulos por 20°. A avaliação distingue-se da definição geral (MAN-329) e do primeiro execute no ensaio 10°/10° (MAN-202)."
+      },
+      {
+        "id": "MAN-1627",
+        "answer_before": "B",
+        "answer_after": "B",
+        "result": "reviewed-and-reframed-to-distinct-assessment-objective",
+        "primary_locator": "Annex 6, §5.3.3.1, printed p.5 (official IMO PDF p.6)",
+        "source_evidence": "Para L/V=15 s, aplica-se (5 + 1/2(L/V))° = 12,5°. O item cobra cálculo do limite do primeiro overshoot, não a definição (MAN-330) nem o evento do segundo execute (MAN-203)."
+      }
+    ],
+    "limits": [
+      "Comparação semântica integral com todos os 4.089 itens permanece pendente.",
+      "Nenhuma alteração no banco canônico; correções permanecem na restauração conectada ao loader.",
+      "Runtime, filtros, build completo e HTTP smoke ainda precisam de homologação.",
+      "Os seis pares candidatos foram diferenciados por objetivo: MAN-1624/190 (critério vs definição); MAN-1625/191 (critério vs definição); MAN-1626/329 (ensaio 20/20 vs definição geral) e MAN-1626/202 (ensaio 20/20 vs first execute 10/10); MAN-1627/330 (cálculo de limite vs definição) e MAN-1627/203 (cálculo de limite vs second execute). A diferenciação local foi conferida nos dez registros; não equivale a varredura semântica exaustiva do banco."
+    ],
+    "duplicate_review": {
+      "status": "candidate-pairs-reviewed-and-differentiated",
+      "pairs": [
+        {
+          "ids": [
+            "MAN-1624",
+            "MAN-190"
+          ],
+          "distinction": "critério máximo de advance (4,5 L) vs definição geométrica"
+        },
+        {
+          "ids": [
+            "MAN-1625",
+            "MAN-191"
+          ],
+          "distinction": "critério máximo de tactical diameter (5 L) vs definição geométrica"
+        },
+        {
+          "ids": [
+            "MAN-1626",
+            "MAN-329"
+          ],
+          "distinction": "procedimento 20°/20° vs definição geral do zig-zag"
+        },
+        {
+          "ids": [
+            "MAN-1626",
+            "MAN-202"
+          ],
+          "distinction": "procedimento 20°/20° vs first execute 10°/10°"
+        },
+        {
+          "ids": [
+            "MAN-1627",
+            "MAN-330"
+          ],
+          "distinction": "cálculo do limite normativo do first overshoot vs definição de overshoot"
+        },
+        {
+          "ids": [
+            "MAN-1627",
+            "MAN-203"
+          ],
+          "distinction": "cálculo do limite normativo vs evento do second execute"
+        }
+      ],
+      "decision": "Objetivos de avaliação distintos após revisão individual dos registros candidatos. Mantidos os quatro IDs e gabaritos originais."
+    }
+  },
+  "schema_version": "1.0.0",
+  "subject": "manobrabilidade",
+  "questions": [
+    {
+      "id": "MAN-1624",
+      "question": "Segundo a IMO MSC.137(76), qual é o limite do avanço em uma curva de giro para que a capacidade de guinada seja considerada satisfatória?",
+      "options": [
+        {
+          "key": "A",
+          "text": "O avanço não deve exceder 2,5 comprimentos do navio."
+        },
+        {
+          "key": "B",
+          "text": "O avanço não deve exceder 3,0 comprimentos do navio."
+        },
+        {
+          "key": "C",
+          "text": "O avanço não deve exceder 4,0 comprimentos do navio."
+        },
+        {
+          "key": "D",
+          "text": "O avanço não deve exceder 4,5 comprimentos do navio."
+        },
+        {
+          "key": "E",
+          "text": "O avanço não deve exceder 5,0 comprimentos do navio."
+        }
+      ],
+      "correct_answer": "D",
+      "explanation": "A MSC.137(76), Anexo §5.3.1, estabelece que o avanço não deve exceder 4,5 L e que o diâmetro tático não deve exceder 5 L na manobra de curva de giro. A alternativa D apresenta o limite específico do avanço. O item avalia o critério de aceitação, não a definição geométrica de avanço cobrada em MAN-190.",
+      "source": {
+        "author": "International Maritime Organization (IMO)",
+        "title": "Standards for Ship Manoeuvrability",
+        "edition": "Resolution MSC.137(76), adopted 4 December 2002",
+        "locator": "Annex 6, §5.3.1, printed p.5 (official IMO PDF p.6)"
+      },
+      "provenance": {
+        "method": "individual-source-audit",
+        "audit_batch": "Manobrabilidade lote 143",
+        "source_url": "https://wwwcdn.imo.org/localresources/en/KnowledgeCentre/IndexofIMOResolutions/MSCResolutions/MSC.137%2876%29.pdf"
+      },
+      "validation": {
+        "source_verified": true,
+        "key_verified": true,
+        "unique_answer_checked": true,
+        "duplicate_checked": true,
+        "verified_locator": true,
+        "verified_on": "2026-12-03",
+        "review": "Revisão individual refeita contra o texto oficial da IMO; objetivo de avaliação diferenciado dos itens candidatos; ID e gabarito original preservados."
+      }
+    },
+    {
+      "id": "MAN-1625",
+      "question": "Na avaliação da capacidade de giro segundo a IMO MSC.137(76), qual limite máximo é estabelecido para o diâmetro tático?",
+      "options": [
+        {
+          "key": "A",
+          "text": "3,0 L."
+        },
+        {
+          "key": "B",
+          "text": "3,5 L."
+        },
+        {
+          "key": "C",
+          "text": "4,0 L."
+        },
+        {
+          "key": "D",
+          "text": "4,5 L."
+        },
+        {
+          "key": "E",
+          "text": "5,0 L."
+        }
+      ],
+      "correct_answer": "E",
+      "explanation": "A MSC.137(76), Anexo §5.3.1, estabelece que o diâmetro tático não deve exceder cinco comprimentos do navio (5 L). A alternativa E corresponde ao critério normativo. MAN-191 aborda a definição da grandeza; este item cobra o limite de aceitação.",
+      "source": {
+        "author": "International Maritime Organization (IMO)",
+        "title": "Standards for Ship Manoeuvrability",
+        "edition": "Resolution MSC.137(76), adopted 4 December 2002",
+        "locator": "Annex 6, §5.3.1, printed p.5 (official IMO PDF p.6)"
+      },
+      "provenance": {
+        "method": "individual-source-audit",
+        "audit_batch": "Manobrabilidade lote 143",
+        "source_url": "https://wwwcdn.imo.org/localresources/en/KnowledgeCentre/IndexofIMOResolutions/MSCResolutions/MSC.137%2876%29.pdf"
+      },
+      "validation": {
+        "source_verified": true,
+        "key_verified": true,
+        "unique_answer_checked": true,
+        "duplicate_checked": true,
+        "verified_locator": true,
+        "verified_on": "2026-12-03",
+        "review": "Revisão individual refeita contra o texto oficial da IMO; objetivo de avaliação diferenciado dos itens candidatos; ID e gabarito original preservados."
+      }
+    },
+    {
+      "id": "MAN-1626",
+      "question": "Como a IMO MSC.137(76) adapta o procedimento do ensaio de zigue-zague 10°/10° para o ensaio 20°/20°?",
+      "options": [
+        {
+          "key": "A",
+          "text": "Usam-se ângulos de leme de 20° e desvios de proa de 20° como gatilhos das inversões, mantendo-se a sequência do procedimento 10°/10°."
+        },
+        {
+          "key": "B",
+          "text": "Usam-se 20° de leme, mas as inversões continuam ocorrendo a cada desvio de proa de 10°."
+        },
+        {
+          "key": "C",
+          "text": "Usam-se desvios de proa de 20°, mantendo-se o leme em 10° para ambos os bordos."
+        },
+        {
+          "key": "D",
+          "text": "Aplica-se 20° de leme uma única vez e encerra-se o ensaio após a primeira ultrapassagem do rumo."
+        },
+        {
+          "key": "E",
+          "text": "Substitui-se o ensaio por uma curva de giro com 35° de leme."
+        }
+      ],
+      "correct_answer": "A",
+      "explanation": "O Anexo §4.2.9 determina que o ensaio 20°/20° segue o procedimento descrito em §4.2.6, substituindo os ângulos de leme de 10° e os desvios de proa de 10° por 20°, respectivamente. A alternativa A mantém a sequência alternada e aplica corretamente os dois valores. MAN-329 cobra a definição geral do ensaio de zigue-zague e MAN-202 o primeiro execute do ensaio 10°/10°.",
+      "source": {
+        "author": "International Maritime Organization (IMO)",
+        "title": "Standards for Ship Manoeuvrability",
+        "edition": "Resolution MSC.137(76), adopted 4 December 2002",
+        "locator": "Annex 6, §4.2.9, printed p.4 (official IMO PDF p.5)"
+      },
+      "provenance": {
+        "method": "individual-source-audit",
+        "audit_batch": "Manobrabilidade lote 143",
+        "source_url": "https://wwwcdn.imo.org/localresources/en/KnowledgeCentre/IndexofIMOResolutions/MSCResolutions/MSC.137%2876%29.pdf"
+      },
+      "validation": {
+        "source_verified": true,
+        "key_verified": true,
+        "unique_answer_checked": true,
+        "duplicate_checked": true,
+        "verified_locator": true,
+        "verified_on": "2026-12-03",
+        "review": "Revisão individual refeita contra o texto oficial da IMO; objetivo de avaliação diferenciado dos itens candidatos; ID e gabarito original preservados."
+      }
+    },
+    {
+      "id": "MAN-1627",
+      "question": "Em um ensaio de zigue-zague 10°/10°, um navio tem L = 180 m e velocidade de ensaio V = 12 m/s. Qual é o limite do primeiro ângulo de sobressinal calculado pelo critério da IMO MSC.137(76)?",
+      "options": [
+        {
+          "key": "A",
+          "text": "10,0°."
+        },
+        {
+          "key": "B",
+          "text": "12,5°."
+        },
+        {
+          "key": "C",
+          "text": "15,0°."
+        },
+        {
+          "key": "D",
+          "text": "20,0°."
+        },
+        {
+          "key": "E",
+          "text": "25,0°."
+        }
+      ],
+      "correct_answer": "B",
+      "explanation": "Calcula-se L/V = 180/12 = 15 s. Para L/V entre 10 s e menos de 30 s, o Anexo §5.3.3.1 estabelece o limite (5 + 1/2 × L/V) graus. Logo, 5 + 7,5 = 12,5°. A alternativa B é a única correta. O item avalia a aplicação numérica do critério; MAN-330 define o conceito geral de overshoot e MAN-203 trata do segundo execute.",
+      "source": {
+        "author": "International Maritime Organization (IMO)",
+        "title": "Standards for Ship Manoeuvrability",
+        "edition": "Resolution MSC.137(76), adopted 4 December 2002",
+        "locator": "Annex 6, §5.3.3.1, printed p.5 (official IMO PDF p.6)"
+      },
+      "provenance": {
+        "method": "individual-source-audit",
+        "audit_batch": "Manobrabilidade lote 143",
+        "source_url": "https://wwwcdn.imo.org/localresources/en/KnowledgeCentre/IndexofIMOResolutions/MSCResolutions/MSC.137%2876%29.pdf"
+      },
+      "validation": {
+        "source_verified": true,
+        "key_verified": true,
+        "unique_answer_checked": true,
+        "duplicate_checked": true,
+        "verified_locator": true,
+        "verified_on": "2026-12-03",
+        "review": "Revisão individual refeita contra o texto oficial da IMO; objetivo de avaliação diferenciado dos itens candidatos; ID e gabarito original preservados."
+      }
+    }
+  ]
+}

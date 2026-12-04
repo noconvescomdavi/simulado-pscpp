@@ -1,0 +1,110 @@
+{
+  "checkpoint_prefix": "PSCPP_Auditoria_Banco_a_Banco",
+  "saved_at": "2026-12-03T20:36:35-03:00",
+  "repository": "noconvescomdavi/simulado-pscpp",
+  "bank": "Manobrabilidade",
+  "lot": 148,
+  "version_reconciliation": {
+    "main_sha": "b3db0c3ddda46c7deb87ae239a0ef33f848c8341",
+    "canonical_bank_path": "data/questions/manobrabilidade.json",
+    "canonical_bank_blob_sha": "7d91a960b5901e1595e723d0382ddd3693616a62",
+    "canonical_question_count": 4089,
+    "branch": "audit/manobrabilidade-lote-139-track-reach-20261203",
+    "branch_latest_commit": "c16798590201bd8f5b6d556114ce2d26f3355daa",
+    "serving_loader_path": "lib/question-restorations.js",
+    "loader_blob_sha": "a0b2f90936c335dfe70f9384179af4f2e8b64618",
+    "override_path": "data/question-restorations/manobrabilidade-fontes-lote-148.json",
+    "pull_request": 402,
+    "pull_request_url": "https://github.com/noconvescomdavi/simulado-pscpp/pull/402",
+    "merge_status": "OPEN_NOT_MERGED"
+  },
+  "scope": {
+    "technically_corrected": [
+      "MAN-1632"
+    ],
+    "reviewed_not_approved": [
+      "MAN-1630",
+      "MAN-1631"
+    ],
+    "pending_individual_review": [
+      "MAN-1633",
+      "MAN-1635",
+      "MAN-1636",
+      "MAN-1637",
+      "MAN-1638",
+      "MAN-1639",
+      "MAN-1640"
+    ],
+    "prior_corrected_in_branch": [
+      "MAN-1624",
+      "MAN-1625",
+      "MAN-1626",
+      "MAN-1627",
+      "MAN-1628",
+      "MAN-1629",
+      "MAN-1634"
+    ],
+    "no_user_data_changed": true,
+    "canonical_bank_changed": false,
+    "separate_simulado_pscpp_bank_changed": false,
+    "quarantined_questions_reactivated": false
+  },
+  "evidence_by_id": {
+    "MAN-1632": {
+      "status": "CORRIGIDA_VERIFICADA",
+      "previous_answer": "B",
+      "new_answer": "C",
+      "source": "IMO Resolution MSC.137(76), Annex 6",
+      "locator": "§5.2.1–5.2.4, Annex 6 p.4",
+      "evidence": "Ensaios para ambos os bordos; águas profundas e irrestritas; ambiente calmo; plena carga (calado de verão), quilha plana; aproximação estabilizada na velocidade de ensaio.",
+      "source_url": "https://wwwcdn.imo.org/localresources/en/KnowledgeCentre/IndexofIMOResolutions/MSCResolutions/MSC.137%2876%29.pdf#page=5",
+      "validation": "Cinco alternativas distintas; C é a única que reúne cumulativamente os requisitos; cada distrator omite ou altera condição normativa.",
+      "taxonomy": "msc137::annex6 / I-msc137-annex6-5-2-condicoes-ensaios"
+    },
+    "MAN-1630": {
+      "status": "PENDENTE_REVISAO",
+      "reason": "Sobreposição conceitual com MAN-489; a questão atual reúne quatro conceitos em assertivas e não diferencia suficientemente o objetivo."
+    },
+    "MAN-1631": {
+      "status": "BLOQUEADA_FONTE",
+      "reason": "A referência MSC.137(76) não fundamenta a alegação específica sobre efetividade do leme a ré; PNA §10.1 não comprova essa alegação tal como formulada."
+    }
+  },
+  "implementation": {
+    "new_override": "data/question-restorations/manobrabilidade-fontes-lote-148.json",
+    "loader_import_added": true,
+    "loader_map_added": true,
+    "ids_preserved": true,
+    "activity_state_preserved": true,
+    "student_history_compatibility": "ID original preservado; sem alteração de dados de aluno."
+  },
+  "tests": {
+    "source_and_answer_review": "MAN-1632 cotejada diretamente com IMO MSC.137(76) §5.2.1–5.2.4.",
+    "structural_tests": "Não executados nesta rodada; dependem de GitHub Actions após o commit.",
+    "audit_workflows_last_observed": {
+      "audit_main": "SUCCESS",
+      "full_bank_audit": "SUCCESS",
+      "ci": "FAILURE"
+    },
+    "historical_ci_failure": "ANV-0006 / test:notebook-complete-stems previamente reportado como falha de base; precisa confirmar no SHA atual e comparar com main atual.",
+    "runtime_filters_http_smoke": "PENDENTES",
+    "semantic_global_duplicate_review": "PENDENTE"
+  },
+  "deployment": {
+    "last_verified_preview": "dpl_4aWzmAUKdrYATuNqXAPJ2d8LhZsR",
+    "last_verified_preview_sha": "12c599ccb501c838e4a3523508896588990a94b5",
+    "last_verified_preview_state": "READY",
+    "latest_correction_sha": "c16798590201bd8f5b6d556114ce2d26f3355daa",
+    "latest_correction_deployment": "NOT_YET_VERIFIED",
+    "production_sha": "b3db0c3ddda46c7deb87ae239a0ef33f848c8341",
+    "production_contains_correction": false
+  },
+  "next_batch": [
+    "Resolver MAN-1630 com comparação semântica a MAN-489",
+    "Localizar fonte primária para MAN-1631 ou reformular sem extrapolação",
+    "Revisar individualmente MAN-1633 e MAN-1635–MAN-1637",
+    "Verificar CI e preview para c1679859",
+    "Executar testes de carregamento, filtros e conteúdo servido antes de qualquer merge"
+  ],
+  "notes": "Biblioteca search/list não retornou checkpoints Lote 146/147; o último checkpoint persistente localizado foi Lote 130. Arquivos Lote 146/147 existem na branch/PR e anexos desta conversa, mas não foram confirmados como arquivos da Library."
+}

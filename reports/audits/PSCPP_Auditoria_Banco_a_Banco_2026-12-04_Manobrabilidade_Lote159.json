@@ -1,0 +1,125 @@
+{
+  "checkpoint_prefix": "PSCPP_Auditoria_Banco_a_Banco",
+  "schema_version": 1,
+  "created_at": "2026-12-04T07:35:51-03:00",
+  "bank": "Manobrabilidade",
+  "batch": 159,
+  "main_sha": "b3db0c3ddda46c7deb87ae239a0ef33f848c8341",
+  "canonical": {
+    "path": "data/questions/manobrabilidade.json",
+    "blob_sha": "7d91a960b5901e1595e723d0382ddd3693616a62",
+    "records": 4089,
+    "modified": false
+  },
+  "catalogue": {
+    "path": "reports/bibliography-catalog.json",
+    "entry": "msc1228::s3",
+    "change_required": false
+  },
+  "branch": {
+    "name": "audit/manobrabilidade-lote-139-track-reach-20261203",
+    "head_after_report": "ad74fdcd4d6333b5c4a60eef90c6d0bed9b3240e"
+  },
+  "pr": {
+    "number": 402,
+    "url": "https://github.com/noconvescomdavi/simulado-pscpp/pull/402",
+    "state": "open",
+    "merged": false
+  },
+  "reviewed_ids": [
+    "MAN-1643"
+  ],
+  "corrected_ids": [
+    "MAN-1643"
+  ],
+  "evidence_by_id": {
+    "MAN-1643": {
+      "answer_before": "C",
+      "answer_after": "C",
+      "source": "IMO MSC.1/Circ.1228, 11 Jan 2007, Annex §3.2, printed Annex p.3 / official PDF p.4",
+      "source_url": "https://wwwcdn.imo.org/localresources/en/OurWork/Safety/Documents/Stability/MSC.1-CIRC.1228.pdf#page=4",
+      "finding": "Generic/malformed stem and vague distractors; rewritten to test coincidence/near-coincidence of natural roll period and wave encounter period, distinguishing synchronous from parametric rolling.",
+      "preserved": [
+        "ID",
+        "gabarito C",
+        "topic_code 6.49",
+        "módulo",
+        "estado de atividade"
+      ],
+      "unique_answer": true
+    },
+    "MAN-1630": {
+      "batch": 156,
+      "status": "inherited from prior checkpoint; not re-reviewed this run",
+      "answer": "E",
+      "source": "IMO MSC.137(76), Annex 6 §5.3.1"
+    },
+    "MAN-1631": {
+      "batch": 157,
+      "status": "inherited from prior checkpoint; not re-reviewed this run",
+      "answer_before": "A",
+      "answer_after": "B",
+      "source": "Crenshaw, Naval Shiphandling, 4th ed. (1975), Chapter 2, Backing, p.25"
+    },
+    "MAN-1642": {
+      "batch": 158,
+      "status": "inherited from prior checkpoint; restoration re-read",
+      "answer": "B",
+      "source": "IMO MSC.1/Circ.1228, Annex §4.2.1, printed p.5 / PDF p.6"
+    }
+  },
+  "files": {
+    "restoration": {
+      "path": "data/question-restorations/manobrabilidade-fontes-lote-159.json",
+      "commit": "ba10da2ee3d9788bc499548a11343fb999d16a5d"
+    },
+    "loader": {
+      "path": "lib/question-restorations.js",
+      "blob_sha": "8280a4b734147272b20789fc0cae73310a037225",
+      "commit": "ee069cef4882335f610743ea49f803b85557d171"
+    },
+    "report": {
+      "path": "reports/audits/PSCPP_Auditoria_Banco_a_Banco_2026-12-04_Manobrabilidade_Lote159.md",
+      "commit": "ad74fdcd4d6333b5c4a60eef90c6d0bed9b3240e"
+    }
+  },
+  "tests": {
+    "previous_head": "38b0574cd3d51094960fb5bcbae2cb53d0a2fefb",
+    "ci_run": 47309223585,
+    "ci": "FAILURE at Complete assertion stems and shared component regression: ANV-0006 actual 6851ac73729f9fba2729b6a493534e40acdc19a5f83ef9408943a46460cc811f; expected 14b37be7dffcce990bed8f600c47de482e012ee7eb0e7d510d4a068326940454. Same mismatch was documented on main baseline run 47036549408.",
+    "audit_main_question_banks": "SUCCESS",
+    "full_question_bank_audit": "SUCCESS",
+    "new_head_checks": "not yet observed",
+    "runtime_build": "pending",
+    "filters": "pending",
+    "http_smoke": "pending"
+  },
+  "deployment": {
+    "preview_previous_head": {
+      "id": "dpl_7S4TfSoN3LXQcB5VNLH1dxiUd7Z9",
+      "sha": "38b0574cd3d51094960fb5bcbae2cb53d0a2fefb",
+      "state": "READY"
+    },
+    "preview_new_head": "not yet observed",
+    "production": {
+      "id": "dpl_HkzNv6SxobosrpxCDTcK6Y57fgfX",
+      "sha": "b3db0c3ddda46c7deb87ae239a0ef33f848c8341",
+      "state": "READY",
+      "contains_batch_159": false
+    }
+  },
+  "protections": {
+    "canonical_bank_modified": false,
+    "separate_simulado_pscpp_modified": false,
+    "student_data_modified": false,
+    "student_history_modified": false,
+    "activity_states_modified": false,
+    "quarantined_questions_reactivated": false,
+    "merge": "not performed; required CI/runtime/filter/HTTP validations incomplete"
+  },
+  "library": {
+    "upload_status": "library_storage_limit_exceeded",
+    "latest_specific_checkpoint_found": "Lote95 in search results; older than GitHub checkpoints; no newer file found in /PSCPP_Auditoria/Checkpoints listing"
+  },
+  "next_batch": "Continue Manobrabilidade. Observe checks and preview for new HEAD, validate build/runtime, filters and HTTP smoke; then review next pending IDs individually. Do not start Navegação em Águas Restritas until Manobrabilidade is complete."
+}

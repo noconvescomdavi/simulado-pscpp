@@ -1,0 +1,108 @@
+{
+  "checkpoint_prefix": "PSCPP_Auditoria_Banco_a_Banco",
+  "schema_version": 1,
+  "created_at": "2026-12-04T03:41:18-03:00",
+  "bank": "Manobrabilidade",
+  "batch": 155,
+  "base_main_sha": "b3db0c3ddda46c7deb87ae239a0ef33f848c8341",
+  "canonical": {
+    "path": "data/questions/manobrabilidade.json",
+    "blob_sha": "7d91a960b5901e1595e723d0382ddd3693616a62",
+    "records": 4089,
+    "modified": false
+  },
+  "reconciliation": {
+    "pr": 402,
+    "branch": "audit/manobrabilidade-lote-139-track-reach-20261203",
+    "previous_head": "1bfd521d4380dd961695d6422d86d5e3716094f5",
+    "base": "main",
+    "open": true,
+    "merge_commit_sha": null,
+    "latest_confirmed_library_checkpoint": "PSCPP_Auditoria_Banco_a_Banco_2026-11-30_Manobrabilidade_Lote125.json",
+    "github_checkpoints_through_batch": 154
+  },
+  "reviewed_ids": [
+    "MAN-1641"
+  ],
+  "corrected_ids": [
+    "MAN-1641"
+  ],
+  "pending_ids": [
+    "MAN-1630",
+    "MAN-1631"
+  ],
+  "evidence_by_id": {
+    "MAN-1641": {
+      "original_answer": "A",
+      "preserved_answer": "A",
+      "defect": "Enunciado artificial e distratores genéricos; justificativa não separava a condição de surf-riding dos fenômenos próximos.",
+      "correction": "Enunciado e cinco alternativas reconstruídos para testar a condição de surf-riding na face dianteira íngreme de onda alta em mar de popa/alheta, distinguindo redução de estabilidade, balanço síncrono, balanço paramétrico e broaching-to.",
+      "source": "IMO MSC.1/Circ.1228, 11 Jan 2007, Annex §3.1.1, printed Annex p.3, Library PDF p.5.",
+      "source_library_file": "Livro 10 - REVISED GUIDANCE TO THE MASTER FOR AVOIDING DANGEROUS.pdf",
+      "source_file_id": "file_00000000ba5c820ea856e3720ef7b5f2",
+      "catalog_entry": "msc1228 / section s3 — reports/bibliography-catalog.json",
+      "distinction": "MAN-1641 cobra a condição inicial de aceleração/captura na onda; MAN-1642 cobra a guinada súbita e banda inesperada do broaching-to."
+    },
+    "MAN-1630": {
+      "status": "pending",
+      "reason": "Sobreposição material com MAN-489 (assertivas sobre avanço, overshoot, curva de giro e zig-zag); necessita redefinição de objetivo ou consolidação, sem alterar IDs/histórico sem decisão técnica."
+    },
+    "MAN-1631": {
+      "status": "pending",
+      "reason": "MSC.137(76) não sustenta a afirmação sobre alteração de escoamento e efetividade do leme em movimento a ré; PNA III §10.1 não comprova a alegação específica. Exige fonte adequada."
+    }
+  },
+  "files": {
+    "restoration": "data/question-restorations/manobrabilidade-fontes-lote-155.json",
+    "restoration_blob_sha": "(read-back pending)",
+    "restoration_commit": "16ba11b822a4eea6e9b54b74228a986afa04d489",
+    "loader": "lib/question-restorations.js",
+    "loader_blob_sha": "808a1210e9436943e4a203b645b1b871f1504021",
+    "loader_commit": "46479f0246987d2e13698407e9ed615baa65197f"
+  },
+  "validation": {
+    "source_read_directly": true,
+    "canonical_bank_read_and_hash_reconciled": true,
+    "item_id_preserved": true,
+    "answer_preserved": "A",
+    "options": 5,
+    "unique_option_keys": 5,
+    "correct_answer_present": true,
+    "catalog_section_confirmed": true,
+    "loader_import_and_map_written": true,
+    "github_readback": "pending",
+    "runtime_build": "pending",
+    "filters": "pending",
+    "http_smoke": "pending",
+    "duplicate_review": "targeted differentiation with MAN-1642; global semantic audit not complete"
+  },
+  "ci": {
+    "head_sha": "pending after checkpoint commit",
+    "audit_main_question_banks": "pending",
+    "full_question_bank_audit": "pending",
+    "ci": "previous HEAD 1bfd521d failure on ANV-0006; must compare new HEAD and main baseline; not treated as newly introduced"
+  },
+  "deployment": {
+    "project": "estibordo-pscpp",
+    "previous_head_preview": {
+      "deployment_id": "dpl_G5KbaHUVMLmgJoQtqZikfkbd7VyL",
+      "state": "READY",
+      "sha": "1bfd521d4380dd961695d6422d86d5e3716094f5"
+    },
+    "production": {
+      "sha": "b3db0c3ddda46c7deb87ae239a0ef33f848c8341",
+      "state": "READY",
+      "contains_batch_155": false
+    },
+    "new_head_preview": "pending"
+  },
+  "protections": {
+    "merge": "blocked until required checks, runtime, filters, smoke and semantic duplicate review are resolved",
+    "canonical_bank_unchanged": true,
+    "student_data_unchanged": true,
+    "activity_states_unchanged": true,
+    "separate_simulado_pscpp_bank_unchanged": true,
+    "quarantine_reactivated": false
+  },
+  "next_batch": "Continuar exclusivamente Manobrabilidade: resolver MAN-1630 e MAN-1631; depois próximo ID elegível. Primeiro reconciliar read-back, workflows e preview do lote 155."
+}

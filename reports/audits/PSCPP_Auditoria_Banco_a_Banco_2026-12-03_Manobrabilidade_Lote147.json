@@ -1,0 +1,157 @@
+{
+  "prefixo": "PSCPP_Auditoria_Banco_a_Banco",
+  "data": "2026-12-03",
+  "rodada": 11,
+  "banco_ativo": "Manobrabilidade",
+  "main": {
+    "sha": "b3db0c3ddda46c7deb87ae239a0ef33f848c8341",
+    "canonical_path": "data/questions/manobrabilidade.json",
+    "blob_sha": "7d91a960b5901e1595e723d0382ddd3693616a62",
+    "records": 4089,
+    "unchanged": true
+  },
+  "pr": {
+    "number": 402,
+    "state": "OPEN",
+    "branch": "audit/manobrabilidade-lote-139-track-reach-20261203",
+    "verified_head_before_checkpoint": "17201d77f5f2d23b2464ab08a54ec1f437f64fc6",
+    "base_sha": "b3db0c3ddda46c7deb87ae239a0ef33f848c8341",
+    "head_after_lot147": "167c142e7f7b2d5cab48b3713407c5df07c3ce87",
+    "merge": "not merged; CI gates still running"
+  },
+  "related_prs": [
+    {
+      "number": 403,
+      "state": "CLOSED_UNMERGED"
+    },
+    {
+      "number": 399,
+      "state": "OPEN"
+    },
+    {
+      "number": 262,
+      "state": "OPEN"
+    }
+  ],
+  "serving": {
+    "loader": "lib/question-restorations.js",
+    "blob_sha": "55ad9543672b7dd7e496705d6838e079beb0fee0",
+    "lot143_mapped": true,
+    "lot145_mapped": true,
+    "lot145_path": "data/question-restorations/manobrabilidade-fontes-lote-145.json",
+    "lot145_blob_sha": "f8c8018e4828529fa278967d3a4c8dac68c7bf24",
+    "catalog_blob_sha": "2ac17757ee52cc2c9b36156f2b07f9692c5d3744",
+    "bibliography_blob_sha": "e5ab2901f77987859aa4148b8b08189a508e7472",
+    "lot147_path": "data/question-restorations/manobrabilidade-fontes-lote-147.json",
+    "lot147_blob_sha": "7a1d6a7948b26f25908d1ef94e1a4941671c5195",
+    "lot147_mapped_in_loader": true
+  },
+  "corrected": {
+    "MAN-1624": {
+      "answer": "D",
+      "source": "IMO MSC.137(76) Annex 6 §4.2.3"
+    },
+    "MAN-1625": {
+      "answer": "E",
+      "source": "IMO MSC.137(76) Annex 6 §4.2.4"
+    },
+    "MAN-1626": {
+      "answer": "A",
+      "source": "IMO MSC.137(76) Annex 6 §§4.2.5–4.2.6"
+    },
+    "MAN-1627": {
+      "answer": "B",
+      "source": "IMO MSC.137(76) Annex 6 §5.3.3.1"
+    },
+    "MAN-1628": {
+      "answer": "C",
+      "source": "PNA III Chapter IX §3.1 printed pp.195–196, PDF pp.204–205",
+      "status": "rewritten in lot145; no exact duplicate; highest lexical Jaccard 0.164"
+    },
+    "MAN-1629": {
+      "answer": "D",
+      "source": "PNA III Chapter IX §4.3 printed pp.202–203, PDF pp.211–212",
+      "status": "rewritten in lot145; no exact duplicate; highest lexical Jaccard 0.232"
+    },
+    "MAN-1634": {
+      "answer": "B",
+      "source": "PNA III Chapter IX §12.3 — Current Effects, printed p.272 / PDF p.281",
+      "status": "rewritten; direct page cotejo; answer uniqueness and lexical duplicate check recorded"
+    }
+  },
+  "reviewed_pending": {
+    "MAN-1630": {
+      "status": "not approved; no edit",
+      "duplicate_candidates": [
+        "MAN-489",
+        "MAN-805",
+        "MAN-432",
+        "MAN-858"
+      ],
+      "evidence": "I, II and IV overlap propositions in MAN-489; exact stem absent. Needs distinct learning objective before edit."
+    },
+    "MAN-1631": {
+      "status": "not approved; no edit",
+      "source_issue": "MSC.137(76) does not support claimed backing flow/rudder-effectiveness statement; PNA III §10.1 defines backing/backing propeller but not the specific rudder-effectiveness claim.",
+      "overlap_candidate": "MAN-1037"
+    },
+    "MAN-1632": "Generic stem and overly broad locator; exact criteria/conditions and duplicate review pending",
+    "MAN-1633": "PNA III §12.2 pp.268–271; full alternatives and duplicate review pending",
+        "MAN-1635": "PNA III §13.2 pp.278–282; conditions and unique answer pending",
+    "MAN-1636": "PNA III §13.5 from printed p.290; distinguish sinkage and trim, check alternatives",
+    "MAN-1637": "PNA III §13.3; verify lateral force and yaw moment statements"
+  },
+  "additional_pending": [
+    "MAN-1053",
+    "MAN-1054"
+  ],
+  "tests": {
+    "head": "167c142e7f7b2d5cab48b3713407c5df07c3ce87",
+    "run_ids": {
+      "full_bank_audit": 47219069023,
+      "audit_main": 47219069001,
+      "ci": 47219069005
+    },
+    "status": "in_progress at last query",
+    "previous_baseline_failure": "ANV-0006 / test:notebook-complete-stems reproduced on main in run 47036549408",
+    "runtime_filters_http": "not homologated"
+  },
+  "vercel": {
+    "preview": {
+      "id": "dpl_3WB9SGijFCTrM4rBc7fF5C3nxdab",
+      "sha": "17201d77f5f2d23b2464ab08a54ec1f437f64fc6",
+      "state": "READY",
+      "url": "https://estibordo-pscpp-mze71543a-estibordo.vercel.app"
+    },
+    "production": {
+      "id": "dpl_HkzNv6SxobosrpxCDTcK6Y57fgfX",
+      "sha": "b3db0c3ddda46c7deb87ae239a0ef33f848c8341",
+      "state": "READY",
+      "corrections_published": false
+    }
+  },
+  "library": {
+    "latest_found": "PSCPP_Auditoria_Banco_a_Banco_2026-11-28_Manobrabilidade_Lote100.json",
+    "upload_status": "prior storage limit error; GitHub checkpoint updated instead"
+  },
+  "safeguards": {
+    "canonical_bank_unchanged": true,
+    "user_data_unchanged": true,
+    "student_history_unchanged": true,
+    "activity_states_unchanged": true,
+    "separate_simulado_bank_unchanged": true,
+    "quarantine_reactivated": false
+  },
+  "next_batch": "Continue MAN-1630–1633 and MAN-1635–1637; resolve MAN-1053 and MAN-1054; then proceed MAN-1638 onward. Do not start NAR.",
+  "queue_complete": false,
+  "pause_automation": false,
+  "lote_atualizado": 147,
+  "deploy": {
+    "preview_id": "dpl_7HRbBZxzvBJ1UgKEzejihdddjRWB",
+    "preview_state": "QUEUED",
+    "preview_sha": "167c142e7f7b2d5cab48b3713407c5df07c3ce87",
+    "production_id": "dpl_HkzNv6SxobosrpxCDTcK6Y57fgfX",
+    "production_state": "READY for previous main SHA; not this PR"
+  },
+  "updated_at": "2026-12-03T19:33:31-03:00"
+}

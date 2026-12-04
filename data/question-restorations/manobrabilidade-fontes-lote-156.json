@@ -1,0 +1,69 @@
+{
+  "schema_version": "1.0",
+  "bank": "manobrabilidade",
+  "audit_batch": 156,
+  "source": "INTERNATIONAL MARITIME ORGANIZATION, Resolution MSC.137(76), adopted 4 December 2002, Annex 6 §5.3.1 — Turning ability, printed Annex p.5.",
+  "questions": [
+    {
+      "id": "MAN-1630",
+      "question": "Segundo a IMO Resolution MSC.137(76), Annex 6, §5.3.1, quais limites máximos definem o critério de turning ability na manobra de curva de giro?",
+      "options": [
+        {
+          "key": "A",
+          "text": "Advance de até 5,0 comprimentos do navio (L) e diâmetro tático de até 4,5 L."
+        },
+        {
+          "key": "B",
+          "text": "Advance de até 4,5 L e diâmetro tático de até 4,5 L."
+        },
+        {
+          "key": "C",
+          "text": "Advance de até 5,0 L e diâmetro tático de até 5,0 L."
+        },
+        {
+          "key": "D",
+          "text": "Advance de até 4,0 L e diâmetro tático de até 5,0 L."
+        },
+        {
+          "key": "E",
+          "text": "Advance de até 4,5 L e diâmetro tático de até 5,0 L."
+        }
+      ],
+      "correct_answer": "E",
+      "explanation": "A alternativa E reproduz os dois limites cumulativos do critério de turning ability: o advance não deve exceder 4,5 comprimentos do navio e o tactical diameter não deve exceder 5 comprimentos na manobra de curva de giro. A troca dos limites em A é incorreta; B reduz indevidamente o diâmetro tático; C eleva o limite do advance; D reduz o limite do advance sem base na norma. A questão passa a cobrar os limites normativos de aceitação (§5.3.1), e não as definições geométricas de advance e tactical diameter já exploradas por MAN-489.",
+      "source": {
+        "author": "INTERNATIONAL MARITIME ORGANIZATION (IMO)",
+        "title": "Standards for Ship Manoeuvrability",
+        "edition": "Resolution MSC.137(76), adopted 4 December 2002",
+        "locator": "Annex 6, §5.3.1 — Turning ability, printed Annex p.5"
+      },
+      "taxonomy": {
+        "subject_id": "I",
+        "subject_slug": "manobrabilidade",
+        "bibliography_id": "msc137",
+        "chapter_id": "msc137::annex6",
+        "topic_id": "I-msc137-annex6-4-2-avanco",
+        "subtopic_id": null
+      },
+      "tags": [
+        "Controlabilidade e padrões de manobrabilidade",
+        "Turning ability",
+        "Advance",
+        "Diâmetro tático",
+        "manobrabilidade",
+        "msc137",
+        "msc137::annex6"
+      ],
+      "provenance": {
+        "method": "individual-source-audit",
+        "audit_batch": 156,
+        "reviewed_on": "2026-12-04",
+        "derived_from_question_ids": [
+          "MAN-1630",
+          "MAN-489"
+        ],
+        "rewrite_reason": "Resolve a sobreposição semântica com MAN-489 ao substituir quatro assertivas genéricas que repetiam definições de avanço, diâmetro tático, curva de giro e zigue-zague por um objetivo normativo distinto: os limites de aceitação do critério turning ability da MSC.137(76), §5.3.1. ID, gabarito e enquadramento bibliográfico preservados."
+      }
+    }
+  ]
+}
