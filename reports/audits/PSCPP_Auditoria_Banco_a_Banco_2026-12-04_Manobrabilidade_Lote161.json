@@ -15,10 +15,54 @@
     "catalog_blob_sha": "2ac17757ee52cc2c9b36156f2b07f9692c5d3744"
   },
   "library_reconciliation": {
-    "latest_checkpoint_found": "PSCPP_Auditoria_Banco_a_Banco_2026-11-30_Manobrabilidade_Lote124.json",
-    "library_file_id": "libfile_a33b5d3453f881918d23d3e3b626c9a6",
-    "modified_at": "2026-12-01T01:53:14Z",
-    "new_library_upload": "failed: library_storage_limit_exceeded"
+    "latest_checkpoint_found": "PSCPP_Auditoria_Banco_a_Banco_2026-11-30_Manobrabilidade_Lote125.json",
+    "library_file_id": "libfile_006b21cf8dcc8191aea2a1c3d3ab9954",
+    "modified_at": "2026-12-01T02:52:23.737361+00:00",
+    "checkpoint_lot125_reviewed_ids": [
+      "MAN-861",
+      "MAN-862",
+      "MAN-863",
+      "MAN-864",
+      "MAN-865",
+      "MAN-866",
+      "MAN-867",
+      "MAN-868",
+      "MAN-869",
+      "MAN-870",
+      "MAN-871",
+      "MAN-872",
+      "MAN-873",
+      "MAN-874"
+    ],
+    "checkpoint_lot125_next_ids": [
+      "MAN-875",
+      "MAN-876",
+      "MAN-877",
+      "MAN-878",
+      "MAN-879",
+      "MAN-880",
+      "MAN-881",
+      "MAN-882",
+      "MAN-883",
+      "MAN-884",
+      "MAN-885",
+      "MAN-886",
+      "MAN-887",
+      "MAN-888"
+    ],
+    "checkpoint_lot125_cumulative": {
+      "total": 4577,
+      "reviewed": 1756,
+      "pending": 2821,
+      "reviewed_percent": 38.37,
+      "active_total": 4104,
+      "active_reviewed": 1727,
+      "active_pending": 2377,
+      "inactive_total": 473,
+      "inactive_reviewed": 29,
+      "inactive_pending": 444
+    },
+    "reconciliation": "The Lote125 next range is superseded by later merged audit PRs, including PR #398 (lot137, MAN-1021–1034) and PR #400 (lot138, MAN-1035). Current main is b3db0c3d. Open PR #402 covers MAN-1036–1052; open PR #406 covers MAN-1053–1055. Next item after reconciliation is MAN-1056."
   },
   "reviewed": [
     {
@@ -71,7 +115,7 @@
     "user_data_modified": false,
     "history_or_activity_modified": false,
     "quarantine_reactivated": false,
-    "branch_head_before_checkpoint_refresh": "a3ffa7de52f1ccdff998588c319b8888783121c2",
+    "branch_head_before_checkpoint_refresh": "6e5c70943b02ab7d70946f3cb59fb276adc3db2f",
     "pr_state": "open draft; no merge"
   },
   "prs": {
@@ -102,7 +146,7 @@
     },
     "corrections_published": false
   },
-  "next_batch": "Continue Manobrabilidade with MAN-1056; individually inspect the duplicate candidate family; wait for CI and preview READY, then validate runtime generation, filters, served content and HTTP smoke. Reconcile PRs 402/404/406 before merge. Do not begin Navegação em Águas Restritas until Manobrabilidade is complete and production verified.",
+  "next_batch": "Continue Manobrabilidade with MAN-1056; reconcile PRs #402 and #404 against #406 and do not duplicate MAN-1036–1055. Wait for CI and Vercel preview, then validate runtime, filters, served content and HTTP smoke. Do not move to Navegação em Águas Restritas until Manobrabilidade is complete, integrated and production verified.",
   "queue_complete": false,
   "automation_should_pause": false
 }
