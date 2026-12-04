@@ -1,0 +1,95 @@
+{
+  "title": "PSCPP_Auditoria_Banco_a_Banco_2026-12-04_Manobrabilidade_Lote152",
+  "bank": "Manobrabilidade",
+  "base": {
+    "branch": "main",
+    "sha": "b3db0c3ddda46c7deb87ae239a0ef33f848c8341",
+    "canonical_path": "data/questions/manobrabilidade.json",
+    "canonical_blob": "7d91a960b5901e1595e723d0382ddd3693616a62",
+    "count": 4089
+  },
+  "branch": {
+    "name": "audit/manobrabilidade-lote-139-track-reach-20261203",
+    "previous_head": "45071377ae1f3904c6558c27da6cf7134b26c52c",
+    "restoration_commit": "dfc58848d318a35f6d0d84abd77c166fee938f5c",
+    "loader_commit": "d60560f30ed172d959c037f508b6108aff859b03",
+    "loader_blob": "fd2589bdad5d9db9eedf4b0cf70bf6a7d9999c28"
+  },
+  "pr": {
+    "number": 402,
+    "state": "open",
+    "merge": "not performed",
+    "ahead_by": 74,
+    "behind_by": 0
+  },
+  "evidence_by_id": {
+    "MAN-1638": {
+      "status": "corrected_in_branch",
+      "answer": "C",
+      "source": "Lewis, PNA III, 2nd Revision (1989), Chapter IX §13.4, printed pp.287–289, PDF pp.296–298",
+      "change": "Rewrote stem and all options to assess longitudinal/transverse separation, yaw angles and relative ship sizes; corrected specific source locator; preserved ID, gabarito and activity state.",
+      "canonical_version": "main@b3db0c3ddda46c7deb87ae239a0ef33f848c8341"
+    },
+    "MAN-1630": {
+      "status": "pending",
+      "reason": "substantive overlap with MAN-489; no rewrite approved"
+    },
+    "MAN-1631": {
+      "status": "pending",
+      "reason": "MSC.137(76) Annex 1–6 does not establish broad claim about astern rudder effectiveness"
+    },
+    "MAN-1635": {
+      "status": "previously corrected in branch lote151",
+      "answer": "E"
+    },
+    "MAN-1636": {
+      "status": "previously corrected in branch lote151",
+      "answer": "A"
+    },
+    "MAN-1637": {
+      "status": "previously corrected in branch lote151",
+      "answer": "B"
+    }
+  },
+  "tests": {
+    "lot151": {
+      "audit_main": "success",
+      "full_bank_audit": "success",
+      "ci": "failure",
+      "failure": "ANV-0006 notebook-complete-stems; comparison against main reproduces same obtained/expected hashes; pre-existing, not attributed to lot151"
+    },
+    "lot152": "not yet run; new head must be tested"
+  },
+  "deploy": {
+    "lot151": {
+      "id": "dpl_4GVwhCKrpKYLKEa6iZ4vJWzxLtcu",
+      "sha": "45071377ae1f3904c6558c27da6cf7134b26c52c",
+      "state": "READY",
+      "target": "preview"
+    },
+    "production": {
+      "id": "dpl_HkzNv6SxobosrpxCDTcK6Y57fgfX",
+      "sha": "b3db0c3ddda46c7deb87ae239a0ef33f848c8341",
+      "state": "READY",
+      "target": "production"
+    },
+    "lot152": "awaiting deployment for d60560f30ed172d959c037f508b6108aff859b03"
+  },
+  "library": {
+    "latest_found": "PSCPP_Auditoria_Banco_a_Banco_2026-12-01_Manobrabilidade_Lote130.json",
+    "write_attempt": "pending"
+  },
+  "next_batch": [
+    "Resolve MAN-1630 overlap",
+    "Find primary source for MAN-1631",
+    "Review MAN-1639 (PNA III §13.3) and MAN-1640 (PNA III §13.1/13.5 as applicable) individually",
+    "Continue Manobrabilidade; do not start next bank until this one is complete"
+  ],
+  "preservation": [
+    "canonical bank unchanged",
+    "user records and learning history unchanged",
+    "activity states preserved through editorial overlay",
+    "separate Simulado PSCPP bank unchanged",
+    "no quarantined item reactivated"
+  ]
+}
