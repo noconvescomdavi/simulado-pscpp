@@ -2,7 +2,7 @@
   "checkpoint_prefix": "PSCPP_Auditoria_Banco_a_Banco",
   "created_at": "2026-12-04T09:37:09-03:00",
   "bank": "Manobrabilidade",
-  "batch": 139,
+  "batch": 140,
   "base": {
     "branch": "main",
     "sha": "b3db0c3ddda46c7deb87ae239a0ef33f848c8341"
@@ -36,6 +36,15 @@
     "MAN-1645": {
       "result": "inspected; not corrected",
       "note": "Orientação operacional em mau tempo; referência MSC.1/Circ.1228 §§3–4.2 coerente em princípio, ainda pendente de cotejo individual."
+    },
+    "MAN1644": {
+      "result": "corrected in PR",
+      "answer_before": "D",
+      "answer_after": "D",
+      "source": "IMO MSC.1/Circ.1228, 11 Jan 2007, Annex §3.3.1, printed Annex p.3 / PDF p.4; §3.2 contrast",
+      "defect": "Stem used irrelevant command-response framing and options did not precisely distinguish parametric from synchronous roll.",
+      "correction": "Rebuilt stem/options around stability variation between wave crest and trough; retained D, ID, module, topic_code and taxonomy.",
+      "served_layer": "data/question-restorations/manobrabilidade-fontes-lote-140.json"
     }
   },
   "implementation": {
@@ -45,20 +54,22 @@
     "head_sha": "bd9e34edeb58301f5a26c45bd1765b1546705939",
     "files": [
       "data/question-restorations/manobrabilidade-fontes-lote-139.json",
-      "lib/question-restorations.js"
+      "lib/question-restorations.js",
+      "data/question-restorations/manobrabilidade-fontes-lote-140.json"
     ],
-    "canonical_and_separate_simulado_untouched": true
+    "canonical_and_separate_simulado_untouched": true,
+    "latest_commit": "a3940c7d00451a3635bf6bcafa4d71190a2d79ab"
   },
   "tests": {
-    "github_actions": "No workflow run returned for PR head at checkpoint time; CI not yet evidenced.",
-    "static": "Object constructed with unique A-E options and preserved answer; no repository test suite executed."
+    "github_actions": "Triggered by updated PR head; pending",
+    "static": "Unique A–E keys/texts, D exists; no repository test suite yet run",
+    "runtime_filters_http": "pending"
   },
   "deployment": {
-    "id": "dpl_J9BuySYY8bkS9bvdXpin7v5R3VgY",
-    "state": "QUEUED",
-    "sha": "bd9e34edeb58301f5a26c45bd1765b1546705939",
-    "url": "https://estibordo-pscpp-m9pvm5n7m-estibordo.vercel.app",
-    "production": "unchanged; no merge"
+    "prior_deployment": "dpl_J9BuySYY8bkS9bvdXpin7v5R3VgY",
+    "prior_state": "CANCELED after newer branch commit",
+    "new_deployment": "pending lookup",
+    "production": "unchanged at main SHA b3db0c3ddda46c7deb87ae239a0ef33f848c8341"
   },
   "library": {
     "latest_found": "2026-11-27 Manobrabilidade Lote95",
@@ -66,5 +77,5 @@
     "reason": "No checkpoint newer than Lote95 surfaced in Library search; this checkpoint is versioned in PR."
   },
   "reconciliation_note": "Previous conversation claimed PR #402 and MAN-1642/1643 batches 158/159. Current main loader ends at audited restoration lot 138 and does not import lot 159; those claims are not supported by current main. PR #404 is the actual newly created PR for this run.",
-  "next_batch": "Continue Manobrabilidade only. Wait for PR #404 checks and preview; validate runtime, filters, served content and HTTP smoke. Then review the next unresolved IDs in current main. Do not advance to Navegação em Águas Restritas until this bank is complete."
+  "next_batch": "Continue Manobrabilidade. Reconcile MAN-1645 and then next unresolved IDs; first finish CI/build/runtime/filter/HTTP checks for PR #404. Do not advance to Navegação until Manobrabilidade is complete."
 }
