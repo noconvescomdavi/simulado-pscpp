@@ -1,0 +1,304 @@
+{
+  "audit": {
+    "batch": "Manobrabilidade lote 141",
+    "audit_id": "PSCPP-MAN-A601-141",
+    "reviewed_on": "2026-12-04",
+    "baseline_main_sha": "b3db0c3ddda46c7deb87ae239a0ef33f848c8341",
+    "canonical_bank_path": "data/questions/manobrabilidade.json",
+    "canonical_bank_blob_sha": "7d91a960b5901e1595e723d0382ddd3693616a62",
+    "catalogue_path": "reports/bibliography-catalog.json",
+    "catalogue_blob_sha": "2ac17757ee52cc2c9b36156f2b07f9692c5d3744",
+    "source_files": [
+      {
+        "author": "INTERNATIONAL MARITIME ORGANIZATION (IMO)",
+        "title": "Resolution A.601(15) — Provision and Display of Manoeuvring Information on Board Ships",
+        "edition": "Adopted 19 November 1987; issued 4 January 1988",
+        "locator": "Annex §§1.2, 2.3, 3.1–3.3, printed pp.3–4 (PDF pp.4–5); Appendix 3, printed pp.7–12 (PDF pp.8–13).",
+        "url": "https://wwwcdn.imo.org/localresources/en/KnowledgeCentre/IndexofIMOResolutions/AssemblyDocuments/A.601(15).pdf"
+      }
+    ],
+    "records": [
+      {
+        "id": "MAN-775",
+        "answer_before": "B",
+        "answer_after": "B",
+        "result": "corrected-and-individually-source-checked",
+        "primary_locator": "A.601(15), Annex §§1.2, 3.2–3.3, printed pp.3–4; Appendix 3, pp.7–12",
+        "correction": "Rebuilt ambiguous or non-propositional statements into directly testable claims; preserved ID and answer key."
+      },
+      {
+        "id": "MAN-776",
+        "answer_before": "B",
+        "answer_after": "B",
+        "result": "corrected-and-individually-source-checked",
+        "primary_locator": "A.601(15), Annex §§2.3, 3.1–3.2, printed pp.3–4",
+        "correction": "Rebuilt ambiguous or non-propositional statements into directly testable claims; preserved ID and answer key."
+      }
+    ],
+    "preserved": {
+      "canonical_bank": true,
+      "separate_simulado": true,
+      "student_data": true,
+      "activity_states": true,
+      "quarantine_reactivated": false
+    }
+  },
+  "questions": [
+    {
+      "id": "MAN-775",
+      "subject": "Manobrabilidade do Navio",
+      "module": "6. Mar adverso e informações de manobra a bordo",
+      "topic": "Limitações dos dados de manobra",
+      "difficulty": "Difícil",
+      "style": "Assertivas I–IV",
+      "question_type": "Assertivas I–IV",
+      "taxonomy": {
+        "subject_id": "I",
+        "subject_slug": "manobrabilidade",
+        "bibliography_id": "a601",
+        "chapter_id": "a601::s1",
+        "topic_id": "I-a601-s1-10-1-2-limitacoes-dos-dados-de-manobra",
+        "subtopic_id": null
+      },
+      "tracking": {
+        "subject_slug": "manobrabilidade",
+        "work": {
+          "id": "a601",
+          "title": "IMO Resolution A.601(15) — Provision and Display of Manoeuvring Information",
+          "author": "INTERNATIONAL MARITIME ORGANIZATION"
+        },
+        "chapter": {
+          "id": "a601::s1",
+          "number": "s1",
+          "title": "1. Manoeuvring information",
+          "label": "1. Manoeuvring information"
+        },
+        "section": "1. Manoeuvring information",
+        "module": "6. Mar adverso e informações de manobra a bordo",
+        "topic": {
+          "id": "I-a601-s1-10-1-2-limitacoes-dos-dados-de-manobra",
+          "title": "Limitações dos dados de manobra"
+        }
+      },
+      "source": {
+        "author": "INTERNATIONAL MARITIME ORGANIZATION (IMO)",
+        "title": "Resolution A.601(15) — Provision and Display of Manoeuvring Information on Board Ships",
+        "edition": "Adopted 19 November 1987; issued 4 January 1988",
+        "locator": "Annex §§1.2, 2.3, 3.1–3.3, printed pp.3–4 (PDF pp.4–5); Appendix 3, printed pp.7–12 (PDF pp.8–13).",
+        "url": "https://wwwcdn.imo.org/localresources/en/KnowledgeCentre/IndexofIMOResolutions/AssemblyDocuments/A.601(15).pdf"
+      },
+      "tags": [
+        "mar adverso e informações de manobra",
+        "manobrabilidade",
+        "a601",
+        "a601::s1",
+        "limitacoes-dos-dados-de-manobra",
+        "pscpp-style-v3",
+        "pscpp-repair-v3",
+        "pscpp-style-v4",
+        "formato-pscpp-assertivas-v4"
+      ],
+      "provenance": {
+        "method": "individual-primary-source-audit",
+        "derived_from_question_ids": [
+          "MAN-3748",
+          "MAN-3805",
+          "MAN-291",
+          "MAN-294"
+        ],
+        "benchmark": "PSCPP/DPC 2006, 2008, 2011, 2012 e 2023",
+        "replaces_question_id": "MAN-775",
+        "rewrite_reason": "replaced-ambiguous-or-malformed-statements-with-unique-source-grounded-item",
+        "source_audit": {
+          "audit_id": "PSCPP-MAN-A601-141",
+          "reviewed_on": "2026-12-04",
+          "baseline_main_sha": "b3db0c3ddda46c7deb87ae239a0ef33f848c8341",
+          "canonical_blob_sha": "7d91a960b5901e1595e723d0382ddd3693616a62",
+          "prior_served_layer": "canonical",
+          "primary_source": {
+            "author": "INTERNATIONAL MARITIME ORGANIZATION (IMO)",
+            "title": "Resolution A.601(15) — Provision and Display of Manoeuvring Information on Board Ships",
+            "edition": "Adopted 19 November 1987; issued 4 January 1988",
+            "locator": "Annex §§1.2, 2.3, 3.1–3.3, printed pp.3–4 (PDF pp.4–5); Appendix 3, printed pp.7–12 (PDF pp.8–13).",
+            "url": "https://wwwcdn.imo.org/localresources/en/KnowledgeCentre/IndexofIMOResolutions/AssemblyDocuments/A.601(15).pdf",
+            "library_file_id": null,
+            "google_drive_file_id": null,
+            "filename": "A.601(15).pdf"
+          },
+          "related_ids_checked": [
+            "MAN-1646"
+          ],
+          "fields_reviewed": [
+            "enunciado",
+            "alternativas A–E",
+            "gabarito",
+            "justificativa",
+            "obra",
+            "edição",
+            "seções",
+            "páginas impressa/PDF",
+            "taxonomia",
+            "resposta única",
+            "correspondência com catálogo",
+            "camada servida"
+          ],
+          "result": "reviewed-and-corrected",
+          "source_evidence": "Annex §1.2 lists the three formats; §3.2 says Wheelhouse Poster contains manoeuvring characteristics and performance may differ due to environmental, hull and loading conditions; §3.3 specifies comprehensive booklet content and distinguishes estimated information from information obtained from trials."
+        }
+      },
+      "topic_code": "PSCPP.V4.AST.00217",
+      "question": "Segundo a IMO Resolution A.601(15), qual conjunto de afirmações descreve corretamente a informação de manobra apresentada a bordo?",
+      "options": [
+        {
+          "key": "A",
+          "text": "O desempenho indicado no Wheelhouse Poster não pode variar em serviço, mesmo diante de mudanças ambientais, do casco ou de carregamento."
+        },
+        {
+          "key": "B",
+          "text": "O desempenho indicado no Wheelhouse Poster pode diferir em razão das condições ambientais, do casco e de carregamento; a resolução identifica Pilot Card, Wheelhouse Poster e Manoeuvring Booklet como formas de apresentação da informação de manobra."
+        },
+        {
+          "key": "C",
+          "text": "O Manoeuvring Booklet deve conter apenas dados estimados, sendo vedada a inclusão de resultados obtidos em provas ou ensaios."
+        },
+        {
+          "key": "D",
+          "text": "O Wheelhouse Poster deve apresentar somente o nome do navio e seus dados cadastrais, sem informações sobre características de manobra."
+        },
+        {
+          "key": "E",
+          "text": "A Pilot Card, o Wheelhouse Poster e o Manoeuvring Booklet são documentos intercambiáveis, com conteúdo e finalidade idênticos."
+        }
+      ],
+      "correct_answer": "B",
+      "explanation": "A alternativa B reúne duas disposições expressas. O Annex §1.2 enumera Pilot Card, Wheelhouse Poster e Manoeuvring Booklet como formas de apresentação. O §3.2 determina que o Wheelhouse Poster contenha características de manobra e adverte que o desempenho pode diferir do registrado devido às condições ambientais, do casco e de carregamento. O §3.3 prevê que o Manoeuvring Booklet reúna informações abrangentes, incluindo dados estimados e resultados que devem ser obtidos por provas. Assim, A, C, D e E contradizem a resolução."
+    },
+    {
+      "id": "MAN-776",
+      "subject": "Manobrabilidade do Navio",
+      "module": "6. Mar adverso e informações de manobra a bordo",
+      "topic": "Pilot card",
+      "difficulty": "Difícil",
+      "style": "Sequência V/F",
+      "question_type": "Sequência V/F",
+      "taxonomy": {
+        "subject_id": "I",
+        "subject_slug": "manobrabilidade",
+        "bibliography_id": "a601",
+        "chapter_id": "a601::s1",
+        "topic_id": "I-a601-s1-10-1-1-pilot-card",
+        "subtopic_id": null
+      },
+      "tracking": {
+        "subject_slug": "manobrabilidade",
+        "work": {
+          "id": "a601",
+          "title": "IMO Resolution A.601(15) — Provision and Display of Manoeuvring Information",
+          "author": "INTERNATIONAL MARITIME ORGANIZATION"
+        },
+        "chapter": {
+          "id": "a601::s1",
+          "number": "s1",
+          "title": "1. Manoeuvring information",
+          "label": "1. Manoeuvring information"
+        },
+        "section": "1. Manoeuvring information",
+        "module": "6. Mar adverso e informações de manobra a bordo",
+        "topic": {
+          "id": "I-a601-s1-10-1-1-pilot-card",
+          "title": "Pilot card"
+        }
+      },
+      "source": {
+        "author": "INTERNATIONAL MARITIME ORGANIZATION (IMO)",
+        "title": "Resolution A.601(15) — Provision and Display of Manoeuvring Information on Board Ships",
+        "edition": "Adopted 19 November 1987; issued 4 January 1988",
+        "locator": "Annex §§1.2, 2.3, 3.1–3.3, printed pp.3–4 (PDF pp.4–5); Appendix 3, printed pp.7–12 (PDF pp.8–13).",
+        "url": "https://wwwcdn.imo.org/localresources/en/KnowledgeCentre/IndexofIMOResolutions/AssemblyDocuments/A.601(15).pdf"
+      },
+      "tags": [
+        "mar adverso e informações de manobra",
+        "manobrabilidade",
+        "a601",
+        "a601::s1",
+        "pilot-card",
+        "pscpp-style-v4",
+        "formato-pscpp-vf-v4"
+      ],
+      "provenance": {
+        "method": "individual-primary-source-audit",
+        "derived_from_question_ids": [
+          "MAN-292",
+          "MAN-295",
+          "MAN-298",
+          "MAN-351"
+        ],
+        "benchmark": "PSCPP/DPC 2006, 2008, 2011, 2012 e 2023",
+        "replaces_question_id": "MAN-776",
+        "rewrite_reason": "replaced-ambiguous-or-malformed-statements-with-unique-source-grounded-item",
+        "source_audit": {
+          "audit_id": "PSCPP-MAN-A601-141",
+          "reviewed_on": "2026-12-04",
+          "baseline_main_sha": "b3db0c3ddda46c7deb87ae239a0ef33f848c8341",
+          "canonical_blob_sha": "7d91a960b5901e1595e723d0382ddd3693616a62",
+          "prior_served_layer": "canonical",
+          "primary_source": {
+            "author": "INTERNATIONAL MARITIME ORGANIZATION (IMO)",
+            "title": "Resolution A.601(15) — Provision and Display of Manoeuvring Information on Board Ships",
+            "edition": "Adopted 19 November 1987; issued 4 January 1988",
+            "locator": "Annex §§1.2, 2.3, 3.1–3.3, printed pp.3–4 (PDF pp.4–5); Appendix 3, printed pp.7–12 (PDF pp.8–13).",
+            "url": "https://wwwcdn.imo.org/localresources/en/KnowledgeCentre/IndexofIMOResolutions/AssemblyDocuments/A.601(15).pdf",
+            "library_file_id": null,
+            "google_drive_file_id": null,
+            "filename": "A.601(15).pdf"
+          },
+          "related_ids_checked": [
+            "MAN-1646"
+          ],
+          "fields_reviewed": [
+            "enunciado",
+            "alternativas A–E",
+            "gabarito",
+            "justificativa",
+            "obra",
+            "edição",
+            "seções",
+            "páginas impressa/PDF",
+            "taxonomia",
+            "resposta única",
+            "correspondência com catálogo",
+            "camada servida"
+          ],
+          "result": "reviewed-and-corrected",
+          "source_evidence": "Annex §3.1 states the Pilot Card is filled by the master, informs the pilot on boarding of current ship condition and is usable without special manoeuvring trials; §3.2 distinguishes the permanently displayed Wheelhouse Poster; §2.3 requires amendment after relevant ship modifications."
+        }
+      },
+      "topic_code": "PSCPP.V4.VF.00218",
+      "question": "De acordo com a IMO Resolution A.601(15), sobre a Pilot Card, assinale a sequência correta das afirmações abaixo.",
+      "options": [
+        {
+          "key": "A",
+          "text": "É preenchida pelo prático após a manobra; sua finalidade principal é registrar o desempenho observado durante a praticagem."
+        },
+        {
+          "key": "B",
+          "text": "É preenchida pelo comandante para fornecer ao prático, quando embarca, informações sobre a condição atual do navio; seu conteúdo pode ser utilizado sem a necessidade de provas especiais de manobra; não substitui o Wheelhouse Poster."
+        },
+        {
+          "key": "C",
+          "text": "É preparada exclusivamente pelo setor de máquinas e deve conter somente dados de potência e rotação do motor principal."
+        },
+        {
+          "key": "D",
+          "text": "É permanentemente afixada no passadiço e apresenta as características gerais e detalhadas de manobra, substituindo o Manoeuvring Booklet."
+        },
+        {
+          "key": "E",
+          "text": "É um registro destinado apenas às provas de mar e não deve ser atualizado após alterações que modifiquem as características de manobra do navio."
+        }
+      ],
+      "correct_answer": "B",
+      "explanation": "A alternativa B é a única compatível com a A.601(15). O Annex §3.1 estabelece que a Pilot Card é preenchida pelo comandante, fornece ao prático informações quando embarca e descreve a condição atual do navio quanto a carregamento, propulsão e equipamentos de manobra e outros equipamentos relevantes. O texto declara que essas informações estão disponíveis sem necessidade de provas especiais de manobra. O Wheelhouse Poster, tratado separadamente no §3.2, é o documento permanentemente exibido no passadiço e contém as características de manobra. O §2.3 também prevê atualização das informações após modificações que possam alterar essas características."
+    }
+  ]
+}
