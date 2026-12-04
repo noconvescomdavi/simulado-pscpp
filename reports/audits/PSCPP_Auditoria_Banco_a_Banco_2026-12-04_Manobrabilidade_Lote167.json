@@ -1,0 +1,104 @@
+{
+  "checkpoint_prefix": "PSCPP_Auditoria_Banco_a_Banco",
+  "schema_version": 1,
+  "created_at": "2026-12-04T20:32:48-03:00",
+  "bank": "Manobrabilidade",
+  "lot": 167,
+  "main": {
+    "ref": "main",
+    "sha": "b3db0c3ddda46c7deb87ae239a0ef33f848c8341",
+    "canonical_bank_path": "data/questions/manobrabilidade.json",
+    "canonical_bank_blob_sha": "7d91a960b5901e1595e723d0382ddd3693616a62",
+    "canonical_records": 4089,
+    "catalog_path": "reports/bibliography-catalog.json",
+    "catalog_blob_sha": "2ac17757ee52cc2c9b36156f2b07f9692c5d3744"
+  },
+  "branch": {
+    "name": "audit/manobrabilidade-condicoes-ensaios-lote160-20261204",
+    "pr": 406,
+    "previous_checkpoint_sha": "b08eb519036d87e97d28e510e32febbd745bc7e9",
+    "restoration_commit": "74c36c9322259442f951f63cd387f62a4029116c",
+    "loader_commit": "da5336f2aa0ef8aab041fdca8e266e22a2317f19",
+    "loader_blob_sha": "4e6acb62b8bf8d57326f565242897a23c3f4728e",
+    "status": "open; draft status not independently established by fetch_issue; PR comments show preview integration"
+  },
+  "reviewed": [
+    {
+      "id": "MAN-1061",
+      "canonical_version": "main:b3db0c3d; bank blob 7d91a960",
+      "status": "corrigida na branch; revisão individual da fonte concluída",
+      "answer_before": "A",
+      "answer_after": "A",
+      "source": "Larsson & Raven, Ship Resistance and Flow, SNAME 2010, first printing, Chapter 6 §6.4.4, printed pp.60–61 (PDF pp.79–80)",
+      "evidence": "PDF da Biblioteca file_00000000511c820ea31acd96d6b1771c, leitura direta das páginas 79–80. §6.4.4 explica que aumento de pressão a jusante suficientemente rápido desacelera o fluido junto à superfície; seu movimento longitudinal pode cessar, as linhas de corrente deixam a superfície e surge zona de escoamento reverso. Na página 61, a zona separada é descrita com pequena velocidade axial média e grandes flutuações.",
+      "defect": "Enunciado artificial associado a planejamento de manobra portuária; alternativas genéricas; localizador Chapters 1–8.",
+      "correction": "Enunciado específico sobre o mecanismo de separação; cinco alternativas reconstruídas; A permanece resposta única; justificativa descreve gradiente adverso, desaceleração, desprendimento e fluxo reverso.",
+      "duplicate_check": "Comparação semântica cruzada integral ainda pendente."
+    }
+  ],
+  "files": {
+    "override_path": "data/question-restorations/manobrabilidade-fontes-lote-167.json",
+    "override_commit": "74c36c9322259442f951f63cd387f62a4029116c",
+    "override_blob_sha": "ainda não retornado pela criação; consultar fetch_file para SHA do blob",
+    "loader_path": "lib/question-restorations.js",
+    "loader_commit": "da5336f2aa0ef8aab041fdca8e266e22a2317f19",
+    "loader_blob_sha": "4e6acb62b8bf8d57326f565242897a23c3f4728e"
+  },
+  "tests": {
+    "lot166_audit_main": "SUCCESS run 47440265708",
+    "lot166_full_bank_audit": "SUCCESS run 47440265796",
+    "lot166_ci": "FAILURE run 47440265738; validate job; step Complete assertion stems and shared component regression failed; remaining editorial/semantic/runtime/build/HTTP smoke steps skipped",
+    "failure": "Checkpoint anterior atribui a falha à assertiva de ANV-0006 no teste notebook-complete-stems. Não corrigida nesta rodada; não atribuir a MAN-1061.",
+    "new_head_workflows": "fetch_commit_workflow_runs for da5336f2 returned no runs yet; pending"
+  },
+  "deployment": {
+    "lot166_loader_preview": {
+      "id": "dpl_DH4wh6e6ejnEZGRLjVATx2zweow7",
+      "sha": "b08eb519036d87e97d28e510e32febbd745bc7e9",
+      "state": "READY",
+      "target": null
+    },
+    "lot167_override": {
+      "id": "dpl_2aBkK6KD1RfzeksPSK67b8CUtWVC",
+      "sha": "74c36c9322259442f951f63cd387f62a4029116c",
+      "state": "BUILDING"
+    },
+    "lot167_loader": {
+      "id": "dpl_5WhSWTCNxkSvEgmaoJEPQjWMNiUJ",
+      "sha": "da5336f2aa0ef8aab041fdca8e266e22a2317f19",
+      "state": "QUEUED"
+    },
+    "production": {
+      "deployment_id": "dpl_HkzNv6SxobosrpxCDTcK6Y57fgfX",
+      "sha": "b3db0c3ddda46c7deb87ae239a0ef33f848c8341",
+      "state": "READY",
+      "contains_lot167": false
+    }
+  },
+  "library_checkpoint": {
+    "latest_found": "PSCPP_Auditoria_Banco_a_Banco_2026-11-30_Manobrabilidade_Lote125.json",
+    "latest_lot166_checkpoint_not_found_as_library_document": true,
+    "prior_upload_failures": "library_storage_limit_exceeded",
+    "retry_required": true
+  },
+  "scope_preservation": {
+    "canonical_bank_modified": false,
+    "simulado_pscpp_separate_bank_modified": false,
+    "user_data_modified": false,
+    "history_modified": false,
+    "activity_states_modified": false,
+    "quarantine_reactivated": false
+  },
+  "pending": [
+    "CI full pipeline for lot 167",
+    "runtime/filter/content-served validation and HTTP smoke",
+    "reconcile PRs #402 and #404 with #406 before merge; shared loader overlap",
+    "semantic duplicate review",
+    "merge and production deployment"
+  ],
+  "next": {
+    "bank": "Manobrabilidade",
+    "lot": 168,
+    "first_action": "recheck CI for da5336f2 and Vercel deployments dpl_2aBkK6KD1RfzeksPSK67b8CUtWVC and dpl_5WhSWTCNxkSvEgmaoJEPQjWMNiUJ; then review MAN-1062 only after statuses are recorded"
+  }
+}
