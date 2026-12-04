@@ -1,0 +1,129 @@
+{
+  "checkpoint_prefix": "PSCPP_Auditoria_Banco_a_Banco",
+  "schema_version": 1,
+  "created_at": "2026-12-04T06:33:09-03:00",
+  "bank": "Manobrabilidade",
+  "batch": 158,
+  "baseline_main_sha": "b3db0c3ddda46c7deb87ae239a0ef33f848c8341",
+  "canonical": {
+    "path": "data/questions/manobrabilidade.json",
+    "blob_sha": "7d91a960b5901e1595e723d0382ddd3693616a62",
+    "records": 4089,
+    "modified": false
+  },
+  "catalogue": {
+    "path": "reports/bibliography-catalog.json",
+    "blob_sha": "2ac17757ee52cc2c9b36156f2b07f9692c5d3744",
+    "entry": "manobrabilidade[].key=msc1228; sections s1,s3,s4; no catalogue change"
+  },
+  "branch": {
+    "name": "audit/manobrabilidade-lote-139-track-reach-20261203",
+    "previous_head": "3ad759ceca3e1171de4a3416a0b04ba486f9f028",
+    "batch_158_commit": "94b51c5f51edd175ca31508358bdb59cf1850aed",
+    "loader_commit": "96ff728359354c51a92f69d24adea3ef24960de3"
+  },
+  "pr": {
+    "number": 402,
+    "url": "https://github.com/noconvescomdavi/simulado-pscpp/pull/402",
+    "state": "open",
+    "base": "main",
+    "merge": false
+  },
+  "cumulative": {
+    "reviewed_ids": [
+      "MAN-1630",
+      "MAN-1631",
+      "MAN-1642"
+    ],
+    "corrected_ids": [
+      "MAN-1630",
+      "MAN-1631",
+      "MAN-1642"
+    ],
+    "records": {
+      "MAN-1630": {
+        "batch": 156,
+        "answer": "E",
+        "source": "IMO MSC.137(76), Annex 6 §5.3.1, printed Annex p.5",
+        "change": "Refocused on cumulative turning-ability limits advance ≤4.5L and tactical diameter ≤5L to avoid overlap with geometric definitions in MAN-489; ID/key preserved.",
+        "evidence_status": "recorded in prior checkpoint; not re-reviewed this run"
+      },
+      "MAN-1631": {
+        "batch": 157,
+        "answer_before": "A",
+        "answer_after": "B",
+        "source": "R. S. Crenshaw Jr., Naval Shiphandling, 4th ed. (1975), Chapter 2, Backing, printed p.25 / PDF p.36",
+        "change": "Delimited to single-screw ship backing; differentiated diffuse suction, low direct rudder effect and sternway needed for rudder authority.",
+        "evidence_status": "prior checkpoint claims PDF read; raw-byte page access unavailable in this run, so evidence inherited, not newly re-verified"
+      },
+      "MAN-1642": {
+        "batch": 158,
+        "answer_before": "B",
+        "answer_after": "B",
+        "source": "IMO MSC.1/Circ.1228 (11 Jan 2007), Annex §4.2.1, printed Annex p.5 / official PDF p.6",
+        "change": "Replaced malformed tautological definition prompt (overlapping MAN-558/MAN-559) with an operational question on moving speed, course or both outside Figure 2 dangerous region; five distractors rebuilt; answer B and ID preserved.",
+        "evidence_status": "official IMO PDF text verified directly; unique supported answer checked"
+      }
+    }
+  },
+  "files": {
+    "restoration": {
+      "path": "data/question-restorations/manobrabilidade-fontes-lote-158.json",
+      "commit": "94b51c5f51edd175ca31508358bdb59cf1850aed"
+    },
+    "loader": {
+      "path": "lib/question-restorations.js",
+      "commit": "96ff728359354c51a92f69d24adea3ef24960de3"
+    },
+    "checkpoint": "reports/audits/PSCPP_Auditoria_Banco_a_Banco_2026-12-04_Manobrabilidade_Lote158.json"
+  },
+  "validation": {
+    "canonical_hash_reconciled": true,
+    "catalog_entry_confirmed": true,
+    "id_preserved": true,
+    "answer_key_preserved": true,
+    "options": 5,
+    "unique_option_keys": 5,
+    "unique_supported_answer": true,
+    "loader_import_and_map_updated": true,
+    "runtime_build": "pending",
+    "filters": "pending",
+    "http_smoke": "pending",
+    "semantic_duplicate_check": "MAN-1642 reframed to §4.2.1 operational guidance; MAN-558/559 remain definitions/phenomena; full-bank comparison pending"
+  },
+  "ci": {
+    "previous_head": "3ad759ceca3e1171de4a3416a0b04ba486f9f028",
+    "audit_main_question_banks": "SUCCESS",
+    "full_question_bank_audit": "SUCCESS",
+    "ci": "FAILURE",
+    "failed_step": "Complete assertion stems and shared component regression",
+    "comparison_to_main": "not yet established for current failure signature; earlier PR body references ANV-0006 baseline but this run's main comparison logs not inspected"
+  },
+  "deployment": {
+    "project": "estibordo-pscpp",
+    "branch_preview": {
+      "id": "dpl_9CDa7sL39QeUFidoF17pjQqmBeF2",
+      "state": "READY",
+      "sha": "3ad759ceca3e1171de4a3416a0b04ba486f9f028",
+      "target": "preview"
+    },
+    "production": {
+      "id": "dpl_HkzNv6SxobosrpxCDTcK6Y57fgfX",
+      "state": "READY",
+      "sha": "b3db0c3ddda46c7deb87ae239a0ef33f848c8341",
+      "contains_batch_158": false
+    },
+    "new_head_deployment": "not yet observed"
+  },
+  "protections": {
+    "merge": "not performed; CI failure and runtime/filter/HTTP validations pending",
+    "canonical_bank_modified": false,
+    "separate_simulado_pscpp_modified": false,
+    "student_data_modified": false,
+    "history_modified": false,
+    "activity_states_modified": false,
+    "quarantined_items_reactivated": false
+  },
+  "latest_confirmed_library_checkpoint": "PSCPP_Auditoria_Banco_a_Banco_2026-11-30_Manobrabilidade_Lote125.json",
+  "next_batch": "Manobrabilidade remains active. Verify CI for new head, compare failure signature with main baseline, wait for preview, run build/runtime/filter/HTTP smoke, then continue next pending IDs. Do not advance to Navegação until Manobrabilidade is complete."
+}
