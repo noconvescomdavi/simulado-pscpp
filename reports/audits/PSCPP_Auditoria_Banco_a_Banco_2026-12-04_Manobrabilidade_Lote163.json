@@ -1,0 +1,90 @@
+{
+  "checkpoint_prefix": "PSCPP_Auditoria_Banco_a_Banco",
+  "checkpoint_version": 163,
+  "created_at": "2026-12-04T16:39:51-03:00",
+  "bank": "Manobrabilidade",
+  "lot": 163,
+  "repository": "noconvescomdavi/simulado-pscpp",
+  "main": {
+    "sha": "b3db0c3ddda46c7deb87ae239a0ef33f848c8341",
+    "canonical_path": "data/questions/manobrabilidade.json",
+    "canonical_blob_sha": "7d91a960b5901e1595e723d0382ddd3693616a62",
+    "records": 4089,
+    "loader_path": "lib/question-restorations.js",
+    "loader_blob_sha": "a337a1ae264aec158c7e7926e7f331070b40e4a4",
+    "catalog_path": "reports/bibliography-catalog.json",
+    "catalog_blob_sha": "2ac17757ee52cc2c9b36156f2b07f9692c5d3744"
+  },
+  "library_reconciliation": {
+    "latest_checkpoint_found": "PSCPP_Auditoria_Banco_a_Banco_2026-11-30_Manobrabilidade_Lote125.json",
+    "modified_at": "2026-12-01T02:52:23.737361+00:00",
+    "note": "Listagem da Biblioteca não retornou checkpoint posterior. Lote162 existe na branch PR #406; não foi localizado como item da Biblioteca."
+  },
+  "reviewed": [
+    {
+      "id": "MAN-1057",
+      "answer_before": "B",
+      "answer_after": "B",
+      "status": "corrected_in_restoration",
+      "source": "Larsson & Raven, Ship Resistance and Flow, SNAME 2010, first printing",
+      "library_file_id": "libfile_83c1469604488191bc3b4078df807934",
+      "locator": "Chapter 5 §5.5, printed p.31 (PDF p.50)",
+      "finding": "Enunciado original era template genérico de resistência de ondas, com contexto artificial de manobra portuária e localizador amplo Chapters 1–8. A seção §5.5 explica que a energia empregada para vencer a resistência de ondas iguala a energia necessária para manter o sistema de ondas; em regime permanente o fluxo de energia radiado é fornecido pelo navio e corresponde a Rw × V. Cinco alternativas reconstruídas, resposta única B; ID, gabarito, topic_code e taxonomia ch5 preservados."
+    }
+  ],
+  "implementation": {
+    "branch": "audit/manobrabilidade-condicoes-ensaios-lote160-20261204",
+    "pr": 406,
+    "pr_url": "https://github.com/noconvescomdavi/simulado-pscpp/pull/406",
+    "base_sha": "b3db0c3ddda46c7deb87ae239a0ef33f848c8341",
+    "restoration_file": "data/question-restorations/manobrabilidade-fontes-lote-163.json",
+    "restoration_commit": "0ea5f53e7f9b44acab94f5713dddea5515e66881",
+    "loader_file": "lib/question-restorations.js",
+    "loader_commit": "2a8bf9f76c083f340ac1d03139253dbc943b2f58",
+    "loader_blob_sha": "e9a7891cdc73e1adb634bcf69ba337ce0c3ff5d7",
+    "loader_import_and_map_added": true,
+    "canonical_modified": false,
+    "catalog_modified": false,
+    "simulado_pscpp_modified": false,
+    "user_data_modified": false,
+    "history_or_activity_modified": false,
+    "quarantine_reactivated": false
+  },
+  "tests": {
+    "audit_main_question_banks": "pending new HEAD workflow result",
+    "full_question_bank_audit": "pending new HEAD workflow result",
+    "ci": "pending new HEAD workflow result",
+    "runtime_filters_http_smoke": "not yet run for new HEAD; required after CI and runtime generation",
+    "baseline": "prior PR CI ANV-0006 failure was recorded on main reference; does not establish status of this commit"
+  },
+  "deployment": {
+    "vercel": {
+      "target": "preview",
+      "state": "pending lookup for commit 2a8bf9f76c083f340ac1d03139253dbc943b2f58"
+    },
+    "production": {
+      "sha": "b3db0c3ddda46c7deb87ae239a0ef33f848c8341",
+      "state": "previous main READY; corrections not published"
+    }
+  },
+  "pending": {
+    "duplicate_candidates": [
+      "MAN-1001",
+      "MAN-1109",
+      "MAN-1163",
+      "MAN-1217",
+      "MAN-1271",
+      "MAN-1325",
+      "MAN-1379",
+      "MAN-1433",
+      "MAN-1487",
+      "MAN-1541",
+      "MAN-1595"
+    ],
+    "status": "candidates only; semantic review pending",
+    "next_question": "MAN-1058"
+  },
+  "next_batch": "Continue Manobrabilidade with MAN-1058 after checking current main version and primary source. Do not advance to Navegação until Manobrabilidade is completed, merged, and production verified.",
+  "queue_complete": false,
+  "automation_should_pause": false
+}
