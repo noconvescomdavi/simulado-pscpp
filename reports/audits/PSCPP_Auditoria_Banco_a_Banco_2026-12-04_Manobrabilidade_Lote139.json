@@ -1,0 +1,70 @@
+{
+  "checkpoint_prefix": "PSCPP_Auditoria_Banco_a_Banco",
+  "created_at": "2026-12-04T09:37:09-03:00",
+  "bank": "Manobrabilidade",
+  "batch": 139,
+  "base": {
+    "branch": "main",
+    "sha": "b3db0c3ddda46c7deb87ae239a0ef33f848c8341"
+  },
+  "canonical": {
+    "path": "data/questions/manobrabilidade.json",
+    "blob_sha": "7d91a960b5901e1595e723d0382ddd3693616a62",
+    "records": 4089,
+    "modified": false
+  },
+  "catalogue": {
+    "path": "reports/bibliography-catalog.json",
+    "blob_sha": "2ac17757ee52cc2c9b36156f2b07f9692c5d3744",
+    "entry": "a601 / s1 já existente; sem alteração"
+  },
+  "reviewed_ids": {
+    "MAN-1646": {
+      "result": "corrected in PR",
+      "answer_before": "A",
+      "answer_after": "A",
+      "defect": "Atribuição bibliográfica incompatível: MSC.1/Circ.1228 é guidance para mau tempo; não fundamenta Pilot Card / informação de manobra a bordo.",
+      "source": "IMO Resolution A.601(15), Annex §3.1; §§3.2–3.3 para distinguir Wheelhouse Poster e Manoeuvring Booklet; printed p.4 / official PDF p.5.",
+      "official_url": "https://wwwcdn.imo.org/localresources/en/KnowledgeCentre/IndexofIMOResolutions/AssemblyDocuments/A.601%2815%29.pdf",
+      "correction": "Enunciado e opções reconstruídos especificamente sobre a finalidade da Pilot Card; ID e chave preservados.",
+      "served_layer": "data/question-restorations/manobrabilidade-fontes-lote-139.json"
+    },
+    "MAN-1644": {
+      "result": "inspected; not corrected",
+      "note": "Tema rolamento paramétrico; referência MSC.1/Circ.1228 §3 coerente em princípio, mas fonte primária/página individual ainda precisa cotejo."
+    },
+    "MAN-1645": {
+      "result": "inspected; not corrected",
+      "note": "Orientação operacional em mau tempo; referência MSC.1/Circ.1228 §§3–4.2 coerente em princípio, ainda pendente de cotejo individual."
+    }
+  },
+  "implementation": {
+    "branch": "audit/manobrabilidade-a601-man1646-20261204",
+    "pr": 404,
+    "pr_url": "https://github.com/noconvescomdavi/simulado-pscpp/pull/404",
+    "head_sha": "bd9e34edeb58301f5a26c45bd1765b1546705939",
+    "files": [
+      "data/question-restorations/manobrabilidade-fontes-lote-139.json",
+      "lib/question-restorations.js"
+    ],
+    "canonical_and_separate_simulado_untouched": true
+  },
+  "tests": {
+    "github_actions": "No workflow run returned for PR head at checkpoint time; CI not yet evidenced.",
+    "static": "Object constructed with unique A-E options and preserved answer; no repository test suite executed."
+  },
+  "deployment": {
+    "id": "dpl_J9BuySYY8bkS9bvdXpin7v5R3VgY",
+    "state": "QUEUED",
+    "sha": "bd9e34edeb58301f5a26c45bd1765b1546705939",
+    "url": "https://estibordo-pscpp-m9pvm5n7m-estibordo.vercel.app",
+    "production": "unchanged; no merge"
+  },
+  "library": {
+    "latest_found": "2026-11-27 Manobrabilidade Lote95",
+    "new_checkpoint_saved_to_library": false,
+    "reason": "No checkpoint newer than Lote95 surfaced in Library search; this checkpoint is versioned in PR."
+  },
+  "reconciliation_note": "Previous conversation claimed PR #402 and MAN-1642/1643 batches 158/159. Current main loader ends at audited restoration lot 138 and does not import lot 159; those claims are not supported by current main. PR #404 is the actual newly created PR for this run.",
+  "next_batch": "Continue Manobrabilidade only. Wait for PR #404 checks and preview; validate runtime, filters, served content and HTTP smoke. Then review the next unresolved IDs in current main. Do not advance to Navegação em Águas Restritas until this bank is complete."
+}
