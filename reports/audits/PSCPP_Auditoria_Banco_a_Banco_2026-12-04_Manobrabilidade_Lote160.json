@@ -1,7 +1,7 @@
 {
   "checkpoint_prefix": "PSCPP_Auditoria_Banco_a_Banco",
   "checkpoint_version": 160,
-  "created_at": "2026-12-04T12:32:49-03:00",
+  "created_at": "2026-12-04T13:33:26-03:00",
   "bank": "Manobrabilidade",
   "repository": "noconvescomdavi/simulado-pscpp",
   "main": {
@@ -43,14 +43,14 @@
   "batch": {
     "lot": 160,
     "reviewed": [
-      "MAN-1053"
-    ],
-    "corrected": [
-      "MAN-1053"
-    ],
-    "pending": [
+      "MAN-1053",
       "MAN-1054"
     ],
+    "corrected": [
+      "MAN-1053",
+      "MAN-1054"
+    ],
+    "pending": [],
     "evidence": {
       "MAN1053": {
         "id": "MAN-1053",
@@ -68,8 +68,16 @@
       },
       "MAN1054": {
         "id": "MAN-1054",
-        "status": "pending",
-        "reason": "precise locator and source review for sea-state/environmental requirements not completed; no change"
+        "answer_before": "D",
+        "answer_after": "D",
+        "status": "corrected-and-reviewed",
+        "source": "IMO MSC/Circ.1053, Annex Chapter 2 §§2.2.1.2.1 and 2.2.2.2",
+        "printed_pages": "8 and 10",
+        "defect": "MSC.1/Circ.1228 did not support the specific ship manoeuvring trial environment limits asked by the item.",
+        "correction": "Rebuilt the question around the primary trial limits: deep unrestricted water >4 mean draughts; wind <= Beaufort 5; waves <= sea state 4; uniform current only. Added pre-trial environmental recording requirements.",
+        "taxonomy": "msc1053::ch2",
+        "catalogue_entry_verified": true,
+        "activity": "active unchanged"
       }
     }
   },
@@ -82,20 +90,25 @@
     "restoration_commit": "946d10e75529727833e752be6573ee0ec0067838",
     "loader_commit": "5969cabcc252d0551fe663480dddee1375624edd",
     "canonical_modified": false,
-    "catalogue_modified": false
+    "catalogue_modified": false,
+    "latest_commit": "4059357594e233d93273d4b9cc09c3dac0c6e790",
+    "restoration_blob_sha": "1d6db9ba1e69c3ab9564d5faadc4d47b4748f946",
+    "loader_blob_sha": "0df907eb2265b303f5535899d4c60bdfb6215204"
   },
   "tests": {
     "compare": "main..PR406 ahead_by 2, behind_by 0; two changed files: restoration JSON and loader",
-    "actions": "no runs returned for queried PR head at checkpoint time",
+    "actions": "Audit Main Question Banks SUCCESS (run 47366642588); Full Question Bank Audit SUCCESS (47366642642); CI FAILURE (47366642613), shared component assertion ANV-0006. Baseline main failure was recorded in prior checkpoint; no runtime/filter/HTTP smoke executed.",
     "runtime_filters_http": "pending",
-    "regression_baseline": "pending"
+    "regression_baseline": "CI failure appears pre-existing ANV-0006 assertion; no evidence links it to Manobrabilidade restoration. Do not treat overall CI as passed."
   },
   "deployment": {
     "project": "estibordo-pscpp",
-    "id": "dpl_Hrxk9u4fy16QLzDn36SDM8DTinJX",
-    "url": "https://estibordo-pscpp-3nd4rjhdp-estibordo.vercel.app",
-    "sha": "5969cabcc252d0551fe663480dddee1375624edd",
-    "state": "QUEUED",
+    "latest_preview": "pending new deployment for commit 4059357594e233d93273d4b9cc09c3dac0c6e790",
+    "prior_preview": {
+      "id": "dpl_EQDCeZc98kEWbSLq6ho3ymQBExgG",
+      "sha": "0f1600312d705164ccf50d57e1bfbc863702566d",
+      "state": "READY"
+    },
     "production_sha": "b3db0c3ddda46c7deb87ae239a0ef33f848c8341",
     "production_contains_batch160": false
   },
@@ -106,7 +119,8 @@
     "activity_states": false,
     "quarantine_reactivated": false
   },
-  "next_batch": "Continue only Manobrabilidade: review MAN-1054 against MSC/Circ.1053 Annex Chapter 2 §2.2.1.2.1 and environmental recording guidance. Then reconcile PR #402 and #404. Do not repeat MAN-775/776.",
+  "next_batch": "Continue Manobrabilidade after this batch: next unreviewed individual ID MAN-1055; reconcile the competing PR #402 and PR #404 before integration. Validate CI/runtime/filter/HTTP smoke; do not merge until gates pass.",
   "queue_complete": false,
-  "automation_should_pause": false
+  "automation_should_pause": false,
+  "library_checkpoint": "latest located persistent Library checkpoint is Lote 118; Lote160 is versioned in this PR. Library storage write not yet verified."
 }
