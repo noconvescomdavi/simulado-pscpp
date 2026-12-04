@@ -13,13 +13,14 @@
     "previous_head": "45071377ae1f3904c6558c27da6cf7134b26c52c",
     "restoration_commit": "dfc58848d318a35f6d0d84abd77c166fee938f5c",
     "loader_commit": "d60560f30ed172d959c037f508b6108aff859b03",
-    "loader_blob": "fd2589bdad5d9db9eedf4b0cf70bf6a7d9999c28"
+    "loader_blob": "fd2589bdad5d9db9eedf4b0cf70bf6a7d9999c28",
+    "checkpoint_commit": "acfd0957763f26c758c11ed4f2e3739e192c4b8c"
   },
   "pr": {
     "number": 402,
     "state": "open",
     "merge": "not performed",
-    "ahead_by": 74,
+    "ahead_by": 77,
     "behind_by": 0
   },
   "evidence_by_id": {
@@ -58,7 +59,7 @@
       "ci": "failure",
       "failure": "ANV-0006 notebook-complete-stems; comparison against main reproduces same obtained/expected hashes; pre-existing, not attributed to lot151"
     },
-    "lot152": "not yet run; new head must be tested"
+    "lot152": "Workflows 47260960211, 47260960158 and 47260960096 were in progress at checkpoint; verify next run."
   },
   "deploy": {
     "lot151": {
@@ -73,11 +74,27 @@
       "state": "READY",
       "target": "production"
     },
-    "lot152": "awaiting deployment for d60560f30ed172d959c037f508b6108aff859b03"
+    "lot152": {
+      "restoration": {
+        "id": "dpl_Hz6iqtv4AMQ817t7EYZsWsDzH2mr",
+        "state": "BUILDING",
+        "sha": "dfc58848d318a35f6d0d84abd77c166fee938f5c"
+      },
+      "loader": {
+        "id": "dpl_EK33YuTQ67wUSCi4FftnLJSzu8xf",
+        "state": "QUEUED",
+        "sha": "d60560f30ed172d959c037f508b6108aff859b03"
+      },
+      "checkpoint": {
+        "id": "dpl_EWBGUAZXKs8oXmKZd8RK4wShQ3ux",
+        "state": "QUEUED",
+        "sha": "acfd0957763f26c758c11ed4f2e3739e192c4b8c"
+      }
+    }
   },
   "library": {
     "latest_found": "PSCPP_Auditoria_Banco_a_Banco_2026-12-01_Manobrabilidade_Lote130.json",
-    "write_attempt": "pending"
+    "write_attempt": "failed: library_storage_limit_exceeded"
   },
   "next_batch": [
     "Resolve MAN-1630 overlap",
