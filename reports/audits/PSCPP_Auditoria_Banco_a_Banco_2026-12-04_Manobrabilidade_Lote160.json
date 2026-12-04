@@ -99,7 +99,8 @@
     "compare": "main..PR406 ahead_by 2, behind_by 0; two changed files: restoration JSON and loader",
     "actions": "Audit Main Question Banks SUCCESS (run 47366642588); Full Question Bank Audit SUCCESS (47366642642); CI FAILURE (47366642613), shared component assertion ANV-0006. Baseline main failure was recorded in prior checkpoint; no runtime/filter/HTTP smoke executed.",
     "runtime_filters_http": "pending",
-    "regression_baseline": "CI failure appears pre-existing ANV-0006 assertion; no evidence links it to Manobrabilidade restoration. Do not treat overall CI as passed."
+    "regression_baseline": "CI failure appears pre-existing ANV-0006 assertion; no evidence links it to Manobrabilidade restoration. Do not treat overall CI as passed.",
+    "ci": "IN_PROGRESS; run 47377703051; validate job: completed steps through CIS/COLREG test, later validation, bank checks, formatting, semantics, runtime, build and HTTP smoke pending."
   },
   "deployment": {
     "project": "estibordo-pscpp",
@@ -110,7 +111,13 @@
       "state": "READY"
     },
     "production_sha": "b3db0c3ddda46c7deb87ae239a0ef33f848c8341",
-    "production_contains_batch160": false
+    "production_contains_batch160": false,
+    "new_preview": {
+      "id": "dpl_F4chrvtBzSQ8NN6pg6QyJN4uQpW2",
+      "sha": "c7a22e6b1fe650ba38427d79a38c8357ee07c2c4",
+      "state": "QUEUED",
+      "url": "https://estibordo-pscpp-g83u8ovxa-estibordo.vercel.app"
+    }
   },
   "preservation": {
     "separate_simulado_pscpp": false,
