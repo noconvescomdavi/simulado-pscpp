@@ -1,0 +1,179 @@
+{
+  "audit": {
+    "batch": "Manobrabilidade lote 139",
+    "audit_id": "PSCPP-MAN-139",
+    "reviewed_on": "2026-12-04",
+    "baseline_main_sha": "b3db0c3ddda46c7deb87ae239a0ef33f848c8341",
+    "canonical_bank_path": "data/questions/manobrabilidade.json",
+    "canonical_bank_blob_sha": "7d91a960b5901e1595e723d0382ddd3693616a62",
+    "restoration_loader_path": "lib/question-restorations.js",
+    "catalogue_path": "reports/bibliography-catalog.json",
+    "catalogue_blob_sha": "2ac17757ee52cc2c9b36156f2b07f9692c5d3744",
+    "source_files": [
+      {
+        "title": "IMO Resolution A.601(15)",
+        "edition": "Adopted 19 November 1987",
+        "url": "https://wwwcdn.imo.org/localresources/en/KnowledgeCentre/IndexofIMOResolutions/AssemblyDocuments/A.601%2815%29.pdf",
+        "checked_locators": [
+          "Annex §3.1, printed p.4 (PDF p.5)",
+          "Annex §§3.2–3.3, printed p.4 (PDF p.5)",
+          "Appendix 3, printed pp.7–12"
+        ]
+      }
+    ],
+    "records": [
+      {
+        "id": "MAN-1646",
+        "answer_before": "A",
+        "answer_after": "A",
+        "prior_served_layer": "canonical",
+        "served_layer_after": "data/question-restorations/manobrabilidade-fontes-lote-139.json",
+        "primary_locator": "A.601(15), Annex §3.1, printed p.4 (PDF p.5)",
+        "result": "reviewed-and-corrected-source-attribution-and-item",
+        "source_evidence": "Pilot Card completed by master; provides pilot boarding with current ship condition re loading, propulsion, manoeuvring equipment and other relevant equipment."
+      }
+    ],
+    "preserved_invariants": [
+      "ID MAN-1646 preservado",
+      "gabarito A preservado",
+      "module, topic_code, topic_id e estado de atividade preservados",
+      "banco canônico não alterado",
+      "banco separado do Simulado PSCPP não alterado",
+      "nenhum dado de usuário ou Neon alterado",
+      "nenhuma questão em quarentena reativada"
+    ],
+    "static_validation": {
+      "ids_exact_and_unique": true,
+      "options_a_to_e_unique_texts": true,
+      "answer_exists": true,
+      "answer_preserved": true,
+      "source_locator_present": true
+    },
+    "next_lot": "Continuar Manobrabilidade: revisar próximo bloco ainda pendente após reconciliar MAN-1646 com o estado servido."
+  },
+  "questions": [
+    {
+      "id": "MAN-1646",
+      "subject": "Manobrabilidade do Navio",
+      "module": "6. Mar adverso e informações de manobra a bordo",
+      "topic_code": "6.52",
+      "topic": "Informação de manobra a bordo",
+      "difficulty": "Médio",
+      "style": "Normativa",
+      "question": "Segundo a IMO Resolution A.601(15), Annex §3.1, qual é a finalidade da Pilot Card preenchida pelo comandante?",
+      "options": [
+        {
+          "key": "A",
+          "text": "Fornecer ao prático, quando embarca, informações sobre a condição atual do navio, incluindo carregamento, propulsão, equipamento de manobra e outros equipamentos relevantes."
+        },
+        {
+          "key": "B",
+          "text": "Substituir o Wheelhouse Poster e apresentar exclusivamente os limites de estabilidade intacta do navio."
+        },
+        {
+          "key": "C",
+          "text": "Registrar somente os resultados de provas de mar, sem considerar a condição atual de carregamento ou dos equipamentos."
+        },
+        {
+          "key": "D",
+          "text": "Servir como manual completo de manutenção dos sistemas de governo e propulsão, destinado apenas à equipe de máquinas."
+        },
+        {
+          "key": "E",
+          "text": "Dispensar o Manoeuvring Booklet e o Wheelhouse Poster em todos os navios, independentemente de suas características."
+        }
+      ],
+      "correct_answer": "A",
+      "explanation": "A IMO Resolution A.601(15), Annex §3.1, define a Pilot Card, preenchida pelo comandante, como meio de fornecer ao prático informações quando embarca. Essas informações descrevem a condição atual do navio quanto ao carregamento, à propulsão, aos equipamentos de manobra e a outros equipamentos relevantes. O Wheelhouse Poster (§3.2) apresenta características gerais e detalhadas de manobra, enquanto o Manoeuvring Booklet (§3.3) reúne informações abrangentes. Portanto, somente A corresponde à finalidade específica da Pilot Card.",
+      "source": {
+        "author": "INTERNATIONAL MARITIME ORGANIZATION (IMO)",
+        "title": "Resolution A.601(15) — Provision and Display of Manoeuvring Information on Board Ships",
+        "edition": "Adopted 19 November 1987",
+        "locator": "Annex §§3.1–3.3, printed p.4 (PDF p.5); Appendix 3, printed pp.7–12."
+      },
+      "tags": [
+        "Mar adverso e informações de manobra a bordo",
+        "Informação de manobra a bordo",
+        "informação de manobra a bordo",
+        "manobrabilidade",
+        "a601",
+        "a601::s1",
+        "pilot-card"
+      ],
+      "taxonomy": {
+        "subject_id": "I",
+        "subject_slug": "manobrabilidade",
+        "bibliography_id": "a601",
+        "chapter_id": "a601::s1",
+        "topic_id": "I-a601-s1-6-52-informacao-de-manobra-a-bordo",
+        "subtopic_id": null
+      },
+      "tracking": {
+        "subject_slug": "manobrabilidade",
+        "work": {
+          "id": "a601",
+          "title": "IMO Resolution A.601(15) — Provision and Display of Manoeuvring Information",
+          "author": "INTERNATIONAL MARITIME ORGANIZATION (IMO)"
+        },
+        "chapter": {
+          "id": "a601::s1",
+          "number": "s1",
+          "title": "1. Manoeuvring information",
+          "label": "1. Manoeuvring information"
+        },
+        "section": "Annex — Recommendation on the Provision and Display of Manoeuvring Information on Board Ships, §§3.1–3.3",
+        "module": "6. Mar adverso e informações de manobra a bordo",
+        "topic": {
+          "id": "I-a601-s1-6-52-informacao-de-manobra-a-bordo",
+          "title": "Informação de manobra a bordo"
+        }
+      },
+      "provenance": {
+        "method": "individual-source-audit",
+        "rewrite_reason": "corrected-primary-source-misattribution-and-rebuilt-pilot-card-item",
+        "source_audit": {
+          "audit_id": "PSCPP-MAN-139",
+          "reviewed_on": "2026-12-04",
+          "baseline_main_sha": "b3db0c3ddda46c7deb87ae239a0ef33f848c8341",
+          "canonical_blob_sha": "7d91a960b5901e1595e723d0382ddd3693616a62",
+          "prior_served_layer": "canonical",
+          "primary_source": {
+            "author": "INTERNATIONAL MARITIME ORGANIZATION (IMO)",
+            "title": "Resolution A.601(15) — Provision and Display of Manoeuvring Information on Board Ships",
+            "edition": "Adopted 19 November 1987",
+            "library_file_id": null,
+            "google_drive_file_id": null,
+            "filename": "A.601(15).pdf",
+            "locator": "Annex §§3.1–3.3, printed p.4 (PDF p.5); Appendix 3, printed pp.7–12.",
+            "url": "https://wwwcdn.imo.org/localresources/en/KnowledgeCentre/IndexofIMOResolutions/AssemblyDocuments/A.601%2815%29.pdf"
+          },
+          "related_ids_checked": [
+            "MAN-1644",
+            "MAN-1645"
+          ],
+          "fields_reviewed": [
+            "enunciado",
+            "alternativas A–E",
+            "gabarito",
+            "justificativa",
+            "obra",
+            "edição",
+            "capítulo",
+            "seção",
+            "página impressa",
+            "página PDF",
+            "taxonomia",
+            "módulo",
+            "topic_code",
+            "camada servida",
+            "catálogo",
+            "resposta única",
+            "estado de atividade"
+          ],
+          "result": "reviewed-and-corrected-source-attribution-and-item",
+          "source_evidence": "A.601(15) Annex §3.1 states that the Pilot Card, completed by the master, provides the pilot boarding the ship with current information on loading, propulsion, manoeuvring equipment and other relevant equipment; §§3.2–3.3 distinguish the Wheelhouse Poster and Manoeuvring Booklet."
+        }
+      }
+    }
+  ]
+}
