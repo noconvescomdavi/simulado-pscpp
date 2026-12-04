@@ -38,6 +38,16 @@
         "primary_locator": "MSC.137(76), Annex 6 §§5.2.3 and 6.1; MSC/Circ.1053, Annex Chapter 3 §§3.3.1.1–3.3.1.2 and 3.4.1.1–3.4.1.5.",
         "result": "reviewed-and-corrected",
         "source_evidence": "MSC.137(76) §5.2.3 fixes the standard reference condition at full load/summer load line draught and even keel. §6.1 requires corrections when standard trials use a different loading condition. MSC/Circ.1053 §§3.3.1 and 3.4.1 describes predicting full-load manoeuvring performance from ballast/heavy-ballast trial results using reliable methods."
+      },
+      {
+        "id": "MAN-1054",
+        "answer_before": "D",
+        "answer_after": "D",
+        "prior_served_layer": "canonical",
+        "served_layer_after": "data/question-restorations/manobrabilidade-fontes-lote-160.json",
+        "primary_locator": "MSC/Circ.1053, Annex Chapter 2 §2.2.1.2.1 (printed p.8) and §2.2.2.2 (printed p.10)",
+        "result": "reviewed-and-corrected",
+        "source_evidence": "The primary text prescribes deep unrestricted water >4 times mean draught, wind not exceeding Beaufort 5, waves not exceeding sea state 4, and uniform current only; it also specifies environmental observations to record before each trial."
       }
     ]
   },
@@ -117,6 +127,83 @@
         "topic": {
           "id": "I-msc137-annex6-6-53-condicoes-de-carregamento",
           "title": "Condições de carregamento"
+        }
+      }
+    },
+    {
+      "id": "MAN-1054",
+      "subject": "Manobrabilidade do Navio",
+      "module": "6. Mar adverso e informações de manobra a bordo",
+      "topic_code": "6.54",
+      "topic": "Condições ambientais dos ensaios",
+      "difficulty": "Médio",
+      "style": "Normativa",
+      "question": "Segundo a IMO MSC/Circ.1053, Annex, §2.2.1.2.1, quais condições ambientais são recomendadas para a realização de provas de manobrabilidade?",
+      "options": [
+        {
+          "key": "A",
+          "text": "Água irrestrita com profundidade superior a duas vezes o calado médio, vento até Beaufort 7, ondas até estado do mar 6 e corrente variável."
+        },
+        {
+          "key": "B",
+          "text": "Água irrestrita com profundidade superior a quatro vezes o calado médio, vento até Beaufort 7, ondas até estado do mar 5 e qualquer regime de corrente."
+        },
+        {
+          "key": "C",
+          "text": "Água irrestrita com profundidade superior a três vezes o calado médio, vento até Beaufort 5, ondas até estado do mar 5 e corrente uniforme."
+        },
+        {
+          "key": "D",
+          "text": "Água irrestrita com profundidade superior a quatro vezes o calado médio, vento não superior a Beaufort 5, ondas não superiores ao estado do mar 4 e corrente somente uniforme."
+        },
+        {
+          "key": "E",
+          "text": "Água irrestrita com profundidade igual ou superior a quatro vezes o calado médio, vento até Beaufort 6, ondas até estado do mar 4 e corrente de maré obrigatoriamente crescente."
+        }
+      ],
+      "correct_answer": "D",
+      "explanation": "A MSC/Circ.1053, Annex §2.2.1.2.1, recomenda que as provas sejam realizadas no tempo mais calmo possível e, dentro dos limites indicados, em água profunda e irrestrita com profundidade superior a quatro vezes o calado médio, vento não superior a Beaufort 5, ondas não superiores ao estado do mar 4 e corrente uniforme. A seção §2.2.2.2 determina que sejam registrados antes de cada prova a profundidade, o estado do mar (incluindo período e direção da ondulação quando houver), a condição da corrente com referência aos dados hidrográficos e à maré, e as condições meteorológicas, inclusive visibilidade. As demais alternativas alteram um ou mais limites normativos.",
+      "source": {
+        "author": "INTERNATIONAL MARITIME ORGANIZATION (IMO)",
+        "title": "MSC/Circ.1053 — Explanatory Notes to the Standards for Ship Manoeuvrability",
+        "edition": "Adopted 16 December 2002",
+        "locator": "Annex Chapter 2 §§2.2.1.2.1 and 2.2.2.2; printed pp. 8 and 10"
+      },
+      "tags": [
+        "Mar adverso e informações de manobra a bordo",
+        "Condições ambientais dos ensaios",
+        "estado do mar",
+        "provas de manobrabilidade",
+        "msc1053",
+        "msc1053::ch2",
+        "condicoes-ambientais"
+      ],
+      "taxonomy": {
+        "subject_id": "I",
+        "subject_slug": "manobrabilidade",
+        "bibliography_id": "msc1053",
+        "chapter_id": "msc1053::ch2",
+        "topic_id": "I-msc1053-ch2-6-54-condicoes-ambientais-dos-ensaios",
+        "subtopic_id": null
+      },
+      "tracking": {
+        "subject_slug": "manobrabilidade",
+        "work": {
+          "id": "msc1053",
+          "title": "IMO MSC/Circ.1053 — Explanatory Notes to the Standards for Ship Manoeuvrability",
+          "author": "INTERNATIONAL MARITIME ORGANIZATION (IMO)"
+        },
+        "chapter": {
+          "id": "msc1053::ch2",
+          "number": "ch2",
+          "title": "Chapter 2 – Guidelines for application of the standards",
+          "label": "Chapter 2 – Guidelines for application of the standards"
+        },
+        "section": "Annex Chapter 2 §§2.2.1.2.1 and 2.2.2.2",
+        "module": "6. Mar adverso e informações de manobra a bordo",
+        "topic": {
+          "id": "I-msc1053-ch2-6-54-condicoes-ambientais-dos-ensaios",
+          "title": "Condições ambientais dos ensaios"
         }
       }
     }
