@@ -81,7 +81,11 @@
       "build_id": "65f4301b-0a8c-4b67-8192-452b9d528094",
       "details_url": "https://dash.cloudflare.com/b65692229abc5b2f3fd73f2fc1ad2f14/workers/services/view/simulado-pscpp/production/builds/65f4301b-0a8c-4b67-8192-452b9d528094"
     },
-    "ci_full_semantic_runtime_build_smoke": "Não executado/não demonstrado para este HEAD; não declarar aprovado.",
+    "ci_full_semantic_runtime_build_smoke": {
+      "run": 47543110973,
+      "status": "in_progress",
+      "note": "CI do HEAD c873b597 foi iniciado; resultado final ainda não disponível."
+    },
     "previous_anv_0006_baseline": "Falha histórica documentada nos checkpoints anteriores; não houve novo CI completo neste HEAD."
   },
   "deployment": {
@@ -97,7 +101,13 @@
       "state": "READY",
       "includes_man_1070_override": false
     },
-    "student_facing_http_inspection": false
+    "student_facing_http_inspection": false,
+    "latest_preview": {
+      "id": "dpl_5qmBFgyC3ySf6T3qZcg8e7FmpKgM",
+      "sha": "c873b59705c277c1a313ece2807e5e8ee5b51736",
+      "state": "BUILDING",
+      "url": "https://estibordo-pscpp-gvak6hevg-estibordo.vercel.app"
+    }
   },
   "library": {
     "exact_title_search": "Nenhum resultado para os títulos Lote 182/183.",
