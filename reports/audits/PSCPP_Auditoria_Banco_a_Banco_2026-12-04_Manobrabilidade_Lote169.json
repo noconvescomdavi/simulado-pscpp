@@ -5,34 +5,89 @@
   "batch": 169,
   "repository": "noconvescomdavi/simulado-pscpp",
   "main_sha": "b3db0c3ddda46c7deb87ae239a0ef33f848c8341",
-  "canonical_bank": {"path":"data/questions/manobrabilidade.json","blob_sha":"7d91a960b5901e1595e723d0382ddd3693616a62","records":4089},
-  "catalog": {"path":"reports/bibliography-catalog.json","blob_sha":"2ac17757ee52cc2c9b36156f2b07f9692c5d3744","entry":"larsson-resistance::ch8"},
-  "library_checkpoint_found": {"name":"PSCPP_Auditoria_Banco_a_Banco_2026-11-30_Manobrabilidade_Lote116.json","modified_at":"2026-11-30T07:56:15.533908+00:00","note":"A busca da Biblioteca retornou Lote116; o checkpoint Lote168 está no GitHub, mas não foi encontrado como arquivo independente na Biblioteca. Divergência histórica com Lote125 não resolvida."},
-  "item": {
-    "id":"MAN-1063","status":"revisão individual concluída e correção implementada",
-    "historical_answer":"C","answer_preserved":"C","id_preserved":true,
-    "source":"Larsson & Raven, Ship Resistance and Flow, SNAME 2010, first printing, Chapter 8 §8.4.2, printed p.105 (PDF p.125)",
-    "evidence":"Medição convencional determina o campo de velocidades na localização/plano do propulsor com modelo sem propulsor instalado; distingue-se do campo com propulsor operando. Mede componentes axial, radial e tangencial.",
-    "library_source_file_id":"file_00000000511c820ea31acd96d6b1771c",
-    "correction":"Enunciado pergunta definição operacional de esteira nominal; alternativa C define campo no plano do propulsor medido com modelo sem hélice. Cinco alternativas e justificativa reconstruídas; localizador específico.",
-    "restoration_path":"data/question-restorations/manobrabilidade-fontes-lote-169.json",
-    "restoration_blob_sha":"2d5baca10d28b78f113ba8e3c4970285bbe84d34",
-    "taxonomy":"larsson-resistance::ch8"
+  "canonical_bank": {
+    "path": "data/questions/manobrabilidade.json",
+    "blob_sha": "7d91a960b5901e1595e723d0382ddd3693616a62",
+    "records": 4089
   },
-  "semantic_duplicates": {"candidate_count":68,"status":"pendente","note":"A família de esteira nominal inclui numerosas questões com a mesma proposição genérica/distratores artificiais; MAN-1063 corrigida, mas a deduplicação semântica do cluster não está concluída."},
-  "branch":"audit/manobrabilidade-condicoes-ensaios-lote160-20261204",
-  "pr":406,
-  "pr_state":"open_draft",
-  "previous_head":"a269e4f750bf140617b4a62f586bc7b75654c580",
-  "restoration_commit":"f67f7912427b999a8edad0509091ac78937dd89a",
-  "loader_commit":"b9ad47f329cc255a5795e224126994ec19bd2897",
-  "loader_blob_sha":"ba22ad9338ec7cbbd71af96f1f9ca17cd5dd1ec9",
-  "other_prs":{"402":"open; overlapping loader and unresolved candidates","404":"open draft; MAN-1646; overlapping loader"},
-  "tests":{"47455503929":"SUCCESS","47455503985":"SUCCESS","47455503916":"FAILURE: ANV-0006 assertion stem; actual 6851ac73729f9fba2729b6a493534e40acdc19a5f83ef9408943a46460cc811f expected 14b37be7dffcce990bed8f600c47de482e012ee7eb0e7d510d4a068326940454","baseline":"Main run 47036549408 failed same step with identical hashes; pre-existing"},
-  "runtime_filters_build_http_smoke":"skipped after CI failure; not homologated",
-  "deployment":{"project":"estibordo/estibordo-pscpp","production_sha":"b3db0c3ddda46c7deb87ae239a0ef33f848c8341","batch_169_in_production":false,"preview":"not yet confirmed","merge":false},
-  "preservation":{"canonical_bank_changed":false,"separate_simulado_bank_changed":false,"user_data_changed":false,"history_changed":false,"activity_states_changed":false,"quarantine_reactivated":false},
-  "next":{"bank":"Manobrabilidade","item":"MAN-1064","also":"deduplicate 68 nominal-wake candidates; reconcile PRs #402/#404/#406; resolve CI and run runtime/filter/HTTP smoke"},
-  "queue_complete":false,"automation_should_pause":false
+  "catalog": {
+    "path": "reports/bibliography-catalog.json",
+    "blob_sha": "2ac17757ee52cc2c9b36156f2b07f9692c5d3744",
+    "entry": "larsson-resistance::ch8"
+  },
+  "library_checkpoint_found": {
+    "name": "PSCPP_Auditoria_Banco_a_Banco_2026-11-30_Manobrabilidade_Lote116.json",
+    "modified_at": "2026-11-30T07:56:15.533908+00:00",
+    "note": "A busca da Biblioteca retornou Lote116; o checkpoint Lote168 está no GitHub, mas não foi encontrado como arquivo independente na Biblioteca. Divergência histórica com Lote125 não resolvida."
+  },
+  "item": {
+    "id": "MAN-1063",
+    "status": "revisão individual concluída e correção implementada",
+    "historical_answer": "C",
+    "answer_preserved": "C",
+    "id_preserved": true,
+    "source": "Larsson & Raven, Ship Resistance and Flow, SNAME 2010, first printing, Chapter 8 §8.4.2, printed p.105 (PDF p.125)",
+    "evidence": "Medição convencional determina o campo de velocidades na localização/plano do propulsor com modelo sem propulsor instalado; distingue-se do campo com propulsor operando. Mede componentes axial, radial e tangencial.",
+    "library_source_file_id": "file_00000000511c820ea31acd96d6b1771c",
+    "correction": "Enunciado pergunta definição operacional de esteira nominal; alternativa C define campo no plano do propulsor medido com modelo sem hélice. Cinco alternativas e justificativa reconstruídas; localizador específico.",
+    "restoration_path": "data/question-restorations/manobrabilidade-fontes-lote-169.json",
+    "restoration_blob_sha": "2d5baca10d28b78f113ba8e3c4970285bbe84d34",
+    "taxonomy": "larsson-resistance::ch8"
+  },
+  "semantic_duplicates": {
+    "candidate_count": 68,
+    "status": "pendente",
+    "note": "A família de esteira nominal inclui numerosas questões com a mesma proposição genérica/distratores artificiais; MAN-1063 corrigida, mas a deduplicação semântica do cluster não está concluída."
+  },
+  "branch": "audit/manobrabilidade-condicoes-ensaios-lote160-20261204",
+  "pr": 406,
+  "pr_state": "open_draft",
+  "previous_head": "a269e4f750bf140617b4a62f586bc7b75654c580",
+  "restoration_commit": "f67f7912427b999a8edad0509091ac78937dd89a",
+  "loader_commit": "b9ad47f329cc255a5795e224126994ec19bd2897",
+  "loader_blob_sha": "ba22ad9338ec7cbbd71af96f1f9ca17cd5dd1ec9",
+  "other_prs": {
+    "402": "open; overlapping loader and unresolved candidates",
+    "404": "open draft; MAN-1646; overlapping loader"
+  },
+  "tests": {
+    "47455503929": "SUCCESS",
+    "47455503985": "SUCCESS",
+    "47455503916": "FAILURE: ANV-0006 assertion stem; actual 6851ac73729f9fba2729b6a493534e40acdc19a5f83ef9408943a46460cc811f expected 14b37be7dffcce990bed8f600c47de482e012ee7eb0e7d510d4a068326940454",
+    "baseline": "Main run 47036549408 failed same step with identical hashes; pre-existing"
+  },
+  "runtime_filters_build_http_smoke": "skipped after CI failure; not homologated",
+  "deployment": {
+    "provider": "Vercel",
+    "project": "estibordo/estibordo-pscpp",
+    "preview": {
+      "deployment_id": "dpl_5MV8CE5BMGQK3Qarsgxfpt4xZ5Mb",
+      "state": "QUEUED",
+      "sha": "78c452cb36fe9018f09b8f53c40e1f48fd27d7e0",
+      "url": "https://estibordo-pscpp-53vfhejor-estibordo.vercel.app",
+      "checks": "completed/failed"
+    },
+    "production": {
+      "deployment_id": "dpl_HkzNv6SxobosrpxCDTcK6Y57fgfX",
+      "state": "READY",
+      "sha": "b3db0c3ddda46c7deb87ae239a0ef33f848c8341",
+      "includes_batch_169": false
+    },
+    "merge_performed": false
+  },
+  "preservation": {
+    "canonical_bank_changed": false,
+    "separate_simulado_bank_changed": false,
+    "user_data_changed": false,
+    "history_changed": false,
+    "activity_states_changed": false,
+    "quarantine_reactivated": false
+  },
+  "next": {
+    "bank": "Manobrabilidade",
+    "item": "MAN-1064",
+    "also": "deduplicate 68 nominal-wake candidates; reconcile PRs #402/#404/#406; resolve CI and run runtime/filter/HTTP smoke"
+  },
+  "queue_complete": false,
+  "automation_should_pause": false
 }
-
