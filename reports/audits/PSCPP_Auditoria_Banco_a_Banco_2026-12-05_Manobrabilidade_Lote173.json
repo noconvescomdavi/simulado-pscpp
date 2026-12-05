@@ -1,0 +1,159 @@
+{
+  "checkpoint_prefix": "PSCPP_Auditoria_Banco_a_Banco",
+  "created_at": "2026-12-05T02:40:55-03:00",
+  "bank": "Manobrabilidade",
+  "batch": 173,
+  "repository": "noconvescomdavi/simulado-pscpp",
+  "main": {
+    "sha": "b3db0c3ddda46c7deb87ae239a0ef33f848c8341",
+    "canonical_bank_path": "data/questions/manobrabilidade.json",
+    "canonical_bank_blob_sha": "7d91a960b5901e1595e723d0382ddd3693616a62",
+    "records": 4089,
+    "catalog_path": "reports/bibliography-catalog.json",
+    "catalog_blob_sha": "2ac17757ee52cc2c9b36156f2b07f9692c5d3744"
+  },
+  "branch": {
+    "name": "audit/manobrabilidade-condicoes-ensaios-lote160-20261204",
+    "code_head_sha": "e28a8ce66540d96960fd3fe48483d9d8323f4937",
+    "ahead_by": 51,
+    "behind_by": 0,
+    "restoration_173_commit": "36ed39ec021fae7e93aa0538bb84026d9412cf52",
+    "loader_commit": "e28a8ce66540d96960fd3fe48483d9d8323f4937",
+    "canonical_bank_changed": false,
+    "catalog_changed": false
+  },
+  "reviewed_items": [
+    {
+      "id": "MAN-1063",
+      "batch": 169,
+      "status": "PREVIOUS_CHECKPOINT_CORRIGIDA_EM_BRANCH",
+      "answer": "C",
+      "source": "Larsson & Raven, Ship Resistance and Flow, SNAME 2010",
+      "locator": "Chapter 8 §8.4.2, printed p.105"
+    },
+    {
+      "id": "MAN-1064",
+      "batch": 170,
+      "status": "PREVIOUS_CHECKPOINT_CORRIGIDA_EM_BRANCH",
+      "answer": "D",
+      "source": "Larsson & Raven, Ship Resistance and Flow, SNAME 2010",
+      "locator": "Chapter 8 §8.2.1, printed pp.99–100"
+    },
+    {
+      "id": "MAN-1065",
+      "batch": 171,
+      "status": "PREVIOUS_CHECKPOINT_CORRIGIDA_EM_BRANCH_AGUARDANDO_GATES",
+      "answer": "E",
+      "source": "Lewis, Principles of Naval Architecture, Volume II, Second Revision 1988",
+      "locator": "Chapter VI §§2.1 and 2.3, printed pp.131–133"
+    },
+    {
+      "id": "MAN-1066",
+      "batch": 172,
+      "status": "PREVIOUS_CHECKPOINT_CORRIGIDA_EM_BRANCH_AGUARDANDO_GATES",
+      "answer": "A",
+      "source": "Lewis, Principles of Naval Architecture, Volume II, Second Revision 1988",
+      "locator": "Chapter VI §2.5, printed pp.135 and 140"
+    },
+    {
+      "id": "MAN-1067",
+      "batch": 173,
+      "status": "CORRIGIDA_EM_BRANCH_AGUARDANDO_GATES",
+      "answer": "B",
+      "source": "Lewis, Principles of Naval Architecture, Volume II, Second Revision 1988",
+      "locator": "Chapter VI §2.5, printed pp.136–137 (PDF pp.145–146), Figs. 7–10"
+    }
+  ],
+  "evidence_by_id": {
+    "MAN-1067": {
+      "original_answer": "B",
+      "answer_preserved": true,
+      "primary_source_file": "Lewis E.V. Principles of Naval Architecture Second Revision. Volume II, 1988.pdf",
+      "library_file_id": "file_00000000ef94820e8f9ae0718efd9071",
+      "pages_read": {
+        "printed": [
+          136,
+          137
+        ],
+        "pdf": [
+          145,
+          146
+        ]
+      },
+      "verified": "Lewis defines face/geometrical pitch P as axial advance AA′ of the generating line after one complete revolution; in an unyielding medium the propeller advances P per revolution; in real fluid the advance is smaller and the difference is slip.",
+      "correction": "Removed artificial port-manoeuvre framing; rebuilt five alternatives and explanation; narrowed source locator; aligned taxonomy from pna-v2::ch6-s6 to pna-v2::ch6-s2 because the cited definition appears in Chapter VI §2.5, catalog Section 2 Theory of Propeller Action.",
+      "unique_answer": "B is uniquely correct; D describes actual advance with slip rather than geometric pitch."
+    }
+  },
+  "implementation": {
+    "restoration_path": "data/question-restorations/manobrabilidade-fontes-lote-173.json",
+    "restoration_commit": "36ed39ec021fae7e93aa0538bb84026d9412cf52",
+    "loader_path": "lib/question-restorations.js",
+    "loader_commit": "e28a8ce66540d96960fd3fe48483d9d8323f4937",
+    "loader_blob_sha": "897c47d2b0058fc8b939f2903aeab2c62ac2cc1a"
+  },
+  "tests": {
+    "commit": "e28a8ce66540d96960fd3fe48483d9d8323f4937",
+    "audit_main": {
+      "run_id": 47485319768,
+      "status": "queued"
+    },
+    "full_audit": {
+      "run_id": 47485319798,
+      "status": "in_progress"
+    },
+    "ci": {
+      "run_id": 47485319840,
+      "status": "in_progress"
+    },
+    "runtime_filters_build_http_smoke": "not yet verified"
+  },
+  "pr": {
+    "number": 406,
+    "url": "https://github.com/noconvescomdavi/simulado-pscpp/pull/406",
+    "state": "open",
+    "draft": true,
+    "title": "Auditoria Manobrabilidade lotes 160–172 — MAN-1053–MAN-1066",
+    "update_required": "Title should include lote 173 and MAN-1067; PR remains Draft while gates pending.",
+    "competing_prs": [
+      402,
+      404
+    ],
+    "merge_permitted": false
+  },
+  "deployment": {
+    "project": "estibordo/estibordo-pscpp",
+    "latest_preview": {
+      "id": "dpl_UE2R7MCXwoXb6WYsiSD6kpziMSFT",
+      "state": "QUEUED",
+      "sha": "e28a8ce66540d96960fd3fe48483d9d8323f4937"
+    },
+    "restoration_preview": {
+      "id": "dpl_HnZbQfK8WnQthWBaSD3shFbrtckk",
+      "state": "BUILDING",
+      "sha": "36ed39ec021fae7e93aa0538bb84026d9412cf52"
+    },
+    "production": "Previously verified READY for main SHA b3db0c3ddda46c7deb87ae239a0ef33f848c8341; this run did not yet obtain a new exact production deployment record."
+  },
+  "library": {
+    "latest_exact_prefix_checkpoint": "Lote 172 exists on GitHub branch; not found as a separate Library document in search/list results.",
+    "save_attempt": "not yet attempted for this run"
+  },
+  "pending": {
+    "next_item": "MAN-1068",
+    "semantic_duplicates": "68 nominal-wake candidates from earlier checkpoint remain unresolved; not re-counted or individually resolved in this run.",
+    "loader_overlap": "PRs #402 and #404 modify shared loader; reconcile before merge.",
+    "main_production": "Lotes 160–173 not published.",
+    "technical_gates": "CI and runtime/filter/smoke checks pending."
+  },
+  "preservation": {
+    "separate_simulado_bank_changed": false,
+    "user_data_changed": false,
+    "history_changed": false,
+    "activity_states_changed": false,
+    "quarantine_reactivated": false
+  },
+  "queue_complete": false,
+  "automation_should_pause": false,
+  "next": "Check workflows and Vercel for e28a8ce; verify loader/runtime/filter/smoke; reconcile PRs #402/#404/#406; then review MAN-1068."
+}
