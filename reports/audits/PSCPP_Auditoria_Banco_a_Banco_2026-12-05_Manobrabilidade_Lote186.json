@@ -4,7 +4,7 @@
   "batch": 186,
   "execution_date": "2026-12-05",
   "branch": "audit/manobrabilidade-condicoes-ensaios-lote160-20261204",
-  "branch_head_before_checkpoint": "f254125f36e2a6d19149ddff972eed9dcd1ccebf",
+  "branch_head_before_checkpoint": "45ce04de815f1430d97cc4526b84e489bbc6387d",
   "main_sha": "b3db0c3ddda46c7deb87ae239a0ef33f848c8341",
   "baseline": {
     "canonical_bank_path": "data/questions/manobrabilidade.json",
@@ -106,7 +106,13 @@
       "status": "success"
     },
     "new_commit_checks": "pending lookup",
-    "runtime_filters_build_http_smoke": "not completed"
+    "runtime_filters_build_http_smoke": "not completed",
+    "new_head_runs": {
+      "ci": 47555225762,
+      "full_audit": 47555225691,
+      "audit_main": 47555225705,
+      "status_at_checkpoint": "CI IN_PROGRESS; Full Question Bank Audit SUCCESS; Audit Main Question Banks SUCCESS"
+    }
   },
   "pull_request": {
     "number": 406,
@@ -130,7 +136,12 @@
       "state": "READY",
       "includes_MAN1070_override": false
     },
-    "student_facing_http_inspection": false
+    "student_facing_http_inspection": false,
+    "new_head_preview": {
+      "id": "dpl_8Av1LbMhYoDSucNY5cjsHkhVPSjq",
+      "sha": "45ce04de815f1430d97cc4526b84e489bbc6387d",
+      "state": "QUEUED"
+    }
   },
   "library": {
     "exact_prefix_search": "No checkpoint with prefix surfaced in Library search.",
