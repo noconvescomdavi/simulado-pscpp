@@ -13,8 +13,9 @@
     "catalog_blob_sha": "2ac17757ee52cc2c9b36156f2f07f9692c5d3744",
     "main_loader_blob_sha": "a337a1ae264aec158c7e7926e7f331070b40e4a4",
     "audit_branch": "audit/manobrabilidade-condicoes-ensaios-lote160-20261204",
-    "branch_head_after_code": "734ca006ee09ac886926f75e79a0666247bd254f",
-    "branch_loader_blob_sha": "52d0eba11f8ccfe61b1195132fef8bf2335c9733"
+    "branch_head_after_code": "ed865d19369e16c5bea1127058ad51dff0fbf8a4",
+    "branch_loader_blob_sha": "52d0eba11f8ccfe61b1195132fef8bf2335c9733",
+    "branch_head_after_checkpoint": "aaf95205135c12356e0b469b99591ef22eb07e3f"
   },
   "reconciliation": {
     "library_latest_checkpoint_found": "PSCPP_Auditoria_Banco_a_Banco_2026-12-05_Manobrabilidade_Lote176.json",
@@ -88,24 +89,26 @@
     "content_revision": "The initially drafted four-assertion reconstruction was not retained because it duplicated MAN-112, MAN-114, MAN-115 and MAN-117. Final version tests the distinct effect of intake losses on impeller acceleration and overall efficiency, separate from MAN-117's basic thrust mechanism."
   },
   "tests": {
-    "current_code_commit": "ed865d19369e16c5bea1127058ad51dff0fbf8a4",
-    "prior_head_ci_run": 47500464487,
-    "prior_head_ci": "FAILURE",
-    "previous_checkpoint_head": "a1389d5f55db143a8c59f553ca30cf18241ec1b5",
-    "previous_head_audit_main": {
-      "run": 47505332303,
-      "status": "IN_PROGRESS at last check"
+    "current_head": "aaf95205135c12356e0b469b99591ef22eb07e3f",
+    "current_ci": {
+      "run": 47505693586,
+      "status": "IN_PROGRESS"
     },
-    "previous_head_full_audit": {
-      "run": 47505332262,
-      "status": "IN_PROGRESS at last check"
+    "current_audit_main": {
+      "run": 47505693500,
+      "status": "IN_PROGRESS"
     },
+    "current_full_bank_audit": {
+      "run": 47505693494,
+      "status": "IN_PROGRESS"
+    },
+    "runtime_filters_build_http_smoke": "pending; CI validate job still running",
     "previous_head_ci": {
-      "run": 47505332321,
-      "status": "IN_PROGRESS at last check"
+      "run": 47500464487,
+      "status": "FAILURE",
+      "step": "Complete assertion stems and shared component regression"
     },
-    "latest_code_commit_workflows": "awaiting new run status after ed865d commit",
-    "runtime_filters_build_http_smoke": "pending"
+    "classification": "No conclusion yet for current head; prior failure ANV-0006 remains baseline-comparison issue and has not been attributed to this correction."
   },
   "pr": {
     "number": 406,
@@ -117,29 +120,23 @@
       402,
       404
     ],
-    "merge_block": "PR #406 remains Draft/open; PR #402 and #404 remain open and share loader changes; new MAN-1070 content must pass CI and runtime/filter/build/HTTP smoke before merge."
+    "merge_block": "PR #406 remains Draft/open; PR #402 and #404 remain open and share loader changes; new MAN-1070 content must pass CI and runtime/filter/build/HTTP smoke before merge.",
+    "current_head": "aaf95205135c12356e0b469b99591ef22eb07e3f"
   },
   "deployment": {
     "preview": {
-      "id": "dpl_472L1QGjXs5J7ZK7XU3EpiExbTNW",
-      "sha": "18c44d7584c784bd83de805881eb4f088729494c",
+      "id": "dpl_FDQwsazuznMCKTjywJbWKkHJ3Fp1",
+      "sha": "aaf95205135c12356e0b469b99591ef22eb07e3f",
       "status": "QUEUED",
-      "url": "https://estibordo-pscpp-err2408zl-estibordo.vercel.app"
-    },
-    "previous_preview": {
-      "id": "dpl_DNuEXQYb5nAQ2P1uRUEAWSxTsMnS",
-      "sha": "a2f9a67ee430dd8ef8bd0cbbea8e61bc0b282d08",
-      "status": "READY",
-      "checks": "failed"
+      "url": "https://estibordo-pscpp-8690fvwrf-estibordo.vercel.app"
     },
     "production": {
       "sha": "b3db0c3ddda46c7deb87ae239a0ef33f848c8341",
       "status": "READY",
       "includes_batch177": false
-    },
-    "latest_preview": "new deployment expected for latest code/checkpoint commit; previous checkpoint SHA a1389d5 preview was QUEUED"
+    }
   },
-  "next_batch": "Resume the CI and preview for the new branch HEAD after MAN-1070 deduplication revision; inspect the actual served question and filters. Do not advance to MAN-1071 before acceptance.",
+  "next_batch": "Retomar CI 47505693586, auditorias 47505693500/47505693494 e preview dpl_FDQwsazuznMCKTjywJbWKkHJ3Fp1; após gates, validar questão servida e filtros. Permanecer em Manobrabilidade; MAN-1071 é o próximo item somente após aceite de MAN-1070.",
   "comparison": {
     "related_ids": [
       "MAN-112",
