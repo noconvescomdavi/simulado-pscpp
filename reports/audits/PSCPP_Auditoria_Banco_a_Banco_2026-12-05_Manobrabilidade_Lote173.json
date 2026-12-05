@@ -95,18 +95,31 @@
   "tests": {
     "commit": "e28a8ce66540d96960fd3fe48483d9d8323f4937",
     "audit_main": {
-      "run_id": 47485319768,
-      "status": "queued"
+      "run_id": 47485381853,
+      "status": "success"
     },
     "full_audit": {
-      "run_id": 47485319798,
-      "status": "in_progress"
+      "run_id": 47485382036,
+      "status": "success"
     },
     "ci": {
-      "run_id": 47485319840,
-      "status": "in_progress"
+      "run_id": 47485381909,
+      "status": "failure",
+      "job": "validate",
+      "step": "test:notebook-complete-stems",
+      "assertion": "Options changed: ANV-0006",
+      "actual": "6851ac73729f9fba2729b6a493534e40acdc19a5f83ef9408943a46460cc811f",
+      "expected": "14b37be7dffcce990bed8f600c47de482e012ee7eb0e7d510d4a068326940454"
     },
-    "runtime_filters_build_http_smoke": "not yet verified"
+    "runtime_filters_build_http_smoke": "not yet verified",
+    "baseline_main_comparison": {
+      "run_id": 47036549408,
+      "job_id": 144014079623,
+      "matched_id": "ANV-0006",
+      "matched_actual": "6851ac73729f9fba2729b6a493534e40acdc19a5f83ef9408943a46460cc811f",
+      "matched_expected": "14b37be7dffcce990bed8f600c47de482e012ee7eb0e7d510d4a068326940454",
+      "conclusion": "same failure reproduced on main; pre-existing, not a batch 173 regression"
+    }
   },
   "pr": {
     "number": 406,
@@ -119,32 +132,38 @@
       402,
       404
     ],
-    "merge_permitted": false
+    "merge_permitted": false,
+    "head_sha_before_checkpoint": "8df59777114e191b516aecb726d5993ab81b3e60"
   },
   "deployment": {
     "project": "estibordo/estibordo-pscpp",
     "latest_preview": {
-      "id": "dpl_UE2R7MCXwoXb6WYsiSD6kpziMSFT",
-      "state": "QUEUED",
-      "sha": "e28a8ce66540d96960fd3fe48483d9d8323f4937"
+      "id": "dpl_C29ndXjpXqS7Fnt9ex44i3tckfHS",
+      "state": "BUILDING",
+      "sha": "8df59777114e191b516aecb726d5993ab81b3e60"
     },
     "restoration_preview": {
       "id": "dpl_HnZbQfK8WnQthWBaSD3shFbrtckk",
       "state": "BUILDING",
       "sha": "36ed39ec021fae7e93aa0538bb84026d9412cf52"
     },
-    "production": "Previously verified READY for main SHA b3db0c3ddda46c7deb87ae239a0ef33f848c8341; this run did not yet obtain a new exact production deployment record."
+    "production": {
+      "id": "dpl_HkzNv6SxobosrpxCDTcK6Y57fgfX",
+      "state": "READY",
+      "target": "production",
+      "sha": "b3db0c3ddda46c7deb87ae239a0ef33f848c8341"
+    }
   },
   "library": {
     "latest_exact_prefix_checkpoint": "Lote 172 exists on GitHub branch; not found as a separate Library document in search/list results.",
-    "save_attempt": "not yet attempted for this run"
+    "save_attempt": "failed: library_storage_limit_exceeded; no historical files deleted"
   },
   "pending": {
     "next_item": "MAN-1068",
     "semantic_duplicates": "68 nominal-wake candidates from earlier checkpoint remain unresolved; not re-counted or individually resolved in this run.",
     "loader_overlap": "PRs #402 and #404 modify shared loader; reconcile before merge.",
     "main_production": "Lotes 160–173 not published.",
-    "technical_gates": "CI and runtime/filter/smoke checks pending."
+    "technical_gates": "CI fails only on pre-existing ANV-0006 assertion (same hashes on main); runtime, filters, build and HTTP smoke skipped and not verified."
   },
   "preservation": {
     "separate_simulado_bank_changed": false,
