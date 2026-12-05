@@ -1,0 +1,114 @@
+{
+  "audit": {
+    "batch": "Manobrabilidade lote 170",
+    "audit_id": "PSCPP-MAN-170",
+    "reviewed_on": "2026-12-04",
+    "baseline_main_sha": "b3db0c3ddda46c7deb87ae239a0ef33f848c8341",
+    "canonical_bank_path": "data/questions/manobrabilidade.json",
+    "canonical_bank_blob_sha": "7d91a960b5901e1595e723d0382ddd3693616a62",
+    "source_files": [
+      {
+        "title": "LARSSON, Lars; RAVEN, Hoyte C. — Ship Resistance and Flow",
+        "edition": "SNAME, 2010, first printing",
+        "library_file_id": "file_00000000511c820ea31acd96d6b1771c",
+        "filename": "LARSSON C. Ship resistance and flow..pdf",
+        "evidence": [
+          "Chapter 8 §8.2.1, printed p.99 (PDF p.119): resistance tests are conducted with the model attached to the towing carriage and resistance dynamometer; speed and resistance are recorded during a constant-speed run.",
+          "The towing force is measured; for a given displacement and trim, runs at different speeds produce a resistance-versus-speed curve."
+        ]
+      },
+      {
+        "title": "ITTC Recommended Procedures and Guidelines — Resistance Test",
+        "edition": "7.5-02-02-01, Effective Date 2021, Revision 05",
+        "url": "https://www.ittc.info/media/11780/75-02-02-01.pdf",
+        "evidence": [
+          "§3, printed p.4: model resistance and speed through water are measured simultaneously; resistance is the horizontal component of force opposing steady forward motion and is determined by measuring towing force."
+        ]
+      }
+    ]
+  },
+  "questions": [
+    {
+      "id": "MAN-1064",
+      "subject": "Manobrabilidade do Navio",
+      "module": "1. Resistência do navio e métodos de obtenção",
+      "topic_code": "1.10",
+      "topic": "Ensaio de resistência",
+      "difficulty": "Difícil",
+      "style": "Conceitual",
+      "question": "Em um ensaio convencional de resistência em tanque de provas, como se determina a resistência do modelo para cada velocidade de ensaio?",
+      "options": [
+        {
+          "key": "A",
+          "text": "Pela diferença entre o empuxo estático do propulsor e a força de avanço, mantendo a hélice em funcionamento durante toda a medição."
+        },
+        {
+          "key": "B",
+          "text": "Pela integração da pressão estática medida exclusivamente na superfície do casco, sem medir a força longitudinal aplicada ao modelo."
+        },
+        {
+          "key": "C",
+          "text": "Pela potência elétrica consumida pelo carro de reboque, independentemente da velocidade efetiva do modelo na água."
+        },
+        {
+          "key": "D",
+          "text": "Pela componente horizontal da força de reboque necessária para manter o modelo em movimento uniforme, medida simultaneamente à velocidade do modelo."
+        },
+        {
+          "key": "E",
+          "text": "Pela rotação do propulsor e pelo torque no eixo, com o modelo necessariamente autopropelido."
+        }
+      ],
+      "correct_answer": "D",
+      "explanation": "No ensaio de resistência, o modelo é conduzido pelo carro de reboque e conectado a um dinamômetro de resistência. A resistência corresponde à componente horizontal da força que se opõe ao movimento uniforme e é determinada pela medição da força de reboque, simultaneamente à velocidade. Larsson e Raven descrevem a fixação do modelo ao carro, o registro da velocidade e da resistência e a repetição em diferentes velocidades para obter a curva resistência–velocidade (Chapter 8 §8.2.1, pp. 99–100). As alternativas A e E descrevem grandezas de ensaios propulsivos, não o ensaio convencional de resistência; B omite a medição direta da força de reboque; C confunde potência do acionamento do carro com a força de resistência medida.",
+      "source": {
+        "author": "LARSSON, Lars; RAVEN, Hoyte C.",
+        "title": "Ship Resistance and Flow",
+        "edition": "SNAME, 2010, first printing",
+        "locator": "Chapter 8 §8.2.1, printed pp. 99–100 (PDF pp. 119–120)"
+      },
+      "tags": [
+        "ensaio de resistência",
+        "força de reboque",
+        "dinamômetro de resistência",
+        "curva resistência-velocidade",
+        "larsson-resistance",
+        "larsson-resistance::ch8"
+      ],
+      "taxonomy": {
+        "subject_id": "I",
+        "subject_slug": "manobrabilidade",
+        "bibliography_id": "larsson-resistance",
+        "chapter_id": "larsson-resistance::ch8",
+        "topic_id": "I-larsson-resistance-ch8-1-10-ensaio-de-resistencia",
+        "subtopic_id": null
+      },
+      "tracking": {
+        "subject_slug": "manobrabilidade",
+        "work": {
+          "id": "larsson-resistance",
+          "title": "LARSSON & RAVEN — Ship Resistance and Flow",
+          "author": "LARSSON, Lars; RAVEN, Hoyte C."
+        },
+        "chapter": {
+          "id": "larsson-resistance::ch8",
+          "number": "ch8",
+          "title": "Experimental Resistance Prediction and Flow Measurement",
+          "label": "Chapter 8"
+        },
+        "section": "§8.2.1, printed pp. 99–100",
+        "module": "1. Resistência do navio e métodos de obtenção",
+        "topic": {
+          "id": "I-larsson-resistance-ch8-1-10-ensaio-de-resistencia",
+          "title": "Ensaio de resistência"
+        }
+      },
+      "provenance": {
+        "audit_restore": {
+          "batch": 170,
+          "reason": "individual-primary-source-review; towing-force-measurement; exact-section-and-page-locator; independent-ITTC-cross-check"
+        }
+      }
+    }
+  ]
+}
