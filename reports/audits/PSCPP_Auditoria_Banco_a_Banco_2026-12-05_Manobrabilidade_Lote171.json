@@ -37,21 +37,38 @@
     "loader_commit": "26956d68bb90fb892770f1fcead9c545c074d35a"
   },
   "tests": {
-    "audit_main": {"run_id": 47474322251, "status": "in_progress"},
-    "ci": {"run_id": 47474322249, "status": "in_progress"},
-    "full_audit": {"run_id": 47474322254, "status": "in_progress"},
+    "head_sha": "26956d68bb90fb892770f1fcead9c545c074d35a",
+    "audit_main": {
+      "run_id": 47474322251,
+      "status": "in_progress"
+    },
+    "ci": {
+      "run_id": 47474322249,
+      "status": "in_progress"
+    },
+    "full_audit": {
+      "run_id": 47474322254,
+      "status": "in_progress"
+    },
     "runtime_filters_build_http_smoke": "not yet verified"
   },
   "pr": {
     "branch_has_existing_pr": true,
     "number": "not independently resolved",
-    "create_attempt": "GitHub 422: a pull request already exists for this branch",
-    "search": "branch-qualified issue search returned no item; no direct PR-get action available"
+    "create_attempt": "GitHub 422 confirms an existing PR for this branch",
+    "search": "branch-qualified issue search returned no item; direct PR-get action unavailable"
   },
   "deployment": {
     "project": "estibordo/estibordo-pscpp",
-    "preview": "not returned by Vercel list_deployments in this run",
-    "production": "not independently confirmed in this run"
+    "preview": {
+      "id": "dpl_2XYwkGcKipfCiHG72txxKCa6jZh4",
+      "state": "QUEUED",
+      "sha": "26956d68bb90fb892770f1fcead9c545c074d35a",
+      "inspector_url": "https://vercel.com/estibordo/estibordo-pscpp/2XYwkGcKipfCiHG72txxKCa6jZh4"
+    },
+    "production": {
+      "state": "not independently rechecked in this run"
+    }
   },
   "library": {
     "latest_exact_prefix_checkpoint": "not found as a separate Library document; older PSCPP_160 and Block 195 records exist",
