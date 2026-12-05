@@ -3,7 +3,7 @@
   "bank": "Manobrabilidade",
   "batch": 177,
   "reviewed_item": "MAN-1070",
-  "status": "revised_after_semantic_duplicate_check; focused_waterjet_intake_loss_item_implemented; CI_and_served_runtime_validation_pending; not_homologated_for_production",
+  "status": "MAN-1070 editorial correction implemented in PR #406; bank audits SUCCESS; full CI FAILURE reproduced identically on main baseline at ANV-0006; Vercel preview READY for exact SHA 2b83abf; runtime/filter/HTTP smoke not independently verified; not production-integrated",
   "baseline": {
     "main_sha": "b3db0c3ddda46c7deb87ae239a0ef33f848c8341",
     "canonical_path": "data/questions/manobrabilidade.json",
@@ -15,14 +15,15 @@
     "audit_branch": "audit/manobrabilidade-condicoes-ensaios-lote160-20261204",
     "branch_head_after_code": "3c79ec1d3cb4d0eb5abb46eb960e95e42e03df0f",
     "branch_loader_blob_sha": "52d0eba11f8ccfe61b1195132fef8bf2335c9733",
-    "branch_head_after_checkpoint": "aaf95205135c12356e0b469b99591ef22eb07e3f"
+    "branch_head_after_checkpoint": "2b83abfed80dff22c4a09cda948292b9a366dd09"
   },
   "reconciliation": {
     "library_latest_checkpoint_found": "PSCPP_Auditoria_Banco_a_Banco_2026-12-05_Manobrabilidade_Lote176.json",
     "checkpoint_176_sha": "f3986c31d89781ab978b50a51200c86e8e5d7795",
     "checkpoint_176_review": "MAN-1070 partial; statement IV and edition metadata pending",
     "reconciliation": "MAN-1070 retained as next unresolved item; no MAN-1071 work started",
-    "prior_assistant_claims": "Lotes 174–176 and previous source statements were not treated as proof; GitHub branch files and current source PDF were checked directly."
+    "prior_assistant_claims": "Lotes 174–176 and previous source statements were not treated as proof; GitHub branch files and current source PDF were checked directly.",
+    "latest_github_checkpoint": "reports/audits/PSCPP_Auditoria_Banco_a_Banco_2026-12-05_Manobrabilidade_Lote177.json"
   },
   "ids": {
     "reviewed": [
@@ -85,7 +86,7 @@
       "from": "I-pna-v2-ch6-s10-2-6-passo-controlavel",
       "to": "I-pna-v2-ch6-s10-2-6-propulsao-a-jato",
       "topic_code": "2.6",
-      "reason": "final focused waterjet intake-loss question; existing MAN-117 topic mapping reused"
+      "reason": "MAN-1070 tests waterjet intake-loss consequences; waterjet topic mapping reused"
     },
     "content_revision": "The initially drafted four-assertion reconstruction was not retained because it duplicated MAN-112, MAN-114, MAN-115 and MAN-117. Final version tests the distinct effect of intake losses on impeller acceleration and overall efficiency, separate from MAN-117's basic thrust mechanism.",
     "style": "Múltipla escolha contextualizada",
@@ -94,21 +95,23 @@
     "difficulty": "Médio"
   },
   "tests": {
-    "last_checked_head": "f1b748a9eee4675b5885af0c031849769012d223",
+    "last_checked_head": "2b83abfed80dff22c4a09cda948292b9a366dd09",
     "ci": {
-      "run": 47505753434,
-      "status": "IN_PROGRESS",
-      "current_step": "Complete assertion stems and shared component regression"
+      "run": 47505938205,
+      "status": "FAILURE",
+      "failure": "Options changed: ANV-0006; actual 6851ac73729f9fba2729b6a493534e40acdc19a5f83ef9408943a46460cc811f; expected 14b37be7dffcce990bed8f600c47de482e012ee7eb0e7d510d4a068326940454",
+      "baseline_run": 47036549408,
+      "baseline_same_failure": true
     },
     "audit_main_question_banks": {
-      "run": 47505753491,
+      "run": 47505938171,
       "status": "SUCCESS"
     },
     "full_question_bank_audit": {
-      "run": 47505753429,
+      "run": 47505938218,
       "status": "SUCCESS"
     },
-    "runtime_filters_build_http_smoke": "pending; CI downstream steps not reached",
+    "runtime_filters_build_http_smoke": "NOT_VERIFIED: CI stops at the same pre-existing ANV-0006 assertion reproduced on main; Vercel READY confirms deployment/build, not question-level runtime or filters",
     "latest_code_commit": "3c79ec1d3cb4d0eb5abb46eb960e95e42e03df0f",
     "latest_commit_checks": "awaiting new run status"
   },
@@ -122,14 +125,15 @@
       402,
       404
     ],
-    "merge_block": "PR #406 remains Draft/open; PR #402 and #404 remain open and share loader changes; new MAN-1070 content must pass CI and runtime/filter/build/HTTP smoke before merge.",
-    "current_head": "aaf95205135c12356e0b469b99591ef22eb07e3f"
+    "merge_block": "Keep PR #406 Draft/open. CI failure is byte-for-byte reproduced on main at ANV-0006, but runtime/filter/HTTP smoke and shared-loader reconciliation with PRs #402/#404 remain unverified. Do not merge yet.",
+    "current_head": "2b83abfed80dff22c4a09cda948292b9a366dd09"
   },
   "deployment": {
     "last_checked_preview": {
-      "id": "dpl_TcipkfsQ2h6qBoxwWxZfDtBjX8G2",
-      "sha": "f1b748a9eee4675b5885af0c031849769012d223",
-      "status": "BUILDING"
+      "id": "dpl_uRvWUegRnpdhMtoXSyNYKjTYiqbK",
+      "sha": "2b83abfed80dff22c4a09cda948292b9a366dd09",
+      "status": "READY",
+      "url": "https://estibordo-pscpp-a6ia1a281-estibordo.vercel.app"
     },
     "production": {
       "sha": "b3db0c3ddda46c7deb87ae239a0ef33f848c8341",
@@ -137,7 +141,7 @@
       "includes_batch177": false
     }
   },
-  "next_batch": "Retomar CI e preview para o HEAD após commit 3c79ec1d; validar runtime servido e filtros; somente então decidir aceite de MAN-1070 e avançar a MAN-1071.",
+  "next_batch": "Continue Manobrabilidade: independently validate MAN-1070 served content and filters on the READY preview, reconcile shared loader diffs in PRs #402/#404/#406, then resume with MAN-1071 only after MAN-1070 runtime acceptance.",
   "comparison": {
     "related_ids": [
       "MAN-112",
@@ -147,5 +151,8 @@
     ],
     "finding": "The first four-assertion draft reproduced the core tested facts from these four canonical questions and was superseded before homologation. Final MAN-1070 is narrowed to the waterjet intake-loss mechanism, distinct from MAN-117's basic thrust mechanism.",
     "provenance": "derived_from_question_ids updated to MAN-117 only; inherited historical-exam benchmark marked UNVERIFIED."
-  }
+  },
+  "known_inconsistencies": [
+    "Previous checkpoint invariants incorrectly stated taxonomy preserved; actual restoration changes topic_id from passo-controlável to propulsão-a-jato. Corrected here."
+  ]
 }
