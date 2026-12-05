@@ -1,0 +1,108 @@
+{
+  "audit": {
+    "batch": "Manobrabilidade lote 171",
+    "audit_id": "PSCPP-MAN-171",
+    "reviewed_on": "2026-12-05",
+    "baseline_main_sha": "b3db0c3ddda46c7deb87ae239a0ef33f848c8341",
+    "canonical_bank_path": "data/questions/manobrabilidade.json",
+    "canonical_bank_blob_sha": "7d91a960b5901e1595e723d0382ddd3693616a62",
+    "source_files": [
+      {
+        "title": "LEWIS, Edward V. — Principles of Naval Architecture, Volume II",
+        "edition": "Second Revision, 1988",
+        "library_file_id": "file_00000000ef94820e8f9ae0718efd9071",
+        "filename": "Lewis E.V. Principles of Naval Architecture Second Revision. Volume II, 1988.pdf",
+        "evidence": [
+          "Chapter VI, Section 2.1, printed p.131 (PDF p.140): propellers derive propulsive thrust by accelerating the fluid; this follows Newton's laws.",
+          "Chapter VI, Section 2.3, printed pp.132–133 (PDF pp.141–142): momentum theory equates thrust to the rate of change of the water's momentum; the propeller accelerates the race astern.",
+          "Section 2.3 also notes that at zero advance speed the propeller can still deliver thrust and absorb power."
+        ]
+      }
+    ]
+  },
+  "questions": [
+    {
+      "id": "MAN-1065",
+      "subject": "Manobrabilidade do Navio",
+      "module": "2. Propulsão do navio e propulsores",
+      "topic_code": "2.11",
+      "topic": "Empuxo do propulsor",
+      "difficulty": "Médio",
+      "style": "Conceitual",
+      "question": "Segundo Lewis, pelo princípio da quantidade de movimento, qual é a origem física do empuxo produzido por um hélice?",
+      "options": [
+        {
+          "key": "A",
+          "text": "Da reação ao aumento da pressão estática no casco, independentemente da alteração do movimento da água."
+        },
+        {
+          "key": "B",
+          "text": "Da conversão direta do torque do eixo em força axial, sem transferência de quantidade de movimento ao fluido."
+        },
+        {
+          "key": "C",
+          "text": "Da redução da velocidade da água a jusante do hélice, que produz uma força dirigida para vante."
+        },
+        {
+          "key": "D",
+          "text": "Da força centrífuga isolada sobre as pás, sem componente de reação associada ao escoamento."
+        },
+        {
+          "key": "E",
+          "text": "Da aceleração da água para ré pelo hélice; a força de reação correspondente manifesta-se como empuxo para vante sobre o propulsor."
+        }
+      ],
+      "correct_answer": "E",
+      "explanation": "Lewis apresenta o empuxo como consequência da aceleração do fluido pelo propulsor. Pelo princípio da quantidade de movimento, a força aplicada ao fluido corresponde à taxa de variação de seu momento linear; a reação, de sentido oposto, atua sobre o hélice como empuxo. A teoria idealiza o escoamento e desenvolve o balanço de momento no tubo de corrente. As alternativas A e B confundem empuxo com pressão no casco ou torque transmitido; C inverte o sentido da aceleração; D atribui o empuxo a uma força centrífuga isolada, sem o balanço de momento.",
+      "source": {
+        "author": "LEWIS, Edward V.",
+        "title": "Principles of Naval Architecture, Volume II",
+        "edition": "Second Revision, 1988",
+        "locator": "Chapter VI — Propulsion, §2.1 Momentum Principle and §2.3 Momentum Theory of Propeller Action, printed pp.131–133 (PDF pp.140–142)"
+      },
+      "tags": [
+        "propulsão do navio e propulsores",
+        "empuxo do propulsor",
+        "quantidade de movimento",
+        "teoria do momento",
+        "pna-v2",
+        "pna-v2::ch6-s2",
+        "empuxo-do-propulsor"
+      ],
+      "taxonomy": {
+        "subject_id": "I",
+        "subject_slug": "manobrabilidade",
+        "bibliography_id": "pna-v2",
+        "chapter_id": "pna-v2::ch6-s2",
+        "topic_id": "I-pna-v2-ch6-s2-2-11-empuxo-do-propulsor",
+        "subtopic_id": null
+      },
+      "tracking": {
+        "subject_slug": "manobrabilidade",
+        "work": {
+          "id": "pna-v2",
+          "title": "LEWIS — Principles of Naval Architecture, Volume II",
+          "author": "LEWIS, Edward V."
+        },
+        "chapter": {
+          "id": "pna-v2::ch6-s2",
+          "number": "ch6-s2",
+          "title": "Chapter VI – Propulsion — Section 2: Theory of Propeller Action",
+          "label": "Chapter VI — Propulsion, Section 2"
+        },
+        "section": "§2.1 Momentum Principle; §2.3 Momentum Theory of Propeller Action",
+        "module": "2. Propulsão do navio e propulsores",
+        "topic": {
+          "id": "I-pna-v2-ch6-s2-2-11-empuxo-do-propulsor",
+          "title": "Empuxo do propulsor"
+        }
+      },
+      "provenance": {
+        "audit_restore": {
+          "batch": 171,
+          "reason": "individual-primary-source-review; momentum-principle; precise-section-and-printed-page-locator"
+        }
+      }
+    }
+  ]
+}
