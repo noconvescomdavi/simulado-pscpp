@@ -1,0 +1,119 @@
+{
+  "checkpoint_prefix": "PSCPP_Auditoria_Banco_a_Banco",
+  "bank": "Manobrabilidade",
+  "batch": 177,
+  "reviewed_item": "MAN-1070",
+  "status": "correction_implemented_in_pr_branch; ci_and_served_runtime_validation_pending; not_homologated_for_production",
+  "baseline": {
+    "main_sha": "b3db0c3ddda46c7deb87ae239a0ef33f848c8341",
+    "canonical_path": "data/questions/manobrabilidade.json",
+    "canonical_blob_sha": "7d91a960b5901e1595e723d0382ddd3693616a62",
+    "canonical_records": 4089,
+    "catalog_path": "reports/bibliography-catalog.json",
+    "catalog_blob_sha": "2ac17757ee52cc2c9b36156f2f07f9692c5d3744",
+    "main_loader_blob_sha": "a337a1ae264aec158c7e7926e7f331070b40e4a4",
+    "audit_branch": "audit/manobrabilidade-condicoes-ensaios-lote160-20261204",
+    "branch_head_after_code": "734ca006ee09ac886926f75e79a0666247bd254f",
+    "branch_loader_blob_sha": "52d0eba11f8ccfe61b1195132fef8bf2335c9733"
+  },
+  "reconciliation": {
+    "library_latest_checkpoint_found": "PSCPP_Auditoria_Banco_a_Banco_2026-12-05_Manobrabilidade_Lote176.json",
+    "checkpoint_176_sha": "f3986c31d89781ab978b50a51200c86e8e5d7795",
+    "checkpoint_176_review": "MAN-1070 partial; statement IV and edition metadata pending",
+    "reconciliation": "MAN-1070 retained as next unresolved item; no MAN-1071 work started",
+    "prior_assistant_claims": "Lotes 174–176 and previous source statements were not treated as proof; GitHub branch files and current source PDF were checked directly."
+  },
+  "ids": {
+    "reviewed": [
+      "MAN-1070"
+    ],
+    "technically_verified": [
+      {
+        "assertion": "I",
+        "finding": "true",
+        "source": "Lewis, PNA Vol II, Chapter VI §10.6, printed p.230, PDF p.239"
+      },
+      {
+        "assertion": "II",
+        "finding": "true",
+        "source": "Lewis, PNA Vol II, Chapter VI §10.7, printed pp.231–232, PDF pp.240–241"
+      },
+      {
+        "assertion": "III",
+        "finding": "false",
+        "source": "Lewis, PNA Vol II, Chapter VI §10.7, printed p.231, PDF p.240"
+      },
+      {
+        "assertion": "IV",
+        "finding": "true",
+        "source": "Lewis, PNA Vol II, Chapter VI §10.2, printed p.226, PDF p.235"
+      }
+    ],
+    "corrected": [
+      "MAN-1070"
+    ],
+    "pending": [
+      "MAN-1071 onward after MAN-1070 CI/runtime acceptance",
+      "semantic duplication candidates noted in PR #406; individual disposition still pending"
+    ]
+  },
+  "source_metadata": {
+    "bibliography_id": "pna-v2",
+    "edition_resolution": "Preface explicitly calls Second Revision the third edition; first printing November 1988. Inventory row LEW-II-1988 records Second Revision / 3rd edition, 1988. Thus the prior apparent conflict is resolved, not a source-version blocker.",
+    "source_library_file_id": "libfile_016a134222c08191acaaf65643ed7673",
+    "source_filename": "Lewis E.V. Principles of Naval Architecture Second Revision. Volume II, 1988.pdf",
+    "source_locators": [
+      "Preface, printed pp.3–4 / PDF pp.3–4",
+      "§10.2, printed p.226 / PDF p.235",
+      "§10.6, printed p.230 / PDF p.239",
+      "§10.7, printed pp.231–232 / PDF pp.240–241"
+    ],
+    "catalog_chapter": "pna-v2::ch6-s10"
+  },
+  "implementation": {
+    "restoration_path": "data/question-restorations/manobrabilidade-fontes-lote-177.json",
+    "restoration_commit": "2662c9dc4ad05eeba8df9981f38fd605633e839c",
+    "loader_path": "lib/question-restorations.js",
+    "loader_commit": "734ca006ee09ac886926f75e79a0666247bd254f",
+    "integration": "manFontesLote177 imported and included in auditedContentEdits.manobrabilidade",
+    "answer_before": "E",
+    "answer_after": "E",
+    "taxonomy_preserved": true,
+    "canonical_bank_modified": false,
+    "separate_simulado_bank_modified": false,
+    "user_data_modified": false,
+    "student_history_modified": false,
+    "activity_states_modified": false,
+    "quarantined_questions_reactivated": false
+  },
+  "tests": {
+    "previous_head_ci_run": 47500464487,
+    "previous_head_ci": "FAILURE",
+    "failing_step": "Complete assertion stems and shared component regression",
+    "main_reference_failure_status": "pre-existing ANV-0006 divergence documented in PR; must verify current run before classifying new result",
+    "new_head_runs": "awaiting GitHub Actions dispatch after loader commit",
+    "runtime_filters_build_http_smoke": "pending"
+  },
+  "pr": {
+    "number": 406,
+    "url": "https://github.com/noconvescomdavi/simulado-pscpp/pull/406",
+    "state": "open",
+    "draft": true,
+    "merged": false,
+    "concurrent_prs": [
+      402,
+      404
+    ],
+    "merge_block": "shared loader touched by concurrent open PRs; CI and runtime gates not yet satisfied"
+  },
+  "deployment": {
+    "previous_preview_sha": "a2f9a67ee430dd8ef8bd0cbbea8e61bc0b282d08",
+    "previous_preview_status": "READY",
+    "previous_preview_checks": "failed CI",
+    "production_sha": "b3db0c3ddda46c7deb87ae239a0ef33f848c8341",
+    "production_status": "READY",
+    "production_includes_batch177": false,
+    "new_head_deployment": "not yet checked"
+  },
+  "next_batch": "Continue on Manobrabilidade: inspect CI for 734ca006; verify loader/runtime and filters; confirm Vercel preview; then proceed to MAN-1071 only after these gates."
+}
