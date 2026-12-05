@@ -1,0 +1,154 @@
+{
+  "audit": {
+    "batch": "Manobrabilidade lote 177",
+    "audit_id": "PSCPP-MAN-177",
+    "reviewed_on": "2026-12-05",
+    "baseline_main_sha": "b3db0c3ddda46c7deb87ae239a0ef33f848c8341",
+    "baseline_branch_sha": "a2f9a67ee430dd8ef8bd0cbbea8e61bc0b282d08",
+    "canonical_bank_path": "data/questions/manobrabilidade.json",
+    "canonical_bank_blob_sha": "7d91a960b5901e1595e723d0382ddd3693616a62",
+    "catalog_path": "reports/bibliography-catalog.json",
+    "catalog_blob_sha": "2ac17757ee52cc2c9b36156f2f07f9692c5d3744",
+    "source_files": [
+      {
+        "title": "LEWIS, Edward V. (ed.) — Principles of Naval Architecture, Volume II",
+        "edition": "Second Revision (third edition), first printing November 1988; catalogue bibliography: 3. ed., 1988–1989",
+        "library_file_id": "libfile_016a134222c08191acaaf65643ed7673",
+        "filename": "Lewis E.V. Principles of Naval Architecture Second Revision. Volume II, 1988.pdf",
+        "checked_locators": [
+          "Preface, printed pp.3–4 (PDF pp.3–4): identifies Second Revision as the third edition; Volume II includes Chapter VI Propulsion; first printing November 1988.",
+          "Chapter VI §10.2 Jet Propulsion, printed p.226 (PDF p.235).",
+          "Chapter VI §10.6 Controllable-Pitch Propellers, printed p.230 (PDF p.239).",
+          "Chapter VI §10.7 Tandem and Contrarotating Propellers, printed pp.231–232 (PDF pp.240–241)."
+        ]
+      }
+    ]
+  },
+  "comparison": {
+    "original_question": "MAN-1070 in data/questions/manobrabilidade.json",
+    "original_answer": "E",
+    "answer_preserved": true,
+    "defects": [
+      "The four-assertion stem uses an incorrect statement about tandem propellers and a nonsensical ballast-tank explanation of waterjet propulsion.",
+      "The broad source locator lists multiple sections without mapping each assertion to its exact section and printed page.",
+      "The explanation does not justify each assertion independently.",
+      "The original alternatives did not test a coherent true/false combination once assertion IV was replaced with the source-supported definition."
+    ]
+  },
+  "correction": {
+    "stem_rewritten": true,
+    "five_options_rewritten": true,
+    "explanation_rewritten": true,
+    "answer": "E",
+    "taxonomy_changed": false,
+    "reason": "Assertions I, II and IV are supported by Lewis §§10.6, 10.7 and 10.2; assertion III is false under the §10.7 definition of tandem. The unique matching option is E."
+  },
+  "questions": [
+    {
+      "id": "MAN-1070",
+      "subject": "Manobrabilidade do Navio",
+      "module": "2. Propulsão do navio e propulsores",
+      "topic": "Passo controlável",
+      "difficulty": "Difícil",
+      "style": "Assertivas I–IV",
+      "question_type": "Assertivas I–IV",
+      "taxonomy": {
+        "subject_id": "I",
+        "subject_slug": "manobrabilidade",
+        "bibliography_id": "pna-v2",
+        "chapter_id": "pna-v2::ch6-s10",
+        "topic_id": "I-pna-v2-ch6-s10-2-6-passo-controlavel",
+        "subtopic_id": null
+      },
+      "tracking": {
+        "subject_slug": "manobrabilidade",
+        "work": {
+          "id": "pna-v2",
+          "title": "LEWIS — Principles of Naval Architecture, Volume II",
+          "author": "LEWIS, Edward V. (ed.)"
+        },
+        "chapter": {
+          "id": "pna-v2::ch6-s10",
+          "number": "ch6-s10",
+          "title": "Chapter VI – Propulsion — Section 10: Other propulsion devices",
+          "label": "Chapter VI – Propulsion — Section 10: Other propulsion devices"
+        },
+        "section": "Chapter VI – Propulsion — Section 10: Other propulsion devices",
+        "module": "2. Propulsão do navio e propulsores",
+        "topic": {
+          "id": "I-pna-v2-ch6-s10-2-6-passo-controlavel",
+          "title": "Passo controlável"
+        }
+      },
+      "source": {
+        "author": "LEWIS, Edward V. (ed.)",
+        "title": "Principles of Naval Architecture, Volume II",
+        "edition": "Second Revision (third edition), first printing November 1988; bibliography edition: 3. ed., 1988–1989",
+        "locator": "Chapter VI — Propulsion, §10.2 Jet Propulsion, printed p.226 (PDF p.235); §10.6 Controllable-Pitch Propellers, printed p.230 (PDF p.239); §10.7 Tandem and Contrarotating Propellers, printed pp.231–232 (PDF pp.240–241)."
+      },
+      "tags": [
+        "propulsão",
+        "manobrabilidade",
+        "pna-v2",
+        "pna-v2::ch6-s10",
+        "passo-controlavel",
+        "propulsores-contrarrotativos",
+        "propulsores-tandem",
+        "propulsao-a-jato",
+        "pscpp-style-v3",
+        "pscpp-refinement-v3"
+      ],
+      "provenance": {
+        "method": "individual-source-audit",
+        "derived_from_question_ids": [
+          "MAN-112",
+          "MAN-114",
+          "MAN-115",
+          "MAN-117"
+        ],
+        "benchmark": "PSCPP/DPC 2006, 2008, 2011, 2012 e 2023",
+        "replaces_question_id": "MAN-1070",
+        "refinement_reason": "source-specific-four-assertion-rebuild; exact-assertion-locators; explanation-per-assertion",
+        "audit_restore": {
+          "batch": 177,
+          "reason": "individual-primary-source-review; Lewis Vol II §§10.2, 10.6, 10.7; edition verified by preface"
+        }
+      },
+      "topic_code": "PSCPP.REF.AST.0001",
+      "question": "De acordo com Lewis, em Principles of Naval Architecture, Volume II, analise as afirmativas sobre dispositivos de propulsão e assinale a opção correta:\nI) No hélice de passo controlável, o passo das pás pode ser alterado e até invertido enquanto o propulsor está em funcionamento.\nII) Nos propulsores contrarrotativos, os hélices trabalham em eixos coaxiais que giram em sentidos opostos, buscando recuperar parte da energia rotacional deixada na esteira do propulsor de vante.\nIII) Propulsores tandem são instalados um na proa e outro fora d’água.\nIV) Na propulsão a jato, uma bomba ou impelidor instalado no interior do casco aspira água do exterior, acelera essa água e a descarrega para ré como um jato de maior velocidade.",
+      "options": [
+        {
+          "key": "A",
+          "text": "As afirmativas I, II, III e IV são verdadeiras."
+        },
+        {
+          "key": "B",
+          "text": "Apenas as afirmativas I e II são verdadeiras."
+        },
+        {
+          "key": "C",
+          "text": "Apenas as afirmativas I e IV são verdadeiras."
+        },
+        {
+          "key": "D",
+          "text": "Apenas as afirmativas II e IV são verdadeiras."
+        },
+        {
+          "key": "E",
+          "text": "Apenas as afirmativas I, II e IV são verdadeiras."
+        }
+      ],
+      "correct_answer": "E",
+      "explanation": "I é verdadeira: no hélice de passo controlável, as pás são montadas separadamente no cubo e seu passo pode ser alterado ou mesmo invertido durante a rotação (§10.6, p.230). II é verdadeira: os propulsores contrarrotativos usam eixos coaxiais de sentidos opostos para recuperar energia rotacional da esteira do propulsor de vante (§10.7, pp.231–232). III é falsa: Lewis define tandem como hélices montados no mesmo eixo, um atrás do outro e girando no mesmo sentido (§10.7, p.231); não como uma instalação na proa e fora d’água. IV é verdadeira: na propulsão a jato, a bomba ou impelidor dentro do casco aspira água externa, acelera-a e a descarrega à ré em velocidade maior (§10.2, p.226). Portanto, somente I, II e IV são verdadeiras: alternativa E."
+    }
+  ],
+  "invariants": [
+    "ID MAN-1070 preserved",
+    "gabarito E preserved",
+    "module, topic_code, taxonomy and topic_id preserved",
+    "canonical bank unchanged",
+    "separate Simulado PSCPP bank unchanged",
+    "user data, student history and activity states untouched",
+    "no quarantined question reactivated"
+  ]
+}
