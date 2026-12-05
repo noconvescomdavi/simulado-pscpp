@@ -15,12 +15,13 @@
   "branch": {
     "name": "audit/manobrabilidade-condicoes-ensaios-lote160-20261204",
     "code_head_sha": "e28a8ce66540d96960fd3fe48483d9d8323f4937",
-    "ahead_by": 51,
+    "ahead_by": 53,
     "behind_by": 0,
     "restoration_173_commit": "36ed39ec021fae7e93aa0538bb84026d9412cf52",
     "loader_commit": "e28a8ce66540d96960fd3fe48483d9d8323f4937",
     "canonical_bank_changed": false,
-    "catalog_changed": false
+    "catalog_changed": false,
+    "checkpoint_head_sha": "cdead82a8673ff50943749fea06f84eb40ba4d9e"
   },
   "reviewed_items": [
     {
@@ -95,21 +96,16 @@
   "tests": {
     "commit": "e28a8ce66540d96960fd3fe48483d9d8323f4937",
     "audit_main": {
-      "run_id": 47485381853,
+      "run_id": 47485578191,
       "status": "success"
     },
     "full_audit": {
-      "run_id": 47485382036,
+      "run_id": 47485578228,
       "status": "success"
     },
     "ci": {
-      "run_id": 47485381909,
-      "status": "failure",
-      "job": "validate",
-      "step": "test:notebook-complete-stems",
-      "assertion": "Options changed: ANV-0006",
-      "actual": "6851ac73729f9fba2729b6a493534e40acdc19a5f83ef9408943a46460cc811f",
-      "expected": "14b37be7dffcce990bed8f600c47de482e012ee7eb0e7d510d4a068326940454"
+      "run_id": 47485578196,
+      "status": "in_progress"
     },
     "runtime_filters_build_http_smoke": "not yet verified",
     "baseline_main_comparison": {
@@ -119,21 +115,22 @@
       "matched_actual": "6851ac73729f9fba2729b6a493534e40acdc19a5f83ef9408943a46460cc811f",
       "matched_expected": "14b37be7dffcce990bed8f600c47de482e012ee7eb0e7d510d4a068326940454",
       "conclusion": "same failure reproduced on main; pre-existing, not a batch 173 regression"
-    }
+    },
+    "checkpoint_commit": "cdead82a8673ff50943749fea06f84eb40ba4d9e"
   },
   "pr": {
     "number": 406,
     "url": "https://github.com/noconvescomdavi/simulado-pscpp/pull/406",
     "state": "open",
     "draft": true,
-    "title": "Auditoria Manobrabilidade lotes 160–172 — MAN-1053–MAN-1066",
+    "title": "Auditoria Manobrabilidade lotes 160–173 — MAN-1053–MAN-1067",
     "update_required": "Title should include lote 173 and MAN-1067; PR remains Draft while gates pending.",
     "competing_prs": [
       402,
       404
     ],
     "merge_permitted": false,
-    "head_sha_before_checkpoint": "8df59777114e191b516aecb726d5993ab81b3e60"
+    "head_sha_before_checkpoint": "cdead82a8673ff50943749fea06f84eb40ba4d9e"
   },
   "deployment": {
     "project": "estibordo/estibordo-pscpp",
@@ -152,6 +149,16 @@
       "state": "READY",
       "target": "production",
       "sha": "b3db0c3ddda46c7deb87ae239a0ef33f848c8341"
+    },
+    "latest_preview_for_code_head": {
+      "id": "dpl_C29ndXjpXqS7Fnt9ex44i3tckfHS",
+      "state": "READY",
+      "sha": "8df59777114e191b516aecb726d5993ab81b3e60"
+    },
+    "preview_for_checkpoint_commit": {
+      "id": "dpl_Gw5vfEd5Z186mAWJc6rL9wNsG9Be",
+      "state": "BUILDING",
+      "sha": "cdead82a8673ff50943749fea06f84eb40ba4d9e"
     }
   },
   "library": {
@@ -174,5 +181,5 @@
   },
   "queue_complete": false,
   "automation_should_pause": false,
-  "next": "Check workflows and Vercel for e28a8ce; verify loader/runtime/filter/smoke; reconcile PRs #402/#404/#406; then review MAN-1068."
+  "next": "Check CI run 47485578196 and preview dpl_Gw5vfEd5Z186mAWJc6rL9wNsG9Be for checkpoint commit cdead82; then verify runtime/filter/HTTP smoke, reconcile PRs #402/#404, and review MAN-1068."
 }
