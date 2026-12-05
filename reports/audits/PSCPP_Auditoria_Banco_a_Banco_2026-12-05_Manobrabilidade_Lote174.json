@@ -24,7 +24,9 @@
     "loader_blob_sha": "4c1db34dec8df7626a73e2e58822fbe64c368c00",
     "restoration_blob_sha": "5d3d30d68c1ba99e8acdad6f2ca572d59137886e",
     "canonical_bank_changed": false,
-    "catalog_changed": false
+    "catalog_changed": false,
+    "checkpoint_head_sha": "c935110d11792b1c46698b82e1855e356c5c0d56",
+    "checkpoint_commit_pending": true
   },
   "reviewed_items": [
     {
@@ -106,20 +108,21 @@
   },
   "tests": {
     "code_commit": "2b002d7f1ff91b144a66a89b696bb045a1eaec6d",
+    "checkpoint_commit": "c935110d11792b1c46698b82e1855e356c5c0d56",
     "ci": {
-      "run_id": 47489644902,
-      "status": "queued"
+      "run_id": 47489739011,
+      "status": "in_progress"
     },
     "full_audit": {
-      "run_id": 47489644682,
+      "run_id": 47489739019,
       "status": "in_progress"
     },
     "audit_main": {
-      "run_id": 47489644699,
-      "status": "queued"
+      "run_id": 47489739045,
+      "status": "in_progress"
     },
     "runtime_filters_build_http_smoke": "not yet verified",
-    "baseline_main_comparison": "Existing ANV-0006 assertion hash mismatch was recorded in earlier checkpoints; no current CI conclusion yet for this batch."
+    "baseline_main_comparison": "Earlier checkpoints record ANV-0006 with identical actual/expected hashes on main baseline; current batch 174 CI has not completed, so no fresh regression conclusion."
   },
   "pr": {
     "number": 406,
@@ -135,15 +138,20 @@
   },
   "deployment": {
     "project": "estibordo/estibordo-pscpp",
-    "latest_code_preview": {
-      "id": "dpl_HV5LUbXyqnBDgmohfWM6vmrxuBhn",
-      "state": "BUILDING",
-      "sha": "b38f9c8d32edf7a780dd0348f9a0b0e7998193ff"
-    },
     "latest_checkpoint_preview": {
+      "id": "dpl_DtmJW9RJk3a5DzGrvzuopVvuTzcA",
+      "state": "QUEUED",
+      "sha": "c935110d11792b1c46698b82e1855e356c5c0d56"
+    },
+    "loader_preview": {
       "id": "dpl_GMZPtZiNG2tidczGcnveBWBX9UHV",
       "state": "QUEUED",
       "sha": "2b002d7f1ff91b144a66a89b696bb045a1eaec6d"
+    },
+    "restoration_preview": {
+      "id": "dpl_HV5LUbXyqnBDgmohfWM6vmrxuBhn",
+      "state": "BUILDING",
+      "sha": "b38f9c8d32edf7a780dd0348f9a0b0e7998193ff"
     },
     "previous_head_preview": {
       "id": "dpl_C8k87Sxq9B6HdZq3LaBoBqf7whaX",
@@ -158,7 +166,7 @@
   },
   "library": {
     "latest_checkpoint": "Lote 173 found on GitHub branch; no matching PSCPP checkpoint document returned by Library list/search.",
-    "save_attempt": "not attempted in this execution; previous checkpoint uploads failed with library_storage_limit_exceeded."
+    "save_attempt": "Library list/search returned no matching checkpoint document. Prior attempts reported library_storage_limit_exceeded; GitHub branch checkpoint is the durable record for this run."
   },
   "pending": {
     "next_item": "MAN-1069",
