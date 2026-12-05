@@ -89,10 +89,22 @@
   "tests": {
     "previous_head_ci_run": 47500464487,
     "previous_head_ci": "FAILURE",
-    "failing_step": "Complete assertion stems and shared component regression",
-    "main_reference_failure_status": "pre-existing ANV-0006 divergence documented in PR; must verify current run before classifying new result",
-    "new_head_runs": "awaiting GitHub Actions dispatch after loader commit",
-    "runtime_filters_build_http_smoke": "pending"
+    "previous_head_failing_step": "Complete assertion stems and shared component regression",
+    "current_head": "18c44d7584c784bd83de805881eb4f088729494c",
+    "audit_main_question_banks": {
+      "run": 47505226667,
+      "status": "SUCCESS"
+    },
+    "full_question_bank_audit": {
+      "run": 47505226732,
+      "status": "SUCCESS"
+    },
+    "ci": {
+      "run": 47505226650,
+      "status": "IN_PROGRESS",
+      "current_step": "Complete assertion stems and shared component regression"
+    },
+    "runtime_filters_build_http_smoke": "pending; downstream CI steps not yet reached"
   },
   "pr": {
     "number": 406,
@@ -107,13 +119,23 @@
     "merge_block": "shared loader touched by concurrent open PRs; CI and runtime gates not yet satisfied"
   },
   "deployment": {
-    "previous_preview_sha": "a2f9a67ee430dd8ef8bd0cbbea8e61bc0b282d08",
-    "previous_preview_status": "READY",
-    "previous_preview_checks": "failed CI",
-    "production_sha": "b3db0c3ddda46c7deb87ae239a0ef33f848c8341",
-    "production_status": "READY",
-    "production_includes_batch177": false,
-    "new_head_deployment": "not yet checked"
+    "preview": {
+      "id": "dpl_472L1QGjXs5J7ZK7XU3EpiExbTNW",
+      "sha": "18c44d7584c784bd83de805881eb4f088729494c",
+      "status": "QUEUED",
+      "url": "https://estibordo-pscpp-err2408zl-estibordo.vercel.app"
+    },
+    "previous_preview": {
+      "id": "dpl_DNuEXQYb5nAQ2P1uRUEAWSxTsMnS",
+      "sha": "a2f9a67ee430dd8ef8bd0cbbea8e61bc0b282d08",
+      "status": "READY",
+      "checks": "failed"
+    },
+    "production": {
+      "sha": "b3db0c3ddda46c7deb87ae239a0ef33f848c8341",
+      "status": "READY",
+      "includes_batch177": false
+    }
   },
-  "next_batch": "Continue on Manobrabilidade: inspect CI for 734ca006; verify loader/runtime and filters; confirm Vercel preview; then proceed to MAN-1071 only after these gates."
+  "next_batch": "Resume CI run 47505226650 and deployment dpl_472L1QGjXs5J7ZK7XU3EpiExbTNW; verify runtime/filter/build/HTTP smoke. Do not move to MAN-1071 until these gates complete."
 }
