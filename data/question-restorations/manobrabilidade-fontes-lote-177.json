@@ -33,22 +33,32 @@
       "The broad source locator lists multiple sections without mapping each assertion to its exact section and printed page.",
       "The explanation does not justify each assertion independently.",
       "The original alternatives did not test a coherent true/false combination once assertion IV was replaced with the source-supported definition."
-    ]
+    ],
+    "duplicates_checked": [
+      "MAN-112 (passo controlável)",
+      "MAN-114 (propulsores contrarrotativos)",
+      "MAN-115 (propulsores tandem)",
+      "MAN-117 (mecanismo básico de empuxo da propulsão a jato)"
+    ],
+    "duplicate_finding": "A versão de quatro assertivas reproduzia diretamente quatro questões canônicas; foi descartada antes de homologação. A nova versão limita MAN-1070 ao efeito das perdas de admissão na propulsão a jato, enquanto MAN-117 permanece focada no mecanismo básico de empuxo.",
+    "historical_exam_provenance": "Not verified in this review; inherited benchmark metadata explicitly marked unverified."
   },
   "correction": {
     "stem_rewritten": true,
     "five_options_rewritten": true,
     "explanation_rewritten": true,
     "answer": "E",
-    "taxonomy_changed": false,
-    "reason": "Assertions I, II and IV are supported by Lewis §§10.6, 10.7 and 10.2; assertion III is false under the §10.7 definition of tandem. The unique matching option is E."
+    "taxonomy_changed": true,
+    "reason": "A four-assertion version duplicated MAN-112, MAN-114, MAN-115 and MAN-117. Rebuilt as a focused question on intake-loss consequences in waterjet propulsion, distinct from MAN-117's basic thrust mechanism; catalogue section and existing waterjet topic taxonomy reused.",
+    "taxonomy_changed_from": "I-pna-v2-ch6-s10-2-6-passo-controlavel",
+    "taxonomy_changed_to": "I-pna-v2-ch6-s10-2-6-propulsao-a-jato"
   },
   "questions": [
     {
       "id": "MAN-1070",
       "subject": "Manobrabilidade do Navio",
       "module": "2. Propulsão do navio e propulsores",
-      "topic": "Passo controlável",
+      "topic": "Propulsão a jato",
       "difficulty": "Difícil",
       "style": "Assertivas I–IV",
       "question_type": "Assertivas I–IV",
@@ -57,7 +67,7 @@
         "subject_slug": "manobrabilidade",
         "bibliography_id": "pna-v2",
         "chapter_id": "pna-v2::ch6-s10",
-        "topic_id": "I-pna-v2-ch6-s10-2-6-passo-controlavel",
+        "topic_id": "I-pna-v2-ch6-s10-2-6-propulsao-a-jato",
         "subtopic_id": null
       },
       "tracking": {
@@ -76,70 +86,66 @@
         "section": "Chapter VI – Propulsion — Section 10: Other propulsion devices",
         "module": "2. Propulsão do navio e propulsores",
         "topic": {
-          "id": "I-pna-v2-ch6-s10-2-6-passo-controlavel",
-          "title": "Passo controlável"
+          "id": "I-pna-v2-ch6-s10-2-6-propulsao-a-jato",
+          "title": "Propulsão a jato"
         }
       },
       "source": {
         "author": "LEWIS, Edward V. (ed.)",
         "title": "Principles of Naval Architecture, Volume II",
         "edition": "Second Revision (third edition), first printing November 1988; bibliography edition: 3. ed., 1988–1989",
-        "locator": "Chapter VI — Propulsion, §10.2 Jet Propulsion, printed p.226 (PDF p.235); §10.6 Controllable-Pitch Propellers, printed p.230 (PDF p.239); §10.7 Tandem and Contrarotating Propellers, printed pp.231–232 (PDF pp.240–241)."
+        "locator": "Chapter VI — Propulsion, Section 10.2 — Jet Propulsion, printed pp.226–228 (PDF pp.235–237)."
       },
       "tags": [
         "propulsão",
         "manobrabilidade",
         "pna-v2",
         "pna-v2::ch6-s10",
-        "passo-controlavel",
-        "propulsores-contrarrotativos",
-        "propulsores-tandem",
         "propulsao-a-jato",
+        "waterjet",
+        "perdas-na-admissao",
         "pscpp-style-v3",
         "pscpp-refinement-v3"
       ],
       "provenance": {
         "method": "individual-source-audit",
         "derived_from_question_ids": [
-          "MAN-112",
-          "MAN-114",
-          "MAN-115",
           "MAN-117"
         ],
-        "benchmark": "PSCPP/DPC 2006, 2008, 2011, 2012 e 2023",
+        "benchmark": "UNVERIFIED — inherited historical-exam linkage not checked in this individual review",
         "replaces_question_id": "MAN-1070",
-        "refinement_reason": "source-specific-four-assertion-rebuild; exact-assertion-locators; explanation-per-assertion",
+        "refinement_reason": "semantic-deduplication; focused assessment of waterjet intake-loss consequences, distinct from MAN-117's basic thrust mechanism",
         "audit_restore": {
           "batch": 177,
-          "reason": "individual-primary-source-review; Lewis Vol II §§10.2, 10.6, 10.7; edition verified by preface"
+          "reason": "individual-primary-source-review; intake-loss-mechanism; deduplicated against MAN-112/114/115/117"
         }
       },
       "topic_code": "PSCPP.REF.AST.0001",
-      "question": "De acordo com Lewis, em Principles of Naval Architecture, Volume II, analise as afirmativas sobre dispositivos de propulsão e assinale a opção correta:\nI) No hélice de passo controlável, o passo das pás pode ser alterado e até invertido enquanto o propulsor está em funcionamento.\nII) Nos propulsores contrarrotativos, os hélices trabalham em eixos coaxiais que giram em sentidos opostos, buscando recuperar parte da energia rotacional deixada na esteira do propulsor de vante.\nIII) Propulsores tandem são instalados um na proa e outro fora d’água.\nIV) Na propulsão a jato, uma bomba ou impelidor instalado no interior do casco aspira água do exterior, acelera essa água e a descarrega para ré como um jato de maior velocidade.",
+      "question": "Em um sistema de propulsão a jato cuja tomada de água fica no fundo ou no costado, sem uma entrada que preserve a velocidade de aproximação da água, as perdas podem fazer a água chegar quase em repouso relativo ao navio. Segundo Lewis, qual é a consequência para o trabalho do impelidor e para a eficiência?",
       "options": [
         {
           "key": "A",
-          "text": "As afirmativas I, II, III e IV são verdadeiras."
+          "text": "O impelidor passa a receber água com velocidade igual à do navio, dispensando aceleração adicional."
         },
         {
           "key": "B",
-          "text": "Apenas as afirmativas I e II são verdadeiras."
+          "text": "A energia cinética adicional deixa de ser necessária, pois a pressão hidrostática fornece diretamente o empuxo."
         },
         {
           "key": "C",
-          "text": "Apenas as afirmativas I e IV são verdadeiras."
+          "text": "A eficiência ideal permanece inalterada, porque as perdas de admissão não afetam a velocidade da água no impelidor."
         },
         {
           "key": "D",
-          "text": "Apenas as afirmativas II e IV são verdadeiras."
+          "text": "O impelidor precisa acelerar menos água, de modo que as perdas de admissão elevam necessariamente a eficiência."
         },
         {
           "key": "E",
-          "text": "Apenas as afirmativas I, II e IV são verdadeiras."
+          "text": "O impelidor precisa fornecer a aceleração da água desde uma velocidade relativa quase nula, além da energia cinética adicional; as perdas de admissão e de bombeamento reduzem a eficiência global."
         }
       ],
       "correct_answer": "E",
-      "explanation": "I é verdadeira: no hélice de passo controlável, as pás são montadas separadamente no cubo e seu passo pode ser alterado ou mesmo invertido durante a rotação (§10.6, p.230). II é verdadeira: os propulsores contrarrotativos usam eixos coaxiais de sentidos opostos para recuperar energia rotacional da esteira do propulsor de vante (§10.7, pp.231–232). III é falsa: Lewis define tandem como hélices montados no mesmo eixo, um atrás do outro e girando no mesmo sentido (§10.7, p.231); não como uma instalação na proa e fora d’água. IV é verdadeira: na propulsão a jato, a bomba ou impelidor dentro do casco aspira água externa, acelera-a e a descarrega à ré em velocidade maior (§10.2, p.226). Portanto, somente I, II e IV são verdadeiras: alternativa E."
+      "explanation": "A análise ideal apresentada por Lewis pressupõe que a água chega ao impelidor com velocidade igual à do navio, como se fosse admitida pela proa sem perdas. Se perdas de admissão reduzem essa velocidade até quase zero em relação ao navio — por exemplo, numa tomada no fundo ou no costado sem scoop — o impelidor passa a fornecer a aceleração desde esse estado e a energia cinética adicional correspondente. Lewis ainda observa que a eficiência global cai quando se consideram a eficiência real da bomba e as perdas por atrito na admissão e nos dutos. A alternativa E é a única que descreve essa consequência."
     }
   ],
   "invariants": [
