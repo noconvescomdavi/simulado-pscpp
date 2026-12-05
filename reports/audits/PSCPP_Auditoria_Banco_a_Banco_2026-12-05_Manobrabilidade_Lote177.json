@@ -13,7 +13,7 @@
     "catalog_blob_sha": "2ac17757ee52cc2c9b36156f2f07f9692c5d3744",
     "main_loader_blob_sha": "a337a1ae264aec158c7e7926e7f331070b40e4a4",
     "audit_branch": "audit/manobrabilidade-condicoes-ensaios-lote160-20261204",
-    "branch_head_after_code": "ed865d19369e16c5bea1127058ad51dff0fbf8a4",
+    "branch_head_after_code": "3c79ec1d3cb4d0eb5abb46eb960e95e42e03df0f",
     "branch_loader_blob_sha": "52d0eba11f8ccfe61b1195132fef8bf2335c9733",
     "branch_head_after_checkpoint": "aaf95205135c12356e0b469b99591ef22eb07e3f"
   },
@@ -67,7 +67,7 @@
   },
   "implementation": {
     "restoration_path": "data/question-restorations/manobrabilidade-fontes-lote-177.json",
-    "restoration_commit": "ed865d19369e16c5bea1127058ad51dff0fbf8a4",
+    "restoration_commit": "3c79ec1d3cb4d0eb5abb46eb960e95e42e03df0f",
     "loader_path": "lib/question-restorations.js",
     "loader_commit": "734ca006ee09ac886926f75e79a0666247bd254f",
     "integration": "manFontesLote177 imported and included in auditedContentEdits.manobrabilidade",
@@ -84,31 +84,33 @@
     "taxonomy_change": {
       "from": "I-pna-v2-ch6-s10-2-6-passo-controlavel",
       "to": "I-pna-v2-ch6-s10-2-6-propulsao-a-jato",
-      "reason": "focused waterjet intake-loss item; existing topic ID reused from MAN-117"
+      "topic_code": "2.6",
+      "reason": "final focused waterjet intake-loss question; existing MAN-117 topic mapping reused"
     },
-    "content_revision": "The initially drafted four-assertion reconstruction was not retained because it duplicated MAN-112, MAN-114, MAN-115 and MAN-117. Final version tests the distinct effect of intake losses on impeller acceleration and overall efficiency, separate from MAN-117's basic thrust mechanism."
+    "content_revision": "The initially drafted four-assertion reconstruction was not retained because it duplicated MAN-112, MAN-114, MAN-115 and MAN-117. Final version tests the distinct effect of intake losses on impeller acceleration and overall efficiency, separate from MAN-117's basic thrust mechanism.",
+    "style": "Múltipla escolha contextualizada",
+    "question_type": "Múltipla escolha contextualizada",
+    "topic_code": "2.6 (matches existing MAN-117 topic grouping)",
+    "difficulty": "Médio"
   },
   "tests": {
-    "current_head": "aaf95205135c12356e0b469b99591ef22eb07e3f",
-    "current_ci": {
-      "run": 47505693586,
-      "status": "IN_PROGRESS"
+    "last_checked_head": "f1b748a9eee4675b5885af0c031849769012d223",
+    "ci": {
+      "run": 47505753434,
+      "status": "IN_PROGRESS",
+      "current_step": "Complete assertion stems and shared component regression"
     },
-    "current_audit_main": {
-      "run": 47505693500,
-      "status": "IN_PROGRESS"
+    "audit_main_question_banks": {
+      "run": 47505753491,
+      "status": "SUCCESS"
     },
-    "current_full_bank_audit": {
-      "run": 47505693494,
-      "status": "IN_PROGRESS"
+    "full_question_bank_audit": {
+      "run": 47505753429,
+      "status": "SUCCESS"
     },
-    "runtime_filters_build_http_smoke": "pending; CI validate job still running",
-    "previous_head_ci": {
-      "run": 47500464487,
-      "status": "FAILURE",
-      "step": "Complete assertion stems and shared component regression"
-    },
-    "classification": "No conclusion yet for current head; prior failure ANV-0006 remains baseline-comparison issue and has not been attributed to this correction."
+    "runtime_filters_build_http_smoke": "pending; CI downstream steps not reached",
+    "latest_code_commit": "3c79ec1d3cb4d0eb5abb46eb960e95e42e03df0f",
+    "latest_commit_checks": "awaiting new run status"
   },
   "pr": {
     "number": 406,
@@ -124,11 +126,10 @@
     "current_head": "aaf95205135c12356e0b469b99591ef22eb07e3f"
   },
   "deployment": {
-    "preview": {
-      "id": "dpl_FDQwsazuznMCKTjywJbWKkHJ3Fp1",
-      "sha": "aaf95205135c12356e0b469b99591ef22eb07e3f",
-      "status": "QUEUED",
-      "url": "https://estibordo-pscpp-8690fvwrf-estibordo.vercel.app"
+    "last_checked_preview": {
+      "id": "dpl_TcipkfsQ2h6qBoxwWxZfDtBjX8G2",
+      "sha": "f1b748a9eee4675b5885af0c031849769012d223",
+      "status": "BUILDING"
     },
     "production": {
       "sha": "b3db0c3ddda46c7deb87ae239a0ef33f848c8341",
@@ -136,7 +137,7 @@
       "includes_batch177": false
     }
   },
-  "next_batch": "Retomar CI 47505693586, auditorias 47505693500/47505693494 e preview dpl_FDQwsazuznMCKTjywJbWKkHJ3Fp1; após gates, validar questão servida e filtros. Permanecer em Manobrabilidade; MAN-1071 é o próximo item somente após aceite de MAN-1070.",
+  "next_batch": "Retomar CI e preview para o HEAD após commit 3c79ec1d; validar runtime servido e filtros; somente então decidir aceite de MAN-1070 e avançar a MAN-1071.",
   "comparison": {
     "related_ids": [
       "MAN-112",
