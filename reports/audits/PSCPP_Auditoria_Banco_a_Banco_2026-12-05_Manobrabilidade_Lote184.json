@@ -1,0 +1,118 @@
+{
+  "checkpoint_prefix": "PSCPP_Auditoria_Banco_a_Banco",
+  "bank": "Manobrabilidade",
+  "batch": 184,
+  "execution_date": "2026-12-05",
+  "branch": "audit/manobrabilidade-condicoes-ensaios-lote160-20261204",
+  "branch_head": "0c02767fd3742a7fc5a018fac38e13b72badaeb5",
+  "main_sha": "b3db0c3ddda46c7deb87ae239a0ef33f848c8341",
+  "status": "Reconciliacao de produção e CI concluída. Preview do SHA 0c02767 READY. As duas auditorias específicas do GitHub Actions passaram. A verificação do runtime servido, filtros e HTTP/E2E permanece pendente; o build Cloudflare Workers associado ao commit falhou. Nenhuma nova questão corrigida nesta execução.",
+  "canonical": {
+    "path": "data/questions/manobrabilidade.json",
+    "blob_sha": "7d91a960b5901e1595e723d0382ddd3693616a62",
+    "records": 4089,
+    "catalog_path": "reports/bibliography-catalog.json",
+    "catalog_blob_sha": "2ac17757ee52cc2c9b36156f2b07f9692c5d3744",
+    "restoration_loader_path": "lib/question-restorations.js",
+    "restoration_loader_blob_sha_main": "a337a1ae264aec158c7e7926e7f331070b40e4a4",
+    "bank_assembly_path": "lib/question-banks-source.js",
+    "bank_assembly_blob_sha_main": "3557d2ebd8c5f6e6b17a68b9bb5d4deacb1a27ed"
+  },
+  "reviewed_ids": {
+    "current_execution": [
+      "MAN-1070"
+    ],
+    "technically_rechecked": [
+      "MAN-1070 — fonte Lewis Volume II, Chapter VI §10.2, páginas impressas 226–228 / PDF 235–237, conforme checkpoint 183."
+    ],
+    "newly_corrected": [],
+    "cumulative_corrected": [
+      "MAN-1070 — restauração do lote 177; invariante documental corrigido no lote 182."
+    ],
+    "pending": [
+      "MAN-1070 payload runtime gerado",
+      "MAN-1070 filtros e conteúdo student-facing HTTP/E2E",
+      "ANV-0006/CI completo",
+      "MAN-1071 em diante"
+    ]
+  },
+  "source_and_question_evidence": {
+    "man_1070": {
+      "answer": "E",
+      "taxonomy_before": "I-pna-v2-ch6-s10-2-6-passo-controlavel",
+      "taxonomy_override": "I-pna-v2-ch6-s10-2-6-propulsao-a-jato",
+      "topic_code": "2.6",
+      "restoration_path": "data/question-restorations/manobrabilidade-fontes-lote-177.json",
+      "restoration_blob_sha": "730fafe2c5bd882f4b485a5c740d018ef04318d8",
+      "source": "LEWIS, Edward V. (ed.), Principles of Naval Architecture, Volume II, Second Revision (third edition), first printing November 1988",
+      "locator": "Chapter VI, §10.2 Jet Propulsion, printed pp.226–228 / PDF pp.235–237",
+      "technical_status": "Confronto bibliográfico qualitativo registrado no lote 183; resposta E considerada única na versão restaurada; símbolos de equações não foram validados por ausência de imagem das páginas; vínculo com prova histórica não verificado."
+    }
+  },
+  "github": {
+    "pr": 406,
+    "state": "open",
+    "draft": true,
+    "mergeable_metadata": true,
+    "head_sha": "0c02767fd3742a7fc5a018fac38e13b72badaeb5",
+    "base_sha": "b3db0c3ddda46c7deb87ae239a0ef33f848c8341",
+    "changed_files": 44,
+    "commits": 83,
+    "concurrent_prs": [
+      402,
+      404
+    ],
+    "merge_decision": "Não integrar: PR ainda Draft; payload runtime, filtros e HTTP/E2E não verificados; Cloudflare Workers build check falhou. Metadata mergeable não substitui os gates técnicos."
+  },
+  "tests": {
+    "full_question_bank_audit": {
+      "run": 47537343137,
+      "status": "success",
+      "job": 145727614006
+    },
+    "audit_main_question_banks": {
+      "run": 47537343216,
+      "status": "success",
+      "job": 145727614369
+    },
+    "cloudflare_workers_build": {
+      "check_run": 145728075005,
+      "status": "failure",
+      "build_id": "65f4301b-0a8c-4b67-8192-452b9d528094",
+      "details_url": "https://dash.cloudflare.com/b65692229abc5b2f3fd73f2fc1ad2f14/workers/services/view/simulado-pscpp/production/builds/65f4301b-0a8c-4b67-8192-452b9d528094"
+    },
+    "ci_full_semantic_runtime_build_smoke": "Não executado/não demonstrado para este HEAD; não declarar aprovado.",
+    "previous_anv_0006_baseline": "Falha histórica documentada nos checkpoints anteriores; não houve novo CI completo neste HEAD."
+  },
+  "deployment": {
+    "preview": {
+      "id": "dpl_8zNFxmXxSoPyKZgRfWzPrBPvdzMk",
+      "sha": "0c02767fd3742a7fc5a018fac38e13b72badaeb5",
+      "state": "READY",
+      "url": "https://estibordo-pscpp-1155fwonw-estibordo.vercel.app"
+    },
+    "production": {
+      "id": "dpl_HkzNv6SxobosrpxCDTcK6Y57fgfX",
+      "sha": "b3db0c3ddda46c7deb87ae239a0ef33f848c8341",
+      "state": "READY",
+      "includes_man_1070_override": false
+    },
+    "student_facing_http_inspection": false
+  },
+  "library": {
+    "exact_title_search": "Nenhum resultado para os títulos Lote 182/183.",
+    "latest_library_checkpoint": "Não localizado nesta busca.",
+    "durable_github_checkpoint": "reports/audits/PSCPP_Auditoria_Banco_a_Banco_2026-12-05_Manobrabilidade_Lote184.json",
+    "library_copy": "Não gravada; tentativas anteriores reportaram library_storage_limit_exceeded."
+  },
+  "invariants": [
+    "IDs e histórico do aluno preservados",
+    "Estados de atividade preservados",
+    "Banco canônico inalterado",
+    "Catálogo inalterado",
+    "Banco separado do Simulado PSCPP inalterado",
+    "Nenhum dado de usuário ou Neon alterado",
+    "Nenhuma questão em quarentena reativada"
+  ],
+  "next_batch": "Continuar exclusivamente em Manobrabilidade: resolver e documentar a falha do build Cloudflare Workers sem mascará-la; obter execução CI completa e baseline; inspecionar o runtime gerado de MAN-1070, filtros e conteúdo servido; reconciliar #402/#404/#406. Não iniciar MAN-1071 até homologar MAN-1070."
+}
