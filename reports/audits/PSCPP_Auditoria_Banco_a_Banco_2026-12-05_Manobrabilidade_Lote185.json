@@ -1,0 +1,156 @@
+{
+  "checkpoint_prefix": "PSCPP_Auditoria_Banco_a_Banco",
+  "bank": "Manobrabilidade",
+  "batch": 185,
+  "execution_date": "2026-12-05",
+  "branch": "audit/manobrabilidade-condicoes-ensaios-lote160-20261204",
+  "branch_head_before_checkpoint": "8cc694f3fe8a0bbaf8cec97c0e73f208c4f35acd",
+  "main_sha": "b3db0c3ddda46c7deb87ae239a0ef33f848c8341",
+  "status": "Revisão individual de MAN-1070 reexecutada nas páginas primárias 226–228 (PDF 235–237). Resposta E e correspondência catálogo/loader confirmadas conceitualmente. Fórmulas/símbolos não homologados por perda na extração; vínculo histórico de prova não verificado. Runtime e filtros pendentes. CI completo falhou em ANV-0006 com hashes idênticos ao baseline. Duas auditorias específicas passaram. Preview do HEAD 8cc694f READY; produção permanece na main anterior.",
+  "canonical": {
+    "path": "data/questions/manobrabilidade.json",
+    "blob_sha": "7d91a960b5901e1595e723d0382ddd3693616a62",
+    "records": 4089,
+    "catalog_path": "reports/bibliography-catalog.json",
+    "catalog_blob_sha": "2ac17757ee52cc2c9b36156f2f07f9692c5d3744",
+    "catalog_entry": "manobrabilidade[].key=pna-v2; sections[].key=ch6-s10; Chapter VI – Propulsion — Section 10: Other propulsion devices",
+    "restoration_path": "data/question-restorations/manobrabilidade-fontes-lote-177.json",
+    "restoration_blob_sha": "730fafe2c5bd882f4b485a5c740d018ef04318d8",
+    "loader_path": "lib/question-restorations.js",
+    "loader_blob_sha": "52d0eba11f8ccfe61b1195132fef8bf2335c9733",
+    "loader_import_line": 170,
+    "loader_registration": "manobrabilidade Map includes ...manFontesLote177.questions",
+    "assembly_path": "lib/question-banks-source.js",
+    "assembly_blob_sha_main": "3557d2ebd8c5f6e6b17a68b9bb5d4deacb1a27ed"
+  },
+  "reviewed_ids": {
+    "current_execution": [
+      "MAN-1070"
+    ],
+    "technically_rechecked": [
+      "MAN-1070"
+    ],
+    "newly_corrected": [],
+    "cumulative_corrected": [
+      "MAN-1070 — restauração editorial lote 177; invariante documental corrigido lote 182."
+    ],
+    "pending": [
+      "MAN-1070 runtime gerado",
+      "MAN-1070 filtros e conteúdo HTTP/E2E",
+      "vínculo histórico com prova",
+      "validação visual/matemática das fórmulas p.227",
+      "ANV-0006/CI completo",
+      "MAN-1071 em diante"
+    ]
+  },
+  "evidence": {
+    "id": "MAN-1070",
+    "answer": "E",
+    "answer_preserved": true,
+    "taxonomy_before": "I-pna-v2-ch6-s10-2-6-passo-controlavel",
+    "taxonomy_override": "I-pna-v2-ch6-s10-2-6-propulsao-a-jato",
+    "topic_code": "2.6",
+    "source": "LEWIS, Edward V. (ed.), Principles of Naval Architecture, Volume II, Second Revision (third edition), first printing November 1988",
+    "library_file_id": "libfile_016a134222c08191acaaf65643ed7673",
+    "locator": "Chapter VI — Propulsion, §10.2 Jet Propulsion, printed pp.226–228 / PDF pp.235–237",
+    "p226": "Describes an impeller/pump drawing water, accelerating it and discharging it astern as a higher-velocity jet.",
+    "p227": "Ideal analysis assumes intake water reaches impeller at ship velocity without intake losses. If losses reduce it almost to rest relative to ship, or intake is bottom/side without scoop, impeller supplies full acceleration from zero and additional kinetic energy; practical overall efficiency falls when pump efficiency and intake/duct friction losses are included.",
+    "p228": "Continuation of jet propulsion advantages/disadvantages; no contradiction to intake-loss mechanism.",
+    "alternatives": {
+      "A": "False: contradicts near-zero relative intake velocity and extra acceleration.",
+      "B": "False: hydrostatic ballast-tank pressure is not the described propulsion mechanism.",
+      "C": "False: source explicitly identifies intake, pumping and duct losses as reducing overall efficiency.",
+      "D": "False: reverses the effect of intake losses and acceleration from near rest.",
+      "E": "Supported: captures additional acceleration/kinetic-energy demand and lower practical overall efficiency."
+    },
+    "single_answer": "E is the only alternative consistent with the cited paragraph.",
+    "limitations": "Text extraction loses mathematical symbols/equation terms on printed p.227; no formula-level validation claimed. Historical-exam linkage remains unverified.",
+    "duplicates_checked": [
+      "MAN-112",
+      "MAN-114",
+      "MAN-115",
+      "MAN-117"
+    ],
+    "duplicate_finding": "MAN-1070 tests intake-loss consequences; MAN-117 remains the basic jet-thrust mechanism; other listed items address controllable-pitch, contrarotating and tandem propellers.",
+    "status": "CONCEPTUAL_PRIMARY_SOURCE_RECHECKED; FORMULA_VISUAL_CHECK_PENDING; RUNTIME_PENDING"
+  },
+  "github": {
+    "pr": 406,
+    "state": "open",
+    "draft": true,
+    "head_sha": "8cc694f3fe8a0bbaf8cec97c0e73f208c4f35acd",
+    "base_sha": "b3db0c3ddda46c7deb87ae239a0ef33f848c8341",
+    "changed_files": 44,
+    "reviews": [],
+    "concurrent_prs": {
+      "402": "overlapping loader and restoration files for lots 139/140; 27 changed paths",
+      "404": "overlapping loader and restoration files for lots 139/140; 4 changed paths"
+    },
+    "merge_decision": "Do not merge: PR remains draft; full CI failed; runtime, filters and student-facing HTTP/E2E not verified; earlier Cloudflare Workers build failure unresolved.",
+    "pr_comment_id": 7442424922
+  },
+  "tests": {
+    "ci": {
+      "run": 47543196018,
+      "status": "failure",
+      "job": 145745868728,
+      "failed_step": "Complete assertion stems and shared component regression",
+      "failed_id": "ANV-0006",
+      "actual": "6851ac73729f9fba2729b6a493534e40acdc19a5f83ef9408943a46460cc811f",
+      "expected": "14b37be7dffcce990bed8f600c47de482e012ee7eb0e7d510d4a068326940454"
+    },
+    "baseline": {
+      "run": 47036549408,
+      "job": 144014079623,
+      "status": "failure",
+      "failed_id": "ANV-0006",
+      "actual": "6851ac73729f9fba2729b6a493534e40acdc19a5f83ef9408943a46460cc811f",
+      "expected": "14b37be7dffcce990bed8f600c47de482e012ee7eb0e7d510d4a068326940454",
+      "finding": "Exact same assertion, hashes and script line 126; specific CI failure predates audit branch. CI remains red."
+    },
+    "audit_main": {
+      "run": 47543195995,
+      "status": "success"
+    },
+    "full_audit": {
+      "run": 47543195980,
+      "status": "success"
+    },
+    "cloudflare_prior": {
+      "check_run": 145728075005,
+      "status": "failure",
+      "build_id": "65f4301b-0a8c-4b67-8192-452b9d528094",
+      "scope": "Earlier branch build; no new result established for HEAD 8cc694f."
+    }
+  },
+  "deployment": {
+    "preview": {
+      "id": "dpl_FMfSD9ebaBpHtCRqQEvRL3WZX5hu",
+      "sha": "8cc694f3fe8a0bbaf8cec97c0e73f208c4f35acd",
+      "state": "READY",
+      "url": "https://estibordo-pscpp-gm1ywlxbv-estibordo.vercel.app"
+    },
+    "production": {
+      "id": "dpl_HkzNv6SxobosrpxCDTcK6Y57fgfX",
+      "sha": "b3db0c3ddda46c7deb87ae239a0ef33f848c8341",
+      "state": "READY",
+      "includes_man_1070_override": false
+    },
+    "student_facing_http_inspection": false
+  },
+  "library": {
+    "latest_checkpoint_search": "No matching prefix checkpoint found in Library search.",
+    "durable_github_checkpoint": "reports/audits/PSCPP_Auditoria_Banco_a_Banco_2026-12-05_Manobrabilidade_Lote185.json",
+    "library_copy": "Upload attempted in this execution and failed with library_storage_limit_exceeded; no Library copy created."
+  },
+  "invariants": [
+    "IDs and student history preserved",
+    "Activity states preserved",
+    "Canonical Manobrabilidade bank unchanged",
+    "Bibliography catalog unchanged",
+    "Separate Simulado PSCPP bank unchanged",
+    "No user data or Neon writes",
+    "No quarantined question reactivated"
+  ],
+  "next_batch": "Continue only Manobrabilidade: inspect generated MAN-1070 runtime and filters/student-facing behavior; obtain visual/formula-level confirmation for p.227 if required; resolve/formally baseline ANV-0006 without weakening assertions; reconcile #402/#404/#406; run full build and HTTP smoke. Do not start MAN-1071 before MAN-1070 is fully homologated."
+}

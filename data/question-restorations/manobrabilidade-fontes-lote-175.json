@@ -1,0 +1,122 @@
+{
+  "audit": {
+    "batch": "Manobrabilidade lote 175",
+    "audit_id": "PSCPP-MAN-175",
+    "reviewed_on": "2026-12-05",
+    "baseline_main_sha": "b3db0c3ddda46c7deb87ae239a0ef33f848c8341",
+    "canonical_bank_path": "data/questions/manobrabilidade.json",
+    "canonical_bank_blob_sha": "7d91a960b5901e1595e723d0382ddd3693616a62",
+    "source_files": [
+      {
+        "title": "LEWIS, Edward V. — Principles of Naval Architecture, Volume II",
+        "edition": "Second Revision, 1988",
+        "library_file_id": "libfile_016a134222c08191acaaf65643ed7673",
+        "filename": "Lewis E.V. Principles of Naval Architecture Second Revision. Volume II, 1988.pdf",
+        "evidence": [
+          "Chapter VI, Section 7, §7.1, printed pp.171–172 (PDF pp.180–181): cavitation in a highly loaded propeller develops beyond a critical condition; the flow breaks down and thrust is lost.",
+          "Printed p.172 explains the inception mechanism: local pressure at the blade section falls to the water vapour pressure, at which the water forms cavities; in seawater nuclei can cause inception at pressures above the pure-water vapour pressure.",
+          "Printed pp.171–172 list noise, vibration and erosion as manifestations before severe thrust breakdown."
+        ]
+      }
+    ]
+  },
+  "comparison": {
+    "original_question": "MAN-1069 in data/questions/manobrabilidade.json",
+    "original_answer": "D",
+    "answer_preserved": true,
+    "defects": [
+      "Artificial port-manoeuvre framing unrelated to the physical criterion for cavitation inception",
+      "Question text and all five alternatives repeat a template phrase and contain unsupported absolutes",
+      "Explanation repeats the same artificial context and does not distinguish inception criterion from operational effects",
+      "Source locator lists Sections 1, 2, 4, 6, 7 and 10 rather than the exact section and pages"
+    ]
+  },
+  "correction": {
+    "stem_rewritten": true,
+    "five_options_rewritten": true,
+    "explanation_rewritten": true,
+    "answer": "D",
+    "taxonomy_changed_from": "pna-v2::ch6-s7",
+    "taxonomy_changed_to": "pna-v2::ch6-s7",
+    "reason": "The question is narrowed to the physical inception criterion in Chapter VI Section 7 §7.1; the exact section already matches the current catalogue."
+  },
+  "questions": [
+    {
+      "id": "MAN-1069",
+      "question": "Segundo Lewis, qual condição física caracteriza o início da cavitação em uma seção da pá de um hélice?",
+      "options": [
+        {
+          "key": "A",
+          "text": "A pressão local aumenta acima da pressão hidrostática, fazendo a água aderir à superfície da pá."
+        },
+        {
+          "key": "B",
+          "text": "A velocidade de avanço do navio se iguala à rotação do hélice, independentemente da pressão local."
+        },
+        {
+          "key": "C",
+          "text": "A camada limite viscosa se desprende, mesmo que a pressão permaneça acima da pressão de vapor."
+        },
+        {
+          "key": "D",
+          "text": "A pressão local cai até a pressão de vapor da água, permitindo a formação de cavidades; em água do mar, núcleos presentes podem favorecer a formação em pressões ainda maiores."
+        },
+        {
+          "key": "E",
+          "text": "A pressão média sobre toda a pá se torna uniforme e elimina a diferença entre face e dorso."
+        }
+      ],
+      "correct_answer": "D",
+      "explanation": "Lewis descreve que, quando a pressão na região de baixa pressão da seção da pá alcança a pressão de vapor da água, o líquido forma bolhas e cavidades. Em água do mar, ar dissolvido e núcleos microscópicos favorecem a formação de cavidades antes do limite ideal da água destilada. Ruído, vibração, erosão e perda de empuxo são manifestações ou consequências do fenômeno, não o critério físico de início. A alternativa D é a única que enuncia esse mecanismo e ressalva a influência dos núcleos.",
+      "source": {
+        "author": "LEWIS, Edward V.",
+        "title": "Principles of Naval Architecture, Volume II",
+        "edition": "Second Revision, 1988",
+        "locator": "Chapter VI — Propulsion, Section 7 — Cavitation, §7.1 The Nature of Cavitation, printed pp.171–172 (PDF pp.180–181)."
+      },
+      "tags": [
+        "Propulsão do navio e propulsores",
+        "Cavitação",
+        "cavitação",
+        "manobrabilidade",
+        "pna-v2",
+        "pna-v2::ch6-s7",
+        "cavitacao"
+      ],
+      "taxonomy": {
+        "subject_id": "I",
+        "subject_slug": "manobrabilidade",
+        "bibliography_id": "pna-v2",
+        "chapter_id": "pna-v2::ch6-s7",
+        "topic_id": "I-pna-v2-ch6-s7-2-15-cavitacao",
+        "subtopic_id": null
+      },
+      "tracking": {
+        "subject_slug": "manobrabilidade",
+        "work": {
+          "id": "pna-v2",
+          "title": "LEWIS — Principles of Naval Architecture, Volume II",
+          "author": "LEWIS, Edward V."
+        },
+        "chapter": {
+          "id": "pna-v2::ch6-s7",
+          "number": "ch6-s7",
+          "title": "Chapter VI – Propulsion — Section 7: Cavitation",
+          "label": "Chapter VI — Propulsion — Section 7: Cavitation"
+        },
+        "section": "§7.1 The Nature of Cavitation",
+        "module": "2. Propulsão do navio e propulsores",
+        "topic": {
+          "id": "I-pna-v2-ch6-s7-2-15-cavitacao",
+          "title": "Cavitação"
+        }
+      },
+      "provenance": {
+        "audit_restore": {
+          "batch": 175,
+          "reason": "individual-primary-source-review; cavitation-inception-vapour-pressure; exact-catalog-section-and-pages"
+        }
+      }
+    }
+  ]
+}

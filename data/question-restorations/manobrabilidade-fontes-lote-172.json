@@ -1,0 +1,109 @@
+{
+  "audit": {
+    "batch": "Manobrabilidade lote 172",
+    "audit_id": "PSCPP-MAN-172",
+    "reviewed_on": "2026-12-05",
+    "baseline_main_sha": "b3db0c3ddda46c7deb87ae239a0ef33f848c8341",
+    "canonical_bank_path": "data/questions/manobrabilidade.json",
+    "canonical_bank_blob_sha": "7d91a960b5901e1595e723d0382ddd3693616a62",
+    "source_files": [
+      {
+        "title": "LEWIS, Edward V. — Principles of Naval Architecture, Volume II",
+        "edition": "Second Revision, 1988",
+        "library_file_id": "file_00000000ef94820e8f9ae0718efd9071",
+        "filename": "Lewis E.V. Principles of Naval Architecture Second Revision. Volume II, 1988.pdf",
+        "evidence": [
+          "Chapter VI, §2.5 Blade Element Theory of Screw Propeller, printed p.135 (PDF p.144): elementary blade forces are resolved into thrust dT and torque dQ; distributions along the blade are integrated to obtain total thrust T and torque Q.",
+          "Chapter VI, §2.5, printed p.140 (PDF p.149): dT/dr and dQ/dr are plotted against radius and integrated to obtain total thrust and torque.",
+          "Chapter VI, §2.5, printed p.140 (PDF p.149): most thrust and torque are developed over the outer blade region, with maxima around r = 0.7R.",
+          "Chapter VI, §2.5, printed p.140 (PDF p.149): momentum theory relates torque to the change in rotational momentum imparted to the race."
+        ]
+      }
+    ]
+  },
+  "questions": [
+    {
+      "id": "MAN-1066",
+      "subject": "Manobrabilidade do Navio",
+      "module": "2. Propulsão do navio e propulsores",
+      "topic_code": "2.12",
+      "topic": "Torque do propulsor",
+      "difficulty": "Médio",
+      "style": "Conceitual",
+      "question": "Segundo Lewis, na teoria do elemento de pá de um hélice, como se determina o torque total Q produzido pelo propulsor?",
+      "options": [
+        {
+          "key": "A",
+          "text": "Integram-se ao longo do raio as contribuições elementares de torque dQ dos elementos de pá; na teoria do momento, esse torque corresponde à variação do momento rotacional transmitido à esteira."
+        },
+        {
+          "key": "B",
+          "text": "Integram-se as contribuições elementares de empuxo dT, pois o empuxo axial e o torque são a mesma grandeza quando o hélice opera em regime uniforme."
+        },
+        {
+          "key": "C",
+          "text": "Multiplica-se apenas o empuxo total pelo diâmetro do hélice, sem considerar a distribuição das forças ao longo das pás."
+        },
+        {
+          "key": "D",
+          "text": "Adota-se exclusivamente o valor máximo local de dQ/dr, próximo de 0,7R, como torque total do hélice."
+        },
+        {
+          "key": "E",
+          "text": "Determina-se o torque pela variação da quantidade de movimento axial da água, desconsiderando a componente rotacional do escoamento."
+        }
+      ],
+      "correct_answer": "A",
+      "explanation": "Na teoria do elemento de pá, as forças em cada elemento são resolvidas em uma contribuição de empuxo dT e outra de torque dQ no plano de rotação. A distribuição de dQ ao longo do raio é integrada para obter o torque total Q. Lewis também relaciona o torque, pela teoria do momento, à alteração do momento rotacional impartido à esteira. B confunde empuxo com torque; C omite a distribuição das forças e o braço de momento; D confunde um máximo local com a integral total; E considera somente o momento axial e ignora a componente rotacional.",
+      "source": {
+        "author": "LEWIS, Edward V.",
+        "title": "Principles of Naval Architecture, Volume II",
+        "edition": "Second Revision, 1988",
+        "locator": "Chapter VI — Propulsion, §2.5 Blade Element Theory of Screw Propeller, printed pp.135 and 140 (PDF pp.144 and 149); relation to rotational momentum on printed p.140"
+      },
+      "tags": [
+        "Propulsão do navio e propulsores",
+        "Torque do propulsor",
+        "torque do propulsor",
+        "elemento de pá",
+        "pna-v2",
+        "pna-v2::ch6-s2",
+        "torque-do-propulsor"
+      ],
+      "taxonomy": {
+        "subject_id": "I",
+        "subject_slug": "manobrabilidade",
+        "bibliography_id": "pna-v2",
+        "chapter_id": "pna-v2::ch6-s2",
+        "topic_id": "I-pna-v2-ch6-s2-2-12-torque-do-propulsor",
+        "subtopic_id": null
+      },
+      "tracking": {
+        "subject_slug": "manobrabilidade",
+        "work": {
+          "id": "pna-v2",
+          "title": "LEWIS — Principles of Naval Architecture, Volume II",
+          "author": "LEWIS, Edward V."
+        },
+        "chapter": {
+          "id": "pna-v2::ch6-s2",
+          "number": "ch6-s2",
+          "title": "Chapter VI – Propulsion — Section 2: Theory of Propeller Action",
+          "label": "Chapter VI — Propulsion, Section 2"
+        },
+        "section": "§2.5 Blade Element Theory of Screw Propeller",
+        "module": "2. Propulsão do navio e propulsores",
+        "topic": {
+          "id": "I-pna-v2-ch6-s2-2-12-torque-do-propulsor",
+          "title": "Torque do propulsor"
+        }
+      },
+      "provenance": {
+        "audit_restore": {
+          "batch": 172,
+          "reason": "individual-primary-source-review; blade-element-torque-distribution; precise-section-and-printed-page-locator"
+        }
+      }
+    }
+  ]
+}

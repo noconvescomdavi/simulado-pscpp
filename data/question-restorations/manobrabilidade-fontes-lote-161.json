@@ -1,0 +1,122 @@
+{
+  "audit": {
+    "batch": "Manobrabilidade lote 161",
+    "audit_id": "PSCPP-MAN-161",
+    "reviewed_on": "2026-12-04",
+    "baseline_main_sha": "b3db0c3ddda46c7deb87ae239a0ef33f848c8341",
+    "canonical_bank_path": "data/questions/manobrabilidade.json",
+    "canonical_bank_blob_sha": "7d91a960b5901e1595e723d0382ddd3693616a62",
+    "restoration_loader_path": "lib/question-restorations.js",
+    "source_files": [
+      {
+        "title": "LARSSON, Lars; RAVEN, Hoyte C. — Ship Resistance and Flow",
+        "edition": "SNAME, 2010, first printing",
+        "library_file_id": "libfile_83c1469604488191bc3b4078df807934",
+        "filename": "LARSSON C. Ship resistance and flow..pdf",
+        "checked_locators": [
+          "Chapter 4, §4.1.1, Eq. (4.1), printed p.13",
+          "Chapter 4, §4.1.2, printed pp.13–14"
+        ]
+      }
+    ],
+    "records": [
+      {
+        "id": "MAN-1055",
+        "answer_before": "E",
+        "answer_after": "E",
+        "prior_served_layer": "data/questions/manobrabilidade.json",
+        "served_layer_after": "data/question-restorations/manobrabilidade-fontes-lote-161.json",
+        "primary_locator": "Chapter 4, §4.1.2, printed pp.13–14",
+        "result": "reviewed-and-corrected",
+        "source_evidence": "§4.1.2 divides viscous resistance into flat-plate friction, roughness effects, form effect on friction and form effect on pressure; wave resistance into wave-pattern resistance and wave-breaking resistance. §4.1.1 Eq. (4.1) defines the total resistance coefficient using RT."
+      }
+    ]
+  },
+  "questions": [
+    {
+      "id": "MAN-1055",
+      "subject": "Manobrabilidade do Navio",
+      "module": "1. Resistência do navio e métodos de obtenção",
+      "topic_code": "1.1",
+      "topic": "Resistência total",
+      "difficulty": "Médio",
+      "style": "Análise/contraste",
+      "question": "Segundo Larsson e Raven, na decomposição detalhada da resistência de um navio em avanço retilíneo em água calma e irrestrita, como se subdividem as parcelas viscosa e de ondas?",
+      "options": [
+        {
+          "key": "A",
+          "text": "A parcela viscosa reúne resistência de ondas e de apêndices; a parcela de ondas reúne atrito de placa plana e efeitos de rugosidade."
+        },
+        {
+          "key": "B",
+          "text": "A parcela viscosa compreende somente o atrito de placa plana; a parcela de ondas compreende efeitos de pressão e de vento."
+        },
+        {
+          "key": "C",
+          "text": "A parcela viscosa é dividida em resistência induzida e resistência do ar; a parcela de ondas é dividida em resistência de apêndices e resistência em águas restritas."
+        },
+        {
+          "key": "D",
+          "text": "A parcela viscosa reúne atrito de placa plana e resistência de ondas de padrão; a parcela de ondas reúne rugosidade e efeitos de forma."
+        },
+        {
+          "key": "E",
+          "text": "A parcela viscosa é subdividida em atrito de placa plana, efeitos de rugosidade, efeito de forma sobre o atrito e efeito de forma sobre a pressão; a parcela de ondas, em resistência de padrão de ondas e resistência de quebra de ondas."
+        }
+      ],
+      "correct_answer": "E",
+      "explanation": "Larsson e Raven apresentam, na decomposição detalhada da resistência, quatro componentes viscosas — atrito de placa plana, efeitos de rugosidade, efeito de forma sobre o atrito e efeito de forma sobre a pressão — e duas componentes de resistência de ondas: padrão de ondas e quebra de ondas. A alternativa E reproduz essa classificação; as demais misturam componentes de origens distintas ou omitem subdivisões expressamente apresentadas.",
+      "source": {
+        "author": "LARSSON, Lars; RAVEN, Hoyte C.",
+        "title": "Ship Resistance and Flow",
+        "edition": "2010, first printing",
+        "locator": "Chapter 4, §4.1.2, printed pp.13–14; §4.1.1, Eq. (4.1), printed p.13"
+      },
+      "tags": [
+        "resistência do navio",
+        "resistência total",
+        "manobrabilidade",
+        "larsson-resistance",
+        "larsson-resistance::ch4",
+        "decomposição da resistência",
+        "componentes viscosas",
+        "resistência de ondas"
+      ],
+      "taxonomy": {
+        "subject_id": "I",
+        "subject_slug": "manobrabilidade",
+        "bibliography_id": "larsson-resistance",
+        "chapter_id": "larsson-resistance::ch4",
+        "topic_id": "I-larsson-resistance-ch4-1-1-resistencia-total",
+        "subtopic_id": null
+      },
+      "tracking": {
+        "subject_slug": "manobrabilidade",
+        "work": {
+          "id": "larsson-resistance",
+          "title": "LARSSON & RAVEN — Ship Resistance and Flow",
+          "author": "LARSSON, Lars; RAVEN, Hoyte C."
+        },
+        "chapter": {
+          "id": "larsson-resistance::ch4",
+          "number": "ch4",
+          "title": "Chapter 4 — Decomposition of Resistance",
+          "label": "Chapter 4 — Decomposition of Resistance"
+        },
+        "section": "§4.1.1, Eq. (4.1), and §4.1.2",
+        "module": "1. Resistência do navio e métodos de obtenção",
+        "topic": {
+          "id": "I-larsson-resistance-ch4-1-1-resistencia-total",
+          "title": "Resistência total"
+        }
+      },
+      "provenance": {
+        "audit_restore": {
+          "batch": 161,
+          "reason": "individual-primary-source-review-and-duplicate-template-repair",
+          "baseline_main_sha": "b3db0c3ddda46c7deb87ae239a0ef33f848c8341"
+        }
+      }
+    }
+  ]
+}

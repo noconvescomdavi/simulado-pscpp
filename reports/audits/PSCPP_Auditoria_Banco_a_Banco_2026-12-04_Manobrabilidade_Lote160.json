@@ -1,0 +1,133 @@
+{
+  "checkpoint_prefix": "PSCPP_Auditoria_Banco_a_Banco",
+  "checkpoint_version": 160,
+  "created_at": "2026-12-04T13:33:26-03:00",
+  "bank": "Manobrabilidade",
+  "repository": "noconvescomdavi/simulado-pscpp",
+  "main": {
+    "sha": "b3db0c3ddda46c7deb87ae239a0ef33f848c8341",
+    "canonical_path": "data/questions/manobrabilidade.json",
+    "canonical_blob_sha": "7d91a960b5901e1595e723d0382ddd3693616a62",
+    "canonical_records": 4089,
+    "loader_path": "lib/question-restorations.js",
+    "loader_blob_sha": "a337a1ae264aec158c7e7926e7f331070b40e4a4",
+    "catalogue_path": "reports/bibliography-catalog.json",
+    "catalogue_blob_sha": "2ac17757ee52cc2c9b36156f2b07f9692c5d3744"
+  },
+  "prior_reconciliation": {
+    "latest_library_checkpoint": "PSCPP_Auditoria_Banco_a_Banco_2026-11-30_Manobrabilidade_Lote118.json",
+    "reviewed_ids": [
+      "MAN-763",
+      "MAN-764",
+      "MAN-765",
+      "MAN-766",
+      "MAN-767",
+      "MAN-768",
+      "MAN-769",
+      "MAN-770",
+      "MAN-771",
+      "MAN-772",
+      "MAN-773",
+      "MAN-774",
+      "MAN-775",
+      "MAN-776"
+    ],
+    "pr379": "merged a0d6b0c03bbfe265a9dbcafdfceab1f01116e82e",
+    "pr380": "merged fba55d5750575fc2041dc4ccdacb30752904ebd6",
+    "pr398": "merged c5fd3034d0190b1544bc809fc5c1a0179394b99a",
+    "pr400": "merged b3db0c3ddda46c7deb87ae239a0ef33f848c8341",
+    "pr402": "open; multiple batches MAN-1036–MAN-1052 and more restoration files; reconcile before merge",
+    "pr404": "open; MAN-1646",
+    "pr405": "closed unmerged as duplicate of MAN-775/776 already merged in PR379"
+  },
+  "batch": {
+    "lot": 160,
+    "reviewed": [
+      "MAN-1053",
+      "MAN-1054"
+    ],
+    "corrected": [
+      "MAN-1053",
+      "MAN-1054"
+    ],
+    "pending": [],
+    "evidence": {
+      "MAN1053": {
+        "id": "MAN-1053",
+        "answer_before": "C",
+        "answer_after": "A",
+        "source": "IMO MSC.137(76), Annex 6 §§5.2.3 and 6.1; IMO MSC/Circ.1053, Annex Chapter 3 §§3.3.1.1–3.3.1.2 and 3.4.1.1–3.4.1.5",
+        "defect": "MSC.1/Circ.1228 did not support the standard loading condition for manoeuvring trials.",
+        "correction": "full-load/summer load line draught and even keel; different trial loading requires correction/prediction under Explanatory Notes",
+        "taxonomy": "msc137::annex6",
+        "catalogue_entries_exist": [
+          "msc137::annex6",
+          "msc1053::ch3"
+        ],
+        "activity": "active unchanged"
+      },
+      "MAN1054": {
+        "id": "MAN-1054",
+        "answer_before": "D",
+        "answer_after": "D",
+        "status": "corrected-and-reviewed",
+        "source": "IMO MSC/Circ.1053, Annex Chapter 2 §§2.2.1.2.1 and 2.2.2.2",
+        "printed_pages": "8 and 10",
+        "defect": "MSC.1/Circ.1228 did not support the specific ship manoeuvring trial environment limits asked by the item.",
+        "correction": "Rebuilt the question around the primary trial limits: deep unrestricted water >4 mean draughts; wind <= Beaufort 5; waves <= sea state 4; uniform current only. Added pre-trial environmental recording requirements.",
+        "taxonomy": "msc1053::ch2",
+        "catalogue_entry_verified": true,
+        "activity": "active unchanged"
+      }
+    }
+  },
+  "implementation": {
+    "branch": "audit/manobrabilidade-condicoes-ensaios-lote160-20261204",
+    "head_sha": "5969cabcc252d0551fe663480dddee1375624edd",
+    "pr": 406,
+    "url": "https://github.com/noconvescomdavi/simulado-pscpp/pull/406",
+    "restoration": "data/question-restorations/manobrabilidade-fontes-lote-160.json",
+    "restoration_commit": "946d10e75529727833e752be6573ee0ec0067838",
+    "loader_commit": "5969cabcc252d0551fe663480dddee1375624edd",
+    "canonical_modified": false,
+    "catalogue_modified": false,
+    "latest_commit": "4059357594e233d93273d4b9cc09c3dac0c6e790",
+    "restoration_blob_sha": "1d6db9ba1e69c3ab9564d5faadc4d47b4748f946",
+    "loader_blob_sha": "0df907eb2265b303f5535899d4c60bdfb6215204"
+  },
+  "tests": {
+    "compare": "main..PR406 ahead_by 2, behind_by 0; two changed files: restoration JSON and loader",
+    "actions": "Audit Main Question Banks SUCCESS (run 47366642588); Full Question Bank Audit SUCCESS (47366642642); CI FAILURE (47366642613), shared component assertion ANV-0006. Baseline main failure was recorded in prior checkpoint; no runtime/filter/HTTP smoke executed.",
+    "runtime_filters_http": "pending",
+    "regression_baseline": "CI failure appears pre-existing ANV-0006 assertion; no evidence links it to Manobrabilidade restoration. Do not treat overall CI as passed.",
+    "ci": "IN_PROGRESS; run 47377703051; validate job: completed steps through CIS/COLREG test, later validation, bank checks, formatting, semantics, runtime, build and HTTP smoke pending."
+  },
+  "deployment": {
+    "project": "estibordo-pscpp",
+    "latest_preview": "pending new deployment for commit 4059357594e233d93273d4b9cc09c3dac0c6e790",
+    "prior_preview": {
+      "id": "dpl_EQDCeZc98kEWbSLq6ho3ymQBExgG",
+      "sha": "0f1600312d705164ccf50d57e1bfbc863702566d",
+      "state": "READY"
+    },
+    "production_sha": "b3db0c3ddda46c7deb87ae239a0ef33f848c8341",
+    "production_contains_batch160": false,
+    "new_preview": {
+      "id": "dpl_F4chrvtBzSQ8NN6pg6QyJN4uQpW2",
+      "sha": "c7a22e6b1fe650ba38427d79a38c8357ee07c2c4",
+      "state": "QUEUED",
+      "url": "https://estibordo-pscpp-g83u8ovxa-estibordo.vercel.app"
+    }
+  },
+  "preservation": {
+    "separate_simulado_pscpp": false,
+    "student_data": false,
+    "student_history": false,
+    "activity_states": false,
+    "quarantine_reactivated": false
+  },
+  "next_batch": "Continue Manobrabilidade after this batch: next unreviewed individual ID MAN-1055; reconcile the competing PR #402 and PR #404 before integration. Validate CI/runtime/filter/HTTP smoke; do not merge until gates pass.",
+  "queue_complete": false,
+  "automation_should_pause": false,
+  "library_checkpoint": "latest located persistent Library checkpoint is Lote 118; Lote160 is versioned in this PR. Library storage write not yet verified."
+}

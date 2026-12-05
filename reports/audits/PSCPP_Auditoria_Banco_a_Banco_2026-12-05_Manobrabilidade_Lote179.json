@@ -1,0 +1,166 @@
+{
+  "checkpoint_prefix": "PSCPP_Auditoria_Banco_a_Banco",
+  "bank": "Manobrabilidade",
+  "batch": 179,
+  "execution_date": "2026-12-05",
+  "status": "Retomada de validação de MAN-1070. Nenhuma nova questão foi corrigida nesta execução. MAN-1070 permanece implementada na branch e não integrada à main nem publicada em produção.",
+  "baseline": {
+    "main_sha": "b3db0c3ddda46c7deb87ae239a0ef33f848c8341",
+    "canonical_path": "data/questions/manobrabilidade.json",
+    "canonical_blob_sha": "7d91a960b5901e1595e723d0382ddd3693616a62",
+    "canonical_records": 4089,
+    "catalog_path": "reports/bibliography-catalog.json",
+    "catalog_blob_sha": "2ac17757ee52cc2c9b36156f2b07f9692c5d3744",
+    "branch": "audit/manobrabilidade-condicoes-ensaios-lote160-20261204",
+    "branch_head": "77ca8c422c5ae2135fdd36fdaae44b8ca7a091bd",
+    "pr406_base": "b3db0c3ddda46c7deb87ae239a0ef33f848c8341",
+    "branch_vs_main": "ahead; PR metadata confirms base SHA and head SHA"
+  },
+  "reconciliation": {
+    "library_search": "Busca dirigida pelo nome exato do checkpoint não encontrou cópia com esse prefixo na Biblioteca. O checkpoint cumulativo mais recente confirmado nesta rodada é o Lote178 no GitHub.",
+    "pr402": {
+      "state": "open",
+      "draft": false,
+      "head": "eb51b7fca01f3bb35f6f1cbb6717aee935c028e4",
+      "changed_files": 43
+    },
+    "pr404": {
+      "state": "open",
+      "draft": true,
+      "head": "2ac91847d5f63250016ed4f7171af53e4d60cab9",
+      "changed_files": 4
+    },
+    "pr406": {
+      "state": "open",
+      "draft": true,
+      "head": "77ca8c422c5ae2135fdd36fdaae44b8ca7a091bd",
+      "changed_files": 39,
+      "title": "Auditoria Manobrabilidade lotes 160–177 — MAN-1053–MAN-1070"
+    },
+    "shared_loader": "Os três PRs alteram lib/question-restorations.js. PR #402 contém lotes 139–159; PR #404 modifica lotes 139/140; PR #406 contém lotes 160–177. Há sobreposição de loader e arquivos 139/140 entre #402 e #404; reconciliação necessária antes do merge."
+  },
+  "ids": {
+    "reviewed_this_execution": [],
+    "previously_corrected": [
+      "MAN-1070"
+    ],
+    "previous_correction_detail": {
+      "original_answer": "E",
+      "corrected_answer": "E",
+      "stem": "Rewritten to assess waterjet intake-loss consequences",
+      "options": "Five alternatives reconstructed",
+      "explanation": "Rewritten with explanation of near-zero relative inlet velocity, impeller acceleration, added kinetic energy and overall losses",
+      "source": "Lewis, Principles of Naval Architecture, Volume II, Second Revision (third edition), first printing November 1988",
+      "locator": "Chapter VI §10.2, printed pp.226–228 / PDF pp.235–237",
+      "duplicate_check": [
+        "MAN-112",
+        "MAN-114",
+        "MAN-115",
+        "MAN-117"
+      ],
+      "taxonomy_from": "I-pna-v2-ch6-s10-2-6-passo-controlavel",
+      "taxonomy_to": "I-pna-v2-ch6-s10-2-6-propulsao-a-jato",
+      "topic_code": "2.6"
+    },
+    "pending": [
+      "MAN-1070 runtime-generated content inspection",
+      "MAN-1070 filter/E2E validation",
+      "Resolve required CI gate without weakening tests",
+      "Reconcile shared loader PRs",
+      "MAN-1071 onward",
+      "Remaining semantic duplicate candidates"
+    ]
+  },
+  "implementation": {
+    "restoration_path": "data/question-restorations/manobrabilidade-fontes-lote-177.json",
+    "restoration_blob_sha": "6716daa6d9d63c64e427fb07724309f3c488a47e",
+    "loader_path": "lib/question-restorations.js",
+    "loader_blob_sha": "52d0eba11f8ccfe61b1195132fef8bf2335c9733",
+    "source_assembly_path": "lib/question-banks-source.js",
+    "source_assembly_blob_sha": "3557d2ebd8c5f6e6b17a68b9bb5d4deacb1a27ed",
+    "source_assembly_evidence": "Imports applyQuestionRestorations/applyContentEditorialRestoration; Manobrabilidade bank is passed through applyQuestionRestorations; collectActiveQuestionBanks maps each question through applyContentEditorialRestoration.",
+    "runtime_consumer_path": "lib/question-banks.js",
+    "runtime_consumer_blob_sha": "572238a1deef060fb28d64caab44bb827b017cfd",
+    "runtime_generation_script": "scripts/generate-runtime-question-banks.mjs",
+    "runtime_generation_script_blob_sha": "a575db861cfea70108f708e5a9f722157cd72d10",
+    "runtime_artifact_path": "data/questions/runtime-active-banks.json",
+    "runtime_artifact_note": "Not present as a tracked file on the branch (GitHub contents API returned 404). package.json build/dev run generate:question-banks before app start/build; generator writes runtime-active-banks.json from collectActiveQuestionBanks and validates source_hash in --check mode. Actual generated MAN-1070 runtime payload and filters were not inspected in this execution.",
+    "canonical_bank_modified": false,
+    "catalog_modified": false,
+    "separate_simulado_bank_modified": false,
+    "user_data_modified": false,
+    "student_history_modified": false,
+    "activity_states_modified": false,
+    "quarantined_questions_reactivated": false,
+    "metadata_inconsistency": "The Lote177 restoration invariant claiming module/topic_code/taxonomy/topic_id were preserved is inaccurate: taxonomy/topic_id and topic_code changed from the old generic value to waterjet topic 2.6. The correction object records the change; this checkpoint explicitly supersedes the inaccurate invariant."
+  },
+  "tests": {
+    "audit_main_question_banks": {
+      "run": 47515492167,
+      "status": "SUCCESS"
+    },
+    "full_question_bank_audit": {
+      "run": 47515492196,
+      "status": "SUCCESS"
+    },
+    "ci": {
+      "run": 47515492181,
+      "status": "FAILURE",
+      "job_id": 145659987353,
+      "failed_step": "Complete assertion stems and shared component regression",
+      "assertion": "Options changed: ANV-0006",
+      "actual_hash": "6851ac73729f9fba2729b6a493534e40acdc19a5f83ef9408943a46460cc811f",
+      "expected_hash": "14b37be7dffcce990bed8f600c47de482e012ee7eb0e7d510d4a068326940454"
+    },
+    "baseline_comparison": {
+      "run": 47036549408,
+      "job_id": 144014079623,
+      "step": "Complete assertion stems and shared component regression",
+      "actual_hash": "6851ac73729f9fba2729b6a493534e40acdc19a5f83ef9408943a46460cc811f",
+      "expected_hash": "14b37be7dffcce990bed8f600c47de482e012ee7eb0e7d510d4a068326940454",
+      "result": "Exact same ID, failing step, actual hash and expected hash observed in the main reference logs. Confirms this specific failure is pre-existing relative to that baseline; it does not establish full CI approval."
+    },
+    "skipped_after_failure": [
+      "Editorial stage 2 quarantine",
+      "Question semantic audit",
+      "Enforce semantic audit",
+      "Full runtime source audit",
+      "Build",
+      "Legislation notebook regression",
+      "HTTP smoke E2E"
+    ]
+  },
+  "deployment": {
+    "preview": {
+      "id": "dpl_AbkWX2w2pHqPjZqRjE4KERecECp5",
+      "sha": "77ca8c422c5ae2135fdd36fdaae44b8ca7a091bd",
+      "status": "READY",
+      "url": "https://estibordo-pscpp-drzotgax4-estibordo.vercel.app",
+      "checks_conclusion": "failed"
+    },
+    "production": {
+      "id": "dpl_HkzNv6SxobosrpxCDTcK6Y57fgfX",
+      "sha": "b3db0c3ddda46c7deb87ae239a0ef33f848c8341",
+      "status": "READY",
+      "includes_lote177": false,
+      "url": "https://estibordo-pscpp-pd8skwkj1-estibordo.vercel.app"
+    }
+  },
+  "pr": {
+    "number": 406,
+    "url": "https://github.com/noconvescomdavi/simulado-pscpp/pull/406",
+    "state": "open",
+    "draft": true,
+    "merged": false,
+    "head_sha": "77ca8c422c5ae2135fdd36fdaae44b8ca7a091bd",
+    "merge_block": "CI obrigatório falha em ANV-0006; sem validação de runtime gerado/filtros/HTTP smoke; PRs #402/#404/#406 têm alterações sobrepostas no loader. Não fazer merge."
+  },
+  "next_batch": "Continuar Manobrabilidade: estabelecer tratamento correto e não enfraquecido para o teste baseline ANV-0006; validar runtime gerado e filtros MAN-1070 com build/HTTP smoke; reconciliar loader e sobreposição de arquivos dos PRs #402/#404/#406. Só então iniciar MAN-1071.",
+  "invariants": [
+    "IDs preservados",
+    "banco canônico inalterado",
+    "banco separado do Simulado PSCPP inalterado",
+    "dados/histórico/estados de atividade dos usuários inalterados",
+    "questões em quarentena inalteradas"
+  ]
+}

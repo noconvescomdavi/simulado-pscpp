@@ -1,0 +1,152 @@
+{
+  "checkpoint_prefix": "PSCPP_Auditoria_Banco_a_Banco",
+  "checkpoint_version": 161,
+  "created_at": "2026-12-04T14:40:17-03:00",
+  "bank": "Manobrabilidade",
+  "repository": "noconvescomdavi/simulado-pscpp",
+  "main": {
+    "sha": "b3db0c3ddda46c7deb87ae239a0ef33f848c8341",
+    "canonical_path": "data/questions/manobrabilidade.json",
+    "canonical_blob_sha": "7d91a960b5901e1595e723d0382ddd3693616a62",
+    "records": 4089,
+    "loader_path": "lib/question-restorations.js",
+    "loader_blob_sha": "a337a1ae264aec158c7e7926e7f331070b40e4a4",
+    "catalog_path": "reports/bibliography-catalog.json",
+    "catalog_blob_sha": "2ac17757ee52cc2c9b36156f2b07f9692c5d3744"
+  },
+  "library_reconciliation": {
+    "latest_checkpoint_found": "PSCPP_Auditoria_Banco_a_Banco_2026-11-30_Manobrabilidade_Lote125.json",
+    "library_file_id": "libfile_006b21cf8dcc8191aea2a1c3d3ab9954",
+    "modified_at": "2026-12-01T02:52:23.737361+00:00",
+    "checkpoint_lot125_reviewed_ids": [
+      "MAN-861",
+      "MAN-862",
+      "MAN-863",
+      "MAN-864",
+      "MAN-865",
+      "MAN-866",
+      "MAN-867",
+      "MAN-868",
+      "MAN-869",
+      "MAN-870",
+      "MAN-871",
+      "MAN-872",
+      "MAN-873",
+      "MAN-874"
+    ],
+    "checkpoint_lot125_next_ids": [
+      "MAN-875",
+      "MAN-876",
+      "MAN-877",
+      "MAN-878",
+      "MAN-879",
+      "MAN-880",
+      "MAN-881",
+      "MAN-882",
+      "MAN-883",
+      "MAN-884",
+      "MAN-885",
+      "MAN-886",
+      "MAN-887",
+      "MAN-888"
+    ],
+    "checkpoint_lot125_cumulative": {
+      "total": 4577,
+      "reviewed": 1756,
+      "pending": 2821,
+      "reviewed_percent": 38.37,
+      "active_total": 4104,
+      "active_reviewed": 1727,
+      "active_pending": 2377,
+      "inactive_total": 473,
+      "inactive_reviewed": 29,
+      "inactive_pending": 444
+    },
+    "reconciliation": "The Lote125 next range is superseded by later merged audit PRs, including PR #398 (lot137, MAN-1021–1034) and PR #400 (lot138, MAN-1035). Current main is b3db0c3d. Open PR #402 covers MAN-1036–1052; open PR #406 covers MAN-1053–1055. Next item after reconciliation is MAN-1056."
+  },
+  "reviewed": [
+    {
+      "id": "MAN-1055",
+      "answer_before": "E",
+      "answer_after": "E",
+      "source": "Larsson & Raven, Ship Resistance and Flow, SNAME 2010 first printing",
+      "library_file_id": "libfile_83c1469604488191bc3b4078df807934",
+      "locator": "Chapter 4 §4.1.1 Eq. (4.1), printed p.13; §4.1.2, printed pp.13–14",
+      "finding": "Original broad locator Chapters 1–8 and generic template replaced by a specific question on decomposition: viscous resistance (flat-plate friction, roughness, form effect on friction, form effect on pressure) and wave resistance (wave pattern and wave breaking).",
+      "taxonomy": "larsson-resistance::ch4 already exists in catalog",
+      "status": "corrected in restoration; pending CI/runtime/production"
+    }
+  ],
+  "duplicate_candidates": {
+    "status": "partial lexical inspection only; not full semantic approval",
+    "ids": [
+      "MAN-1001",
+      "MAN-1109",
+      "MAN-1163",
+      "MAN-1217",
+      "MAN-1271",
+      "MAN-1325",
+      "MAN-1379",
+      "MAN-1433",
+      "MAN-1487",
+      "MAN-1541",
+      "MAN-1595"
+    ],
+    "finding": "Near-template definition, explanation and distractors with context wrappers and answer permutations. MAN-1055 now tests the distinct Chapter 4 §4.1.2 decomposition. Remaining candidates pending individual review."
+  },
+  "implementation": {
+    "branch": "audit/manobrabilidade-condicoes-ensaios-lote160-20261204",
+    "pr": 406,
+    "pr_url": "https://github.com/noconvescomdavi/simulado-pscpp/pull/406",
+    "base_sha": "b3db0c3ddda46c7deb87ae239a0ef33f848c8341",
+    "head_sha": "7f6ec34cf85b4dc1727d4449cfeff7bea681d146",
+    "restoration_path": "data/question-restorations/manobrabilidade-fontes-lote-161.json",
+    "restoration_blob_sha": "8b0cc329cd9ca37eb29b42e1a383af011483f565",
+    "loader_blob_sha": "4108b5c82a15b621b93427e818ab3e8e6e218ca5",
+    "serving_chain": [
+      "lib/question-banks-source.js applies applyQuestionRestorations and applyContentEditorialRestoration",
+      "collectActiveQuestionBanks generates caderno banks and filters by activity state",
+      "scripts/generate-runtime-question-banks.mjs writes data/questions/runtime-active-banks.json",
+      "lib/question-banks.js consumes runtime-active-banks.json; SIMULADO PSCPP uses separate pscpp-exam-bank"
+    ],
+    "canonical_modified": false,
+    "catalog_modified": false,
+    "simulado_pscpp_modified": false,
+    "user_data_modified": false,
+    "history_or_activity_modified": false,
+    "quarantine_reactivated": false,
+    "branch_head_before_checkpoint_refresh": "6e5c70943b02ab7d70946f3cb59fb276adc3db2f",
+    "pr_state": "open draft; no merge"
+  },
+  "prs": {
+    "402": "open; requires restoration-path/hash reconciliation",
+    "404": "open; competing restoration path",
+    "405": "closed unmerged; duplicate with merged PR379",
+    "406": "open draft; contains lots 160 and 161"
+  },
+  "tests": {
+    "audit_main_question_banks": "SUCCESS; run 47389992941",
+    "full_question_bank_audit": "SUCCESS; run 47389994199",
+    "ci": "FAILURE; run 47389993466; validate job failed at Complete assertion stems and shared component regression: ANV-0006 options hash actual 6851ac73729f9fba2729b6a493534e40acdc19a5f83ef9408943a46460cc811f vs expected 14b37be7dffcce990bed8f600c47de482e012ee7eb0e7d510d4a068326940454. Main reference run 47036549408 had the same ANV-0006 mismatch; classify as pre-existing, not regression. Do not change test to force pass.",
+    "runtime_filters_http_smoke": "Runtime bank generation completed in CI (12157 caderno questions generated); subsequent complete-stem assertion failed and skipped remaining validation/build/HTTP smoke. Static serving chain verified in lib/question-banks-source.js, lib/question-restorations.js, scripts/generate-runtime-question-banks.mjs and lib/question-banks.js. Runtime filters and HTTP smoke remain pending.",
+    "baseline_note": "Previous HEAD CI failed at ANV-0006; same failure existed in main reference run 47036549408. Current HEAD not yet concluded.",
+    "baseline": "The ANV-0006 hash mismatch is identical to main reference run 47036549408; no evidence attributes it to MAN-1055 or lot 161."
+  },
+  "deployment": {
+    "preview": {
+      "id": "dpl_9nBEDsjTFSZpcbV66VjDFCT5MhNR",
+      "sha": "a3ffa7de52f1ccdff998588c319b8888783121c2",
+      "state": "QUEUED",
+      "inspector_url": "https://vercel.com/estibordo/estibordo-pscpp/9nBEDsjTFSZpcbV66VjDFCT5MhNR"
+    },
+    "production": {
+      "id": "dpl_HkzNv6SxobosrpxCDTcK6Y57fgfX",
+      "sha": "b3db0c3ddda46c7deb87ae239a0ef33f848c8341",
+      "state": "READY"
+    },
+    "corrections_published": false
+  },
+  "next_batch": "Continue Manobrabilidade with MAN-1056; reconcile PRs #402 and #404 against #406 and do not duplicate MAN-1036–1055. Wait for CI and Vercel preview, then validate runtime, filters, served content and HTTP smoke. Do not move to Navegação em Águas Restritas until Manobrabilidade is complete, integrated and production verified.",
+  "queue_complete": false,
+  "automation_should_pause": false
+}

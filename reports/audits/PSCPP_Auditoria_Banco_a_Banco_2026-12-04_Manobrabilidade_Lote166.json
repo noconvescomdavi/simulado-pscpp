@@ -1,0 +1,91 @@
+{
+  "checkpoint_prefix": "PSCPP_Auditoria_Banco_a_Banco",
+  "schema_version": 1,
+  "created_at": "2026-12-04T19:38:22-03:00",
+  "bank": "Manobrabilidade",
+  "lot": 166,
+  "main": {
+    "ref": "main",
+    "sha": "b3db0c3ddda46c7deb87ae239a0ef33f848c8341",
+    "canonical_bank_path": "data/questions/manobrabilidade.json",
+    "canonical_bank_blob_sha": "7d91a960b5901e1595e723d0382ddd3693616a62",
+    "canonical_records": 4089,
+    "catalog_path": "reports/bibliography-catalog.json",
+    "catalog_blob_sha": "2ac17757ee52cc2c9b36156f2b07f9692c5d3744",
+    "loader_blob_sha": "a337a1ae"
+  },
+  "branch": {
+    "name": "audit/manobrabilidade-condicoes-ensaios-lote160-20261204",
+    "pr": 406,
+    "url": "https://github.com/noconvescomdavi/simulado-pscpp/pull/406",
+    "previous_checkpoint_commit": "0aae9682d73e712a981b40ec0c2ccad3911f93ab",
+    "lot166_override_commit": "016f778dc05d5a3b223c418e56d78c6b214513bc",
+    "loader_commit": "a7070c6649929ddf6b08711bab2c8cd62ca0a5bd",
+    "loader_blob_sha": "84b862d5b6c85cbceb38d74cc5da8cbcad72f05c",
+    "status": "open; no review submissions or inline review threads returned"
+  },
+  "reviewed": [
+    {
+      "id": "MAN-1060",
+      "canonical_version": "main:b3db0c3d; bank blob 7d91a960",
+      "status": "corrigida na branch; revisão individual da fonte concluída",
+      "answer_before": "E",
+      "answer_after": "E",
+      "source": "Larsson & Raven, Ship Resistance and Flow, SNAME 2010, first printing, Chapter 3 §3.3.1 printed pp.11–12 and §3.3.2 printed p.12",
+      "evidence": "PDF da Biblioteca file_00000000511c820ea31acd96d6b1771c, PDF pages 28–29. §3.3.2 states that for a smaller geometrically similar model in the same fluid, speed required for equal Froude is lower, while speed required for equal Reynolds and Weber is higher; only one of the similarity requirements can be satisfied in conventional model testing. Practical resistance-test choice is to satisfy Froude and correct main Reynolds errors.",
+      "defect": "Generic contextual stem, implausible alternatives and imprecise locator Chapters 1–8.",
+      "correction": "Specific question on why Reynolds and Froude cannot both be matched; five plausible alternatives; E remains unique; explanation identifies speed-direction conflict and practical Froude scaling.",
+      "duplicate_check": "Not completed against all semantic neighbors; remains pending."
+    }
+  ],
+  "files": {
+    "override_path": "data/question-restorations/manobrabilidade-fontes-lote-166.json",
+    "override_commit": "016f778dc05d5a3b223c418e56d78c6b214513bc",
+    "loader_path": "lib/question-restorations.js",
+    "loader_blob_sha": "84b862d5b6c85cbceb38d74cc5da8cbcad72f05c"
+  },
+  "tests": {
+    "lot165_audit_main": "success run 47430974811",
+    "lot165_full_bank_audit": "success run 47430974878",
+    "lot165_ci": "failure run 47430974973",
+    "lot165_ci_failure": "test:notebook-complete-stems -> test-notebook-complete-stems.mjs:126; Options changed ANV-0006; actual hash 6851ac73729f9fba2729b6a493534e40acdc19a5f83ef9408943a46460cc811f; expected 14b37be7dffcce990bed8f600c47de482e012ee7eb0e7d510d4a068326940454",
+    "lot165_generation": "PSCPP runtime 1515 questions, 254 official source-faithful; caderno runtime 12157 questions; complete-stem audit 13672 audited, 585 corrected, remaining incomplete 0; failure occurs in notebook-specific complete-stems assertion after generation",
+    "lot166_ci": "FAILURE run 47440265738; same failure signature as lot165: test-notebook-complete-stems.mjs:126, Options changed ANV-0006; actual 6851ac73729f9fba2729b6a493534e40acdc19a5f83ef9408943a46460cc811f; expected 14b37be7dffcce990bed8f600c47de482e012ee7eb0e7d510d4a068326940454. The CI failure is in the separate notebook/Simulado assertion; no change to Simulado PSCPP source was made. Full and main-bank audits passed.",
+    "runtime_filters_http_smoke": "not independently executed; pending"
+  },
+  "deployment": {
+    "previous_head_preview": {
+      "id": "dpl_588NaEe6WSzUkKZnL9V4ND5iCH8H",
+      "sha": "0aae9682d73e712a981b40ec0c2ccad3911f93ab",
+      "state": "READY"
+    },
+    "lot166_override": {
+      "id": "dpl_BgKfhXFW5JRaRiqxTut6inkj8aFN",
+      "sha": "016f778dc05d5a3b223c418e56d78c6b214513bc",
+      "state": "BUILDING"
+    },
+    "lot166_loader": "QUEUED dpl_DH4wh6e6ejnEZGRLjVATx2zweow7 for b08eb519036d87e97d28e510e32febbd745bc7e9; rechecked and still queued",
+    "production_main_sha": "b3db0c3ddda46c7deb87ae239a0ef33f848c8341",
+    "production_contains_lot166": false
+  },
+  "library_checkpoint": {
+    "latest_found": "PSCPP_Auditoria_Banco_a_Banco_2026-11-30_Manobrabilidade_Lote125.json",
+    "latest_lot160_to_165_checkpoint_not_found_as_library_document": true,
+    "storage_limit_error_from_prior_attempts": "library_storage_limit_exceeded",
+    "retry_required": true,
+    "upload_attempt": "failed library_storage_limit_exceeded; local JSON retained at /mnt/data/PSCPP_Auditoria_Banco_a_Banco_2026-12-04_Manobrabilidade_Lote166.json"
+  },
+  "scope_preservation": {
+    "canonical_bank_modified": false,
+    "simulado_pscpp_separate_bank_modified": false,
+    "user_data_modified": false,
+    "history_modified": false,
+    "activity_states_modified": false,
+    "quarantine_reactivated": false
+  },
+  "next": {
+    "bank": "Manobrabilidade",
+    "lot": 167,
+    "first_action": "check run 47440265738 and Vercel deployments for a7070c6649929ddf6b08711bab2c8cd62ca0a5bd; then reconcile PRs #402/#404/#406; review MAN-1061 only after deployment/checks status is recorded"
+  }
+}
