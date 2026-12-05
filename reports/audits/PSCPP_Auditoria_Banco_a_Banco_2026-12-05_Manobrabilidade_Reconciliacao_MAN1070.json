@@ -1,0 +1,101 @@
+{
+  "schema": "pscpp-bank-audit-checkpoint/v1",
+  "created_at": "2026-12-05T16:40:08-03:00",
+  "subject": "Manobrabilidade",
+  "status": "IN_PROGRESS_NOT_HOMOLOGATED",
+  "baseline": {
+    "branch": "main",
+    "commit": "b3db0c3ddda46c7deb87ae239a0ef33f848c8341",
+    "canonical_bank": "data/questions/manobrabilidade.json",
+    "canonical_blob_sha": "7d91a960b5901e1595e723d0382ddd3693616a62",
+    "record_count": 4089,
+    "catalog": "reports/bibliography-catalog.json",
+    "catalog_blob_sha": "2ac17757ee52cc2c9b36156f2f07f9692c5d3744",
+    "loader": "lib/question-restorations.js",
+    "loader_blob_sha": "a337a1ae264aec158c7e7926e7f331070b40e4a4",
+    "runtime_source": "lib/question-banks-source.js",
+    "runtime_source_blob_sha": "3557d2ebd8c5f6e6b17a68b9bb5d4deacb1a27ed"
+  },
+  "reconciliation": {
+    "prior_claims_rejected": [
+      "O arquivo data/question-restorations/manobrabilidade-fontes-lote-177.json não existe na main (GitHub 404).",
+      "O loader atual não importa lote 177; os imports e mapas de restaurações de fontes de Manobrabilidade identificados vão até lote 138.",
+      "O checkpoint GitHub alegado como Lote 186 não existe no caminho reports/audits/PSCPP_Auditoria_Banco_a_Banco_2026-12-05_Manobrabilidade_Lote186.json na main (404).",
+      "Não há evidência verificável nesta execução para os commits/deployments e resultados de CI atribuídos aos lotes 182–186."
+    ],
+    "library_checkpoint_search": "Busca por prefixo PSCPP_Auditoria_Banco_a_Banco não encontrou checkpoint correspondente; retornou documentos históricos de outubro de 2026, incluindo BLOCO 187/188, sem vínculo com os lotes 182–186."
+  },
+  "individual_review": {
+    "id": "MAN-1070",
+    "canonical_status": "present_in_canonical_bank",
+    "canonical_hash_context": "bank blob 7d91a960b5901e1595e723d0382ddd3693616a62",
+    "answer_key": "E",
+    "taxonomy": {
+      "bibliography_id": "pna-v2",
+      "chapter_id": "pna-v2::ch6-s10",
+      "topic_id": "I-pna-v2-ch6-s10-2-6-passo-controlavel",
+      "topic": "Passo controlável"
+    },
+    "primary_source": "Lewis (ed.), Principles of Naval Architecture, Volume II, Second Revision, 1988, Chapter VI §10",
+    "evidence": [
+      {
+        "printed_pages": "226",
+        "pdf_page": 235,
+        "claim": "Jet propulsion uses an impeller/pump inside the hull, accelerates water and discharges it astern as a jet."
+      },
+      {
+        "printed_pages": "227",
+        "pdf_page": 236,
+        "claim": "Intake losses may reduce water velocity nearly to rest relative to the ship; the impeller then supplies full acceleration; pumping, intake and duct losses reduce overall efficiency."
+      },
+      {
+        "printed_pages": "228",
+        "pdf_page": 237,
+        "claim": "Further disadvantages and maneuvering applications of jet propulsion."
+      },
+      {
+        "printed_pages": "230-231",
+        "pdf_pages": "239-240",
+        "claim": "§10.6 defines controllable-pitch propellers and states pitch can be changed/reversed while running; reversal may be obtained without reversing engine rotation."
+      },
+      {
+        "printed_pages": "231-232",
+        "pdf_pages": "240-241",
+        "claim": "§10.7 defines tandem propellers as multiple propellers on the same shaft, trailing in the same direction; contrarotating propellers recover rotational energy from the forward propeller's race."
+      }
+    ],
+    "assessment": "The five-option structure yields E if I and II are true and III and IV false. Source supports I, II, and the falsity of III/IV. The current explanation is inadequate because it does not analyze the four assertions. The item is cross-topic while taxonomy is narrowly 'Passo controlável'; the locator is an imprecise multi-section range. Editorial correction and taxonomy decision remain pending, not applied.",
+    "missing_dependencies": [
+      "No source evidence for the stated benchmark/provenance from PSCPP/DPC 2006, 2008, 2011, 2012 and 2023 was recovered.",
+      "No global semantic duplicate check against MAN-112, MAN-114, MAN-115, MAN-117 and current bank was run.",
+      "No runtime build, student-facing payload, filter test, HTTP smoke, or production deployment was executed."
+    ]
+  },
+  "issue": "https://github.com/noconvescomdavi/simulado-pscpp/issues/200",
+  "issue_assessment": "Issue #200 records MAN-1064–1073 as structural triage only and explicitly leaves MAN-1070 without bibliographic homologation.",
+  "ci": {
+    "commit": "89e1bb418acf93739fd2207a010ce3b51d566557",
+    "runs": [
+      {
+        "name": "Full Question Bank Audit",
+        "id": 47549461239,
+        "conclusion": "success"
+      },
+      {
+        "name": "Audit Main Question Banks",
+        "id": 47549461267,
+        "conclusion": "success"
+      },
+      {
+        "name": "CI",
+        "id": 47549461296,
+        "conclusion": "failure"
+      }
+    ],
+    "failure": "ANV-0006; identical obtained/expected hashes were previously reported against baseline, but this run did not independently retrieve the baseline job logs; do not mark CI green."
+  },
+  "pr_status": "Open Manobrabilidade PRs were found, including a combined lots 160–177 proposal and an individual MAN-1036–1052 proposal; no merge was performed. Their exact PR numbers/review states were not reconciled in this run.",
+  "production_status": "No new production deployment was verified in this run. Do not infer READY from prior assistant messages.",
+  "changes_applied": [],
+  "next_batch": "Complete editorial rewrite of MAN-1070 with individual explanation for I–IV, decide broader topic taxonomy within ch6-s10, verify exact historical provenance and semantic duplication, then test generated runtime and filters before creating/updating a review PR."
+}
