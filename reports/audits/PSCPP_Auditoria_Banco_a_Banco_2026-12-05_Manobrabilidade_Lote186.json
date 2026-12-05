@@ -1,0 +1,142 @@
+{
+  "checkpoint_prefix": "PSCPP_Auditoria_Banco_a_Banco",
+  "bank": "Manobrabilidade",
+  "batch": 186,
+  "execution_date": "2026-12-05",
+  "branch": "audit/manobrabilidade-condicoes-ensaios-lote160-20261204",
+  "branch_head_before_checkpoint": "f254125f36e2a6d19149ddff972eed9dcd1ccebf",
+  "main_sha": "b3db0c3ddda46c7deb87ae239a0ef33f848c8341",
+  "baseline": {
+    "canonical_bank_path": "data/questions/manobrabilidade.json",
+    "canonical_bank_blob_sha": "7d91a960b5901e1595e723d0382ddd3693616a62",
+    "canonical_records": 4089,
+    "catalog_path": "reports/bibliography-catalog.json",
+    "catalog_blob_sha": "2ac17757ee52cc2c9b36156f2f07f9692c5d3744",
+    "restoration_path": "data/question-restorations/manobrabilidade-fontes-lote-177.json",
+    "restoration_blob_sha": "bed22cd3662ce350ecfa7d73b1ea36098972ec22",
+    "loader_path": "lib/question-restorations.js",
+    "loader_blob_sha": "52d0eba11f8ccfe61b1195132fef8bf2335c9733",
+    "assembly_path": "lib/question-banks-source.js",
+    "assembly_blob_sha": "3557d2ebd8c5f6e6b17a68b9bb5d4deacb1a27ed"
+  },
+  "reviewed_ids": {
+    "current_execution": [
+      "MAN-1070"
+    ],
+    "technically_rechecked": [
+      "MAN-1070 — nova leitura de páginas PDF 235–237, inclusive p.227"
+    ],
+    "newly_corrected": [
+      "MAN-1070 — invariante documental corrigido: topic_code não foi preservado"
+    ],
+    "cumulative_question_corrections": [
+      "MAN-1070 — restauração editorial lote 177; não recontada como nova correção de questão"
+    ],
+    "pending": [
+      "MAN-1070 runtime gerado",
+      "MAN-1070 filtros e conteúdo HTTP/E2E",
+      "validação matemática dos termos/equações p.227 (OCR perdeu símbolos)",
+      "vínculo histórico com prova",
+      "ANV-0006 CI completo",
+      "MAN-1071 em diante"
+    ]
+  },
+  "evidence": {
+    "id": "MAN-1070",
+    "canonical_main": {
+      "topic_code": "PSCPP.REF.AST.0001",
+      "topic": "Passo controlável",
+      "taxonomy_topic_id": "I-pna-v2-ch6-s10-2-6-passo-controlavel",
+      "question_type": "Assertivas I–IV",
+      "correct_answer": "E"
+    },
+    "restoration_override": {
+      "topic_code": "2.6",
+      "topic": "Propulsão a jato",
+      "taxonomy_topic_id": "I-pna-v2-ch6-s10-2-6-propulsao-a-jato",
+      "question_type": "Múltipla escolha contextualizada",
+      "correct_answer": "E"
+    },
+    "verified_loader_behavior": "applyContentEditorialRestoration spreads auditedEdit after canonical question, so override topic_code 2.6 replaces canonical PSCPP.REF.AST.0001; module remains equal. The earlier invariant claiming topic_code preserved was factually wrong.",
+    "source": "LEWIS, Edward V. (ed.), Principles of Naval Architecture, Volume II, Second Revision (third edition), first printing November 1988.",
+    "locator": "Chapter VI — Propulsion, §10.2 — Jet Propulsion, printed pp.226–228 / PDF pp.235–237.",
+    "page_review": "PDF page 235 (printed 226) describes impeller and jet. PDF page 236 (printed 227) states intake water may be brought almost to rest relative to ship; impeller then supplies full acceleration from zero and additional kinetic energy; pump and intake/duct friction losses reduce overall efficiency. PDF page 237 continues disadvantages/advantages.",
+    "answer": "E",
+    "alternatives": "A–D contradict the intake-loss mechanism or its effect; E is consistent with the text. Conceptual single-answer review retained.",
+    "limitations": "OCR/text extraction omits mathematical symbols and terms around equations on printed p.227; formula-level numerical verification remains open. Historical-exam linkage unverified.",
+    "duplicate_check": [
+      "MAN-112",
+      "MAN-114",
+      "MAN-115",
+      "MAN-117"
+    ],
+    "status": "CONCEPTUAL_PRIMARY_SOURCE_RECHECKED; METADATA_INVARIANT_CORRECTED; RUNTIME_PENDING"
+  },
+  "implementation": {
+    "commit": "f254125f36e2a6d19149ddff972eed9dcd1ccebf",
+    "file": "data/question-restorations/manobrabilidade-fontes-lote-177.json",
+    "change": "invariants now state module preserved, topic_code changed from canonical PSCPP.REF.AST.0001 to override 2.6, and taxonomy/topic_id changed from passo-controlavel to propulsao-a-jato.",
+    "canonical_bank_changed": false,
+    "catalog_changed": false,
+    "separate_simulado_bank_changed": false,
+    "user_data_changed": false,
+    "history_or_activity_states_changed": false,
+    "quarantined_questions_reactivated": false
+  },
+  "tests": {
+    "latest_known_ci": {
+      "run": 47549461296,
+      "status": "failure",
+      "failed_step": "Complete assertion stems and shared component regression",
+      "failed_id": "ANV-0006",
+      "actual_hash": "6851ac73729f9fba2729b6a493534e40acdc19a5f83ef9408943a46460cc811f",
+      "expected_hash": "14b37be7dffcce990bed8f600c47de482e012ee7eb0e7d510d4a068326940454"
+    },
+    "baseline": {
+      "run": 47036549408,
+      "status": "failure",
+      "same_id_and_hashes": true
+    },
+    "audit_main": {
+      "run": 47549461267,
+      "status": "success"
+    },
+    "full_audit": {
+      "run": 47549461239,
+      "status": "success"
+    },
+    "new_commit_checks": "pending lookup",
+    "runtime_filters_build_http_smoke": "not completed"
+  },
+  "pull_request": {
+    "number": 406,
+    "state": "open",
+    "draft": true,
+    "base": "main",
+    "previous_head": "89e1bb418acf93739fd2207a010ce3b51d566557",
+    "new_commit": "f254125f36e2a6d19149ddff972eed9dcd1ccebf",
+    "merge": "not authorized; CI and runtime/filter/HTTP gates unresolved; PR overlaps #402 and #404"
+  },
+  "deployment": {
+    "latest_verified_preview": {
+      "id": "dpl_DvHCMkb5bWST3qQyvGw8qbqvKjpS",
+      "sha": "89e1bb418acf93739fd2207a010ce3b51d566557",
+      "state": "READY",
+      "url": "https://estibordo-pscpp-g29japjh5-estibordo.vercel.app"
+    },
+    "new_commit_preview": "pending",
+    "production": {
+      "sha": "b3db0c3ddda46c7deb87ae239a0ef33f848c8341",
+      "state": "READY",
+      "includes_MAN1070_override": false
+    },
+    "student_facing_http_inspection": false
+  },
+  "library": {
+    "exact_prefix_search": "No checkpoint with prefix surfaced in Library search.",
+    "recursive_listing": "No matching PSCPP_Auditoria_Banco_a_Banco files surfaced in latest recursive listing.",
+    "durable_checkpoint": "This JSON is being committed in the GitHub audit branch.",
+    "library_upload": "Not available in this run; prior runs documented library_storage_limit_exceeded."
+  },
+  "next_batch": "Continue only Manobrabilidade. Inspect generated runtime payload and filters for MAN-1070; validate student-facing HTTP/E2E; resolve ANV-0006 without weakening assertions; reconcile PRs #402/#404/#406. Do not start MAN-1071 until MAN-1070 is fully homologated."
+}
