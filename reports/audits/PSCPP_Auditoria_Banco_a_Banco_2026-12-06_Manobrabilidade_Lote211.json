@@ -13,7 +13,7 @@
   "branch": {
     "name": "audit/manobrabilidade-condicoes-ensaios-lote160-20261204",
     "base": "main",
-    "head_sha": "1729e8a336a8e6b4cfe517a6b208cb28132b5b12",
+    "head_sha": "9b96f8dd026c8638fc4eda971760d749d22bc8da",
     "ahead_by": 139,
     "behind_by": 0,
     "loader_blob_sha": "9dca9081d0a0d88ba55faff1416ea161b14613b6",
@@ -53,7 +53,7 @@
     }
   },
   "implementation": {
-    "restoration_blob_sha": "criado no commit d8566797f984a9cb665204965ce74cc5eb5e5cda",
+    "restoration_blob_sha": "6844b9645bc3223b9822c17d0b06887525cf000b",
     "loader_commit": "1729e8a336a8e6b4cfe517a6b208cb28132b5b12",
     "loader_blob_sha": "9dca9081d0a0d88ba55faff1416ea161b14613b6",
     "served_layer": "auditedContentEdits.manobrabilidade",
@@ -69,7 +69,12 @@
     "baseline_main": {
       "ci": "FAILURE no run mais recente retornado; comparação exata da asserção ANV-0006 não reexecutada nesta rodada"
     },
-    "runtime_filters_http": "pendentes"
+    "runtime_filters_http": "pendentes",
+    "current_head_runs": {
+      "full_question_bank_audit": "SUCCESS",
+      "audit_main_question_banks": "IN_PROGRESS",
+      "ci": "IN_PROGRESS"
+    }
   },
   "pull_request": {
     "number": 406,
@@ -85,10 +90,22 @@
       "sha": "34d7fb57e46b40095d4301e63421c8e554a4c87f",
       "target": null
     },
-    "production_corrections": "não publicadas; nenhuma integração à main confirmada"
+    "production_corrections": "não publicadas; nenhuma integração à main confirmada",
+    "branch_preview_checkpoint_211": {
+      "deployment_id": "dpl_8hWzRpEzGxMRBaj4aDH8YsAj6A2J",
+      "state": "QUEUED",
+      "sha": "9b96f8dd026c8638fc4eda971760d749d22bc8da",
+      "target": null
+    },
+    "code_preview_lote211": {
+      "deployment_id": "dpl_AKwfeqik6MFpqTcPeVJSSy1N5jHW",
+      "state": "BUILDING",
+      "sha": "d8566797f984a9cb665204965ce74cc5eb5e5cda",
+      "target": null
+    }
   },
   "library": {
-    "search": "busca semântica não identificou checkpoint com prefixo PSCPP_Auditoria_Banco_a_Banco; tentativa de upload a seguir"
+    "search": "busca semântica na Biblioteca não encontrou checkpoint anterior; upload deste checkpoint recusado por library_storage_limit_exceeded"
   },
   "invariants": {
     "canonical_bank_modified": false,
