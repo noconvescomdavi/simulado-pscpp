@@ -1,0 +1,83 @@
+{
+  "batch": 200,
+  "subject": "manobrabilidade",
+  "status": "primary-source-verified-editorial-correction-awaiting-runtime-tests",
+  "questions": [
+    {
+      "id": "MAN-1090",
+      "question": "Na manobra de parada descrita em Principles of Naval Architecture, Volume III, Chapter IX, §10.3, o que se denomina head reach?",
+      "correct_answer": "E",
+      "options": [
+        {
+          "key": "A",
+          "text": "A distância total percorrida ao longo da trajetória, incluindo qualquer desvio lateral ou curva."
+        },
+        {
+          "key": "B",
+          "text": "A projeção transversal do deslocamento entre o início da manobra e a imobilização do navio."
+        },
+        {
+          "key": "C",
+          "text": "O intervalo de tempo entre a ordem de parada e o instante em que o navio fica sem seguimento."
+        },
+        {
+          "key": "D",
+          "text": "A distância longitudinal percorrida somente durante o período de reversão da máquina."
+        },
+        {
+          "key": "E",
+          "text": "A distância percorrida pelo navio na direção original de movimento até atingir a condição de parada."
+        }
+      ],
+      "explanation": "Lewis define head reach como a distância na direção original de movimento percorrida pelo navio ao parar. Ela é uma projeção longitudinal do deslocamento, distinta da distância total medida ao longo de uma trajetória curva e da projeção lateral (side reach). A seção também explica que a parada resulta da resistência do casco e do empuxo a ré, contrapostos à inércia do navio acrescida da massa adicionada longitudinal; a transição de empuxo avante para empuxo a ré não é instantânea.",
+      "source": {
+        "author": "LEWIS, Edward V. (ed.)",
+        "title": "Principles of Naval Architecture, Volume III — Motions in Waves and Controllability",
+        "edition": "Second Revision, 3rd edition (1988/1989)",
+        "locator": "Chapter IX — Controllability, §10.3 Stopping Distances, printed p. 254 (PDF p. 263)"
+      },
+      "provenance": {
+        "method": "individual-primary-source-audit",
+        "evidence": "Biblioteca, arquivo 'Lewis E.V. Principles of Naval Architecture Second Revision. Volume III, 1988.pdf', PDF p. 263, página impressa 254. §10.3 afirma literalmente que a distância na direção original percorrida pelo navio ao parar é denominada head reach. O mesmo parágrafo distingue a distância ao longo da trajetória curva de suas projeções head reach e side reach.",
+        "catalog_mapping": "pna-v3::ch9-s10 — Chapter IX, Section 10: Accelerating, Stopping and Backing"
+      },
+      "taxonomy": {
+        "subject_id": "I",
+        "subject_slug": "manobrabilidade",
+        "bibliography_id": "pna-v3",
+        "chapter_id": "pna-v3::ch9-s10",
+        "topic_id": "I-pna-v3-ch9-s10-parada-head-reach",
+        "subtopic_id": null
+      },
+      "tracking": {
+        "subject_slug": "manobrabilidade",
+        "work": {
+          "id": "pna-v3",
+          "title": "LEWIS — Principles of Naval Architecture, Volume III",
+          "author": "LEWIS, Edward V. (ed.)"
+        },
+        "chapter": {
+          "id": "pna-v3::ch9-s10",
+          "number": "ch9-s10",
+          "title": "Chapter IX — Section 10: Accelerating, Stopping and Backing",
+          "label": "Chapter IX — Section 10: Accelerating, Stopping and Backing"
+        },
+        "section": "§10.3 — Stopping Distances",
+        "module": "4. Controlabilidade e padrões de manobrabilidade",
+        "topic": {
+          "id": "I-pna-v3-ch9-s10-parada-head-reach",
+          "title": "Parada — head reach"
+        }
+      },
+      "tags": [
+        "Controlabilidade e padrões de manobrabilidade",
+        "Parada crash stop",
+        "head reach",
+        "parada",
+        "manobrabilidade",
+        "pna-v3",
+        "pna-v3::ch9-s10"
+      ]
+    }
+  ]
+}
