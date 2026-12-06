@@ -1,0 +1,46 @@
+{
+  "batch": 199,
+  "subject": "manobrabilidade",
+  "status": "primary-source-verified-editorial-reconstruction-awaiting-runtime-tests",
+  "questions": [
+    {
+      "id": "MAN-1088",
+      "question": "Após uma perturbação externa, qual condição distingue a estabilidade direcional (Case II) da estabilidade em linha reta ou dinâmica (Case I) no plano horizontal?",
+      "correct_answer": "C",
+      "options": [
+        {
+          "key": "A",
+          "text": "Na estabilidade direcional, o navio retorna necessariamente à mesma posição transversal sobre a superfície terrestre; na estabilidade em linha reta, não."
+        },
+        {
+          "key": "B",
+          "text": "Na estabilidade direcional, basta que a trajetória final volte a ser retilínea, ainda que sua direção seja diferente da inicial."
+        },
+        {
+          "key": "C",
+          "text": "Na estabilidade direcional, a trajetória final conserva tanto a característica retilínea quanto a direção da trajetória inicial; na estabilidade em linha reta, conserva-se apenas a característica retilínea."
+        },
+        {
+          "key": "D",
+          "text": "Na estabilidade direcional, o navio deixa de oscilar após a perturbação; essa ausência de oscilação é a única diferença em relação à estabilidade em linha reta."
+        },
+        {
+          "key": "E",
+          "text": "Na estabilidade direcional, o navio retorna obrigatoriamente ao ponto geográfico exato ocupado antes da perturbação."
+        }
+      ],
+      "explanation": "Lewis distingue os atributos preservados na trajetória final. No Case I (straight-line ou dynamic stability), após cessar a perturbação, a trajetória permanece retilínea, mas pode ter direção diferente. No Case II (directional stability), preservam-se a trajetória retilínea e também sua direção inicial. O retorno à mesma posição transversal corresponde ao Case IV (positional motion stability), não ao Case II. O Case III difere do II pelo comportamento não oscilatório, portanto a ausência de oscilação não define, isoladamente, estabilidade direcional.",
+      "source": {
+        "author": "LEWIS, Edward V. (ed.)",
+        "title": "Principles of Naval Architecture, Volume III",
+        "edition": "Second Revision, 1988",
+        "locator": "Chapter IX, §3.1 — Definitions of Motion Stability, printed pp. 195–196 (PDF pp. 204–205)"
+      },
+      "provenance": {
+        "method": "individual-source-audit",
+        "evidence": "Biblioteca, arquivo 'Lewis E.V. Principles of Naval Architecture Second Revision. Volume III, 1988.pdf', PDF pp. 204–205. PDF p.204 traz o título '3.1 Definitions of Motion Stability' e define Case I como straight-line/dynamic stability, preservando a característica retilínea mas não a direção; define Case II como directional stability, preservando também a direção inicial; e distingue Case IV como positional motion stability, que retorna à mesma posição transversal. PDF p.205 continua a seção e introduz §3.2. A numeração impressa visível nas páginas é 195–196.",
+        "catalog_mapping": "pna-v3::ch9-s3 — Chapter IX, Section 3: Motion Stability"
+      }
+    }
+  ]
+}
