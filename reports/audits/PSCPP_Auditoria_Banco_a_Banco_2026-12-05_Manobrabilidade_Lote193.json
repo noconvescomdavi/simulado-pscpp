@@ -1,0 +1,136 @@
+{
+  "checkpoint_prefix": "PSCPP_Auditoria_Banco_a_Banco",
+  "checkpoint": "Lote 193",
+  "date": "2026-12-05",
+  "bank": "Manobrabilidade",
+  "main_sha": "b3db0c3ddda46c7deb87ae239a0ef33f848c8341",
+  "canonical_bank": {
+    "path": "data/questions/manobrabilidade.json",
+    "blob_sha": "7d91a960b5901e1595e723d0382ddd3693616a62",
+    "records": 4089
+  },
+  "catalog": {
+    "path": "reports/bibliography-catalog.json",
+    "blob_sha": "2ac17757ee52cc2c9b36156f2f07f9692c5d3744"
+  },
+  "branch": "audit/manobrabilidade-condicoes-ensaios-lote160-20261204",
+  "prior_checkpoint": "reports/audits/PSCPP_Auditoria_Banco_a_Banco_2026-12-05_Manobrabilidade_Lote192.json",
+  "branch_head_at_start": "fe627b226e1cc94442a58e86c58154fef38eca19",
+  "loader": {
+    "path": "lib/question-restorations.js",
+    "blob_sha": "fetched-current-branch",
+    "restoration_177_imported": true,
+    "restoration_path": "data/question-restorations/manobrabilidade-fontes-lote-177.json"
+  },
+  "reviewed": {
+    "MAN-1070": {
+      "status": "prior individual review retained; restoration only on audit branch; runtime and filters not verified",
+      "answer": "E",
+      "restoration_hash": "bed22cd3662ce350ecfa7d73b1ea36098972ec22"
+    },
+    "MAN-1071": {
+      "status": "not approved; no edit",
+      "answer": "A",
+      "evidence": "Library artifact PSCPP_BLOCO_124_SEGUNDA_PASSAGEM_ESTEIRA_CAVITACAO_LEWIS_20261027_RELATORIO.txt, section 3; same report confirms proposition-level redundancy counts",
+      "literal_duplicate_map": {
+        "I": [
+          "MAN-314/A",
+          "MAN-685/I",
+          "MAN-685/IV",
+          "MAN-950/B",
+          "MAN-951/II",
+          "MAN-1071/I",
+          "MAN-3917/E"
+        ],
+        "II": [
+          "MAN-315/C",
+          "MAN-685/III",
+          "MAN-950/D",
+          "MAN-1071/II",
+          "MAN-3917/D"
+        ],
+        "III": [
+          "MAN-314/B",
+          "MAN-3917/C"
+        ],
+        "IV": [
+          "MAN-315/A",
+          "MAN-1071/IV"
+        ]
+      },
+      "distinct_external_ids": 7,
+      "total_directed_matches": 16,
+      "decision": "Retain A as defensible V-V-F-F sequence but reject unchanged for repeated proposition content and weak distractor; prior report's MAN-686 is closely related and already has a quantitative rewrite proposal, but no applied change."
+    },
+    "MAN-314": {
+      "status": "main canonical item; its option A duplicates MAN-1071/I"
+    },
+    "MAN-315": {
+      "status": "main canonical item; its option C duplicates MAN-1071/II"
+    },
+    "MAN-685": {
+      "status": "main canonical item; repeats the wake statement twice and thrust-deduction statement"
+    },
+    "MAN-950": {
+      "status": "main canonical item; repeats wake and thrust-deduction propositions; stem has duplicated boilerplate and repeated scenario phrases"
+    },
+    "MAN-951": {
+      "status": "main canonical item; repeats wake proposition and has generic justification"
+    },
+    "MAN-3917": {
+      "status": "main canonical item; repeats wake and thrust-deduction statements; stem has duplicated boilerplate"
+    }
+  },
+  "library_evidence": {
+    "file": "PSCPP_BLOCO_124_SEGUNDA_PASSAGEM_ESTEIRA_CAVITACAO_LEWIS_20261027_RELATORIO.txt",
+    "file_id": "file_00000000fea081f6b5b4d4d1c1d948a2",
+    "source_pdf": "Lewis E.V. Principles of Naval Architecture Second Revision, Volume II, 1988.pdf",
+    "file_id_source": "file_00000000ef94820e8f9ae0718efd9071",
+    "read_pages": "PDF 163-171; printed pp.154-162"
+  },
+  "tests": {
+    "sha": "fe627b226e1cc94442a58e86c58154fef38eca19",
+    "audit_main_question_banks": "SUCCESS",
+    "full_question_bank_audit": "SUCCESS",
+    "ci": "FAILURE",
+    "ci_run": 47594479983,
+    "failed_step": "Complete assertion stems and shared component regression",
+    "baseline_failure": "previously documented on main baseline; no evidence this run introduced it"
+  },
+  "vercel": {
+    "preview": {
+      "deployment": "dpl_DdCXwmKUWSD2sZPs1zp2PUKz7fuB",
+      "state": "READY",
+      "sha": "fe627b226e1cc94442a58e86c58154fef38eca19",
+      "url": "https://estibordo-pscpp-43v0191z8-estibordo.vercel.app"
+    },
+    "production": {
+      "deployment": "dpl_HkzNv6SxobosrpxCDTcK6Y57fgfX",
+      "state": "READY",
+      "sha": "b3db0c3ddda46c7deb87ae239a0ef33f848c8341",
+      "includes_branch_changes": false
+    }
+  },
+  "pr": {
+    "number": 406,
+    "state": "OPEN",
+    "draft": true,
+    "head_at_start": "72cf7418134e98019d4d4e56c31b301b46fe8ea0",
+    "base": "b3db0c3ddda46c7deb87ae239a0ef33f848c8341"
+  },
+  "actions": {
+    "canonical_bank_changed": false,
+    "restoration_changed": false,
+    "merge": false,
+    "user_data_changed": false,
+    "quarantine_reactivation": false
+  },
+  "next": [
+    "Do not repeat MAN-1071/Block124 source analysis; reconcile its directed-duplicate matrix and earlier MAN-686 proposal.",
+    "Compare MAN-950/MAN-951/MAN-3917 in full against MAN-314/315/685 and check if they are already in restoration/override layers.",
+    "Finish runtime/filter/HTTP validation for MAN-1070 restoration.",
+    "Investigate CI failure without weakening assertions; reconcile PRs #399/#402/#404/#406.",
+    "Only after Manobrabilidade is technically complete proceed to NAR."
+  ],
+  "library_checkpoint_status": "Could not locate a newer PSCPP_Auditoria_Banco_a_Banco file in Library; previous attempts reported storage limit. This run did not delete or replace Library files."
+}
