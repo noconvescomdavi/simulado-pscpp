@@ -20,7 +20,8 @@
     "base_sha": "b3db0c3ddda46c7deb87ae239a0ef33f848c8341",
     "code_commit": "8de21e22d3c3c14b2e01a058e831787b88a10082",
     "restoration_path": "data/question-restorations/manobrabilidade-fontes-lote-209.json",
-    "restoration_blob_sha": "pending-reread"
+    "restoration_blob_sha": "pending-reread",
+    "head_after_checkpoint": "fe80fd6bed107677c469570ef7ba3a033d454594"
   },
   "reviewed": {
     "MAN-1096": {
@@ -45,32 +46,43 @@
     "MAN1088_to_1092": "earlier overrides reported present on branch; served runtime not verified"
   },
   "tests": {
-    "restoration_json": "created; reread and parse pending",
-    "loader": "updated; import and map insertion performed; reread pending",
-    "full_question_bank_audit": "not yet run for new code commit",
-    "audit_main_question_banks": "not yet run for new code commit",
-    "ci": "not yet run for new code commit; prior ANV-0006 baseline failure must be independently reconciled",
+    "restoration_json": "SUCCESS — reread; one record MAN-1096, five distinct keys A–E, answer C",
+    "loader": "SUCCESS — reread confirms lot209 import and inclusion in auditedContentEdits.manobrabilidade",
+    "full_question_bank_audit": "SUCCESS — run 47699224059",
+    "audit_main_question_banks": "SUCCESS — run 47699224020",
+    "ci": "IN_PROGRESS — run 47699224098, job validate; assertion step Complete assertion stems and shared component regression still running; downstream semantic/runtime/build/HTTP smoke steps pending",
     "runtime_filters_http_smoke": "not run"
   },
   "pr": {
     "number": 406,
     "state": "open",
     "draft": true,
-    "merge": "not performed"
+    "mergeable": true,
+    "head_sha": "fe80fd6bed107677c469570ef7ba3a033d454594",
+    "ahead_by": 137,
+    "behind_by": 0,
+    "merge": "not performed; required CI/runtime gates incomplete"
   },
   "vercel": {
-    "preview": "not yet checked for code commit",
-    "production": "not merged; main SHA b3db0c3 remains published version"
+    "preview": {
+      "state": "QUEUED",
+      "deployment_id": "dpl_FPfa874vgkAjp7q5Msfzj6DWjRvS",
+      "sha": "8de21e22d3c3c14b2e01a058e831787b88a10082",
+      "url": "https://estibordo-pscpp-71fbox7o1-estibordo.vercel.app"
+    },
+    "production": {
+      "state": "not merged; production remains on main SHA b3db0c3ddda46c7deb87ae239a0ef33f848c8341"
+    }
   },
   "library": {
     "latest_checkpoint_search": "no exact PSCPP checkpoint returned by semantic search; earlier Library metadata listing found none",
     "durable_checkpoint": "GitHub repository file"
   },
   "next_batch": [
-    "Re-read lot209 JSON and loader at current branch HEAD; verify exactly one MAN-1096 override is assembled.",
-    "Check workflows for code commit and current Vercel preview.",
-    "Resolve test gates and baseline ANV-0006; do not call runtime approved if downstream tests skipped.",
-    "Continue Manobrabilidade; next individual item MAN-1097 only after source and overlap review."
+    "Resume CI run 47699224098 and inspect exact ANV-0006 result against baseline main.",
+    "Follow Vercel preview deployment dpl_FPfa874vgkAjp7q5Msfzj6DWjRvS for code SHA 8de21e22; validate actual runtime content and filters after READY.",
+    "Reconcile competing PRs #399, #402, #404 with #406 before merge.",
+    "Continue Manobrabilidade only; review MAN-1097 individually after source/overlap checks."
   ],
   "invariants": {
     "canonical_bank_modified": false,
