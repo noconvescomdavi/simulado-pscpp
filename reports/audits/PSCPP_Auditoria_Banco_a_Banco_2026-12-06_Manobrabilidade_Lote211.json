@@ -1,0 +1,108 @@
+{
+  "prefix": "PSCPP_Auditoria_Banco_a_Banco",
+  "date": "2026-12-06",
+  "execution": "lote-211",
+  "bank": "Manobrabilidade",
+  "main": {
+    "sha": "b3db0c3ddda46c7deb87ae239a0ef33f848c8341",
+    "canonical_path": "data/questions/manobrabilidade.json",
+    "canonical_blob_sha": "7d91a960b5901e1595e723d0382ddd3693616a62",
+    "count": 4089,
+    "loader_blob_sha": "a337a1ae264aec158c7e7926e7f331070b40e4a4"
+  },
+  "branch": {
+    "name": "audit/manobrabilidade-condicoes-ensaios-lote160-20261204",
+    "base": "main",
+    "head_sha": "1729e8a336a8e6b4cfe517a6b208cb28132b5b12",
+    "ahead_by": 139,
+    "behind_by": 0,
+    "loader_blob_sha": "9dca9081d0a0d88ba55faff1416ea161b14613b6",
+    "pr": 406
+  },
+  "canonical": {
+    "path": "data/questions/manobrabilidade.json",
+    "blob_sha": "7d91a960b5901e1595e723d0382ddd3693616a62",
+    "count": 4089,
+    "modified": false
+  },
+  "bibliography": {
+    "path": "data/study/bibliography.js",
+    "blob_sha": "e5ab2901f77987859aa4148b8b08189a508e7472",
+    "catalog_path": "reports/bibliography-catalog.json",
+    "catalog_blob_sha": "2ac17757ee52cc2c9b36156f2b07f9692c5d3744"
+  },
+  "records": {
+    "MAN-1094": {
+      "status": "correção lote 208 presente no override; referência Lewis PNA III §12.3 pp.271–272; runtime/filtros não homologados"
+    },
+    "MAN-1095": {
+      "status": "correção lote 207 presente no override; Lewis PNA III §13.2 pp.280–282; runtime/filtros não homologados"
+    },
+    "MAN-1096": {
+      "status": "correção lote 209 presente no override; Lewis PNA III §13.5 pp.290–291; gabarito A→C; runtime/filtros não homologados"
+    },
+    "MAN-1097": {
+      "status": "reconstruída no lote 211 com fonte primária direta Hensen, Tug Use in Port, 4ª ed. (2021), Chapter 6 §6.2.2, p.149 impressa / PDF p.162; gabarito B preservado; runtime/filtros pendentes",
+      "prior_issue": "localizador amplo e atribuição a Lewis PNA III sem evidência específica; a fonte diretamente lida é Hensen, obra presente em bibliography.js e bibliography-catalog.json como hensen-tug, Chapter 6",
+      "answer_before": "B",
+      "answer_after": "B",
+      "id_preserved": true,
+      "taxonomy": "hensen-tug::ch6",
+      "source_evidence": "PDF página 162 inspecionada visualmente e textualmente: Capítulo 6, §6.2.2; sucção lateral não uniforme ao longo do casco; resultante a ré de meia-nau; atração corporal para margem (bank suction) e guinada para longe (bow cushion); efeitos crescem com menor UKC e velocidade.",
+      "restoration_path": "data/question-restorations/manobrabilidade-fontes-lote-211.json"
+    }
+  },
+  "implementation": {
+    "restoration_blob_sha": "criado no commit d8566797f984a9cb665204965ce74cc5eb5e5cda",
+    "loader_commit": "1729e8a336a8e6b4cfe517a6b208cb28132b5b12",
+    "loader_blob_sha": "9dca9081d0a0d88ba55faff1416ea161b14613b6",
+    "served_layer": "auditedContentEdits.manobrabilidade",
+    "canonical_bank_modified": false
+  },
+  "tests": {
+    "current_head": "sem workflow runs retornados para 1729e8a no momento da consulta",
+    "prior_checkpoint_head": {
+      "full_question_bank_audit": "SUCCESS",
+      "audit_main_question_banks": "SUCCESS",
+      "ci": "FAILURE — ANV-0006"
+    },
+    "baseline_main": {
+      "ci": "FAILURE no run mais recente retornado; comparação exata da asserção ANV-0006 não reexecutada nesta rodada"
+    },
+    "runtime_filters_http": "pendentes"
+  },
+  "pull_request": {
+    "number": 406,
+    "state": "open",
+    "draft": true,
+    "merged": false,
+    "head_sha": "1729e8a336a8e6b4cfe517a6b208cb28132b5b12"
+  },
+  "production": {
+    "branch_preview_checkpoint_210": {
+      "deployment_id": "dpl_AxxMVhq3ebNe4UhhrkwpB5tE7v7i",
+      "state": "READY",
+      "sha": "34d7fb57e46b40095d4301e63421c8e554a4c87f",
+      "target": null
+    },
+    "production_corrections": "não publicadas; nenhuma integração à main confirmada"
+  },
+  "library": {
+    "search": "busca semântica não identificou checkpoint com prefixo PSCPP_Auditoria_Banco_a_Banco; tentativa de upload a seguir"
+  },
+  "invariants": {
+    "canonical_bank_modified": false,
+    "separate_simulado_bank_modified": false,
+    "user_data_modified": false,
+    "learner_history_modified": false,
+    "activity_states_modified": false,
+    "quarantine_reactivated": false
+  },
+  "next_batch": [
+    "Confirmar workflows e deployment para o novo head 1729e8a",
+    "Validar MAN-1097 no runtime e filtros/catálogo servido",
+    "Reconciliar PRs concorrentes #399, #402, #404 e #406",
+    "Reexecutar baseline CI para ANV-0006",
+    "Revisar individualmente o próximo ID pendente de Manobrabilidade após homologação do lote 211"
+  ]
+}
