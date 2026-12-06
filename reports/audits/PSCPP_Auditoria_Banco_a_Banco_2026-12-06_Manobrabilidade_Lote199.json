@@ -45,10 +45,13 @@
     "audit_main_question_banks": "SUCCESS em SHA anterior 2cd527f7; novo HEAD precisa rodar",
     "full_question_bank_audit": "SUCCESS em SHA anterior 2cd527f7; novo HEAD precisa rodar",
     "ci": "FAILURE no SHA anterior 2cd527f7, job validate, step Complete assertion stems and shared component regression; regressão vs main precisa ser comparada novamente no novo HEAD",
-    "runtime_filters_http_smoke": "não executados"
+    "runtime_filters_http_smoke": "não executados",
+    "CI": "FAILURE no run 47634645465; etapa Complete assertion stems and shared component regression, AssertionError Options changed: ANV-0006; actual hash 6851ac73729f9fba2729b6a493534e40acdc19a5f83ef9408943a46460cc811f versus expected 14b37be7dffcce990bed8f600c47de482e012ee7eb0e7d510d4a068326940454. Baseline main run 47036549408 reproduziu exatamente os mesmos hashes; falha preexistente, sem regressão atribuível a MAN-1088.",
+    "Audit_Main_Question_Banks": "SUCCESS no SHA fd3a143c58928fe854fb8982ef374f534187da9f (run 47634645424)",
+    "Full_Question_Bank_Audit": "SUCCESS no SHA fd3a143c58928fe854fb8982ef374f534187da9f (run 47634645428)"
   },
   "deployment": {
-    "preview": "READY anteriormente para SHA 2cd527f7; novo SHA ainda precisa de deployment próprio",
+    "preview": "BUILDING para fd3a143c58928fe854fb8982ef374f534187da9f, dpl_ERnuGanXRQzktwU1jiCyxxFuz39g; checksConclusion failed, aguardar estado terminal",
     "production": "READY somente para main b3db0c3; não contém MAN-1088/1089 dos PRs"
   },
   "invariants": [
