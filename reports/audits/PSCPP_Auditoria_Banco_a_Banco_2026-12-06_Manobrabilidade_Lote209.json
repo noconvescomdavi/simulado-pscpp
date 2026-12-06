@@ -1,0 +1,82 @@
+{
+  "prefix": "PSCPP_Auditoria_Banco_a_Banco",
+  "date": "2026-12-06",
+  "execution": "lote-209",
+  "bank": "Manobrabilidade",
+  "main": {
+    "sha": "b3db0c3ddda46c7deb87ae239a0ef33f848c8341",
+    "canonical_path": "data/questions/manobrabilidade.json",
+    "canonical_blob_sha": "7d91a960b5901e1595e723d0382ddd3693616a62",
+    "count": 4089,
+    "bibliography_path": "data/study/bibliography.js",
+    "bibliography_blob_sha": "e5ab2901f77987859aa4148b8b08189a508e7472",
+    "catalog_path": "reports/bibliography-catalog.json",
+    "catalog_blob_sha": "2ac17757ee52cc2c9b36156f2b07f9692c5d3744"
+  },
+  "audit_branch": {
+    "name": "audit/manobrabilidade-condicoes-ensaios-lote160-20261204",
+    "pr": 406,
+    "base": "main",
+    "base_sha": "b3db0c3ddda46c7deb87ae239a0ef33f848c8341",
+    "code_commit": "8de21e22d3c3c14b2e01a058e831787b88a10082",
+    "restoration_path": "data/question-restorations/manobrabilidade-fontes-lote-209.json",
+    "restoration_blob_sha": "pending-reread"
+  },
+  "reviewed": {
+    "MAN-1096": {
+      "status": "editorial-reconstruction-implemented-primary-source-text-verified-runtime-pending",
+      "answer_before": "A",
+      "answer_after": "C",
+      "id_preserved": true,
+      "source": "Lewis (ed.), Principles of Naval Architecture, Second Revision, Volume III; copyright 1989, First Printing November 1989",
+      "locator": "Chapter IX §13.5 Sinkage and Trim, printed pp.290–291; PDF p.299",
+      "evidence": "PDF p.299 directly inspected. Lewis defines sinkage as downward vertical displacement of ship CG, positive trim as bow-up rotation, and squat as resultant of sinkage and bow-up rotation. In discussion of Tuck's calculations for ships on channel centerline with vertical walls, text explicitly states finite narrow width has a much greater effect on sinkage than trim. It also notes sinkage dominates at subcritical Fn and trim at supercritical Fn; bottom clearance is crucial.",
+      "figures": "Fig.118 text discussion read; figure curves not independently digitized. No numeric values inferred.",
+      "finding": "Canonical stem is templated, explanation generic, locator cites nine broad sections. Rewritten to test the explicit finite-width comparison; answer C is uniquely supported by the cited text.",
+      "taxonomy": "pna-v3::ch9-s13 / I-pna-v3-ch9-s13-5-42-squat",
+      "catalog": "Exact catalog section ch9-s13 — Chapter IX Section 13: Vessel Waterway Interactions",
+      "served_layer": "restoration override via lib/question-restorations.js"
+    }
+  },
+  "previous": {
+    "MAN1093": "source and editorial correction recorded in lot206; runtime pending",
+    "MAN1094": "source and editorial correction recorded in lot208; runtime pending",
+    "MAN1095": "source and editorial correction recorded in lot207; runtime pending",
+    "MAN1088_to_1092": "earlier overrides reported present on branch; served runtime not verified"
+  },
+  "tests": {
+    "restoration_json": "created; reread and parse pending",
+    "loader": "updated; import and map insertion performed; reread pending",
+    "full_question_bank_audit": "not yet run for new code commit",
+    "audit_main_question_banks": "not yet run for new code commit",
+    "ci": "not yet run for new code commit; prior ANV-0006 baseline failure must be independently reconciled",
+    "runtime_filters_http_smoke": "not run"
+  },
+  "pr": {
+    "number": 406,
+    "state": "open",
+    "draft": true,
+    "merge": "not performed"
+  },
+  "vercel": {
+    "preview": "not yet checked for code commit",
+    "production": "not merged; main SHA b3db0c3 remains published version"
+  },
+  "library": {
+    "latest_checkpoint_search": "no exact PSCPP checkpoint returned by semantic search; earlier Library metadata listing found none",
+    "durable_checkpoint": "GitHub repository file"
+  },
+  "next_batch": [
+    "Re-read lot209 JSON and loader at current branch HEAD; verify exactly one MAN-1096 override is assembled.",
+    "Check workflows for code commit and current Vercel preview.",
+    "Resolve test gates and baseline ANV-0006; do not call runtime approved if downstream tests skipped.",
+    "Continue Manobrabilidade; next individual item MAN-1097 only after source and overlap review."
+  ],
+  "invariants": {
+    "canonical_bank_modified": false,
+    "separate_simulado_pscpp_bank_modified": false,
+    "user_data_modified": false,
+    "learner_history_or_activity_state_modified": false,
+    "quarantine_reactivated": false
+  }
+}
