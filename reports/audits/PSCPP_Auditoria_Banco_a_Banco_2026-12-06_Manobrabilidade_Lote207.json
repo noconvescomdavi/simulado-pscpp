@@ -17,7 +17,7 @@
   },
   "audit_branch": {
     "name": "audit/manobrabilidade-condicoes-ensaios-lote160-20261204",
-    "head": "73376938d8359c2366f70cf777b4f8c4fd22a5ff",
+    "head": "e9ba2b9747ac1f84aae563f1b832f45fea047709",
     "compared_to_main": {
       "status": "ahead",
       "ahead_by": 128,
@@ -27,7 +27,7 @@
     "pr_state": "open",
     "draft": true,
     "mergeable": true,
-    "commits": 128,
+    "commits": 129,
     "changed_files": 74
   },
   "individually_reviewed": {
@@ -78,7 +78,7 @@
   "tests": {
     "full_question_bank_audit": "SUCCESS",
     "audit_main_question_banks": "SUCCESS",
-    "ci": "IN_PROGRESS at check time",
+    "ci": "FAILURE",
     "latest_ci_runs": [
       47680792522,
       47680792569,
@@ -88,19 +88,22 @@
     "baseline_failure": "Complete assertion stems and shared component regression; test-notebook-complete-stems fails on ANV-0006 option hash",
     "branch_prior_failure_run": 47674597274,
     "branch_failure": "same ANV-0006 option hash mismatch (actual 6851ac...c811f; expected 14b37b...940454), matching main baseline; classified as pre-existing, not introduced by MAN-1095",
-    "runtime_filters_http_smoke": "not run; waiting CI and preview"
+    "runtime_filters_http_smoke": "not run; preview ready but CI failure blocks full runtime sign-off",
+    "latest_ci_run": 47680973766,
+    "failure": "Complete assertion stems and shared component regression; Options changed: ANV-0006, actual 6851ac73729f9fba2729b6a493534e40acdc19a5f83ef9408943a46460cc811f vs expected 14b37be7dffcce990bed8f600c47de482e012ee7eb0e7d510d4a068326940454. Same failure confirmed in main baseline run 47036549408; pre-existing, not introduced by MAN-1095."
   },
   "vercel": {
     "project": "estibordo-pscpp",
     "preview_deployment": "dpl_5gCx7cpzQsRgRSfXKeqJVMJ2U7Ep",
     "preview_sha": "73376938d8359c2366f70cf777b4f8c4fd22a5ff",
-    "preview_state": "QUEUED",
+    "preview_state": "READY",
     "production_deployment": "not changed; main remains production source",
-    "production_merge": "not performed"
+    "production_merge": "not performed",
+    "note": "Preview READY for exact MAN-1095 code commit 73376938. Checkpoint-only descendant e9ba2b9 does not change runtime code. Production main remains unchanged; no merge."
   },
   "library": {
     "search_for_latest_prefix_checkpoint": "searched; exact latest checkpoint not returned",
-    "upload": "not completed in this execution"
+    "upload": "failed: library_storage_limit_exceeded; checkpoint remains in GitHub"
   },
   "next_batch": [
     "Continue only Manobrabilidade.",
