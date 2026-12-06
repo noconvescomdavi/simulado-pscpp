@@ -50,8 +50,8 @@
     "loader": "SUCCESS — reread confirms lot209 import and inclusion in auditedContentEdits.manobrabilidade",
     "full_question_bank_audit": "SUCCESS — run 47699224059",
     "audit_main_question_banks": "SUCCESS — run 47699224020",
-    "ci": "IN_PROGRESS — run 47699224098, job validate; assertion step Complete assertion stems and shared component regression still running; downstream semantic/runtime/build/HTTP smoke steps pending",
-    "runtime_filters_http_smoke": "not run"
+    "ci": "FAILURE — run 47699224098, job 146239178267; step Complete assertion stems and shared component regression failed on ANV-0006 options hash: actual 6851ac73729f9fba2729b6a493534e40acdc19a5f83ef9408943a46460cc811f vs expected 14b37be7dffcce990bed8f600c47de482e012ee7eb0e7d510d4a068326940454. Existing baseline main run 47036549408 had same mismatch; still requires current baseline rerun/reconciliation before classifying as safely non-regressive. Steps semantic audit, runtime, build and HTTP smoke skipped.",
+    "runtime_filters_http_smoke": "NOT RUN — CI failed before downstream gates; no served-content homologation"
   },
   "pr": {
     "number": 406,
@@ -76,13 +76,14 @@
   },
   "library": {
     "latest_checkpoint_search": "no exact PSCPP checkpoint returned by semantic search; earlier Library metadata listing found none",
-    "durable_checkpoint": "GitHub repository file"
+    "durable_checkpoint": "GitHub only; Library search did not return the requested prefix. Prior Library storage quota failures are documented in preceding checkpoints; no new Library copy was confirmed."
   },
   "next_batch": [
-    "Resume CI run 47699224098 and inspect exact ANV-0006 result against baseline main.",
-    "Follow Vercel preview deployment dpl_FPfa874vgkAjp7q5Msfzj6DWjRvS for code SHA 8de21e22; validate actual runtime content and filters after READY.",
-    "Reconcile competing PRs #399, #402, #404 with #406 before merge.",
-    "Continue Manobrabilidade only; review MAN-1097 individually after source/overlap checks."
+    "Compare ANV-0006 failure against a fresh CI run on current main, not only historical run 47036549408; do not edit the assertion blindly.",
+    "Resolve CI baseline issue or isolate a narrowly scoped justified test correction without weakening checks.",
+    "Wait for preview dpl_FPfa874vgkAjp7q5Msfzj6DWjRvS to progress beyond QUEUED; verify build and served question MAN-1096 plus caderno filters.",
+    "Reconcile PRs #399, #402, #404 with #406; do not merge while required gates remain failed or unrun.",
+    "Continue Manobrabilidade only; MAN-1097 is next after source and overlap review."
   ],
   "invariants": {
     "canonical_bank_modified": false,
