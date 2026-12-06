@@ -1,0 +1,113 @@
+{
+  "prefix": "PSCPP_Auditoria_Banco_a_Banco",
+  "date": "2026-12-06",
+  "execution": "lote-208",
+  "bank": "Manobrabilidade",
+  "repository": "noconvescomdavi/simulado-pscpp",
+  "main": {
+    "branch": "main",
+    "commit": "b3db0c3ddda46c7deb87ae239a0ef33f848c8341",
+    "canonical_path": "data/questions/manobrabilidade.json",
+    "canonical_blob_sha": "7d91a960b5901e1595e723d0382ddd3693616a62",
+    "question_count": 4089,
+    "bibliography_path": "data/study/bibliography.js",
+    "bibliography_blob_sha": "e5ab2901f77987859aa4148b8b08189a508e7472",
+    "catalog_path": "reports/bibliography-catalog.json",
+    "catalog_blob_sha": "2ac17757ee52cc2c9b36156f2b07f9692c5d3744"
+  },
+  "branch": {
+    "name": "audit/manobrabilidade-condicoes-ensaios-lote160-20261204",
+    "head": "1361aed65a7cb4318c97d9e37396b7488147115c",
+    "pr": 406,
+    "pr_state": "open",
+    "draft": true,
+    "base_sha": "b3db0c3ddda46c7deb87ae239a0ef33f848c8341",
+    "ahead_by": 130,
+    "behind_by": 0
+  },
+  "technical_review": {
+    "MAN-1094": {
+      "status": "editorial-correction-implemented-source-text-verified-runtime-pending",
+      "original_answer": "D",
+      "final_answer": "D",
+      "id_preserved": true,
+      "source": "Lewis, Principles of Naval Architecture, Second Revision, Vol III, copyright 1989, first printing Nov 1989",
+      "locator": "Chapter IX §12.3 Current Effects, printed pp.271–272; PDF pp.280–281",
+      "source_file_id": "libfile_a1e618858e888191ad2c56aa36d4ad01",
+      "source_evidence": "Current is treated through relative velocity ship-water; current vector is earth-fixed. Uniform open-ocean currents are generally not difficult for controllability. Nonuniform currents in restricted waters, especially river/canal bends, create spatial gradients; low speed over ground can leave low speed through water u−vc and insufficient rudder/hull force.",
+      "taxonomy": "pna-v3::ch9-s12",
+      "catalog": "PNA III Chapter IX Section 12 — Effects of the Environment",
+      "restoration_path": "data/question-restorations/manobrabilidade-fontes-lote-208.json",
+      "restoration_blob_sha": "0e7f103d9dcbd338b2e013de3168bbccf1e6f21e",
+      "loader_path": "lib/question-restorations.js",
+      "loader_blob_sha": "e9fb462995ae5958cd0d4b302cccb1bd003944bf",
+      "loader_contains_import": true,
+      "loader_contains_map": true,
+      "commits": {
+        "batch": "e6b8c37187041eaf6e1f9fc90e6e5123f725b451",
+        "loader": "1361aed65a7cb4318c97d9e37396b7488147115c"
+      }
+    },
+    "MAN-1095": {
+      "status": "editorial-override-present-source-text-verified-runtime-pending",
+      "answer": "E",
+      "restoration": "lote-207",
+      "source_locator": "PNA III Chapter IX §13.2, printed pp.280–282, Figs.98–101",
+      "note": "The restoration JSON is specific and distinct from the generic canonical stem."
+    },
+    "MAN-1096": {
+      "status": "pending",
+      "candidate_source": "PNA III Chapter IX §13.5 Sinkage and Trim; exact scope and pages unverified"
+    },
+    "MAN-1097": {
+      "status": "pending",
+      "candidate_source": "PNA III Chapter IX §13.3 Effects of Narrow Channels; exact source and pages unverified"
+    }
+  },
+  "previous_overrides": {
+    "ids": [
+      "MAN-1088",
+      "MAN-1089",
+      "MAN-1090",
+      "MAN-1091",
+      "MAN-1092",
+      "MAN-1093",
+      "MAN-1095"
+    ],
+    "status": "present on audit branch; runtime and served-content verification not completed"
+  },
+  "tests": {
+    "structural": "JSON parsed; stable ID MAN-1094; five distinct option keys A-E; correct answer D; loader import and auditedContentEdits map inclusion confirmed by reread",
+    "full_question_bank_audit": "not yet run for new HEAD",
+    "audit_main_question_banks": "not yet run for new HEAD",
+    "ci": "not yet run for new HEAD",
+    "runtime_filters_http_smoke": "pending"
+  },
+  "vercel": {
+    "preview": "not yet listed for new HEAD",
+    "production": {
+      "state": "READY",
+      "sha": "b3db0c3ddda46c7deb87ae239a0ef33f848c8341"
+    },
+    "merge": "not performed"
+  },
+  "library": {
+    "search": "exact checkpoint prefix search did not return checkpoint",
+    "upload": "not attempted; prior runs report storage limit; GitHub copy used"
+  },
+  "next_batch": [
+    "Continue Manobrabilidade only.",
+    "Run audit workflows and CI for current HEAD; compare ANV-0006 to baseline.",
+    "Verify Vercel preview and runtime filters/content for MAN-1094 and MAN-1095.",
+    "Review MAN-1096 individually against PNA III §13.5.",
+    "Review MAN-1097 individually against exact relevant subsection.",
+    "Reconcile PRs #399, #402, #404 before considering merge."
+  ],
+  "safety": {
+    "canonical_bank_edited": false,
+    "separate_simulado_pscpp_bank_edited": false,
+    "user_data_edited": false,
+    "learner_history_or_activity_state_edited": false,
+    "quarantined_questions_reactivated": false
+  }
+}
