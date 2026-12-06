@@ -1,0 +1,101 @@
+{
+  "checkpoint_prefix": "PSCPP_Auditoria_Banco_a_Banco",
+  "checkpoint": "Lote 192",
+  "date": "2026-12-05",
+  "repository": "noconvescomdavi/simulado-pscpp",
+  "bank": "Manobrabilidade",
+  "main_sha": "b3db0c3ddda46c7deb87ae239a0ef33f848c8341",
+  "canonical_bank": {
+    "path": "data/questions/manobrabilidade.json",
+    "blob_sha": "7d91a960b5901e1595e723d0382ddd3693616a62",
+    "count": 4089
+  },
+  "catalog": {
+    "path": "reports/bibliography-catalog.json",
+    "blob_sha": "2ac17757ee52cc2c9b36156f2f07f9692c5d3744"
+  },
+  "loader": {
+    "path": "lib/question-restorations.js",
+    "branch": "audit/manobrabilidade-condicoes-ensaios-lote160-20261204",
+    "restoration_177_loaded": true
+  },
+  "branch_head": "72cf7418134e98019d4d4e56c31b301b46fe8ea0",
+  "pr": {
+    "number": 406,
+    "state": "OPEN",
+    "draft": true,
+    "head": "72cf7418134e98019d4d4e56c31b301b46fe8ea0",
+    "base": "b3db0c3ddda46c7deb87ae239a0ef33f848c8341"
+  },
+  "reviewed_items": {
+    "MAN-1070": {
+      "status": "individual review retained; correction exists only on PR branch",
+      "answer": "E",
+      "restoration_blob": "bed22cd3662ce350ecfa7d73b1ea36098972ec22",
+      "source": "Lewis PNA Vol II, Chapter VI §10.2, printed pp.226-228",
+      "runtime": "not verified"
+    },
+    "MAN-1071": {
+      "status": "individual review; not approved; no correction applied",
+      "canonical_answer": "A",
+      "source": "Lewis PNA Vol II, Chapter VI §§4.1-4.2, printed p.154; §§4.5-4.6, printed pp.161-162; §5 model self-propulsion, printed pp.162-163",
+      "source_pages_inspected": "PDF pp.163-171, printed pp.154-162; text extracted",
+      "judgments": [
+        "I true: hull wake changes propeller inflow; VA can differ from ship speed",
+        "II true in principle: hull-propeller interaction/thrust deduction makes propeller thrust differ from bare-hull resistance",
+        "III marked false, but wording 'wake exists only astern' is insufficiently precise and should be rewritten rather than relied on as a strong discriminator",
+        "IV false: thrust deduction is a propeller/hull interaction concept, not sail-only"
+      ],
+      "exact_duplicate_components": {
+        "MAN-314": "MAN-1071 proposition I repeats the complete correct stem of MAN-314 verbatim",
+        "MAN-315": "MAN-1071 proposition II repeats the complete correct stem of MAN-315 verbatim",
+        "MAN-685": "contains the same wake and thrust-deduction statements, including duplicate wake propositions I/IV"
+      },
+      "pending_comparison": [
+        "MAN-950",
+        "MAN-951",
+        "MAN-3917"
+      ],
+      "disposition": "Gabarito A is defensible for the present truth sequence, but item fails uniqueness/discrimination: two propositions reproduce standalone items MAN-314 and MAN-315 verbatim. Do not release unchanged. Rewrite using a source-backed quantitative or interpretive task and recheck one-answer uniqueness.",
+      "correction": "not applied; preserve ID and history"
+    }
+  },
+  "tests": {
+    "head_sha": "72cf7418134e98019d4d4e56c31b301b46fe8ea0",
+    "audit_main_question_banks": "SUCCESS",
+    "full_question_bank_audit": "SUCCESS",
+    "ci": "FAILURE",
+    "ci_run_id": 47589310396,
+    "failed_job": "validate",
+    "failed_step": "Complete assertion stems and shared component regression",
+    "runtime_build_http_smoke": "not established"
+  },
+  "vercel": {
+    "preview": {
+      "id": "dpl_7z7crqy92NbNH5EYcSZin8eNBJKT",
+      "state": "READY",
+      "sha": "72cf7418134e98019d4d4e56c31b301b46fe8ea0",
+      "url": "https://estibordo-pscpp-qmphx1zfv-estibordo.vercel.app"
+    },
+    "production": {
+      "id": "dpl_HkzNv6SxobosrpxCDTcK6Y57fgfX",
+      "state": "READY",
+      "sha": "b3db0c3ddda46c7deb87ae239a0ef33f848c8341",
+      "contains_branch_changes": false
+    }
+  },
+  "merge": "NOT MERGED; CI failure and runtime validation incomplete",
+  "next": [
+    "Rewrite/rebuild MAN-1071 only after removing verbatim duplication with MAN-314/MAN-315/MAN-685 and checking quantitative source material.",
+    "Finish individual comparison with MAN-950/MAN-951/MAN-3917.",
+    "Validate MAN-1070 restoration in runtime and filters.",
+    "Investigate baseline CI failure without weakening assertions.",
+    "Reconcile PRs #399/#402/#404/#406; Manobrabilidade remains active."
+  ],
+  "invariants": [
+    "Canonical bank unchanged",
+    "Separate Simulado PSCPP bank unchanged",
+    "No user data, history or activity states changed",
+    "No quarantined question reactivated"
+  ]
+}
