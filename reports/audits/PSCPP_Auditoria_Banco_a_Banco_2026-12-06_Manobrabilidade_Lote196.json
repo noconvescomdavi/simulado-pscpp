@@ -1,0 +1,138 @@
+{
+  "checkpoint_prefix": "PSCPP_Auditoria_Banco_a_Banco",
+  "checkpoint": "Lote 196 — revisão técnica MAN-1082–MAN-1089",
+  "date": "2026-12-06",
+  "bank": "Manobrabilidade",
+  "status": "PARTIAL_REVIEW_COMPLETE; NO_QUESTION_CHANGES; TECHNICAL_DEPENDENCIES_OPEN",
+  "main": {
+    "sha": "b3db0c3ddda46c7deb87ae239a0ef33f848c8341",
+    "bank_path": "data/questions/manobrabilidade.json",
+    "bank_blob": "7d91a960b5901e1595e723d0382ddd3693616a62",
+    "records": 4089,
+    "loader_path": "lib/question-restorations.js",
+    "loader_blob": "a337a1ae264aec158c7e7926e7f331070b40e4a4",
+    "catalog_path": "reports/bibliography-catalog.json",
+    "catalog_blob": "2ac17757ee52cc2c9b36156f2f07f9692c5d3744"
+  },
+  "branch": "audit/manobrabilidade-condicoes-ensaios-lote160-20261204",
+  "branch_head_before_checkpoint": "0b9d2f9bb516b340468b205872d7305f1af45efe",
+  "prior_checkpoint": {
+    "path": "reports/audits/PSCPP_Auditoria_Banco_a_Banco_2026-12-06_Manobrabilidade_Lote195.json",
+    "blob": "1e773f503d957a8643e5de5c38337c8cbfb3bcbf",
+    "restoration_blob": "5ff25e23a4568e94cea04cb3cadcc528975bafed",
+    "restored_ids": [
+      "MAN-1072",
+      "MAN-1073",
+      "MAN-1074",
+      "MAN-1075",
+      "MAN-1076",
+      "MAN-1077",
+      "MAN-1078",
+      "MAN-1079",
+      "MAN-1080",
+      "MAN-1081"
+    ]
+  },
+  "reviewed": [
+    {
+      "id": "MAN-1082",
+      "result": "CONCEPT_SUPPORTED_BUT_EDITORIAL_DEFECT",
+      "answer": "B",
+      "evidence": "Lewis PNA Vol III, Second Revision, 1988, Chapter IX §14.2, printed p.293 (Library PDF page 302): stall is an abrupt discontinuity in lift versus angle-of-attack; after critical stall angle, lift begins to decrease as angle increases. Existing answer B is directionally correct, but stem contains artificial scenario and explanation boilerplate; source locator lists unrelated sections 1,3,4,5,6,10,12,13,14."
+    },
+    {
+      "id": "MAN-1083",
+      "result": "CONCEPT_SUPPORTED_BUT_EDITORIAL_DEFECT",
+      "answer": "C",
+      "evidence": "IMO MSC.137(76), Annex 6 §4.2.2 defines turning-circle manoeuvre; §4.2.3 defines advance; §4.2.4 tactical diameter. Existing C combines turn and its measured parameters correctly, but stem/context and explanation are generic boilerplate; locator Annex §§1–6 is imprecise."
+    },
+    {
+      "id": "MAN-1084",
+      "result": "CONCEPT_SUPPORTED_BUT_EDITORIAL_DEFECT",
+      "answer": "D",
+      "evidence": "IMO MSC.137(76), Annex 6 §4.2.3 defines advance as distance in original-course direction from rudder order until heading changes 90°. Existing D is directionally correct; rewrite and exact locator needed."
+    },
+    {
+      "id": "MAN-1085",
+      "result": "CONCEPT_SUPPORTED_BUT_EDITORIAL_DEFECT",
+      "answer": "E",
+      "evidence": "IMO MSC.137(76), Annex 6 §4.2.4 defines tactical diameter at 180° heading change, measured perpendicular to original heading. Existing E is directionally correct; rewrite and exact locator needed."
+    },
+    {
+      "id": "MAN-1086",
+      "result": "CONCEPT_SUPPORTED_BUT_EDITORIAL_DEFECT",
+      "answer": "A",
+      "evidence": "IMO MSC.137(76), Annex 6 §4.2.5 defines zig-zag test as alternating known helm when known heading deviations are reached. Existing A is directionally correct; exact procedure/terminology should be specified."
+    },
+    {
+      "id": "MAN-1087",
+      "result": "CONCEPT_SUPPORTED_BUT_EDITORIAL_DEFECT",
+      "answer": "B",
+      "evidence": "IMO MSC.137(76), Annex 6 §4.2.7 defines first overshoot as additional heading deviation following second execute. Existing B is directionally correct; wording 'execute' should be aligned with source and explanation stripped of artificial context."
+    },
+    {
+      "id": "MAN-1088",
+      "result": "SOURCE_MISMATCH_AND_DEPENDENCY",
+      "answer": "C",
+      "evidence": "Current source MSC.137(76), Annex §§1–6 does not substantiate this generic directional-stability definition. It requires a specific PNA III or IMO MSC/Circ.1053 section and independent review. Do not approve or change answer on current evidence."
+    },
+    {
+      "id": "MAN-1089",
+      "result": "PARTIALLY_SUPPORTED_SOURCE_MISMATCH",
+      "answer": "D",
+      "evidence": "IMO MSC.137(76), Annex 6 §6.2 notes alternative tests to define degree of dynamic instability and refers to spiral test or pull-out manoeuvre guidance in MSC/Circ.1053. It does not define spiral test in the broad wording currently served. Need read MSC/Circ.1053 specific chapter/section before approval."
+    }
+  ],
+  "defects": [
+    "MAN-1082–1089 all use artificial scenario boilerplate 'ao revisar o planejamento de uma manobra portuária' and generic explanations; the current bibliographic locators are overbroad.",
+    "MAN-1088 has a source mismatch: MSC.137(76) Annex §§1–6 is not adequate evidence for the stated directional-stability definition.",
+    "MAN-1089 requires MSC/Circ.1053 source for spiral/pull-out tests; current citation to MSC.137 alone is incomplete."
+  ],
+  "sources": [
+    {
+      "title": "Lewis, Principles of Naval Architecture, Volume III, Second Revision, 1988",
+      "locator": "Chapter IX §14.2, printed p.293; Library PDF pages 302–304",
+      "library_ref": "turn50file1"
+    },
+    {
+      "title": "IMO Resolution MSC.137(76), Standards for Ship Manoeuvrability",
+      "locator": "Annex 6 §§4.2.2–4.2.8, §§5.3.1 and 5.3.3, §6.2",
+      "official_url": "https://navcen.uscg.gov/sites/default/files/pdf/marcomms/imo/msc_resolutions/Resolution%20MSC.137%2876%29.pdf"
+    },
+    {
+      "title": "IMO MSC/Circ.1053",
+      "locator": "Chapter 1 §1.3.2 and specific spiral/pull-out guidance still to be read",
+      "official_context": "https://www.imorules.com"
+    }
+  ],
+  "tests": {
+    "sha": "0b9d2f9bb516b340468b205872d7305f1af45efe",
+    "audit_main": "SUCCESS",
+    "full_bank_audit": "SUCCESS",
+    "ci": "FAILURE",
+    "runtime_filters_http": "NOT_RUN",
+    "vercel_preview": "READY",
+    "preview_url": "https://estibordo-pscpp-h58zjv35v-estibordo.vercel.app",
+    "production": "READY",
+    "production_sha": "b3db0c3ddda46c7deb87ae239a0ef33f848c8341"
+  },
+  "pr": {
+    "number": 406,
+    "state": "OPEN",
+    "draft": true,
+    "head_sha": "0b9d2f9bb516b340468b205872d7305f1af45efe",
+    "other_audit_prs": [
+      399,
+      402,
+      404
+    ],
+    "merged": false
+  },
+  "invariants": [
+    "canonical question bank unchanged",
+    "separate Simulado PSCPP bank untouched",
+    "user data, learner history and activity states untouched",
+    "no quarantined questions reactivated"
+  ],
+  "next_batch": "Continue Manobrabilidade. Resolve MAN-1082–1089 editorial/source corrections in a new individual restoration batch only after confirming full record schema, taxonomy and exact bibliographic locators; read MSC/Circ.1053 spiral-test guidance for MAN-1089; source MAN-1088 from PNA III/another authoritative primary reference; reconcile PRs #399/#402/#404/#406; run runtime, filters and HTTP smoke before integration. Then proceed with next IDs in canonical bank."
+}

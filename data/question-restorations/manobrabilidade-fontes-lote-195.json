@@ -1,0 +1,377 @@
+{
+  "batch": 195,
+  "subject": "manobrabilidade",
+  "status": "source-corroborated-editorial-reconstruction-awaiting-tests",
+  "questions": [
+    {
+      "id": "MAN-1072",
+      "question": "Sobre a dedução de empuxo (thrust-deduction fraction, t) na interação casco–hélice, assinale a definição correta.",
+      "correct_answer": "B",
+      "options": [
+        {
+          "key": "A",
+          "text": "É a fração da velocidade do navio que corresponde à esteira nominal."
+        },
+        {
+          "key": "B",
+          "text": "É a fração do empuxo produzido pela hélice que não fica disponível para vencer a resistência do navio em razão da interação propulsor–casco."
+        },
+        {
+          "key": "C",
+          "text": "É a razão entre o torque medido atrás do casco e o torque medido em água aberta."
+        },
+        {
+          "key": "D",
+          "text": "É a relação entre o passo geométrico da hélice e seu diâmetro."
+        },
+        {
+          "key": "E",
+          "text": "É a parcela de potência perdida exclusivamente nos mancais e na transmissão do eixo."
+        }
+      ],
+      "explanation": "Lewis distingue o aumento de resistência (augment of resistance) da dedução de empuxo. Na condição autopropelida, a ação da hélice reduz a componente de pressão favorável na popa, aumenta a resistência efetiva e exige empuxo maior que a resistência medida no ensaio de reboque. A dedução t expressa como fração do empuxo a parcela que não fica disponível para vencer essa resistência; não é a fração de esteira nem a eficiência rotativa relativa.",
+      "source": {
+        "author": "LEWIS, Edward V. (ed.)",
+        "title": "Principles of Naval Architecture, Volume II",
+        "edition": "Second Revision (third edition), 1988",
+        "locator": "Chapter VI, §4.5 — Augment of Resistance and Thrust Deduction, pp. 151–152 (printed)"
+      },
+      "provenance": {
+        "method": "individual-source-audit"
+      }
+    },
+    {
+      "id": "MAN-1073",
+      "question": "Segundo a decomposição da eficiência propulsiva apresentada por Lewis, qual relação entre os fatores é correta?",
+      "correct_answer": "C",
+      "options": [
+        {
+          "key": "A",
+          "text": "A eficiência quase-propulsiva é igual apenas à eficiência do casco."
+        },
+        {
+          "key": "B",
+          "text": "A eficiência quase-propulsiva é igual apenas à eficiência em água aberta da hélice."
+        },
+        {
+          "key": "C",
+          "text": "A eficiência quase-propulsiva resulta do produto da eficiência do casco, da eficiência rotativa relativa e da eficiência da hélice em água aberta."
+        },
+        {
+          "key": "D",
+          "text": "A eficiência quase-propulsiva é sempre igual a 1, independentemente da condição de operação."
+        },
+        {
+          "key": "E",
+          "text": "A eficiência quase-propulsiva independe da interação entre casco e propulsor."
+        }
+      ],
+      "explanation": "A decomposição da Eq. (39) é ηD = ηH × ηR × ηO: eficiência do casco, eficiência rotativa relativa e eficiência da hélice em água aberta. A alternativa C reproduz os três fatores. A eficiência do casco relaciona potência efetiva e potência de empuxo; ηR compara o desempenho rotativo atrás do casco com o de água aberta; ηO representa o desempenho da hélice em água aberta.",
+      "source": {
+        "author": "LEWIS, Edward V. (ed.)",
+        "title": "Principles of Naval Architecture, Volume II",
+        "edition": "Second Revision (third edition), 1988",
+        "locator": "Chapter VI, §§4.6–4.7 — Hull Efficiency and Propulsive Efficiency, pp. 152–153 (printed)"
+      },
+      "provenance": {
+        "method": "individual-source-audit"
+      }
+    },
+    {
+      "id": "MAN-1074",
+      "question": "Qual característica distingue os propulsores contrarrotativos dos propulsores em tandem?",
+      "correct_answer": "D",
+      "options": [
+        {
+          "key": "A",
+          "text": "Os propulsores em tandem utilizam eixos coaxiais que giram obrigatoriamente em sentidos opostos."
+        },
+        {
+          "key": "B",
+          "text": "Os propulsores contrarrotativos são instalados em eixos paralelos independentes, sem relação entre os escoamentos."
+        },
+        {
+          "key": "C",
+          "text": "Nos propulsores contrarrotativos, ambos os rotores giram no mesmo sentido para aumentar a rotação residual da esteira."
+        },
+        {
+          "key": "D",
+          "text": "Os contrarrotativos usam hélices em eixos coaxiais de sentidos opostos para recuperar parte da energia rotacional deixada pelo primeiro propulsor."
+        },
+        {
+          "key": "E",
+          "text": "Os propulsores contrarrotativos dispensam engrenagens, eixos coaxiais e qualquer mecanismo de transmissão entre os rotores."
+        }
+      ],
+      "explanation": "Na seção 10.7, Lewis diferencia os propulsores em tandem, no mesmo eixo e girando no mesmo sentido, dos contrarrotativos, montados em eixos coaxiais que giram em sentidos opostos. O segundo propulsor pode recuperar parte da energia rotacional do escoamento do primeiro; o arranjo exige considerar diâmetro, passo, equilíbrio de potência, engrenagens e complexidade adicional.",
+      "source": {
+        "author": "LEWIS, Edward V. (ed.)",
+        "title": "Principles of Naval Architecture, Volume II",
+        "edition": "Second Revision (third edition), 1988",
+        "locator": "Chapter VI, §10.7 — Tandem and Contrarotating Propellers, pp. 231–233 (printed)"
+      },
+      "provenance": {
+        "method": "individual-source-audit"
+      }
+    },
+    {
+      "id": "MAN-1075",
+      "question": "Em escoamento relativo, qual mecanismo produz a força hidrodinâmica de controle de um leme defletido?",
+      "correct_answer": "E",
+      "options": [
+        {
+          "key": "A",
+          "text": "Uma força exclusivamente longitudinal, independente da incidência do perfil."
+        },
+        {
+          "key": "B",
+          "text": "Uma força hidrostática que existe mesmo sem movimento relativo da água."
+        },
+        {
+          "key": "C",
+          "text": "Uma força que independe da circulação e da distribuição de pressão ao redor do leme."
+        },
+        {
+          "key": "D",
+          "text": "Uma força lateral nula sempre que o leme opera atrás do casco."
+        },
+        {
+          "key": "E",
+          "text": "A incidência do perfil no escoamento gera circulação e sustentação; a componente lateral da força resultante contribui para o controle do navio."
+        }
+      ],
+      "explanation": "Lewis descreve que a velocidade relativa e o ângulo de ataque induzem circulação em torno do leme e produzem sustentação. Em escoamento real, a força resultante também inclui arrasto por efeitos tridimensionais, viscosidade e separação; sua componente transversal ao eixo do navio é a força de controle, cujo efeito de momento altera o movimento do navio.",
+      "source": {
+        "author": "LEWIS, Edward V. (ed.)",
+        "title": "Principles of Naval Architecture, Volume III",
+        "edition": "Second Revision (third edition), 1988",
+        "locator": "Chapter IX, §14.1 — Geometry, Forces, and Moments, pp. 291–292 (printed)"
+      },
+      "provenance": {
+        "method": "individual-source-audit"
+      }
+    },
+    {
+      "id": "MAN-1076",
+      "question": "Como se determina o momento de controle em guinada produzido pela força lateral do leme?",
+      "correct_answer": "A",
+      "options": [
+        {
+          "key": "A",
+          "text": "Pelo produto da componente lateral da força do leme pelo braço longitudinal dessa força em relação ao ponto de referência do navio."
+        },
+        {
+          "key": "B",
+          "text": "Pelo produto do empuxo da hélice pela rotação do eixo, independentemente da posição do leme."
+        },
+        {
+          "key": "C",
+          "text": "Pela velocidade do navio expressa em nós, sem consideração da força aplicada."
+        },
+        {
+          "key": "D",
+          "text": "Pela componente vertical da força do leme multiplicada pelo calado."
+        },
+        {
+          "key": "E",
+          "text": "Por um valor constante que não se altera com a posição longitudinal do leme."
+        }
+      ],
+      "explanation": "A força de controle aplicada na região de ré do navio produz momento em torno do eixo vertical. Para a componente lateral, o momento depende da força e de seu braço longitudinal em relação à origem de referência adotada; deslocar a linha de ação altera o momento mesmo que a força permaneça igual.",
+      "source": {
+        "author": "LEWIS, Edward V. (ed.)",
+        "title": "Principles of Naval Architecture, Volume III",
+        "edition": "Second Revision (third edition), 1988",
+        "locator": "Chapter IX, §14.1 — Geometry, Forces, and Moments, pp. 291–292 (printed)"
+      },
+      "provenance": {
+        "method": "individual-source-audit"
+      }
+    },
+    {
+      "id": "MAN-1077",
+      "question": "Qual é o significado da razão de aspecto geométrica de uma superfície de controle, como o leme?",
+      "correct_answer": "B",
+      "options": [
+        {
+          "key": "A",
+          "text": "A razão entre o comprimento da corda média e o vão da superfície."
+        },
+        {
+          "key": "B",
+          "text": "A razão entre o quadrado do vão e a área em planta da superfície; seu valor influencia o escoamento tridimensional e a sustentação."
+        },
+        {
+          "key": "C",
+          "text": "A razão entre o calado do navio e o diâmetro do propulsor."
+        },
+        {
+          "key": "D",
+          "text": "A razão entre a potência do motor e a rotação do eixo."
+        },
+        {
+          "key": "E",
+          "text": "A razão entre a área molhada do casco e a área do leme."
+        }
+      ],
+      "explanation": "Lewis define a razão de aspecto geométrica pela relação b²/S, em que b é o vão e S a área em planta. Em uma superfície de vão finito ocorre escoamento transversal pelas extremidades; a redução da razão de aspecto tende a reduzir a inclinação da curva de sustentação para determinado ângulo de ataque e altera o arrasto induzido.",
+      "source": {
+        "author": "LEWIS, Edward V. (ed.)",
+        "title": "Principles of Naval Architecture, Volume III",
+        "edition": "Second Revision (third edition), 1988",
+        "locator": "Chapter IX, §14.4 — Effect of Aspect Ratio, pp. 298–299 (printed)"
+      },
+      "provenance": {
+        "method": "individual-source-audit"
+      }
+    },
+    {
+      "id": "MAN-1078",
+      "question": "O que caracteriza o estol de um leme quando seu ângulo de ataque aumenta?",
+      "correct_answer": "C",
+      "options": [
+        {
+          "key": "A",
+          "text": "A sustentação continua aumentando linearmente, sem limite, para qualquer ângulo de ataque."
+        },
+        {
+          "key": "B",
+          "text": "A força lateral desaparece antes de ocorrer qualquer separação do escoamento."
+        },
+        {
+          "key": "C",
+          "text": "A separação do escoamento cresce e, ao atingir o ângulo crítico de estol, a sustentação deixa de crescer abruptamente e pode diminuir."
+        },
+        {
+          "key": "D",
+          "text": "O estol ocorre somente quando o navio está sem seguimento e independe da velocidade relativa local."
+        },
+        {
+          "key": "E",
+          "text": "O estol é definido exclusivamente pela formação de vapor por cavitação."
+        }
+      ],
+      "explanation": "Lewis define estol como uma descontinuidade mais ou menos abrupta na curva de sustentação em função do ângulo de ataque. O aumento do ângulo desloca a separação para vante; quando se alcança o ângulo crítico, o crescimento da sustentação sofre uma descontinuidade e a sustentação pode diminuir. Estol, cavitação e aeração são fenômenos distintos.",
+      "source": {
+        "author": "LEWIS, Edward V. (ed.)",
+        "title": "Principles of Naval Architecture, Volume III",
+        "edition": "Second Revision (third edition), 1988",
+        "locator": "Chapter IX, §14.2 — Flow Around a Ship's Rudder, pp. 293–294 (printed)"
+      },
+      "provenance": {
+        "method": "individual-source-audit"
+      }
+    },
+    {
+      "id": "MAN-1079",
+      "question": "Em que condição o escoamento do propulsor pode aumentar a velocidade local que alcança o leme?",
+      "correct_answer": "D",
+      "options": [
+        {
+          "key": "A",
+          "text": "Sempre que o leme estiver a vante do propulsor, independentemente da geometria."
+        },
+        {
+          "key": "B",
+          "text": "Somente quando o propulsor estiver parado e o navio mantiver seguimento."
+        },
+        {
+          "key": "C",
+          "text": "Nunca: a esteira do propulsor reduz necessariamente a velocidade em qualquer ponto do leme."
+        },
+        {
+          "key": "D",
+          "text": "Quando o leme está a ré do propulsor e aproximadamente alinhado com sua corrente, a esteira pode elevar a velocidade local; o efeito depende da configuração e do regime de operação."
+        },
+        {
+          "key": "E",
+          "text": "Em qualquer navio, a velocidade no leme é sempre igual à velocidade de avanço do navio."
+        }
+      ],
+      "explanation": "Lewis registra que o casco e os apêndices alteram a direção e a velocidade do escoamento que chega ao leme. Quando o leme fica a ré de um propulsor e aproximadamente alinhado com ele, a corrente do propulsor pode elevar a velocidade local; a esteira não é uniforme e o efeito depende da disposição e do regime de operação. Não se deve generalizar o aumento para toda configuração.",
+      "source": {
+        "author": "LEWIS, Edward V. (ed.)",
+        "title": "Principles of Naval Architecture, Volume III",
+        "edition": "Second Revision (third edition), 1988",
+        "locator": "Chapter IX, §14.2 — Flow Around a Ship's Rudder, pp. 295–298 (printed)"
+      },
+      "provenance": {
+        "method": "individual-source-audit"
+      }
+    },
+    {
+      "id": "MAN-1080",
+      "question": "Qual é a finalidade da área de compensação (balance area) em um leme?",
+      "correct_answer": "E",
+      "options": [
+        {
+          "key": "A",
+          "text": "Aumentar deliberadamente o momento hidrodinâmico na madre para exigir maior esforço da máquina do leme."
+        },
+        {
+          "key": "B",
+          "text": "Eliminar a necessidade de eixo, madre ou máquina do leme."
+        },
+        {
+          "key": "C",
+          "text": "Converter o leme em um propulsor azimutal."
+        },
+        {
+          "key": "D",
+          "text": "Colocar necessariamente toda a área móvel a ré do eixo de rotação."
+        },
+        {
+          "key": "E",
+          "text": "Posicionar parte da área móvel a vante da madre para reduzir o torque hidrodinâmico exigido para girar o leme."
+        }
+      ],
+      "explanation": "Lewis descreve que a área de compensação fica a vante da linha da madre para reduzir o torque na madre. Em lemes associados a estrutura fixa, a compensação pode introduzir folga entre a parte fixa e a móvel em grandes deflexões; essa folga pode reduzir a sustentação em comparação com uma superfície sem compensação.",
+      "source": {
+        "author": "LEWIS, Edward V. (ed.)",
+        "title": "Principles of Naval Architecture, Volume III",
+        "edition": "Second Revision (third edition), 1988",
+        "locator": "Chapter IX, §14.7 — Influence of Fixed Structure and Flapped Control Surfaces, pp. 310–311 (printed)"
+      },
+      "provenance": {
+        "method": "individual-source-audit"
+      }
+    },
+    {
+      "id": "MAN-1081",
+      "question": "Como a forma do casco adjacente ao leme pode alterar o desempenho da superfície de controle?",
+      "correct_answer": "A",
+      "options": [
+        {
+          "key": "A",
+          "text": "O casco modifica o escoamento transversal e a razão de aspecto efetiva do leme; a folga e a deflexão alteram a força em relação à de um leme isolado."
+        },
+        {
+          "key": "B",
+          "text": "O casco elimina toda a sustentação do leme em qualquer ângulo."
+        },
+        {
+          "key": "C",
+          "text": "A interação ocorre apenas em águas rasas e desaparece em águas profundas."
+        },
+        {
+          "key": "D",
+          "text": "A geometria do casco não influencia a razão de aspecto efetiva nem o escoamento no leme."
+        },
+        {
+          "key": "E",
+          "text": "A interação casco–leme é sempre desprezível quando há propulsor instalado."
+        }
+      ],
+      "explanation": "Lewis mostra que o casco próximo à raiz do leme pode impedir parte do escoamento transversal e elevar a razão de aspecto efetiva. Em ângulo zero, a razão efetiva pode aproximar-se do dobro da geométrica; ao defletir o leme, a folga em relação ao casco aumenta e a razão efetiva diminui. Portanto, as forças não são iguais às de um leme isolado em escoamento uniforme.",
+      "source": {
+        "author": "LEWIS, Edward V. (ed.)",
+        "title": "Principles of Naval Architecture, Volume III",
+        "edition": "Second Revision (third edition), 1988",
+        "locator": "Chapter IX, §14.6 — Influence of Hull Shape on Effective Aspect Ratio of All-Movable Control Surfaces, pp. 308–309 (printed)"
+      },
+      "provenance": {
+        "method": "individual-source-audit"
+      }
+    }
+  ]
+}

@@ -1,0 +1,106 @@
+{
+  "audit": {
+    "batch": "Manobrabilidade lote 169",
+    "audit_id": "PSCPP-MAN-169",
+    "reviewed_on": "2026-12-04",
+    "baseline_main_sha": "b3db0c3ddda46c7deb87ae239a0ef33f848c8341",
+    "canonical_bank_path": "data/questions/manobrabilidade.json",
+    "canonical_bank_blob_sha": "7d91a960b5901e1595e723d0382ddd3693616a62",
+    "source_files": [
+      {
+        "title": "LARSSON, Lars; RAVEN, Hoyte C. — Ship Resistance and Flow",
+        "edition": "SNAME, 2010, first printing",
+        "library_file_id": "file_00000000511c820ea31acd96d6b1771c",
+        "filename": "LARSSON C. Ship resistance and flow..pdf",
+        "evidence": [
+          "Chapter 8 §8.4.2, printed p.105 (PDF p.125): a conventional wake-field measurement determines the velocity field at the propeller location for a model without propeller; this is the nominal wake field, distinguished from the field with the propeller operating.",
+          "The section specifies measurement in the propeller plane, scanning with a pitot-tube rake at different angles and radii, and measurement of axial, radial and tangential velocity components. The field provides initial indications of propeller inflow and cavitation risk."
+        ]
+      }
+    ]
+  },
+  "questions": [
+    {
+      "id": "MAN-1063",
+      "subject": "Manobrabilidade do Navio",
+      "module": "1. Resistência do navio e métodos de obtenção",
+      "topic_code": "1.9",
+      "topic": "Esteira nominal",
+      "difficulty": "Médio",
+      "style": "Conceitual",
+      "question": "Segundo Larsson e Raven, como se define o campo de esteira nominal obtido em um ensaio convencional de esteira?",
+      "options": [
+        {
+          "key": "A",
+          "text": "É o campo de velocidades medido atrás do propulsor em funcionamento, já alterado pela ação aceleradora da hélice."
+        },
+        {
+          "key": "B",
+          "text": "É a distribuição de pressão estática na superfície do casco, medida com o modelo imobilizado no tanque."
+        },
+        {
+          "key": "C",
+          "text": "É o campo de velocidades na posição e no plano do propulsor, medido com o modelo avançando sem propulsor instalado; distingue-se do campo com o propulsor em operação."
+        },
+        {
+          "key": "D",
+          "text": "É exclusivamente a componente axial uniforme do escoamento, medida a montante da proa e independente da forma da popa."
+        },
+        {
+          "key": "E",
+          "text": "É o campo de velocidades induzido pelo leme durante uma manobra, medido somente em escala real."
+        }
+      ],
+      "correct_answer": "C",
+      "explanation": "A definição da seção 8.4.2 é operacional e inequívoca: a medição convencional determina o campo de velocidades na localização do propulsor usando um modelo sem propulsor instalado. Esse campo é denominado esteira nominal para distingui-lo do campo com o propulsor em funcionamento. A medição é feita no plano do propulsor e considera as componentes axial, radial e tangencial; o resultado fornece indicações iniciais sobre o escoamento de entrada e o risco de cavitação (Larsson & Raven, Chapter 8 §8.4.2, p.105).",
+      "source": {
+        "author": "LARSSON, Lars; RAVEN, Hoyte C.",
+        "title": "Ship Resistance and Flow",
+        "edition": "SNAME, 2010, first printing",
+        "locator": "Chapter 8 §8.4.2, printed p.105 (PDF p.125)"
+      },
+      "tags": [
+        "esteira nominal",
+        "campo de velocidades",
+        "plano do propulsor",
+        "escoamento de entrada",
+        "larsson-resistance",
+        "larsson-resistance::ch8"
+      ],
+      "taxonomy": {
+        "subject_id": "I",
+        "subject_slug": "manobrabilidade",
+        "bibliography_id": "larsson-resistance",
+        "chapter_id": "larsson-resistance::ch8",
+        "topic_id": "I-larsson-resistance-ch8-1-9-esteira-nominal",
+        "subtopic_id": null
+      },
+      "tracking": {
+        "subject_slug": "manobrabilidade",
+        "work": {
+          "id": "larsson-resistance",
+          "title": "LARSSON & RAVEN — Ship Resistance and Flow",
+          "author": "LARSSON, Lars; RAVEN, Hoyte C."
+        },
+        "chapter": {
+          "id": "larsson-resistance::ch8",
+          "number": "ch8",
+          "title": "Resistance Tests",
+          "label": "Chapter 8"
+        },
+        "section": "§8.4.2, printed p.105",
+        "module": "1. Resistência do navio e métodos de obtenção",
+        "topic": {
+          "id": "I-larsson-resistance-ch8-1-9-esteira-nominal",
+          "title": "Esteira nominal"
+        }
+      },
+      "provenance": {
+        "audit_restore": {
+          "batch": 169,
+          "reason": "individual-primary-source-review; definition-aligned-stem-and-distractors; exact-section-and-page-locator"
+        }
+      }
+    }
+  ]
+}

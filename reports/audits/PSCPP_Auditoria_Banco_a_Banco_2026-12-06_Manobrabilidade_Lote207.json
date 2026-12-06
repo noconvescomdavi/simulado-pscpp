@@ -1,0 +1,123 @@
+{
+  "prefix": "PSCPP_Auditoria_Banco_a_Banco",
+  "date": "2026-12-06",
+  "execution": "lote-207",
+  "bank": "Manobrabilidade",
+  "repository": "noconvescomdavi/simulado-pscpp",
+  "main": {
+    "branch": "main",
+    "commit": "b3db0c3ddda46c7deb87ae239a0ef33f848c8341",
+    "canonical_path": "data/questions/manobrabilidade.json",
+    "canonical_blob_sha": "7d91a960b5901e1595e723d0382ddd3693616a62",
+    "question_count": 4089,
+    "bibliography_path": "data/study/bibliography.js",
+    "bibliography_blob_sha": "e5ab2901f77987859aa4148b8b08189a508e7472",
+    "catalog_path": "reports/bibliography-catalog.json",
+    "catalog_blob_sha": "2ac17757ee52cc2c9b36156f2b07f9692c5d3744"
+  },
+  "audit_branch": {
+    "name": "audit/manobrabilidade-condicoes-ensaios-lote160-20261204",
+    "head": "e9ba2b9747ac1f84aae563f1b832f45fea047709",
+    "compared_to_main": {
+      "status": "ahead",
+      "ahead_by": 128,
+      "behind_by": 0
+    },
+    "pr": 406,
+    "pr_state": "open",
+    "draft": true,
+    "mergeable": true,
+    "commits": 129,
+    "changed_files": 74
+  },
+  "individually_reviewed": {
+    "MAN-1095": {
+      "status": "editorial_override_implemented_primary_text_checked_runtime_pending",
+      "original_answer": "E",
+      "final_answer": "E",
+      "canonical_id_preserved": true,
+      "correction": "Stem and five alternatives reconstructed to ask specifically about shallow-water lateral forces, yawing moment, and turning trajectory; explanation tied to §13.2.",
+      "source": "Lewis, Principles of Naval Architecture, Second Revision, Volume III (1989), Chapter IX §13.2, printed pp. 280–282, Figs. 98–101",
+      "source_url": "https://drive.google.com/file/d/1Za6N1Cbbo6v_ZZ-g1UxFWQ82SLsMrOjp/view",
+      "source_inspection": "PDF text extraction in Library; figures not visually inspected",
+      "taxonomy": "pna-v3::ch9-s13",
+      "catalog_match": "pna-v3 / Chapter IX Section 13: Vessel Waterway Interactions",
+      "restoration_path": "data/question-restorations/manobrabilidade-fontes-lote-207.json",
+      "restoration_blob_sha": "3af3404bf58eb60cfcac723c4056206093a5d55a",
+      "loader_path": "lib/question-restorations.js",
+      "loader_blob_sha": "11dd85a931f4ab5bff01c00ff76742363ce0377f",
+      "commit_pack": "5da092201e43000ba2218e5717ef17d89e028c54",
+      "commit_loader": "73376938d8359c2366f70cf777b4f8c4fd22a5ff",
+      "structural_check": "JSON parsed; one stable ID; five alternatives; loader import and map registration confirmed by reread"
+    },
+    "MAN-1094": {
+      "status": "pending_source_locator_reconciliation",
+      "finding": "Current main cites PNA III Chapter IX Sections 1,3,4,5,6,10,12,13,14 generically and chapter_id pna-v3::ch9-s12. Its specific current-effects source should be checked against §12.3, not §12.2 (Dynamic Behavior in Wind). Do not apply the earlier generic locator.",
+      "next_action": "Read PNA III §12.3 Current Effects directly and reconcile exact printed pages and catalog ch9-s12 before deciding whether to reconstruct."
+    },
+    "MAN-1096": {
+      "status": "pending_individual_primary_source_review",
+      "candidate_source": "PNA III Chapter IX §13.5 Sinkage and Trim; exact pages and claim scope to verify"
+    },
+    "MAN-1097": {
+      "status": "pending_individual_primary_source_review",
+      "candidate_source": "PNA III Chapter IX §13.3 Effects of Narrow Channels or relevant bank-interaction section; exact source and locator to verify"
+    }
+  },
+  "previously_reported_overrides": {
+    "ids": [
+      "MAN-1088",
+      "MAN-1089",
+      "MAN-1090",
+      "MAN-1091",
+      "MAN-1092",
+      "MAN-1093"
+    ],
+    "status": "present in auditedContentEdits on branch; production/runtime homologation not yet established in this execution"
+  },
+  "tests": {
+    "full_question_bank_audit": "SUCCESS",
+    "audit_main_question_banks": "SUCCESS",
+    "ci": "FAILURE",
+    "latest_ci_runs": [
+      47680792522,
+      47680792569,
+      47680792601
+    ],
+    "baseline_main_ci_run": 47036549408,
+    "baseline_failure": "Complete assertion stems and shared component regression; test-notebook-complete-stems fails on ANV-0006 option hash",
+    "branch_prior_failure_run": 47674597274,
+    "branch_failure": "same ANV-0006 option hash mismatch (actual 6851ac...c811f; expected 14b37b...940454), matching main baseline; classified as pre-existing, not introduced by MAN-1095",
+    "runtime_filters_http_smoke": "not run; preview ready but CI failure blocks full runtime sign-off",
+    "latest_ci_run": 47680973766,
+    "failure": "Complete assertion stems and shared component regression; Options changed: ANV-0006, actual 6851ac73729f9fba2729b6a493534e40acdc19a5f83ef9408943a46460cc811f vs expected 14b37be7dffcce990bed8f600c47de482e012ee7eb0e7d510d4a068326940454. Same failure confirmed in main baseline run 47036549408; pre-existing, not introduced by MAN-1095."
+  },
+  "vercel": {
+    "project": "estibordo-pscpp",
+    "preview_deployment": "dpl_5gCx7cpzQsRgRSfXKeqJVMJ2U7Ep",
+    "preview_sha": "73376938d8359c2366f70cf777b4f8c4fd22a5ff",
+    "preview_state": "READY",
+    "production_deployment": "not changed; main remains production source",
+    "production_merge": "not performed",
+    "note": "Preview READY for exact MAN-1095 code commit 73376938. Checkpoint-only descendant e9ba2b9 does not change runtime code. Production main remains unchanged; no merge."
+  },
+  "library": {
+    "search_for_latest_prefix_checkpoint": "searched; exact latest checkpoint not returned",
+    "upload": "failed: library_storage_limit_exceeded; checkpoint remains in GitHub"
+  },
+  "next_batch": [
+    "Continue only Manobrabilidade.",
+    "Resolve MAN-1094 against PNA III §12.3 Current Effects.",
+    "Inspect MAN-1095 runtime after CI and Vercel preview complete; validate caderno loader and filters.",
+    "Review MAN-1096 and MAN-1097 individually against exact PNA III subsections.",
+    "Reconcile PRs #399, #402, #404 and #406; do not merge while draft/CI blockers remain.",
+    "Do not begin Navegação em Águas Restritas until Manobrabilidade is technically complete."
+  ],
+  "safety": {
+    "canonical_bank_edited": false,
+    "separate_simulado_pscpp_bank_edited": false,
+    "user_data_edited": false,
+    "learner_history_or_activity_state_edited": false,
+    "quarantined_questions_reactivated": false
+  }
+}

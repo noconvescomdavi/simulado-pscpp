@@ -1,0 +1,138 @@
+{
+  "checkpoint_prefix": "PSCPP_Auditoria_Banco_a_Banco",
+  "bank": "Manobrabilidade",
+  "batch": 181,
+  "execution_date": "2026-12-05",
+  "status": "Reconciliação documental e correção de metadado da restauração MAN-1070. Nenhuma nova questão foi submetida a revisão técnica individual nesta execução. MAN-1070 continua sem homologação de runtime/filtros, sem merge e sem publicação em produção.",
+  "baseline": {
+    "main_sha": "b3db0c3ddda46c7deb87ae239a0ef33f848c8341",
+    "canonical_bank_path": "data/questions/manobrabilidade.json",
+    "canonical_bank_blob_sha": "7d91a960b5901e1595e723d0382ddd3693616a62",
+    "canonical_records": 4089,
+    "catalog_path": "reports/bibliography-catalog.json",
+    "catalog_blob_sha": "2ac17757ee52cc2c9b36156f2f07f9692c5d3744",
+    "branch": "audit/manobrabilidade-condicoes-ensaios-lote160-20261204",
+    "prior_preview_sha": "2ba6e1ad98bb542a9fe23ea2af917ad2c691358f"
+  },
+  "library": {
+    "search": "Busca por nome/prefixo na Biblioteca não localizou checkpoint Lote 180 ou posterior. Resultados semânticos foram documentos históricos de auditorias anteriores; listagem recursiva recente não apresentou arquivo com o prefixo solicitado.",
+    "latest_checkpoint_in_github": "reports/audits/PSCPP_Auditoria_Banco_a_Banco_2026-12-05_Manobrabilidade_Lote180.json",
+    "library_copy": "Não criada; execuções anteriores registraram library_storage_limit_exceeded. A pesquisa atual não encontrou cópia do lote 180."
+  },
+  "reviewed_ids": {
+    "current_execution": [],
+    "metadata_corrected": [
+      "MAN-1070 restoration invariant"
+    ],
+    "individually_corrected": [
+      "MAN-1070 (lote 177; não recontar como correção nova)"
+    ],
+    "pending": [
+      "MAN-1070 generated runtime payload",
+      "MAN-1070 caderno filters/E2E",
+      "MAN-1071 onward"
+    ]
+  },
+  "man_1070": {
+    "canonical_id_preserved": true,
+    "canonical_main_answer": "E",
+    "branch_override_answer": "E",
+    "original_canonical_taxonomy": "I-pna-v2-ch6-s10-2-6-passo-controlavel",
+    "override_taxonomy": "I-pna-v2-ch6-s10-2-6-propulsao-a-jato",
+    "module_preserved": true,
+    "topic_code_preserved": "2.6",
+    "source": "Lewis, Principles of Naval Architecture, Volume II, Second Revision (third edition), first printing November 1988.",
+    "locator": "Chapter VI §10.2, printed pp.226–228 / PDF pp.235–237.",
+    "restoration_path": "data/question-restorations/manobrabilidade-fontes-lote-177.json",
+    "prior_restoration_blob_sha": "6716daa6d9d63c64e427fb07724309f3c488a47e",
+    "corrected_restoration_blob_sha": "730fafe2c5bd882f4b485a5c740d018ef04318d8",
+    "correction_commit": "7f1ab84a8f98fb9016081120de4cf374dd0a0532",
+    "correction": "Corrigido o array invariants: agora declara que módulo e topic_code foram preservados e que taxonomy/topic_id mudaram intencionalmente de passo-controlavel para propulsao-a-jato.",
+    "evidence": "O payload questions[MAN-1070] no mesmo JSON e o objeto correction já mostravam taxonomy_changed=true e taxonomy_changed_from/to distintos. A redação anterior contradizia esses dados.",
+    "historical_exam_provenance": "Não verificada.",
+    "status": "Correção editorial implementada; runtime e filtros ainda não homologados."
+  },
+  "implementation": {
+    "loader_path": "lib/question-restorations.js",
+    "loader_blob_sha": "52d0eba11f8ccfe61b1195132fef8bf2335c9733",
+    "import_and_registry_lote177_confirmed": true,
+    "assembly_path": "lib/question-banks-source.js",
+    "runtime_consumer_path": "lib/question-banks.js",
+    "runtime_generator": "scripts/generate-runtime-question-banks.mjs",
+    "generated_runtime_artifact": "data/questions/runtime-active-banks.json",
+    "generated_artifact_tracked": false,
+    "runtime_payload_and_filters_inspected": false,
+    "canonical_bank_changed": false,
+    "catalog_changed": false,
+    "separate_simulado_bank_changed": false,
+    "user_data_changed": false,
+    "student_history_changed": false,
+    "activity_states_changed": false,
+    "quarantined_questions_reactivated": false
+  },
+  "tests": {
+    "full_question_bank_audit": {
+      "run": 47526497037,
+      "status": "SUCCESS"
+    },
+    "audit_main_question_banks": {
+      "run": 47526497038,
+      "status": "SUCCESS"
+    },
+    "ci": {
+      "run": 47526497064,
+      "status": "FAILURE",
+      "failed_step": "Complete assertion stems and shared component regression",
+      "assertion": "Options changed: ANV-0006",
+      "actual_hash": "6851ac73729f9fba2729b6a493534e40acdc19a5f83ef9408943a46460cc811f",
+      "expected_hash": "14b37be7dffcce990bed8f600c47de482e012ee7eb0e7d510d4a068326940454"
+    },
+    "baseline": {
+      "run": 47036549408,
+      "same_id_step_and_hashes_previously_recorded": true,
+      "independently_rerun_this_execution": false
+    },
+    "after_failure_skipped": [
+      "Editorial stage 2 quarantine",
+      "Question semantic audit",
+      "Enforce semantic audit",
+      "Full runtime source audit",
+      "Build",
+      "Legislation notebook regression",
+      "HTTP smoke E2E"
+    ]
+  },
+  "prs": {
+    "audit_branch": "audit/manobrabilidade-condicoes-ensaios-lote160-20261204",
+    "known_pr": "https://github.com/noconvescomdavi/simulado-pscpp/pull/406",
+    "status_last_verified": "Open / Draft; current PR metadata lookup did not return PR #406 in this run, so state requires fresh direct confirmation.",
+    "concurrent_prs": [
+      "#402",
+      "#404"
+    ],
+    "merge_block": "Required CI failure and runtime/filter/smoke not verified. Shared loader overlaps require reconciliation. No merge."
+  },
+  "deployment": {
+    "preview": {
+      "id": "dpl_GfqiCeJ2Fz1Fapuroye7fJHC1v5n",
+      "sha": "2ba6e1ad98bb542a9fe23ea2af917ad2c691358f",
+      "status": "READY",
+      "url": "https://estibordo-pscpp-nahfuju00-estibordo.vercel.app"
+    },
+    "production": {
+      "status": "READY",
+      "sha": "b3db0c3ddda46c7deb87ae239a0ef33f848c8341",
+      "includes_man1070_override": false
+    },
+    "http_content_inspection": false
+  },
+  "next_batch": "Retomar Manobrabilidade: acompanhar CI e Vercel do commit 7f1ab84a8f98fb9016081120de4cf374dd0a0532; validar MAN-1070 no artefato runtime gerado e filtros/E2E; resolver ANV-0006 sem enfraquecer asserções; reconciliar PRs concorrentes. Só iniciar MAN-1071 após homologação de MAN-1070.",
+  "invariants": [
+    "IDs preservados",
+    "Banco canônico não alterado",
+    "Catálogo não alterado",
+    "Banco separado Simulado PSCPP não alterado",
+    "Dados/histórico/estados de atividade intocados",
+    "Nenhuma questão em quarentena reativada"
+  ]
+}

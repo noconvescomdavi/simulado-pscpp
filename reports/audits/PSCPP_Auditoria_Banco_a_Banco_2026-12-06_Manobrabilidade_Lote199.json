@@ -1,0 +1,65 @@
+{
+  "audit": "PSCPP_Auditoria_Banco_a_Banco",
+  "date": "2026-12-06",
+  "batch": 199,
+  "bank": "Manobrabilidade",
+  "status": "MAN-1088 corrigida em override; banco ainda não concluído",
+  "main": {
+    "sha": "b3db0c3ddda46c7deb87ae239a0ef33f848c8341",
+    "canonical_path": "data/questions/manobrabilidade.json",
+    "canonical_blob": "7d91a960b5901e1595e723d0382ddd3693616a62",
+    "question_count": 4089,
+    "loader_path": "lib/question-restorations.js",
+    "loader_blob": "a337a1ae264aec158c7e7926e7f331070b40e4a4",
+    "bibliography_path": "data/study/bibliography.js",
+    "bibliography_blob": "e5ab2901f77987859aa4148b8b08189a508e7472",
+    "catalog_path": "reports/bibliography-catalog.json",
+    "catalog_blob": "2ac17757ee52cc2c9b36156f2b07f9692c5d3744"
+  },
+  "branch": "audit/manobrabilidade-condicoes-ensaios-lote160-20261204",
+  "branch_head": "a5646646ddbbb63ec495cc6a8b537b10072cd41c",
+  "pr": 406,
+  "reviewed": {
+    "MAN-1088": {
+      "status": "corrigida-em-override; testes pendentes",
+      "answer_before": "C",
+      "answer_after": "C",
+      "evidence": "Lewis (ed.), Principles of Naval Architecture, Volume III, Second Revision, Chapter IX §3.1, printed pp.195–196; Biblioteca file_id file_00000000cc94820e96e089a66666040b; PDF pages 204–205. PDF p.204 contains heading 3.1 and explicit distinction: Case I preserves straightness but not direction; Case II preserves straightness and original direction; Case IV returns to original transverse position. New override path data/question-restorations/manobrabilidade-fontes-lote-199.json. Taxonomy pna-v3::ch9-s3; topic id reused from MAN-451. Alternative C uniquely states Case II vs Case I; A/E describe positional Case IV, B Case I, D non-oscillatory Case III."
+    },
+    "MAN-1089": {
+      "status": "corrigida-no-lote-197; não repetida",
+      "answer": "D",
+      "evidence": "MSC/Circ.1053 Annex Chapter 2 §§2.1.1–2.1.3 and §2.2, printed pp.30–31."
+    },
+    "MAN-1090": "pendente de cotejo primário individual",
+    "MAN-1091": "pendente de cotejo primário individual",
+    "MAN-1092": "pendente de delimitação normativa",
+    "MAN-1093": "pendente de localizador específico",
+    "MAN-1094": "pendente de localizador específico",
+    "MAN-1095": "pendente de localizador específico",
+    "MAN-1096": "pendente de fonte/localizador específico",
+    "MAN-1097": "pendente de fonte/localizador específico"
+  },
+  "bibliography_change": "data/study/bibliography.js: pna-v3 ch9-s3 pageStart/pageEnd corrigidos de 204–207 para 195–198 (páginas impressas); seção ch9-s3 e catálogo estrutural mantidos.",
+  "tests": {
+    "audit_main_question_banks": "SUCCESS em SHA anterior 2cd527f7; novo HEAD precisa rodar",
+    "full_question_bank_audit": "SUCCESS em SHA anterior 2cd527f7; novo HEAD precisa rodar",
+    "ci": "FAILURE no SHA anterior 2cd527f7, job validate, step Complete assertion stems and shared component regression; regressão vs main precisa ser comparada novamente no novo HEAD",
+    "runtime_filters_http_smoke": "não executados",
+    "CI": "FAILURE no run 47634645465; etapa Complete assertion stems and shared component regression, AssertionError Options changed: ANV-0006; actual hash 6851ac73729f9fba2729b6a493534e40acdc19a5f83ef9408943a46460cc811f versus expected 14b37be7dffcce990bed8f600c47de482e012ee7eb0e7d510d4a068326940454. Baseline main run 47036549408 reproduziu exatamente os mesmos hashes; falha preexistente, sem regressão atribuível a MAN-1088.",
+    "Audit_Main_Question_Banks": "SUCCESS no SHA fd3a143c58928fe854fb8982ef374f534187da9f (run 47634645424)",
+    "Full_Question_Bank_Audit": "SUCCESS no SHA fd3a143c58928fe854fb8982ef374f534187da9f (run 47634645428)"
+  },
+  "deployment": {
+    "preview": "BUILDING para fd3a143c58928fe854fb8982ef374f534187da9f, dpl_ERnuGanXRQzktwU1jiCyxxFuz39g; checksConclusion failed, aguardar estado terminal",
+    "production": "READY somente para main b3db0c3; não contém MAN-1088/1089 dos PRs"
+  },
+  "invariants": [
+    "banco canônico não alterado",
+    "IDs e gabaritos preservados",
+    "banco separado do Simulado PSCPP não alterado",
+    "dados/histórico/estados de usuários não alterados",
+    "nenhuma questão em quarentena reativada"
+  ],
+  "next_batch": "Concluir testes/preview do SHA a5646646; revisar MAN-1090 individualmente com PNA III Chapter IX §10 (parada) e/ou fonte IMO específica; seguir em Manobrabilidade sem avançar para NAR."
+}

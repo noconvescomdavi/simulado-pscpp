@@ -1,0 +1,72 @@
+{
+  "schema_version": "1.0",
+  "title": "PSCPP_Auditoria_Banco_a_Banco — Manobrabilidade — Lote 189",
+  "date": "2026-12-05",
+  "status": "OPEN_NOT_HOMOLOGATED",
+  "bank": "manobrabilidade",
+  "reconciliation": {
+    "main_sha": "b3db0c3ddda46c7deb87ae239a0ef33f848c8341",
+    "canonical_path": "data/questions/manobrabilidade.json",
+    "canonical_blob_sha": "7d91a960b5901e1595e723d0382ddd3693616a62",
+    "canonical_records": 4089,
+    "catalog_path": "reports/bibliography-catalog.json",
+    "catalog_blob_sha": "2ac17757ee52cc2c9b36156f2f07f9692c5d3744",
+    "main_loader_blob_sha": "a337a1ae264aec158c7e7926e7f331070b40e4a4",
+    "branch": "audit/manobrabilidade-condicoes-ensaios-lote160-20261204",
+    "previous_checkpoint_head": "9eeb5be0d916fda688e8a5ae46a063aa3edda2c6"
+  },
+  "reviewed_ids": ["MAN-1070"],
+  "corrections_this_run": [],
+  "pending_ids": [
+    "MAN-1070: runtime, filtros, HTTP smoke e inspeção visual das equações da página impressa 227",
+    "MAN-1071 em diante: revisão individual não iniciada"
+  ],
+  "evidence": {
+    "restoration_path": "data/question-restorations/manobrabilidade-fontes-lote-177.json",
+    "restoration_blob_sha": "bed22cd3662ce350ecfa7d73b1ea36098972ec22",
+    "source": "Lewis, Principles of Naval Architecture, Volume II, Second Revision, Chapter VI §10.2, páginas impressas 226–228",
+    "finding": "A restauração focaliza perdas de admissão na propulsão a jato, preserva MAN-1070 e gabarito E. A evidência textual sustenta a resposta; os símbolos matemáticos da p.227 não foram inspecionados visualmente.",
+    "main_vs_branch": "A restauração não está na main; existe na branch do PR #406 e é importada pelo loader dessa branch. Não está publicada em produção.",
+    "library": "Busca sem checkpoint com o prefixo solicitado; listagem recursiva também não retornou arquivos correspondentes."
+  },
+  "tests": {
+    "tested_sha": "9eeb5be0d916fda688e8a5ae46a063aa3edda2c6",
+    "runs": [
+      {"name": "Audit Main Question Banks", "run_id": 47572406199, "conclusion": "success"},
+      {"name": "Full Question Bank Audit", "run_id": 47572406207, "conclusion": "success"},
+      {"name": "CI", "run_id": 47572406202, "conclusion": "failure", "job": "validate", "failed_step": "Complete assertion stems and shared component regression"}
+    ],
+    "baseline": {"run_id": 47036549408, "conclusion": "failure", "job": "validate", "failed_step": "Complete assertion stems and shared component regression"},
+    "comparison": "O mesmo job e etapa falham no HEAD e no baseline. No HEAD, as etapas até Audit question formatting passaram; o step 15 falhou. Quarentena editorial, auditoria semântica, auditoria runtime, build e HTTP smoke foram SKIPPED, não aprovados."
+  },
+  "pull_requests": [
+    {"number": 406, "state": "open", "draft": true, "merged": false, "recorded_head": "7f23a533958e1aef4313b184d7c779732c13461d", "reviews": []},
+    {"number": 402, "state": "open", "note": "sobreposição potencial do loader compartilhado; conciliação pendente"},
+    {"number": 404, "state": "open", "note": "sobreposição potencial do loader compartilhado; conciliação pendente"}
+  ],
+  "deployment": {
+    "preview": {
+      "id": "dpl_Cou2PMy2pVuNt1KN87c7C31pETNN",
+      "sha": "9eeb5be0d916fda688e8a5ae46a063aa3edda2c6",
+      "state": "READY",
+      "url": "https://estibordo-pscpp-6so9j26po-estibordo.vercel.app"
+    },
+    "production": {
+      "id": "dpl_HkzNv6SxobosrpxCDTcK6Y57fgfX",
+      "sha": "b3db0c3ddda46c7deb87ae239a0ef33f848c8341",
+      "state": "READY",
+      "contains_lote177": false
+    },
+    "vercel_commit_status": "pending"
+  },
+  "merges": [],
+  "safety": {
+    "canonical_bank_unchanged": true,
+    "separate_simulado_pscpp_bank_unchanged": true,
+    "user_data_untouched": true,
+    "student_history_untouched": true,
+    "activity_states_untouched": true,
+    "quarantined_questions_reactivated": []
+  },
+  "next": "Continuar exclusivamente Manobrabilidade: inspeção visual da p.227; runtime, filtros e HTTP smoke de MAN-1070; resolver ou isolar a falha de asserção compartilhada sem enfraquecer testes; reconciliar PRs #402, #404 e #406. Não iniciar MAN-1071 até homologar MAN-1070."
+}

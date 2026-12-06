@@ -1,0 +1,89 @@
+{
+  "audit": "PSCPP_Auditoria_Banco_a_Banco",
+  "date": "2026-12-06",
+  "subject": "manobrabilidade",
+  "batch": 205,
+  "repository": "noconvescomdavi/simulado-pscpp",
+  "branch": "audit/manobrabilidade-condicoes-ensaios-lote160-20261204",
+  "baseline_main": {
+    "canonical_bank_path": "data/questions/manobrabilidade.json",
+    "canonical_bank_blob_sha": "7d91a960b5901e1595e723d0382ddd3693616a62",
+    "question_count": 4089,
+    "loader_path": "lib/question-restorations.js",
+    "loader_blob_sha": "a337a1ae264aec158c7e7926e7f331070b40e4a4",
+    "bibliography_path": "data/study/bibliography.js",
+    "bibliography_blob_sha": "e5ab2901f77987859aa4148b8b08189a508e7472",
+    "catalog_path": "reports/bibliography-catalog.json",
+    "catalog_blob_sha": "2ac17757ee52cc2c9b36156f2b07f9692c5d3744"
+  },
+  "reviewed": [
+    {
+      "id": "MAN-1093",
+      "canonical_answer": "C",
+      "status": "technical-concept-and-answer-verified; bibliographic-metadata-and-editorial-override-pending",
+      "source": {
+        "work": "Lewis (ed.), Principles of Naval Architecture, Volume III, Second Revision",
+        "catalog_key": "pna-v3",
+        "catalog_chapter": "pna-v3::ch9-s12",
+        "section": "Chapter IX, Section 12.2",
+        "printed_pages": "269-270",
+        "pdf_pages": "278-279",
+        "evidence": "Direct inspection of Library PDF pages: wind forces and moments depend on above-water area and square of relative wind velocity; vary with wind direction relative to ship axes; equations 107-109 define aerodynamic surge/sway forces and yaw moment Xa/Ya/Na using relative wind components, projected aerodynamic areas and force-center position; rudder angle counters aerodynamic and hydrodynamic forces/moments, with beam wind requiring greater rudder angle.",
+        "library_file": "Lewis E.V. Principles of Naval Architecture Second Revision. Volume III, 1988.pdf",
+        "edition_discrepancy": "PDF filename identifies 1988; bibliography.js records 2nd Revision, 1989. Resolve imprint/title-page metadata before updating source edition field."
+      },
+      "finding": "Alternative C is technically supported; A, B, D and E conflict with source statements. Current canonical locator only lists selected Chapter IX sections broadly, not §12.2/pages; explanation is generic and omits the specific force/moment dependencies.",
+      "decision": "No code or bank edit in this run. Preserve canonical item and answer while edition metadata and editorial wording are reconciled. Do not label fully corrected or runtime-homologated."
+    }
+  ],
+  "pending": [
+    "Resolve exact publication-year/imprint discrepancy between Library PDF and current bibliography record",
+    "Create precise override for MAN-1093 with §12.2 and pp.269-270 after edition reconciliation",
+    "MAN-1094 through MAN-1097 individual review",
+    "Runtime, filters and HTTP verification for overrides 197,199,200,202,204"
+  ],
+  "branch_override": {
+    "path": "data/question-restorations/manobrabilidade-fontes-lote-204.json",
+    "blob_sha": "40f6f6efd4b64b3228a6ec01fdcd0211426de920",
+    "status": "exists on audit branch; MAN-1092 only"
+  },
+  "pr": {
+    "number": 406,
+    "state": "open",
+    "draft": true,
+    "head_sha": "1e9eed77b19b7de5fb57fbf0b9e27d403fa3d665"
+  },
+  "tests": {
+    "full_question_bank_audit": {
+      "run": 47662206885,
+      "conclusion": "success"
+    },
+    "audit_main_question_banks": {
+      "run": 47662206966,
+      "conclusion": "success"
+    },
+    "ci": {
+      "run": 47662206933,
+      "conclusion": "failure"
+    },
+    "runtime_filters_http": "not verified"
+  },
+  "vercel": {
+    "preview": {
+      "deployment_id": "dpl_F5namuMX3DK1f3oG47j7QKfisopq",
+      "state": "CANCELED",
+      "sha": "1e9eed77b19b7de5fb57fbf0b9e27d403fa3d665"
+    },
+    "production": {
+      "state": "READY",
+      "sha": "b3db0c3ddda46c7deb87ae239a0ef33f848c8341",
+      "includes_audit_changes": false
+    }
+  },
+  "library": {
+    "search": "No checkpoint with requested prefix located in Library search.",
+    "fallback": "Cumulative checkpoint recorded as PR #406 comment 7459984941; earlier Library upload attempts reported storage limit."
+  },
+  "invariants": "No canonical question bank, user data, student history, activity state, separate Simulado PSCPP bank or quarantine state changed.",
+  "next": "Resolve PNA III edition metadata, then implement precise MAN-1093 override and continue MAN-1094. Remain in Manobrabilidade; do not start NAR yet."
+}

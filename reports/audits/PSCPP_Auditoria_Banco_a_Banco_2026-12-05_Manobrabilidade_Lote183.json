@@ -1,0 +1,187 @@
+{
+  "checkpoint_prefix": "PSCPP_Auditoria_Banco_a_Banco",
+  "bank": "Manobrabilidade",
+  "batch": 183,
+  "execution_date": "2026-12-05",
+  "status": "Revisão individual de MAN-1070 aprofundada com leitura direta das páginas da fonte primária. Conteúdo técnico da correção confirmado; runtime servido, filtros e CI completo continuam pendentes. Nenhuma nova questão corrigida nesta execução.",
+  "baseline": {
+    "main_sha": "b3db0c3ddda46c7deb87ae239a0ef33f848c8341",
+    "canonical_bank_path": "data/questions/manobrabilidade.json",
+    "canonical_bank_blob_sha": "7d91a960b5901e1595e723d0382ddd3693616a62",
+    "canonical_records": 4089,
+    "catalog_path": "reports/bibliography-catalog.json",
+    "catalog_blob_sha": "2ac17757ee52cc2c9b36156f2f07f9692c5d3744",
+    "branch": "audit/manobrabilidade-condicoes-ensaios-lote160-20261204",
+    "branch_head_before_checkpoint": "a4515bb7c16e5be1858ad1c464872da88df11a3e",
+    "pr": 406,
+    "pr_state": "open",
+    "pr_draft": true,
+    "pr_mergeable": true
+  },
+  "library": {
+    "exact_prefix_search": "Não localizou checkpoint desta série na Biblioteca.",
+    "semantic_search_results": "Resultados retornaram blocos PSCPP 182/183 de outra sequência, inventário e relatórios gerais; não são checkpoints PSCPP_Auditoria_Banco_a_Banco desta automação.",
+    "latest_checkpoint_in_branch": "reports/audits/PSCPP_Auditoria_Banco_a_Banco_2026-12-05_Manobrabilidade_Lote182.json",
+    "library_copy": "Não criada nesta execução; tentativa anterior falhou por library_storage_limit_exceeded."
+  },
+  "reviewed_ids": {
+    "current_execution": [
+      "MAN-1070"
+    ],
+    "technically_rechecked": [
+      "MAN-1070 — Lewis Volume II, Chapter VI §10.2, printed pp.226–228 / PDF pp.235–237; leitura textual das páginas 235–237 da cópia PDF da Biblioteca."
+    ],
+    "newly_corrected": [],
+    "cumulative_corrected": [
+      "MAN-1070 — restauração lote 177, correção anterior; não recontada neste lote."
+    ],
+    "pending": [
+      "MAN-1070 runtime payload inspection",
+      "MAN-1070 filters and student-facing HTTP/E2E",
+      "ANV-0006 CI gate",
+      "MAN-1071 onward"
+    ]
+  },
+  "man_1070": {
+    "canonical_main": {
+      "id": "MAN-1070",
+      "answer": "E",
+      "taxonomy": "I-pna-v2-ch6-s10-2-6-passo-controlavel",
+      "original_style": "Assertivas I–IV"
+    },
+    "branch_override": {
+      "id": "MAN-1070",
+      "answer": "E",
+      "taxonomy": "I-pna-v2-ch6-s10-2-6-propulsao-a-jato",
+      "topic_code": "2.6",
+      "style": "Múltipla escolha contextualizada",
+      "restoration_path": "data/question-restorations/manobrabilidade-fontes-lote-177.json",
+      "restoration_blob_sha": "730fafe2c5bd882f4b485a5c740d018ef04318d8"
+    },
+    "primary_source": {
+      "title": "LEWIS, Edward V. (ed.). Principles of Naval Architecture, Volume II. Second Revision (third edition), first printing November 1988.",
+      "library_file": "Lewis E.V. Principles of Naval Architecture Second Revision. Volume II, 1988.pdf",
+      "library_ref": "turn28file0",
+      "pages_read": "PDF pp.235–237; printed pp.226–228",
+      "locator": "Chapter VI — Propulsion, §10.2 Jet Propulsion",
+      "findings": [
+        "A análise ideal pressupõe água chegando ao impelidor com velocidade igual à do navio, como se admitida pela proa sem perdas.",
+        "Perdas de admissão podem reduzir a velocidade da água a quase zero relativa ao navio antes do impelidor.",
+        "Nessa condição o impelidor fornece a aceleração desde quase zero e a energia cinética adicional.",
+        "A análise não inclui eficiência da bomba nem perdas inevitáveis por atrito na admissão e nos dutos; a eficiência global tende a ser baixa."
+      ],
+      "limitations": "Extração textual consultada; o parser omitiu símbolos/termos de equações e as imagens das páginas não foram disponibilizadas. A correção usa as afirmações qualitativas explícitas no texto, não valores de equações."
+    },
+    "response_uniqueness": "Na versão restaurada, E é a única alternativa compatível com §10.2; A–D contradizem a necessidade de aceleração adicional ou o efeito das perdas de admissão/bombeamento.",
+    "duplicates": [
+      "MAN-112",
+      "MAN-114",
+      "MAN-115",
+      "MAN-117"
+    ],
+    "taxonomy_crosscheck": "MAN-117 no banco canônico usa módulo 2, topic_code 2.6, tópico Propulsão a jato e topic_id I-pna-v2-ch6-s10-2-6-propulsao-a-jato. A taxonomia do override MAN-1070 coincide com esse tópico.",
+    "catalog_crosscheck": "reports/bibliography-catalog.json inclui pna-v2 / ch6-s10 — Chapter VI, Section 10: Other propulsion devices.",
+    "historical_exam_provenance": "Não verificada."
+  },
+  "implementation": {
+    "restoration_loader": "lib/question-restorations.js",
+    "loader_blob_sha": "52d0eba11f8ccfe61b1195132fef8bf2335c9733",
+    "import_and_registry_confirmed": true,
+    "bank_assembly": "lib/question-banks-source.js",
+    "assembly_blob_sha": "3557d2ebd8c5f6e6b17a68b9bb5d4deacb1a27ed",
+    "applyContentEditorialRestoration_confirmed": true,
+    "generated_runtime_artifact": "data/questions/runtime-active-banks.json",
+    "runtime_artifact_tracked": false,
+    "runtime_payload_inspected": false,
+    "filters_inspected": false,
+    "canonical_bank_changed": false,
+    "catalog_changed": false,
+    "separate_simulado_pscpp_bank_changed": false,
+    "user_data_changed": false,
+    "student_history_changed": false,
+    "activity_states_changed": false,
+    "quarantined_questions_reactivated": false
+  },
+  "tests": {
+    "commit_a4515bb7": {
+      "audit_main_question_banks": {
+        "run": 47532229378,
+        "status": "SUCCESS"
+      },
+      "full_question_bank_audit": {
+        "run": 47532229398,
+        "status": "SUCCESS"
+      },
+      "ci": {
+        "run": 47532229369,
+        "status": "FAILURE",
+        "step": "test:notebook-complete-stems",
+        "id": "ANV-0006",
+        "actual_hash": "6851ac73729f9fba2729b6a493534e40acdc19a5f83ef9408943a46460cc811f",
+        "expected_hash": "14b37be7dffcce990bed8f600c47de482e012ee7eb0e7d510d4a068326940454"
+      }
+    },
+    "baseline": {
+      "main_run": 47036549408,
+      "same_step": true,
+      "same_id": true,
+      "same_actual_hash": true,
+      "same_expected_hash": true,
+      "interpretation": "Falha preexistente confirmada por comparação com o baseline registrado; CI continua FAILURE e não equivale a aprovação do PR."
+    },
+    "later_stages_skipped": [
+      "semantic audit",
+      "full runtime source audit",
+      "build",
+      "HTTP smoke E2E"
+    ]
+  },
+  "deployment": {
+    "latest_preview": {
+      "id": "dpl_CaJkjXtM3C9bBzpf29gJxdGRRFwK",
+      "sha": "a4515bb7c16e5be1858ad1c464872da88df11a3e",
+      "state": "READY",
+      "url": "https://estibordo-pscpp-95kohap93-estibordo.vercel.app"
+    },
+    "production": {
+      "id": "dpl_HkzNv6SxobosrpxCDTcK6Y57fgfX",
+      "sha": "b3db0c3ddda46c7deb87ae239a0ef33f848c8341",
+      "state": "READY",
+      "includes_MAN1070_override": false
+    },
+    "http_content_inspection": false
+  },
+  "prs": {
+    "current": 406,
+    "state": "open",
+    "draft": true,
+    "head_sha": "a4515bb7c16e5be1858ad1c464872da88df11a3e",
+    "base_sha": "b3db0c3ddda46c7deb87ae239a0ef33f848c8341",
+    "concurrent": [
+      {
+        "number": 402,
+        "state": "open",
+        "draft": false,
+        "branch": "audit/manobrabilidade-lote-139-track-reach-20261203",
+        "head_sha": "eb51b7fca01f3bb35f6f1cbb6717aee935c028e4"
+      },
+      {
+        "number": 404,
+        "state": "open",
+        "draft": true,
+        "branch": "audit/manobrabilidade-a601-man1646-20261204",
+        "head_sha": "2ac91847d5f63250016ed4f7171af53e4d60cab9"
+      }
+    ],
+    "merge_block": "Required CI failure; runtime payload, filters and HTTP smoke not verified; overlapping loader changes among #402/#404/#406 require reconciliation."
+  },
+  "next_batch": "Continuar exclusivamente em Manobrabilidade. A correção MAN-1070 foi tecnicamente confrontada com a fonte e taxonomia/catálogo, mas não está homologada no runtime. Obter evidência do payload gerado e filtros; resolver o gate ANV-0006 sem enfraquecer teste; reconciliar PRs concorrentes. Iniciar MAN-1071 somente após os gates de MAN-1070.",
+  "invariants": [
+    "IDs estáveis",
+    "Banco canônico inalterado",
+    "Catálogo inalterado",
+    "Banco separado do Simulado PSCPP inalterado",
+    "Dados, histórico e estados de atividade intocados",
+    "Nenhuma questão em quarentena reativada"
+  ]
+}

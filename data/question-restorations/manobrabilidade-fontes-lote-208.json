@@ -1,0 +1,120 @@
+{
+  "audit": {
+    "batch": "Manobrabilidade lote 208",
+    "audit_id": "PSCPP-MAN-208",
+    "reviewed_on": "2026-12-06",
+    "baseline_main_sha": "b3db0c3ddda46c7deb87ae239a0ef33f848c8341",
+    "canonical_bank_path": "data/questions/manobrabilidade.json",
+    "canonical_bank_blob_sha": "7d91a960b5901e1595e723d0382ddd3693616a62",
+    "bibliography_path": "data/study/bibliography.js",
+    "bibliography_blob_sha": "e5ab2901f77987859aa4148b8b08189a508e7472",
+    "catalog_path": "reports/bibliography-catalog.json",
+    "catalog_blob_sha": "2ac17757ee52cc2c9b36156f2b07f9692c9b36156f2f07f9692c5d3744",
+    "loader_path": "lib/question-restorations.js",
+    "source_files": [
+      {
+        "title": "LEWIS, Edward V. (ed.), Principles of Naval Architecture, Second Revision, Volume III",
+        "edition": "Copyright 1989; First Printing November 1989",
+        "library_file_id": "libfile_a1e618858e888191ad2c56aa36d4ad01",
+        "filename": "Lewis E.V. Principles of Naval Architecture Second Revision Volume III, 1988.pdf",
+        "drive_url": "https://drive.google.com/file/d/1Za6N1Cbbo6v_ZZ-g1UxFWQ82SLsMrOjp/view",
+        "checked_locators": [
+          "Chapter IX §12.3 Current Effects, printed pp.271–272; PDF pp.280–281",
+          "Relative velocity ship-water; current velocity/direction earth-fixed; nonuniform currents and gradients in river/canal bends; low speed through water may be insufficient to develop adequate rudder and hull force"
+        ]
+      }
+    ],
+    "records": [
+      {
+        "id": "MAN-1094",
+        "answer_before": "D",
+        "answer_after": "D",
+        "canonical_id_preserved": true,
+        "prior_served_layer": "canonical",
+        "served_layer_after": "data/question-restorations/manobrabilidade-fontes-lote-208.json",
+        "result": "editorial-reconstruction-primary-text-verified-runtime-pending",
+        "finding": "Original stem is templated and the locator cited nine broad sections rather than the relevant subsection. §12.3 distinguishes velocity relative to water from earth-fixed current and identifies nonuniform current gradients in river/canal bends; low relative speed through water can leave inadequate rudder and hull force.",
+        "taxonomy_preserved": "pna-v3::ch9-s12",
+        "catalog_match": "PNA III, Chapter IX, Section 12 — Effects of the Environment"
+      }
+    ]
+  },
+  "questions": [
+    {
+      "id": "MAN-1094",
+      "subject": "Manobrabilidade do Navio",
+      "module": "5. Efeitos ambientais, águas rasas e interações",
+      "topic_code": "5.40",
+      "topic": "Corrente",
+      "difficulty": "Médio",
+      "style": "Aplicada",
+      "question": "Segundo Lewis, em águas restritas com corrente significativa, qual condição pode comprometer especialmente a capacidade de governo do navio?",
+      "options": [
+        {
+          "key": "A",
+          "text": "Navegar em mar aberto com corrente superficial aproximadamente uniforme, pois ela necessariamente elimina a velocidade do navio em relação à água."
+        },
+        {
+          "key": "B",
+          "text": "Manter velocidade elevada sobre o fundo em trecho retilíneo, pois isso sempre produz gradientes transversais de corrente."
+        },
+        {
+          "key": "C",
+          "text": "Navegar em água parada com velocidade relativa à água elevada, pois o leme deixa de produzir força hidrodinâmica."
+        },
+        {
+          "key": "D",
+          "text": "Descer um rio ou canal com corrente significativa, sobretudo em curvas com gradientes espaciais de velocidade, mantendo baixa velocidade sobre o fundo e, por consequência, velocidade relativa à água insuficiente para desenvolver força adequada no leme e no casco."
+        },
+        {
+          "key": "E",
+          "text": "Atravessar uma corrente uniforme em mar aberto, pois a corrente uniforme gera necessariamente um momento de guinada crescente mesmo sem gradiente espacial."
+        }
+      ],
+      "correct_answer": "D",
+      "explanation": "Lewis explica que correntes superficiais do oceano aberto, quando modestas e aproximadamente constantes no plano horizontal, em geral não apresentam dificuldade de controle. Em águas restritas, correntes não uniformes tornam-se relevantes; o risco é maior ao descer rios ou canais com corrente significativa, particularmente em curvas onde surgem gradientes espaciais de velocidade. A baixa velocidade segura sobre o fundo pode resultar em baixa velocidade relativa através da água (u−vc), insuficiente para desenvolver força adequada no leme e no casco. A alternativa D reúne essas condições sem confundir trajetória sobre o fundo com velocidade hidrodinâmica relativa à água.",
+      "source": {
+        "author": "LEWIS, Edward V. (ed.)",
+        "title": "Principles of Naval Architecture, Second Revision, Volume III",
+        "edition": "Copyright 1989; First Printing November 1989",
+        "locator": "Chapter IX, §12.3 Current Effects, printed pp.271–272"
+      },
+      "tags": [
+        "Efeitos ambientais, águas rasas e interações",
+        "Corrente",
+        "corrente em águas restritas",
+        "manobrabilidade",
+        "pna-v3",
+        "pna-v3::ch9-s12"
+      ],
+      "taxonomy": {
+        "subject_id": "I",
+        "subject_slug": "manobrabilidade",
+        "bibliography_id": "pna-v3",
+        "chapter_id": "pna-v3::ch9-s12",
+        "topic_id": "I-pna-v3-ch9-s12-5-40-corrente",
+        "subtopic_id": null
+      },
+      "tracking": {
+        "subject_slug": "manobrabilidade",
+        "work": {
+          "id": "pna-v3",
+          "title": "LEWIS — Principles of Naval Architecture, Volume III",
+          "author": "LEWIS, Edward V."
+        },
+        "chapter": {
+          "id": "pna-v3::ch9-s12",
+          "number": "ch9-s12",
+          "title": "Chapter IX — Section 12: Effects of the Environment",
+          "label": "Chapter IX — Section 12: Effects of the Environment"
+        },
+        "section": "Chapter IX §12.3 Current Effects, printed pp.271–272",
+        "module": "5. Efeitos ambientais, águas rasas e interações",
+        "topic": {
+          "id": "I-pna-v3-ch9-s12-5-40-corrente",
+          "title": "Corrente"
+        }
+      }
+    }
+  ]
+}

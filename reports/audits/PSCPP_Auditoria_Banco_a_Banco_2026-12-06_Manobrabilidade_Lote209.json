@@ -1,0 +1,95 @@
+{
+  "prefix": "PSCPP_Auditoria_Banco_a_Banco",
+  "date": "2026-12-06",
+  "execution": "lote-209",
+  "bank": "Manobrabilidade",
+  "main": {
+    "sha": "b3db0c3ddda46c7deb87ae239a0ef33f848c8341",
+    "canonical_path": "data/questions/manobrabilidade.json",
+    "canonical_blob_sha": "7d91a960b5901e1595e723d0382ddd3693616a62",
+    "count": 4089,
+    "bibliography_path": "data/study/bibliography.js",
+    "bibliography_blob_sha": "e5ab2901f77987859aa4148b8b08189a508e7472",
+    "catalog_path": "reports/bibliography-catalog.json",
+    "catalog_blob_sha": "2ac17757ee52cc2c9b36156f2b07f9692c5d3744"
+  },
+  "audit_branch": {
+    "name": "audit/manobrabilidade-condicoes-ensaios-lote160-20261204",
+    "pr": 406,
+    "base": "main",
+    "base_sha": "b3db0c3ddda46c7deb87ae239a0ef33f848c8341",
+    "code_commit": "8de21e22d3c3c14b2e01a058e831787b88a10082",
+    "restoration_path": "data/question-restorations/manobrabilidade-fontes-lote-209.json",
+    "restoration_blob_sha": "pending-reread",
+    "head_after_checkpoint": "fe80fd6bed107677c469570ef7ba3a033d454594"
+  },
+  "reviewed": {
+    "MAN-1096": {
+      "status": "editorial-reconstruction-implemented-primary-source-text-verified-runtime-pending",
+      "answer_before": "A",
+      "answer_after": "C",
+      "id_preserved": true,
+      "source": "Lewis (ed.), Principles of Naval Architecture, Second Revision, Volume III; copyright 1989, First Printing November 1989",
+      "locator": "Chapter IX §13.5 Sinkage and Trim, printed pp.290–291; PDF p.299",
+      "evidence": "PDF p.299 directly inspected. Lewis defines sinkage as downward vertical displacement of ship CG, positive trim as bow-up rotation, and squat as resultant of sinkage and bow-up rotation. In discussion of Tuck's calculations for ships on channel centerline with vertical walls, text explicitly states finite narrow width has a much greater effect on sinkage than trim. It also notes sinkage dominates at subcritical Fn and trim at supercritical Fn; bottom clearance is crucial.",
+      "figures": "Fig.118 text discussion read; figure curves not independently digitized. No numeric values inferred.",
+      "finding": "Canonical stem is templated, explanation generic, locator cites nine broad sections. Rewritten to test the explicit finite-width comparison; answer C is uniquely supported by the cited text.",
+      "taxonomy": "pna-v3::ch9-s13 / I-pna-v3-ch9-s13-5-42-squat",
+      "catalog": "Exact catalog section ch9-s13 — Chapter IX Section 13: Vessel Waterway Interactions",
+      "served_layer": "restoration override via lib/question-restorations.js"
+    }
+  },
+  "previous": {
+    "MAN1093": "source and editorial correction recorded in lot206; runtime pending",
+    "MAN1094": "source and editorial correction recorded in lot208; runtime pending",
+    "MAN1095": "source and editorial correction recorded in lot207; runtime pending",
+    "MAN1088_to_1092": "earlier overrides reported present on branch; served runtime not verified"
+  },
+  "tests": {
+    "restoration_json": "SUCCESS — reread; one record MAN-1096, five distinct keys A–E, answer C",
+    "loader": "SUCCESS — reread confirms lot209 import and inclusion in auditedContentEdits.manobrabilidade",
+    "full_question_bank_audit": "SUCCESS — run 47699224059",
+    "audit_main_question_banks": "SUCCESS — run 47699224020",
+    "ci": "FAILURE — run 47699224098, job 146239178267; step Complete assertion stems and shared component regression failed on ANV-0006 options hash: actual 6851ac73729f9fba2729b6a493534e40acdc19a5f83ef9408943a46460cc811f vs expected 14b37be7dffcce990bed8f600c47de482e012ee7eb0e7d510d4a068326940454. Existing baseline main run 47036549408 had same mismatch; still requires current baseline rerun/reconciliation before classifying as safely non-regressive. Steps semantic audit, runtime, build and HTTP smoke skipped.",
+    "runtime_filters_http_smoke": "NOT RUN — CI failed before downstream gates; no served-content homologation"
+  },
+  "pr": {
+    "number": 406,
+    "state": "open",
+    "draft": true,
+    "mergeable": true,
+    "head_sha": "fe80fd6bed107677c469570ef7ba3a033d454594",
+    "ahead_by": 137,
+    "behind_by": 0,
+    "merge": "not performed; required CI/runtime gates incomplete"
+  },
+  "vercel": {
+    "preview": {
+      "state": "QUEUED",
+      "deployment_id": "dpl_FPfa874vgkAjp7q5Msfzj6DWjRvS",
+      "sha": "8de21e22d3c3c14b2e01a058e831787b88a10082",
+      "url": "https://estibordo-pscpp-71fbox7o1-estibordo.vercel.app"
+    },
+    "production": {
+      "state": "not merged; production remains on main SHA b3db0c3ddda46c7deb87ae239a0ef33f848c8341"
+    }
+  },
+  "library": {
+    "latest_checkpoint_search": "no exact PSCPP checkpoint returned by semantic search; earlier Library metadata listing found none",
+    "durable_checkpoint": "GitHub only; Library search did not return the requested prefix. Prior Library storage quota failures are documented in preceding checkpoints; no new Library copy was confirmed."
+  },
+  "next_batch": [
+    "Compare ANV-0006 failure against a fresh CI run on current main, not only historical run 47036549408; do not edit the assertion blindly.",
+    "Resolve CI baseline issue or isolate a narrowly scoped justified test correction without weakening checks.",
+    "Wait for preview dpl_FPfa874vgkAjp7q5Msfzj6DWjRvS to progress beyond QUEUED; verify build and served question MAN-1096 plus caderno filters.",
+    "Reconcile PRs #399, #402, #404 with #406; do not merge while required gates remain failed or unrun.",
+    "Continue Manobrabilidade only; MAN-1097 is next after source and overlap review."
+  ],
+  "invariants": {
+    "canonical_bank_modified": false,
+    "separate_simulado_pscpp_bank_modified": false,
+    "user_data_modified": false,
+    "learner_history_or_activity_state_modified": false,
+    "quarantine_reactivated": false
+  }
+}

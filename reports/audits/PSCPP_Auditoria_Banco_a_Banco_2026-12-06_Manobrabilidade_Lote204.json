@@ -1,0 +1,96 @@
+{
+  "audit": "PSCPP_Auditoria_Banco_a_Banco",
+  "date": "2026-12-06",
+  "subject": "manobrabilidade",
+  "batch": 204,
+  "repository": "noconvescomdavi/simulado-pscpp",
+  "branch": "audit/manobrabilidade-condicoes-ensaios-lote160-20261204",
+  "latest_code_commit": "1e9eed77b19b7de5fb57fbf0b9e27d403fa3d665",
+  "baseline_main": {
+    "sha": "b3db0c3ddda46c7deb87ae239a0ef33f848c8341",
+    "canonical_bank_path": "data/questions/manobrabilidade.json",
+    "canonical_bank_blob_sha": "7d91a960b5901e1595e723d0382ddd3693616a62",
+    "question_count": 4089
+  },
+  "paths": {
+    "restoration": "data/question-restorations/manobrabilidade-fontes-lote-204.json",
+    "loader": "lib/question-restorations.js",
+    "bibliography": "data/study/bibliography.js",
+    "catalog": "reports/bibliography-catalog.json"
+  },
+  "reviewed": [
+    {
+      "id": "MAN-1088",
+      "status": "override lote 199; sem nova revisão nesta rodada; runtime pendente"
+    },
+    {
+      "id": "MAN-1089",
+      "status": "override lote 197; sem nova revisão nesta rodada; runtime pendente"
+    },
+    {
+      "id": "MAN-1090",
+      "status": "override lote 200; fonte citada no lote; runtime pendente"
+    },
+    {
+      "id": "MAN-1091",
+      "status": "override lote 202: PNA III Chapter IX §10.9, página impressa 263 (PDF p.272); gabarito A; runtime pendente"
+    },
+    {
+      "id": "MAN-1092",
+      "status": "reconstruída no lote 204 com base em IMO MSC.137(76) Annex §§4.2.10–4.2.11 e 5.3.4; gabarito B; resposta única decorre do limite track reach ≤15 L, com exceção administrativa limitada a 20 L; runtime pendente"
+    }
+  ],
+  "pending": [
+    "MAN-1093",
+    "MAN-1094",
+    "MAN-1095",
+    "MAN-1096",
+    "MAN-1097",
+    "homologação runtime/filtros/HTTP dos overrides 197,199,200,202,204",
+    "falha CI baseline ANV-0006 ainda requer comparação de logs contra main"
+  ],
+  "source_evidence": {
+    "id": "MAN-1092",
+    "work": "IMO Resolution MSC.137(76), Standards for Ship Manoeuvrability (2002)",
+    "locator": "Annex 6 §§4.2.10–4.2.11 and 5.3.4; Annex 6 p.5",
+    "evidence": "Official resolution copy hosted by USCG Navcen: full astern stopping test measures track reach from full-astern order to stop; track reach is along the midship-point path; criterion is ≤15 ship lengths, with Administration discretion for large-displacement ships but never >20 ship lengths.",
+    "url": "https://navcen.uscg.gov/sites/default/files/pdf/marcomms/imo/msc_resolutions/Resolution%20MSC.137%2876%29.pdf",
+    "imo_index": "https://www.imo.org/en/knowledgecentre/indexofimoresolutions/pages/msc-2000-03.aspx"
+  },
+  "correction": {
+    "id": "MAN-1092",
+    "before_answer": "B",
+    "after_answer": "B",
+    "reason": "Original stem was malformed and options generic. Rewritten to test one precise criterion in §5.3.4; definitions §4.2.10–4.2.11 distinguish track reach from advance and turning-circle metrics.",
+    "canonical_bank_unchanged": true,
+    "student_history_unchanged": true,
+    "activity_states_unchanged": true,
+    "quarantine_unchanged": true,
+    "separate_simulado_bank_unchanged": true
+  },
+  "pr": {
+    "number": 406,
+    "state": "open",
+    "draft": true,
+    "head_sha": "1e9eed77b19b7de5fb57fbf0b9e27d403fa3d665"
+  },
+  "tests": {
+    "audit_main_question_banks": "awaiting run for new head",
+    "full_question_bank_audit": "awaiting run for new head",
+    "ci": "awaiting run for new head; prior CI failed at ANV-0006 on older head",
+    "runtime_filters_http": "not verified"
+  },
+  "vercel": {
+    "new_head": "deployment lookup pending",
+    "production": {
+      "state": "READY",
+      "sha": "b3db0c3ddda46c7deb87ae239a0ef33f848c8341",
+      "includes_corrections": false
+    }
+  },
+  "library": {
+    "checkpoint_search": "no matching file title found by recursive Library listing",
+    "upload": "not created; prior library uploads hit storage limit"
+  },
+  "next": "Wait for Actions and Vercel on 1e9eed77; run source-backed and runtime/filter/HTTP checks for MAN-1092; continue with MAN-1093. Keep Manobrabilidade active until all IDs and release gates are complete."
+}

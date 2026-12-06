@@ -1,0 +1,94 @@
+{
+  "checkpoint_prefix": "PSCPP_Auditoria_Banco_a_Banco",
+  "created_at": "2026-12-05T00:34:58-03:00",
+  "bank": "Manobrabilidade",
+  "batch": 171,
+  "repository": "noconvescomdavi/simulado-pscpp",
+  "main": {
+    "sha": "b3db0c3ddda46c7deb87ae239a0ef33f848c8341",
+    "canonical_bank_path": "data/questions/manobrabilidade.json",
+    "canonical_bank_blob_sha": "7d91a960b5901e1595e723d0382ddd3693616a62",
+    "records": 4089,
+    "catalog_path": "reports/bibliography-catalog.json",
+    "catalog_blob_sha": "2ac17757ee52cc2c9b36156f2b07f9692c5d3744"
+  },
+  "branch": {
+    "name": "audit/manobrabilidade-condicoes-ensaios-lote160-20261204",
+    "head_sha": "bf736d567184818b51825d976540289c4ab281bc",
+    "ahead_by": 44,
+    "behind_by": 0,
+    "loader_blob_sha": "f8ad7e7ce5bee42f44ede70dfe72d2e48658f3c3",
+    "canonical_bank_changed": false,
+    "catalog_changed": false
+  },
+  "item": {
+    "id": "MAN-1065",
+    "status": "CORRIGIDA_EM_BRANCH_AGUARDANDO_GATES",
+    "original_answer": "E",
+    "corrected_answer": "E",
+    "id_preserved": true,
+    "source": "Lewis, Edward V., Principles of Naval Architecture, Volume II, Second Revision, 1988",
+    "library_file_id": "file_00000000ef94820e8f9ae0718efd9071",
+    "locator": "Chapter VI, §§2.1 and 2.3, printed pp.131–133 (PDF pp.140–142)",
+    "evidence": "Propellers derive thrust by accelerating fluid; momentum theory equates thrust to the rate of change of fluid momentum. The propeller accelerates the race astern and the reaction acts on the propeller.",
+    "restoration_path": "data/question-restorations/manobrabilidade-fontes-lote-171.json",
+    "restoration_commit": "f4192e0e470ac9ee82e318bb04ea0ad5611badf1",
+    "loader_path": "lib/question-restorations.js",
+    "loader_commit": "26956d68bb90fb892770f1fcead9c545c074d35a"
+  },
+  "tests": {
+    "head_sha": "26956d68bb90fb892770f1fcead9c545c074d35a",
+    "audit_main": {
+      "run_id": 47474322251,
+      "status": "in_progress"
+    },
+    "ci": {
+      "run_id": 47474322249,
+      "status": "in_progress"
+    },
+    "full_audit": {
+      "run_id": 47474322254,
+      "status": "in_progress"
+    },
+    "runtime_filters_build_http_smoke": "not yet verified"
+  },
+  "pr": {
+    "branch_has_existing_pr": true,
+    "number": "not independently resolved",
+    "create_attempt": "GitHub 422 confirms an existing PR for this branch",
+    "search": "branch-qualified issue search returned no item; direct PR-get action unavailable"
+  },
+  "deployment": {
+    "project": "estibordo/estibordo-pscpp",
+    "preview": {
+      "id": "dpl_2XYwkGcKipfCiHG72txxKCa6jZh4",
+      "state": "QUEUED",
+      "sha": "26956d68bb90fb892770f1fcead9c545c074d35a",
+      "inspector_url": "https://vercel.com/estibordo/estibordo-pscpp/2XYwkGcKipfCiHG72txxKCa6jZh4"
+    },
+    "production": {
+      "id": "dpl_HkzNv6SxobosrpxCDTcK6Y57fgfX",
+      "state": "READY",
+      "sha": "b3db0c3ddda46c7deb87ae239a0ef33f848c8341"
+    }
+  },
+  "library": {
+    "latest_exact_prefix_checkpoint": "not found as a separate Library document; older PSCPP_160 and Block 195 records exist",
+    "checkpoint_copy": "GitHub branch and local runtime copy"
+  },
+  "pending": {
+    "next_item": "MAN-1066",
+    "semantic_duplicates": "68 nominal-wake candidates reported by an earlier checkpoint; not recounted or resolved",
+    "historical_reconciliation": "Block 195 files and MAN-896–905 / later MAN-1264+ triage are not yet reconciled with the current bank and branch"
+  },
+  "preservation": {
+    "separate_simulado_bank_changed": false,
+    "user_data_changed": false,
+    "history_changed": false,
+    "activity_states_changed": false,
+    "quarantine_reactivated": false
+  },
+  "next": "Poll CI and preview for 26956d68; independently identify the existing PR; continue individual source review at MAN-1066.",
+  "queue_complete": false,
+  "automation_should_pause": false
+}

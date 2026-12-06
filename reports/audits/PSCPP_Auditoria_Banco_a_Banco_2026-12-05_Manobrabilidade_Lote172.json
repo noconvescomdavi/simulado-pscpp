@@ -1,0 +1,145 @@
+{
+  "checkpoint_prefix": "PSCPP_Auditoria_Banco_a_Banco",
+  "created_at": "2026-12-05T01:41:20-03:00",
+  "bank": "Manobrabilidade",
+  "batch": 172,
+  "repository": "noconvescomdavi/simulado-pscpp",
+  "main": {
+    "sha": "b3db0c3ddda46c7deb87ae239a0ef33f848c8341",
+    "canonical_bank_path": "data/questions/manobrabilidade.json",
+    "canonical_bank_blob_sha": "7d91a960b5901e1595e723d0382ddd3693616a62",
+    "records": 4089,
+    "catalog_path": "reports/bibliography-catalog.json",
+    "catalog_blob_sha": "2ac17757ee52cc2c9b36156f2b07f9692c5d3744"
+  },
+  "branch": {
+    "name": "audit/manobrabilidade-condicoes-ensaios-lote160-20261204",
+    "code_head_sha": "aa53195a104fdd0baa1585f6f0597d892a435949",
+    "ahead_by": 48,
+    "behind_by": 0,
+    "loader_blob_sha": "a61e924519a883ab23a8158457820cfdb8037b5f",
+    "canonical_bank_changed": false,
+    "catalog_changed": false,
+    "restoration_files": {
+      "169": "2d5baca10d28b78f113ba8e3c4970285bbe84d34",
+      "170": "5e73a58f03d1dd0e7b59689292ff17f079a0f8c0",
+      "171": "362ca60665d6724543a397c440f0adbbfdd614d2",
+      "172": "ea4ed38cc212d1dc6eaf9c37d0a2cad213a24b50"
+    },
+    "checkpoint_head_sha": "28b6c5396d8ade335e278b336020d137f277f968"
+  },
+  "reviewed_items": [
+    {
+      "id": "MAN-1063",
+      "batch": 169,
+      "status": "CORRIGIDA_EM_BRANCH",
+      "answer": "C",
+      "source": "Larsson & Raven, Ship Resistance and Flow, SNAME 2010",
+      "locator": "Chapter 8 §8.4.2, printed p.105"
+    },
+    {
+      "id": "MAN-1064",
+      "batch": 170,
+      "status": "CORRIGIDA_EM_BRANCH",
+      "answer": "D",
+      "source": "Larsson & Raven, Ship Resistance and Flow, SNAME 2010",
+      "locator": "Chapter 8 §8.2.1, printed pp.99–100"
+    },
+    {
+      "id": "MAN-1065",
+      "batch": 171,
+      "status": "CORRIGIDA_EM_BRANCH_AGUARDANDO_GATES",
+      "answer": "E",
+      "source": "Lewis, Principles of Naval Architecture, Volume II, Second Revision 1988",
+      "locator": "Chapter VI §§2.1 and 2.3, printed pp.131–133"
+    },
+    {
+      "id": "MAN-1066",
+      "batch": 172,
+      "status": "CORRIGIDA_EM_BRANCH_AGUARDANDO_GATES",
+      "answer": "A",
+      "source": "Lewis, Principles of Naval Architecture, Volume II, Second Revision 1988",
+      "library_file_id": "file_00000000ef94820e8f9ae0718efd9071",
+      "locator": "Chapter VI §2.5, printed pp.135 and 140 (PDF pp.144 and 149)",
+      "evidence": "§2.5 defines elemental thrust dT and torque dQ; integrating their radial distributions yields total T and Q. The text relates torque to change in rotational momentum imparted to the race."
+    }
+  ],
+  "implementation": {
+    "restoration_path": "data/question-restorations/manobrabilidade-fontes-lote-172.json",
+    "restoration_commit": "cc5e2fa07d2b40217514c5a8cffe7fd8887ff9ef",
+    "loader_path": "lib/question-restorations.js",
+    "loader_commit": "aa53195a104fdd0baa1585f6f0597d892a435949",
+    "loader_blob_sha": "a61e924519a883ab23a8158457820cfdb8037b5f"
+  },
+  "tests": {
+    "commit": "bf736d567184818b51825d976540289c4ab281bc",
+    "audit_main": {
+      "run_id": 47474459682,
+      "status": "success"
+    },
+    "full_audit": {
+      "run_id": 47474459704,
+      "status": "success"
+    },
+    "ci": {
+      "run_id": 47474459659,
+      "status": "failure"
+    },
+    "failure_job": "validate",
+    "failing_step": "Complete assertion stems and shared component regression",
+    "later_steps_skipped": [
+      "editorial quarantine",
+      "semantic audit",
+      "runtime source audit",
+      "build",
+      "legislation regression",
+      "HTTP smoke"
+    ],
+    "baseline_main_comparison": "Prior checkpoint records same ANV-0006 hash mismatch on main reference run 47036549408; re-run current main comparison before treating as conclusively pre-existing.",
+    "runtime_filters_build_http_smoke": "not verified"
+  },
+  "pr": {
+    "number": 406,
+    "url": "https://github.com/noconvescomdavi/simulado-pscpp/pull/406",
+    "state": "open",
+    "draft": true,
+    "title_before_update": "Auditoria Manobrabilidade lotes 160–168 — MAN-1053–MAN-1062",
+    "notes": "PR #402 and #404 also open and overlap shared loader; reconcile before merge."
+  },
+  "deployment": {
+    "project": "estibordo/estibordo-pscpp",
+    "latest_preview_for_checkpoint_171": {
+      "id": "dpl_HNszqiYzCQnXRWFzLS2Lsu1tGmgf",
+      "state": "CANCELED",
+      "sha": "bf736d567184818b51825d976540289c4ab281bc"
+    },
+    "production": {
+      "id": "dpl_HkzNv6SxobosrpxCDTcK6Y57fgfX",
+      "state": "READY",
+      "sha": "b3db0c3ddda46c7deb87ae239a0ef33f848c8341"
+    },
+    "preview_for_lote172": "not yet observed",
+    "preview_for_checkpoint": "dpl_DSgr8gMkooyZ2farmTvseGtuSgSS",
+    "preview_state": "BUILDING"
+  },
+  "library": {
+    "latest_exact_prefix_checkpoint": "Lote 171 exists on GitHub branch; not found as a separate Library document in current searches",
+    "library_storage_limit": "previous attempts returned library_storage_limit_exceeded; retry pending"
+  },
+  "pending": {
+    "next_item": "MAN-1067",
+    "semantic_duplicates": "68 nominal-wake candidates from earlier checkpoint not re-counted or individually resolved",
+    "historic_reconciliation": "Block 195 notes MAN-896–905; current bank and branch-wide semantic comparison pending",
+    "main_production": "lotes 160–172 not published"
+  },
+  "preservation": {
+    "separate_simulado_bank_changed": false,
+    "user_data_changed": false,
+    "history_changed": false,
+    "activity_states_changed": false,
+    "quarantine_reactivated": false
+  },
+  "queue_complete": false,
+  "automation_should_pause": false,
+  "next": "Run checks for code commit aa53195; obtain new Vercel preview; compare CI failure with current main; continue MAN-1067 only after source verification."
+}
