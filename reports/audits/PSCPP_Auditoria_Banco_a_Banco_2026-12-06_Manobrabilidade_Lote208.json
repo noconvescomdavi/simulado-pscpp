@@ -17,12 +17,12 @@
   },
   "branch": {
     "name": "audit/manobrabilidade-condicoes-ensaios-lote160-20261204",
-    "head": "1361aed65a7cb4318c97d9e37396b7488147115c",
+    "head": "794d22bb56a7dae4c79daee33f91f53f65f95f48",
     "pr": 406,
     "pr_state": "open",
     "draft": true,
     "base_sha": "b3db0c3ddda46c7deb87ae239a0ef33f848c8341",
-    "ahead_by": 130,
+    "ahead_by": 133,
     "behind_by": 0
   },
   "technical_review": {
@@ -78,18 +78,24 @@
   },
   "tests": {
     "structural": "JSON parsed; stable ID MAN-1094; five distinct option keys A-E; correct answer D; loader import and auditedContentEdits map inclusion confirmed by reread",
-    "full_question_bank_audit": "not yet run for new HEAD",
-    "audit_main_question_banks": "not yet run for new HEAD",
-    "ci": "not yet run for new HEAD",
-    "runtime_filters_http_smoke": "pending"
+    "full_question_bank_audit": "SUCCESS — run 47686914155",
+    "audit_main_question_banks": "SUCCESS — run 47686914165",
+    "ci": "FAILURE — run 47686913873, job 146200398970, test-notebook-complete-stems: ANV-0006 options hash actual 6851ac73729f9fba2729b6a493534e40acdc19a5f83ef9408943a46460cc811f vs expected 14b37be7dffcce990bed8f600c47de482e012ee7eb0e7d510d4a068326940454; exact same actual/expected hashes in main baseline run 47036549408, job 144014079623. Classified pre-existing, not a new regression from the Manobrabilidade branch. Remaining CI steps Build and HTTP smoke skipped.",
+    "runtime_filters_http_smoke": "NOT RUN: CI stopped before runtime/build/HTTP smoke; no independent served-content verification completed."
   },
   "vercel": {
-    "preview": "not yet listed for new HEAD",
+    "preview": {
+      "state": "READY",
+      "deployment_id": "dpl_EXYPxk1aiw5F7FzBpEn9hkNjdoZM",
+      "sha": "794d22bb56a7dae4c79daee33f91f53f65f95f48",
+      "url": "https://vercel.com/estibordo/estibordo-pscpp/EXYPxk1aiw5F7FzBpEn9hkNjdoZM"
+    },
     "production": {
       "state": "READY",
-      "sha": "b3db0c3ddda46c7deb87ae239a0ef33f848c8341"
+      "sha": "b3db0c3ddda46c7deb87ae239a0ef33f848c8341",
+      "note": "Production remains on main; does not contain PR #406 changes."
     },
-    "merge": "not performed"
+    "merge": "not performed; draft PR and CI failure with downstream gates skipped"
   },
   "library": {
     "search": "exact checkpoint prefix search did not return checkpoint",
@@ -97,11 +103,11 @@
   },
   "next_batch": [
     "Continue Manobrabilidade only.",
-    "Run audit workflows and CI for current HEAD; compare ANV-0006 to baseline.",
-    "Verify Vercel preview and runtime filters/content for MAN-1094 and MAN-1095.",
-    "Review MAN-1096 individually against PNA III §13.5.",
-    "Review MAN-1097 individually against exact relevant subsection.",
-    "Reconcile PRs #399, #402, #404 before considering merge."
+    "Inspect primary PNA III §13.5 source pages and figures for MAN-1096; do not rely on secondary checkpoint summaries.",
+    "After source review, prepare one concrete individual review/correction batch if supported.",
+    "Resolve or explicitly isolate baseline ANV-0006 assertion mismatch; do not change it without tracing provenance.",
+    "Run full runtime, filters, build and HTTP smoke; verify actual served content.",
+    "Reconcile open PRs #399, #402, #404 and #406 before merge."
   ],
   "safety": {
     "canonical_bank_edited": false,
