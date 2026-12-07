@@ -65,7 +65,24 @@
     "runtime_filters_catalog": "pendente",
     "github_actions": "novo commit deve disparar; status ainda não consultado",
     "production_build": "pendente",
-    "http_smoke": "pendente"
+    "http_smoke": "pendente",
+    "github_workflows": {
+      "ci": {
+        "id": 47936368078,
+        "status": "in_progress",
+        "conclusion": null
+      },
+      "audit_main": {
+        "id": 47936368119,
+        "status": "in_progress",
+        "conclusion": null
+      },
+      "full_audit": {
+        "id": 47936368132,
+        "status": "completed",
+        "conclusion": "success"
+      }
+    }
   },
   "pull_requests": {
     "PR407": "branch alvo da auditoria; estado e HEAD não reconsultados por endpoint de PR nesta execução",
@@ -76,10 +93,21 @@
     "merge": "não realizado; gates runtime e CI/build ainda pendentes"
   },
   "deployment": {
-    "preview": "não consultado após os commits desta execução",
+    "preview": {
+      "id": "dpl_8qTKPbxnHZpNyDzkzJW8dzZYRnev",
+      "sha": "7f9d94dca3f1220a1c6a375072487811a81b9d6b",
+      "state": "QUEUED",
+      "url": "https://vercel.com/estibordo/estibordo-pscpp/8qTKPbxnHZpNyDzkzJW8dzZYRnev"
+    },
     "production_sha": "b3db0c3ddda46c7deb87ae239a0ef33f848c8341",
     "production_status": "READY conforme checkpoint turno 23; não revalidado neste turno",
-    "lot226_published": false
+    "lot226_published": false,
+    "production": {
+      "id": "dpl_HkzNv6SxobosrpxCDTcK6Y57fgfX",
+      "sha": "b3db0c3ddda46c7deb87ae239a0ef33f848c8341",
+      "state": "READY",
+      "target": "production"
+    }
   },
   "preservation": "Nenhum banco canônico, banco separado do Simulado PSCPP, dados de usuário, histórico ou estado de atividade foi alterado. Nenhuma questão em quarentena foi reativada.",
   "next_batch": [
@@ -87,5 +115,11 @@
     "Conferir CI, build e deployment para o novo HEAD",
     "Retomar MAN-1094 somente após localizar fonte autorizada",
     "Homologar lotes anteriores antes de MAN-1111"
-  ]
+  ],
+  "library_checkpoint": {
+    "attempted": true,
+    "status": "failed",
+    "error": "library_storage_limit_exceeded",
+    "github_copy": true
+  }
 }
