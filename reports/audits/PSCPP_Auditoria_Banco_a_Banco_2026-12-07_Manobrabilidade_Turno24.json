@@ -1,0 +1,91 @@
+{
+  "checkpoint": "PSCPP_Auditoria_Banco_a_Banco",
+  "turn": 24,
+  "date": "2026-12-07",
+  "bank": "Manobrabilidade",
+  "reconciliation": {
+    "main_sha": "b3db0c3ddda46c7deb87ae239a0ef33f848c8341",
+    "canonical_bank_path": "data/questions/manobrabilidade.json",
+    "canonical_bank_blob": "7d91a960b5901e1595e723d0382ddd3693616a62",
+    "canonical_bank_records": 4089,
+    "branch": "audit/manobrabilidade-man1098-lote212-20261206",
+    "compare_main_branch": {
+      "status": "ahead",
+      "ahead_by": 54,
+      "behind_by": 0,
+      "merge_base": "b3db0c3ddda46c7deb87ae239a0ef33f848c8341"
+    },
+    "prior_checkpoint_blob": "fe2ac41f67861a6a23f6ba0fa114492ec7a5eb2d"
+  },
+  "individual_review": {
+    "id": "MAN-1110",
+    "canonical_record_unchanged": true,
+    "defect": "Stem genérico e artificial; quatro distratores de eliminação simplista; fonte ampla Chapters 1–8 apesar da taxonomia ch6; conteúdo não examinava uma grandeza local definida pela fonte.",
+    "correction": "Reconstruída questão sobre definição do coeficiente local de atrito Cf, distinguindo-o do coeficiente total CF.",
+    "answer_before": "E",
+    "answer_after": "D",
+    "options_count": 5,
+    "unique_answer": "D",
+    "source": {
+      "title": "Larsson & Raven, Ship Resistance and Flow (2010)",
+      "chapter": "6",
+      "section": "§6.2.3",
+      "equations": [
+        "(6.7)",
+        "(6.8)"
+      ],
+      "printed_page": 54,
+      "pdf_page": 73,
+      "evidence": "Inspeção visual da página PDF 73: eq. (6.7) Cf = τw/(½ρUe²); τw é a tensão local de cisalhamento na parede. Eq. (6.8) define CF a partir de RF e integra a componente longitudinal do atrito sobre a superfície.",
+      "library_file": "LARSSON C. Ship resistance and flow..pdf"
+    },
+    "catalog_mapping": "larsson-resistance → ch6; taxonomia I-larsson-resistance-ch6-1-2-resistencia-friccional",
+    "status": "source-verified-editorial-reconstruction-runtime-pending"
+  },
+  "changes": [
+    {
+      "path": "data/question-restorations/manobrabilidade-fontes-lote-226.json",
+      "commit": "d9b062ac4871c3fd14077ba85865f0a06ab7878d",
+      "followup_commit": "eae56030097773924c48a9ce4f46e8d1bf2745c8"
+    },
+    {
+      "path": "lib/question-restorations.js",
+      "commit": "4d03dcd169e50668ac74241e9bdaa9ecfd5b6a6b",
+      "loader_blob": "096321524005960d511cb0422226a6c5f43f9aa7"
+    }
+  ],
+  "previous_pending": {
+    "MAN1094": "fonte/localizador autorizado pendente",
+    "MAN1095_to_1097": "runtime e conteúdo servido pendentes",
+    "MAN1105_to_1109": "runtime e conteúdo servido pendentes"
+  },
+  "tests": {
+    "structural": "não executado nesta execução",
+    "semantic": "não executado nesta execução",
+    "runtime_filters_catalog": "pendente",
+    "github_actions": "novo commit deve disparar; status ainda não consultado",
+    "production_build": "pendente",
+    "http_smoke": "pendente"
+  },
+  "pull_requests": {
+    "PR407": "branch alvo da auditoria; estado e HEAD não reconsultados por endpoint de PR nesta execução",
+    "other_overlapping_PRs": [
+      402,
+      406
+    ],
+    "merge": "não realizado; gates runtime e CI/build ainda pendentes"
+  },
+  "deployment": {
+    "preview": "não consultado após os commits desta execução",
+    "production_sha": "b3db0c3ddda46c7deb87ae239a0ef33f848c8341",
+    "production_status": "READY conforme checkpoint turno 23; não revalidado neste turno",
+    "lot226_published": false
+  },
+  "preservation": "Nenhum banco canônico, banco separado do Simulado PSCPP, dados de usuário, histórico ou estado de atividade foi alterado. Nenhuma questão em quarentena foi reativada.",
+  "next_batch": [
+    "Validar carregamento efetivo do lote 226 e MAN-1110 no catálogo/filtros/runtime",
+    "Conferir CI, build e deployment para o novo HEAD",
+    "Retomar MAN-1094 somente após localizar fonte autorizada",
+    "Homologar lotes anteriores antes de MAN-1111"
+  ]
+}
