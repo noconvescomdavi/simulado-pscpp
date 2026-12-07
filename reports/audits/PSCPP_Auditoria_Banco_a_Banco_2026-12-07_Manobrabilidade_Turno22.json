@@ -1,0 +1,154 @@
+{
+  "checkpoint": "PSCPP_Auditoria_Banco_a_Banco",
+  "turn": 22,
+  "date": "2026-12-07",
+  "bank": "Manobrabilidade",
+  "repository": "noconvescomdavi/simulado-pscpp",
+  "reconciliation": {
+    "main_sha": "b3db0c3ddda46c7deb87ae239a0ef33f848c8341",
+    "canonical_bank_path": "data/questions/manobrabilidade.json",
+    "canonical_bank_blob": "7d91a960b5901e1595e723d0382ddd3693616a62",
+    "canonical_bank_records": 4089,
+    "bibliography_path": "data/study/bibliography.js",
+    "bibliography_blob": "e5ab2901f77987859aa4148b8b08189a508e7472",
+    "catalog_path": "reports/bibliography-catalog.json",
+    "catalog_blob": "2ac17757ee52cc2c9b36156f2b07f9692c5d3744",
+    "main_loader_blob": "a337a1ae264aec158c7e7926e7f331070b40e4a4",
+    "branch": "audit/manobrabilidade-man1098-lote212-20261206",
+    "branch_head_before_checkpoint": "6e385355f64af4a1b10aa838f3b0acf592dbaa0a",
+    "merge_base": "b3db0c3ddda46c7deb87ae239a0ef33f848c8341",
+    "ahead_by": 51,
+    "behind_by": 0,
+    "branch_loader_blob": "79e45c74700d35dc2b290224598a4c7c4a5721c7",
+    "branch_loader_imports_lots": [
+      221,
+      222,
+      223,
+      224,
+      225
+    ]
+  },
+  "checkpoint_reconciliation": {
+    "latest_library_checkpoint_with_requested_prefix": false,
+    "latest_repo_checkpoint_read": "reports/audits/PSCPP_Auditoria_Banco_a_Banco_2026-12-07_Manobrabilidade_Turno21.json",
+    "latest_repo_checkpoint_blob": "216ef9eed93381033a39b30c202648999b0e4b5c",
+    "discrepancy": "Turno 21 JSON records branch.head=d777f731... although its commit is 6e385355...; current branch comparison is 51 ahead/0 behind. Current GitHub ref is authoritative."
+  },
+  "individual_review": {
+    "new_reviews_this_turn": 0,
+    "source_reviewed_prior": [
+      "MAN-1095",
+      "MAN-1096",
+      "MAN-1097",
+      "MAN-1105",
+      "MAN-1106",
+      "MAN-1107",
+      "MAN-1108",
+      "MAN-1109"
+    ],
+    "pending_ids": [
+      "MAN-1094",
+      "MAN-1095",
+      "MAN-1096",
+      "MAN-1097",
+      "MAN-1098",
+      "MAN-1099",
+      "MAN-1100",
+      "MAN-1101",
+      "MAN-1102",
+      "MAN-1103",
+      "MAN-1104",
+      "MAN-1105",
+      "MAN-1106",
+      "MAN-1107",
+      "MAN-1108",
+      "MAN-1109"
+    ],
+    "next_item": "MAN-1110 only after prior lots pass runtime, served-content, filter and catalog gates",
+    "reason": "This run reconciled CI and deployment; no new bibliographic item was reviewed or changed."
+  },
+  "restorations": {
+    "221": {
+      "ids": [
+        "MAN-1095",
+        "MAN-1096",
+        "MAN-1097"
+      ],
+      "blob": "ae4df133d48f3c2b9bbbbaf8e6ef6a3558567f4c"
+    },
+    "222": {
+      "ids": [
+        "MAN-1106"
+      ],
+      "blob": "4a0444456c12199685f37b7e0b94a252fa71fd9c"
+    },
+    "223": {
+      "ids": [
+        "MAN-1107"
+      ],
+      "blob": "34544c45b53358f3258d5f26a4fd2bb9e5bf3508"
+    },
+    "224": {
+      "ids": [
+        "MAN-1108"
+      ],
+      "blob": "bdb1c8fd6a082340974800649f1e1e20c0b89396"
+    },
+    "225": {
+      "ids": [
+        "MAN-1109"
+      ],
+      "blob": "bdeae4438e4a871ba661bf65d02f84b998305d1d"
+    }
+  },
+  "tests": {
+    "ci_run": 47903221933,
+    "ci_conclusion": "failure",
+    "failed_step": "Complete assertion stems and shared component regression",
+    "failed_assertion": "Options changed: ANV-0006",
+    "actual_hash": "6851ac73729f9fba2729b6a493534e40acdc19a5f83ef9408943a46460cc811f",
+    "expected_hash": "14b37be7dffcce990bed8f600c47de482e012ee7eb0e7d510d4a068326940454",
+    "audit_main_run": 47903221954,
+    "audit_main_conclusion": "success",
+    "full_audit_run": 47903222164,
+    "full_audit_conclusion": "success",
+    "runtime_filters_http_smoke": "not run because CI stopped at failing assertion",
+    "baseline_comparison": "not proven in this run; earlier claim of same failure on main was not independently recovered from workflow runs"
+  },
+  "pull_requests": {
+    "399": "open; duplication issue",
+    "402": "open; concurrent loader changes",
+    "404": "open; MAN-1646",
+    "406": "open; concurrent loader changes",
+    "407": {
+      "state": "open",
+      "draft": true,
+      "merged": false,
+      "url": "https://github.com/noconvescomdavi/simulado-pscpp/pull/407"
+    }
+  },
+  "deployment": {
+    "preview": {
+      "id": "dpl_2M9yJu5FZrabUbL6o85TvrdepE7c",
+      "state": "READY",
+      "sha": "6e385355f64af4a1b10aa838f3b0acf592dbaa0a",
+      "url": "https://estibordo-pscpp-7e7nqaj0j-estibordo.vercel.app"
+    },
+    "github_vercel_status": "pending",
+    "production": {
+      "state": "READY",
+      "sha": "b3db0c3ddda46c7deb87ae239a0ef33f848c8341",
+      "audit_corrections_published": false
+    }
+  },
+  "changes_this_turn": "Re-read main bank, bibliography and catalog blobs; verified branch loader imports and five restoration blobs; compared branch to main; read turn21 checkpoint; inspected CI logs; verified Vercel preview READY for exact branch SHA. No editorial or runtime code changes.",
+  "next_actions": [
+    "Investigate ANV-0006 assertion and recover a real main-baseline run before classifying as pre-existing.",
+    "Run runtime, catalog, filter and served-content validation for restoration lots 221-225.",
+    "Resolve MAN-1094 authorized source locator.",
+    "Reconcile PRs #399, #402, #404, #406 and #407, especially overlapping loader changes.",
+    "Do not merge until all required checks and runtime gates pass.",
+    "After Manobrabilidade is complete, proceed to Navegação em Águas Restritas; defer Arte Naval individual balance recalculation until the final queue step."
+  ],
+  "preservation": "No canonical bank content, separate Simulado PSCPP bank, user data, history, activity states or quarantine status changed."
+}
