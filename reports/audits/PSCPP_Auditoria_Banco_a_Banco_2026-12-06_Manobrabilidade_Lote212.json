@@ -80,24 +80,50 @@
     "source_note": "Official PSCPP edital identifies Lewis Vol. III, 3rd edition 1988/1989. The Library PDF is titled Second Revision, Volume III, 1988; exact edition metadata should be reconciled at the title/copyright page before harmonizing global bibliography metadata."
   },
   "tests": {
-    "json_shape": "constructed as schema_version 1.0.0 pack with one question and five A–E options; not yet run through repository validators",
-    "loader": "import and auditedContentEdits registration committed; not yet runtime-tested",
-    "ci": "not yet triggered for new PR",
-    "baseline_failure": "ANV-0006 previously reported; no fresh baseline comparison in this run"
+    "json_shape": "JSON pack parsed successfully; exactly one MAN-1098 record, five options A-E and answer B",
+    "loader": "import and auditedContentEdits registration committed; repository runtime not yet run",
+    "workflows": [
+      {
+        "name": "Audit Main Question Banks",
+        "status": "in_progress"
+      },
+      {
+        "name": "Full Question Bank Audit",
+        "status": "in_progress"
+      },
+      {
+        "name": "CI",
+        "status": "in_progress"
+      }
+    ],
+    "baseline_failure": "ANV-0006 historical failure noted; fresh baseline comparison pending"
   },
   "pull_request": {
-    "number": null,
-    "status": "not yet opened",
+    "number": 407,
+    "url": "https://github.com/noconvescomdavi/simulado-pscpp/pull/407",
+    "state": "open",
+    "draft": true,
     "base": "main",
-    "head": "audit/manobrabilidade-man1098-lote212-20261206"
+    "head": "audit/manobrabilidade-man1098-lote212-20261206",
+    "head_sha": "b748c94a136286a188d2cf935bbd1a8a141c5132",
+    "mergeable": false
   },
   "deployment": {
-    "preview": "not yet created",
-    "production": "READY on main SHA b3db0c3ddda46c7deb87ae239a0ef33f848c8341; correction not published"
+    "preview": {
+      "id": "dpl_5yWrwKhhDAAcJeFJ91bqqtAG9NTf",
+      "state": "QUEUED",
+      "sha": "b748c94a136286a188d2cf935bbd1a8a141c5132",
+      "url": "https://vercel.com/estibordo/estibordo-pscpp/5yWrwKhhDAAcJeFJ91bqqtAG9NTf"
+    },
+    "production": {
+      "state": "READY",
+      "sha": "b3db0c3ddda46c7deb87ae239a0ef33f848c8341",
+      "correction_published": false
+    }
   },
   "library_checkpoint": {
-    "status": "pending upload",
-    "prefix": "PSCPP_Auditoria_Banco_a_Banco"
+    "status": "upload_failed_library_storage_limit_exceeded",
+    "github_copy": "reports/audits/PSCPP_Auditoria_Banco_a_Banco_2026-12-06_Manobrabilidade_Lote212.json"
   },
   "next_batch": "Continue Manobrabilidade with MAN-1099 after verifying exact primary source and locator; do not advance to Navegação until Manobrabilidade gates and remaining individual queue are completed.",
   "protections": {
