@@ -59,7 +59,14 @@
     "structural": "JSON object has one MAN-1100, five distinct A–E options, answer E present; taxonomy and catalog key ch9-s13 preserved; source locator §13.5 added.",
     "runtime_filters": "not executed",
     "build_http_smoke": "not executed",
-    "CI": "pending for latest branch head"
+    "CI": "pending for latest branch head",
+    "CI_baseline_comparison": {
+      "current_reference_run": 47736658407,
+      "main_baseline_run": 47036549408,
+      "current_failure_step": "Complete assertion stems and shared component regression",
+      "baseline_failure_step": "Complete assertion stems and shared component regression",
+      "result": "same failing step in both runs; ANV-0006 is reproduced on main baseline, so this is pre-existing rather than a regression introduced by MAN-1098/1099. MAN-1100 latest SHA has no workflow run returned yet."
+    }
   },
   "pr": {
     "number": 407,
@@ -68,12 +75,18 @@
     "base": "main",
     "reviews": [],
     "review_threads": [],
-    "note": "Existing PR covers this branch; no new PR created."
+    "note": "Existing PR covers this branch; no new PR created.",
+    "last_comment_id": 7470981730
   },
   "deployment": {
     "production_state": "READY on main SHA b3db0c3ddda46c7deb87ae239a0ef33f848c8341",
     "corrections_deployed": false,
-    "preview": "not yet verified for latest commit"
+    "preview": {
+      "id": "dpl_a7EpEy5Gq9EFXvXtYKErhA65tgBM",
+      "state": "QUEUED",
+      "sha": "304c24f6c5d4eaa3fc654b3d68e2837603e1bad7",
+      "url": "https://estibordo-pscpp-bgxwol3to-estibordo.vercel.app"
+    }
   },
   "library": {
     "status": "search returned no matching checkpoint; previous uploads blocked by storage quota"
@@ -84,5 +97,6 @@
     "separate_simulado_bank_untouched": true,
     "quarantine_reactivated": false
   },
-  "next_batch": "Check CI and preview for MAN-1100 update; validate runtime and filters; reconcile MAN-1094–1097. Do not advance to NAR until Manobrabilidade is closed."
+  "next_batch": "Continue Manobrabilidade: reconcile MAN-1094–1097 and verify runtime source chain for MAN-1098–1100; obtain successful latest-HEAD build, runtime/filter/HTTP smoke, then merge only if all required gates pass. Do not advance to NAR before this bank is complete.",
+  "branch_head": "304c24f6c5d4eaa3fc654b3d68e2837603e1bad7"
 }
