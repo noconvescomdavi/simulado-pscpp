@@ -1,0 +1,98 @@
+{
+  "checkpoint": "PSCPP_Auditoria_Banco_a_Banco_2026-12-07_Manobrabilidade_Turno16",
+  "date": "2026-12-07",
+  "bank": "Manobrabilidade",
+  "main": {
+    "sha": "b3db0c3ddda46c7deb87ae239a0ef33f848c8341",
+    "canonical_path": "data/questions/manobrabilidade.json",
+    "canonical_blob_sha": "7d91a960b5901e1595e723d0382ddd3693616a62",
+    "records": 4089,
+    "bibliography_path": "data/study/bibliography.js",
+    "bibliography_blob_sha": "e5ab2901f77987859aa4148b8b08189a508e7472",
+    "catalog_path": "reports/bibliography-catalog.json",
+    "catalog_blob_sha": "2ac17757ee52cc2c9b36156f2b07f9692c5d3744"
+  },
+  "branch": {
+    "name": "audit/manobrabilidade-man1098-lote212-20261206",
+    "code_head": "9d74604a18a6b2af437474fe49340160a1d7cf46",
+    "ahead_before_lote223": 37,
+    "behind": 0,
+    "merge_base": "b3db0c3ddda46c7deb87ae239a0ef33f848c8341"
+  },
+  "reviewed": {
+    "MAN-1094": "Pendente: alegação sobre movimento relativo água-navio foi localizada em PNA III §2.4 fora do locator bibliográfico autorizado; sem correção.",
+    "MAN-1095": "Lote 221; Lewis PNA III §§13.1–13.2, pp.279–281; correção editorial na branch, runtime pendente.",
+    "MAN-1096": "Lote 221; Lewis PNA III §13.5, p.290; correção editorial na branch, runtime pendente.",
+    "MAN-1097": "Lote 221; Lewis PNA III §13.3, p.283; correção editorial na branch, runtime pendente.",
+    "MAN-1098–1104": "Revisões anteriores documentadas; runtime/filtros pendentes.",
+    "MAN-1105": "IMO MSC.1/Circ.1228 Annex §4.2.1 e Figure 2; inspeção visual registrada no turno 14; runtime pendente.",
+    "MAN-1106": "IMO A.601(15) Annex §1.2; pilot card, wheelhouse poster e manoeuvring booklet; texto extraído conferido, inspeção visual/runtime pendentes.",
+    "MAN-1107": "Lote 223: IMO A.601(15) Annex §§3.1–3.2, printed Annex p.4/PDF p.5. Pilot card registra condição atual de carregamento, propulsão e equipamento; desempenho pode diferir do poster por ambiente, casco e carregamento. ID e gabarito B preservados; enunciado, alternativas e justificativa reconstruídos; runtime pendente."
+  },
+  "batch223": {
+    "path": "data/question-restorations/manobrabilidade-fontes-lote-223.json",
+    "blob_sha": "34544c45b53358f3258d5f26a4fd2bb9e5bf3508",
+    "file_commit": "4914d75db876a81d86e5246f7d0fda2ff060d5c7",
+    "loader_path": "lib/question-restorations.js",
+    "loader_blob_sha": "0bb170be06d6d251c5264450222d4a71284e6ec2",
+    "loader_commit": "9d74604a18a6b2af437474fe49340160a1d7cf46",
+    "catalog_mapping": "a601 → s1"
+  },
+  "tests": {
+    "current_head": "92ab911d224009d63bdf5606b7404627194f924c",
+    "CI": {
+      "run": 47833966899,
+      "result": "FAILURE",
+      "job": "validate",
+      "step": "Complete assertion stems and shared component regression",
+      "id": "ANV-0006",
+      "actual_hash": "6851ac73729f9fba2729b6a493534e40acdc19a5f83ef9408943a46460cc811f",
+      "expected_hash": "14b37be7dffcce990bed8f600c47de482e012ee7eb0e7d510d4a068326940454"
+    },
+    "baseline": {
+      "run": 47036549408,
+      "result": "FAILURE",
+      "same_id": true,
+      "same_actual_hash": true,
+      "same_expected_hash": true,
+      "classification": "pre-existing, not attributable to this Manobrabilidade batch"
+    },
+    "Audit_Main_Question_Banks": {
+      "run": 47833966824,
+      "result": "SUCCESS"
+    },
+    "Full_Question_Bank_Audit": {
+      "run": 47833966844,
+      "result": "SUCCESS"
+    },
+    "runtime_filters_build_smoke": "Not independently verified"
+  },
+  "pr": {
+    "number": 407,
+    "state": "OPEN",
+    "draft": true,
+    "merged": false,
+    "related_prs": [
+      402,
+      406
+    ]
+  },
+  "deployment": {
+    "preview_prior_code_sha": "92ab911d224009d63bdf5606b7404627194f924c",
+    "preview_prior_id": "dpl_6NVJ3vDeqUBsp344EKghXHUC27YA",
+    "preview_prior_state": "READY",
+    "preview_new_sha": "9d74604a18a6b2af437474fe49340160a1d7cf46",
+    "preview_new_state": "PENDING",
+    "production_state": "READY only for main b3db0c3; no audit fixes published"
+  },
+  "library_copy": "Pending; previous attempts returned library_storage_limit_exceeded; folder listing still contains no checkpoint with requested prefix.",
+  "preservation": {
+    "canonical_bank_changed": false,
+    "user_data_changed": false,
+    "history_changed": false,
+    "activity_states_changed": false,
+    "separate_simulado_changed": false,
+    "quarantine_reactivated": 0
+  },
+  "next": "Acompanhar CI e preview para 9d74604; validar MAN-1107 no runtime/filtros/catalog; resolver MAN-1094; reconciliar PRs 402/406/407; não avançar de banco até concluir Manobrabilidade."
+}
