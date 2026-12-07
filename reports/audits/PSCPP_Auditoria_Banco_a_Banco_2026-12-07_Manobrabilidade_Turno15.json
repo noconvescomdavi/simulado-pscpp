@@ -16,8 +16,8 @@
   },
   "branch": {
     "name": "audit/manobrabilidade-man1098-lote212-20261206",
-    "head": "3f9e9e22df91a0e93b432bc80cd8f8ab5618333b",
-    "ahead": 36,
+    "head": "92ab911d224009d63bdf5606b7404627194f924c",
+    "ahead": 37,
     "behind": 0,
     "merge_base": "b3db0c3ddda46c7deb87ae239a0ef33f848c8341",
     "loader_blob_sha": "63df636c128e3cf4b3780ae6aff42f675b37afaf"
@@ -47,7 +47,11 @@
   },
   "loader_validation": "Verified branch loader imports batch222 and includes its questions in auditedContentEdits.manobrabilidade; main loader does not include batches 221 or 222. Canonical source file untouched.",
   "tests": {
-    "current_head_runs": "CI 47833797341 IN_PROGRESS; Audit Main Question Banks 47833797351 IN_PROGRESS; Full Question Bank Audit 47833797450 IN_PROGRESS",
+    "current_head_runs": {
+      "CI": "47833966899 IN_PROGRESS",
+      "Audit Main Question Banks": "47833966824 SUCCESS",
+      "Full Question Bank Audit": "47833966844 SUCCESS"
+    },
     "previous_checkpoint_runs": "Full Question Bank Audit 47822686440 SUCCESS; Audit Main Question Banks 47822686331 SUCCESS; CI 47822686211 FAILURE",
     "previous_ci_failure": "test:notebook-complete-stems / ANV-0006; no equivalent main baseline workflow confirmed",
     "runtime_filters_build_smoke": "Not yet independently confirmed"
@@ -63,12 +67,13 @@
       406
     ],
     "reviews": 0,
-    "review_threads": 0
+    "review_threads": 0,
+    "head_sha": "92ab911d224009d63bdf5606b7404627194f924c"
   },
   "deployment": {
-    "latest_commit": "3f9e9e22df91a0e93b432bc80cd8f8ab5618333b",
-    "deployment_id": "dpl_CwsngqySYUVS8bezzY3PfdZaMUrh",
-    "state": "QUEUED",
+    "latest_commit": "92ab911d224009d63bdf5606b7404627194f924c",
+    "deployment_id": "dpl_6NVJ3vDeqUBsp344EKghXHUC27YA",
+    "state": "BUILDING",
     "prior_checkpoint_preview": {
       "sha": "b39667a02113946d25c75022f0556fd754475e15",
       "deployment_id": "dpl_FJPEscrPJWpCLD7oXXeZtwiwZ1uD",
@@ -85,5 +90,5 @@
     "separate_simulado_changed": false,
     "quarantine_reactivated": 0
   },
-  "next": "Await workflows and Vercel for SHA 3f9e9e22; inspect A.601(15) PDF page visually; test runtime/filter/catalog content for MAN-1095–1106; resolve MAN-1094 source; reconcile PR #402/#406/#407; do not merge until CI/runtime/build/smoke and baseline gates pass; next individual ID MAN-1107 only after these gates."
+  "next": "Await CI 47833966899 and Vercel dpl_6NVJ3vDeqUBsp344EKghXHUC27YA; inspect A.601(15) Annex page visually; validate runtime/filter/catalog MAN-1095–1106; resolve MAN-1094; reconcile PRs #402/#406/#407; no merge before all gates. Next individual ID MAN-1107 after gates."
 }
