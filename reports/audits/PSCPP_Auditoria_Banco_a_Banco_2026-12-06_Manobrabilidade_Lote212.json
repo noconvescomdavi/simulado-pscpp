@@ -1,0 +1,109 @@
+{
+  "title": "PSCPP_Auditoria_Banco_a_Banco — Manobrabilidade — Lote 212",
+  "date": "2026-12-06",
+  "bank": "Manobrabilidade",
+  "baseline": {
+    "main_sha": "b3db0c3ddda46c7deb87ae239a0ef33f848c8341",
+    "canonical_path": "data/questions/manobrabilidade.json",
+    "canonical_blob_sha": "7d91a960b5901e1595e723d0382ddd3693616a62",
+    "canonical_records": 4089,
+    "bibliography_path": "data/study/bibliography.js",
+    "bibliography_blob_sha": "e5ab2901f77987859aa4148b8b08189a508e7472",
+    "catalog_path": "reports/bibliography-catalog.json",
+    "catalog_blob_sha": "2ac17757ee52cc2c9b36156f2b07f9692c5d3744",
+    "loader_main_blob_sha": "a337a1ae264aec158c7e7926e7f331070b40e4a4"
+  },
+  "branch": {
+    "name": "audit/manobrabilidade-man1098-lote212-20261206",
+    "restoration_commit": "832b412c0df77c740f9bd44b11e8a660cde3608e",
+    "loader_commit": "00250ddc37765ec08cee8c7a147b31d049212af8",
+    "loader_blob_sha": "e8f0503a38a6afb5cf59af60bfd998e6ff03b494"
+  },
+  "technically_reviewed": [
+    {
+      "id": "MAN-1098",
+      "status": "primary-source-verified-editorial-reconstruction",
+      "gabarito_before": "C",
+      "gabarito_after": "B",
+      "source": "Lewis, Principles of Naval Architecture, Volume III, Second Revision, Section 13.4, printed pp.287–289 / PDF pp.296–298",
+      "evidence": "PNA III p.287 states that ship-to-ship interaction forces and moments depend on longitudinal separation x0, lateral separation y0, yaw angles and relative ship sizes; pp.287–289 show measured forces Y, yaw moments N, rudder corrections and dependence on relative positions, separation and speed.",
+      "taxonomy": "pna-v3::ch9-s13",
+      "topic_code": "5.44"
+    }
+  ],
+  "corrected": [
+    "MAN-1098"
+  ],
+  "pending": [
+    {
+      "id": "MAN-1094",
+      "reason": "previous restoration recorded; runtime/filters not verified"
+    },
+    {
+      "id": "MAN-1095",
+      "reason": "previous restoration recorded; runtime/filters not verified"
+    },
+    {
+      "id": "MAN-1096",
+      "reason": "previous restoration recorded; runtime/filters not verified"
+    },
+    {
+      "id": "MAN-1097",
+      "reason": "previous restoration recorded on separate audit branch; runtime/filters not verified"
+    },
+    {
+      "id": "MAN-1098",
+      "reason": "runtime/filters and CI pending"
+    },
+    {
+      "id": "MAN-1099",
+      "reason": "next item; not yet individually reviewed"
+    },
+    {
+      "id": "MAN-1100",
+      "reason": "not yet individually reviewed"
+    }
+  ],
+  "technical_evidence": {
+    "primary_library_file": "Lewis E.V. Principles of Naval Architecture Second Revision. Volume III, 1988.pdf",
+    "pages_printed": [
+      287,
+      288,
+      289
+    ],
+    "pages_pdf": [
+      296,
+      297,
+      298
+    ],
+    "bibliography_mapping": "pna-v3 → Chapter IX, Section 13 — Vessel Waterway Interactions (catalog pages 288–299)",
+    "source_note": "Official PSCPP edital identifies Lewis Vol. III, 3rd edition 1988/1989. The Library PDF is titled Second Revision, Volume III, 1988; exact edition metadata should be reconciled at the title/copyright page before harmonizing global bibliography metadata."
+  },
+  "tests": {
+    "json_shape": "constructed as schema_version 1.0.0 pack with one question and five A–E options; not yet run through repository validators",
+    "loader": "import and auditedContentEdits registration committed; not yet runtime-tested",
+    "ci": "not yet triggered for new PR",
+    "baseline_failure": "ANV-0006 previously reported; no fresh baseline comparison in this run"
+  },
+  "pull_request": {
+    "number": null,
+    "status": "not yet opened",
+    "base": "main",
+    "head": "audit/manobrabilidade-man1098-lote212-20261206"
+  },
+  "deployment": {
+    "preview": "not yet created",
+    "production": "READY on main SHA b3db0c3ddda46c7deb87ae239a0ef33f848c8341; correction not published"
+  },
+  "library_checkpoint": {
+    "status": "pending upload",
+    "prefix": "PSCPP_Auditoria_Banco_a_Banco"
+  },
+  "next_batch": "Continue Manobrabilidade with MAN-1099 after verifying exact primary source and locator; do not advance to Navegação until Manobrabilidade gates and remaining individual queue are completed.",
+  "protections": {
+    "canonical_bank_unchanged": true,
+    "user_data_untouched": true,
+    "simulado_pscpp_separate_bank_untouched": true,
+    "quarantined_questions_reactivated": false
+  }
+}
