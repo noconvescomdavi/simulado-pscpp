@@ -1,0 +1,27 @@
+{
+  "title": "PSCPP_Auditoria_Banco_a_Banco — Manobrabilidade — Reconciliação 214",
+  "date": "2026-12-06",
+  "bank": "Manobrabilidade",
+  "main_sha": "b3db0c3ddda46c7deb87ae239a0ef33f848c8341",
+  "canonical_path": "data/questions/manobrabilidade.json",
+  "canonical_blob_sha": "7d91a960b5901e1595e723d0382ddd3693616a62",
+  "canonical_records": 4089,
+  "loader_path": "lib/question-restorations.js",
+  "loader_main_blob_sha": "a337a1ae264aec158c7e7926e7f331070b40e4a4",
+  "bibliography_main_blob_sha": "e5ab2901f77987859aa4148b8b08189a508e7472",
+  "catalog_main_blob_sha": "2ac17757ee52cc2c9b36156f2b07f9692c5d3744",
+  "branch": "audit/manobrabilidade-man1098-lote212-20261206",
+  "branch_compare": {"ahead_by":7,"behind_by":0},
+  "reviewed": [
+    {"id":"MAN-1098","previous_answer":"C","revised_answer":"B","source":"Lewis PNA III, Second Revision, §13.4, printed pp.287–289","status":"source-reviewed; runtime pending"},
+    {"id":"MAN-1099","previous_answer":"D","revised_answer":"D","source":"Lewis PNA III, Second Revision, §13.1, printed pp.279–280","status":"source-reviewed; runtime pending"}
+  ],
+  "corrected_in_branch":["MAN-1098","MAN-1099"],
+  "pending":["MAN-1094","MAN-1095","MAN-1096","MAN-1097","MAN-1098 runtime","MAN-1099 runtime","MAN-1100"],
+  "MAN-1100":{"canonical_answer":"E","topic":"Folga sob a quilha","topic_code":"5.46","finding":"Enunciado artificial; justificativa genérica; source locator agrega nove seções. A afirmação sobre UKC reduzida, confinamento vertical e squat é plausível, mas não foi localizada passagem exata nesta rodada.","status":"pending-primary-source-localization"},
+  "tests":{"full_question_bank_audit":"SUCCESS run 47730701879","audit_main_question_banks":"SUCCESS run 47730701844","CI":"FAILURE run 47730701851 at Complete assertion stems and shared component regression / ANV-0006","runtime_filters":"not executed","build_http_smoke":"skipped"},
+  "PR":{"number":407,"checkpoint_state":"open draft; not independently refreshed by issue search","reviews":[],"review_threads":[]},
+  "production":{"deployment":"dpl_HkzNv6SxobosrpxCDTcK6Y57fgfX","state":"READY","sha":"b3db0c3ddda46c7deb87ae239a0ef33f848c8341","corrections_deployed":false},
+  "next_batch":"Continue Manobrabilidade with exact source localization for MAN-1100; reconcile MAN-1094–1097; runtime and filters before merge. Do not advance to NAR until Manobrabilidade is complete.",
+  "protections":{"canonical_bank_unchanged":true,"user_data_untouched":true,"separate_simulado_bank_untouched":true,"quarantine_reactivated":false}
+}
