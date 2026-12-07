@@ -1,0 +1,100 @@
+{
+  "schema_version": "1.0.0",
+  "batch": 223,
+  "subject": "manobrabilidade",
+  "status": "primary-source-verified-editorial-reconstruction-runtime-pending",
+  "questions": [
+    {
+      "id": "MAN-1107",
+      "subject": "Manobrabilidade do Navio",
+      "module": "6. Mar adverso e informações de manobra a bordo",
+      "topic_code": "6.53",
+      "topic": "Condições de carregamento",
+      "difficulty": "Médio",
+      "style": "Aplicada",
+      "question": "Segundo a Resolução IMO A.601(15), §§3.1–3.2 do Anexo, qual relação entre as condições de carregamento e as informações de manobra está expressamente indicada?",
+      "options": [
+        {
+          "key": "A",
+          "text": "O pilot card registra somente dados de carga estática, enquanto o wheelhouse poster permanece invariável diante de mudanças de carregamento."
+        },
+        {
+          "key": "B",
+          "text": "O pilot card descreve a condição atual do navio, incluindo carregamento, propulsão e equipamentos de manobra; além disso, o desempenho pode diferir do indicado no wheelhouse poster em razão das condições ambientais, do casco e de carregamento."
+        },
+        {
+          "key": "C",
+          "text": "As condições de carregamento somente precisam ser registradas após ensaios especiais de manobra, pois o pilot card não pode ser preenchido sem esses ensaios."
+        },
+        {
+          "key": "D",
+          "text": "O wheelhouse poster substitui o pilot card e deve ser recalculado exclusivamente quando houver alteração do equipamento propulsor."
+        },
+        {
+          "key": "E",
+          "text": "A Resolução determina que as características de manobra sejam consideradas independentes das condições ambientais, do casco e de carregamento."
+        }
+      ],
+      "correct_answer": "B",
+      "explanation": "O Anexo §3.1 estabelece que o pilot card, preenchido pelo comandante, descreve a condição atual do navio quanto ao carregamento, à propulsão, aos equipamentos de manobra e a outros equipamentos relevantes; seu conteúdo pode ser utilizado sem ensaios especiais de manobra. O §3.2 determina que o wheelhouse poster apresente as características de manobra, mas adverte que o desempenho pode diferir daquele indicado no cartaz em razão das condições ambientais, do casco e de carregamento. A alternativa B reúne precisamente essas duas disposições. A fonte não afirma, nesse localizador, uma lista fechada de alterações em inércia ou resposta hidrodinâmica; por isso tais inferências foram removidas do enunciado e da justificativa.",
+      "source": {
+        "author": "INTERNATIONAL MARITIME ORGANIZATION",
+        "title": "Provision and Display of Manoeuvring Information on Board Ships",
+        "edition": "Resolution A.601(15), adopted 19 November 1987",
+        "locator": "Annex §§3.1–3.2, printed Annex p. 4 (PDF page 5)"
+      },
+      "tags": [
+        "Mar adverso e informações de manobra a bordo",
+        "Condições de carregamento",
+        "a601",
+        "a601::s1",
+        "condicoes-de-carregamento"
+      ],
+      "taxonomy": {
+        "subject_id": "I",
+        "subject_slug": "manobrabilidade",
+        "bibliography_id": "a601",
+        "chapter_id": "a601::s1",
+        "topic_id": "I-a601-s1-6-53-condicoes-carregamento",
+        "subtopic_id": null
+      },
+      "tracking": {
+        "subject_slug": "manobrabilidade",
+        "work": {
+          "id": "a601",
+          "title": "IMO Resolution A.601(15) — Provision and Display of Manoeuvring Information",
+          "author": "INTERNATIONAL MARITIME ORGANIZATION"
+        },
+        "chapter": {
+          "id": "a601::s1",
+          "number": "s1",
+          "title": "1. Manoeuvring information",
+          "label": "1. Manoeuvring information"
+        },
+        "section": "Annex §§3.1–3.2",
+        "module": "6. Mar adverso e informações de manobra a bordo",
+        "topic": {
+          "id": "I-a601-s1-6-53-condicoes-carregamento",
+          "title": "Condições de carregamento"
+        }
+      },
+      "provenance": {
+        "method": "individual-primary-source-audit",
+        "evidence": "Leitura direta do PDF primário A.601(15), página impressa do Anexo 4 / PDF p.5. §3.1: pilot card preenchido pelo comandante descreve a condição atual de carregamento, propulsão e equipamentos de manobra, sem necessidade de ensaios especiais. §3.2: o desempenho de manobra pode diferir daquele mostrado no wheelhouse poster devido a condições ambientais, do casco e de carregamento.",
+        "catalog_mapping": "Bibliografia vigente data/study/bibliography.js: a601; reports/bibliography-catalog.json: a601 → s1 (1. Manoeuvring information).",
+        "primary_source_library": "A.601(15).pdf; Livro 11 - Provision and display of manoeuvring information on board ships.pdf",
+        "printed_pages": [
+          4
+        ],
+        "pdf_pages": [
+          5
+        ],
+        "checked_sections": [
+          "Annex §3.1",
+          "Annex §3.2"
+        ],
+        "note": "ID e gabarito histórico B preservados. Corrigida a fonte inadequada MSC.1/Circ.1228 para IMO A.601(15). O enunciado anterior afirmava alterações específicas em calado, trim, inércia e resposta hidrodinâmica sem apoio no locator declarado; a nova redação limita-se às afirmações expressas nos §§3.1–3.2. Texto extraído conferido; imagem da página não ficou disponível no retorno visual, e runtime/filtros permanecem pendentes."
+      }
+    }
+  ]
+}
