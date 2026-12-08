@@ -27,7 +27,8 @@ Nenhuma correção adicional foi aplicada neste turno. Os defeitos de forma e ra
 ## Testes e entrega
 - SHA `9e94d823e3dcb6ceb934646ae33bc628a4385406`: Audit Main Question Banks SUCCESS (48021142363); Full Question Bank Audit SUCCESS (48021142295); CI FAILURE (48021142457).
 - Falha exata: `test:notebook-complete-stems`, `AssertionError: Options changed: ANV-0006`; hash atual `6851ac73729f9fba2729b6a493534e40acdc19a5f83ef9408943a46460cc811f`, esperado `14b37be7dffcce990bed8f600c47de482e012ee7eb0e7d510d4a068326940454`. É fora de Manobrabilidade; execução push da main `b3db0c3` também registra CI FAILURE. Build e etapas posteriores foram pulados.
-- Preview Vercel do SHA `9e94d823e3dcb6ceb934646ae33bc628a4385406` READY: `dpl_2X8T616iVAbtAApprpd1fjL5DYiQ`, https://estibordo-pscpp-n1utzke6c-estibordo.vercel.app. Preview não é produção.
+- Preview Vercel do SHA `9e94d823e3dcb6ceb934646ae33bc628a4385406` READY: `dpl_2X8T616iVAbtAApprpd1fjL5DYiQ`, https://estibordo-pscpp-n1utzke6c-estibordo.vercel.app.
+- Após o commit do checkpoint turno 35 `5ea86a7c64513edd9fce97511b2f98b498af72e4`, novo preview `dpl_DYtXfXeWDmcMU7ZME5XWJsQ8DaNd` está BUILDING; SHA correto confirmado nos metadados Vercel. Preview não é produção.
 - Produção permanece na main `b3db0c3`; MAN-1117 não está publicada.
 - PRs #402, #406, #407 e #408 continuam abertos; #408 draft e mergeable. Sem merge enquanto CI/base e dependências do loader não forem reconciliadas.
 
