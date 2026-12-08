@@ -1,0 +1,99 @@
+{
+  "title": "PSCPP_Auditoria_Banco_a_Banco",
+  "date": "2026-12-08",
+  "turn": 29,
+  "bank": "Manobrabilidade",
+  "repository": "noconvescomdavi/simulado-pscpp",
+  "main": {
+    "sha": "b3db0c3ddda46c7deb87ae239a0ef33f848c8341",
+    "protected": true
+  },
+  "branch": {
+    "name": "audit/manobrabilidade-man1098-lote212-20261206",
+    "head_before_checkpoint": "ca2d289fee932ea5118931045683382a52d415ee"
+  },
+  "canonical_bank": {
+    "path": "data/questions/manobrabilidade.json",
+    "blob": "7d91a960b5901e1595e723d0382ddd3693616a62",
+    "records": 4089
+  },
+  "bibliography": {
+    "path": "data/study/bibliography.js",
+    "blob": "e5ab2901f77987859aa4148b8b08189a508e7472"
+  },
+  "catalog": {
+    "path": "reports/bibliography-catalog.json",
+    "blob": "2ac17757ee52cc2c9b36156f2b07f9692c5d3744"
+  },
+  "changes": [
+    {
+      "id": "MAN-1109",
+      "batch": 227,
+      "canonical_answer_before": "D",
+      "restoration_answer": "A",
+      "preserved_id": true,
+      "restoration_path": "data/question-restorations/manobrabilidade-fontes-lote-227.json",
+      "restoration_commit": "bec032b9cd37ea864c0aa08ef2418c8aa162543f",
+      "loader_path": "lib/question-restorations.js",
+      "loader_blob": "f6373de265ed6a8c60d1da80ca8d4dfde527c554",
+      "loader_commit": "ca2d289fee932ea5118931045683382a52d415ee",
+      "source": "Larsson & Raven, Ship Resistance and Flow (2010), Chapter 4 §4.1.2, Figure 4.1, printed pp.13–14/PDF pp.30–32",
+      "evidence": "Visual PDF pp.30 and 32 confirms four viscous components (flat-plate friction, roughness effects, form effect on friction, form effect on pressure) and two wave components (wave-pattern and wave-breaking resistance). Canonical question was generic; rewritten to test this explicit classification. Five alternatives, unique answer A, explanation and ch4 taxonomy.",
+      "status": "source-reviewed; restoration and loader committed; runtime/filter/served-content validation pending"
+    }
+  ],
+  "prior_reviewed": {
+    "MAN1110": "Primary source and editorial reconstruction confirmed in turn 28; do not repeat. Runtime/filter/served-content validation remains pending."
+  },
+  "pending": {
+    "MAN1094": "Primary source locator unresolved; canonical claim in Lewis Vol III references Chapter IX section 12 but previous authorized-source review found mismatch; do not change without evidence.",
+    "MAN-1095–1108": "Individual edits already documented in prior batches; runtime/filter/catalog/served-content homologation pending.",
+    "MAN-1110": "Primary review completed; runtime/filter/served-content homologation pending."
+  },
+  "workflows": {
+    "for_head": "ca2d289fee932ea5118931045683382a52d415ee",
+    "ci": 47980922773,
+    "audit_main": 47980922840,
+    "full_audit": 47980922974,
+    "state": "in_progress at checkpoint creation"
+  },
+  "vercel": {
+    "preview_previous": {
+      "id": "dpl_FvoL44QtaysZkfnprPhenxgKHRt1",
+      "sha": "1c299b2d2368959387691b48e73f0cb4c33cecb6",
+      "state": "READY"
+    },
+    "preview_batch227": {
+      "id": "dpl_CH3rvgwgfw8dfQSXH44XD6y6Re4T",
+      "sha": "bec032b9cd37ea864c0aa08ef2418c8aa162543f",
+      "state": "BUILDING"
+    },
+    "preview_loader": {
+      "id": "dpl_3eQHhPnTJ8ghGbJ4bs32RRQkGjtH",
+      "sha": "ca2d289fee932ea5118931045683382a52d415ee",
+      "state": "QUEUED"
+    },
+    "production": {
+      "id": "dpl_HkzNv6SxobosrpxCDTcK6Y57fgfX",
+      "sha": "b3db0c3ddda46c7deb87ae239a0ef33f848c8341",
+      "state": "READY",
+      "contains_batch_227": false
+    }
+  },
+  "pull_request": {
+    "number": 407,
+    "state": "open",
+    "draft": true,
+    "merged": false,
+    "competing_prs": [
+      402,
+      406
+    ],
+    "merge_blocker": "Required CI/runtime validation and reconciliation of competing loader changes; do not merge yet."
+  },
+  "library_checkpoint": {
+    "status": "not_saved_in_library",
+    "reason": "Earlier upload attempt returned library_storage_limit_exceeded; this turn preserves checkpoint in GitHub."
+  },
+  "next": "Remain on Manobrabilidade; monitor workflows and previews for batch 227; run runtime/filter/HTTP delivery validation; then resolve MAN-1094 or continue next independent item. Do not advance to Navigation until Manobrabilidade gates are closed."
+}
