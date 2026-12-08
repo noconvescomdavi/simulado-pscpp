@@ -452,36 +452,36 @@
       "topic": "Curva espiral",
       "difficulty": "Fácil",
       "style": "Aplicada",
-      "question": "Nesse contexto, na avaliação de uma resposta inesperada do navio a um comando, o tópico Curva espiral precisa ser interpretado corretamente. qual conclusão é tecnicamente defensável à luz da fonte indicada?",
+      "question": "No ensaio de espiral direta descrito pela IMO MSC/Circ.1053, qual relação é obtida por meio de uma sequência de ensaios de giro com alterações graduais do leme, aguardando-se uma taxa de guinada em regime permanente em cada ajuste?",
       "options": [
         {
           "key": "A",
-          "text": "A conclusão técnica é que, para curva espiral na avaliação de uma resposta inesperada do navio a um comando, não envolve ângulos de leme positivos e negativos."
+          "text": "A relação entre diâmetro tático e avanço, ambos medidos após uma mudança de aproamento de 180°."
         },
         {
           "key": "B",
-          "text": "A análise correta considera que, para curva espiral na avaliação de uma resposta inesperada do navio a um comando, mede resistência friccional."
+          "text": "A relação entre distância de parada e velocidade inicial durante a aplicação de toda a força a ré."
         },
         {
           "key": "C",
-          "text": "É coerente afirmar que, para curva espiral na avaliação de uma resposta inesperada do navio a um comando, é um ensaio de cavitação."
+          "text": "A relação entre o ângulo de banda e a potência desenvolvida pelo motor em cada rotação."
         },
         {
           "key": "D",
-          "text": "A interpretação adequada é que, para curva espiral na avaliação de uma resposta inesperada do navio a um comando, é empregada para investigar estabilidade direcional e a relação entre leme e taxa de guinada em regime."
+          "text": "A relação entre a taxa de guinada em regime permanente e o ângulo de leme, obtida com alterações incrementais do leme durante a manobra de giro."
         },
         {
           "key": "E",
-          "text": "O princípio aplicável indica que, para curva espiral na avaliação de uma resposta inesperada do navio a um comando, fornece apenas potência no eixo."
+          "text": "A relação entre o primeiro ângulo de sobressinal e o segundo ângulo de sobressinal no ensaio de zigue-zague."
         }
       ],
       "correct_answer": "D",
-      "explanation": "A alternativa D é correta. A MSC/Circ.1053, Anexo, Apêndice 4, §1.2, recomenda ensaio espiral adicional quando o zigue-zague padrão não fornece análise suficientemente detalhada da estabilidade dinâmica. O §2.1.1 define a espiral direta como sequência ordenada de ensaios de giro para obter a relação entre taxa de guinada em regime e ângulo de leme; os §§2.1.3–2.1.5 explicam sua utilidade para identificar instabilidade e o laço da curva espiral. A está errada porque o ensaio varia o leme para ambos os bordos, inclusive para o lado oposto ao giro. B descreve resistência viscosa, não estabilidade direcional. C confunde ensaio de manobra com cavitação do propulsor. E trata de potência no eixo, grandeza que não é o resultado característico do ensaio.",
+      "explanation": "A alternativa D corresponde diretamente à MSC/Circ.1053, Annex, Appendix 4, §2.1.1: a espiral direta é uma sequência ordenada de ensaios de giro destinada a obter a relação entre taxa de guinada em regime permanente e ângulo de leme. O §2.1.4 esclarece que se medem valores de taxa de guinada em regime para alterações incrementais do leme, aguardando-se estabilização antes de cada leitura. A descreve grandezas da curva de giro, não o resultado da espiral. B trata de ensaio de parada. C combina banda e potência, que não definem a espiral. E trata dos ângulos do ensaio de zigue-zague.",
       "source": {
         "author": "INTERNATIONAL MARITIME ORGANIZATION (IMO)",
         "title": "Explanatory Notes to the Standards for Ship Manoeuvrability",
         "edition": "MSC/Circ.1053, 16 December 2002",
-        "locator": "Annex, Appendix 4 — Additional Manoeuvres, §§1.2 and 2.1.1–2.1.5, printed pp.29–30 (PDF pp.31–32)."
+        "locator": "Annex, Appendix 4, §§2.1.1 and 2.1.4, printed p.29 (PDF p.31)."
       },
       "tags": [
         "Controlabilidade e padrões de manobrabilidade",
@@ -515,7 +515,7 @@
           "title": "Appendix 4 – Additional manoeuvres",
           "label": "Appendix 4 – Additional manoeuvres"
         },
-        "section": "Annex, Appendix 4 §§1.2 and 2.1.1–2.1.5",
+        "section": "Annex, Appendix 4, §§2.1.1 and 2.1.4",
         "module": "4. Controlabilidade e padrões de manobrabilidade",
         "topic": {
           "id": "I-msc137-annex6-4-35-curva-espiral",
@@ -524,10 +524,10 @@
       },
       "provenance": {
         "method": "individual-source-audit",
-        "audit_id": "PSCPP-MAN-197",
+        "audit_id": "PSCPP-MAN-197-R2",
         "reviewed_on": "2026-12-08",
         "source_audit": {
-          "result": "source-locator-correction",
+          "result": "primary-definition-cotejo",
           "fields_reviewed": [
             "enunciado",
             "alternativas",
@@ -536,13 +536,15 @@
             "fonte",
             "edição",
             "seção",
-            "página",
             "taxonomia",
-            "catalog entry"
+            "tracking"
           ],
-          "primary_source_checked": true
+          "primary_source_checked": true,
+          "primary_source_library_file": "MSC.1-Circ.1053.pdf",
+          "locator": "Annex, Appendix 4, §§2.1.1 and 2.1.4, printed p.29 (PDF p.31)"
         }
-      }
+      },
+      "answer": "D"
     },
     {
       "id": "MAN-1630",
