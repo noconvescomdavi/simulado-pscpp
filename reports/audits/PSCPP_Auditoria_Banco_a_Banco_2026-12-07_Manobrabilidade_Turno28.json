@@ -1,0 +1,180 @@
+{
+  "title": "PSCPP_Auditoria_Banco_a_Banco",
+  "date": "2026-12-07",
+  "turn": 28,
+  "bank": "Manobrabilidade",
+  "repository": "noconvescomdavi/simulado-pscpp",
+  "main": {
+    "sha": "b3db0c3ddda46c7deb87ae239a0ef33f848c8341",
+    "protected": true
+  },
+  "branch": "audit/manobrabilidade-man1098-lote212-20261206",
+  "head": {
+    "sha": "c705a56ad9e0fbbfd2cfac62249d6c31fbd85c7f",
+    "ahead_commits": 63,
+    "behind_commits": 0
+  },
+  "canonical_bank": {
+    "path": "data/questions/manobrabilidade.json",
+    "blob": "7d91a960b5901e1595e723d0382ddd3693616a62",
+    "records": 4089
+  },
+  "bibliography": {
+    "path": "data/study/bibliography.js",
+    "blob": "e5ab2901f77987859aa4148b8b08189a508e7472"
+  },
+  "catalog": {
+    "path": "reports/bibliography-catalog.json",
+    "blob": "2ac17757ee52cc2c9b36156f2b07f9692c5d3744"
+  },
+  "loader": {
+    "path": "lib/question-restorations.js",
+    "main_blob": "a337a1ae264aec158c7e7926e7f331070b40e4a4",
+    "branch_blob": "096321524005960d511cb0422226a6c5f43f9aa7",
+    "finding": "branch imports manAuditLote226 and includes its questions in auditedContentEdits.manobrabilidade; main does not"
+  },
+  "reviewed": {
+    "MAN-1110": {
+      "batch": 226,
+      "answer": "D",
+      "source": "Larsson & Raven, Ship Resistance and Flow (2010), Ch.6 §6.2.3, eqs.6.7–6.8, printed p.54/PDF p.73",
+      "status": "primary source reviewed; editorial restoration present; runtime/filter/content-delivery validation pending"
+    }
+  },
+  "pending": {
+    "MAN-1094": "authorized primary source/locator unresolved",
+    "MAN-1095–1109": "prior individual work exists; runtime, filters, catalogue and served-content homologation incomplete"
+  },
+  "workflows": {
+    "head": "c705a56ad9e0fbbfd2cfac62249d6c31fbd85c7f",
+    "audit_main": {
+      "run": 47955168667,
+      "result": "success"
+    },
+    "full_audit": {
+      "run": 47955168675,
+      "result": "success"
+    },
+    "ci": {
+      "run": 47955168709,
+      "result": "failure",
+      "failed_step": "Complete assertion stems and shared component regression",
+      "baseline_main_run": 47036549408,
+      "baseline_same_step": "failure",
+      "runtime_build_smoke": "skipped"
+    }
+  },
+  "vercel": {
+    "preview": {
+      "deployment": "dpl_EFhDRWwPYWbu2a5U3y7RCSTbqgEW",
+      "sha": "a516bedcdf1dea5c27dbc81470ed89a0d0b56a94",
+      "state": "READY",
+      "url": "https://estibordo-pscpp-jxwcq5ro3-estibordo.vercel.app"
+    },
+    "production": {
+      "deployment": "dpl_HkzNv6SxobosrpxCDTcK6Y57fgfX",
+      "sha": "b3db0c3ddda46c7deb87ae239a0ef33f848c8341",
+      "state": "READY"
+    },
+    "production_contains_batch_226": false
+  },
+  "pull_request": {
+    "number": 407,
+    "state": "open",
+    "draft": true,
+    "merged": false,
+    "head_sha": "a516bedcdf1dea5c27dbc81470ed89a0d0b56a94",
+    "ahead_by": 64,
+    "behind_by": 0,
+    "concurrent_prs": [
+      402,
+      406
+    ],
+    "merge_blocker": "PRs concorrentes alteram/integram loaders; CI falha antes dos gates finais. Não integrar."
+  },
+  "library_checkpoint": {
+    "latest_found": "Nenhum arquivo com prefixo PSCPP_Auditoria_Banco_a_Banco encontrado na pasta Checkpoints; a listagem mostra apenas checkpoints antigos de 02/11/2026.",
+    "upload": "A tentar novamente nesta execução."
+  },
+  "next": "Permanecer em Manobrabilidade; obter smoke autenticado/validação de filtros para MAN-1110 e lotes anteriores; reconciliar PRs #402/#406/#407; resolver MAN-1094 com fonte autorizada; só depois executar gates completos e considerar merge.",
+  "latest_reconciliation": {
+    "main_sha": "b3db0c3ddda46c7deb87ae239a0ef33f848c8341",
+    "branch": "audit/manobrabilidade-man1098-lote212-20261206",
+    "branch_head": "a516bedcdf1dea5c27dbc81470ed89a0d0b56a94",
+    "ahead_by": 64,
+    "behind_by": 0,
+    "merge_base": "b3db0c3ddda46c7deb87ae239a0ef33f848c8341",
+    "canonical_bank_blob": "7d91a960b5901e1595e723d0382ddd3693616a62",
+    "canonical_records": 4089,
+    "bibliography_blob": "e5ab2901f77987859aa4148b8b08189a508e7472",
+    "catalog_blob": "2ac17757ee52cc2c9b36156f2b07f9692c5d3744"
+  },
+  "individual_review_turn28": {
+    "id": "MAN-1110",
+    "canonical_record": {
+      "path": "data/questions/manobrabilidade.json",
+      "occurrences": 1,
+      "previous_answer": "E",
+      "previous_question": "Enunciado situacional genérico; cinco alternativas artificiais; fonte ampla Chapters 1–8."
+    },
+    "restoration": {
+      "path": "data/question-restorations/manobrabilidade-fontes-lote-226.json",
+      "blob": "054d61b2b8ebf5cf5bec59d1403ffe9f20ef9979",
+      "answer": "D",
+      "question": "Definição do coeficiente local de atrito superficial segundo §6.2.3.",
+      "options": "Cinco alternativas A–E; D corresponde a τw/(½ρUe²), demais distinguem grandezas diferentes.",
+      "explanation": "Diferencia Cf local da parede de CF total integrado."
+    },
+    "primary_source": {
+      "library_file": "LARSSON C. Ship resistance and flow..pdf",
+      "library_file_id": "libfile_83c1469604488191bc3b4078df807934",
+      "printed_page": 54,
+      "pdf_page": 73,
+      "chapter": "6",
+      "section": "§6.2.3",
+      "equations": [
+        "6.7",
+        "6.8"
+      ],
+      "evidence": "Leitura visual da página PDF 73 nesta execução: o texto define Cf como coeficiente local de atrito e τw como tensão de cisalhamento local na parede; define CF separadamente por RF e integração da componente longitudinal do atrito na superfície.",
+      "source_citation": "turn43file0"
+    },
+    "taxonomy": {
+      "subject_slug": "manobrabilidade",
+      "module": "1. Resistência do navio e métodos de obtenção",
+      "topic_code": "1.2",
+      "topic": "Resistência friccional",
+      "bibliography_id": "larsson-resistance",
+      "chapter_id": "larsson-resistance::ch6",
+      "catalog_match": "Bibliografia e catálogo vigentes contêm larsson-resistance → Chapter 6."
+    },
+    "decision": "Revisão individual da fonte, enunciado, alternativas, gabarito, justificativa e taxonomia concluída. Correção editorial já existente; nenhuma nova alteração de conteúdo neste turno."
+  },
+  "delivery_pipeline": {
+    "restoration_loader_blob": "096321524005960d511cb0422226a6c5f43f9aa7",
+    "audited_map": "manobrabilidade Map inclui manAuditLote226.questions",
+    "overlay_function": "applyContentEditorialRestoration mescla question + auditedEdit, source e provenance",
+    "assembly_call": "lib/question-banks-source.js collectActiveQuestionBanks: map(applyContentEditorialRestoration) antes de normalização e filtro de atividade",
+    "generator": "scripts/generate-runtime-question-banks.mjs importa collectActiveQuestionBanks e grava data/questions/runtime-active-banks.json",
+    "build_command": "package.json build executa generate:question-banks antes de next build",
+    "student_endpoint": "app/api/questions/manobrabilidade/route.js; requer sessão ativa. Nenhuma chamada autenticada foi executada; conteúdo servido ao aluno ainda não foi verificado por HTTP."
+  },
+  "tests": {
+    "audit_main": {
+      "run": 47964789175,
+      "result": "success"
+    },
+    "full_question_bank_audit": {
+      "run": 47964789202,
+      "result": "success"
+    },
+    "ci": {
+      "run": 47964789305,
+      "result": "failure",
+      "failed_step": "Complete assertion stems and shared component regression",
+      "baseline_main_run": 47036549408,
+      "baseline_same_step": "failure",
+      "note": "Mesmo job/etapa falha na baseline main; detalhe da asserção não foi comparado integralmente. Etapas semântica, runtime, build e HTTP smoke foram skipped."
+    }
+  }
+}
