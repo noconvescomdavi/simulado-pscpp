@@ -1,0 +1,755 @@
+{
+  "audit": {
+    "batch": "Manobrabilidade lote 197 — MAN-1624–1633",
+    "audit_id": "PSCPP-MAN-197",
+    "reviewed_on": "2026-12-08",
+    "baseline_main_sha": "b3db0c3ddda46c7deb87ae239a0ef33f848c8341",
+    "canonical_bank_path": "data/questions/manobrabilidade.json",
+    "canonical_bank_blob_sha": "7d91a960b5901e1595e723d0382ddd3693616a62",
+    "restoration_loader_path": "lib/question-restorations.js",
+    "records": [
+      {
+        "id": "MAN-1624",
+        "answer": "D",
+        "action": "source-locator-or-editorial-correction"
+      },
+      {
+        "id": "MAN-1625",
+        "answer": "E",
+        "action": "source-locator-or-editorial-correction"
+      },
+      {
+        "id": "MAN-1626",
+        "answer": "A",
+        "action": "source-locator-or-editorial-correction"
+      },
+      {
+        "id": "MAN-1627",
+        "answer": "B",
+        "action": "source-locator-or-editorial-correction"
+      },
+      {
+        "id": "MAN-1629",
+        "answer": "D",
+        "action": "source-locator-or-editorial-correction"
+      },
+      {
+        "id": "MAN-1630",
+        "answer": "E",
+        "action": "source-locator-or-editorial-correction"
+      },
+      {
+        "id": "MAN-1631",
+        "answer": "A",
+        "action": "source-locator-or-editorial-correction"
+      }
+    ],
+    "pending": [
+      "MAN-1628: confirm bibliographic edition/page alignment for Lewis Volume III before replacing the broad MSC.137 locator.",
+      "MAN-1633: catalog pna-v3::ch9-s12 page range (277–287) conflicts with located Second Revision PDF pages 269–271; reconcile edition and pagination before publishing source change.",
+      "Independent review and full CI/runtime/filter validation remain pending."
+    ]
+  },
+  "questions": [
+    {
+      "id": "MAN-1624",
+      "subject": "Manobrabilidade do Navio",
+      "module": "4. Controlabilidade e padrões de manobrabilidade",
+      "topic_code": "4.30",
+      "topic": "Avanço na curva de giro",
+      "difficulty": "Difícil",
+      "style": "Aplicada",
+      "question": "Nesse contexto, na avaliação de uma resposta inesperada do navio a um comando, o tópico Avanço na curva de giro precisa ser interpretado corretamente. qual leitura evita uma interpretação hidrodinâmica incorreta?",
+      "options": [
+        {
+          "key": "A",
+          "text": "A conclusão técnica é que, para avanço na curva de giro na avaliação de uma resposta inesperada do navio a um comando, não depende da resposta de guinada."
+        },
+        {
+          "key": "B",
+          "text": "A análise correta considera que, para avanço na curva de giro na avaliação de uma resposta inesperada do navio a um comando, é sempre igual ao diâmetro tático."
+        },
+        {
+          "key": "C",
+          "text": "É coerente afirmar que, para avanço na curva de giro na avaliação de uma resposta inesperada do navio a um comando, é medido perpendicularmente ao rumo inicial."
+        },
+        {
+          "key": "D",
+          "text": "A interpretação adequada é que, para avanço na curva de giro na avaliação de uma resposta inesperada do navio a um comando, é a distância percorrida na direção do rumo inicial até uma determinada mudança de rumo, conforme a definição do ensaio."
+        },
+        {
+          "key": "E",
+          "text": "O princípio aplicável indica que, para avanço na curva de giro na avaliação de uma resposta inesperada do navio a um comando, é uma grandeza angular."
+        }
+      ],
+      "correct_answer": "D",
+      "explanation": "Sob o enfoque indicado, a alternativa D é a única compatível com o princípio associado a Avanço na curva de giro: é a distância percorrida na direção do rumo inicial até uma determinada mudança de rumo, conforme a definição do ensaio. As demais opções introduzem relações incompatíveis com a definição, o mecanismo físico ou a condição operacional descrita na fonte indicada. O enquadramento desta questão considera especificamente na avaliação de uma resposta inesperada do navio a um comando.",
+      "source": {
+        "author": "INTERNATIONAL MARITIME ORGANIZATION (IMO)",
+        "title": "Standards for Ship Manoeuvrability",
+        "edition": "Resolution MSC.137(76), 2002",
+        "locator": "Annex 6, §4.2.3 — Advance; printed p.3 (PDF p.3)."
+      },
+      "tags": [
+        "Controlabilidade e padrões de manobrabilidade",
+        "Avanço na curva de giro",
+        "avanço na curva de giro",
+        "manobrabilidade",
+        "msc137",
+        "msc137::annex6",
+        "avanco-na-curva-de-giro"
+      ],
+      "taxonomy": {
+        "subject_id": "I",
+        "subject_slug": "manobrabilidade",
+        "bibliography_id": "msc137",
+        "chapter_id": "msc137::annex6",
+        "topic_id": "I-msc137-annex6-4-30-avanco-na-curva-de-giro",
+        "subtopic_id": null
+      },
+      "tracking": {
+        "subject_slug": "manobrabilidade",
+        "work": {
+          "id": "msc137",
+          "title": "IMO Resolution MSC.137(76) — Standards for Ship Manoeuvrability",
+          "author": "INTERNATIONAL MARITIME ORGANIZATION (IMO)"
+        },
+        "chapter": {
+          "id": "msc137::annex6",
+          "number": "annex6",
+          "title": "Annex 6 – Standards for Ship Manoeuvrability",
+          "label": "Annex 6 – Standards for Ship Manoeuvrability"
+        },
+        "section": "Annex 6 – Standards for Ship Manoeuvrability",
+        "module": "4. Controlabilidade e padrões de manobrabilidade",
+        "topic": {
+          "id": "I-msc137-annex6-4-30-avanco-na-curva-de-giro",
+          "title": "Avanço na curva de giro"
+        }
+      },
+      "provenance": {
+        "method": "individual-source-audit",
+        "audit_id": "PSCPP-MAN-197",
+        "reviewed_on": "2026-12-08",
+        "source_audit": {
+          "result": "source-locator-correction",
+          "fields_reviewed": [
+            "enunciado",
+            "alternativas",
+            "gabarito",
+            "justificativa",
+            "fonte",
+            "edição",
+            "seção",
+            "página",
+            "taxonomia",
+            "catalog entry"
+          ],
+          "primary_source_checked": true
+        }
+      }
+    },
+    {
+      "id": "MAN-1625",
+      "subject": "Manobrabilidade do Navio",
+      "module": "4. Controlabilidade e padrões de manobrabilidade",
+      "topic_code": "4.31",
+      "topic": "Diâmetro tático",
+      "difficulty": "Fácil",
+      "style": "Aplicada",
+      "question": "Para essa avaliação, na avaliação de uma resposta inesperada do navio a um comando, o tópico Diâmetro tático precisa ser interpretado corretamente. qual conclusão é consistente com o comportamento esperado?",
+      "options": [
+        {
+          "key": "A",
+          "text": "A análise correta considera que, para diâmetro tático na avaliação de uma resposta inesperada do navio a um comando, é a profundidade mínima do canal."
+        },
+        {
+          "key": "B",
+          "text": "É coerente afirmar que, para diâmetro tático na avaliação de uma resposta inesperada do navio a um comando, é a distância longitudinal de parada."
+        },
+        {
+          "key": "C",
+          "text": "A interpretação adequada é que, para diâmetro tático na avaliação de uma resposta inesperada do navio a um comando, é um ângulo de leme."
+        },
+        {
+          "key": "D",
+          "text": "O princípio aplicável indica que, para diâmetro tático na avaliação de uma resposta inesperada do navio a um comando, é a rotação do propulsor."
+        },
+        {
+          "key": "E",
+          "text": "A conclusão técnica é que, para diâmetro tático na avaliação de uma resposta inesperada do navio a um comando, é a distância transversal ao rumo inicial medida no giro segundo a definição padronizada."
+        }
+      ],
+      "correct_answer": "E",
+      "explanation": "Neste cenário, a alternativa E é a única compatível com o princípio associado a Diâmetro tático: é a distância transversal ao rumo inicial medida no giro segundo a definição padronizada. As demais opções introduzem relações incompatíveis com a definição, o mecanismo físico ou a condição operacional descrita na fonte indicada. O enquadramento desta questão considera especificamente na avaliação de uma resposta inesperada do navio a um comando.",
+      "source": {
+        "author": "INTERNATIONAL MARITIME ORGANIZATION (IMO)",
+        "title": "Standards for Ship Manoeuvrability",
+        "edition": "Resolution MSC.137(76), 2002",
+        "locator": "Annex 6, §4.2.4 — Tactical diameter; printed p.3 (PDF p.3)."
+      },
+      "tags": [
+        "Controlabilidade e padrões de manobrabilidade",
+        "Diâmetro tático",
+        "diâmetro tático",
+        "manobrabilidade",
+        "msc137",
+        "msc137::annex6",
+        "diametro-tatico"
+      ],
+      "taxonomy": {
+        "subject_id": "I",
+        "subject_slug": "manobrabilidade",
+        "bibliography_id": "msc137",
+        "chapter_id": "msc137::annex6",
+        "topic_id": "I-msc137-annex6-4-31-diametro-tatico",
+        "subtopic_id": null
+      },
+      "tracking": {
+        "subject_slug": "manobrabilidade",
+        "work": {
+          "id": "msc137",
+          "title": "IMO Resolution MSC.137(76) — Standards for Ship Manoeuvrability",
+          "author": "INTERNATIONAL MARITIME ORGANIZATION (IMO)"
+        },
+        "chapter": {
+          "id": "msc137::annex6",
+          "number": "annex6",
+          "title": "Annex 6 – Standards for Ship Manoeuvrability",
+          "label": "Annex 6 – Standards for Ship Manoeuvrability"
+        },
+        "section": "Annex 6 – Standards for Ship Manoeuvrability",
+        "module": "4. Controlabilidade e padrões de manobrabilidade",
+        "topic": {
+          "id": "I-msc137-annex6-4-31-diametro-tatico",
+          "title": "Diâmetro tático"
+        }
+      },
+      "provenance": {
+        "method": "individual-source-audit",
+        "audit_id": "PSCPP-MAN-197",
+        "reviewed_on": "2026-12-08",
+        "source_audit": {
+          "result": "source-locator-correction",
+          "fields_reviewed": [
+            "enunciado",
+            "alternativas",
+            "gabarito",
+            "justificativa",
+            "fonte",
+            "edição",
+            "seção",
+            "página",
+            "taxonomia",
+            "catalog entry"
+          ],
+          "primary_source_checked": true
+        }
+      }
+    },
+    {
+      "id": "MAN-1626",
+      "subject": "Manobrabilidade do Navio",
+      "module": "4. Controlabilidade e padrões de manobrabilidade",
+      "topic_code": "4.32",
+      "topic": "Zigue-zague",
+      "difficulty": "Médio",
+      "style": "Aplicada",
+      "question": "Sob essa ótica, na avaliação de uma resposta inesperada do navio a um comando, o tópico Zigue-zague precisa ser interpretado corretamente. qual afirmação representa corretamente o princípio aplicável?",
+      "options": [
+        {
+          "key": "A",
+          "text": "É coerente afirmar que, para zigue-zague na avaliação de uma resposta inesperada do navio a um comando, avalia características de resposta e controle de rumo por reversões prescritas do leme após ângulos de rumo especificados."
+        },
+        {
+          "key": "B",
+          "text": "A interpretação adequada é que, para zigue-zague na avaliação de uma resposta inesperada do navio a um comando, é realizado apenas com o navio fundeado."
+        },
+        {
+          "key": "C",
+          "text": "O princípio aplicável indica que, para zigue-zague na avaliação de uma resposta inesperada do navio a um comando, é um ensaio exclusivo de resistência."
+        },
+        {
+          "key": "D",
+          "text": "A conclusão técnica é que, para zigue-zague na avaliação de uma resposta inesperada do navio a um comando, mantém o leme sempre a zero."
+        },
+        {
+          "key": "E",
+          "text": "A análise correta considera que, para zigue-zague na avaliação de uma resposta inesperada do navio a um comando, não mede sobressinal."
+        }
+      ],
+      "correct_answer": "A",
+      "explanation": "Para a condição descrita, a alternativa A é a única compatível com o princípio associado a Zigue-zague: avalia características de resposta e controle de rumo por reversões prescritas do leme após ângulos de rumo especificados. As demais opções introduzem relações incompatíveis com a definição, o mecanismo físico ou a condição operacional descrita na fonte indicada. O enquadramento desta questão considera especificamente na avaliação de uma resposta inesperada do navio a um comando.",
+      "source": {
+        "author": "INTERNATIONAL MARITIME ORGANIZATION (IMO)",
+        "title": "Standards for Ship Manoeuvrability",
+        "edition": "Resolution MSC.137(76), 2002",
+        "locator": "Annex 6, §4.2.5 — Zig-zag test; printed p.3 (PDF p.3)."
+      },
+      "tags": [
+        "Controlabilidade e padrões de manobrabilidade",
+        "Zigue-zague",
+        "zigue-zague",
+        "manobrabilidade",
+        "msc137",
+        "msc137::annex6"
+      ],
+      "taxonomy": {
+        "subject_id": "I",
+        "subject_slug": "manobrabilidade",
+        "bibliography_id": "msc137",
+        "chapter_id": "msc137::annex6",
+        "topic_id": "I-msc137-annex6-4-32-zigue-zague",
+        "subtopic_id": null
+      },
+      "tracking": {
+        "subject_slug": "manobrabilidade",
+        "work": {
+          "id": "msc137",
+          "title": "IMO Resolution MSC.137(76) — Standards for Ship Manoeuvrability",
+          "author": "INTERNATIONAL MARITIME ORGANIZATION (IMO)"
+        },
+        "chapter": {
+          "id": "msc137::annex6",
+          "number": "annex6",
+          "title": "Annex 6 – Standards for Ship Manoeuvrability",
+          "label": "Annex 6 – Standards for Ship Manoeuvrability"
+        },
+        "section": "Annex 6 – Standards for Ship Manoeuvrability",
+        "module": "4. Controlabilidade e padrões de manobrabilidade",
+        "topic": {
+          "id": "I-msc137-annex6-4-32-zigue-zague",
+          "title": "Zigue-zague"
+        }
+      },
+      "provenance": {
+        "method": "individual-source-audit",
+        "audit_id": "PSCPP-MAN-197",
+        "reviewed_on": "2026-12-08",
+        "source_audit": {
+          "result": "source-locator-correction",
+          "fields_reviewed": [
+            "enunciado",
+            "alternativas",
+            "gabarito",
+            "justificativa",
+            "fonte",
+            "edição",
+            "seção",
+            "página",
+            "taxonomia",
+            "catalog entry"
+          ],
+          "primary_source_checked": true
+        }
+      }
+    },
+    {
+      "id": "MAN-1627",
+      "subject": "Manobrabilidade do Navio",
+      "module": "4. Controlabilidade e padrões de manobrabilidade",
+      "topic_code": "4.33",
+      "topic": "Primeiro sobressinal",
+      "difficulty": "Médio",
+      "style": "Aplicada",
+      "question": "Ao concluir a análise, na avaliação de uma resposta inesperada do navio a um comando, o tópico Primeiro sobressinal precisa ser interpretado corretamente. qual interpretação deve orientar a análise do oficial?",
+      "options": [
+        {
+          "key": "A",
+          "text": "A interpretação adequada é que, para primeiro sobressinal na avaliação de uma resposta inesperada do navio a um comando, é o ângulo de banda estático."
+        },
+        {
+          "key": "B",
+          "text": "O princípio aplicável indica que, para primeiro sobressinal na avaliação de uma resposta inesperada do navio a um comando, é o excesso de mudança de rumo além do ângulo de execução após a primeira inversão do leme no zigue-zague."
+        },
+        {
+          "key": "C",
+          "text": "A conclusão técnica é que, para primeiro sobressinal na avaliação de uma resposta inesperada do navio a um comando, é a distância de parada."
+        },
+        {
+          "key": "D",
+          "text": "A análise correta considera que, para primeiro sobressinal na avaliação de uma resposta inesperada do navio a um comando, é a rotação máxima do eixo."
+        },
+        {
+          "key": "E",
+          "text": "É coerente afirmar que, para primeiro sobressinal na avaliação de uma resposta inesperada do navio a um comando, é o calado dinâmico."
+        }
+      ],
+      "correct_answer": "B",
+      "explanation": "Na situação proposta, a alternativa B é a única compatível com o princípio associado a Primeiro sobressinal: é o excesso de mudança de rumo além do ângulo de execução após a primeira inversão do leme no zigue-zague. As demais opções introduzem relações incompatíveis com a definição, o mecanismo físico ou a condição operacional descrita na fonte indicada. O enquadramento desta questão considera especificamente na avaliação de uma resposta inesperada do navio a um comando.",
+      "source": {
+        "author": "INTERNATIONAL MARITIME ORGANIZATION (IMO)",
+        "title": "Standards for Ship Manoeuvrability",
+        "edition": "Resolution MSC.137(76), 2002",
+        "locator": "Annex 6, §4.2.7 — First and second overshoot angles; printed p.4 (PDF p.4)."
+      },
+      "tags": [
+        "Controlabilidade e padrões de manobrabilidade",
+        "Primeiro sobressinal",
+        "primeiro sobressinal",
+        "manobrabilidade",
+        "msc137",
+        "msc137::annex6",
+        "primeiro-sobressinal"
+      ],
+      "taxonomy": {
+        "subject_id": "I",
+        "subject_slug": "manobrabilidade",
+        "bibliography_id": "msc137",
+        "chapter_id": "msc137::annex6",
+        "topic_id": "I-msc137-annex6-4-33-primeiro-sobressinal",
+        "subtopic_id": null
+      },
+      "tracking": {
+        "subject_slug": "manobrabilidade",
+        "work": {
+          "id": "msc137",
+          "title": "IMO Resolution MSC.137(76) — Standards for Ship Manoeuvrability",
+          "author": "INTERNATIONAL MARITIME ORGANIZATION (IMO)"
+        },
+        "chapter": {
+          "id": "msc137::annex6",
+          "number": "annex6",
+          "title": "Annex 6 – Standards for Ship Manoeuvrability",
+          "label": "Annex 6 – Standards for Ship Manoeuvrability"
+        },
+        "section": "Annex 6 – Standards for Ship Manoeuvrability",
+        "module": "4. Controlabilidade e padrões de manobrabilidade",
+        "topic": {
+          "id": "I-msc137-annex6-4-33-primeiro-sobressinal",
+          "title": "Primeiro sobressinal"
+        }
+      },
+      "provenance": {
+        "method": "individual-source-audit",
+        "audit_id": "PSCPP-MAN-197",
+        "reviewed_on": "2026-12-08",
+        "source_audit": {
+          "result": "source-locator-correction",
+          "fields_reviewed": [
+            "enunciado",
+            "alternativas",
+            "gabarito",
+            "justificativa",
+            "fonte",
+            "edição",
+            "seção",
+            "página",
+            "taxonomia",
+            "catalog entry"
+          ],
+          "primary_source_checked": true
+        }
+      }
+    },
+    {
+      "id": "MAN-1629",
+      "subject": "Manobrabilidade do Navio",
+      "module": "4. Controlabilidade e padrões de manobrabilidade",
+      "topic_code": "4.35",
+      "topic": "Curva espiral",
+      "difficulty": "Fácil",
+      "style": "Aplicada",
+      "question": "Nesse contexto, na avaliação de uma resposta inesperada do navio a um comando, o tópico Curva espiral precisa ser interpretado corretamente. qual conclusão é tecnicamente defensável à luz da fonte indicada?",
+      "options": [
+        {
+          "key": "A",
+          "text": "A conclusão técnica é que, para curva espiral na avaliação de uma resposta inesperada do navio a um comando, não envolve ângulos de leme positivos e negativos."
+        },
+        {
+          "key": "B",
+          "text": "A análise correta considera que, para curva espiral na avaliação de uma resposta inesperada do navio a um comando, mede resistência friccional."
+        },
+        {
+          "key": "C",
+          "text": "É coerente afirmar que, para curva espiral na avaliação de uma resposta inesperada do navio a um comando, é um ensaio de cavitação."
+        },
+        {
+          "key": "D",
+          "text": "A interpretação adequada é que, para curva espiral na avaliação de uma resposta inesperada do navio a um comando, é empregada para investigar estabilidade direcional e a relação entre leme e taxa de guinada em regime."
+        },
+        {
+          "key": "E",
+          "text": "O princípio aplicável indica que, para curva espiral na avaliação de uma resposta inesperada do navio a um comando, fornece apenas potência no eixo."
+        }
+      ],
+      "correct_answer": "D",
+      "explanation": "Sob o enfoque indicado, a alternativa D é a única compatível com o princípio associado a Curva espiral: é empregada para investigar estabilidade direcional e a relação entre leme e taxa de guinada em regime. As demais opções introduzem relações incompatíveis com a definição, o mecanismo físico ou a condição operacional descrita na fonte indicada. O enquadramento desta questão considera especificamente na avaliação de uma resposta inesperada do navio a um comando.",
+      "source": {
+        "author": "INTERNATIONAL MARITIME ORGANIZATION (IMO)",
+        "title": "Explanatory Notes to the Standards for Ship Manoeuvrability",
+        "edition": "MSC/Circ.1053, 16 December 2002",
+        "locator": "Annex, Appendix 4 — Additional Manoeuvres, §§1.2 and 2.1.1–2.1.5, printed pp.29–30 (PDF pp.31–32)."
+      },
+      "tags": [
+        "Controlabilidade e padrões de manobrabilidade",
+        "Curva espiral",
+        "curva espiral",
+        "manobrabilidade",
+        "msc137",
+        "msc137::annex6",
+        "curva-espiral",
+        "msc1053",
+        "msc1053::app4"
+      ],
+      "taxonomy": {
+        "subject_id": "I",
+        "subject_slug": "manobrabilidade",
+        "bibliography_id": "msc1053",
+        "chapter_id": "msc1053::app4",
+        "topic_id": "I-msc137-annex6-4-35-curva-espiral",
+        "subtopic_id": null
+      },
+      "tracking": {
+        "subject_slug": "manobrabilidade",
+        "work": {
+          "id": "msc1053",
+          "title": "IMO MSC/Circ.1053 — Explanatory Notes to Standards for Ship Manoeuvrability",
+          "author": "INTERNATIONAL MARITIME ORGANIZATION (IMO)"
+        },
+        "chapter": {
+          "id": "msc1053::app4",
+          "number": "app4",
+          "title": "Appendix 4 – Additional manoeuvres",
+          "label": "Appendix 4 – Additional manoeuvres"
+        },
+        "section": "Annex, Appendix 4 §§1.2 and 2.1.1–2.1.5",
+        "module": "4. Controlabilidade e padrões de manobrabilidade",
+        "topic": {
+          "id": "I-msc137-annex6-4-35-curva-espiral",
+          "title": "Curva espiral"
+        }
+      },
+      "provenance": {
+        "method": "individual-source-audit",
+        "audit_id": "PSCPP-MAN-197",
+        "reviewed_on": "2026-12-08",
+        "source_audit": {
+          "result": "source-locator-correction",
+          "fields_reviewed": [
+            "enunciado",
+            "alternativas",
+            "gabarito",
+            "justificativa",
+            "fonte",
+            "edição",
+            "seção",
+            "página",
+            "taxonomia",
+            "catalog entry"
+          ],
+          "primary_source_checked": true
+        }
+      }
+    },
+    {
+      "id": "MAN-1630",
+      "subject": "Manobrabilidade do Navio",
+      "module": "4. Controlabilidade e padrões de manobrabilidade",
+      "topic": "Avanço",
+      "difficulty": "Difícil",
+      "style": "Assertivas I–IV",
+      "question_type": "Assertivas I–IV",
+      "taxonomy": {
+        "subject_id": "I",
+        "subject_slug": "manobrabilidade",
+        "bibliography_id": "msc137",
+        "chapter_id": "msc137::annex6",
+        "topic_id": "I-msc137-annex6-4-2-avanco",
+        "subtopic_id": null
+      },
+      "tracking": {
+        "subject_slug": "manobrabilidade",
+        "work": {
+          "id": "msc137",
+          "title": "IMO Resolution MSC.137(76) — Standards for Ship Manoeuvrability",
+          "author": "INTERNATIONAL MARITIME ORGANIZATION (IMO)"
+        },
+        "chapter": {
+          "id": "msc137::annex6",
+          "number": "annex6",
+          "title": "Annex 6 – Standards for Ship Manoeuvrability",
+          "label": "Annex 6 – Standards for Ship Manoeuvrability"
+        },
+        "section": "Annex 6 – Standards for Ship Manoeuvrability",
+        "module": "4. Controlabilidade e padrões de manobrabilidade",
+        "topic": {
+          "id": "I-msc137-annex6-4-2-avanco",
+          "title": "Avanço"
+        }
+      },
+      "source": {
+        "author": "INTERNATIONAL MARITIME ORGANIZATION (IMO)",
+        "title": "Standards for Ship Manoeuvrability",
+        "edition": "Resolution MSC.137(76), 2002",
+        "locator": "Annex 6, §§4.2.2–4.2.7 — Turning circle, advance, tactical diameter, zig-zag and overshoot; printed pp.3–4 (PDF pp.3–4)."
+      },
+      "tags": [
+        "avanço",
+        "curva de giro",
+        "manobrabilidade",
+        "msc137",
+        "msc137::annex6",
+        "avanco",
+        "pscpp-style-v4",
+        "formato-pscpp-assertivas-v4"
+      ],
+      "provenance": {
+        "method": "individual-source-audit",
+        "derived_from_question_ids": [
+          "MAN-804",
+          "MAN-807",
+          "MAN-856",
+          "MAN-859"
+        ],
+        "benchmark": "PSCPP/DPC 2006, 2008, 2011, 2012 e 2023",
+        "replaces_question_id": "MAN-1630",
+        "rewrite_reason": "residual-medium-quality-v4",
+        "audit_id": "PSCPP-MAN-197",
+        "reviewed_on": "2026-12-08",
+        "source_audit": {
+          "result": "source-locator-correction",
+          "fields_reviewed": [
+            "enunciado",
+            "alternativas",
+            "gabarito",
+            "justificativa",
+            "fonte",
+            "edição",
+            "seção",
+            "página",
+            "taxonomia",
+            "catalog entry"
+          ],
+          "primary_source_checked": true
+        }
+      },
+      "topic_code": "PSCPP.V4.AST.00010",
+      "question": "De acordo com a Resolução IMO MSC.137(76), analise as afirmativas sobre as definições e manobras padronizadas e assinale a opção correta:\nI) No ensaio de giro, avanço é a distância percorrida pelo ponto de meia-nau na direção do rumo original até a proa variar 90°.\nII) O primeiro ângulo de sobressinal é a mudança adicional de rumo experimentada no zigue-zague após a segunda execução do leme.\nIII) A manobra de curva de giro é executada para boreste e bombordo com 35° de leme, ou o máximo permitido na velocidade de teste, após aproximação estável com taxa de guinada zero.\nIV) No zigue-zague, aplica-se alternadamente uma quantidade conhecida de leme quando se alcança uma desvio de rumo previamente especificado.",
+      "options": [
+        {
+          "key": "A",
+          "text": "Apenas as afirmativas I e II são verdadeiras."
+        },
+        {
+          "key": "B",
+          "text": "Apenas as afirmativas I e III são verdadeiras."
+        },
+        {
+          "key": "C",
+          "text": "Apenas as afirmativas II e IV são verdadeiras."
+        },
+        {
+          "key": "D",
+          "text": "Apenas as afirmativas III e IV são verdadeiras."
+        },
+        {
+          "key": "E",
+          "text": "As afirmativas I, II, III e IV são verdadeiras."
+        }
+      ],
+      "correct_answer": "E",
+      "explanation": "As quatro afirmativas correspondem às definições do Anexo 6: §4.2.2 define a curva de giro e a condição de aproximação; §4.2.3 define avanço até 90°; §4.2.5 define o zigue-zague; e §4.2.7 define o primeiro ângulo de sobressinal após a segunda execução do leme. A alternativa E reúne as quatro afirmações corretas."
+    },
+    {
+      "id": "MAN-1631",
+      "subject": "Manobrabilidade do Navio",
+      "module": "4. Controlabilidade e padrões de manobrabilidade",
+      "topic_code": "4.37",
+      "topic": "Movimento a ré",
+      "difficulty": "Médio",
+      "style": "Aplicada",
+      "question": "Segundo Lewis, Principles of Naval Architecture, Volume III, Chapter IX, §10.1, o que caracteriza a manobra de backing de um navio?",
+      "options": [
+        {
+          "key": "A",
+          "text": "Acelerar a embarcação, partindo do repouso, até uma velocidade ou distância determinada em marcha a ré."
+        },
+        {
+          "key": "B",
+          "text": "Reduzir a velocidade avante sem utilizar potência de marcha a ré."
+        },
+        {
+          "key": "C",
+          "text": "Executar uma curva de giro com leme máximo até atingir 180° de mudança de rumo."
+        },
+        {
+          "key": "D",
+          "text": "Manter o navio parado em posição por meio de propulsores transversais."
+        },
+        {
+          "key": "E",
+          "text": "Aumentar a velocidade avante a partir de uma condição inicial de repouso."
+        }
+      ],
+      "correct_answer": "A",
+      "explanation": "Lewis define backing a ship como a manobra de acelerar a partir do repouso até uma velocidade ou distância determinada em marcha a ré. O autor distingue backing de stopping e coasting; este último é a desaceleração sem uso de potência de ré.",
+      "source": {
+        "author": "Edward V. Lewis",
+        "title": "Principles of Naval Architecture, Volume III",
+        "edition": "Second Revision, 1988",
+        "locator": "Chapter IX — Controllability, §10.1 — Introduction, printed p.260."
+      },
+      "tags": [
+        "Controlabilidade e padrões de manobrabilidade",
+        "Movimento a ré",
+        "movimento a ré",
+        "manobrabilidade",
+        "msc137",
+        "msc137::annex6",
+        "movimento-a-re",
+        "pna-v3",
+        "pna-v3::ch9-s10"
+      ],
+      "taxonomy": {
+        "subject_id": "I",
+        "subject_slug": "manobrabilidade",
+        "bibliography_id": "pna-v3",
+        "chapter_id": "pna-v3::ch9-s10",
+        "topic_id": "I-msc137-annex6-4-37-movimento-a-re",
+        "subtopic_id": null
+      },
+      "tracking": {
+        "subject_slug": "manobrabilidade",
+        "work": {
+          "id": "pna-v3",
+          "title": "LEWIS — Principles of Naval Architecture, Volume III",
+          "author": "Edward V. Lewis"
+        },
+        "chapter": {
+          "id": "pna-v3::ch9-s10",
+          "number": "IX",
+          "title": "Controllability — Accelerating, Stopping, and Backing",
+          "label": "Chapter IX — Section 10"
+        },
+        "section": "§10.1 — Introduction",
+        "module": "4. Controlabilidade e padrões de manobrabilidade",
+        "topic": {
+          "id": "I-msc137-annex6-4-37-movimento-a-re",
+          "title": "Movimento a ré"
+        }
+      },
+      "provenance": {
+        "method": "individual-source-audit",
+        "audit_id": "PSCPP-MAN-197",
+        "reviewed_on": "2026-12-08",
+        "source_audit": {
+          "result": "source-locator-correction",
+          "fields_reviewed": [
+            "enunciado",
+            "alternativas",
+            "gabarito",
+            "justificativa",
+            "fonte",
+            "edição",
+            "seção",
+            "página",
+            "taxonomia",
+            "catalog entry"
+          ],
+          "primary_source_checked": true
+        }
+      }
+    }
+  ]
+}
