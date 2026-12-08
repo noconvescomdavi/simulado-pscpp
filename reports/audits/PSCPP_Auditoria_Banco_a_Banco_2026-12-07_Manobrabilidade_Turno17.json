@@ -1,0 +1,84 @@
+{
+  "checkpoint": "PSCPP_Auditoria_Banco_a_Banco_2026-12-07_Manobrabilidade_Turno17",
+  "date": "2026-12-07",
+  "bank": "Manobrabilidade",
+  "main": {
+    "sha": "b3db0c3ddda46c7deb87ae239a0ef33f848c8341",
+    "canonical_path": "data/questions/manobrabilidade.json",
+    "canonical_blob_sha": "7d91a960b5901e1595e723d0382ddd3693616a62",
+    "records": 4089,
+    "bibliography_path": "data/study/bibliography.js",
+    "bibliography_blob_sha": "e5ab2901f77987859aa4148b8b08189a508e7472",
+    "catalog_path": "reports/bibliography-catalog.json",
+    "catalog_blob_sha": "2ac17757ee52cc2c9b36156f2b07f9692c5d3744"
+  },
+  "branch": {
+    "name": "audit/manobrabilidade-man1098-lote212-20261206",
+    "head_before_checkpoint": "df3f28a3c88d20a4f28e82b00006fd8a6c128529",
+    "ahead_before_checkpoint": 44,
+    "behind": 0,
+    "merge_base": "b3db0c3ddda46c7deb87ae239a0ef33f848c8341"
+  },
+  "reviewed": {
+    "MAN-1094": "Pendente: locator bibliográfico autorizado não sustenta a afirmação sobre movimento relativo; §2.4 está fora do recorte autorizado.",
+    "MAN-1095–1097": "Lote 221 reconstruído com Lewis PNA III §§13.1–13.5; runtime/filtros pendentes.",
+    "MAN-1098–1104": "Lotes anteriores registrados; homologação no runtime pendente.",
+    "MAN-1105": "IMO MSC.1/Circ.1228 Annex §4.2.1 e Figure 2; inspeção visual registrada no turno 14; runtime pendente.",
+    "MAN-1106": "IMO A.601(15) Annex §1.2; revisão documental registrada; inspeção visual/runtime pendentes.",
+    "MAN-1107": "Lote 223; IMO A.601(15) Annex §§3.1–3.2, printed Annex p.4/PDF p.5; ID e gabarito B preservados; runtime pendente.",
+    "MAN-1108": "Lote 224 nesta execução; IMO MSC.1/Circ.1228 Annex §§1.1–1.2, printed Annex p.1/PDF p.3. Fonte lida diretamente na Biblioteca; fatores de sensibilidade (estabilidade real, geometria do casco, porte e velocidade) confirmados; gabarito C e ID preservados; runtime pendente."
+  },
+  "batch224": {
+    "path": "data/question-restorations/manobrabilidade-fontes-lote-224.json",
+    "commit": "719587c5a9420be17b9eb5cd6d8bdd69dc410917",
+    "loader_path": "lib/question-restorations.js",
+    "loader_blob": "64d9c027ffdc108bc20f0075b41dc88efa785ae2",
+    "loader_commit": "df3f28a3c88d20a4f28e82b00006fd8a6c128529",
+    "catalog_mapping": "msc1228 → s1",
+    "canonical_changed": false
+  },
+  "tests": {
+    "prior_head": "9386ea5ebef6880ec80e50d1f7666b02e3a4bd8a",
+    "CI": {
+      "run": 47845190510,
+      "result": "FAILURE",
+      "workflow": "CI"
+    },
+    "Audit_Main": {
+      "run": 47845190551,
+      "result": "SUCCESS"
+    },
+    "Full_Audit": {
+      "run": 47845190542,
+      "result": "SUCCESS"
+    },
+    "runtime_filters_build_http_smoke": "not verified"
+  },
+  "pr": {
+    "number": 407,
+    "state": "OPEN",
+    "draft": true,
+    "merged": false,
+    "related_prs": [
+      402,
+      406
+    ]
+  },
+  "deployment": {
+    "preview_prior_sha": "9386ea5ebef6880ec80e50d1f7666b02e3a4bd8a",
+    "preview_prior_id": "dpl_BX19Gj3xvrJ68RtWcjotTcR7JgDU",
+    "preview_prior_state": "READY",
+    "combined_status": "pending",
+    "production_state": "READY only for main b3db0c3; no audit fixes published"
+  },
+  "library_copy": "pending; previous upload attempts returned library_storage_limit_exceeded; current exact checkpoint search returned no matching item.",
+  "preservation": {
+    "canonical_bank_changed": false,
+    "user_data_changed": false,
+    "history_changed": false,
+    "activity_states_changed": false,
+    "separate_simulado_changed": false,
+    "quarantine_reactivated": 0
+  },
+  "next": "Acompanhar CI e preview para novo HEAD após lote 224; validar MAN-1108 no conteúdo servido, catálogo e filtros; resolver MAN-1094 e homologar MAN-1095–1107; reconciliar PRs 402/406/407; não avançar para NAR até concluir Manobrabilidade."
+}

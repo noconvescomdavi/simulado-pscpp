@@ -1,0 +1,79 @@
+{
+  "checkpoint": "PSCPP_Auditoria_Banco_a_Banco",
+  "turn": 19,
+  "date": "2026-12-07",
+  "bank": "Manobrabilidade",
+  "repository": "noconvescomdavi/simulado-pscpp",
+  "main_sha": "b3db0c3ddda46c7deb87ae239a0ef33f848c8341",
+  "branch": "audit/manobrabilidade-man1098-lote212-20261206",
+  "branch_head": "801a826f282efda2d5565b7575cfc063d6cf0fa7",
+  "merge_base": "b3db0c3ddda46c7deb87ae239a0ef33f848c8341",
+  "bank_file": {
+    "path": "data/questions/manobrabilidade.json",
+    "blob": "7d91a960b5901e1595e723d0382ddd3693616a62",
+    "records": 4089,
+    "unchanged": true
+  },
+  "bibliography": {
+    "path": "data/study/bibliography.js",
+    "blob": "e5ab2901f77987859aa4148b8b08189a508e7472"
+  },
+  "catalog": {
+    "path": "reports/bibliography-catalog.json",
+    "blob": "2ac17757ee52cc2c9b36156f2b07f9692c5d3744"
+  },
+  "new_review": {
+    "batch": 225,
+    "id": "MAN-1109",
+    "answer": "D preserved",
+    "source": "Larsson & Raven, Ship Resistance and Flow (2010), Chapter 4 §§4.1–4.1.2, printed p.13 / PDF pp.30–31",
+    "evidence": "Visual and textual inspection of PDF p.30: §4.1 defines calm unrestricted straight-course scope; §4.1.2 decomposes total resistance into viscous and wave components, with further subcomponents.",
+    "catalog_mapping": "larsson-resistance -> ch4",
+    "restoration": "data/question-restorations/manobrabilidade-fontes-lote-225.json",
+    "loader": "imported and added to auditedContentEdits.manobrabilidade",
+    "runtime": "pending"
+  },
+  "previous_batches": [
+    221,
+    222,
+    223,
+    224
+  ],
+  "pending": {
+    "MAN_1094": "authorized locator",
+    "MAN_1095_1098": "runtime/filter/catalog",
+    "MAN_1105": "runtime",
+    "MAN_1106_1108": "runtime"
+  },
+  "prs": {
+    "402": "open",
+    "406": "open draft",
+    "407": "open draft; HEAD 801a826"
+  },
+  "tests": {
+    "previous_CI_run": 47868914490,
+    "failed_step": "Complete assertion stems and shared component regression",
+    "new_head_runs": "none returned yet",
+    "runtime": "pending"
+  },
+  "deployment": {
+    "id": "dpl_FSUExL5p3bpDyJ5VXwRLPif9q3qs",
+    "state": "QUEUED",
+    "sha": "801a826f282efda2d5565b7575cfc063d6cf0fa7",
+    "target": "preview"
+  },
+  "production": {
+    "id": "dpl_HkzNv6SxobosrpxCDTcK6Y57fgfX",
+    "state": "READY",
+    "sha": "b3db0c3ddda46c7deb87ae239a0ef33f848c8341",
+    "corrections_published": false
+  },
+  "changes": "MAN-1109 individually reviewed and reconstructed in lot 225; no merge or production change.",
+  "next_batch": [
+    "runtime/filter/catalog validation of lots 221-225",
+    "follow preview to READY",
+    "investigate CI failure and compare baseline",
+    "reconcile PRs 402/406/407",
+    "then MAN-1110"
+  ]
+}

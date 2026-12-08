@@ -1,0 +1,102 @@
+{
+  "schema_version": "1.0.0",
+  "batch": 226,
+  "subject": "manobrabilidade",
+  "status": "primary-source-verified-editorial-reconstruction-runtime-pending",
+  "questions": [
+    {
+      "id": "MAN-1110",
+      "subject": "Manobrabilidade do Navio",
+      "module": "1. Resistência do navio e métodos de obtenção",
+      "topic_code": "1.2",
+      "topic": "Resistência friccional",
+      "difficulty": "Médio",
+      "style": "Conceitual",
+      "question": "Segundo Larsson e Raven, no tratamento das grandezas locais da camada limite (§6.2.3), como é definido o coeficiente local de atrito da superfície?",
+      "options": [
+        {
+          "key": "A",
+          "text": "Pela razão entre a resistência friccional total integrada no casco e a pressão dinâmica baseada na velocidade de serviço."
+        },
+        {
+          "key": "B",
+          "text": "Pela razão entre a tensão normal de pressão na parede e a pressão hidrostática à mesma profundidade."
+        },
+        {
+          "key": "C",
+          "text": "Pela razão entre a espessura de deslocamento e o comprimento molhado, sem participação da tensão na parede."
+        },
+        {
+          "key": "D",
+          "text": "Pela razão entre a tensão de cisalhamento local na parede e a pressão dinâmica de referência, igual a τw/(½ρUe²)."
+        },
+        {
+          "key": "E",
+          "text": "Pela razão entre a potência efetiva e o produto da densidade da água pela velocidade externa ao quadrado."
+        }
+      ],
+      "correct_answer": "D",
+      "explanation": "A equação (6.7), na página impressa 54 (PDF p. 73), define o coeficiente local de atrito Cf como τw dividido por ½ρUe², em que τw é a tensão de cisalhamento local na parede e Ue é a velocidade na borda da camada limite. A equação (6.8) distingue o coeficiente total de atrito CF, obtido a partir da resistência friccional RF e da integração da componente longitudinal do atrito sobre a superfície. Portanto, a alternativa D descreve a grandeza local, sem confundi-la com o coeficiente total.",
+      "source": {
+        "author": "LARSSON, Lars; RAVEN, Hoyte C.",
+        "title": "Ship Resistance and Flow",
+        "edition": "2010",
+        "locator": "Chapter 6, §6.2.3, equations (6.7)–(6.8), printed p.54 (PDF p.73)"
+      },
+      "tags": [
+        "Resistência do navio e métodos de obtenção",
+        "Resistência friccional",
+        "manobrabilidade",
+        "larsson-resistance",
+        "larsson-resistance::ch6",
+        "skin-friction-coefficient"
+      ],
+      "taxonomy": {
+        "subject_id": "I",
+        "subject_slug": "manobrabilidade",
+        "bibliography_id": "larsson-resistance",
+        "chapter_id": "larsson-resistance::ch6",
+        "topic_id": "I-larsson-resistance-ch6-1-2-resistencia-friccional",
+        "subtopic_id": null
+      },
+      "tracking": {
+        "subject_slug": "manobrabilidade",
+        "work": {
+          "id": "larsson-resistance",
+          "title": "LARSSON & RAVEN — Ship Resistance and Flow",
+          "author": "LARSSON, Lars; RAVEN, Hoyte C."
+        },
+        "chapter": {
+          "id": "larsson-resistance::ch6",
+          "number": "ch6",
+          "title": "Chapter 6",
+          "label": "Chapter 6"
+        },
+        "section": "Chapter 6, §6.2.3, equations (6.7)–(6.8)",
+        "module": "1. Resistência do navio e métodos de obtenção",
+        "topic": {
+          "id": "I-larsson-resistance-ch6-1-2-resistencia-friccional",
+          "title": "Resistência friccional"
+        }
+      },
+      "provenance": {
+        "method": "individual-primary-source-audit",
+        "evidence": "Inspeção visual do PDF primário LARSSON C. Ship resistance and flow..pdf, PDF p.73: Chapter 6, §6.2.3. A equação (6.7) define Cf = τw/(½ρUe²) e identifica τw como tensão local de cisalhamento na parede; a equação (6.8) define separadamente CF a partir da resistência friccional total RF. O enunciado e as alternativas foram reconstruídos para distinguir explicitamente o coeficiente local do coeficiente total.",
+        "primary_source_library": "LARSSON C. Ship resistance and flow..pdf",
+        "printed_pages": [
+          54
+        ],
+        "pdf_pages": [
+          73
+        ],
+        "checked_sections": [
+          "Chapter 6",
+          "§6.2.3",
+          "equations (6.7)–(6.8)"
+        ],
+        "catalog_mapping": "Bibliografia vigente: larsson-resistance → ch6 (Chapter 6); topic 1.2 Resistência friccional.",
+        "note": "A questão canônica apresentava enunciado situacional genérico e alternativas artificiais, com a única resposta reconhecível por eliminação. Gabarito E anterior não foi alterado por palpite; a nova questão mede diretamente a definição do coeficiente local Cf."
+      }
+    }
+  ]
+}

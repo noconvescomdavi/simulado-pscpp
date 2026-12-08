@@ -1,0 +1,96 @@
+{
+  "schema_version": "1.0.0",
+  "batch": 220,
+  "subject": "manobrabilidade",
+  "status": "primary-source-verified-editorial-reconstruction-runtime-pending",
+  "questions": [
+    {
+      "id": "MAN-1105",
+      "subject": "Manobrabilidade do Navio",
+      "module": "6. Mar adverso e informações de manobra a bordo",
+      "topic_code": "6.51",
+      "topic": "Surf-riding e broaching-to — orientação operacional",
+      "difficulty": "Médio",
+      "style": "Normativa",
+      "question": "Segundo a IMO MSC.1/Circ.1228, Anexo §4.2.1, que medida operacional deve ser adotada quando a combinação de ângulo de encontro e velocidade coloca o navio na região perigosa de surf-riding?",
+      "options": [
+        {
+          "key": "A",
+          "text": "Manter a velocidade e alterar apenas o regime de máquinas, sem modificar o rumo, independentemente da região de encontro."
+        },
+        {
+          "key": "B",
+          "text": "Aumentar a velocidade para atravessar mais rapidamente a região perigosa, mantendo o ângulo de encontro."
+        },
+        {
+          "key": "C",
+          "text": "Manter rumo e velocidade, pois o broaching-to somente ocorre quando o navio está fundeado."
+        },
+        {
+          "key": "D",
+          "text": "Alterar exclusivamente o calado operacional, pois a circular não associa a prevenção ao rumo ou à velocidade."
+        },
+        {
+          "key": "E",
+          "text": "Reduzir ou ajustar a velocidade, alterar o rumo, ou combinar ambas as medidas para colocar a condição de operação fora da região perigosa indicada na Figura 2."
+        }
+      ],
+      "correct_answer": "E",
+      "explanation": "A IMO MSC.1/Circ.1228, Anexo §4.2.1, identifica a região de risco de surf-riding/broaching-to pela combinação do ângulo de encontro (135° < α < 225°) e da velocidade do navio em relação ao comprimento L. Para evitar surf-riding e possível broaching-to, a velocidade, o rumo ou ambos devem ser levados para fora da região perigosa representada na Figura 2. A §3.1.1 descreve o fenômeno: ao surfar na face de uma onda elevada em mar de popa ou alheta, pode ocorrer mudança súbita de rumo e banda inesperadamente elevada. A alternativa E é a única que reproduz a orientação operacional; as demais prescrevem ações incompatíveis ou negam o fenômeno.",
+      "source": {
+        "author": "INTERNATIONAL MARITIME ORGANIZATION (IMO)",
+        "title": "Revised Guidance to the Master for Avoiding Dangerous Situations in Adverse Weather and Sea Conditions",
+        "edition": "MSC.1/Circ.1228, 11 January 2007",
+        "locator": "Annex §4.2.1, printed p. 4 / PDF p. 6; Figure 2, PDF p. 7; cross-check §3.1.1, printed p. 3 / PDF p. 5"
+      },
+      "tags": [
+        "Mar adverso e informações de manobra a bordo",
+        "Surf-riding",
+        "Broaching-to",
+        "manobrabilidade",
+        "msc1228",
+        "msc1228::s4"
+      ],
+      "taxonomy": {
+        "subject_id": "I",
+        "subject_slug": "manobrabilidade",
+        "bibliography_id": "msc1228",
+        "chapter_id": "msc1228::s4",
+        "topic_id": "I-msc1228-s4-6-51-orientacao-operacional-em-mau-tempo",
+        "subtopic_id": null
+      },
+      "tracking": {
+        "subject_slug": "manobrabilidade",
+        "work": {
+          "id": "msc1228",
+          "title": "IMO MSC.1/Circ.1228 — Revised Guidance in Adverse Weather",
+          "author": "INTERNATIONAL MARITIME ORGANIZATION (IMO)"
+        },
+        "chapter": {
+          "id": "msc1228::s4",
+          "number": "s4",
+          "title": "4. Operational guidance",
+          "label": "4. Operational guidance"
+        },
+        "section": "§4.2.1 — For surf-riding and broaching-to; Figure 2",
+        "module": "6. Mar adverso e informações de manobra a bordo",
+        "topic": {
+          "id": "I-msc1228-s4-6-51-orientacao-operacional-em-mau-tempo",
+          "title": "Orientação operacional em mau tempo"
+        }
+      },
+      "provenance": {
+        "method": "individual-primary-source-audit",
+        "evidence": "Leitura direta do PDF da IMO MSC.1/Circ.1228 na Biblioteca. Annex §4.2.1: quando 135°<α<225° e a velocidade excede o limite representado pela curva da Figura 2, rumo, velocidade ou ambos devem ser ajustados para fora da região perigosa. §3.1.1 descreve surf-riding e broaching-to.",
+        "catalog_mapping": "Bibliografia vigente data/study/bibliography.js: msc1228; reports/bibliography-catalog.json: msc1228 → s4 (4. Operational guidance).",
+        "primary_source_url": "https://wwwcdn.imo.org/localresources/en/OurWork/Safety/Documents/Stability/MSC.1-CIRC.1228.pdf",
+        "checked_sections": [
+          "Annex §3.1.1",
+          "Annex §4.2.1",
+          "Figure 2"
+        ],
+        "note": "Enunciado genérico com cenário artificial de manobra portuária foi substituído por questão normativa delimitada à orientação §4.2.1. ID, gabarito E, módulo, topic_code e topic_id preservados. Não se declara homologação runtime."
+      }
+    }
+  ]
+}

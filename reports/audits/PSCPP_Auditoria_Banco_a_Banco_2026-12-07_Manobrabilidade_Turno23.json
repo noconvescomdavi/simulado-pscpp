@@ -1,0 +1,116 @@
+{
+  "checkpoint": "PSCPP_Auditoria_Banco_a_Banco",
+  "turn": 23,
+  "date": "2026-12-07",
+  "bank": "Manobrabilidade",
+  "reconciliation": {
+    "main_sha": "b3db0c3ddda46c7deb87ae239a0ef33f848c8341",
+    "canonical_bank_path": "data/questions/manobrabilidade.json",
+    "canonical_bank_blob": "7d91a960b5901e1595e723d0382ddd3693616a62",
+    "canonical_bank_records": 4089,
+    "bibliography_blob": "e5ab2901f77987859aa4148b8b08189a508e7472",
+    "catalog_blob": "2ac17757ee52cc2c9b36156f2b07f9692c5d3744",
+    "branch": "audit/manobrabilidade-man1098-lote212-20261206",
+    "branch_head": "5a32e68710a57836bba5c13cea7f3c36adf39a5d",
+    "merge_base": "b3db0c3ddda46c7deb87ae239a0ef33f848c8341",
+    "branch_loader_blob": "79e45c74700d35dc2b290224598a4c7c4a5721c7",
+    "restoration_221_225_present": true
+  },
+  "checkpoint_reconciliation": {
+    "library_checkpoint_found": false,
+    "repository_checkpoint": "reports/audits/PSCPP_Auditoria_Banco_a_Banco_2026-12-07_Manobrabilidade_Turno22.json",
+    "previous_checkpoint_blob": "c560c5677de18df823023bef696fc0791cc03945",
+    "discrepancy": "Turno22 JSON references earlier branch state 6e385... and says 51 ahead; authoritative current PR head is 5a32... . Current GitHub PR head supersedes stale fields."
+  },
+  "individual_review": {
+    "new_reviews_this_turn": 0,
+    "corrected_this_turn": 0,
+    "prior_source_reviewed": [
+      "MAN-1095",
+      "MAN-1096",
+      "MAN-1097",
+      "MAN-1105",
+      "MAN-1106",
+      "MAN-1107",
+      "MAN-1108",
+      "MAN-1109"
+    ],
+    "pending_runtime_and_served_content": [
+      "MAN-1095",
+      "MAN-1096",
+      "MAN-1097",
+      "MAN-1105",
+      "MAN-1106",
+      "MAN-1107",
+      "MAN-1108",
+      "MAN-1109"
+    ],
+    "unresolved_source": [
+      "MAN-1094"
+    ],
+    "next_item": "MAN-1110 only after prior restoration/runtime/catalog/filter gates"
+  },
+  "restorations": {
+    "221": "MAN-1095–1097",
+    "222": "MAN-1106",
+    "223": "MAN-1107",
+    "224": "MAN-1108",
+    "225": "MAN-1109",
+    "status": "present in branch loader; absent from main loader"
+  },
+  "tests": {
+    "branch_sha": "5a32e68710a57836bba5c13cea7f3c36adf39a5d",
+    "ci_run": 47914068392,
+    "ci_conclusion": "failure",
+    "failed_step": "test:notebook-complete-stems",
+    "failed_assertion": "Options changed: ANV-0006",
+    "actual_hash": "6851ac73729f9fba2729b6a493534e40acdc19a5f83ef9408943a46460cc811f",
+    "expected_hash": "14b37be7dffcce990bed8f600c47de482e012ee7eb0e7d510d4a068326940454",
+    "baseline_main_run": 47036549408,
+    "baseline_job": 144014079623,
+    "baseline_same_failure": true,
+    "baseline_actual_hash": "6851ac73729f9fba2729b6a493534e40acdc19a5f83ef9408943a46460cc811f",
+    "baseline_expected_hash": "14b37be7dffcce990bed8f600c47de482e012ee7eb0e7d510d4a068326940454",
+    "audit_main_run": 47914068849,
+    "audit_main_conclusion": "success",
+    "full_audit_run": 47914068353,
+    "full_audit_conclusion": "success",
+    "limitation": "CI failure is reproduced byte-for-byte on main baseline; not introduced by this audit branch. Runtime/build/HTTP smoke downstream of failing assertion were not executed."
+  },
+  "pull_requests": {
+    "402": {
+      "state": "open",
+      "draft": false,
+      "head": "eb51b7fca01f3bb35f6f1cbb6717aee935c028e4"
+    },
+    "406": {
+      "state": "open",
+      "draft": true,
+      "head": "b99035f9d3470e34cadc2d6a302befe68ff07f33"
+    },
+    "407": {
+      "state": "open",
+      "draft": true,
+      "head": "5a32e68710a57836bba5c13cea7f3c36adf39a5d",
+      "mergeable": true
+    },
+    "merge": "not performed; required runtime checks incomplete and overlapping loader changes need reconciliation"
+  },
+  "deployment": {
+    "preview_id": "dpl_7FuucqoHs4m43Xig9EeBYw67rtor",
+    "preview_sha": "5a32e68710a57836bba5c13cea7f3c36adf39a5d",
+    "preview_state": "READY",
+    "checks_conclusion": "failed",
+    "production_id": "dpl_HkzNv6SxobosrpxCDTcK6Y57fgfX",
+    "production_sha": "b3db0c3ddda46c7deb87ae239a0ef33f848c8341",
+    "production_state": "READY",
+    "corrected_lots_published": false
+  },
+  "next_batch": [
+    "Reconcile #402/#406/#407 loader changes",
+    "Resolve MAN-1094 source dependency",
+    "Validate MAN-1095–1109 served content, catalog and filters",
+    "Advance MAN-1110 only after gates"
+  ],
+  "preservation": "No canonical bank changes, no separate Simulado PSCPP bank changes, no user data/history/activity state changes, no quarantine reactivation."
+}

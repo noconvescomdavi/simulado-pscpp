@@ -1,0 +1,105 @@
+{
+  "schema_version": "1.0.0",
+  "checkpoint": "PSCPP_Auditoria_Banco_a_Banco_2026-12-07_Manobrabilidade_Lote221",
+  "date": "2026-12-07",
+  "bank": "Manobrabilidade",
+  "repository": "noconvescomdavi/simulado-pscpp",
+  "status": "batch221_source_review_and_restoration_committed_runtime_pending",
+  "main": {
+    "sha": "b3db0c3ddda46c7deb87ae239a0ef33f848c8341",
+    "canonical_path": "data/questions/manobrabilidade.json",
+    "canonical_blob_sha": "7d91a960b5901e1595e723d0382ddd3693616a62",
+    "records": 4089,
+    "bibliography_path": "data/study/bibliography.js",
+    "bibliography_sha": "e5ab2901f77987859aa4148b8b08189a508e7472",
+    "catalog_path": "reports/bibliography-catalog.json",
+    "catalog_sha": "2ac17757ee52cc2c9b36156f2b07f9692c5d3744"
+  },
+  "branch": {
+    "name": "audit/manobrabilidade-man1098-lote212-20261206",
+    "head": "1735bdff778f583be8a9f58db23eaa3b492e670c",
+    "comparison_main_ahead": 32,
+    "behind": 0,
+    "merge_base": "b3db0c3ddda46c7deb87ae239a0ef33f848c8341"
+  },
+  "batch221": {
+    "path": "data/question-restorations/manobrabilidade-fontes-lote-221.json",
+    "blob_sha": "ae4df133d48f3c2b9bbbbaf8e6ef6a3558567f4c",
+    "loader_path": "lib/question-restorations.js",
+    "loader_blob_sha": "9ba46180891d3344e918ab119e2e1db28e5da6ec",
+    "commit_create": "350805ef89dceddc1966e264aa6f1a53dc6343df",
+    "commit_loader": "1735bdff778f583be8a9f58db23eaa3b492e670c",
+    "records": [
+      {
+        "id": "MAN-1095",
+        "answer_preserved": "E",
+        "source": "Lewis, PNA Vol III, Chapter IX §§13.1–13.2, printed pp.279–281/PDF pp.288–290",
+        "evidence": "§13.1 defines shallow water as depth/draft <=3; §13.2 documents changes in forces/moments and turning trajectory, including increased turning diameter.",
+        "status": "individual_source_reviewed_restoration_created_loader_wired"
+      },
+      {
+        "id": "MAN-1096",
+        "answer_preserved": "A",
+        "source": "Lewis, PNA Vol III, Chapter IX §13.5, printed p.290/PDF p.299",
+        "evidence": "Sinkage is downward CG displacement; trim is bow-up rotation under positive convention; squat is resultant movement due to sinkage and trim.",
+        "status": "individual_source_reviewed_restoration_created_loader_wired"
+      },
+      {
+        "id": "MAN-1097",
+        "answer_preserved": "B",
+        "source": "Lewis, PNA Vol III, Chapter IX §13.3, printed p.283/PDF p.292",
+        "evidence": "Off-center ship in channel: asymmetric flow attracts ship toward near wall and produces yaw moment tending to swing bow toward far wall; effects grow as channel width decreases.",
+        "status": "individual_source_reviewed_restoration_created_loader_wired"
+      }
+    ]
+  },
+  "pending": {
+    "MAN1094": "Not corrected. Current topic is current, but canonical locator points to PNA III §12 while current-relative-water explanation was located in §2.4 (outside approved inventory sections); §12 is Effects of the Environment and the exact claim was not substantiated there. Requires a source within the authorized recorte or correction of bibliography scope through approved governance.",
+    "MAN1098_1104": "Prior individual reconstructions recorded in batches 212–219; runtime and filters not homologated.",
+    "MAN1105": "Restoration exists in batch220 and loader imports it; visual inspection of Figure 2 is still outstanding; runtime not homologated.",
+    "MAN1106": "Not started."
+  },
+  "tests": {
+    "structural": "Batch221 JSON re-read from GitHub; 3 IDs; each has 5 distinct option texts and preserved answer; loader import and auditedContentEdits map inclusion confirmed.",
+    "primary_source": "Library PDF Lewis Volume III read directly, PDF pp.288–301; exact locators above.",
+    "github_workflows": "No workflow runs returned for HEAD 1735bdff at checkpoint time.",
+    "combined_status": "Vercel pending; no other completed statuses.",
+    "runtime_filters_build_http": "Not yet executed; no approval claimed."
+  },
+  "prs": {
+    "pr407": {
+      "url": "https://github.com/noconvescomdavi/simulado-pscpp/pull/407",
+      "state": "open",
+      "draft": true,
+      "merged": false,
+      "head_sha": "1735bdff778f583be8a9f58db23eaa3b492e670c",
+      "base_sha": "b3db0c3ddda46c7deb87ae239a0ef33f848c8341"
+    },
+    "concurrent": [
+      "#402",
+      "#406; overlaps lib/question-restorations.js"
+    ],
+    "reviews": 0,
+    "threads": 0,
+    "merge": "Do not merge until CI, runtime, filters, baseline comparison and Vercel checks pass; reconcile concurrent PRs."
+  },
+  "deployment": {
+    "preview_id": "dpl_2GRYuZQTdFBHvW4d7jaE25iDPZ6U",
+    "preview_sha": "1735bdff778f583be8a9f58db23eaa3b492e670c",
+    "state": "QUEUED",
+    "production_state": "READY only for main b3db0c3ddda46c7deb87ae239a0ef33f848c8341; batch221 not published."
+  },
+  "library": {
+    "latest_checkpoint_prefix": "No PSCPP_Auditoria_Banco_a_Banco checkpoint found in /PSCPP_Auditoria/Checkpoints listing; latest visible folder items were older generic PSCPP checkpoints from 2026-11-02.",
+    "save_attempt": "To be attempted after GitHub checkpoint commit."
+  },
+  "changes": {
+    "canonical_bank_modified": false,
+    "user_data_modified": false,
+    "student_history_modified": false,
+    "activity_states_modified": false,
+    "separate_simulado_pscpp_bank_modified": false,
+    "quarantined_questions_reactivated": 0
+  },
+  "next_batch": "Continue Manobrabilidade. Resolve MAN-1094 source mismatch, then validate MAN-1095–1105 runtime/filter/catalog content, inspect IMO MSC.1/Circ.1228 Figure 2, compare CI against main baseline, reconcile PRs #402/#406/#407. Do not begin NAR until Manobrabilidade is completed."
+}

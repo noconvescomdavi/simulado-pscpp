@@ -1,0 +1,139 @@
+{
+  "checkpoint": "PSCPP_Auditoria_Banco_a_Banco",
+  "turn": 20,
+  "date": "2026-12-07",
+  "bank": "Manobrabilidade",
+  "repository": "noconvescomdavi/simulado-pscpp",
+  "main": {
+    "sha": "b3db0c3ddda46c7deb87ae239a0ef33f848c8341",
+    "canonical_bank": {
+      "path": "data/questions/manobrabilidade.json",
+      "blob": "7d91a960b5901e1595e723d0382ddd3693616a62",
+      "records": 4089,
+      "changed": false
+    },
+    "bibliography": {
+      "path": "data/study/bibliography.js",
+      "blob": "e5ab2901f77987859aa4148b8b08189a508e7472"
+    },
+    "catalog": {
+      "path": "reports/bibliography-catalog.json",
+      "blob": "2ac17757ee52cc2c9b36156f2b07f9692c5d3744"
+    },
+    "loader": {
+      "path": "lib/question-restorations.js",
+      "blob": "a337a1ae264aec158c7e7926e7f331070b40e4a4",
+      "does_not_import_lots_221_225": true
+    }
+  },
+  "branch": {
+    "name": "audit/manobrabilidade-man1098-lote212-20261206",
+    "head": "d1a696955c119e100a538e040350027e757d5be4",
+    "merge_base": "b3db0c3ddda46c7deb87ae239a0ef33f848c8341",
+    "ahead_by": 49,
+    "behind_by": 0,
+    "loader_blob": "79e45c74700d35dc2b290224598a4c7c4a5721c7",
+    "loader_imports": [
+      221,
+      222,
+      223,
+      224,
+      225
+    ],
+    "restoration_225": {
+      "path": "data/question-restorations/manobrabilidade-fontes-lote-225.json",
+      "blob": "bdeae4438e4a871ba661bf65d02f84b998305d1d",
+      "id": "MAN-1109",
+      "answer_preserved": "D",
+      "source": "Larsson & Raven, Ship Resistance and Flow (2010), Chapter 4 §§4.1–4.1.2",
+      "runtime": "not_verified"
+    }
+  },
+  "individual_review": {
+    "new_items_reviewed_this_turn": 0,
+    "reason": "Prior batch 225 is already committed. Runtime, filter, served-content and catalogue validation for batches 221–225 remain incomplete; no new question was changed without resolving those gates.",
+    "verified_prior_batch": [
+      {
+        "id": "MAN-1109",
+        "status": "source_review_recorded_in_turn19",
+        "gabarito": "D preserved",
+        "locator": "Chapter 4 §§4.1–4.1.2; printed p.13 / PDF pp.30–31",
+        "runtime": "pending"
+      }
+    ],
+    "pending_ids": [
+      "MAN-1094",
+      "MAN-1095",
+      "MAN-1096",
+      "MAN-1097",
+      "MAN-1098",
+      "MAN-1099",
+      "MAN-1100",
+      "MAN-1101",
+      "MAN-1102",
+      "MAN-1103",
+      "MAN-1104",
+      "MAN-1105",
+      "MAN-1106",
+      "MAN-1107",
+      "MAN-1108",
+      "MAN-1109"
+    ]
+  },
+  "prs": {
+    "402": "OPEN",
+    "406": "OPEN/DRAFT",
+    "407": {
+      "state": "OPEN",
+      "draft": true,
+      "merged": false,
+      "head": "d1a696955c119e100a538e040350027e757d5be4",
+      "title": "Auditoria Manobrabilidade — lotes 212–224 (MAN-1098–1108)"
+    }
+  },
+  "tests": {
+    "ci": {
+      "run": 47881099456,
+      "status": "FAILURE",
+      "failed_step": "Complete assertion stems and shared component regression",
+      "failure": "ANV-0006 options hash mismatch: actual 6851ac73729f9fba2729b6a493534e40acdc19a5f83ef9408943a46460cc811f expected 14b37be7dffcce990bed8f600c47de482e012ee7eb0e7d510d4a068326940454"
+    },
+    "audit_main": {
+      "run": 47881099523,
+      "status": "SUCCESS"
+    },
+    "full_audit": {
+      "run": 47881099468,
+      "status": "SUCCESS"
+    },
+    "runtime": "not run because CI stopped before runtime/build/HTTP smoke; no claim of technical approval"
+  },
+  "deployment": {
+    "preview": {
+      "id": "dpl_An12wVzc5KVHpjefWwYYxXriyCLs",
+      "state": "READY",
+      "sha": "d1a696955c119e100a538e040350027e757d5be4",
+      "url": "https://estibordo-pscpp-fv0eboy4e-estibordo.vercel.app"
+    },
+    "production": {
+      "id": "dpl_HkzNv6SxobosrpxCDTcK6Y57fgfX",
+      "state": "READY",
+      "sha": "b3db0c3ddda46c7deb87ae239a0ef33f848c8341",
+      "corrections_published": false
+    }
+  },
+  "library_checkpoint": {
+    "attempted": false,
+    "latest_prefix_checkpoint_found": false,
+    "limitation": "Previous uploads reported library_storage_limit_exceeded; current folder listing did not surface a checkpoint with this prefix. This checkpoint is being versioned in GitHub only."
+  },
+  "changes_this_turn": "No question correction or merge. Reconciled main/branch/PRs, confirmed loader imports for lots 221–225, checked current Actions results and Vercel preview/production SHA.",
+  "next_batch": [
+    "Investigate ANV-0006 baseline by running same test on main or compare baseline run; do not change unrelated item.",
+    "Validate runtime, filters, catalog and served content for restoration lots 221–225.",
+    "Resolve MAN-1094 authorized locator dependency.",
+    "Reconcile PRs 402/406/407 and branch protections before merge.",
+    "Only after gates, resume individual review at MAN-1110."
+  ],
+  "preservation": "No canonical bank edits, no user data/history/activity changes, no Simulado PSCPP separate bank changes, no quarantine reactivation."
+}

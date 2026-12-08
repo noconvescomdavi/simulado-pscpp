@@ -1,0 +1,95 @@
+{
+  "schema_version": "1.0.0",
+  "batch": 217,
+  "subject": "manobrabilidade",
+  "status": "primary-source-verified-editorial-reconstruction-runtime-pending",
+  "questions": [
+    {
+      "id": "MAN-1102",
+      "subject": "Manobrabilidade do Navio",
+      "module": "6. Mar adverso e informações de manobra a bordo",
+      "topic_code": "6.48",
+      "topic": "Broaching-to",
+      "difficulty": "Médio",
+      "style": "Aplicada",
+      "question": "Segundo a IMO MSC.1/Circ.1228, qual descrição corresponde ao fenômeno de broaching-to em mar de popa ou alheta?",
+      "options": [
+        {
+          "key": "A",
+          "text": "Um ensaio de resistência realizado com o navio em velocidade constante e rumo estabilizado."
+        },
+        {
+          "key": "B",
+          "text": "Uma mudança súbita do rumo do navio, acompanhada de banda inesperadamente elevada, que pode ocorrer durante o surf-riding e criar risco de emborcamento."
+        },
+        {
+          "key": "C",
+          "text": "Uma rotação longitudinal causada exclusivamente pela combinação de sinkage e trim em águas rasas."
+        },
+        {
+          "key": "D",
+          "text": "Uma oscilação transversal que ocorre apenas quando o navio está fundeado e sem seguimento."
+        },
+        {
+          "key": "E",
+          "text": "Uma parada controlada do navio em águas calmas mediante reversão do propulsor."
+        }
+      ],
+      "correct_answer": "B",
+      "explanation": "A MSC.1/Circ.1228, Anexo §3.1.1, distingue os fenômenos: surf-riding ocorre quando o navio, situado na face dianteira íngreme de uma onda alta em mar de popa ou alheta, pode ser acelerado e passar a acompanhar a onda. Nessa situação pode ocorrer broaching-to, que põe o navio em risco de emborcamento em consequência de uma mudança súbita de rumo acompanhada de banda inesperadamente elevada. A §4.2.1 recomenda ajustar velocidade, rumo ou ambos para sair da região perigosa. A alternativa B é a única que reproduz os elementos definidores; as demais confundem o fenômeno com ensaio de resistência, squat, jogo de navio fundeado ou parada propulsiva.",
+      "source": {
+        "author": "INTERNATIONAL MARITIME ORGANIZATION (IMO)",
+        "title": "Revised Guidance to the Master for Avoiding Dangerous Situations in Adverse Weather and Sea Conditions",
+        "edition": "MSC.1/Circ.1228, 11 January 2007",
+        "locator": "Annex §3.1.1 — Surf-riding and broaching-to; §4.2.1 — For surf-riding and broaching-to"
+      },
+      "tags": [
+        "Mar adverso e informações de manobra a bordo",
+        "Broaching-to",
+        "broaching-to",
+        "manobrabilidade",
+        "msc1228",
+        "msc1228::s3"
+      ],
+      "taxonomy": {
+        "subject_id": "I",
+        "subject_slug": "manobrabilidade",
+        "bibliography_id": "msc1228",
+        "chapter_id": "msc1228::s3",
+        "topic_id": "I-msc1228-s3-6-48-broaching-to",
+        "subtopic_id": null
+      },
+      "tracking": {
+        "subject_slug": "manobrabilidade",
+        "work": {
+          "id": "msc1228",
+          "title": "IMO MSC.1/Circ.1228 — Revised Guidance in Adverse Weather",
+          "author": "INTERNATIONAL MARITIME ORGANIZATION (IMO)"
+        },
+        "chapter": {
+          "id": "msc1228::s3",
+          "number": "s3",
+          "title": "3. Dangerous phenomena",
+          "label": "3. Dangerous phenomena"
+        },
+        "section": "§3.1.1 Surf-riding and broaching-to; operational guidance §4.2.1",
+        "module": "6. Mar adverso e informações de manobra a bordo",
+        "topic": {
+          "id": "I-msc1228-s3-6-48-broaching-to",
+          "title": "Broaching-to"
+        }
+      },
+      "provenance": {
+        "method": "individual-source-audit",
+        "evidence": "Confronto direto com a versão oficial da IMO: MSC.1/Circ.1228, Anexo, §3.1.1 (Annex Page 3). O texto define broaching-to como fenômeno que pode ocorrer durante surf-riding e que ameaça o navio por mudança súbita de rumo e banda inesperadamente elevada, com risco de capsizing. §4.2.1 (Annex Page 4) delimita região perigosa por ângulo de encontro 135°<α<225° e velocidade acima do limite indicado, recomendando alterar velocidade, rumo ou ambos. O localizador oficial foi conferido no PDF da IMO.",
+        "catalog_mapping": "msc1228 → capítulo 3 — Dangerous phenomena; §3.1.1 — Surf-riding and broaching-to. A orientação operacional §4.2.1 complementa a definição.",
+        "primary_source_url": "https://wwwcdn.imo.org/localresources/en/OurWork/Safety/Documents/Stability/MSC.1-CIRC.1228.pdf",
+        "checked_sections": [
+          "Annex §3.1.1",
+          "Annex §4.2.1"
+        ],
+        "note": "Enunciado e alternativas reconstruídos para retirar a contextualização artificial e distinguir broaching-to de fenômenos não relacionados. Gabarito B preservado porque é sustentado literalmente pelo elemento definidor da fonte primária."
+      }
+    }
+  ]
+}

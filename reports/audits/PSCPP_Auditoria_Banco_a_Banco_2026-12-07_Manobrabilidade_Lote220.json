@@ -1,0 +1,66 @@
+{
+  "schema_version": "1.0.0",
+  "prefix": "PSCPP_Auditoria_Banco_a_Banco",
+  "date": "2026-12-07",
+  "run": 11,
+  "bank": "Manobrabilidade",
+  "base": {
+    "branch": "main",
+    "sha": "b3db0c3ddda46c7deb87ae239a0ef33f848c8341",
+    "canonical_path": "data/questions/manobrabilidade.json",
+    "canonical_blob_sha": "7d91a960b5901e1595e723d0382ddd3693616a62",
+    "canonical_total": 4089,
+    "bibliography_path": "data/study/bibliography.js",
+    "bibliography_sha": "e5ab2901f77987859aa4148b8b08189a508e7472",
+    "catalog_path": "reports/bibliography-catalog.json",
+    "catalog_sha": "2ac17757ee52cc2c9b36156f2b07f9692c5d3744"
+  },
+  "branch": {
+    "name": "audit/manobrabilidade-man1098-lote212-20261206",
+    "previous_head": "333abcd99ef17786c8bd54866fbd8cd43af08956",
+    "new_commits": [
+      "6e236e4fe8679384b4f24e22c1400d8f98936f71",
+      "9dc75eb64ba8c5ac64e165aff8ccd9f20953e7ad"
+    ],
+    "expected_head": "9dc75eb64ba8c5ac64e165aff8ccd9f20953e7ad"
+  },
+  "review": {
+    "id": "MAN-1105",
+    "status": "primary-source-checked-editorial-reconstruction-runtime-pending",
+    "preserved": {
+      "id": true,
+      "answer": "E",
+      "module": "6. Mar adverso e informações de manobra a bordo",
+      "topic_code": "6.51",
+      "topic_id": "I-msc1228-s4-6-51-orientacao-operacional-em-mau-tempo"
+    },
+    "evidence": "IMO MSC.1/Circ.1228, Annex §4.2.1 (printed p.4 / PDF p.6), Figure 2 (PDF p.7), cross-check §3.1.1 (printed p.3 / PDF p.5); PDF read from Library file Livro 10 - REVISED GUIDANCE TO THE MASTER FOR AVOIDING DANGEROUS.pdf. Text states 135°<α<225°, speed criterion and directs speed, course or both outside dangerous region.",
+    "catalog": "msc1228 → s4, 4. Operational guidance, present in main catalog and bibliography.",
+    "changes": [
+      "Removed artificial port-manoeuvre stem unrelated to heavy-weather guidance.",
+      "Rebuilt five alternatives around the specific §4.2.1 action.",
+      "Preserved ID, answer E, module and taxonomy."
+    ],
+    "limitation": "Figure 2 graphic itself not visually inspected in this run; runtime serving, filters, build and E2E not yet validated."
+  },
+  "implementation": {
+    "restoration": "data/question-restorations/manobrabilidade-fontes-lote-220.json",
+    "loader": "lib/question-restorations.js",
+    "loader_blob_sha_after": "b0edc1690c5d2ddd31bb81b4fddae90e86255af0"
+  },
+  "prs": {
+    "402": "open, not merged per API result; historical PR body states earlier lots",
+    "406": "open, draft; overlapping loader requires reconciliation",
+    "407": "open, draft, not merged; includes lots 212-219; batch 220 to be added to PR description"
+  },
+  "tests": {
+    "static": "JSON record constructed and loader references added; no local test execution",
+    "actions": "CI previous HEAD 333abcd: failure; Audit Main Question Banks success; Full Question Bank Audit success. New SHA requires fresh workflow results."
+  },
+  "deploy": {
+    "production": "not verified changed; main SHA remains b3db0c3",
+    "preview": "previous SHA 333abcd READY, but combined Vercel status pending; new SHA deployment not yet verified"
+  },
+  "library_checkpoint": "not yet saved in Library; prior storage-limit error is not proof of current failure; retry required",
+  "next": "Re-fetch PR #407 and #406; reconcile loader conflict. Run CI and runtime/filter/build/HTTP tests for new HEAD. Verify Vercel READY for exact SHA. Only then merge per protections. Continue Manobrabilidade; do not start NAR until all MAN backlog closed."
+}
