@@ -1,0 +1,100 @@
+{
+  "schema_version": "1.0.0",
+  "checkpoint": "PSCPP_Auditoria_Banco_a_Banco_2026-12-07_Manobrabilidade_Turno26",
+  "recorded_at": "2026-12-07T21:34:54-03:00",
+  "subject": "manobrabilidade",
+  "repository": "noconvescomdavi/simulado-pscpp",
+  "default_branch": "main",
+  "main": {
+    "canonical_bank_path": "data/questions/manobrabilidade.json",
+    "canonical_bank_blob": "7d91a960b5901e1595e723d0382ddd3693616a62",
+    "canonical_count": 4089,
+    "bibliography_path": "data/study/bibliography.js",
+    "bibliography_blob": "e5ab2901f77987859aa4148b8b08189a508e7472",
+    "catalog_path": "reports/bibliography-catalog.json",
+    "catalog_blob": "2ac17757ee52cc2c9b36156f2b07f9692c5d3744",
+    "loader_blob": "a337a1ae264aec158c7e7926e7f331070b40e4a4"
+  },
+  "branch": {
+    "name": "audit/manobrabilidade-man1098-lote212-20261206",
+    "behind_by": 0,
+    "ahead_by": null,
+    "loader_blob": "096321524005960d511cb0422226a6c5f43f9aa7",
+    "imports_lot_226": true,
+    "maps_lot_226": false
+  },
+  "individual_review": {
+    "id": "MAN-1110",
+    "batch": 226,
+    "status": "primary-source-verified-editorial-reconstruction-runtime-pending",
+    "restoration_path": "data/question-restorations/manobrabilidade-fontes-lote-226.json",
+    "restoration_blob": "054d61b2b8ebf5cf5bec59d1403ffe9f20ef9979",
+    "answer": "D",
+    "source": "Larsson & Raven, Ship Resistance and Flow (2010), Chapter 6 §6.2.3, equations 6.7–6.8, printed p.54 / PDF p.73",
+    "verified_scope": "primary-source record and locator inspected in the existing restoration; no new independent page inspection in this run",
+    "runtime": "not verified",
+    "catalog": "bibliography key larsson-resistance / chapter ch6 present in main bibliography and catalog"
+  },
+  "prior_batches": {
+    "221": "MAN-1095–1097; runtime pending",
+    "222": "MAN-1106; runtime pending",
+    "223": "MAN-1107; runtime pending",
+    "224": "MAN-1108; runtime pending",
+    "225": "MAN-1109; runtime pending"
+  },
+  "dependencies": {
+    "MAN-1094": "authorized source/localizer unresolved"
+  },
+  "tests": {
+    "head": "bd14781b8a79c0c83e7dae471b6ce59ce9b044ba",
+    "ci": {
+      "run": 47945893240,
+      "conclusion": "failure",
+      "failure": "test:notebook-complete-stems; ANV-0006"
+    },
+    "audit_main": {
+      "run": 47945893348,
+      "conclusion": "success"
+    },
+    "full_bank_audit": {
+      "run": 47945893184,
+      "conclusion": "success"
+    },
+    "baseline": "CI failure for ANV-0006 previously reproduced on main SHA b3db0c3; no new regression evidence"
+  },
+  "pull_request": {
+    "number": 407,
+    "state": "open",
+    "draft": true,
+    "merged": false,
+    "base": "main",
+    "head": "bd14781b8a79c0c83e7dae471b6ce59ce9b044ba",
+    "url": "https://github.com/noconvescomdavi/simulado-pscpp/pull/407"
+  },
+  "deployments": {
+    "preview": {
+      "id": "dpl_E2soyFNVKWz4hdBYDEtXPch6Y5Ky",
+      "state": "READY",
+      "sha": "bd14781b8a79c0c83e7dae471b6ce59ce9b044ba",
+      "url": "https://estibordo-pscpp-agdev9mcq-estibordo.vercel.app"
+    },
+    "production": {
+      "id": "dpl_HkzNv6SxobosrpxCDTcK6Y57fgfX",
+      "state": "READY",
+      "sha": "b3db0c3ddda46c7deb87ae239a0ef33f848c8341",
+      "corrections_published": false
+    }
+  },
+  "library": {
+    "latest_checkpoint_found": false,
+    "reason": "files.list recursive search returned no items matching the requested prefix"
+  },
+  "next_batch": "Continue Manobrabilidade: runtime/content/filter/catalog validation of batches 221–226; resolve MAN-1094 source; reconcile PRs #402/#406/#407 before any merge. Do not start Navegação until Manobrabilidade is technically complete.",
+  "preservation": {
+    "canonical_bank_unchanged": true,
+    "separate_simulado_bank_unchanged": true,
+    "user_data_untouched": true,
+    "history_and_activity_untouched": true,
+    "no_quarantined_questions_reactivated": true
+  }
+}
