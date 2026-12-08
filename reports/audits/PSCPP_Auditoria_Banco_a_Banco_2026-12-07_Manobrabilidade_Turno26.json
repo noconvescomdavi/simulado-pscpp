@@ -21,7 +21,10 @@
     "ahead_by": null,
     "loader_blob": "096321524005960d511cb0422226a6c5f43f9aa7",
     "imports_lot_226": true,
-    "maps_lot_226": false
+    "maps_lot_226": true,
+    "head_before_checkpoint": "bd14781b8a79c0c83e7dae471b6ce59ce9b044ba",
+    "head_after_checkpoint": "5d7acb68a1fc06b9f7d9bed695bcbe553ca9f8ed",
+    "mapping_evidence": "manAuditLote226.questions está incluído no array passado ao Map em auditedContentEdits.manobrabilidade (linha 200 do loader)"
   },
   "individual_review": {
     "id": "MAN-1110",
@@ -96,5 +99,6 @@
     "user_data_untouched": true,
     "history_and_activity_untouched": true,
     "no_quarantined_questions_reactivated": true
-  }
+  },
+  "notes": "A primeira gravação marcou incorretamente maps_lot_226=false por procurar a expressão errada. A leitura linha a linha confirmou a inclusão de ...manAuditLote226.questions na lista de auditedContentEdits.manobrabilidade; este update corrige o checkpoint."
 }
