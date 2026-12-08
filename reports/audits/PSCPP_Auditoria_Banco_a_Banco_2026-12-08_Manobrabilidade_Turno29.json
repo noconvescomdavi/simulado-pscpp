@@ -10,7 +10,9 @@
   },
   "branch": {
     "name": "audit/manobrabilidade-man1098-lote212-20261206",
-    "head_before_checkpoint": "ca2d289fee932ea5118931045683382a52d415ee"
+    "head_before_checkpoint": "ca2d289fee932ea5118931045683382a52d415ee",
+    "head_after_checkpoint": "8de486a6662717c61c94d479ade85afe430b58dd",
+    "checkpoint_commit": "8de486a6662717c61c94d479ade85afe430b58dd"
   },
   "canonical_bank": {
     "path": "data/questions/manobrabilidade.json",
@@ -55,7 +57,21 @@
     "ci": 47980922773,
     "audit_main": 47980922840,
     "full_audit": 47980922974,
-    "state": "in_progress at checkpoint creation"
+    "state": "in_progress at checkpoint creation",
+    "checkpoint_commit": {
+      "ci": {
+        "run": 47981024991,
+        "state": "in_progress"
+      },
+      "audit_main": {
+        "run": 47981025018,
+        "result": "success"
+      },
+      "full_audit": {
+        "run": 47981025103,
+        "result": "success"
+      }
+    }
   },
   "vercel": {
     "preview_previous": {
@@ -78,6 +94,11 @@
       "sha": "b3db0c3ddda46c7deb87ae239a0ef33f848c8341",
       "state": "READY",
       "contains_batch_227": false
+    },
+    "preview_checkpoint": {
+      "deployment": "dpl_9jwMp4Ki9prHzM34L5DA5NrXnsN3",
+      "sha": "8de486a6662717c61c94d479ade85afe430b58dd",
+      "state": "QUEUED"
     }
   },
   "pull_request": {
