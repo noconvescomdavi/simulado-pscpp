@@ -1,0 +1,160 @@
+{
+  "audit": {
+    "batch": "Manobrabilidade lote 139 — MAN-951–964 (primeiro item tecnicamente concluído)",
+    "audit_id": "PSCPP-MAN-139",
+    "reviewed_on": "2026-12-08",
+    "baseline_main_sha": "b3db0c3ddda46c7deb87ae239a0ef33f848c8341",
+    "canonical_bank_path": "data/questions/manobrabilidade.json",
+    "canonical_bank_blob_sha": "7d91a960b5901e1595e723d0382ddd3693616a62",
+    "restoration_loader_path": "lib/question-restorations.js",
+    "source_files": [
+      {
+        "title": "Principles of Naval Architecture, Volume II",
+        "edition": "Second Revision, 1988",
+        "library_file_id": "file_00000000ef94820e8f9ae0718efd9071",
+        "filename": "Lewis E.V. Principles of Naval Architecture Second Revision. Volume II, 1988.pdf",
+        "checked_locators": [
+          "Chapter VI, Section 4 §§4.1–4.2, printed pp.154–156",
+          "Chapter VI, Section 4 §4.5, printed p.161"
+        ]
+      }
+    ],
+    "records": [
+      {
+        "id": "MAN-951",
+        "answer_before": "C",
+        "answer_after": "C",
+        "prior_served_layer": "canonical",
+        "served_layer_after": "auditedContentEdits via manobrabilidade-fontes-lote-139.json",
+        "primary_locator": "Chapter VI, Section 4 §§4.1–4.2 and §4.5, printed pp.154–156 and 161.",
+        "result": "reviewed-and-corrected",
+        "source_evidence": "§4.1 describes the disturbed inflow and reciprocal effects; §4.2 defines wake; §4.5 defines resistance augment and thrust deduction."
+      }
+    ],
+    "preserved_invariants": [
+      "ID MAN-951 preservado",
+      "gabarito C preservado",
+      "módulo, topic_code e topic_id preservados",
+      "banco canônico não alterado",
+      "banco separado do Simulado PSCPP não alterado",
+      "nenhum dado de usuário ou Neon alterado",
+      "nenhuma questão em quarentena reativada"
+    ],
+    "static_validation": {
+      "ids_exact_and_unique": true,
+      "options_a_to_e_unique_texts": true,
+      "answer_exists": true,
+      "answer_preserved": true,
+      "source_locator_present": true
+    },
+    "next_lot": "Continuar MAN-952–MAN-964; não avançar de banco."
+  },
+  "questions": [
+    {
+      "id": "MAN-951",
+      "subject": "Manobrabilidade do Navio",
+      "module": "2. Propulsão do navio e propulsores",
+      "topic_code": "2.17",
+      "topic": "Interação casco-propulsor",
+      "difficulty": "Difícil",
+      "style": "Assertivas I–IV",
+      "question_type": "Assertivas I–IV",
+      "question": "Com base no Chapter VI, Section 4, de Principles of Naval Architecture, Volume II, sobre a interação entre casco e propulsor, analise as afirmativas:\nI) A interação casco-propulsor ocorre exclusivamente em navios de dois eixos.\nII) O propulsor instalado a ré do casco trabalha em água cujo movimento foi alterado pela passagem do navio; por isso, sua velocidade de avanço relativa à água pode diferir da velocidade do navio.\nIII) A dedução de empuxo é alheia à análise propulsiva e não representa efeito da interação entre casco e propulsor.\nIV) O propulsor modifica o campo de pressão e velocidade na região de popa, podendo aumentar a resistência do casco; reciprocamente, o escoamento produzido pelo casco altera as condições de entrada do propulsor.\nAssinale a opção correta.",
+      "options": [
+        {
+          "key": "A",
+          "text": "Apenas as afirmativas I e II são verdadeiras."
+        },
+        {
+          "key": "B",
+          "text": "Apenas as afirmativas I e III são verdadeiras."
+        },
+        {
+          "key": "C",
+          "text": "Apenas as afirmativas II e IV são verdadeiras."
+        },
+        {
+          "key": "D",
+          "text": "Apenas as afirmativas III e IV são verdadeiras."
+        },
+        {
+          "key": "E",
+          "text": "As afirmativas I, II, III e IV são verdadeiras."
+        }
+      ],
+      "correct_answer": "C",
+      "explanation": "I é falsa: a interação não é restrita a navios de dois eixos; a seção trata genericamente do propulsor instalado atrás do casco e apresenta aplicações de um e de dois hélices. II é verdadeira: §4.1 descreve a esteira formada pela passagem do casco e a redução da velocidade de avanço relativa à água; §4.2 define a fração de esteira. III é falsa: §4.5 trata expressamente do aumento de resistência e da dedução de empuxo como componentes da análise casco-propulsor. IV é verdadeira: §4.1 explica que o propulsor altera a velocidade e a pressão na região de popa, aumentando a resistência, enquanto o casco modifica o escoamento que chega ao propulsor. Portanto, somente II e IV são verdadeiras (C).",
+      "source": {
+        "author": "LEWIS, Edward V. (ed.)",
+        "title": "Principles of Naval Architecture, Volume II",
+        "edition": "Second Revision, 1988",
+        "locator": "Chapter VI — Propulsion, Section 4 — Interaction Between Hull and Propeller, §§4.1–4.2 (printed pp.154–156) and §4.5 (printed p.161)."
+      },
+      "taxonomy": {
+        "subject_id": "I",
+        "subject_slug": "manobrabilidade",
+        "bibliography_id": "pna-v2",
+        "chapter_id": "pna-v2::ch6-s4",
+        "topic_id": "I-pna-v2-ch6-s4-2-17-interacao-casco-propulsor",
+        "subtopic_id": null
+      },
+      "tracking": {
+        "subject_slug": "manobrabilidade",
+        "work": {
+          "id": "pna-v2",
+          "title": "LEWIS — Principles of Naval Architecture, Volume II",
+          "author": "LEWIS, Edward V."
+        },
+        "chapter": {
+          "id": "pna-v2::ch6-s4",
+          "number": "ch6-s4",
+          "title": "Chapter VI – Propulsion — Section 4: Interaction between Hull and Propeller",
+          "label": "Chapter VI – Propulsion — Section 4: Interaction between Hull and Propeller"
+        },
+        "section": "Chapter VI — Propulsion, Section 4 — Interaction Between Hull and Propeller",
+        "module": "2. Propulsão do navio e propulsores",
+        "topic": {
+          "id": "I-pna-v2-ch6-s4-2-17-interacao-casco-propulsor",
+          "title": "Interação casco-propulsor"
+        }
+      },
+      "provenance": {
+        "method": "individual-source-audit",
+        "rewrite_reason": "remove-fragmented-assertion-stems-and-expand-source-specific-explanation",
+        "source_audit": {
+          "audit_id": "PSCPP-MAN-139",
+          "reviewed_on": "2026-12-08",
+          "baseline_main_sha": "b3db0c3ddda46c7deb87ae239a0ef33f848c8341",
+          "canonical_blob_sha": "7d91a960b5901e1595e723d0382ddd3693616a62",
+          "prior_served_layer": "canonical",
+          "primary_source": {
+            "author": "LEWIS, Edward V. (ed.)",
+            "title": "Principles of Naval Architecture, Volume II",
+            "edition": "Second Revision, 1988",
+            "library_file_id": "file_00000000ef94820e8f9ae0718efd9071",
+            "filename": "Lewis E.V. Principles of Naval Architecture Second Revision. Volume II, 1988.pdf",
+            "locator": "Chapter VI, Section 4 §§4.1–4.2 and §4.5"
+          },
+          "fields_reviewed": [
+            "enunciado",
+            "alternativas A–E",
+            "gabarito",
+            "justificativa",
+            "obra",
+            "edição",
+            "capítulo",
+            "seção",
+            "página impressa",
+            "taxonomia",
+            "módulo",
+            "topic_code",
+            "resposta única"
+          ],
+          "related_ids_checked": [],
+          "result": "reviewed-and-corrected",
+          "source_evidence": "§4.1 describes the hull-disturbed inflow and reciprocal hull/propeller effects, including stern pressure/velocity changes and augmented resistance; §4.2 defines wake as the difference between ship speed and propeller advance speed; §4.5 explicitly defines resistance augment and thrust deduction."
+        }
+      }
+    }
+  ]
+}
