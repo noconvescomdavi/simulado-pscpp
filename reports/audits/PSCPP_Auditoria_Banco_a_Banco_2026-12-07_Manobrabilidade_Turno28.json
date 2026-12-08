@@ -10,9 +10,10 @@
   },
   "branch": "audit/manobrabilidade-man1098-lote212-20261206",
   "head": {
-    "sha": "c705a56ad9e0fbbfd2cfac62249d6c31fbd85c7f",
-    "ahead_commits": 63,
-    "behind_commits": 0
+    "sha": "a516bedcdf1dea5c27dbc81470ed89a0d0b56a94",
+    "ahead_commits": 64,
+    "behind_commits": 0,
+    "checkpoint_commit": "3d84b6a2c34c90e652dece03232969a8242cfb9a"
   },
   "canonical_bank": {
     "path": "data/questions/manobrabilidade.json",
@@ -46,55 +47,69 @@
     "MAN-1095–1109": "prior individual work exists; runtime, filters, catalogue and served-content homologation incomplete"
   },
   "workflows": {
-    "head": "c705a56ad9e0fbbfd2cfac62249d6c31fbd85c7f",
-    "audit_main": {
-      "run": 47955168667,
+    "audited_main": {
+      "run": 47964789175,
       "result": "success"
     },
     "full_audit": {
-      "run": 47955168675,
+      "run": 47964789202,
       "result": "success"
     },
     "ci": {
-      "run": 47955168709,
+      "run": 47964789305,
       "result": "failure",
       "failed_step": "Complete assertion stems and shared component regression",
       "baseline_main_run": 47036549408,
       "baseline_same_step": "failure",
-      "runtime_build_smoke": "skipped"
+      "semantic_runtime_build_http_smoke": "skipped"
+    },
+    "checkpoint_commit_runs": {
+      "sha": "3d84b6a2c34c90e652dece03232969a8242cfb9a",
+      "audit_main": 47972178172,
+      "ci": 47972178333,
+      "full_audit": 47972178269,
+      "state": "in_progress_at_checkpoint"
     }
   },
   "vercel": {
-    "preview": {
+    "preview_before_checkpoint": {
       "deployment": "dpl_EFhDRWwPYWbu2a5U3y7RCSTbqgEW",
       "sha": "a516bedcdf1dea5c27dbc81470ed89a0d0b56a94",
       "state": "READY",
       "url": "https://estibordo-pscpp-jxwcq5ro3-estibordo.vercel.app"
     },
+    "preview_for_checkpoint": {
+      "deployment": "dpl_7ZhJbmTzG9N7TVEnuCzXcwShVe9W",
+      "sha": "3d84b6a2c34c90e652dece03232969a8242cfb9a",
+      "state": "BUILDING",
+      "url": "https://estibordo-pscpp-qf03qiwwd-estibordo.vercel.app"
+    },
     "production": {
       "deployment": "dpl_HkzNv6SxobosrpxCDTcK6Y57fgfX",
       "sha": "b3db0c3ddda46c7deb87ae239a0ef33f848c8341",
-      "state": "READY"
-    },
-    "production_contains_batch_226": false
+      "state": "READY",
+      "contains_batch_226": false
+    }
   },
   "pull_request": {
     "number": 407,
     "state": "open",
     "draft": true,
     "merged": false,
-    "head_sha": "a516bedcdf1dea5c27dbc81470ed89a0d0b56a94",
+    "head_sha_at_checkpoint": "a516bedcdf1dea5c27dbc81470ed89a0d0b56a94",
+    "checkpoint_commit": "3d84b6a2c34c90e652dece03232969a8242cfb9a",
     "ahead_by": 64,
     "behind_by": 0,
     "concurrent_prs": [
       402,
       406
     ],
-    "merge_blocker": "PRs concorrentes alteram/integram loaders; CI falha antes dos gates finais. Não integrar."
+    "merge_blocker": "Reconcile competing loader PRs and complete required CI/runtime gates before merge."
   },
   "library_checkpoint": {
-    "latest_found": "Nenhum arquivo com prefixo PSCPP_Auditoria_Banco_a_Banco encontrado na pasta Checkpoints; a listagem mostra apenas checkpoints antigos de 02/11/2026.",
-    "upload": "A tentar novamente nesta execução."
+    "path": "/PSCPP_Auditoria/Checkpoints/PSCPP_Auditoria_Banco_a_Banco_2026-12-07_Manobrabilidade_Turno28.json",
+    "upload_result": "failed: library_storage_limit_exceeded",
+    "github_checkpoint": "saved"
   },
   "next": "Permanecer em Manobrabilidade; obter smoke autenticado/validação de filtros para MAN-1110 e lotes anteriores; reconciliar PRs #402/#406/#407; resolver MAN-1094 com fonte autorizada; só depois executar gates completos e considerar merge.",
   "latest_reconciliation": {
