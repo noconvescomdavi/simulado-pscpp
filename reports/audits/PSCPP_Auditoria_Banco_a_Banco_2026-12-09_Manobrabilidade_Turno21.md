@@ -41,3 +41,7 @@ Banco canônico não alterado; banco separado do Simulado PSCPP, dados de usuár
 
 ## Próximo lote
 Permanecer em Manobrabilidade. Próximo item: MAN-955. Continuar MAN-955–MAN-964. Depois reconciliar PRs concorrentes, sanar CI, validar runtime/filtros/build/smoke e confirmar Vercel READY para o SHA correto. Não avançar para Navegação em Águas Restritas até concluir Manobrabilidade.
+
+
+## Achado de catálogo — paginação de PNA II Section 10
+A inspeção do PDF confirma que Section 10 começa na página impressa 225 (PDF p.234), e Section 11 começa na página impressa 249 (PDF p.258). O conteúdo usado por MAN-954 está nas páginas impressas 231–232 (PDF pp.240–241). A entrada do catálogo na main estava com `pageStart:234,pageEnd:248`, misturando a página PDF inicial com a página impressa final. Corrigido no PR #411 em `data/study/bibliography.js`: `pageStart:225,pageEnd:248`; commit `f616fb73becb984f6bac8db2b45d4ae9a3d66334`, blob `e0366afcc628682144fe7e29f6a79391a464e10b`. A alteração está em branch/PR e ainda aguarda CI e revisão; main permanece inalterada.
