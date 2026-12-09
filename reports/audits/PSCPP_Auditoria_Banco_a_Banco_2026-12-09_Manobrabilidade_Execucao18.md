@@ -36,3 +36,7 @@ Sem patch: não executados testes de runtime, catálogo, filtros, seleção, bui
 Próximo: MAN-1404–1413. Priorizar páginas Lewis II/III e revisar MAN-1394/MAN-1398 em conjunto. Conferir concorrência/overrides efetivos antes de qualquer edição. Biblioteca upload falhou por limite de armazenamento; checkpoint preservado nesta branch e na issue #416.
 Nenhum dado de aluno, histórico, estado de atividade, banco separado do Simulado PSCPP ou questão em quarentena foi alterado.
 Issue de rastreio: https://github.com/noconvescomdavi/simulado-pscpp/issues/416
+
+
+## Adendo — precedência de restaurações
+A leitura integral do loader confirmou que `manobrabilidade-05.json` não é a única camada efetiva. `applyQuestionRestorations` aplica RESTORATIONS (man1–man5 e lotes MSC.137 1–38); depois `applyContentEditorialRestoration` aplica `contentEdits` (lotes 39–90) e, por fim, `auditedContentEdits` (fontes-lote 91–138). A busca dos IDs MAN-1394–1403 nesses lotes ainda não foi concluída. Assim, a triagem desta execução descreve o banco canônico; não afirma que esses são os textos efetivamente servidos. A correspondência final por ID entre banco, restauração e conteúdo servido permanece pendente, assim como runtime/filtros.
