@@ -1,8 +1,8 @@
 {
   "audit": {
-    "batch": "Manobrabilidade lote 139 — MAN-951–964 (MAN-951–953 revisadas individualmente)",
+    "batch": "Manobrabilidade lote 139 — MAN-951–964 (MAN-951–954 revisadas individualmente)",
     "audit_id": "PSCPP-MAN-139",
-    "reviewed_on": "2026-12-08",
+    "reviewed_on": "2026-12-09",
     "baseline_main_sha": "b3db0c3ddda46c7deb87ae239a0ef33f848c8341",
     "canonical_bank_path": "data/questions/manobrabilidade.json",
     "canonical_bank_blob_sha": "7d91a960b5901e1595e723d0382ddd3693616a62",
@@ -15,7 +15,8 @@
         "filename": "Lewis E.V. Principles of Naval Architecture Second Revision. Volume II, 1988.pdf",
         "checked_locators": [
           "Chapter VI, Section 4 §§4.1–4.2, printed pp.154–156",
-          "Chapter VI, Section 4 §4.5, printed p.161"
+          "Chapter VI, Section 4 §4.5, printed p.161",
+          "Chapter VI, Section 10 §§10.6–10.7, printed pp.231–232 (PDF pp.240–241)"
         ]
       }
     ],
@@ -49,6 +50,16 @@
         "primary_locator": "Chapter VI — Propulsion, §10.5 Vertical-Axis Propellers, printed pp.228–230",
         "result": "reviewed-and-corrected",
         "source_evidence": "§10.5 describes Kirsten-Boeing and Voith-Schneider propulsors and defines epicycloid, normal cycloid and elongated cycloid/trochoid by comparing rotational and translational speeds. The previous alternatives C and E duplicated the same counter-rotating-propeller claim; the prior broad mixed-topic stem and single-sentence rationale were replaced."
+      },
+      {
+        "id": "MAN-954",
+        "answer_before": "A",
+        "answer_after": "A",
+        "prior_served_layer": "canonical",
+        "served_layer_after": "auditedContentEdits via manobrabilidade-fontes-lote-139.json",
+        "primary_locator": "Chapter VI — Propulsion, §§10.6–10.7, printed pp.231–232.",
+        "result": "reviewed-and-corrected",
+        "source_evidence": "§10.6 explicitly states that controllable-pitch blades are individually mounted and pitch may be changed or reversed while running; §10.7 defines contrarotating propellers as coaxial, contrary-turning shafts and explains recovery of rotational energy from the forward propeller race."
       }
     ],
     "preserved_invariants": [
@@ -73,9 +84,17 @@
         "answer_after": "D",
         "source_locator_present": true,
         "canonical_bank_unchanged": true
+      },
+      "MAN954": {
+        "id_exact_and_unique": true,
+        "options_a_to_e_unique_texts": true,
+        "answer_exists": true,
+        "answer_after": "A",
+        "source_locator_present": true,
+        "canonical_bank_unchanged": true
       }
     },
-    "next_lot": "Continuar MAN-954–MAN-964; não avançar de banco."
+    "next_lot": "Continuar MAN-955–MAN-964; não avançar de banco."
   },
   "questions": [
     {
@@ -431,6 +450,136 @@
           "source_evidence": "§10.5 identifies Kirsten-Boeing and Voith-Schneider types; describes Voith-Schneider suitability for restricted/crowded waters requiring steering power at low speed; and states the three blade-center loci: rotation greater than translation gives an epicycloid, equal speeds a normal cycloid, and rotation lower than translation an elongated cycloid/trochoid."
         }
       }
+    },
+    {
+      "id": "MAN-954",
+      "subject": "Manobrabilidade do Navio",
+      "module": "2. Propulsão do navio e propulsores",
+      "topic": "Propulsor de passo controlável",
+      "difficulty": "Difícil",
+      "style": "Assertivas I–IV",
+      "question_type": "Assertivas I–IV",
+      "taxonomy": {
+        "subject_id": "I",
+        "subject_slug": "manobrabilidade",
+        "bibliography_id": "pna-v2",
+        "chapter_id": "pna-v2::ch6-s10",
+        "topic_id": "I-pna-v2-ch6-s10-2-16-propulsor-de-passo-controlavel",
+        "subtopic_id": null
+      },
+      "tracking": {
+        "subject_slug": "manobrabilidade",
+        "work": {
+          "id": "pna-v2",
+          "title": "LEWIS — Principles of Naval Architecture, Volume II",
+          "author": "LEWIS, Edward V."
+        },
+        "chapter": {
+          "id": "pna-v2::ch6-s10",
+          "number": "ch6-s10",
+          "title": "Chapter VI – Propulsion — Section 10: Other propulsion devices",
+          "label": "Chapter VI – Propulsion — Section 10: Other propulsion devices"
+        },
+        "section": "Chapter VI – Propulsion — Section 10: Other propulsion devices",
+        "module": "2. Propulsão do navio e propulsores",
+        "topic": {
+          "id": "I-pna-v2-ch6-s10-2-16-propulsor-de-passo-controlavel",
+          "title": "Propulsor de passo controlável"
+        }
+      },
+      "source": {
+        "author": "LEWIS, Edward V. (ed.)",
+        "title": "Principles of Naval Architecture, Volume II",
+        "edition": "Second Revision, 1988",
+        "locator": "Chapter VI — Propulsion, §10.6 Controllable-Pitch Propellers and §10.7 Tandem and Contrarotating Propellers, printed pp.231–232."
+      },
+      "tags": [
+        "Propulsão do navio e propulsores",
+        "Propulsor de passo controlável",
+        "propulsor de passo controlável",
+        "manobrabilidade",
+        "pna-v2",
+        "pna-v2::ch6-s10",
+        "propulsor-de-passo-controlavel",
+        "pscpp-style-v5",
+        "formato-pscpp-assertivas-v5"
+      ],
+      "provenance": {
+        "method": "individual-source-audit",
+        "derived_from_question_ids": [
+          "MAN-1178",
+          "MAN-1236",
+          "MAN-1340",
+          "MAN-1448"
+        ],
+        "benchmark": "PSCPP/DPC 2006, 2008, 2011, 2012 e 2023",
+        "replaces_question_id": "MAN-954",
+        "rewrite_reason": "substituir assertivas genéricas por proposições verificáveis diretamente em PNA II §§10.6–10.7 e individualizar a justificativa",
+        "source_audit": {
+          "audit_id": "PSCPP-MAN-139",
+          "reviewed_on": "2026-12-09",
+          "baseline_main_sha": "b3db0c3ddda46c7deb87ae239a0ef33f848c8341",
+          "canonical_blob_sha": "7d91a960b5901e1595e723d0382ddd3693616a62",
+          "prior_served_layer": "canonical",
+          "primary_source": {
+            "author": "LEWIS, Edward V. (ed.)",
+            "title": "Principles of Naval Architecture, Volume II",
+            "edition": "Second Revision, 1988",
+            "library_file_id": "libfile_016a134222c08191acaaf65643ed7673",
+            "filename": "Lewis E.V. Principles of Naval Architecture Second Revision. Volume II, 1988.pdf",
+            "locator": "Chapter VI — Propulsion, §§10.6–10.7, printed pp.231–232 (PDF pp.240–241)."
+          },
+          "fields_reviewed": [
+            "enunciado",
+            "alternativas A–E",
+            "gabarito",
+            "justificativa",
+            "obra",
+            "edição",
+            "capítulo",
+            "seção",
+            "página impressa",
+            "taxonomia",
+            "módulo",
+            "topic_code",
+            "resposta única",
+            "distinção entre propulsor CPP e contra-rotativo"
+          ],
+          "related_ids_checked": [
+            "MAN-951",
+            "MAN-952",
+            "MAN-953"
+          ],
+          "result": "reviewed-and-corrected",
+          "source_evidence": "§10.6 define pás montadas separadamente no cubo e alteração/inversão do passo durante o funcionamento; §10.7 descreve recuperação de energia rotacional por hélices em eixos coaxiais de rotação contrária."
+        }
+      },
+      "topic_code": "PSCPP.V5.AST.00136",
+      "question": "Com base em Lewis, Principles of Naval Architecture, Volume II, Chapter VI, Section 10, sobre propulsores de passo controlável e contra-rotativos, analise as afirmativas e assinale a opção correta:\nI) No propulsor de passo controlável, as pás são montadas separadamente no cubo e seu passo pode ser alterado, inclusive invertido, enquanto o propulsor está em funcionamento.\nII) Nos propulsores contra-rotativos, a hélice a ré pode recuperar parte da energia rotacional deixada pela hélice a vante; para isso, as hélices trabalham em eixos coaxiais que giram em sentidos opostos.\nIII) O passo de um propulsor controlável somente pode ser alterado depois que o eixo propulsor estiver completamente parado.\nIV) Em um conjunto contra-rotativo, os eixos coaxiais das duas hélices giram necessariamente no mesmo sentido.\nAssinale a alternativa correta.",
+      "options": [
+        {
+          "key": "A",
+          "text": "Apenas as afirmativas I e II são verdadeiras."
+        },
+        {
+          "key": "B",
+          "text": "Apenas as afirmativas I e III são verdadeiras."
+        },
+        {
+          "key": "C",
+          "text": "Apenas as afirmativas II e IV são verdadeiras."
+        },
+        {
+          "key": "D",
+          "text": "Apenas as afirmativas III e IV são verdadeiras."
+        },
+        {
+          "key": "E",
+          "text": "As afirmativas I, II, III e IV são verdadeiras."
+        }
+      ],
+      "correct_answer": "A",
+      "explanation": "I é verdadeira: a §10.6 define o propulsor de passo controlável como aquele cujas pás são montadas individualmente no cubo e cujo passo pode ser alterado ou mesmo invertido durante o funcionamento. II é verdadeira: a §10.7 explica que os propulsores contra-rotativos usam eixos coaxiais de rotação oposta para recuperar parte da energia rotacional da esteira da hélice a vante. III é falsa: contradiz expressamente a possibilidade de mudar o passo enquanto o propulsor está funcionando. IV é falsa: a definição da §10.7 exige eixos coaxiais de rotação contrária, não no mesmo sentido. Portanto, somente I e II são verdadeiras (A)."
     }
   ]
 }
