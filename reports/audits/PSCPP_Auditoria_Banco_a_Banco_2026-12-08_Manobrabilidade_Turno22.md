@@ -51,3 +51,18 @@ Permanecer em Manobrabilidade. Reabrir a fonte primária Lewis II §10.7 nas pá
 ## Preservação
 
 Banco canônico, banco separado do Simulado PSCPP, dados de usuários, histórico, estados de atividade, Neon e quarentena não foram modificados.
+
+
+## Atualização — MAN-955, 2026-12-09
+
+- Main reconfirmada: `b3db0c3ddda46c7deb87ae239a0ef33f848c8341`.
+- Banco canônico `data/questions/manobrabilidade.json`, blob `7d91a960b5901e1595e723d0382ddd3693616a62`; 4.089 questões no cabeçalho de validação.
+- MAN-955 recuperada diretamente do banco vigente: gabarito original D; redação misturava propulsores contra-rotativos e CPP, continha duas assertivas sem suporte e justificativa genérica.
+- Fonte primária: Lewis, *Principles of Naval Architecture*, Volume II, Second Revision (1988), Chapter VI, §10.7, impresso p.240. Localização textual no PDF da Biblioteca: §10.7; a fonte afirma que os eixos são coaxiais e giram em sentidos contrários, que a hélice de ré deve ter diâmetro menor para a coluna de esteira contraída e que o arranjo procura recuperar energia rotacional da hélice de vante.
+- MAN-955 reescrita na restauração: I verdadeira (eixos coaxiais e rotação contrária); II falsa (diâmetro da hélice de ré é menor); III verdadeira (recuperação de energia rotacional); IV falsa (não giram no mesmo sentido). Sequência V-F-V-F; gabarito B.
+- ID, módulo, topic_code, taxonomia e estado de atividade preservados; gabarito mudou D→B com fundamento expresso. Banco canônico e banco separado do Simulado PSCPP não foram modificados.
+- Arquivo alterado: `data/question-restorations/manobrabilidade-fontes-lote-139.json`; commit `215c83e8539868f3b4276269647e18320c6a8c35`; blob atualizado `11b23efcee8f7cb6270229651c758a501cdeaea4`.
+- O loader da branch #412 importa a restauração do lote 139; a verificação funcional de runtime/filtros ainda depende de CI/build/smoke.
+- CI para o novo commit ainda não retornou workflow associado; não inferir aprovação.
+- PR #412 continua OPEN/DRAFT; PRs concorrentes #410 e #411 também abertos. Nenhum merge nem deploy de produção.
+- Próximo lote: MAN-956–MAN-964, mantendo Manobrabilidade como único banco ativo.
