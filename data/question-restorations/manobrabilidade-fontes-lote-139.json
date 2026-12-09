@@ -1,6 +1,6 @@
 {
   "audit": {
-    "batch": "Manobrabilidade lote 139 — MAN-951–964 (MAN-951–955 revisadas individualmente)",
+    "batch": "Manobrabilidade lote 139 — MAN-951–956; revisão individual e correção de localizador",
     "audit_id": "PSCPP-MAN-139",
     "reviewed_on": "2026-12-09",
     "baseline_main_sha": "b3db0c3ddda46c7deb87ae239a0ef33f848c8341",
@@ -71,6 +71,16 @@
         "primary_locator": "Chapter VI — Propulsion, §10.7 — Tandem and Contrarotating Propellers, printed p.240.",
         "result": "reviewed-and-corrected",
         "source_evidence": "A fonte define eixos coaxiais de rotação contrária; a hélice de ré tem diâmetro menor para a coluna de esteira contraída; o arranjo busca recuperar energia rotacional da hélice de vante."
+      },
+      {
+        "id": "MAN-956",
+        "answer_before": "C",
+        "answer_after": "C",
+        "prior_served_layer": "canonical",
+        "served_layer_after": "auditedContentEdits via manobrabilidade-fontes-lote-139.json",
+        "primary_locator": "Chapter VI — Propulsion, §10.7, printed p.231 (PDF p.240)",
+        "result": "reviewed-and-corrected",
+        "source_evidence": "A fonte distingue tandem e contra-rotação; confirma eixos coaxiais em sentidos opostos, hélice de ré menor para a esteira contraída e recuperação de energia rotacional. O registro original tinha três alternativas semanticamente equivalentes sobre CPP e um distrator tecnicamente incorreto repetindo o conceito; reescrito com cinco proposições distintas."
       }
     ],
     "preserved_invariants": [
@@ -120,7 +130,12 @@
         "sequence": "V-F-V-F"
       }
     },
-    "next_lot": "MAN-956–MAN-964; continuar em Manobrabilidade."
+    "next_lot": "MAN-957; permanecer em Manobrabilidade.",
+    "pending": [
+      "MAN-957–MAN-964: revisão individual pendente",
+      "Validar runtime, filtros, catálogo e conteúdo efetivamente servido após CI/build",
+      "Reconciliar PRs concorrentes que alteram loader e restaurações antes do merge"
+    ]
   },
   "questions": [
     {
@@ -647,7 +662,7 @@
         "author": "LEWIS, Edward V. (ed.)",
         "title": "Principles of Naval Architecture, Volume II",
         "edition": "Second Revision, 1988",
-        "locator": "Chapter VI — Propulsion, Section 10.7 — Tandem and Contrarotating Propellers, printed p.240."
+        "locator": "Chapter VI — Propulsion, Section 10.7 — Tandem and Contrarotating Propellers, printed p.231 (PDF p.240)."
       },
       "tags": [
         "Propulsão do navio e propulsores",
@@ -678,7 +693,7 @@
             "edition": "Second Revision, 1988",
             "library_file_id": "file_00000000ef94820e8f9ae0718efd9071",
             "filename": "Lewis E.V. Principles of Naval Architecture Second Revision. Volume II, 1988.pdf",
-            "locator": "Chapter VI — Propulsion, §10.7, printed p.240."
+            "locator": "Chapter VI — Propulsion, §10.7, printed p.231 (PDF p.240)."
           },
           "fields_reviewed": [
             "enunciado",
@@ -700,7 +715,7 @@
             "MAN-954"
           ],
           "result": "reviewed-and-corrected",
-          "source_evidence": "A §10.7 define contra-rotativos como hélices em eixos coaxiais e de rotação contrária; a hélice de ré tem diâmetro menor para acompanhar a coluna de esteira contraída; o arranjo busca recuperar energia rotacional da hélice de vante."
+          "source_evidence": "A §10.7 define contra-rotativos como hélices em eixos coaxiais e de rotação contrária; a hélice de ré tem diâmetro menor para acompanhar a coluna de esteira contraída; o arranjo busca recuperar energia rotacional da hélice de vante. Correção do localizador: a seção 10.7 começa na página impressa 231; a página 240 do PDF corresponde à página impressa 231. A referência anterior a p.240 como página impressa estava incorreta."
         }
       },
       "topic_code": "PSCPP.V5.VF.00137",
@@ -729,6 +744,129 @@
       ],
       "correct_answer": "B",
       "explanation": "I é verdadeira: Lewis define os propulsores contra-rotativos como hélices montadas em eixos coaxiais que giram em sentidos contrários. II é falsa: a hélice de ré deve ter diâmetro menor para se ajustar à coluna de esteira contraída da hélice de vante. III é verdadeira: o arranjo busca recuperar energia rotacional deixada pela hélice de vante, idealmente reduzindo a rotação residual da esteira após a hélice de ré. IV é falsa: a rotação em sentidos opostos caracteriza o arranjo contra-rotativo. A sequência é V–F–V–F (B)."
+    },
+    {
+      "id": "MAN-956",
+      "subject": "Manobrabilidade do Navio",
+      "module": "2. Propulsão do navio e propulsores",
+      "topic": "Propulsores contra-rotativos",
+      "difficulty": "Difícil",
+      "style": "Assinale a incorreta",
+      "question_type": "Assinale a incorreta",
+      "taxonomy": {
+        "subject_id": "I",
+        "subject_slug": "manobrabilidade",
+        "bibliography_id": "pna-v2",
+        "chapter_id": "pna-v2::ch6-s10",
+        "topic_id": "I-pna-v2-ch6-s10-2-20-propulsores-contra-rotativos",
+        "subtopic_id": null
+      },
+      "tracking": {
+        "subject_slug": "manobrabilidade",
+        "work": {
+          "id": "pna-v2",
+          "title": "LEWIS — Principles of Naval Architecture, Volume II",
+          "author": "LEWIS, Edward V."
+        },
+        "chapter": {
+          "id": "pna-v2::ch6-s10",
+          "number": "ch6-s10",
+          "title": "Chapter VI – Propulsion — Section 10: Other propulsion devices",
+          "label": "Chapter VI – Propulsion — Section 10: Other propulsion devices"
+        },
+        "section": "Chapter VI – Propulsion — Section 10: Other propulsion devices",
+        "module": "2. Propulsão do navio e propulsores",
+        "topic": {
+          "id": "I-pna-v2-ch6-s10-2-20-propulsores-contra-rotativos",
+          "title": "Propulsores contra-rotativos"
+        }
+      },
+      "source": {
+        "author": "LEWIS, Edward V. (ed.)",
+        "title": "Principles of Naval Architecture, Volume II",
+        "edition": "Second Revision, 1988",
+        "locator": "Chapter VI — Propulsion, Section 10.7 — Tandem and Contrarotating Propellers, printed p.231 (PDF p.240)."
+      },
+      "tags": [
+        "Propulsão do navio e propulsores",
+        "Propulsores contra-rotativos",
+        "propulsores contra-rotativos",
+        "manobrabilidade",
+        "pna-v2",
+        "pna-v2::ch6-s10",
+        "propulsores-contra-rotativos",
+        "pscpp-style-v5",
+        "formato-pscpp-incorreta-v5"
+      ],
+      "provenance": {
+        "method": "individual-source-audit",
+        "derived_from_question_ids": [
+          "MAN-955"
+        ],
+        "rewrite_reason": "remover alternativas semanticamente duplicadas sobre CPP e reconstruir cinco proposições distintas, limitadas ao conteúdo de tandem e contra-rotação da fonte primária",
+        "source_audit": {
+          "audit_id": "PSCPP-MAN-139-R2",
+          "reviewed_on": "2026-12-09",
+          "baseline_main_sha": "b3db0c3ddda46c7deb87ae239a0ef33f848c8341",
+          "canonical_blob_sha": "7d91a960b5901e1595e723d0382ddd3693616a62",
+          "prior_served_layer": "canonical",
+          "primary_source": {
+            "author": "LEWIS, Edward V. (ed.)",
+            "title": "Principles of Naval Architecture, Volume II",
+            "edition": "Second Revision, 1988",
+            "library_file_id": "file_00000000ef94820e8f9ae0718efd9071",
+            "filename": "Lewis E.V. Principles of Naval Architecture Second Revision. Volume II, 1988.pdf",
+            "locator": "Chapter VI — Propulsion, §10.7, printed p.231 (PDF p.240)."
+          },
+          "fields_reviewed": [
+            "enunciado",
+            "alternativas A–E",
+            "gabarito",
+            "justificativa",
+            "obra",
+            "edição",
+            "capítulo",
+            "seção",
+            "página impressa",
+            "taxonomia",
+            "módulo",
+            "topic_code",
+            "resposta única",
+            "duplicidade semântica"
+          ],
+          "related_ids_checked": [
+            "MAN-955"
+          ],
+          "result": "reviewed-and-corrected",
+          "source_evidence": "Leitura direta da cópia primária: Section 10.7 inicia na página impressa 231 (PDF p.240). A fonte distingue tandem propellers (mesmo eixo e mesma direção de rotação) de contrarotating propellers (eixos coaxiais em sentidos contrários); a hélice de ré contra-rotativa tem diâmetro menor para acompanhar a coluna de esteira contraída da hélice de vante; o objetivo inclui recuperar a energia rotacional da esteira."
+        }
+      },
+      "topic_code": "PSCPP.V5.INC.00138",
+      "question": "Segundo Lewis, Principles of Naval Architecture, Volume II, Chapter VI, Section 10.7, sobre hélices em tandem e contra-rotativas, assinale a alternativa INCORRETA.",
+      "options": [
+        {
+          "key": "A",
+          "text": "Em uma instalação em tandem, duas hélices podem ser montadas no mesmo eixo e girar no mesmo sentido, dividindo a carga propulsiva."
+        },
+        {
+          "key": "B",
+          "text": "Na configuração contra-rotativa descrita por Lewis, as hélices trabalham em eixos coaxiais que giram em sentidos contrários."
+        },
+        {
+          "key": "C",
+          "text": "Na configuração contra-rotativa, a hélice de ré deve ter diâmetro maior que a hélice de vante para acompanhar a coluna de esteira contraída."
+        },
+        {
+          "key": "D",
+          "text": "A recuperação de parte da energia rotacional deixada pela hélice de vante é uma motivação para o desenvolvimento de hélices contra-rotativas."
+        },
+        {
+          "key": "E",
+          "text": "A hélice de ré contra-rotativa é dimensionada para trabalhar na esteira contraída da hélice de vante; idealmente, a rotação residual da esteira após a segunda hélice seria eliminada."
+        }
+      ],
+      "correct_answer": "C",
+      "explanation": "A é verdadeira: Lewis chama de tandem as hélices no mesmo eixo, em sequência e girando na mesma direção. B é verdadeira: a definição de contra-rotação usa eixos coaxiais de sentidos contrários. C é a incorreta: a hélice de ré deve ter diâmetro menor, para se ajustar à coluna de esteira contraída da hélice de vante, e não maior. D é verdadeira: o arranjo busca recuperar a energia rotacional presente na esteira da hélice de vante. E é verdadeira: a fonte afirma que, idealmente, não haveria rotação na esteira atrás da segunda hélice."
     }
   ]
 }
