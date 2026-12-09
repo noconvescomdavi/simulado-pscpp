@@ -64,7 +64,12 @@ Checkpoint cumulativo anterior: issue [#416 — MAN-1394–1403](https://github.
 
 ## PR, produção e próximo lote
 
-- PR: será aberto a partir desta branch; merge bloqueado até checks e validação runtime.
+- PR: [#417](https://github.com/noconvescomdavi/simulado-pscpp/pull/417), aberto em DRAFT, branch `audit/manobrabilidade-man1624-1633-20261209`, base `main` SHA `b3db0c3ddda46c7deb87ae239a0ef33f848c8341`.
+- Commit de checkpoint no momento da abertura: `3be49c2d815196c15631ff485d422b49b07cde02` (a atualização deste relatório gera novo SHA de head).
+- GitHub Actions: a consulta de workflows por SHA/evento `pull_request` não retornou runs neste instante; checks não podem ser considerados aprovados.
+- Vercel Preview: deployment `dpl_DLmfTM8irhtpTnmoQ4tdgcoXKp6T`, estado `QUEUED`, SHA `3be49c2d815196c15631ff485d422b49b07cde02`; `checksConclusion` retornado como `failed`, sem eventos de build disponíveis.
+- Produção: deployment `dpl_HkzNv6SxobosrpxCDTcK6Y57fgfX` está `READY` para o SHA da `main` `b3db0c3ddda46c7deb87ae239a0ef33f848c8341`. A correção do PR não está em produção.
+- Merge permanece bloqueado até checks, build/preview, carregamento e filtros serem verificados.
 - Produção Vercel: permanece no SHA da main `b3db0c3ddda46c7deb87ae239a0ef33f848c8341`; não houve deploy de produção da correção.
 - Próximo lote: MAN-1634–1643, somente após reconciliar eventuais checkpoints/PRs existentes e resolver MAN-1631 em revisão separada ou manter a dependência explícita.
 
