@@ -18,19 +18,22 @@ MAN-951–MAN-956 constam na restauração da branch. MAN-957–MAN-964 pendente
 
 ## Implementação
 Branch: audit/manobrabilidade-man951-964-20261208
-Commit: c5dc4f58ac6c5e67c52fb1db35338633057eae92
+Commits: c5dc4f58ac6c5e67c52fb1db35338633057eae92 (conteúdo); 9f2eca405d52df5ec439f4b40d2c83ebcafc9605 (índice de evidência corrigido)
 Blob restauração: 15e7e1ebd1b55209419b0688ac98c4af100caccf
 PR: https://github.com/noconvescomdavi/simulado-pscpp/pull/412
 Estado PR: aberto, draft, não integrado.
 
 ## Testes e produção
-O status combinado do novo commit foi consultado; ver estado retornado no GitHub. A homologação funcional de runtime, filtros, build e smoke ainda não foi demonstrada nesta execução. Produção continua vinculada à main; não atribuir publicação às alterações da branch.
+O status combinado do novo commit foi consultado; ver estado retornado no GitHub. O commit final 9f2eca405d52df5ec439f4b40d2c83ebcafc9605 não possui workflow runs retornados pela API; o status Vercel observado no commit de conteúdo era pending. Runtime, filtros, build e smoke não foram homologados. Produção continua vinculada à main; não atribuir publicação às alterações da branch.
 
 ## Preservação
 Banco canônico e banco separado do Simulado PSCPP não alterados. Nenhum dado de aluno, histórico ou estado de atividade modificado. Nenhuma questão em quarentena reativada. Nenhuma operação Neon executada.
 
 ## Biblioteca
 A busca de arquivos da Biblioteca não retornou checkpoint com prefixo. A cópia na Biblioteca permanece pendente; o registro durável foi versionado no GitHub.
+
+## Reconciliação adicional
+O índice audit.records para MAN-955 também foi atualizado para a página impressa 231 (PDF p.240). Último commit da branch nesta execução: 9f2eca405d52df5ec439f4b40d2c83ebcafc9605. Nenhum workflow run disponível para esse SHA no momento da consulta.
 
 ## Próximo lote
 Continuar em Manobrabilidade com MAN-957. Não iniciar Navegação em Águas Restritas antes de concluir Manobrabilidade. Reconciliar PRs concorrentes #410 e #411 antes de merge; validar loader, catálogo, filtros, CI e preview Vercel.
