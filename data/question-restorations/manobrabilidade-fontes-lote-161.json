@@ -1,0 +1,449 @@
+{
+  "schema_version": "1.0",
+  "bank": "manobrabilidade",
+  "audit_batch": 161,
+  "source": {
+    "author": "Lars Larsson; Hoyte C. Raven",
+    "title": "Ship Resistance and Flow",
+    "edition": "2010",
+    "locator": "Individual locators per question; printed pagination",
+    "url": "https://drive.google.com/file/d/13HdSKrNRXnV7T2tuKRleVVt7VTYmY7iZ/view"
+  },
+  "questions": [
+    {
+      "id": "MAN-1649",
+      "question": "Em um ensaio de resistência em água calma e irrestrita, o relatório apresenta o coeficiente de resistência total do navio, calculado com a pressão dinâmica e a área molhada de referência. Na definição de Larsson e Raven, qual força corresponde a RT?",
+      "options": [
+        {
+          "key": "A",
+          "text": "Somente a força associada à formação do sistema de ondas."
+        },
+        {
+          "key": "B",
+          "text": "Somente a parcela de atrito da placa plana equivalente."
+        },
+        {
+          "key": "C",
+          "text": "A força longitudinal devida exclusivamente à pressão hidrostática."
+        },
+        {
+          "key": "D",
+          "text": "A força longitudinal total necessária para vencer as componentes de resistência ao avanço do navio nas condições consideradas."
+        },
+        {
+          "key": "E",
+          "text": "A força aerodinâmica sobre as obras mortas, independentemente da resistência na água."
+        }
+      ],
+      "correct_answer": "D",
+      "explanation": "A equação (4.1) define o coeficiente de resistência total a partir de RT, e a seção 4.1.2 apresenta sua decomposição em componentes viscosas e de ondas. RT não é apenas a parcela de ondas, o atrito da placa equivalente ou a resistência do ar isoladamente; representa a resistência total ao avanço na condição de ensaio.",
+      "source": {
+        "author": "Lars Larsson; Hoyte C. Raven",
+        "title": "Ship Resistance and Flow",
+        "edition": "2010",
+        "locator": "Chapter 4, §4.1, eq. (4.1), printed p.13 (PDF p.30); §4.1.2, printed p.13",
+        "url": "https://drive.google.com/file/d/13HdSKrNRXnV7T2tuKRleVVt7VTYmY7iZ/view"
+      },
+      "taxonomy": {
+        "subject_id": "I",
+        "subject_slug": "manobrabilidade",
+        "bibliography_id": "larsson-resistance",
+        "chapter_id": "larsson-resistance::ch4",
+        "topic_id": "1.1",
+        "subtopic_id": "Resistência total"
+      },
+      "tags": [
+        "manobrabilidade",
+        "larsson-resistance",
+        "ch4",
+        "1.1",
+        "Resistência total"
+      ],
+      "tracking": {
+        "subject_slug": "manobrabilidade",
+        "work": {
+          "id": "larsson-resistance",
+          "title": "LARSSON & RAVEN — Ship Resistance and Flow",
+          "author": "Lars Larsson; Hoyte C. Raven"
+        },
+        "chapter": {
+          "id": "larsson-resistance::ch4",
+          "number": "ch4",
+          "title": "Chapter 4",
+          "label": "Chapter 4"
+        },
+        "section": "Chapter 4, §4.1, eq. (4.1), printed p.13 (PDF p.30); §4.1.2, printed p.13",
+        "module": "1. Resistência do navio e métodos de obtenção",
+        "topic": {
+          "id": "1.1",
+          "title": "Resistência total"
+        }
+      },
+      "provenance": {
+        "method": "individual-source-audit",
+        "audit_batch": 161,
+        "reviewed_on": "2026-12-10",
+        "derived_from_question_ids": [
+          "MAN-1649"
+        ],
+        "rewrite_reason": "Remoção do molde artificial e reconstrução do item para testar a definição e o mecanismo expressamente sustentados pelo localizador primário.",
+        "source_audit": {
+          "source_id": "13HdSKrNRXnV7T2tuKRleVVt7VTYmY7iZ",
+          "primary_evidence": "A eq. (4.1) usa RT como resistência total e a seção 4.1.2 discrimina as parcelas de resistência viscosa e de ondas.",
+          "review_status": "primary_text_and_page_image_checked",
+          "answer_key_preserved": true,
+          "options_rewritten": true,
+          "student_state_preserved": true
+        }
+      }
+    },
+    {
+      "id": "MAN-1650",
+      "question": "Em uma medição do escoamento junto ao casco, a velocidade relativa do fluido é nula na parede e aumenta na direção normal à superfície. Qual mecanismo está diretamente associado à parcela de resistência friccional do casco?",
+      "options": [
+        {
+          "key": "A",
+          "text": "A diferença de pressão hidrostática entre proa e popa, sem tensão tangencial."
+        },
+        {
+          "key": "B",
+          "text": "A energia transportada pelo sistema de ondas na superfície livre."
+        },
+        {
+          "key": "C",
+          "text": "A força de arrasto aerodinâmico sobre superestruturas e carga no convés."
+        },
+        {
+          "key": "D",
+          "text": "A pressão de estagnação na proa, independentemente da viscosidade."
+        },
+        {
+          "key": "E",
+          "text": "A tensão de cisalhamento viscosa na superfície molhada, associada ao gradiente de velocidade na camada limite."
+        }
+      ],
+      "correct_answer": "E",
+      "explanation": "A condição de não deslizamento e o desenvolvimento da camada limite são descritos em §6.2.1. A tensão tangencial na parede relaciona-se ao gradiente normal de velocidade pela relação apresentada em §6.2.1, eq. (6.1). A parcela friccional decorre desse cisalhamento viscoso; não se confunde com resistência de ondas, pressão hidrostática ou arrasto do ar.",
+      "source": {
+        "author": "Lars Larsson; Hoyte C. Raven",
+        "title": "Ship Resistance and Flow",
+        "edition": "2010",
+        "locator": "Chapter 6, §6.2.1, printed pp.51–52 (PDF pp.70–71), eq. (6.1); contexto de decomposição em Chapter 4, §4.1.2, printed p.13",
+        "url": "https://drive.google.com/file/d/13HdSKrNRXnV7T2tuKRleVVt7VTYmY7iZ/view"
+      },
+      "taxonomy": {
+        "subject_id": "I",
+        "subject_slug": "manobrabilidade",
+        "bibliography_id": "larsson-resistance",
+        "chapter_id": "larsson-resistance::ch6",
+        "topic_id": "1.2",
+        "subtopic_id": "Resistência friccional"
+      },
+      "tags": [
+        "manobrabilidade",
+        "larsson-resistance",
+        "ch6",
+        "1.2",
+        "Resistência friccional"
+      ],
+      "tracking": {
+        "subject_slug": "manobrabilidade",
+        "work": {
+          "id": "larsson-resistance",
+          "title": "LARSSON & RAVEN — Ship Resistance and Flow",
+          "author": "Lars Larsson; Hoyte C. Raven"
+        },
+        "chapter": {
+          "id": "larsson-resistance::ch6",
+          "number": "ch6",
+          "title": "Chapter 6",
+          "label": "Chapter 6"
+        },
+        "section": "Chapter 6, §6.2.1, printed pp.51–52 (PDF pp.70–71), eq. (6.1); contexto de decomposição em Chapter 4, §4.1.2, printed p.13",
+        "module": "1. Resistência do navio e métodos de obtenção",
+        "topic": {
+          "id": "1.2",
+          "title": "Resistência friccional"
+        }
+      },
+      "provenance": {
+        "method": "individual-source-audit",
+        "audit_batch": 161,
+        "reviewed_on": "2026-12-10",
+        "derived_from_question_ids": [
+          "MAN-1650"
+        ],
+        "rewrite_reason": "Remoção do molde artificial e reconstrução do item para testar a definição e o mecanismo expressamente sustentados pelo localizador primário.",
+        "source_audit": {
+          "source_id": "13HdSKrNRXnV7T2tuKRleVVt7VTYmY7iZ",
+          "primary_evidence": "§6.2.1 descreve no-slip e camada limite; eq. (6.1) relaciona tensão de cisalhamento à derivada normal da velocidade.",
+          "review_status": "primary_text_and_page_image_checked",
+          "answer_key_preserved": true,
+          "options_rewritten": true,
+          "student_state_preserved": true
+        }
+      }
+    },
+    {
+      "id": "MAN-1651",
+      "question": "Em regime permanente, um navio gera um sistema de ondas que transporta energia para longe do casco. Segundo Larsson e Raven, qual relação expressa o balanço físico que fundamenta a resistência de formação de ondas?",
+      "options": [
+        {
+          "key": "A",
+          "text": "A potência necessária para vencer a resistência de ondas corresponde ao fluxo de energia transportado pelo sistema de ondas; portanto, a potência é RW vezes a velocidade do navio."
+        },
+        {
+          "key": "B",
+          "text": "A resistência de ondas é igual à integral da tensão viscosa na camada limite, sem participação da superfície livre."
+        },
+        {
+          "key": "C",
+          "text": "A energia radiada pelas ondas é independente da velocidade e não exige fornecimento contínuo de potência."
+        },
+        {
+          "key": "D",
+          "text": "A resistência de ondas é uma parcela aerodinâmica que atua apenas acima da linha-d'água."
+        },
+        {
+          "key": "E",
+          "text": "A resistência de ondas desaparece sempre que o escoamento externo ao casco pode ser aproximado como invíscido."
+        }
+      ],
+      "correct_answer": "A",
+      "explanation": "A eq. (5.31) define a força longitudinal de resistência de formação de ondas pela integração da pressão sobre o casco. A discussão imediatamente seguinte afirma que a potência fornecida contra essa força deve igualar a taxa de energia necessária para manter o sistema de ondas; em regime permanente, o fluxo de energia radiada equivale a RW multiplicada pela velocidade. A eq. (5.32) relaciona RW ao espectro de ondas.",
+      "source": {
+        "author": "Lars Larsson; Hoyte C. Raven",
+        "title": "Ship Resistance and Flow",
+        "edition": "2010",
+        "locator": "Chapter 5, §5.5, printed p.31 (PDF p.50), eqs. (5.31)–(5.32)",
+        "url": "https://drive.google.com/file/d/13HdSKrNRXnV7T2tuKRleVVt7VTYmY7iZ/view"
+      },
+      "taxonomy": {
+        "subject_id": "I",
+        "subject_slug": "manobrabilidade",
+        "bibliography_id": "larsson-resistance",
+        "chapter_id": "larsson-resistance::ch5",
+        "topic_id": "1.3",
+        "subtopic_id": "Resistência de ondas"
+      },
+      "tags": [
+        "manobrabilidade",
+        "larsson-resistance",
+        "ch5",
+        "1.3",
+        "Resistência de ondas"
+      ],
+      "tracking": {
+        "subject_slug": "manobrabilidade",
+        "work": {
+          "id": "larsson-resistance",
+          "title": "LARSSON & RAVEN — Ship Resistance and Flow",
+          "author": "Lars Larsson; Hoyte C. Raven"
+        },
+        "chapter": {
+          "id": "larsson-resistance::ch5",
+          "number": "ch5",
+          "title": "Chapter 5",
+          "label": "Chapter 5"
+        },
+        "section": "Chapter 5, §5.5, printed p.31 (PDF p.50), eqs. (5.31)–(5.32)",
+        "module": "1. Resistência do navio e métodos de obtenção",
+        "topic": {
+          "id": "1.3",
+          "title": "Resistência de ondas"
+        }
+      },
+      "provenance": {
+        "method": "individual-source-audit",
+        "audit_batch": 161,
+        "reviewed_on": "2026-12-10",
+        "derived_from_question_ids": [
+          "MAN-1651"
+        ],
+        "rewrite_reason": "Remoção do molde artificial e reconstrução do item para testar a definição e o mecanismo expressamente sustentados pelo localizador primário.",
+        "source_audit": {
+          "source_id": "13HdSKrNRXnV7T2tuKRleVVt7VTYmY7iZ",
+          "primary_evidence": "§5.5 declara que a energia do sistema de ondas é continuamente suprida e que o fluxo de energia é igual à resistência de ondas multiplicada pela velocidade.",
+          "review_status": "primary_text_and_page_image_checked",
+          "answer_key_preserved": true,
+          "options_rewritten": true,
+          "student_state_preserved": true
+        }
+      }
+    },
+    {
+      "id": "MAN-1652",
+      "question": "Para comparar escoamentos em torno de modelos geometricamente semelhantes, utiliza-se o número de Reynolds baseado na velocidade característica U, no comprimento L e na viscosidade cinemática ν. Qual expressão corresponde à definição apresentada por Larsson e Raven?",
+      "options": [
+        {
+          "key": "A",
+          "text": "Rn = U/√(gL), parâmetro de similitude entre inércia e gravidade."
+        },
+        {
+          "key": "B",
+          "text": "Rn = UL/ν, parâmetro adimensional associado à relação entre efeitos inerciais e viscosos."
+        },
+        {
+          "key": "C",
+          "text": "Rn = ν/(UL), razão inversa da definição do número de Reynolds."
+        },
+        {
+          "key": "D",
+          "text": "Rn = U²/(gL), coeficiente de resistência total."
+        },
+        {
+          "key": "E",
+          "text": "Rn = ρU²/2, pressão dinâmica dimensional."
+        }
+      ],
+      "correct_answer": "B",
+      "explanation": "A equação (3.11) define o número de Reynolds como Rn = UL/ν. O comprimento e a velocidade características são combinados com a viscosidade cinemática. A expressão U/√(gL) é o número de Froude, enquanto as demais alternativas não representam a definição adimensional de Reynolds.",
+      "source": {
+        "author": "Lars Larsson; Hoyte C. Raven",
+        "title": "Ship Resistance and Flow",
+        "edition": "2010",
+        "locator": "Chapter 3, §3.2, eq. (3.11), printed p.11 (PDF p.28); §3.3.1, printed pp.11–12",
+        "url": "https://drive.google.com/file/d/13HdSKrNRXnV7T2tuKRleVVt7VTYmY7iZ/view"
+      },
+      "taxonomy": {
+        "subject_id": "I",
+        "subject_slug": "manobrabilidade",
+        "bibliography_id": "larsson-resistance",
+        "chapter_id": "larsson-resistance::ch3",
+        "topic_id": "1.4",
+        "subtopic_id": "Número de Reynolds"
+      },
+      "tags": [
+        "manobrabilidade",
+        "larsson-resistance",
+        "ch3",
+        "1.4",
+        "Número de Reynolds"
+      ],
+      "tracking": {
+        "subject_slug": "manobrabilidade",
+        "work": {
+          "id": "larsson-resistance",
+          "title": "LARSSON & RAVEN — Ship Resistance and Flow",
+          "author": "Lars Larsson; Hoyte C. Raven"
+        },
+        "chapter": {
+          "id": "larsson-resistance::ch3",
+          "number": "ch3",
+          "title": "Chapter 3",
+          "label": "Chapter 3"
+        },
+        "section": "Chapter 3, §3.2, eq. (3.11), printed p.11 (PDF p.28); §3.3.1, printed pp.11–12",
+        "module": "1. Resistência do navio e métodos de obtenção",
+        "topic": {
+          "id": "1.4",
+          "title": "Número de Reynolds"
+        }
+      },
+      "provenance": {
+        "method": "individual-source-audit",
+        "audit_batch": 161,
+        "reviewed_on": "2026-12-10",
+        "derived_from_question_ids": [
+          "MAN-1652"
+        ],
+        "rewrite_reason": "Remoção do molde artificial e reconstrução do item para testar a definição e o mecanismo expressamente sustentados pelo localizador primário.",
+        "source_audit": {
+          "source_id": "13HdSKrNRXnV7T2tuKRleVVt7VTYmY7iZ",
+          "primary_evidence": "A eq. (3.11) apresenta Rn = UL/ν e §3.3.1 explica sua importância para a similitude dos efeitos viscosos.",
+          "review_status": "primary_text_and_page_image_checked",
+          "answer_key_preserved": true,
+          "options_rewritten": true,
+          "student_state_preserved": true
+        }
+      }
+    },
+    {
+      "id": "MAN-1653",
+      "question": "Um modelo de navio deve reproduzir, tanto quanto possível, os efeitos da gravidade sobre a superfície livre. Para velocidade característica U, comprimento L e aceleração da gravidade g, qual expressão define o número de Froude?",
+      "options": [
+        {
+          "key": "A",
+          "text": "Fn = UL/ν, parâmetro que representa a relação entre inércia e viscosidade."
+        },
+        {
+          "key": "B",
+          "text": "Fn = ν/(UL), inverso do número de Reynolds."
+        },
+        {
+          "key": "C",
+          "text": "Fn = U/√(gL), parâmetro adimensional associado à relação entre inércia e gravidade."
+        },
+        {
+          "key": "D",
+          "text": "Fn = U²/(gL), razão quadrática que não corresponde à definição apresentada."
+        },
+        {
+          "key": "E",
+          "text": "Fn = ρU²/2, pressão dinâmica dimensional."
+        }
+      ],
+      "correct_answer": "C",
+      "explanation": "A equação (3.13) define Fn = U/√(gL). O número de Froude expressa a similitude entre efeitos inerciais e gravitacionais e é relevante para a escala do sistema de ondas. A expressão UL/ν corresponde ao número de Reynolds, que trata da similitude viscosa.",
+      "source": {
+        "author": "Lars Larsson; Hoyte C. Raven",
+        "title": "Ship Resistance and Flow",
+        "edition": "2010",
+        "locator": "Chapter 3, §3.2, eq. (3.13), printed p.11 (PDF p.28); §3.3.1, printed pp.11–12",
+        "url": "https://drive.google.com/file/d/13HdSKrNRXnV7T2tuKRleVVt7VTYmY7iZ/view"
+      },
+      "taxonomy": {
+        "subject_id": "I",
+        "subject_slug": "manobrabilidade",
+        "bibliography_id": "larsson-resistance",
+        "chapter_id": "larsson-resistance::ch3",
+        "topic_id": "1.5",
+        "subtopic_id": "Número de Froude"
+      },
+      "tags": [
+        "manobrabilidade",
+        "larsson-resistance",
+        "ch3",
+        "1.5",
+        "Número de Froude"
+      ],
+      "tracking": {
+        "subject_slug": "manobrabilidade",
+        "work": {
+          "id": "larsson-resistance",
+          "title": "LARSSON & RAVEN — Ship Resistance and Flow",
+          "author": "Lars Larsson; Hoyte C. Raven"
+        },
+        "chapter": {
+          "id": "larsson-resistance::ch3",
+          "number": "ch3",
+          "title": "Chapter 3",
+          "label": "Chapter 3"
+        },
+        "section": "Chapter 3, §3.2, eq. (3.13), printed p.11 (PDF p.28); §3.3.1, printed pp.11–12",
+        "module": "1. Resistência do navio e métodos de obtenção",
+        "topic": {
+          "id": "1.5",
+          "title": "Número de Froude"
+        }
+      },
+      "provenance": {
+        "method": "individual-source-audit",
+        "audit_batch": 161,
+        "reviewed_on": "2026-12-10",
+        "derived_from_question_ids": [
+          "MAN-1653"
+        ],
+        "rewrite_reason": "Remoção do molde artificial e reconstrução do item para testar a definição e o mecanismo expressamente sustentados pelo localizador primário.",
+        "source_audit": {
+          "source_id": "13HdSKrNRXnV7T2tuKRleVVt7VTYmY7iZ",
+          "primary_evidence": "A eq. (3.13) fornece Fn = U/√(gL); §3.3.1 relaciona a igualdade de Fn à representação correta dos efeitos gravitacionais na superfície livre.",
+          "review_status": "primary_text_and_page_image_checked",
+          "answer_key_preserved": true,
+          "options_rewritten": true,
+          "student_state_preserved": true
+        }
+      }
+    }
+  ]
+}
