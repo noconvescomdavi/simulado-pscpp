@@ -18,7 +18,7 @@
 
 **MAN-1675 — E — corrigida na branch.** Lewis, Chapter IX §14.1, printed pp.292–293 / PDF pp.301–302. A fonte diz que as equações do leme isolado pressupõem ausência de interação; em casos práticos, a interação do campo de pressão do leme com casco/apêndices pode elevar a força Y total do conjunto e deslocar o centro de ação para vante do CP do leme. Enunciado, alternativas e justificativa reconstruídos.
 
-**MAN-1676 — A — corrigida na branch.** Lewis, Chapter IX §14.2, printed pp.293–294 / PDF pp.302–303. Estol: descontinuidade da curva sustentação × ângulo de ataque; separação progride no lado de jusante, a inclinação diminui e, além do ângulo crítico, a sustentação cai. Cavitação e aeração foram distinguidas. Enunciado, alternativas e justificativa reconstruídos.
+**MAN-1676 — A — corrigida na branch.** Lewis, Chapter IX §14.3, printed pp.295–296 / PDF pp.304–305. O aumento do número de Reynolds eleva o coeficiente máximo de sustentação por retardar o ângulo de estol; a inclinação da curva varia pouco e o coeficiente de arrasto diminui. O item foi deliberadamente diferenciado da família de questões que apenas define estol, após cotejo de MAN-2324, MAN-3350, MAN-1514, MAN-1622 e MAN-3242.
 
 **MAN-1677 — B — corrigida na branch.** IMO MSC.137(76), Annex 6 §4.2.2, PDF p.3. Turning circle manoeuvre: ambos os bordos, 35° ou máximo ângulo permissível na velocidade de teste, após aproximação estável com yaw rate zero. Enunciado e alternativas agora testam o procedimento normativo.
 
