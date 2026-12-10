@@ -18,7 +18,8 @@
         "drive_url": "https://drive.google.com/file/d/1Za6N1Cbbo6v_ZZ-g1UxFWQ82SLsMrOjp/view",
         "checked_locators": [
           "Chapter IX §14.1, printed pp.292–293 / PDF pp.301–302",
-          "Chapter IX §14.2, printed pp.293–294 / PDF pp.302–303"
+          "Chapter IX §14.2, printed pp.293–294 / PDF pp.302–303",
+          "Chapter IX §14.3, printed pp.295–296 / PDF pp.304–305"
         ]
       },
       {
@@ -44,9 +45,16 @@
         "id": "MAN-1676",
         "answer_before": "A",
         "answer_after": "A",
-        "primary_locator": "Chapter IX §14.2, printed pp.293–294 / PDF pp.302–303",
-        "result": "reviewed-and-corrected",
-        "source_evidence": "Lewis defines stall as an abrupt discontinuity in lift versus angle of attack; separation advances along the downstream side, slope decreases, and lift falls beyond the critical stall angle."
+        "primary_locator": "Chapter IX §14.3 — Scale Effects, printed pp.295–296 (PDF pp.304–305).",
+        "result": "reviewed-and-corrected-distinct-scale-effect",
+        "source_evidence": "§14.3 reports that maximum lift coefficient increases with Reynolds number because stall angle is delayed; lift-curve slope varies little; drag coefficient decreases. Low-Re model tests may be conservative for maximum lift.",
+        "related_ids_checked": [
+          "MAN-2324",
+          "MAN-3350",
+          "MAN-1514",
+          "MAN-1622",
+          "MAN-3242"
+        ]
       },
       {
         "id": "MAN-1677",
@@ -72,7 +80,8 @@
       "Canonical question bank unchanged.",
       "Separate Simulado PSCPP bank unchanged.",
       "No learner data, history or quarantine status changed."
-    ]
+    ],
+    "duplicate_families": "1675 and 1677–1678 retain candidate families listed in this checkpoint. MAN-1676 was deliberately rebuilt around the distinct Reynolds-number scale effect, after comparison with the nearest stall-definition records MAN-2324, MAN-3350, MAN-1514, MAN-1622 and MAN-3242; the new item tests maximum lift, stall-angle delay, lift-curve slope and drag trend rather than repeating the stall definition."
   },
   "questions": [
     {
@@ -167,33 +176,36 @@
     {
       "id": "MAN-1676",
       "style": "Conceitual",
-      "question": "Ao aumentar progressivamente o ângulo de ataque de um leme, qual descrição corresponde ao estol hidrodinâmico definido por Lewis?",
+      "question": "Em ensaios com modelos reduzidos de leme, ao comparar resultados com o navio em escala real, qual tendência associada ao aumento do número de Reynolds é descrita por Lewis?",
       "options": [
         {
           "key": "A",
-          "text": "A separação cresce a partir do lado de jusante; a inclinação da curva de sustentação diminui e, ao atingir o ângulo crítico, ocorre uma descontinuidade no crescimento da sustentação, que passa a cair."
+          "text": "O coeficiente máximo de sustentação aumenta porque o ângulo de estol é retardado; a inclinação inicial da curva de sustentação varia pouco e o coeficiente de arrasto diminui."
         },
         {
           "key": "B",
-          "text": "A pressão cai até a pressão de vapor, formando cavidades; esse fenômeno define o estol independentemente do ângulo de ataque."
+          "text": "A inclinação da curva de sustentação aumenta significativamente, mas o coeficiente máximo e o ângulo de estol permanecem inalterados."
         },
         {
           "key": "C",
-          "text": "O ar atmosférico é aspirado pela superfície livre até o lado de sucção; esse fenômeno é sempre idêntico ao estol."
+          "text": "O coeficiente máximo de sustentação diminui porque o estol ocorre mais cedo, embora o coeficiente de arrasto diminua."
         },
         {
           "key": "D",
-          "text": "A sustentação mantém a mesma inclinação linear após o ângulo crítico, enquanto apenas o arrasto deixa de variar."
+          "text": "O ângulo de estol é retardado, mas o coeficiente máximo de sustentação permanece constante e o coeficiente de arrasto aumenta."
         },
         {
           "key": "E",
-          "text": "O escoamento se separa simultaneamente em toda a superfície e a força normal torna-se exatamente nula no primeiro instante de separação."
+          "text": "O coeficiente máximo de sustentação aumenta exclusivamente porque a inclinação da curva de sustentação cresce muito, enquanto o coeficiente de arrasto também aumenta."
         }
       ],
       "correct_answer": "A",
-      "explanation": "Na §14.2, estol é definido como descontinuidade mais ou menos abrupta da curva sustentação versus ângulo de ataque. À medida que o ângulo cresce, a separação no lado de jusante avança ao longo da corda, a inclinação da curva diminui e, no ângulo crítico, a sustentação começa a diminuir. Cavitação e aeração são fenômenos distintos, tratados separadamente na mesma seção.",
+      "explanation": "Na §14.3, Lewis compara resultados de lemes em diferentes números de Reynolds: o coeficiente máximo de sustentação aumenta porque o ângulo de estol é retardado; a inclinação da curva de sustentação varia pouco; e o coeficiente de arrasto diminui com o aumento de Reynolds. A alternativa A reúne as três tendências descritas. B atribui grande variação à inclinação e nega a alteração de CL máximo/estol; C inverte a tendência de CL máximo e do ângulo de estol; D e E invertem a tendência do arrasto e/ou da inclinação.",
       "source": {
-        "locator": "Chapter IX §14.2 — Flow Around a Ship’s Rudder, printed pp.293–294 (PDF pp.302–303)."
+        "author": "LEWIS, Edward V. (editor)",
+        "title": "Principles of Naval Architecture, Volume III",
+        "edition": "Second Revision, First Printing, November 1989",
+        "locator": "Chapter IX §14.3 — Scale Effects, printed pp.295–296 (PDF pp.304–305)."
       },
       "provenance": {
         "method": "individual-source-audit",
@@ -205,32 +217,10 @@
           "canonical_blob_sha": "7d91a960b5901e1595e723d0382ddd3693616a62",
           "prior_served_layer": "canonical",
           "primary_source": {
-            "0": "L",
-            "1": "E",
-            "2": "W",
-            "3": "I",
-            "4": "S",
-            "5": ",",
-            "6": " ",
-            "7": "E",
-            "8": "d",
-            "9": "w",
-            "10": "a",
-            "11": "r",
-            "12": "d",
-            "13": " ",
-            "14": "V",
-            "15": ".",
-            "16": " ",
-            "17": "(",
-            "18": "e",
-            "19": "d",
-            "20": "i",
-            "21": "t",
-            "22": "o",
-            "23": "r",
-            "24": ")",
-            "locator": "Chapter IX §14.2 — Flow Around a Ship’s Rudder, printed pp.293–294 (PDF pp.302–303)."
+            "author": "LEWIS, Edward V. (editor)",
+            "title": "Principles of Naval Architecture, Volume III",
+            "edition": "Second Revision, First Printing, November 1989",
+            "locator": "Chapter IX §14.3 — Scale Effects, printed pp.295–296 (PDF pp.304–305)."
           },
           "fields_reviewed": [
             "stem",
@@ -249,7 +239,16 @@
             "duplicate_candidates",
             "single_answer"
           ],
-          "result": "reviewed-and-corrected"
+          "result": "reviewed-and-corrected",
+          "primary_locator": "Chapter IX §14.3 — Scale Effects, printed pp.295–296 (PDF pp.304–305).",
+          "related_ids_checked": [
+            "MAN-2324",
+            "MAN-3350",
+            "MAN-1514",
+            "MAN-1622",
+            "MAN-3242"
+          ],
+          "source_evidence": "§14.3 reports that maximum lift coefficient increases with Reynolds number because stall angle is delayed; lift-curve slope varies little; drag coefficient decreases. Low-Re model tests may be conservative for maximum lift."
         }
       }
     },
