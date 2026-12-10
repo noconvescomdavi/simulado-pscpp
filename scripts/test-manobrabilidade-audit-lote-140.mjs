@@ -1,6 +1,7 @@
 import assert from "node:assert/strict";
 import canonical from "../data/questions/manobrabilidade.json";
 import auditLote from "../data/question-restorations/manobrabilidade-audit-lote-140.json";
+import auditLote141 from "../data/question-restorations/manobrabilidade-audit-lote-141.json";
 import { collectActiveQuestionBanks } from "../lib/question-banks-source.js";
 import { buildQuestionFilterFacets, questionMatchesFilters, questionTaxonomy } from "../lib/question-filters.js";
 
@@ -15,9 +16,11 @@ const expected = [
   ["MAN-1641","A","msc1228","msc1228::s3"],
   ["MAN-1642","B","msc1228","msc1228::s3"],
   ["MAN-1643","C","msc1228","msc1228::s3"],
+  ["MAN-1644","D","msc1228","msc1228::s3"],
+  ["MAN-1645","E","msc1228","msc1228::s4"],
 ];
 const ids = new Set(expected.map(([id]) => id));
-const authored = new Map(auditLote.questions.map(q => [q.id,q]));
+const authored = new Map([...auditLote.questions, ...auditLote141.questions].map(q => [q.id,q]));
 const active = collectActiveQuestionBanks().manobrabilidade;
 assert.ok(active, "Banco Manobrabilidade não foi montado");
 const served = active.questions.filter(q => ids.has(q.id));
@@ -27,7 +30,8 @@ assert.ok(facets.works.some(item => item.id === "msc1228"), "Facet de IMO ausent
 assert.ok(facets.chapters.some(item => item.id === "pna-v3::ch9-s12"), "Facet de Lewis §12 ausente");
 assert.ok(facets.chapters.some(item => item.id === "pna-v3::ch9-s13"), "Facet de Lewis §13 ausente");
 assert.ok(facets.chapters.some(item => item.id === "msc1228::s3"), "Facet IMO §3 ausente");
-assert.equal(served.length, 10, "A camada servida deve conter exatamente os dez IDs auditados");
+assert.ok(facets.chapters.some(item => item.id === "msc1228::s4"), "Facet IMO §4 ausente");
+assert.equal(served.length, 12, "A camada servida deve conter exatamente os doze IDs auditados");
 assert.equal(canonical.questions.length, 4089, "Banco canônico não deve ser alterado por este override");
 
 for (const [id,key,workId,chapterId] of expected) {
@@ -52,7 +56,7 @@ for (const [id,key,workId,chapterId] of expected) {
   if (workId === "pna-v3") assert.equal(q.source.edition, "Second Revision, first printing November 1989");
   if (workId === "msc1228") assert.equal(q.source.edition, "MSC.1/Circ.1228, 11 January 2007");
   assert.equal(q.provenance?.method, "individual-source-audit", `Proveniência ausente: ${id}`);
-  assert.equal(q.provenance?.source_audit?.audit_id, "PSCPP-MAN-140", `Auditoria ausente: ${id}`);
+  assert.ok(["PSCPP-MAN-140","PSCPP-MAN-141"].includes(q.provenance?.source_audit?.audit_id), `Auditoria ausente: ${id}`);
   assert.ok(q.active !== false && q.status !== "quarantined", `Estado de atividade alterado: ${id}`);
   assert.ok(!/na avaliação de uma resposta inesperada do navio a um comando/i.test(q.question), `Molde repetitivo permaneceu: ${id}`);
   const taxonomy = questionTaxonomy(q, "manobrabilidade");
@@ -69,4 +73,4 @@ for (const [id,key,workId,chapterId] of expected) {
     Array.isArray(other.options) && other.options.map(o => String(o.text||"").trim().toLocaleLowerCase("pt-BR")).sort().join("|") === optionSignature);
   assert.equal(exactOptionDuplicates.length, 0, `Conjunto de alternativas duplicado na camada servida: ${id}`);
 }
-console.log("MAN-1634–1643: 10 questões ativas, IDs/gabaritos/taxonomia preservados; localizadores e filtros servidos; sem duplicidade exata de enunciado.");
+console.log("MAN-1634–1645: 12 questões ativas, IDs/gabaritos/taxonomia preservados; localizadores e filtros servidos; sem duplicidade exata de enunciado.");
