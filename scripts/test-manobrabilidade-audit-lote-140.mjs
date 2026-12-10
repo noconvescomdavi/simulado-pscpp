@@ -48,6 +48,9 @@ for (const [id,key,workId,chapterId] of expected) {
   assert.equal(q.taxonomy.bibliography_id, workId, `Obra/taxonomia alterada: ${id}`);
   assert.equal(q.taxonomy.chapter_id, chapterId, `Capítulo/taxonomia alterado: ${id}`);
   assert.equal(q.source.locator, q.tracking.section, `Localizador não chegou ao tracking servido: ${id}`);
+  assert.ok(q.source.edition, `Edição ausente: ${id}`);
+  if (workId === "pna-v3") assert.equal(q.source.edition, "Second Revision, first printing November 1989");
+  if (workId === "msc1228") assert.equal(q.source.edition, "MSC.1/Circ.1228, 11 January 2007");
   assert.equal(q.provenance?.method, "individual-source-audit", `Proveniência ausente: ${id}`);
   assert.equal(q.provenance?.source_audit?.audit_id, "PSCPP-MAN-140", `Auditoria ausente: ${id}`);
   assert.ok(q.active !== false && q.status !== "quarantined", `Estado de atividade alterado: ${id}`);
