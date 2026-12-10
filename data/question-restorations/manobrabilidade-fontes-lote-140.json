@@ -1,0 +1,765 @@
+{
+  "audit": {
+    "batch": "Manobrabilidade lote 140 — MAN-1041–MAN-1045",
+    "audit_id": "PSCPP-MAN-140",
+    "reviewed_on": "2026-12-10",
+    "baseline_main_sha": "b3db0c3ddda46c7deb87ae239a0ef33f848c8341",
+    "canonical_bank_path": "data/questions/manobrabilidade.json",
+    "canonical_bank_blob_sha": "7d91a960b5901e1595e723d0382ddd3693616a62",
+    "canonical_record_count": 4089,
+    "restoration_loader_path": "lib/question-restorations.js",
+    "catalog_path": "data/study/bibliography.js",
+    "catalog_blob_sha": "e5ab2901f77987859aa4148b8b08189a508e7472",
+    "source_files": [
+      {
+        "title": "Lewis, Principles of Naval Architecture, Volume III",
+        "edition": "Second Revision, First Printing, November 1989",
+        "library_file_id": "file_00000000cc94820e96e089a66666040b",
+        "checked_locators": [
+          "Chapter IX §§13.1–13.2 — General; Shallow-Water Effects, printed pp.279–282 (PDF pp.288–291)",
+          "Chapter IX §13.5 — Sinkage and Trim, printed p.290 (PDF p.299)",
+          "Chapter IX §13.3 — Effects of Narrow Channels, printed pp.282–284 (PDF pp.291–293)",
+          "Chapter IX §13.4 — Interaction Between Two Vessels, printed pp.287–289 (PDF pp.296–298)",
+          "Chapter IX §13.1 — General, printed p.279 (PDF p.288)"
+        ],
+        "limitation": "Texto das páginas consultado diretamente no PDF da Biblioteca; figuras não foram necessárias às cinco proposições."
+      }
+    ],
+    "records": [
+      {
+        "id": "MAN-1041",
+        "answer_before": "A",
+        "answer_after": "A",
+        "prior_served_layer": "canonical",
+        "served_layer_after": "data/question-restorations/manobrabilidade-fontes-lote-140.json",
+        "primary_locator": "Chapter IX §§13.1–13.2 — General; Shallow-Water Effects, printed pp.279–282 (PDF pp.288–291)",
+        "result": "reviewed-and-corrected",
+        "source_evidence": "§13.1 define shallow water pela razão profundidade/calado ≤3; §13.2 relata mudanças em forças laterais/momentos e aumento do diâmetro de giro, incluindo Dw/T=1,2.",
+        "related_ids_screened": [
+          "MAN-2661",
+          "MAN-1581",
+          "MAN-2121",
+          "MAN-1905",
+          "MAN-1689"
+        ]
+      },
+      {
+        "id": "MAN-1042",
+        "answer_before": "B",
+        "answer_after": "B",
+        "prior_served_layer": "canonical",
+        "served_layer_after": "data/question-restorations/manobrabilidade-fontes-lote-140.json",
+        "primary_locator": "Chapter IX §13.5 — Sinkage and Trim, printed p.290 (PDF p.299)",
+        "result": "reviewed-and-corrected",
+        "source_evidence": "§13.5 define sinkage como deslocamento vertical descendente do CG, trim como rotação em torno do CG e squat como movimento resultante de sinkage e trim; registra que trim pode ser negativo em certas condições.",
+        "related_ids_screened": [
+          "MAN-2662",
+          "MAN-1906",
+          "MAN-1582",
+          "MAN-3310",
+          "MAN-1690"
+        ]
+      },
+      {
+        "id": "MAN-1043",
+        "answer_before": "C",
+        "answer_after": "C",
+        "prior_served_layer": "canonical",
+        "served_layer_after": "data/question-restorations/manobrabilidade-fontes-lote-140.json",
+        "primary_locator": "Chapter IX §13.3 — Effects of Narrow Channels, printed pp.282–284 (PDF pp.291–293)",
+        "result": "reviewed-and-corrected",
+        "source_evidence": "§13.3 descreve maior velocidade entre casco e parede próxima, força de atração para essa parede e momento que tende a levar a proa para a parede distante; as derivadas aumentam quando a largura do canal diminui.",
+        "related_ids_screened": [
+          "MAN-2663",
+          "MAN-1583",
+          "MAN-2123",
+          "MAN-2339",
+          "MAN-3203"
+        ]
+      },
+      {
+        "id": "MAN-1044",
+        "answer_before": "D",
+        "answer_after": "D",
+        "prior_served_layer": "canonical",
+        "served_layer_after": "data/question-restorations/manobrabilidade-fontes-lote-140.json",
+        "primary_locator": "Chapter IX §13.4 — Interaction Between Two Vessels, printed pp.287–289 (PDF pp.296–298)",
+        "result": "reviewed-and-corrected",
+        "source_evidence": "§13.4 afirma que, entre dois navios, as forças dependem de x0 e y0, ângulos de guinada e dimensões relativas; inclui encontros, ultrapassagens e passagem por navio parado.",
+        "related_ids_screened": [
+          "MAN-1692",
+          "MAN-2664",
+          "MAN-1584",
+          "MAN-1908",
+          "MAN-2124"
+        ]
+      },
+      {
+        "id": "MAN-1045",
+        "answer_before": "E",
+        "answer_after": "E",
+        "prior_served_layer": "canonical",
+        "served_layer_after": "data/question-restorations/manobrabilidade-fontes-lote-140.json",
+        "primary_locator": "Chapter IX §13.1 — General, printed p.279 (PDF p.288)",
+        "result": "reviewed-and-corrected",
+        "source_evidence": "§13.1 define restricted waters como canais estreitos/canais, vias com margens verticais ou salientes, ou áreas com píeres/quebra-mares que alterem substancialmente a manobrabilidade ou seus requisitos.",
+        "related_ids_screened": [
+          "MAN-2665",
+          "MAN-1585",
+          "MAN-3205",
+          "MAN-2341",
+          "MAN-2125"
+        ]
+      }
+    ],
+    "preserved_invariants": [
+      "IDs e gabaritos originais preservados",
+      "Módulo, topic_code, topic, dificuldade, taxonomy e tracking preservados",
+      "Estados de atividade preservados pela composição do override",
+      "Banco canônico e banco separado do Simulado PSCPP inalterados",
+      "Nenhum dado de aluno, histórico, Neon ou quarentena alterado"
+    ],
+    "duplicate_review": {
+      "method": "Triagem Jaccard lexical de enunciado+alternativas, seguida de comparação manual focal das cinco famílias mais próximas por tema; não equivale a prova global de unicidade semântica.",
+      "findings": {
+        "MAN-1041": [
+          "MAN-2661",
+          "MAN-1581",
+          "MAN-2121",
+          "MAN-1905",
+          "MAN-1689"
+        ],
+        "MAN-1042": [
+          "MAN-2662",
+          "MAN-1906",
+          "MAN-1582",
+          "MAN-3310",
+          "MAN-1690"
+        ],
+        "MAN-1043": [
+          "MAN-2663",
+          "MAN-1583",
+          "MAN-2123",
+          "MAN-2339",
+          "MAN-3203"
+        ],
+        "MAN-1044": [
+          "MAN-1692",
+          "MAN-2664",
+          "MAN-1584",
+          "MAN-1908",
+          "MAN-2124"
+        ],
+        "MAN-1045": [
+          "MAN-2665",
+          "MAN-1585",
+          "MAN-3205",
+          "MAN-2341",
+          "MAN-2125"
+        ]
+      },
+      "conclusion": "Os cinco itens originais repetiam moldura e matriz de alternativas. Os overrides medem construtos específicos distintos; os candidatos relacionados não foram modificados."
+    }
+  },
+  "questions": [
+    {
+      "id": "MAN-1041",
+      "subject": "Manobrabilidade do Navio",
+      "module": "5. Efeitos ambientais, águas rasas e interações",
+      "topic_code": "5.41",
+      "topic": "Águas rasas",
+      "difficulty": "Fácil",
+      "style": "Normativa",
+      "question": "Segundo Lewis, qual condição caracteriza água rasa para a análise do desempenho de manobra e qual consequência foi observada nas trajetórias de giro?",
+      "options": [
+        {
+          "key": "A",
+          "text": "Para fins de manobrabilidade, a relação entre profundidade e calado é igual ou inferior a 3; nessa condição, as forças hidrodinâmicas se alteram e o diâmetro de giro pode aumentar de forma relevante."
+        },
+        {
+          "key": "B",
+          "text": "A água é rasa somente quando a folga sob a quilha chega a zero; antes do contato com o fundo, as trajetórias permanecem iguais às de mar profundo."
+        },
+        {
+          "key": "C",
+          "text": "A condição é definida pela largura do canal, independentemente da profundidade; o efeito principal é reduzir necessariamente o diâmetro de giro."
+        },
+        {
+          "key": "D",
+          "text": "A relação profundidade/calado igual ou inferior a 3 afeta apenas a distância de parada, sem alterar forças laterais, momentos ou trajetória de giro."
+        },
+        {
+          "key": "E",
+          "text": "O efeito de água rasa limita-se ao aumento da resistência longitudinal; a resposta de governo e o diâmetro de giro permanecem invariáveis."
+        }
+      ],
+      "correct_answer": "A",
+      "explanation": "Na §13.1, Lewis define água rasa para manobrabilidade pela razão profundidade/calado igual ou inferior a 3. Na §13.2, os dados e simulações mostram alterações nas forças laterais e nos momentos e aumento substancial do diâmetro de giro em profundidade reduzida (incluindo Dw/T = 1,2). A reúne definição e consequência documentadas; B confunde água rasa com contato físico; C confunde profundidade com confinamento lateral; D contradiz os efeitos sobre forças e giro; E restringe indevidamente os efeitos à resistência longitudinal.",
+      "source": {
+        "author": "LEWIS, Edward V. (editor)",
+        "title": "Principles of Naval Architecture, Volume III",
+        "edition": "Second Revision, First Printing, November 1989",
+        "locator": "Chapter IX §§13.1–13.2 — General; Shallow-Water Effects, printed pp.279–282 (PDF pp.288–291)",
+        "printed_page": "279–282",
+        "pdf_page": "288–291"
+      },
+      "tags": [
+        "Efeitos ambientais, águas rasas e interações",
+        "Águas rasas",
+        "águas rasas",
+        "manobrabilidade",
+        "pna-v3",
+        "pna-v3::ch9-s13",
+        "aguas-rasas"
+      ],
+      "taxonomy": {
+        "subject_id": "I",
+        "subject_slug": "manobrabilidade",
+        "bibliography_id": "pna-v3",
+        "chapter_id": "pna-v3::ch9-s13",
+        "topic_id": "I-pna-v3-ch9-s13-5-41-aguas-rasas",
+        "subtopic_id": null
+      },
+      "tracking": {
+        "subject_slug": "manobrabilidade",
+        "work": {
+          "id": "pna-v3",
+          "title": "LEWIS — Principles of Naval Architecture, Volume III",
+          "author": "LEWIS, Edward V."
+        },
+        "chapter": {
+          "id": "pna-v3::ch9-s13",
+          "number": "ch9-s13",
+          "title": "Chapter IX — Section 13: Vessel Waterway Interactions",
+          "label": "Chapter IX — Section 13: Vessel Waterway Interactions"
+        },
+        "section": "Chapter IX — Section 13: Vessel Waterway Interactions",
+        "module": "5. Efeitos ambientais, águas rasas e interações",
+        "topic": {
+          "id": "I-pna-v3-ch9-s13-5-41-aguas-rasas",
+          "title": "Águas rasas"
+        }
+      },
+      "provenance": {
+        "method": "individual-source-audit",
+        "rewrite_reason": "replace-template-repetition-with-distinct-source-grounded-construct",
+        "source_audit": {
+          "audit_id": "PSCPP-MAN-140",
+          "reviewed_on": "2026-12-10",
+          "baseline_main_sha": "b3db0c3ddda46c7deb87ae239a0ef33f848c8341",
+          "canonical_blob_sha": "7d91a960b5901e1595e723d0382ddd3693616a62",
+          "prior_served_layer": "canonical",
+          "primary_source": {
+            "author": "LEWIS, Edward V. (editor)",
+            "title": "Principles of Naval Architecture, Volume III",
+            "edition": "Second Revision, First Printing, November 1989",
+            "locator": "Chapter IX §§13.1–13.2 — General; Shallow-Water Effects, printed pp.279–282 (PDF pp.288–291)",
+            "printed_page": "279–282",
+            "pdf_page": "288–291"
+          },
+          "fields_reviewed": [
+            "question",
+            "options A-E",
+            "correct_answer",
+            "explanation",
+            "source edition and locator",
+            "style",
+            "taxonomy consistency",
+            "catalog mapping",
+            "served layer",
+            "related duplicate candidates",
+            "single-answer logic"
+          ],
+          "source_evidence": "§13.1 define shallow water pela razão profundidade/calado ≤3; §13.2 relata mudanças em forças laterais/momentos e aumento do diâmetro de giro, incluindo Dw/T=1,2.",
+          "related_ids_checked": [
+            "MAN-2661",
+            "MAN-1581",
+            "MAN-2121",
+            "MAN-1905",
+            "MAN-1689"
+          ],
+          "result": "reviewed-and-corrected"
+        }
+      }
+    },
+    {
+      "id": "MAN-1042",
+      "subject": "Manobrabilidade do Navio",
+      "module": "5. Efeitos ambientais, águas rasas e interações",
+      "topic_code": "5.42",
+      "topic": "Squat",
+      "difficulty": "Médio",
+      "style": "Conceitual",
+      "question": "Na terminologia adotada por Lewis para águas rasas e restritas, qual descrição distingue corretamente squat de sinkage e trim?",
+      "options": [
+        {
+          "key": "A",
+          "text": "Squat é apenas o afundamento vertical do centro de gravidade; a rotação longitudinal do navio é uma resposta independente e não integra o fenômeno."
+        },
+        {
+          "key": "B",
+          "text": "Squat é o movimento resultante associado ao sinkage e ao trim; Lewis define sinkage como deslocamento vertical para baixo do centro de gravidade e trim como rotação longitudinal, observando que seu sinal pode variar conforme a condição."
+        },
+        {
+          "key": "C",
+          "text": "Squat é a diferença entre o calado estático e a altura significativa das ondas, sem relação com a rotação longitudinal do navio."
+        },
+        {
+          "key": "D",
+          "text": "Squat designa somente a rotação de proa para baixo; qualquer deslocamento vertical do centro de gravidade deve ser classificado como balanço."
+        },
+        {
+          "key": "E",
+          "text": "Squat é o aumento da folga sob a quilha causado pela aceleração do navio em água rasa, enquanto sinkage representa a redução da velocidade."
+        }
+      ],
+      "correct_answer": "B",
+      "explanation": "Na §13.5, Lewis define sinkage como deslocamento vertical para baixo do centro de gravidade e trim como rotação do navio em torno desse centro; squat é o movimento resultante devido a sinkage e trim. O texto ressalva que o trim pode ser negativo (proa para baixo) em certas operações de baixa velocidade em água rasa. B preserva a distinção sem impor um único sinal; A omite a parcela rotacional; C introduz ondas; D confunde trim com balanço e fixa indevidamente o sentido; E inverte o efeito sobre a folga sob a quilha.",
+      "source": {
+        "author": "LEWIS, Edward V. (editor)",
+        "title": "Principles of Naval Architecture, Volume III",
+        "edition": "Second Revision, First Printing, November 1989",
+        "locator": "Chapter IX §13.5 — Sinkage and Trim, printed p.290 (PDF p.299)",
+        "printed_page": "290",
+        "pdf_page": "299"
+      },
+      "tags": [
+        "Efeitos ambientais, águas rasas e interações",
+        "Squat",
+        "squat",
+        "manobrabilidade",
+        "pna-v3",
+        "pna-v3::ch9-s13"
+      ],
+      "taxonomy": {
+        "subject_id": "I",
+        "subject_slug": "manobrabilidade",
+        "bibliography_id": "pna-v3",
+        "chapter_id": "pna-v3::ch9-s13",
+        "topic_id": "I-pna-v3-ch9-s13-5-42-squat",
+        "subtopic_id": null
+      },
+      "tracking": {
+        "subject_slug": "manobrabilidade",
+        "work": {
+          "id": "pna-v3",
+          "title": "LEWIS — Principles of Naval Architecture, Volume III",
+          "author": "LEWIS, Edward V."
+        },
+        "chapter": {
+          "id": "pna-v3::ch9-s13",
+          "number": "ch9-s13",
+          "title": "Chapter IX — Section 13: Vessel Waterway Interactions",
+          "label": "Chapter IX — Section 13: Vessel Waterway Interactions"
+        },
+        "section": "Chapter IX — Section 13: Vessel Waterway Interactions",
+        "module": "5. Efeitos ambientais, águas rasas e interações",
+        "topic": {
+          "id": "I-pna-v3-ch9-s13-5-42-squat",
+          "title": "Squat"
+        }
+      },
+      "provenance": {
+        "method": "individual-source-audit",
+        "rewrite_reason": "replace-template-repetition-with-distinct-source-grounded-construct",
+        "source_audit": {
+          "audit_id": "PSCPP-MAN-140",
+          "reviewed_on": "2026-12-10",
+          "baseline_main_sha": "b3db0c3ddda46c7deb87ae239a0ef33f848c8341",
+          "canonical_blob_sha": "7d91a960b5901e1595e723d0382ddd3693616a62",
+          "prior_served_layer": "canonical",
+          "primary_source": {
+            "author": "LEWIS, Edward V. (editor)",
+            "title": "Principles of Naval Architecture, Volume III",
+            "edition": "Second Revision, First Printing, November 1989",
+            "locator": "Chapter IX §13.5 — Sinkage and Trim, printed p.290 (PDF p.299)",
+            "printed_page": "290",
+            "pdf_page": "299"
+          },
+          "fields_reviewed": [
+            "question",
+            "options A-E",
+            "correct_answer",
+            "explanation",
+            "source edition and locator",
+            "style",
+            "taxonomy consistency",
+            "catalog mapping",
+            "served layer",
+            "related duplicate candidates",
+            "single-answer logic"
+          ],
+          "source_evidence": "§13.5 define sinkage como deslocamento vertical descendente do CG, trim como rotação em torno do CG e squat como movimento resultante de sinkage e trim; registra que trim pode ser negativo em certas condições.",
+          "related_ids_checked": [
+            "MAN-2662",
+            "MAN-1906",
+            "MAN-1582",
+            "MAN-3310",
+            "MAN-1690"
+          ],
+          "result": "reviewed-and-corrected"
+        }
+      }
+    },
+    {
+      "id": "MAN-1043",
+      "subject": "Manobrabilidade do Navio",
+      "module": "5. Efeitos ambientais, águas rasas e interações",
+      "topic_code": "5.43",
+      "topic": "Efeito de banco",
+      "difficulty": "Médio",
+      "style": "Aplicada",
+      "question": "Um navio navega em um canal de seção constante, com o eixo longitudinal paralelo ao eixo do canal, mas deslocado para perto de uma das margens. Segundo o modelo descrito por Lewis, qual combinação de efeitos hidrodinâmicos tende a ocorrer?",
+      "options": [
+        {
+          "key": "A",
+          "text": "A maior velocidade do escoamento no vão junto à margem próxima produz força que afasta o navio dessa margem e momento que leva a proa em sua direção."
+        },
+        {
+          "key": "B",
+          "text": "A simetria do casco elimina força lateral e momento de guinada sempre que o eixo do navio permanece paralelo ao eixo do canal, mesmo quando há deslocamento lateral."
+        },
+        {
+          "key": "C",
+          "text": "A maior velocidade do escoamento entre o casco e a margem próxima, em comparação com o lado oposto, produz força que atrai o navio para a margem próxima e momento que tende a levar a proa para a margem distante."
+        },
+        {
+          "key": "D",
+          "text": "A assimetria do escoamento produz somente afundamento vertical; forças laterais e momentos de guinada surgem apenas quando o navio toca fisicamente a margem."
+        },
+        {
+          "key": "E",
+          "text": "O efeito depende exclusivamente da diferença de velocidade entre navio e propulsor; a posição transversal em relação à margem não altera as derivadas hidrodinâmicas."
+        }
+      ],
+      "correct_answer": "C",
+      "explanation": "Na §13.3, Lewis considera o navio deslocado lateralmente em relação ao centro do canal. O escoamento acelera no vão entre casco e parede próxima e diminui no lado oposto; a assimetria gera força que atrai o navio para a parede próxima e momento que tende a girar a proa para a parede distante. A intensidade aumenta quando a largura do canal diminui. C descreve a combinação; A inverte os sentidos; B confunde alinhamento paralelo com posição centralizada; D elimina incorretamente forças laterais e momentos; E ignora a posição transversal.",
+      "source": {
+        "author": "LEWIS, Edward V. (editor)",
+        "title": "Principles of Naval Architecture, Volume III",
+        "edition": "Second Revision, First Printing, November 1989",
+        "locator": "Chapter IX §13.3 — Effects of Narrow Channels, printed pp.282–284 (PDF pp.291–293)",
+        "printed_page": "282–284",
+        "pdf_page": "291–293"
+      },
+      "tags": [
+        "Efeitos ambientais, águas rasas e interações",
+        "Efeito de banco",
+        "efeito de banco",
+        "manobrabilidade",
+        "pna-v3",
+        "pna-v3::ch9-s13",
+        "efeito-de-banco"
+      ],
+      "taxonomy": {
+        "subject_id": "I",
+        "subject_slug": "manobrabilidade",
+        "bibliography_id": "pna-v3",
+        "chapter_id": "pna-v3::ch9-s13",
+        "topic_id": "I-pna-v3-ch9-s13-5-43-efeito-de-banco",
+        "subtopic_id": null
+      },
+      "tracking": {
+        "subject_slug": "manobrabilidade",
+        "work": {
+          "id": "pna-v3",
+          "title": "LEWIS — Principles of Naval Architecture, Volume III",
+          "author": "LEWIS, Edward V."
+        },
+        "chapter": {
+          "id": "pna-v3::ch9-s13",
+          "number": "ch9-s13",
+          "title": "Chapter IX — Section 13: Vessel Waterway Interactions",
+          "label": "Chapter IX — Section 13: Vessel Waterway Interactions"
+        },
+        "section": "Chapter IX — Section 13: Vessel Waterway Interactions",
+        "module": "5. Efeitos ambientais, águas rasas e interações",
+        "topic": {
+          "id": "I-pna-v3-ch9-s13-5-43-efeito-de-banco",
+          "title": "Efeito de banco"
+        }
+      },
+      "provenance": {
+        "method": "individual-source-audit",
+        "rewrite_reason": "replace-template-repetition-with-distinct-source-grounded-construct",
+        "source_audit": {
+          "audit_id": "PSCPP-MAN-140",
+          "reviewed_on": "2026-12-10",
+          "baseline_main_sha": "b3db0c3ddda46c7deb87ae239a0ef33f848c8341",
+          "canonical_blob_sha": "7d91a960b5901e1595e723d0382ddd3693616a62",
+          "prior_served_layer": "canonical",
+          "primary_source": {
+            "author": "LEWIS, Edward V. (editor)",
+            "title": "Principles of Naval Architecture, Volume III",
+            "edition": "Second Revision, First Printing, November 1989",
+            "locator": "Chapter IX §13.3 — Effects of Narrow Channels, printed pp.282–284 (PDF pp.291–293)",
+            "printed_page": "282–284",
+            "pdf_page": "291–293"
+          },
+          "fields_reviewed": [
+            "question",
+            "options A-E",
+            "correct_answer",
+            "explanation",
+            "source edition and locator",
+            "style",
+            "taxonomy consistency",
+            "catalog mapping",
+            "served layer",
+            "related duplicate candidates",
+            "single-answer logic"
+          ],
+          "source_evidence": "§13.3 descreve maior velocidade entre casco e parede próxima, força de atração para essa parede e momento que tende a levar a proa para a parede distante; as derivadas aumentam quando a largura do canal diminui.",
+          "related_ids_checked": [
+            "MAN-2663",
+            "MAN-1583",
+            "MAN-2123",
+            "MAN-2339",
+            "MAN-3203"
+          ],
+          "result": "reviewed-and-corrected"
+        }
+      }
+    },
+    {
+      "id": "MAN-1044",
+      "subject": "Manobrabilidade do Navio",
+      "module": "5. Efeitos ambientais, águas rasas e interações",
+      "topic_code": "5.44",
+      "topic": "Interação navio-navio",
+      "difficulty": "Difícil",
+      "style": "Conceitual",
+      "question": "Durante a ultrapassagem entre dois navios em rumos aproximadamente paralelos, quais variáveis Lewis identifica como determinantes das forças e dos momentos de interação entre as embarcações?",
+      "options": [
+        {
+          "key": "A",
+          "text": "Somente a distância transversal entre os cascos; a posição longitudinal relativa não altera a interação quando os rumos são paralelos."
+        },
+        {
+          "key": "B",
+          "text": "Apenas a diferença entre as velocidades; navios com velocidades iguais não produzem forças nem momentos de interação."
+        },
+        {
+          "key": "C",
+          "text": "Somente o deslocamento do navio ultrapassado; ângulos de guinada e dimensões relativas não participam do fenômeno."
+        },
+        {
+          "key": "D",
+          "text": "As separações longitudinal e transversal, os ângulos de guinada e os tamanhos relativos dos navios; por isso, forças laterais e momentos podem variar ao longo da ultrapassagem."
+        },
+        {
+          "key": "E",
+          "text": "A interação deixa de existir quando os navios mantêm trajetórias paralelas, pois o escoamento ao redor de cada casco permanece independente."
+        }
+      ],
+      "correct_answer": "D",
+      "explanation": "Na §13.4, Lewis distingue a interação com uma fronteira de canal da interação entre dois navios. No segundo caso, as forças dependem também da separação longitudinal x0, além da separação lateral y0, dos ângulos de guinada e dos tamanhos relativos. A posição longitudinal muda durante encontro ou ultrapassagem, de modo que forças laterais e momentos variam mesmo em trajetórias aproximadamente paralelas. D corresponde ao conjunto de variáveis indicado; A, B e C omitem variáveis; E nega a interação descrita.",
+      "source": {
+        "author": "LEWIS, Edward V. (editor)",
+        "title": "Principles of Naval Architecture, Volume III",
+        "edition": "Second Revision, First Printing, November 1989",
+        "locator": "Chapter IX §13.4 — Interaction Between Two Vessels, printed pp.287–289 (PDF pp.296–298)",
+        "printed_page": "287–289",
+        "pdf_page": "296–298"
+      },
+      "tags": [
+        "Efeitos ambientais, águas rasas e interações",
+        "Interação navio-navio",
+        "interação navio-navio",
+        "manobrabilidade",
+        "pna-v3",
+        "pna-v3::ch9-s13",
+        "interacao-navio-navio"
+      ],
+      "taxonomy": {
+        "subject_id": "I",
+        "subject_slug": "manobrabilidade",
+        "bibliography_id": "pna-v3",
+        "chapter_id": "pna-v3::ch9-s13",
+        "topic_id": "I-pna-v3-ch9-s13-5-44-interacao-navio-navio",
+        "subtopic_id": null
+      },
+      "tracking": {
+        "subject_slug": "manobrabilidade",
+        "work": {
+          "id": "pna-v3",
+          "title": "LEWIS — Principles of Naval Architecture, Volume III",
+          "author": "LEWIS, Edward V."
+        },
+        "chapter": {
+          "id": "pna-v3::ch9-s13",
+          "number": "ch9-s13",
+          "title": "Chapter IX — Section 13: Vessel Waterway Interactions",
+          "label": "Chapter IX — Section 13: Vessel Waterway Interactions"
+        },
+        "section": "Chapter IX — Section 13: Vessel Waterway Interactions",
+        "module": "5. Efeitos ambientais, águas rasas e interações",
+        "topic": {
+          "id": "I-pna-v3-ch9-s13-5-44-interacao-navio-navio",
+          "title": "Interação navio-navio"
+        }
+      },
+      "provenance": {
+        "method": "individual-source-audit",
+        "rewrite_reason": "replace-template-repetition-with-distinct-source-grounded-construct",
+        "source_audit": {
+          "audit_id": "PSCPP-MAN-140",
+          "reviewed_on": "2026-12-10",
+          "baseline_main_sha": "b3db0c3ddda46c7deb87ae239a0ef33f848c8341",
+          "canonical_blob_sha": "7d91a960b5901e1595e723d0382ddd3693616a62",
+          "prior_served_layer": "canonical",
+          "primary_source": {
+            "author": "LEWIS, Edward V. (editor)",
+            "title": "Principles of Naval Architecture, Volume III",
+            "edition": "Second Revision, First Printing, November 1989",
+            "locator": "Chapter IX §13.4 — Interaction Between Two Vessels, printed pp.287–289 (PDF pp.296–298)",
+            "printed_page": "287–289",
+            "pdf_page": "296–298"
+          },
+          "fields_reviewed": [
+            "question",
+            "options A-E",
+            "correct_answer",
+            "explanation",
+            "source edition and locator",
+            "style",
+            "taxonomy consistency",
+            "catalog mapping",
+            "served layer",
+            "related duplicate candidates",
+            "single-answer logic"
+          ],
+          "source_evidence": "§13.4 afirma que, entre dois navios, as forças dependem de x0 e y0, ângulos de guinada e dimensões relativas; inclui encontros, ultrapassagens e passagem por navio parado.",
+          "related_ids_checked": [
+            "MAN-1692",
+            "MAN-2664",
+            "MAN-1584",
+            "MAN-1908",
+            "MAN-2124"
+          ],
+          "result": "reviewed-and-corrected"
+        }
+      }
+    },
+    {
+      "id": "MAN-1045",
+      "subject": "Manobrabilidade do Navio",
+      "module": "5. Efeitos ambientais, águas rasas e interações",
+      "topic_code": "5.45",
+      "topic": "Canal restrito",
+      "difficulty": "Fácil",
+      "style": "Normativa",
+      "question": "Qual situação se enquadra na definição de restricted waters adotada por Lewis para a análise da manobrabilidade?",
+      "options": [
+        {
+          "key": "A",
+          "text": "Qualquer área em que a razão profundidade/calado seja superior a 3, ainda que não haja limitação lateral ou obstáculos à navegação."
+        },
+        {
+          "key": "B",
+          "text": "Somente rios com corrente transversal permanente, independentemente da geometria das margens ou das estruturas existentes."
+        },
+        {
+          "key": "C",
+          "text": "Apenas canais cuja largura seja menor que a boca do navio; margens verticais, quebra-mares e píeres não alteram essa classificação."
+        },
+        {
+          "key": "D",
+          "text": "Toda área em que o navio precise reduzir a velocidade por decisão operacional, mesmo que as características hidrodinâmicas permaneçam equivalentes às de águas irrestritas."
+        },
+        {
+          "key": "E",
+          "text": "Canais estreitos ou canais artificiais, vias com margens verticais ou salientes e áreas com píeres ou quebra-mares quando esses elementos modificam substancialmente as características ou exigências de manobra."
+        }
+      ],
+      "correct_answer": "E",
+      "explanation": "Na §13.1, Lewis define restricted waters por exemplos geométricos e operacionais: canais estreitos ou artificiais, vias com margens verticais ou salientes e áreas com píeres e quebra-mares que introduzam mudança substancial nas características ou exigências de manobra. A definição não se reduz ao critério profundidade/calado de shallow water, a uma largura única ou à presença de corrente. E corresponde ao recorte; A confunde água profunda com restrição lateral; B restringe a definição a rios com corrente; C exclui estruturas expressamente citadas; D transforma uma decisão operacional isolada em critério definidor.",
+      "source": {
+        "author": "LEWIS, Edward V. (editor)",
+        "title": "Principles of Naval Architecture, Volume III",
+        "edition": "Second Revision, First Printing, November 1989",
+        "locator": "Chapter IX §13.1 — General, printed p.279 (PDF p.288)",
+        "printed_page": "279",
+        "pdf_page": "288"
+      },
+      "tags": [
+        "Efeitos ambientais, águas rasas e interações",
+        "Canal restrito",
+        "canal restrito",
+        "manobrabilidade",
+        "pna-v3",
+        "pna-v3::ch9-s13",
+        "canal-restrito"
+      ],
+      "taxonomy": {
+        "subject_id": "I",
+        "subject_slug": "manobrabilidade",
+        "bibliography_id": "pna-v3",
+        "chapter_id": "pna-v3::ch9-s13",
+        "topic_id": "I-pna-v3-ch9-s13-5-45-canal-restrito",
+        "subtopic_id": null
+      },
+      "tracking": {
+        "subject_slug": "manobrabilidade",
+        "work": {
+          "id": "pna-v3",
+          "title": "LEWIS — Principles of Naval Architecture, Volume III",
+          "author": "LEWIS, Edward V."
+        },
+        "chapter": {
+          "id": "pna-v3::ch9-s13",
+          "number": "ch9-s13",
+          "title": "Chapter IX — Section 13: Vessel Waterway Interactions",
+          "label": "Chapter IX — Section 13: Vessel Waterway Interactions"
+        },
+        "section": "Chapter IX — Section 13: Vessel Waterway Interactions",
+        "module": "5. Efeitos ambientais, águas rasas e interações",
+        "topic": {
+          "id": "I-pna-v3-ch9-s13-5-45-canal-restrito",
+          "title": "Canal restrito"
+        }
+      },
+      "provenance": {
+        "method": "individual-source-audit",
+        "rewrite_reason": "replace-template-repetition-with-distinct-source-grounded-construct",
+        "source_audit": {
+          "audit_id": "PSCPP-MAN-140",
+          "reviewed_on": "2026-12-10",
+          "baseline_main_sha": "b3db0c3ddda46c7deb87ae239a0ef33f848c8341",
+          "canonical_blob_sha": "7d91a960b5901e1595e723d0382ddd3693616a62",
+          "prior_served_layer": "canonical",
+          "primary_source": {
+            "author": "LEWIS, Edward V. (editor)",
+            "title": "Principles of Naval Architecture, Volume III",
+            "edition": "Second Revision, First Printing, November 1989",
+            "locator": "Chapter IX §13.1 — General, printed p.279 (PDF p.288)",
+            "printed_page": "279",
+            "pdf_page": "288"
+          },
+          "fields_reviewed": [
+            "question",
+            "options A-E",
+            "correct_answer",
+            "explanation",
+            "source edition and locator",
+            "style",
+            "taxonomy consistency",
+            "catalog mapping",
+            "served layer",
+            "related duplicate candidates",
+            "single-answer logic"
+          ],
+          "source_evidence": "§13.1 define restricted waters como canais estreitos/canais, vias com margens verticais ou salientes, ou áreas com píeres/quebra-mares que alterem substancialmente a manobrabilidade ou seus requisitos.",
+          "related_ids_checked": [
+            "MAN-2665",
+            "MAN-1585",
+            "MAN-3205",
+            "MAN-2341",
+            "MAN-2125"
+          ],
+          "result": "reviewed-and-corrected"
+        }
+      }
+    }
+  ]
+}
