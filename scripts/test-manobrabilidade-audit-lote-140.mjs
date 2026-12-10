@@ -47,8 +47,8 @@ for (const [id,key,workId,chapterId] of expected) {
   assert.equal(taxonomy.section, q.source.locator);
   assert.ok(questionMatchesFilters(q, {work_id:workId,chapter_id:chapterId}, "manobrabilidade"), `Filtro de obra/capítulo falhou: ${id}`);
   const exactStemDuplicates = canonical.questions.filter(other => other.id !== id &&
-    String(other.question||"").trim().replace(/\\s+/g," ").toLocaleLowerCase("pt-BR") ===
-    String(q.question||"").trim().replace(/\\s+/g," ").toLocaleLowerCase("pt-BR"));
+    String(other.question||"").trim().replace(/\s+/g," ").toLocaleLowerCase("pt-BR") ===
+    String(q.question||"").trim().replace(/\s+/g," ").toLocaleLowerCase("pt-BR"));
   assert.equal(exactStemDuplicates.length, 0, `Enunciado duplicado exato: ${id}`);
 }
 console.log("MAN-1634–1643: 10 questões ativas, IDs/gabaritos/taxonomia preservados; localizadores e filtros servidos; sem duplicidade exata de enunciado.");
