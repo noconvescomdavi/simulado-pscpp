@@ -1,5 +1,6 @@
 import assert from "node:assert/strict";
 import canonical from "../data/questions/manobrabilidade.json";
+import auditLote from "../data/question-restorations/manobrabilidade-audit-lote-140.json";
 import { collectActiveQuestionBanks } from "../lib/question-banks-source.js";
 import { questionMatchesFilters, questionTaxonomy } from "../lib/question-filters.js";
 
@@ -16,6 +17,7 @@ const expected = [
   ["MAN-1643","C","msc1228","msc1228::s3"],
 ];
 const ids = new Set(expected.map(([id]) => id));
+const authored = new Map(auditLote.questions.map(q => [q.id,q]));
 const active = collectActiveQuestionBanks().manobrabilidade;
 assert.ok(active, "Banco Manobrabilidade não foi montado");
 const served = active.questions.filter(q => ids.has(q.id));
@@ -28,6 +30,9 @@ for (const [id,key,workId,chapterId] of expected) {
   assert.ok(q && original, `Questão ausente: ${id}`);
   assert.equal(q.correct_answer, key, `Gabarito alterado: ${id}`);
   assert.equal(q.correct_answer, original.correct_answer, `Gabarito diverge do canônico: ${id}`);
+  assert.equal(q.question, authored.get(id).question, `Enunciado servido diverge do override: ${id}`);
+  assert.deepEqual(q.options, authored.get(id).options, `Alternativas servidas divergem do override: ${id}`);
+  assert.equal(q.explanation, authored.get(id).explanation, `Justificativa servida diverge do override: ${id}`);
   assert.equal(q.module, original.module, `Módulo alterado: ${id}`);
   assert.equal(q.topic_code, original.topic_code, `topic_code alterado: ${id}`);
   assert.equal(q.taxonomy.topic_id, original.taxonomy.topic_id, `topic_id alterado: ${id}`);
