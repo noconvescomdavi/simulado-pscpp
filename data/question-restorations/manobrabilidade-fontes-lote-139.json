@@ -1,0 +1,692 @@
+{
+  "audit": {
+    "batch": "Manobrabilidade lote 139 — MAN-1036–MAN-1040",
+    "audit_id": "PSCPP-MAN-139",
+    "reviewed_on": "2026-12-10",
+    "baseline_main_sha": "b3db0c3ddda46c7deb87ae239a0ef33f848c8341",
+    "canonical_bank_path": "data/questions/manobrabilidade.json",
+    "canonical_bank_blob_sha": "7d91a960b5901e1595e723d0382ddd3693616a62",
+    "restoration_loader_path": "lib/question-restorations.js",
+    "restoration_loader_blob_sha": "a337a1ae264aec158c7e7926e7f331070b40e4a4",
+    "source_files": [
+      {
+        "title": "IMO Resolution MSC.137(76) — Standards for Ship Manoeuvrability",
+        "edition": "adopted 4 December 2002",
+        "checked_locators": [
+          "Annex 6 §§4.2.10–4.2.11 and §5.3.4, printed/PDF pp.4–5",
+          "Annex 6 §§5.1–5.2, printed/PDF pp.4–5"
+        ],
+        "url": "https://navcen.uscg.gov/sites/default/files/pdf/marcomms/imo/msc_resolutions/Resolution%20MSC.137%2876%29.pdf"
+      },
+      {
+        "title": "Lewis — Principles of Naval Architecture, Volume III",
+        "edition": "Second Revision, 1988",
+        "filename": "Lewis E.V. Principles of Naval Architecture Second Revision. Volume III, 1988.pdf",
+        "library_file_id": "file_00000000cc94820e96e089a66666040b",
+        "checked_locators": [
+          "Chapter IX §10.1, printed p.251 (PDF p.260)",
+          "Chapter IX §12.2, printed pp.269–271 (PDF pp.278–280)",
+          "Chapter IX §12.3, printed pp.271–272 (PDF pp.280–281)"
+        ]
+      }
+    ],
+    "records": [
+      {
+        "id": "MAN-1036",
+        "answer_before": "A",
+        "answer_after": "A",
+        "prior_served_layer": "canonical",
+        "served_layer_after": "data/question-restorations/manobrabilidade-fontes-lote-139.json",
+        "primary_locator": "Annex 6, §§4.2.10–4.2.11 and §5.3.4; printed pp.4–5 (PDF pp.4–5).",
+        "result": "reviewed-and-corrected",
+        "source_evidence": "A MSC.137(76), Annex 6, §4.2.10 define o full astern stopping test como a determinação do track reach desde a ordem de toda força a ré até a parada do navio na água. O §4.2.11 mede essa distância ao longo da trajetória do ponto médio do navio, desde a posição da ordem até a posição de parada. O critério de aceitação correspondente aparece no §5.3.4; não se trata de tempo de parada nem de distância sobre o fundo."
+      },
+      {
+        "id": "MAN-1037",
+        "answer_before": "B",
+        "answer_after": "B",
+        "prior_served_layer": "canonical",
+        "served_layer_after": "data/question-restorations/manobrabilidade-fontes-lote-139.json",
+        "primary_locator": "Chapter IX, §10.1 — Introduction, printed p.251 (PDF p.260).",
+        "result": "reviewed-and-corrected",
+        "source_evidence": "Lewis distingue o movimento de backing — aceleração do navio a partir do repouso até uma velocidade ou distância a ré — do termo backing propeller, que descreve o hélice com pás operando em ângulo de ataque negativo e produzindo empuxo a ré. A seção também observa que a rotação do hélice pode gerar tendência de guinada da popa, cuja direção depende do sentido de rotação. Os dois conceitos não são sinônimos."
+      },
+      {
+        "id": "MAN-1038",
+        "answer_before": "C",
+        "answer_after": "C",
+        "prior_served_layer": "canonical",
+        "served_layer_after": "data/question-restorations/manobrabilidade-fontes-lote-139.json",
+        "primary_locator": "Annex 6, §§5.1–5.2; printed pp.4–5 (PDF pp.4–5).",
+        "result": "reviewed-and-corrected",
+        "source_evidence": "A MSC.137(76), Annex 6, §5.2 exige que as provas sejam conduzidas para ambos os bordos, em águas profundas e irrestritas, ambiente calmo, condição de plena carga correspondente ao calado da linha de carga de verão, quilha nivelada e aproximação estabilizada à velocidade de teste. O §5.1 também limita o uso de auxílios de manobra que não estejam continuamente disponíveis na operação normal."
+      },
+      {
+        "id": "MAN-1039",
+        "answer_before": "D",
+        "answer_after": "D",
+        "prior_served_layer": "canonical",
+        "served_layer_after": "data/question-restorations/manobrabilidade-fontes-lote-139.json",
+        "primary_locator": "Chapter IX, §12.2 — Dynamic Behavior in Wind, printed pp.269–271 (PDF pp.278–280), equations (107)–(113).",
+        "result": "reviewed-and-corrected",
+        "source_evidence": "Na seção 12.2, Lewis introduz as forças aerodinâmicas longitudinais e transversais e o momento de guinada. As expressões utilizam as componentes longitudinal e transversal da velocidade do vento relativa ao navio, as projeções máximas das áreas aerodinâmicas e a coordenada longitudinal do centro da força transversal em relação à meia-nau. Assim, vento relativo, geometria exposta e braço de aplicação são necessários para representar as cargas e o momento."
+      },
+      {
+        "id": "MAN-1040",
+        "answer_before": "E",
+        "answer_after": "E",
+        "prior_served_layer": "canonical",
+        "served_layer_after": "data/question-restorations/manobrabilidade-fontes-lote-139.json",
+        "primary_locator": "Chapter IX, §12.3 — Current Effects, printed pp.271–272 (PDF pp.280–281), equations (114)–(115).",
+        "result": "reviewed-and-corrected",
+        "source_evidence": "Lewis indica que os efeitos da corrente são tratados pela velocidade relativa entre o navio e a água, especialmente em simulações de manobra. Correntes oceânicas superficiais uniformes e modestas geralmente não dificultam a controlabilidade em mar aberto. Em águas restritas, correntes significativas e não uniformes — sobretudo em rios, canais e curvas — podem ser críticas: a navegação em baixa velocidade sobre o fundo pode resultar em velocidade relativa através da água pequena demais para desenvolver força adequada no leme e no casco."
+      }
+    ],
+    "preserved_invariants": [
+      "IDs MAN-1036–MAN-1040 preservados",
+      "gabaritos A/B/C/D/E preservados",
+      "module, topic_code, topic_id, difficulty e estados de atividade preservados",
+      "banco canônico não alterado",
+      "banco separado do Simulado PSCPP não alterado",
+      "nenhum dado de usuário ou Neon alterado",
+      "nenhuma questão em quarentena reativada"
+    ],
+    "static_validation": {
+      "ids_exact_and_unique": true,
+      "options_a_to_e_unique_texts": true,
+      "answer_exists": true,
+      "answer_preserved": true,
+      "source_locator_present": true
+    },
+    "next_lot": "MAN-1041–MAN-1045; permanecer em Manobrabilidade."
+  },
+  "questions": [
+    {
+      "id": "MAN-1036",
+      "subject": "Manobrabilidade do Navio",
+      "module": "4. Controlabilidade e padrões de manobrabilidade",
+      "topic_code": "4.36",
+      "topic": "Parada crash stop",
+      "difficulty": "Difícil",
+      "style": "Normativa",
+      "question": "No ensaio de parada com ordem de máquina a toda força a ré (full astern stopping test), qual grandeza é determinada e entre quais instantes ela é medida?",
+      "options": [
+        {
+          "key": "A",
+          "text": "A distância ao longo da trajetória do ponto médio do navio, desde a posição em que é dada a ordem de toda força a ré até a posição em que o navio para na água."
+        },
+        {
+          "key": "B",
+          "text": "A distância longitudinal desde o instante em que a rotação do eixo começa a diminuir até o instante em que o hélice atinge rotação zero."
+        },
+        {
+          "key": "C",
+          "text": "O tempo entre a ordem de toda força a ré e o instante em que o navio atinge velocidade nula sobre o fundo, independentemente da corrente."
+        },
+        {
+          "key": "D",
+          "text": "A distância transversal entre a posição do centro de gravidade e o ponto em que o navio completa uma guinada de 180°."
+        },
+        {
+          "key": "E",
+          "text": "A distância percorrida somente durante a fase de aceleração do motor, excluindo a inércia do navio."
+        }
+      ],
+      "correct_answer": "A",
+      "explanation": "A MSC.137(76), Annex 6, §4.2.10 define o full astern stopping test como a determinação do track reach desde a ordem de toda força a ré até a parada do navio na água. O §4.2.11 mede essa distância ao longo da trajetória do ponto médio do navio, desde a posição da ordem até a posição de parada. O critério de aceitação correspondente aparece no §5.3.4; não se trata de tempo de parada nem de distância sobre o fundo.",
+      "source": {
+        "author": "INTERNATIONAL MARITIME ORGANIZATION (IMO)",
+        "title": "Standards for Ship Manoeuvrability",
+        "edition": "Resolution MSC.137(76), adopted 4 December 2002",
+        "locator": "Annex 6, §§4.2.10–4.2.11 and §5.3.4; printed pp.4–5 (PDF pp.4–5).",
+        "printed_page": "4–5",
+        "pdf_page": "4–5",
+        "url": "https://navcen.uscg.gov/sites/default/files/pdf/marcomms/imo/msc_resolutions/Resolution%20MSC.137%2876%29.pdf"
+      },
+      "tags": [
+        "manobrabilidade",
+        "msc137",
+        "msc137::annex6",
+        "full astern stopping test",
+        "track reach"
+      ],
+      "taxonomy": {
+        "subject_id": "I",
+        "subject_slug": "manobrabilidade",
+        "bibliography_id": "msc137",
+        "chapter_id": "msc137::annex6",
+        "topic_id": "I-msc137-annex6-4-36-parada-crash-stop",
+        "subtopic_id": null
+      },
+      "tracking": {
+        "subject_slug": "manobrabilidade",
+        "work": {
+          "id": "msc137",
+          "title": "IMO Resolution MSC.137(76) — Standards for Ship Manoeuvrability",
+          "author": "INTERNATIONAL MARITIME ORGANIZATION (IMO)"
+        },
+        "chapter": {
+          "id": "msc137::annex6",
+          "number": "annex6",
+          "title": "Annex 6 – Standards for Ship Manoeuvrability",
+          "label": "Annex 6 – Standards for Ship Manoeuvrability"
+        },
+        "section": "Annex 6 – Standards for Ship Manoeuvrability",
+        "module": "4. Controlabilidade e padrões de manobrabilidade",
+        "topic": {
+          "id": "I-msc137-annex6-4-36-parada-crash-stop",
+          "title": "Parada crash stop"
+        }
+      },
+      "provenance": {
+        "method": "individual-source-audit",
+        "rewrite_reason": "corrected-template-and-rebuilt-stem-options-explanation-and-specific-source-locator",
+        "source_audit": {
+          "audit_id": "PSCPP-MAN-139",
+          "reviewed_on": "2026-12-10",
+          "baseline_main_sha": "b3db0c3ddda46c7deb87ae239a0ef33f848c8341",
+          "canonical_blob_sha": "7d91a960b5901e1595e723d0382ddd3693616a62",
+          "prior_served_layer": "canonical",
+          "primary_source": {
+            "author": "INTERNATIONAL MARITIME ORGANIZATION (IMO)",
+            "title": "Standards for Ship Manoeuvrability",
+            "edition": "Resolution MSC.137(76), adopted 4 December 2002",
+            "locator": "Annex 6, §§4.2.10–4.2.11 and §5.3.4; printed pp.4–5 (PDF pp.4–5).",
+            "printed_page": "4–5",
+            "pdf_page": "4–5",
+            "url": "https://navcen.uscg.gov/sites/default/files/pdf/marcomms/imo/msc_resolutions/Resolution%20MSC.137%2876%29.pdf"
+          },
+          "fields_reviewed": [
+            "enunciado",
+            "alternativas A-E",
+            "gabarito",
+            "justificativa",
+            "obra",
+            "edição",
+            "capítulo",
+            "seção",
+            "página impressa",
+            "página PDF",
+            "taxonomia",
+            "tracking",
+            "resposta única",
+            "camada servida",
+            "estado de atividade"
+          ],
+          "result": "reviewed-and-corrected",
+          "source_evidence": "A MSC.137(76), Annex 6, §4.2.10 define o full astern stopping test como a determinação do track reach desde a ordem de toda força a ré até a parada do navio na água. O §4.2.11 mede essa distância ao longo da trajetória do ponto médio do navio, desde a posição da ordem até a posição de parada. O critério de aceitação correspondente aparece no §5.3.4; não se trata de tempo de parada nem de distância sobre o fundo."
+        }
+      }
+    },
+    {
+      "id": "MAN-1037",
+      "subject": "Manobrabilidade do Navio",
+      "module": "4. Controlabilidade e padrões de manobrabilidade",
+      "topic_code": "4.37",
+      "topic": "Movimento a ré",
+      "difficulty": "Fácil",
+      "style": "Normativa",
+      "question": "Na terminologia de Lewis, qual distinção descreve corretamente o movimento de um navio a ré e o chamado propulsor a ré (backing propeller)?",
+      "options": [
+        {
+          "key": "A",
+          "text": "O movimento do navio a ré é a rotação das pás com ângulo de ataque negativo; o propulsor a ré é o deslocamento do casco desde o repouso."
+        },
+        {
+          "key": "B",
+          "text": "O movimento do navio a ré é a aceleração do navio desde o repouso até uma velocidade ou distância a ré; propulsor a ré designa o hélice cujas pás operam com ângulo de ataque negativo, produzindo empuxo a ré."
+        },
+        {
+          "key": "C",
+          "text": "Os dois termos designam exclusivamente a reversão do sentido de rotação do motor, sem considerar o deslocamento do casco ou o ângulo de ataque das pás."
+        },
+        {
+          "key": "D",
+          "text": "O movimento do navio a ré começa apenas depois que o navio atinge velocidade constante; propulsor a ré é qualquer hélice com passo controlável."
+        },
+        {
+          "key": "E",
+          "text": "O movimento do navio a ré é uma desaceleração avante até velocidade zero; propulsor a ré é o hélice travado que aumenta a resistência do casco."
+        }
+      ],
+      "correct_answer": "B",
+      "explanation": "Lewis distingue o movimento de backing — aceleração do navio a partir do repouso até uma velocidade ou distância a ré — do termo backing propeller, que descreve o hélice com pás operando em ângulo de ataque negativo e produzindo empuxo a ré. A seção também observa que a rotação do hélice pode gerar tendência de guinada da popa, cuja direção depende do sentido de rotação. Os dois conceitos não são sinônimos.",
+      "source": {
+        "author": "LEWIS, Edward V.",
+        "title": "Principles of Naval Architecture, Volume III",
+        "edition": "Second Revision, 1988",
+        "locator": "Chapter IX, §10.1 — Introduction, printed p.251 (PDF p.260).",
+        "printed_page": "251",
+        "pdf_page": "260",
+        "filename": "Lewis E.V. Principles of Naval Architecture Second Revision. Volume III, 1988.pdf"
+      },
+      "tags": [
+        "manobrabilidade",
+        "pna-v3",
+        "pna-v3::ch9-s10",
+        "backing",
+        "backing propeller"
+      ],
+      "taxonomy": {
+        "subject_id": "I",
+        "subject_slug": "manobrabilidade",
+        "bibliography_id": "pna-v3",
+        "chapter_id": "pna-v3::ch9-s10",
+        "topic_id": "I-msc137-annex6-4-37-movimento-a-re",
+        "subtopic_id": null
+      },
+      "tracking": {
+        "subject_slug": "manobrabilidade",
+        "work": {
+          "id": "pna-v3",
+          "title": "LEWIS — Principles of Naval Architecture, Volume III",
+          "author": "LEWIS, Edward V."
+        },
+        "chapter": {
+          "id": "pna-v3::ch9-s10",
+          "number": "ch9-s10",
+          "title": "Chapter IX — Section 10: Accelerating, Stopping and Backing",
+          "label": "Chapter IX — Section 10: Accelerating, Stopping and Backing"
+        },
+        "section": "Chapter IX — Section 10: Accelerating, Stopping and Backing",
+        "module": "4. Controlabilidade e padrões de manobrabilidade",
+        "topic": {
+          "id": "I-msc137-annex6-4-37-movimento-a-re",
+          "title": "Movimento a ré"
+        }
+      },
+      "provenance": {
+        "method": "individual-source-audit",
+        "rewrite_reason": "corrected-template-and-rebuilt-stem-options-explanation-and-specific-source-locator",
+        "source_audit": {
+          "audit_id": "PSCPP-MAN-139",
+          "reviewed_on": "2026-12-10",
+          "baseline_main_sha": "b3db0c3ddda46c7deb87ae239a0ef33f848c8341",
+          "canonical_blob_sha": "7d91a960b5901e1595e723d0382ddd3693616a62",
+          "prior_served_layer": "canonical",
+          "primary_source": {
+            "author": "LEWIS, Edward V.",
+            "title": "Principles of Naval Architecture, Volume III",
+            "edition": "Second Revision, 1988",
+            "locator": "Chapter IX, §10.1 — Introduction, printed p.251 (PDF p.260).",
+            "printed_page": "251",
+            "pdf_page": "260",
+            "filename": "Lewis E.V. Principles of Naval Architecture Second Revision. Volume III, 1988.pdf"
+          },
+          "fields_reviewed": [
+            "enunciado",
+            "alternativas A-E",
+            "gabarito",
+            "justificativa",
+            "obra",
+            "edição",
+            "capítulo",
+            "seção",
+            "página impressa",
+            "página PDF",
+            "taxonomia",
+            "tracking",
+            "resposta única",
+            "camada servida",
+            "estado de atividade"
+          ],
+          "result": "reviewed-and-corrected",
+          "source_evidence": "Lewis distingue o movimento de backing — aceleração do navio a partir do repouso até uma velocidade ou distância a ré — do termo backing propeller, que descreve o hélice com pás operando em ângulo de ataque negativo e produzindo empuxo a ré. A seção também observa que a rotação do hélice pode gerar tendência de guinada da popa, cuja direção depende do sentido de rotação. Os dois conceitos não são sinônimos."
+        }
+      }
+    },
+    {
+      "id": "MAN-1038",
+      "subject": "Manobrabilidade do Navio",
+      "module": "4. Controlabilidade e padrões de manobrabilidade",
+      "topic_code": "4.38",
+      "topic": "Critérios IMO",
+      "difficulty": "Médio",
+      "style": "Normativa",
+      "question": "Para que os resultados de uma prova de manobrabilidade sejam comparáveis aos critérios da MSC.137(76), qual conjunto de condições de ensaio deve ser observado?",
+      "options": [
+        {
+          "key": "A",
+          "text": "Ensaios em qualquer profundidade, com vento moderado, condição de lastro e aproximação com taxa de guinada constante."
+        },
+        {
+          "key": "B",
+          "text": "Ensaios somente a boreste, em águas restritas, com carga parcial e velocidade escolhida após o início da manobra."
+        },
+        {
+          "key": "C",
+          "text": "Ensaios a bombordo e a boreste, em águas profundas e irrestritas, ambiente calmo, navio em plena carga de verão e quilha nivelada, com aproximação estabilizada à velocidade de teste."
+        },
+        {
+          "key": "D",
+          "text": "Ensaios em águas profundas, mas com corrente transversal representativa, trim livre e uso de auxílio de manobra não disponível na operação normal."
+        },
+        {
+          "key": "E",
+          "text": "Ensaios em condição leve, com velocidade máxima de serviço e aproximação deliberadamente instável para ampliar a resposta do leme."
+        }
+      ],
+      "correct_answer": "C",
+      "explanation": "A MSC.137(76), Annex 6, §5.2 exige que as provas sejam conduzidas para ambos os bordos, em águas profundas e irrestritas, ambiente calmo, condição de plena carga correspondente ao calado da linha de carga de verão, quilha nivelada e aproximação estabilizada à velocidade de teste. O §5.1 também limita o uso de auxílios de manobra que não estejam continuamente disponíveis na operação normal.",
+      "source": {
+        "author": "INTERNATIONAL MARITIME ORGANIZATION (IMO)",
+        "title": "Standards for Ship Manoeuvrability",
+        "edition": "Resolution MSC.137(76), adopted 4 December 2002",
+        "locator": "Annex 6, §§5.1–5.2; printed pp.4–5 (PDF pp.4–5).",
+        "printed_page": "4–5",
+        "pdf_page": "4–5",
+        "url": "https://navcen.uscg.gov/sites/default/files/pdf/marcomms/imo/msc_resolutions/Resolution%20MSC.137%2876%29.pdf"
+      },
+      "tags": [
+        "manobrabilidade",
+        "msc137",
+        "msc137::annex6",
+        "conditions at which standards apply",
+        "sea trials"
+      ],
+      "taxonomy": {
+        "subject_id": "I",
+        "subject_slug": "manobrabilidade",
+        "bibliography_id": "msc137",
+        "chapter_id": "msc137::annex6",
+        "topic_id": "I-msc137-annex6-4-38-criterios-imo",
+        "subtopic_id": null
+      },
+      "tracking": {
+        "subject_slug": "manobrabilidade",
+        "work": {
+          "id": "msc137",
+          "title": "IMO Resolution MSC.137(76) — Standards for Ship Manoeuvrability",
+          "author": "INTERNATIONAL MARITIME ORGANIZATION (IMO)"
+        },
+        "chapter": {
+          "id": "msc137::annex6",
+          "number": "annex6",
+          "title": "Annex 6 – Standards for Ship Manoeuvrability",
+          "label": "Annex 6 – Standards for Ship Manoeuvrability"
+        },
+        "section": "Annex 6 – Standards for Ship Manoeuvrability",
+        "module": "4. Controlabilidade e padrões de manobrabilidade",
+        "topic": {
+          "id": "I-msc137-annex6-4-38-criterios-imo",
+          "title": "Critérios IMO"
+        }
+      },
+      "provenance": {
+        "method": "individual-source-audit",
+        "rewrite_reason": "corrected-template-and-rebuilt-stem-options-explanation-and-specific-source-locator",
+        "source_audit": {
+          "audit_id": "PSCPP-MAN-139",
+          "reviewed_on": "2026-12-10",
+          "baseline_main_sha": "b3db0c3ddda46c7deb87ae239a0ef33f848c8341",
+          "canonical_blob_sha": "7d91a960b5901e1595e723d0382ddd3693616a62",
+          "prior_served_layer": "canonical",
+          "primary_source": {
+            "author": "INTERNATIONAL MARITIME ORGANIZATION (IMO)",
+            "title": "Standards for Ship Manoeuvrability",
+            "edition": "Resolution MSC.137(76), adopted 4 December 2002",
+            "locator": "Annex 6, §§5.1–5.2; printed pp.4–5 (PDF pp.4–5).",
+            "printed_page": "4–5",
+            "pdf_page": "4–5",
+            "url": "https://navcen.uscg.gov/sites/default/files/pdf/marcomms/imo/msc_resolutions/Resolution%20MSC.137%2876%29.pdf"
+          },
+          "fields_reviewed": [
+            "enunciado",
+            "alternativas A-E",
+            "gabarito",
+            "justificativa",
+            "obra",
+            "edição",
+            "capítulo",
+            "seção",
+            "página impressa",
+            "página PDF",
+            "taxonomia",
+            "tracking",
+            "resposta única",
+            "camada servida",
+            "estado de atividade"
+          ],
+          "result": "reviewed-and-corrected",
+          "source_evidence": "A MSC.137(76), Annex 6, §5.2 exige que as provas sejam conduzidas para ambos os bordos, em águas profundas e irrestritas, ambiente calmo, condição de plena carga correspondente ao calado da linha de carga de verão, quilha nivelada e aproximação estabilizada à velocidade de teste. O §5.1 também limita o uso de auxílios de manobra que não estejam continuamente disponíveis na operação normal."
+        }
+      }
+    },
+    {
+      "id": "MAN-1039",
+      "subject": "Manobrabilidade do Navio",
+      "module": "5. Efeitos ambientais, águas rasas e interações",
+      "topic_code": "5.39",
+      "topic": "Vento sobre o navio",
+      "difficulty": "Médio",
+      "style": "Conceitual",
+      "question": "Ao estimar a influência do vento sobre a controlabilidade de um navio, quais variáveis entram na representação das forças aerodinâmicas de surge e sway e do momento de guinada?",
+      "options": [
+        {
+          "key": "A",
+          "text": "Apenas a velocidade do vento medida em relação ao solo; a velocidade do navio e a direção do vento não alteram as componentes aerodinâmicas."
+        },
+        {
+          "key": "B",
+          "text": "Somente a área lateral total do casco; a posição longitudinal do centro da força transversal não participa do momento de guinada."
+        },
+        {
+          "key": "C",
+          "text": "Apenas a componente longitudinal do vento relativo; a componente transversal é absorvida integralmente pela resistência de ondas."
+        },
+        {
+          "key": "D",
+          "text": "As componentes longitudinal e transversal da velocidade do vento relativo, as projeções aerodinâmicas de área e a posição longitudinal do centro da força transversal, que contribui para o momento de guinada."
+        },
+        {
+          "key": "E",
+          "text": "A direção verdadeira do vento e a velocidade sobre o fundo, sem necessidade de considerar as áreas projetadas ou o referencial solidário ao navio."
+        }
+      ],
+      "correct_answer": "D",
+      "explanation": "Na seção 12.2, Lewis introduz as forças aerodinâmicas longitudinais e transversais e o momento de guinada. As expressões utilizam as componentes longitudinal e transversal da velocidade do vento relativa ao navio, as projeções máximas das áreas aerodinâmicas e a coordenada longitudinal do centro da força transversal em relação à meia-nau. Assim, vento relativo, geometria exposta e braço de aplicação são necessários para representar as cargas e o momento.",
+      "source": {
+        "author": "LEWIS, Edward V.",
+        "title": "Principles of Naval Architecture, Volume III",
+        "edition": "Second Revision, 1988",
+        "locator": "Chapter IX, §12.2 — Dynamic Behavior in Wind, printed pp.269–271 (PDF pp.278–280), equations (107)–(113).",
+        "printed_page": "269–271",
+        "pdf_page": "278–280",
+        "filename": "Lewis E.V. Principles of Naval Architecture Second Revision. Volume III, 1988.pdf"
+      },
+      "tags": [
+        "manobrabilidade",
+        "pna-v3",
+        "pna-v3::ch9-s12",
+        "wind",
+        "relative wind",
+        "aerodynamic forces"
+      ],
+      "taxonomy": {
+        "subject_id": "I",
+        "subject_slug": "manobrabilidade",
+        "bibliography_id": "pna-v3",
+        "chapter_id": "pna-v3::ch9-s12",
+        "topic_id": "I-pna-v3-ch9-s12-5-39-vento-sobre-o-navio",
+        "subtopic_id": null
+      },
+      "tracking": {
+        "subject_slug": "manobrabilidade",
+        "work": {
+          "id": "pna-v3",
+          "title": "LEWIS — Principles of Naval Architecture, Volume III",
+          "author": "LEWIS, Edward V."
+        },
+        "chapter": {
+          "id": "pna-v3::ch9-s12",
+          "number": "ch9-s12",
+          "title": "Chapter IX — Section 12: Effects of the Environment",
+          "label": "Chapter IX — Section 12: Effects of the Environment"
+        },
+        "section": "Chapter IX — Section 12: Effects of the Environment",
+        "module": "5. Efeitos ambientais, águas rasas e interações",
+        "topic": {
+          "id": "I-pna-v3-ch9-s12-5-39-vento-sobre-o-navio",
+          "title": "Vento sobre o navio"
+        }
+      },
+      "provenance": {
+        "method": "individual-source-audit",
+        "rewrite_reason": "corrected-template-and-rebuilt-stem-options-explanation-and-specific-source-locator",
+        "source_audit": {
+          "audit_id": "PSCPP-MAN-139",
+          "reviewed_on": "2026-12-10",
+          "baseline_main_sha": "b3db0c3ddda46c7deb87ae239a0ef33f848c8341",
+          "canonical_blob_sha": "7d91a960b5901e1595e723d0382ddd3693616a62",
+          "prior_served_layer": "canonical",
+          "primary_source": {
+            "author": "LEWIS, Edward V.",
+            "title": "Principles of Naval Architecture, Volume III",
+            "edition": "Second Revision, 1988",
+            "locator": "Chapter IX, §12.2 — Dynamic Behavior in Wind, printed pp.269–271 (PDF pp.278–280), equations (107)–(113).",
+            "printed_page": "269–271",
+            "pdf_page": "278–280",
+            "filename": "Lewis E.V. Principles of Naval Architecture Second Revision. Volume III, 1988.pdf"
+          },
+          "fields_reviewed": [
+            "enunciado",
+            "alternativas A-E",
+            "gabarito",
+            "justificativa",
+            "obra",
+            "edição",
+            "capítulo",
+            "seção",
+            "página impressa",
+            "página PDF",
+            "taxonomia",
+            "tracking",
+            "resposta única",
+            "camada servida",
+            "estado de atividade"
+          ],
+          "result": "reviewed-and-corrected",
+          "source_evidence": "Na seção 12.2, Lewis introduz as forças aerodinâmicas longitudinais e transversais e o momento de guinada. As expressões utilizam as componentes longitudinal e transversal da velocidade do vento relativa ao navio, as projeções máximas das áreas aerodinâmicas e a coordenada longitudinal do centro da força transversal em relação à meia-nau. Assim, vento relativo, geometria exposta e braço de aplicação são necessários para representar as cargas e o momento."
+        }
+      }
+    },
+    {
+      "id": "MAN-1040",
+      "subject": "Manobrabilidade do Navio",
+      "module": "5. Efeitos ambientais, águas rasas e interações",
+      "topic_code": "5.40",
+      "topic": "Corrente",
+      "difficulty": "Difícil",
+      "style": "Conceitual",
+      "question": "Em uma simulação de manobra em canal com corrente significativa e não uniforme, por que a velocidade relativa entre navio e água é especialmente importante para avaliar a capacidade de governo?",
+      "options": [
+        {
+          "key": "A",
+          "text": "Porque a corrente deve ser somada à velocidade do navio sobre o fundo e tratada como uma força aerodinâmica independente."
+        },
+        {
+          "key": "B",
+          "text": "Porque uma corrente uniforme em mar aberto sempre elimina a força do leme, mesmo quando a velocidade através da água é elevada."
+        },
+        {
+          "key": "C",
+          "text": "Porque a corrente afeta apenas a trajetória sobre o fundo; as forças no casco e no leme dependem exclusivamente da velocidade sobre o fundo."
+        },
+        {
+          "key": "D",
+          "text": "Porque a direção da corrente pode ser ignorada quando a velocidade do navio é medida por GPS, já que o referencial terrestre é suficiente para estimar o escoamento no leme."
+        },
+        {
+          "key": "E",
+          "text": "Porque as forças hidrodinâmicas dependem do movimento relativo à água; em águas restritas, correntes não uniformes e baixa velocidade sobre o fundo podem reduzir a velocidade relativa através da água e deixar força de leme e força no casco insuficientes."
+        }
+      ],
+      "correct_answer": "E",
+      "explanation": "Lewis indica que os efeitos da corrente são tratados pela velocidade relativa entre o navio e a água, especialmente em simulações de manobra. Correntes oceânicas superficiais uniformes e modestas geralmente não dificultam a controlabilidade em mar aberto. Em águas restritas, correntes significativas e não uniformes — sobretudo em rios, canais e curvas — podem ser críticas: a navegação em baixa velocidade sobre o fundo pode resultar em velocidade relativa através da água pequena demais para desenvolver força adequada no leme e no casco.",
+      "source": {
+        "author": "LEWIS, Edward V.",
+        "title": "Principles of Naval Architecture, Volume III",
+        "edition": "Second Revision, 1988",
+        "locator": "Chapter IX, §12.3 — Current Effects, printed pp.271–272 (PDF pp.280–281), equations (114)–(115).",
+        "printed_page": "271–272",
+        "pdf_page": "280–281",
+        "filename": "Lewis E.V. Principles of Naval Architecture Second Revision. Volume III, 1988.pdf"
+      },
+      "tags": [
+        "manobrabilidade",
+        "pna-v3",
+        "pna-v3::ch9-s12",
+        "current",
+        "relative velocity",
+        "restricted waters"
+      ],
+      "taxonomy": {
+        "subject_id": "I",
+        "subject_slug": "manobrabilidade",
+        "bibliography_id": "pna-v3",
+        "chapter_id": "pna-v3::ch9-s12",
+        "topic_id": "I-pna-v3-ch9-s12-5-40-corrente",
+        "subtopic_id": null
+      },
+      "tracking": {
+        "subject_slug": "manobrabilidade",
+        "work": {
+          "id": "pna-v3",
+          "title": "LEWIS — Principles of Naval Architecture, Volume III",
+          "author": "LEWIS, Edward V."
+        },
+        "chapter": {
+          "id": "pna-v3::ch9-s12",
+          "number": "ch9-s12",
+          "title": "Chapter IX — Section 12: Effects of the Environment",
+          "label": "Chapter IX — Section 12: Effects of the Environment"
+        },
+        "section": "Chapter IX — Section 12: Effects of the Environment",
+        "module": "5. Efeitos ambientais, águas rasas e interações",
+        "topic": {
+          "id": "I-pna-v3-ch9-s12-5-40-corrente",
+          "title": "Corrente"
+        }
+      },
+      "provenance": {
+        "method": "individual-source-audit",
+        "rewrite_reason": "corrected-template-and-rebuilt-stem-options-explanation-and-specific-source-locator",
+        "source_audit": {
+          "audit_id": "PSCPP-MAN-139",
+          "reviewed_on": "2026-12-10",
+          "baseline_main_sha": "b3db0c3ddda46c7deb87ae239a0ef33f848c8341",
+          "canonical_blob_sha": "7d91a960b5901e1595e723d0382ddd3693616a62",
+          "prior_served_layer": "canonical",
+          "primary_source": {
+            "author": "LEWIS, Edward V.",
+            "title": "Principles of Naval Architecture, Volume III",
+            "edition": "Second Revision, 1988",
+            "locator": "Chapter IX, §12.3 — Current Effects, printed pp.271–272 (PDF pp.280–281), equations (114)–(115).",
+            "printed_page": "271–272",
+            "pdf_page": "280–281",
+            "filename": "Lewis E.V. Principles of Naval Architecture Second Revision. Volume III, 1988.pdf"
+          },
+          "fields_reviewed": [
+            "enunciado",
+            "alternativas A-E",
+            "gabarito",
+            "justificativa",
+            "obra",
+            "edição",
+            "capítulo",
+            "seção",
+            "página impressa",
+            "página PDF",
+            "taxonomia",
+            "tracking",
+            "resposta única",
+            "camada servida",
+            "estado de atividade"
+          ],
+          "result": "reviewed-and-corrected",
+          "source_evidence": "Lewis indica que os efeitos da corrente são tratados pela velocidade relativa entre o navio e a água, especialmente em simulações de manobra. Correntes oceânicas superficiais uniformes e modestas geralmente não dificultam a controlabilidade em mar aberto. Em águas restritas, correntes significativas e não uniformes — sobretudo em rios, canais e curvas — podem ser críticas: a navegação em baixa velocidade sobre o fundo pode resultar em velocidade relativa através da água pequena demais para desenvolver força adequada no leme e no casco."
+        }
+      }
+    }
+  ]
+}
