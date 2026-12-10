@@ -43,7 +43,8 @@
         "related_ids_checked": [
           "MAN-167",
           "MAN-2656",
-          "MAN-1576"
+          "MAN-1576",
+          "MAN-1900"
         ]
       },
       {
@@ -54,7 +55,13 @@
         "served_layer_after": "data/question-restorations/manobrabilidade-fontes-lote-139.json",
         "primary_locator": "Chapter IX, §10.1 — Introduction, printed p.251 (PDF p.260).",
         "result": "reviewed-and-corrected",
-        "source_evidence": "Lewis distingue o movimento de backing — aceleração do navio a partir do repouso até uma velocidade ou distância a ré — do termo backing propeller, que descreve o hélice com pás operando em ângulo de ataque negativo e produzindo empuxo a ré. A seção também observa que a rotação do hélice pode gerar tendência de guinada da popa, cuja direção depende do sentido de rotação. Os dois conceitos não são sinônimos."
+        "source_evidence": "Lewis distingue o movimento de backing — aceleração do navio a partir do repouso até uma velocidade ou distância a ré — do termo backing propeller, que descreve o hélice com pás operando em ângulo de ataque negativo e produzindo empuxo a ré. A seção também observa que a rotação do hélice pode gerar tendência de guinada da popa, cuja direção depende do sentido de rotação. Os dois conceitos não são sinônimos.",
+        "related_ids_checked": [
+          "MAN-3305",
+          "MAN-2657",
+          "MAN-1577",
+          "MAN-1685"
+        ]
       },
       {
         "id": "MAN-1038",
@@ -68,7 +75,8 @@
         "related_ids_checked": [
           "MAN-232",
           "MAN-1526",
-          "MAN-601"
+          "MAN-601",
+          "MAN-2118"
         ]
       },
       {
@@ -79,7 +87,13 @@
         "served_layer_after": "data/question-restorations/manobrabilidade-fontes-lote-139.json",
         "primary_locator": "Chapter IX, §12.2 — Dynamic Behavior in Wind, printed pp.269–271 (PDF pp.278–280), equations (107)–(113).",
         "result": "reviewed-and-corrected",
-        "source_evidence": "Na seção 12.2, Lewis introduz as forças aerodinâmicas longitudinais e transversais e o momento de guinada. As expressões utilizam as componentes longitudinal e transversal da velocidade do vento relativa ao navio, as projeções máximas das áreas aerodinâmicas e a coordenada longitudinal do centro da força transversal em relação à meia-nau. Assim, vento relativo, geometria exposta e braço de aplicação são necessários para representar as cargas e o momento."
+        "source_evidence": "Na seção 12.2, Lewis introduz as forças aerodinâmicas longitudinais e transversais e o momento de guinada. As expressões utilizam as componentes longitudinal e transversal da velocidade do vento relativa ao navio, as projeções máximas das áreas aerodinâmicas e a coordenada longitudinal do centro da força transversal em relação à meia-nau. Assim, vento relativo, geometria exposta e braço de aplicação são necessários para representar as cargas e o momento.",
+        "related_ids_checked": [
+          "MAN-868",
+          "MAN-921",
+          "MAN-1687",
+          "MAN-2659"
+        ]
       },
       {
         "id": "MAN-1040",
@@ -89,7 +103,14 @@
         "served_layer_after": "data/question-restorations/manobrabilidade-fontes-lote-139.json",
         "primary_locator": "Chapter IX, §12.3 — Current Effects, printed pp.271–272 (PDF pp.280–281), equations (114)–(115).",
         "result": "reviewed-and-corrected",
-        "source_evidence": "Lewis indica que os efeitos da corrente são tratados pela velocidade relativa entre o navio e a água, especialmente em simulações de manobra. Correntes oceânicas superficiais uniformes e modestas geralmente não dificultam a controlabilidade em mar aberto. Em águas restritas, correntes significativas e não uniformes — sobretudo em rios, canais e curvas — podem ser críticas: a navegação em baixa velocidade sobre o fundo pode resultar em velocidade relativa através da água pequena demais para desenvolver força adequada no leme e no casco."
+        "source_evidence": "Lewis indica que os efeitos da corrente são tratados pela velocidade relativa entre o navio e a água, especialmente em simulações de manobra. Correntes oceânicas superficiais uniformes e modestas geralmente não dificultam a controlabilidade em mar aberto. Em águas restritas, correntes significativas e não uniformes — sobretudo em rios, canais e curvas — podem ser críticas: a navegação em baixa velocidade sobre o fundo pode resultar em velocidade relativa através da água pequena demais para desenvolver força adequada no leme e no casco.",
+        "related_ids_checked": [
+          "MAN-248",
+          "MAN-339",
+          "MAN-868",
+          "MAN-921",
+          "MAN-1256"
+        ]
       }
     ],
     "preserved_invariants": [
@@ -106,9 +127,11 @@
       "options_a_to_e_unique_texts": true,
       "answer_exists": true,
       "answer_preserved": true,
-      "source_locator_present": true
+      "source_locator_present": true,
+      "duplicate_candidates_reviewed": true
     },
-    "next_lot": "MAN-1041–MAN-1045; permanecer em Manobrabilidade."
+    "next_lot": "MAN-1041–MAN-1045; permanecer em Manobrabilidade.",
+    "duplicate_review_note": "Candidate similarities from lexical screening were manually compared against the revised scope. MAN-1036 now tests the §5.3.4 stopping-ability limit, not the track-reach definition in MAN-167; MAN-1038 now tests the §5.1 restriction on non-routine manoeuvring aids, not the §5.2 trial conditions in MAN-232. MAN-1039 tests the variables in the wind-force equations; MAN-1040 tests loss of control authority in low-speed restricted-water current. Lexical screening is not a substitute for semantic approval."
   },
   "questions": [
     {
