@@ -2,7 +2,7 @@ import assert from "node:assert/strict";
 import canonical from "../data/questions/manobrabilidade.json";
 import auditLote from "../data/question-restorations/manobrabilidade-audit-lote-140.json";
 import { collectActiveQuestionBanks } from "../lib/question-banks-source.js";
-import { questionMatchesFilters, questionTaxonomy } from "../lib/question-filters.js";
+import { buildQuestionFilterFacets, questionMatchesFilters, questionTaxonomy } from "../lib/question-filters.js";
 
 const expected = [
   ["MAN-1634","D","pna-v3","pna-v3::ch9-s12"],
@@ -21,6 +21,12 @@ const authored = new Map(auditLote.questions.map(q => [q.id,q]));
 const active = collectActiveQuestionBanks().manobrabilidade;
 assert.ok(active, "Banco Manobrabilidade não foi montado");
 const served = active.questions.filter(q => ids.has(q.id));
+const facets = buildQuestionFilterFacets(active.questions, "manobrabilidade");
+assert.ok(facets.works.some(item => item.id === "pna-v3"), "Facet de Lewis ausente");
+assert.ok(facets.works.some(item => item.id === "msc1228"), "Facet de IMO ausente");
+assert.ok(facets.chapters.some(item => item.id === "pna-v3::ch9-s12"), "Facet de Lewis §12 ausente");
+assert.ok(facets.chapters.some(item => item.id === "pna-v3::ch9-s13"), "Facet de Lewis §13 ausente");
+assert.ok(facets.chapters.some(item => item.id === "msc1228::s3"), "Facet IMO §3 ausente");
 assert.equal(served.length, 10, "A camada servida deve conter exatamente os dez IDs auditados");
 assert.equal(canonical.questions.length, 4089, "Banco canônico não deve ser alterado por este override");
 
