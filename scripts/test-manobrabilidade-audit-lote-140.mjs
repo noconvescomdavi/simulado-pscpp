@@ -1,0 +1,54 @@
+import assert from "node:assert/strict";
+import canonical from "../data/questions/manobrabilidade.json";
+import { collectActiveQuestionBanks } from "../lib/question-banks-source.js";
+import { questionMatchesFilters, questionTaxonomy } from "../lib/question-filters.js";
+
+const expected = [
+  ["MAN-1634","D","pna-v3","pna-v3::ch9-s12"],
+  ["MAN-1635","E","pna-v3","pna-v3::ch9-s13"],
+  ["MAN-1636","A","pna-v3","pna-v3::ch9-s13"],
+  ["MAN-1637","B","pna-v3","pna-v3::ch9-s13"],
+  ["MAN-1638","C","pna-v3","pna-v3::ch9-s13"],
+  ["MAN-1639","D","pna-v3","pna-v3::ch9-s13"],
+  ["MAN-1640","E","pna-v3","pna-v3::ch9-s13"],
+  ["MAN-1641","A","msc1228","msc1228::s3"],
+  ["MAN-1642","B","msc1228","msc1228::s3"],
+  ["MAN-1643","C","msc1228","msc1228::s3"],
+];
+const ids = new Set(expected.map(([id]) => id));
+const active = collectActiveQuestionBanks().manobrabilidade;
+assert.ok(active, "Banco Manobrabilidade não foi montado");
+const served = active.questions.filter(q => ids.has(q.id));
+assert.equal(served.length, 10, "A camada servida deve conter exatamente os dez IDs auditados");
+assert.equal(canonical.questions.length, 4089, "Banco canônico não deve ser alterado por este override");
+
+for (const [id,key,workId,chapterId] of expected) {
+  const q = served.find(item => item.id === id);
+  const original = canonical.questions.find(item => item.id === id);
+  assert.ok(q && original, `Questão ausente: ${id}`);
+  assert.equal(q.correct_answer, key, `Gabarito alterado: ${id}`);
+  assert.equal(q.correct_answer, original.correct_answer, `Gabarito diverge do canônico: ${id}`);
+  assert.equal(q.module, original.module, `Módulo alterado: ${id}`);
+  assert.equal(q.topic_code, original.topic_code, `topic_code alterado: ${id}`);
+  assert.equal(q.taxonomy.topic_id, original.taxonomy.topic_id, `topic_id alterado: ${id}`);
+  assert.deepEqual(q.options.map(o => o.key), ["A","B","C","D","E"], `Chaves A–E inválidas: ${id}`);
+  assert.equal(new Set(q.options.map(o => o.text.trim().toLocaleLowerCase("pt-BR"))).size, 5, `Alternativas repetidas: ${id}`);
+  assert.ok(q.options.some(o => o.key === q.correct_answer), `Gabarito sem alternativa: ${id}`);
+  assert.equal(q.taxonomy.bibliography_id, workId, `Obra/taxonomia alterada: ${id}`);
+  assert.equal(q.taxonomy.chapter_id, chapterId, `Capítulo/taxonomia alterado: ${id}`);
+  assert.equal(q.source.locator, q.tracking.section, `Localizador não chegou ao tracking servido: ${id}`);
+  assert.equal(q.provenance?.method, "individual-source-audit", `Proveniência ausente: ${id}`);
+  assert.equal(q.provenance?.source_audit?.audit_id, "PSCPP-MAN-140", `Auditoria ausente: ${id}`);
+  assert.ok(q.active !== false && q.status !== "quarantined", `Estado de atividade alterado: ${id}`);
+  assert.ok(!/na avaliação de uma resposta inesperada do navio a um comando/i.test(q.question), `Molde repetitivo permaneceu: ${id}`);
+  const taxonomy = questionTaxonomy(q, "manobrabilidade");
+  assert.equal(taxonomy.work.id, workId);
+  assert.equal(taxonomy.chapter.id, chapterId);
+  assert.equal(taxonomy.section, q.source.locator);
+  assert.ok(questionMatchesFilters(q, {work_id:workId,chapter_id:chapterId}, "manobrabilidade"), `Filtro de obra/capítulo falhou: ${id}`);
+  const exactStemDuplicates = canonical.questions.filter(other => other.id !== id &&
+    String(other.question||"").trim().replace(/\\s+/g," ").toLocaleLowerCase("pt-BR") ===
+    String(q.question||"").trim().replace(/\\s+/g," ").toLocaleLowerCase("pt-BR"));
+  assert.equal(exactStemDuplicates.length, 0, `Enunciado duplicado exato: ${id}`);
+}
+console.log("MAN-1634–1643: 10 questões ativas, IDs/gabaritos/taxonomia preservados; localizadores e filtros servidos; sem duplicidade exata de enunciado.");
