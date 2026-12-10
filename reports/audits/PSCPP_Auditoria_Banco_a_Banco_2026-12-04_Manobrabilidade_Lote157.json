@@ -1,0 +1,123 @@
+{
+  "checkpoint_prefix": "PSCPP_Auditoria_Banco_a_Banco",
+  "schema_version": 1,
+  "created_at": "2026-12-04T05:39:59-03:00",
+  "bank": "Manobrabilidade",
+  "batch": 157,
+  "base_main_sha": "b3db0c3ddda46c7deb87ae239a0ef33f848c8341",
+  "canonical": {
+    "path": "data/questions/manobrabilidade.json",
+    "blob_sha": "7d91a960b5901e1595e723d0382ddd3693616a62",
+    "records": 4089,
+    "modified": false
+  },
+  "reconciliation": {
+    "pr": 402,
+    "branch": "audit/manobrabilidade-lote-139-track-reach-20261203",
+    "previous_checkpoint_head": "51df69ac80fb215cff8b9e4a2e34001c2eecc306",
+    "new_head": "a512d9adc54da91c1643df929accc01b1107f357",
+    "base": "main",
+    "open": true,
+    "latest_confirmed_library_checkpoint": "PSCPP_Auditoria_Banco_a_Banco_2026-11-30_Manobrabilidade_Lote125.json"
+  },
+  "reviewed_ids": [
+    "MAN-1630",
+    "MAN-1631"
+  ],
+  "corrected_ids": [
+    "MAN-1630",
+    "MAN-1631"
+  ],
+  "pending_ids": [
+    "MAN-1642"
+  ],
+  "evidence_by_id": {
+    "MAN-1630": {
+      "batch": 156,
+      "source": "IMO Resolution MSC.137(76), Annex 6 §5.3.1, printed Annex p.5",
+      "correction": "Substituiu assertivas redundantes com MAN-489 por limites: advance ≤4.5L e tactical diameter ≤5L; ID e gabarito E preservados."
+    },
+    "MAN-1631": {
+      "batch": 157,
+      "original_answer": "A",
+      "new_answer": "B",
+      "defect": "Enunciado genérico e referência inadequada à MSC.137(76).",
+      "correction": "Delimitado a navio de um hélice; alternativas e justificativa reescritas para distinguir sucção pouco concentrada, efeito reduzido no leme e necessidade de sternway. Gabarito A→B.",
+      "source": "R. S. Crenshaw, Jr., Naval Shiphandling, Fourth Edition, 1975, Chapter 2, subsection Backing, printed p.25 / PDF p.36.",
+      "drive_file_id": "1Zymbk_t99_IUAHNyoNrcCWCkBLwIX8Ok",
+      "catalog_entry": "bibliography-catalog.json → manobrabilidade / crenshaw-naval-shiphandling / ch2"
+    }
+  },
+  "files": {
+    "restoration": "data/question-restorations/manobrabilidade-fontes-lote-157.json",
+    "restoration_commit": "9acc715e110ae367ce98fdc40ae5fd9ba77f1ac8",
+    "loader": "lib/question-restorations.js",
+    "loader_commit": "8b4240d9b432fe656f4cac0d77682b1888195e9d",
+    "catalog_blob_sha": "2ac17757ee52cc2c9b36156f2b07f9692c5d3744",
+    "report": "reports/audits/PSCPP_Auditoria_Banco_a_Banco_2026-12-04_Manobrabilidade_Lote157.md",
+    "report_commit": "a512d9adc54da91c1643df929accc01b1107f357"
+  },
+  "validation": {
+    "source_pdf_read": true,
+    "source_locator_verified": true,
+    "canonical_bank_hash_reconciled": true,
+    "id_preserved": true,
+    "answer_key_rechecked": true,
+    "options": 5,
+    "unique_option_keys": 5,
+    "unique_supported_answer": true,
+    "restoration_committed": true,
+    "loader_import_and_map_committed": true,
+    "runtime_build": "pending",
+    "filters": "pending",
+    "http_smoke": "pending",
+    "global_duplicate_audit": "pending"
+  },
+  "ci": {
+    "new_head_workflow_runs": {
+      "ci": 47299932093,
+      "status": "in_progress",
+      "last_observed_step": "Complete assertion stems and shared component regression"
+    },
+    "audits": {
+      "main_question_banks": {
+        "run": 47299932233,
+        "result": "success"
+      },
+      "full_question_bank_audit": {
+        "run": 47299932095,
+        "result": "success"
+      }
+    },
+    "baseline": {
+      "main_sha": "b3db0c3ddda46c7deb87ae239a0ef33f848c8341",
+      "run": 47036549408,
+      "result": "failure",
+      "same_failed_job": "Complete assertion stems and shared component regression",
+      "classification": "baseline failure exists; detailed failure-signature comparison still pending"
+    }
+  },
+  "deployment": {
+    "project": "estibordo-pscpp",
+    "new_head_preview": {
+      "deployment_id": "dpl_6oetF6yzrQXHEagcoX5CnYwS4PTr",
+      "state": "QUEUED",
+      "sha": "275603f0bca4aa3bf7b1b13c73287c29cf548b42",
+      "url": "https://estibordo-pscpp-5fmvyndo2-estibordo.vercel.app"
+    },
+    "production": {
+      "sha": "b3db0c3ddda46c7deb87ae239a0ef33f848c8341",
+      "state": "previous main READY",
+      "contains_batch_157": false
+    }
+  },
+  "protections": {
+    "merge": "not performed; gates incomplete",
+    "canonical_bank_unchanged": true,
+    "student_data_unchanged": true,
+    "activity_states_unchanged": true,
+    "separate_simulado_pscpp_bank_unchanged": true,
+    "quarantine_reactivated": false
+  },
+  "next_batch": "Continuar exclusivamente Manobrabilidade: revisar MAN-1642 individualmente; acompanhar CI e preview; comparar falhas com main atual; validar runtime, filtros e conteúdo servido antes de qualquer merge."
+}

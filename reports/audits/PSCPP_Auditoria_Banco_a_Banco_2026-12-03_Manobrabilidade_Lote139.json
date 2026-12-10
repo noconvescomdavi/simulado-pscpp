@@ -1,0 +1,609 @@
+{
+  "prefix": "PSCPP_Auditoria_Banco_a_Banco",
+  "checkpoint": "2026-12-03_Manobrabilidade_Lote141",
+  "bank": "Manobrabilidade",
+  "batch": 141,
+  "baseline_main_sha": "b3db0c3ddda46c7deb87ae239a0ef33f848c8341",
+  "canonical": {
+    "path": "data/questions/manobrabilidade.json",
+    "blob_sha": "7d91a960b5901e1595e723d0382ddd3693616a62",
+    "records": 4089,
+    "record_reviewed": [
+      "MAN-1036",
+      "MAN-1037",
+      "MAN-1038",
+      "MAN-1039",
+      "MAN-1040",
+      "MAN-1041",
+      "MAN-1042",
+      "MAN-1043",
+      "MAN-1044",
+      "MAN-1045",
+      "MAN-1046",
+      "MAN-1047",
+      "MAN-1048"
+    ]
+  },
+  "effective_service": {
+    "restoration_path": "data/question-restorations/manobrabilidade-fontes-lote-139.json",
+    "restoration_blob_sha": "7cc0dd704edf3462e13e6fd2110325b48db31009",
+    "loader_path": "lib/question-restorations.js",
+    "loader_blob_sha": "7059879b745a273dcb5f13be051b7870cb7c3557",
+    "catalog_path": "reports/bibliography-catalog.json",
+    "catalog_blob_sha": "2ac17757ee52cc2c9b36156f2b07f9692c5d3744",
+    "bibliography_path": "data/study/bibliography.js",
+    "bibliography_blob_sha": "e5ab2901f77987859aa4148b8b08189a508e7472",
+    "runtime_pipeline": {
+      "source": "lib/question-banks-source.js",
+      "builder": "collectActiveQuestionBanks()",
+      "editorial_map": "applyContentEditorialRestoration(subject, question)",
+      "map_source": "lib/question-restorations.js → auditedContentEdits.manobrabilidade",
+      "runtime_generator": "scripts/generate-runtime-question-banks.mjs",
+      "generated_output": "data/questions/runtime-active-banks.json",
+      "consumer": "lib/question-banks.js",
+      "verification": "imports and call chain inspected on PR branch; runtime build/student HTTP delivery still pending"
+    }
+  },
+  "records": {
+    "MAN-1035": {
+      "status": "merged_and_production_verified",
+      "pr": 400,
+      "merge_sha": "b3db0c3ddda46c7deb87ae239a0ef33f848c8341",
+      "answer": "E",
+      "note": "Correction MSC/Circ.1053 Appendix 4 §§1.2 and 2.1.1–2.1.5."
+    },
+    "MAN-1036": {
+      "status": "corrected_in_branch_pending_PR_checks",
+      "answer_before": "A",
+      "answer_after": "A",
+      "exact_duplicate_stems": 0,
+      "source": "IMO Resolution MSC.137(76), Annex 6, p.4, §§4.2.10–4.2.11",
+      "evidence": "§4.2.10 defines full astern stopping test interval; §4.2.11 defines track reach along path of midship point."
+    },
+    "MAN-1037_MAN-1048": {
+      "status": "partially_resolved",
+      "corrected": [
+        "MAN-1037",
+        "MAN-1038",
+        "MAN-1039",
+        "MAN-1040"
+      ],
+      "pending": [
+        "MAN-1041",
+        "MAN-1042",
+        "MAN-1043",
+        "MAN-1044",
+        "MAN-1045",
+        "MAN-1046",
+        "MAN-1047",
+        "MAN-1048"
+      ],
+      "note": "MAN-1037–MAN-1040 corrigidas na branch; não contar MAN-1037 duas vezes."
+    },
+    "MAN_1037": {
+      "status": "corrected_in_PR_pending_runtime_validation",
+      "answer_before": "B",
+      "answer_after": "B",
+      "primary_source": "PNA III, Second Revision (third edition), 1989, Chapter IX §10.1, printed p.260",
+      "source_evidence": "Backing = accelerating from rest to specified astern speed or distance; backing propeller = blades at negative angle of attack producing astern thrust.",
+      "served_layer": "data/question-restorations/manobrabilidade-fontes-lote-139.json",
+      "note": "Edition corrected from 1988 to 1989 using title/copyright page; answer B preserved."
+    },
+    "MAN_1039": {
+      "id": "MAN-1039",
+      "answer_before": "D",
+      "answer_after": "D",
+      "prior_served_layer": "canonical",
+      "served_layer_after": "data/question-restorations/manobrabilidade-fontes-lote-139.json",
+      "primary_locator": "PNA III, Second Revision (third edition), 1989, Chapter IX, §12.2 Dynamic Behavior in Wind, printed pp.268–271",
+      "result": "reviewed-and-corrected",
+      "source_evidence": "Wind force/moment dependencies are stated in §12.2; equations (107)–(109) use relative wind velocity components and projected aerodynamic areas, while the text identifies above-water area, center-of-lateral-area arm to LCG and drag coefficients.",
+      "correction": "Rebuilt the item around the specific dependencies of aerodynamic surge/sway force and yawing moment; answer D preserved.",
+      "fields_reviewed": [
+        "enunciado",
+        "alternativas A–E",
+        "gabarito",
+        "justificativa",
+        "obra",
+        "edição",
+        "capítulo",
+        "seção",
+        "página",
+        "taxonomia",
+        "módulo",
+        "topic_code",
+        "camada servida",
+        "catálogo",
+        "resposta única",
+        "estado de atividade"
+      ],
+      "source_edition": "1989, verified from title/copyright page",
+      "note": "Source edition metadata corrected to 1989; exact locator and answer D preserved."
+    },
+    "MAN_1040": {
+      "status": "corrected_in_branch_pending_checks",
+      "answer_before": "E",
+      "answer_after": "E",
+      "source": "PNA III, Second Revision (third edition), 1989, Chapter IX §12.3 Current Effects, printed p.272 (PDF p.281)",
+      "defect": "Templated stem/options and broad selected-sections locator; failed to distinguish current from wind and speed over ground from relative speed through water.",
+      "correction": "Rewrote stem and all five alternatives; explanation now distinguishes relative ship-water velocity, modest near-uniform open-ocean currents and nonuniform restricted-water current that may reduce rudder/hull forces. Corrected edition and locator. Preserved ID, answer E, module, topic_code 5.40 and taxonomy.",
+      "exact_duplicate_stems": 0,
+      "source_evidence": "Direct PDF page read: §12.3 treats current using relative velocity between ship and water. Local open-ocean surface currents are generally modest and nearly constant; nonuniform currents in rivers/canals can reduce through-water speed so rudder and hull forces may be inadequate.",
+      "primary_page": "Printed p.272; PDF p.281",
+      "static_checks": "five distinct options; answer key exists; 0 exact duplicate stems in canonical bank; catalog and bibliography entries present; loader imports lote 139 and includes it in auditedContentEdits."
+    },
+    "MAN_1041_1048": {
+      "status": "corrected_in_branch_pending_checks",
+      "ids": [
+        "MAN-1041",
+        "MAN-1042",
+        "MAN-1043",
+        "MAN-1044",
+        "MAN-1045",
+        "MAN-1046",
+        "MAN-1047",
+        "MAN-1048"
+      ],
+      "answers": {
+        "MAN-1041": "A",
+        "MAN-1042": "B",
+        "MAN-1043": "C",
+        "MAN-1044": "D",
+        "MAN-1045": "E",
+        "MAN-1046": "A",
+        "MAN-1047": "B",
+        "MAN-1048": "C"
+      },
+      "sources": {
+        "MAN-1041": {
+          "bibliography_id": "pna-v3",
+          "chapter_id": "pna-v3::ch9-s13",
+          "locator": "Chapter IX — Controllability, §13.2 Shallow-Water Effects, printed pp. 280–282",
+          "evidence": "PNA III §13.2: at depth 1.25 times draft, shallow-water turning rate is generally 50–60% of deep-water value, corresponding to roughly 60–100% increase in turning diameter."
+        },
+        "MAN-1042": {
+          "bibliography_id": "pna-v3",
+          "chapter_id": "pna-v3::ch9-s13",
+          "locator": "Chapter IX — Controllability, §13.5 Sinkage and Trim, printed pp. 289–291",
+          "evidence": "PNA III §13.5: sinkage is downward vertical displacement of the ship's centre of gravity; positive trim is bow-up rotation; squat is the resultant movement due to sinkage and trim. Trim may be negative in some low-speed shallow-water conditions."
+        },
+        "MAN-1043": {
+          "bibliography_id": "pna-v3",
+          "chapter_id": "pna-v3::ch9-s13",
+          "locator": "Chapter IX — Controllability, §13.3 Effects of Narrow Channels, printed pp. 282–287",
+          "evidence": "PNA III §13.3: increased flow velocity in the gap between hull and near wall draws the ship toward that wall and produces a yawing moment tending to swing the bow toward the far wall."
+        },
+        "MAN-1044": {
+          "bibliography_id": "pna-v3",
+          "chapter_id": "pna-v3::ch9-s13",
+          "locator": "Chapter IX — Controllability, §13.4 Interaction Between Two Vessels, printed pp. 287–290",
+          "evidence": "PNA III §13.4: ship-to-ship interaction forces depend on longitudinal separation x0, lateral separation y0, yaw angles and relative vessel sizes."
+        },
+        "MAN-1045": {
+          "bibliography_id": "pna-v3",
+          "chapter_id": "pna-v3::ch9-s13",
+          "locator": "Chapter IX — Controllability, §13.3 Effects of Narrow Channels, printed pp. 282–287",
+          "evidence": "PNA III §13.3: centered motion in a symmetric canal produces symmetric flow and no side force/yaw moment; an off-center position breaks symmetry and creates position-sensitive forces and moments."
+        },
+        "MAN-1046": {
+          "bibliography_id": "pna-v3",
+          "chapter_id": "pna-v3::ch9-s13",
+          "locator": "Chapter IX — Controllability, §13.5 Sinkage and Trim, printed pp. 289–291",
+          "evidence": "PNA III §13.5 defines squat as resultant sinkage and trim and states sufficient bottom clearance is crucial; it discusses limiting canal speed to enable bottom clearance."
+        },
+        "MAN-1047": {
+          "bibliography_id": "msc1228",
+          "chapter_id": "msc1228::s3",
+          "locator": "IMO MSC.1/Circ.1228 (11 January 2007), Annex §3.1.1, p.3",
+          "evidence": "IMO MSC.1/Circ.1228 §3.1.1: in following or quartering seas, a ship on the steep forefront of a high wave can be accelerated to ride on the wave; this is surf-riding."
+        },
+        "MAN-1048": {
+          "bibliography_id": "msc1228",
+          "chapter_id": "msc1228::s3",
+          "locator": "IMO MSC.1/Circ.1228 (11 January 2007), Annex §3.1.1, p.3",
+          "evidence": "IMO MSC.1/Circ.1228 §3.1.1: broaching-to may occur in following/quartering seas and endangers the ship through sudden heading change and unexpected large heeling, with risk of capsizing."
+        }
+      },
+      "source_evidence": {
+        "MAN-1041": "PNA III §13.2: at depth 1.25 times draft, shallow-water turning rate is generally 50–60% of deep-water value, corresponding to roughly 60–100% increase in turning diameter.",
+        "MAN-1042": "PNA III §13.5: sinkage is downward vertical displacement of the ship's centre of gravity; positive trim is bow-up rotation; squat is the resultant movement due to sinkage and trim. Trim may be negative in some low-speed shallow-water conditions.",
+        "MAN-1043": "PNA III §13.3: increased flow velocity in the gap between hull and near wall draws the ship toward that wall and produces a yawing moment tending to swing the bow toward the far wall.",
+        "MAN-1044": "PNA III §13.4: ship-to-ship interaction forces depend on longitudinal separation x0, lateral separation y0, yaw angles and relative vessel sizes.",
+        "MAN-1045": "PNA III §13.3: centered motion in a symmetric canal produces symmetric flow and no side force/yaw moment; an off-center position breaks symmetry and creates position-sensitive forces and moments.",
+        "MAN-1046": "PNA III §13.5 defines squat as resultant sinkage and trim and states sufficient bottom clearance is crucial; it discusses limiting canal speed to enable bottom clearance.",
+        "MAN-1047": "IMO MSC.1/Circ.1228 §3.1.1: in following or quartering seas, a ship on the steep forefront of a high wave can be accelerated to ride on the wave; this is surf-riding.",
+        "MAN-1048": "IMO MSC.1/Circ.1228 §3.1.1: broaching-to may occur in following/quartering seas and endangers the ship through sudden heading change and unexpected large heeling, with risk of capsizing."
+      },
+      "exact_duplicate_stems": 0,
+      "all_five_options_distinct": true,
+      "answer_keys_preserved": true,
+      "canonical_bank_unchanged": true,
+      "semantic_overlap_review": {
+        "candidates": [
+          "MAN-711",
+          "MAN-712",
+          "MAN-713",
+          "MAN-714",
+          "MAN-715",
+          "MAN-717",
+          "MAN-718"
+        ],
+        "resolutions": {
+          "MAN-1041": "redesenhada para h/T=2.5 e 90–95%/5–10%, distinta de MAN-711 (h/T≈1.25)",
+          "MAN-1042": "redesenhada para trim negativo em baixa velocidade, distinta da definição geral de squat de MAN-712",
+          "MAN-1043": "redesenhada para simetria no eixo central, distinta da atração fora do centro em MAN-713",
+          "MAN-1044": "redesenhada para posições 3 e 5 e reversão rápida do leme, distinta das variáveis gerais em MAN-714",
+          "MAN-1045": "redesenhada para dependência dos derivados Yy0/Ny0 com a largura do canal, distinta do efeito combinado raso/estreito em MAN-715",
+          "MAN-1046": "redesenhada para dominância de sinkage/trim em Fn subcrítico/supercrítico",
+          "MAN-1047": "redesenhada para combinação do setor angular e limiar de velocidade, distinta da ação preventiva de MAN-717",
+          "MAN-1048": "redesenhada para o alcance modal de 'may occur', distinguindo possibilidade de inevitabilidade e fenômenos distintos de MAN-718"
+        },
+        "residual": "Triagem lexical de candidatos realizada; não equivale a prova de ausência de duplicidade semântica em todo o banco."
+      }
+    }
+  },
+  "tests": {
+    "canonical_json_parsed": true,
+    "canonical_records": 4089,
+    "ids_and_answers_preserved": true,
+    "options_A_to_E_distinct": true,
+    "correct_option_unique": true,
+    "exact_duplicate_stems": 0,
+    "restoration_json_parsed": true,
+    "loader_import_and_audited_map_wired": true,
+    "bibliography_entry_present": true,
+    "catalog_entry_present": true,
+    "runtime_unit_tests": "NOT RUN: CI stopped at reproduced historical ANV-0006 failure",
+    "filters_and_student_delivery": "NOT PROVEN: downstream runtime and HTTP smoke steps skipped",
+    "regression_comparison": "Exact ANV-0006 actual/expected hashes match main baseline run 47036549408",
+    "github_actions": {
+      "audit_main_question_banks": {
+        "run_id": 47142334474,
+        "conclusion": "SUCCESS"
+      },
+      "full_question_bank_audit": {
+        "run_id": 47142330153,
+        "conclusion": "SUCCESS"
+      },
+      "ci": {
+        "run_id": 47142330086,
+        "conclusion": "FAILURE",
+        "failed_step": "Complete assertion stems and shared component regression",
+        "question": "ANV-0006",
+        "actual_hash": "6851ac73729f9fba2729b6a493534e40acdc19a5f83ef9408943a46460cc811f",
+        "expected_hash": "14b37be7dffcce990bed8f600c47de482e012ee7eb0e7d510d4a068326940454",
+        "baseline_run_id": 47036549408,
+        "baseline_same_failure": true
+      }
+    },
+    "man1037": {
+      "source_pages_read": "PNA III §10.1 printed p.260 directly inspected from Library PDF text extraction",
+      "canonical_json_parsed": true,
+      "answer_preserved": true,
+      "options_distinct": true,
+      "exact_duplicate_stems": 0,
+      "source_locator": "PNA III §10.1, printed p.260",
+      "catalog_entry": "pna-v3 / ch9-s10 exists",
+      "runtime_tests": "pending new GitHub Actions run",
+      "filters_and_student_delivery": "pending new GitHub Actions run",
+      "regression_comparison": "pending new GitHub Actions run",
+      "edition": "1989 verified from title/copyright page"
+    },
+    "restoration_blob_sha": "7cc0dd704edf3462e13e6fd2110325b48db31009",
+    "man1039": {
+      "edition": "1989 verified from title/copyright page",
+      "source_locator": "PNA III §12.2, printed pp.268–271",
+      "answer_preserved": true
+    },
+    "man1040": {
+      "static_validation": "PASS",
+      "exact_duplicate_stems": 0,
+      "source": "PNA III §12.3, printed p.272/PDF p.281",
+      "runtime_and_filters": "pending"
+    },
+    "man1041_1048": {
+      "canonical_json_parsed": true,
+      "canonical_records": 4089,
+      "source_pdf_pages_inspected": true,
+      "ids_preserved": true,
+      "answer_keys_preserved": true,
+      "options_A_to_E_distinct": true,
+      "answer_exists": true,
+      "exact_duplicate_stems": 0,
+      "catalog_sections_present": true,
+      "bibliography_entries_present": true,
+      "runtime_and_filters": "pending",
+      "ci": "pending after new commit",
+      "student_delivery": "pending",
+      "source_metadata_reconciled": true,
+      "semantic_overlap": {
+        "candidate_ids": [
+          "MAN-711",
+          "MAN-712",
+          "MAN-713",
+          "MAN-714",
+          "MAN-715",
+          "MAN-717",
+          "MAN-718"
+        ],
+        "revisions_applied": true,
+        "full_corpus_semantic_exhaustiveness": false,
+        "exact_duplicate_stems": 0
+      }
+    },
+    "runtime_and_filters": "NOT PROVEN: CI stops at reproduced baseline ANV-0006 failure; runtime, build and HTTP smoke were not completed.",
+    "baseline_comparison": "Exact ANV-0006 actual/expected hashes match both current PR run 47109038025 and baseline main run 47036549408. This is pre-existing, not introduced by MAN-1041–1048.",
+    "effective_delivery_pipeline": "PASS (static code path): source imports applyContentEditorialRestoration; collectActiveQuestionBanks maps every bank question through it; generator consumes collectActiveQuestionBanks and writes runtime-active-banks.json; question-banks.js reads runtime-active-banks.json. Not yet a completed build or HTTP smoke test.",
+    "catalog_and_bibliography": "PASS: catalog pna-v3/ch9-s13 and msc1228/s3 entries exist; bibliography.js contains both IDs.",
+    "MAN1052_static": {
+      "canonical_json_parsed": true,
+      "original_answer_preserved": true,
+      "options_A_to_E_distinct": true,
+      "correct_option_unique_by_textual_source_cotejo": true,
+      "exact_duplicate_stem_check": "pending full bank script",
+      "source_pdf_pages_read": [
+        4,
+        5
+      ],
+      "catalog_entry_present": true,
+      "bibliography_entry_present": true,
+      "loader_import_and_audited_map_wired": true,
+      "runtime_and_filters": "pending CI/build/HTTP smoke"
+    }
+  },
+  "invariants": [
+    "canonical bank not modified",
+    "separate Simulado PSCPP bank not modified",
+    "user data and history not modified",
+    "activity state not changed",
+    "quarantined questions not reactivated"
+  ],
+  "pr": {
+    "number": 402,
+    "state": "OPEN",
+    "head_sha": "2ecf05f8297eaafd6bd41ffc83f32de676037b2e",
+    "merged": false,
+    "url": "https://github.com/noconvescomdavi/simulado-pscpp/pull/402"
+  },
+  "production": {
+    "deployment_id": "dpl_HkzNv6SxobosrpxCDTcK6Y57fgfX",
+    "state": "READY",
+    "sha": "b3db0c3ddda46c7deb87ae239a0ef33f848c8341",
+    "corrections_published": false
+  },
+  "cumulative_count": {
+    "previous_checkpoint_data_not_reconciled_in_Library": "latest prefix checkpoint unavailable; library search surfaced Lote 95 and older; do not extrapolate total"
+  },
+  "next_batch": "MAN-1053 onward; remain in Manobrabilidade. Monitor the next preview after the checkpoint update and continue only after checks.",
+  "preview": {
+    "deployment_id": "dpl_QgEwz9px1dnEDWJfKfAgC7NsxV9H",
+    "state": "READY",
+    "sha": "2ecf05f8297eaafd6bd41ffc83f32de676037b2e",
+    "url": "https://estibordo-pscpp-h9qjvidk1-estibordo.vercel.app"
+  },
+  "latest_reconciliation": {
+    "checked_at": "2026-12-03T08:32:20-03:00",
+    "main_sha": "b3db0c3ddda46c7deb87ae239a0ef33f848c8341",
+    "canonical_blob_sha": "7d91a960b5901e1595e723d0382ddd3693616a62",
+    "restoration_blob_sha": "7cc0dd704edf3462e13e6fd2110325b48db31009",
+    "loader_blob_sha": "7059879b745a273dcb5f13be051b7870cb7c3557",
+    "branch_head_sha": "6f1bd1d6a88f43267415d6ac722d378c06db2eaf",
+    "pr_number": 402,
+    "pr_state": "OPEN",
+    "pr_mergeable": true,
+    "reviewed_ids": [
+      "MAN-1036",
+      "MAN-1037",
+      "MAN-1038",
+      "MAN-1039",
+      "MAN-1040"
+    ],
+    "pending_ids": [
+      "MAN-1041",
+      "MAN-1042",
+      "MAN-1043",
+      "MAN-1044",
+      "MAN-1045",
+      "MAN-1046",
+      "MAN-1047",
+      "MAN-1048"
+    ],
+    "edition_correction": "PNA III title/copyright page: Second Revision (third edition), copyright 1989, first printing November 1989; MAN-1037 and MAN-1039 metadata corrected.",
+    "runtime_delivery": "Not proven: CI stops before build and HTTP smoke E2E.",
+    "canonical_bank_blob_sha": "7d91a960b5901e1595e723d0382ddd3693616a62",
+    "main_loader_blob_sha": "a337a1ae264aec158c7e7926e7f331070b40e4a4",
+    "branch": "audit/manobrabilidade-lote-139-track-reach-20261203",
+    "branch_head_after_lote140": "ef039f634d6d99e539a85ba1bec755755485a7ce",
+    "library_latest_checkpoint": "PSCPP_Auditoria_Banco_a_Banco_2026-12-01_Manobrabilidade_Lote130.json"
+  },
+  "next_lot": "MAN-1053 em diante; permanecer em Manobrabilidade.",
+  "cumulative_progress": {
+    "library_latest_checkpoint": "Lote130 (2026-12-01)",
+    "current_lote139_reviewed": [
+      "MAN-1036",
+      "MAN-1037"
+    ],
+    "previous_claimed_total_not_revalidated": true,
+    "verified_cumulative_total": null,
+    "reason": "No continuous ID/hash reconciliation from Library Lote130 through subsequent PRs in this run.",
+    "current_lote141_reviewed": [
+      "MAN-1052"
+    ]
+  },
+  "audit": {
+    "records": [
+      {
+        "id": "MAN-1038",
+        "answer_before": "C",
+        "answer_after": "C",
+        "prior_served_layer": "canonical",
+        "served_layer_after": "data/question-restorations/manobrabilidade-fontes-lote-139.json",
+        "primary_locator": "IMO MSC.137(76), Annex 6, §§5.1–5.2, printed p.4",
+        "result": "reviewed-and-corrected",
+        "source_evidence": "§5.2 standard trial conditions and §5.1 restrictions on manoeuvring aids",
+        "correction": "Rebuilt the stem and all five options around the explicit standard trial conditions; answer C preserved."
+      },
+      {
+        "id": "MAN-1039",
+        "answer_before": "D",
+        "answer_after": "D",
+        "prior_served_layer": "canonical",
+        "served_layer_after": "data/question-restorations/manobrabilidade-fontes-lote-139.json",
+        "primary_locator": "PNA III, Chapter IX, §12.2 Dynamic Behavior in Wind, printed pp. 268–271",
+        "result": "reviewed-and-corrected",
+        "source_evidence": "Wind force/moment dependencies are stated in §12.2; equations (107)–(109) use relative wind velocity components and projected aerodynamic areas, while the text identifies above-water area, center-of-lateral-area arm to LCG and drag coefficients.",
+        "correction": "Rebuilt the item around the specific dependencies of aerodynamic surge/sway force and yawing moment; answer D preserved.",
+        "fields_reviewed": [
+          "enunciado",
+          "alternativas A–E",
+          "gabarito",
+          "justificativa",
+          "obra",
+          "edição",
+          "capítulo",
+          "seção",
+          "página",
+          "taxonomia",
+          "módulo",
+          "topic_code",
+          "camada servida",
+          "catálogo",
+          "resposta única",
+          "estado de atividade"
+        ]
+      }
+    ],
+    "static_validation": {
+      "man1038": {
+        "id_preserved": true,
+        "answer_preserved": true,
+        "options_A_to_E_distinct": true,
+        "answer_exists": true,
+        "exact_duplicate_stems": 0,
+        "source_locator_present": true,
+        "catalog_entry_present": true,
+        "canonical_bank_unchanged": true
+      },
+      "man1039": {
+        "id_preserved": true,
+        "answer_preserved": true,
+        "options_a_to_e_distinct": true,
+        "answer_exists": true,
+        "exact_duplicate_stems": 0,
+        "source_locator_present": true,
+        "catalog_entry_present": false,
+        "bibliography_entry_present": true,
+        "canonical_bank_unchanged": true
+      }
+    },
+    "next_lot": "MAN-1039–MAN-1048; continuar em Manobrabilidade."
+  },
+  "MAN-1037_MAN-1048": {
+    "status": "corrected_in_branch_pending_checks",
+    "corrected": [
+      "MAN-1037",
+      "MAN-1038",
+      "MAN-1039",
+      "MAN-1040",
+      "MAN-1041",
+      "MAN-1042",
+      "MAN-1043",
+      "MAN-1044",
+      "MAN-1045",
+      "MAN-1046",
+      "MAN-1047",
+      "MAN-1048"
+    ],
+    "pending": [],
+    "note": "MAN-1037–MAN-1048 corrigidas na branch; aguardam validação de runtime, CI e publicação."
+  },
+  "library_checkpoint": {
+    "latest_found": "PSCPP_Auditoria_Banco_a_Banco_2026-12-01_Manobrabilidade_Lote130.json",
+    "upload_status": "FAILED: library_storage_limit_exceeded"
+  },
+  "data": "2026-12-03",
+  "lote140": {
+    "records": [
+      {
+        "id": "MAN-1049",
+        "answer_before": "D",
+        "answer_after": "D",
+        "source": "MSC.1/Circ.1228 Annex §§3.2, 4.2.3.1",
+        "finding": "reconstructed around TE≈TR and synchronous roll excitation; removed generic repeated resonance distractor; original key D retained"
+      },
+      {
+        "id": "MAN-1050",
+        "answer_before": "E",
+        "answer_after": "E",
+        "source": "MSC.1/Circ.1228 Annex §§3.3.1–3.3.3, 4.2.3.2",
+        "finding": "reconstructed around parametric roll and TE≈0.5TR, including head/bow seas; original key E retained"
+      },
+      {
+        "id": "MAN-1051",
+        "answer_before": "A",
+        "answer_after": "A",
+        "source": "MSC.1/Circ.1228 Annex §§1.2, 2.1–2.3, 4.2.3.1–4.2.3.3",
+        "finding": "reconstructed operational guidance with ship-specific caution; original key A retained"
+      }
+    ],
+    "implemented": true,
+    "files": [
+      "data/question-restorations/manobrabilidade-fontes-lote-140.json",
+      "lib/question-restorations.js"
+    ],
+    "canonical_bank_unchanged": true,
+    "activity_states_changed": false,
+    "simulado_pscpp_changed": false,
+    "pending_source_dependency": null,
+    "runtime": "Not yet validated; new commit triggers CI and preview.",
+    "answer_keys_preserved": true,
+    "implementation_commits": [
+      "ed5c0dd8729fdb3d917450b88b9c85d931ec9fa1",
+      "ef039f634d6d99e539a85ba1bec755755485a7ce",
+      "d3d5a5f4d9619176fa2c948129da0ef92a5e2795"
+    ],
+    "source_dependency_resolved_by": "MAN-1052 now cites IMO Resolution A.601(15) in separate lote 141; lote 140 records MAN-1049–MAN-1051."
+  },
+  "MAN_1052": {
+    "id": "MAN-1052",
+    "status": "corrected_in_branch_pending_checks",
+    "answer_before": "B",
+    "answer_after": "B",
+    "primary_source": "IMO Resolution A.601(15), adopted 19 November 1987, issued 4 January 1988",
+    "primary_locator": "Annex §§1.2 e 3.1, páginas impressas 3–4",
+    "defect": "A questão remetia à MSC.1/Circ.1228 §§1, 3 e 4, que não fundamentava a finalidade e o conteúdo específico da Pilot Card.",
+    "correction": "Reescrito o enunciado e as cinco alternativas para distinguir Pilot Card (§3.1), Wheelhouse Poster (§3.2) e Manoeuvring Booklet (§3.3); justificativa explica os distratores. Gabarito B e ID preservados.",
+    "source_evidence": "§1.2 lista os três formatos. §3.1 determina que a Pilot Card seja preenchida pelo comandante, descreva a condição atual do navio quanto a carregamento, propulsão, equipamento de manobra e outros equipamentos relevantes; seu conteúdo pode ser utilizado sem ensaios especiais de manobra.",
+    "bibliography_id": "a601",
+    "chapter_id": "a601::s1",
+    "catalog_entry_present": true,
+    "bibliography_entry_present": true,
+    "served_layer_after": "data/question-restorations/manobrabilidade-fontes-lote-141.json via auditedContentEdits.manobrabilidade",
+    "runtime": "pending new CI and preview",
+    "canonical_bank_unchanged": true,
+    "activity_state_changed": false,
+    "simulado_pscpp_changed": false
+  },
+  "lote141": {
+    "records": [
+      {
+        "id": "MAN-1052",
+        "answer_before": "B",
+        "answer_after": "B",
+        "source": "IMO Resolution A.601(15), Annex §§1.2 and 3.1, printed pp.3–4",
+        "finding": "Replaced unsupported MSC.1/Circ.1228 citation with the primary resolution; distinguishes Pilot Card from wheelhouse poster and manoeuvring booklet; original key B retained."
+      }
+    ],
+    "implemented": true,
+    "files": [
+      "data/question-restorations/manobrabilidade-fontes-lote-141.json",
+      "lib/question-restorations.js"
+    ],
+    "canonical_bank_unchanged": true,
+    "activity_states_changed": false,
+    "simulado_pscpp_changed": false,
+    "runtime": "Pending checks and preview for current HEAD",
+    "answer_keys_preserved": true,
+    "source_dependency_resolved": true
+  }
+}

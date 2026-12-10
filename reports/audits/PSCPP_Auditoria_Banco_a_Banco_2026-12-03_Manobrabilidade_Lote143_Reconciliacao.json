@@ -1,0 +1,92 @@
+{
+  "prefixo": "PSCPP_Auditoria_Banco_a_Banco",
+  "data": "2026-12-03",
+  "banco": "Manobrabilidade",
+  "lote": 143,
+  "main_sha": "b3db0c3ddda46c7deb87ae239a0ef33f848c8341",
+  "branch": "audit/manobrabilidade-lote-139-track-reach-20261203",
+  "pr": 402,
+  "reviewed_commit": "01f4feac10c3a0c442d5f7c0b9d6aef18ad4844e",
+  "canonical": {
+    "path": "data/questions/manobrabilidade.json",
+    "blob": "7d91a960b5901e1595e723d0382ddd3693616a62",
+    "records": 4089,
+    "changed": false
+  },
+  "loader": {
+    "path": "lib/question-restorations.js",
+    "blob": "7d685b321b540e150a06de1c47c2340f697e75e7",
+    "imports_lot143": true
+  },
+  "reviewed": [
+    {
+      "id": "MAN-1624",
+      "answer": "D",
+      "topic": "advance limit <=4.5 L",
+      "source": "MSC.137(76) Annex 6 §5.3.1 printed p.5/PDF p.6",
+      "distinction": "criterion vs MAN-190 definition"
+    },
+    {
+      "id": "MAN-1625",
+      "answer": "E",
+      "topic": "tactical diameter limit <=5 L",
+      "source": "MSC.137(76) Annex 6 §5.3.1 printed p.5/PDF p.6",
+      "distinction": "criterion vs MAN-191 definition"
+    },
+    {
+      "id": "MAN-1626",
+      "answer": "A",
+      "topic": "20°/20° zig-zag procedure",
+      "source": "MSC.137(76) Annex 6 §4.2.9 printed p.4/PDF p.5",
+      "distinction": "vs MAN-329 general definition and MAN-202 first execute 10°/10°"
+    },
+    {
+      "id": "MAN-1627",
+      "answer": "B",
+      "topic": "first overshoot limit calculation; L/V=15s gives 12.5°",
+      "source": "MSC.137(76) Annex 6 §5.3.3.1 printed p.5/PDF p.6",
+      "distinction": "vs MAN-330 definition and MAN-203 second execute"
+    }
+  ],
+  "primary_source": "https://wwwcdn.imo.org/localresources/en/KnowledgeCentre/IndexofIMOResolutions/MSCResolutions/MSC.137%2876%29.pdf",
+  "tests": {
+    "json_parse": "success",
+    "loader_import": "confirmed",
+    "actions_new_commit": "no runs returned at last query",
+    "previous_head_audit_main": "success",
+    "previous_head_full_audit": "success",
+    "previous_head_ci": "failure ANV-0006; same hashes reproduced on main baseline",
+    "runtime": "not verified",
+    "filters": "not verified",
+    "http_smoke": "not verified"
+  },
+  "deployment": {
+    "preview_id": "dpl_9vvVThcxVg1WDJDqQhhGFxNypep8",
+    "preview_sha": "01f4feac10c3a0c442d5f7c0b9d6aef18ad4844e",
+    "state": "BUILDING",
+    "production_id": "dpl_HkzNv6SxobosrpxCDTcK6Y57fgfX",
+    "production_sha": "b3db0c3ddda46c7deb87ae239a0ef33f848c8341",
+    "production_state": "READY; audit changes not published"
+  },
+  "safeguards": {
+    "ids_preserved": true,
+    "answers_preserved": true,
+    "canonical_bank_unchanged": true,
+    "user_data_unchanged": true,
+    "learning_history_unchanged": true,
+    "activity_states_unchanged": true,
+    "separate_simulado_bank_unchanged": true,
+    "quarantine_reactivation": false
+  },
+  "pending": [
+    "wait for CI and preview for 01f4feac",
+    "resolve ANV-0006 baseline failure without weakening tests",
+    "runtime/filter/HTTP smoke",
+    "full semantic comparison across 4,089 records",
+    "next batch MAN-1628–MAN-1637"
+  ],
+  "next_batch": "MAN-1628–MAN-1637",
+  "queue_complete": false,
+  "pause_automation": false,
+  "library_upload": "failed: library_storage_limit_exceeded; local copy SHA256 2f193705bf6775a90b4424ad1f4a2b57aba497108946a2766457772e04508253"
+}

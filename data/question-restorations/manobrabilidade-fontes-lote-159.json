@@ -1,0 +1,97 @@
+{
+  "schema_version": "1.0",
+  "bank": "manobrabilidade",
+  "audit_batch": 159,
+  "source": {
+    "author": "INTERNATIONAL MARITIME ORGANIZATION (IMO)",
+    "title": "Revised Guidance to the Master for Avoiding Dangerous Situations in Adverse Weather and Sea Conditions",
+    "edition": "MSC.1/Circ.1228, 11 January 2007",
+    "locator": "Annex §3.2 — Synchronous rolling motion, printed Annex p.3 / official PDF p.4",
+    "url": "https://wwwcdn.imo.org/localresources/en/OurWork/Safety/Documents/Stability/MSC.1-CIRC.1228.pdf#page=4"
+  },
+  "questions": [
+    {
+      "id": "MAN-1643",
+      "question": "Segundo a IMO MSC.1/Circ.1228, Annex §3.2, em que condição se caracteriza o rolamento síncrono de um navio em ondas?",
+      "options": [
+        {
+          "key": "A",
+          "text": "Quando o navio apresenta movimento exclusivamente longitudinal, sem oscilação angular transversal."
+        },
+        {
+          "key": "B",
+          "text": "Quando o período de encontro das ondas se afasta do período natural de jogo, eliminando a possibilidade de grandes amplitudes."
+        },
+        {
+          "key": "C",
+          "text": "Quando o período natural de jogo do navio coincide ou se aproxima do período de encontro das ondas, podendo excitar grandes movimentos de balanço."
+        },
+        {
+          "key": "D",
+          "text": "Quando o navio permanece em água parada e o movimento de balanço é provocado apenas pelo leme."
+        },
+        {
+          "key": "E",
+          "text": "Quando a estabilidade varia entre crista e cavado da onda duas vezes por período natural de jogo, independentemente do período de encontro."
+        }
+      ],
+      "correct_answer": "C",
+      "explanation": "A MSC.1/Circ.1228, Annex §3.2, define synchronous rolling como a condição em que grandes movimentos de balanço podem ser excitados quando o período natural de jogo do navio coincide com o período de encontro das ondas. A alternativa C expressa essa relação. A descreve movimento longitudinal, não balanço; B afirma o afastamento dos períodos; D elimina a excitação por ondas; E descreve uma variação de estabilidade associada ao rolamento paramétrico, tratado separadamente no §3.3.",
+      "source": {
+        "author": "INTERNATIONAL MARITIME ORGANIZATION (IMO)",
+        "title": "Revised Guidance to the Master for Avoiding Dangerous Situations in Adverse Weather and Sea Conditions",
+        "edition": "MSC.1/Circ.1228, 11 January 2007",
+        "locator": "Annex §3.2 — Synchronous rolling motion, printed Annex p.3 / official PDF p.4",
+        "url": "https://wwwcdn.imo.org/localresources/en/OurWork/Safety/Documents/Stability/MSC.1-CIRC.1228.pdf#page=4"
+      },
+      "taxonomy": {
+        "subject_id": "I",
+        "subject_slug": "manobrabilidade",
+        "bibliography_id": "msc1228",
+        "chapter_id": "msc1228::s3",
+        "topic_id": "I-msc1228-s3-6-49-rolamento-sincrono",
+        "subtopic_id": null
+      },
+      "tags": [
+        "Mar adverso e informações de manobra a bordo",
+        "Rolamento síncrono",
+        "rolamento síncrono",
+        "manobrabilidade",
+        "msc1228",
+        "msc1228::s3",
+        "synchronous-rolling",
+        "encounter-period",
+        "natural-roll-period"
+      ],
+      "tracking": {
+        "subject_slug": "manobrabilidade",
+        "work": {
+          "id": "msc1228",
+          "title": "IMO MSC.1/Circ.1228 — Revised Guidance in Adverse Weather",
+          "author": "INTERNATIONAL MARITIME ORGANIZATION (IMO)"
+        },
+        "chapter": {
+          "id": "msc1228::s3",
+          "number": "s3",
+          "title": "3. Dangerous phenomena",
+          "label": "3. Dangerous phenomena"
+        },
+        "section": "3.2 Synchronous rolling motion",
+        "module": "6. Mar adverso e informações de manobra a bordo",
+        "topic": {
+          "id": "I-msc1228-s3-6-49-rolamento-sincrono",
+          "title": "Rolamento síncrono"
+        }
+      },
+      "provenance": {
+        "method": "individual-source-audit",
+        "audit_batch": 159,
+        "reviewed_on": "2026-12-04",
+        "derived_from_question_ids": [
+          "MAN-1643"
+        ],
+        "rewrite_reason": "O enunciado original era genérico e deslocava o contexto para resposta a comando; as alternativas tinham distractores vagos. Reescrito para avaliar a relação física exata entre período natural de jogo e período de encontro, distinguindo rolamento síncrono de rolamento paramétrico. ID, gabarito C, topic_code, módulo e estado de atividade preservados."
+      }
+    }
+  ]
+}

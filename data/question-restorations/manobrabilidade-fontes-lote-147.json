@@ -1,0 +1,80 @@
+{
+  "audit": {
+    "batch": "Manobrabilidade lote 147",
+    "audit_id": "PSCPP-MAN-147",
+    "reviewed_on": "2026-12-03",
+    "baseline_main_sha": "b3db0c3ddda46c7deb87ae239a0ef33f848c8341",
+    "canonical_bank_path": "data/questions/manobrabilidade.json",
+    "canonical_bank_blob_sha": "7d91a960b5901e1595e723d0382ddd3693616a62",
+    "restoration_loader_path": "lib/question-restorations.js",
+    "source_files": [
+      {
+        "title": "Lewis (ed.), Principles of Naval Architecture, Volume III, Second Revision",
+        "url": "https://drive.google.com/file/d/1Za6N1Cbbo6v_ZZ-g1UxFWQ82SLsMrOjp/view",
+        "checked_locators": [
+          "Chapter IX §12.3 — Current Effects, printed p.272 / PDF p.281"
+        ]
+      }
+    ]
+  },
+  "schema_version": "1.0",
+  "subject": "manobrabilidade",
+  "questions": [
+    {
+      "id": "MAN-1634",
+      "question": "Em um rio ou canal com corrente significativa, por que a navegação a jusante em uma curva pode comprometer a capacidade de governo mesmo quando se mantém baixa velocidade sobre o fundo?",
+      "options": [
+        {
+          "key": "A",
+          "text": "Porque a corrente deve ser somada escalarmente à velocidade do navio através da água, aumentando sempre a velocidade relativa no leme."
+        },
+        {
+          "key": "B",
+          "text": "Porque correntes não uniformes podem produzir gradientes espaciais; em navegação a jusante e com baixa velocidade sobre o fundo, a velocidade relativa através da água pode ficar insuficiente para desenvolver força adequada no leme e no casco."
+        },
+        {
+          "key": "C",
+          "text": "Porque uma corrente uniforme em mar aberto sempre provoca perda de estabilidade direcional, independentemente da velocidade relativa."
+        },
+        {
+          "key": "D",
+          "text": "Porque a velocidade sobre o fundo, por si só, determina a força hidrodinâmica do leme, sem influência do movimento relativo água-navio."
+        },
+        {
+          "key": "E",
+          "text": "Porque os efeitos da corrente se limitam à deriva lateral e não podem afetar a controlabilidade em rios ou canais."
+        }
+      ],
+      "correct_answer": "B",
+      "explanation": "Lewis descreve o efeito da corrente por meio da velocidade relativa entre navio e água. Correntes superficiais aproximadamente constantes no oceano aberto geralmente não apresentam dificuldade de controlabilidade. Em águas restritas, porém, correntes não uniformes tornam-se importantes; o caso crítico indicado é o navio que segue a jusante em rio ou canal com corrente significativa, especialmente em curvas com gradientes espaciais de velocidade. Por razões de segurança, pode ser necessário manter baixa velocidade sobre o fundo, mas a velocidade relativa através da água pode então ser insuficiente para desenvolver força adequada no leme e no casco. A alternativa B reúne essas condições. A confunde soma vetorial com soma escalar; C generaliza indevidamente o efeito no oceano aberto; D ignora a velocidade relativa; E contradiz expressamente o efeito em águas restritas.",
+      "source": {
+        "author": "LEWIS, Edward V. (ed.)",
+        "title": "Principles of Naval Architecture, Volume III",
+        "edition": "Second Revision, 1988/1989 printing",
+        "locator": "Chapter IX, §12.3 — Current Effects, printed p.272 (PDF p.281)"
+      },
+      "provenance": {
+        "method": "individual-primary-source-audit",
+        "audit_batch": "Manobrabilidade lote 147",
+        "source_url": "Google Drive Biblioteca: Lewis, Principles of Naval Architecture, Volume III, Second Revision"
+      },
+      "validation": {
+        "source_verified": true,
+        "key_verified": true,
+        "unique_answer_checked": true,
+        "duplicate_checked": true,
+        "verified_locator": true,
+        "verified_on": "2026-12-03",
+        "review": "Texto cotejado diretamente à p.272 impressa. O item foi reenquadrado para corrente não uniforme em águas restritas, com foco na diferença entre velocidade sobre o fundo e velocidade relativa através da água. Busca lexical no banco canônico: maior Jaccard 0,231; candidato MAN-249 trata planejamento de início de curva, não o mecanismo de gradiente de corrente e força no leme."
+      },
+      "taxonomy": {
+        "subject_id": "I",
+        "subject_slug": "manobrabilidade",
+        "bibliography_id": "pna-v3",
+        "chapter_id": "pna-v3::ch9-s12",
+        "topic_id": "I-pna-v3-ch9-s12-5-40-corrente",
+        "subtopic_id": null
+      }
+    }
+  ]
+}

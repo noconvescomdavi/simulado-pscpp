@@ -1,0 +1,125 @@
+{
+  "title": "PSCPP_Auditoria_Banco_a_Banco_2026-12-03_Manobrabilidade_Lote143",
+  "repository": "noconvescomdavi/simulado-pscpp",
+  "branch": "audit/manobrabilidade-lote-139-track-reach-20261203",
+  "baseline_main_sha": "b3db0c3ddda46c7deb87ae239a0ef33f848c8341",
+  "prior_open_audit_pr": 402,
+  "prior_tracking_issues": [
+    253,
+    254,
+    255
+  ],
+  "canonical_bank": {
+    "path": "data/questions/manobrabilidade.json",
+    "blob_sha": "7d91a960b5901e1595e723d0382ddd3693616a62",
+    "records": 4089
+  },
+  "loader": {
+    "path": "lib/question-restorations.js",
+    "base_blob_sha": "4bfe46f8e3b8367d947d3a2f4ceb374564a58643"
+  },
+  "batch": {
+    "name": "Manobrabilidade lote 143",
+    "ids": [
+      "MAN-1624",
+      "MAN-1625",
+      "MAN-1626",
+      "MAN-1627"
+    ],
+    "source": "IMO Resolution MSC.137(76), Annex 6 §§4.2.3–4.2.8, printed pp.3–4",
+    "answers_preserved": {
+      "MAN-1624": "D",
+      "MAN-1625": "E",
+      "MAN-1626": "A",
+      "MAN-1627": "B"
+    }
+  },
+  "previous_checkpoint_library": "PSCPP_Auditoria_Banco_a_Banco_2026-12-01_Manobrabilidade_Lote130.json",
+  "previous_github_pr402_head": "211ead8dd7bc7cbe05b88a26bcc0e1da7296b079",
+  "tests": {
+    "audit_main": "not yet returned for latest head",
+    "full_question_bank_audit": "not yet returned for latest head",
+    "ci": "not yet returned for latest head",
+    "previous_head_211ead8": "Audit Main and Full Audit success; CI in progress",
+    "runtime": "not verified",
+    "filters": "not verified",
+    "http_smoke": "not verified"
+  },
+  "vercel": {
+    "preview_deployment_id": "dpl_HiYzhXGbdjzuiDngW5czUHtkDLLF",
+    "preview_state": "QUEUED",
+    "preview_sha": "b1b755309bdee0fe68f71873cb23518c511448cd",
+    "production_deployment_id": "dpl_HkzNv6SxobosrpxCDTcK6Y57fgfX",
+    "production_state": "READY",
+    "production_sha": "b3db0c3ddda46c7deb87ae239a0ef33f848c8341"
+  },
+  "pending": [
+    "semantic duplicate comparison against all 4,089 items",
+    "MAN-1628–MAN-1633",
+    "runtime and filter validation",
+    "merge and production READY",
+    "resolve duplicate candidates for MAN-1624–1627 before merge",
+    "Resolve duplicate candidates MAN-1624/MAN-190, MAN-1625/MAN-191, MAN-1626/MAN-329 and MAN-202, MAN-1627/MAN-330 and MAN-203.",
+    "Await checks and Vercel preview for current PR #402 head.",
+    "Do not merge until semantic duplicate handling and required checks are complete."
+  ],
+  "next_batch": "MAN-1628–MAN-1637; keep Manobrabilidade active",
+  "duplicate_review": {
+    "status": "candidates-found; unresolved",
+    "pairs": [
+      [
+        "MAN-1624",
+        "MAN-190"
+      ],
+      [
+        "MAN-1625",
+        "MAN-191"
+      ],
+      [
+        "MAN-1626",
+        "MAN-329"
+      ],
+      [
+        "MAN-1626",
+        "MAN-202"
+      ],
+      [
+        "MAN-1627",
+        "MAN-330"
+      ],
+      [
+        "MAN-1627",
+        "MAN-203"
+      ]
+    ],
+    "decision": "No merge until items are made non-duplicative or appropriately handled; no activity/quarantine state changed."
+  },
+  "pr": {
+    "number": 402,
+    "url": "https://github.com/noconvescomdavi/simulado-pscpp/pull/402",
+    "state": "open",
+    "head_sha": "b1b755309bdee0fe68f71873cb23518c511448cd",
+    "ahead_of_main": 46,
+    "behind_main": 0,
+    "mergeable_at_last_query": false
+  },
+  "library": {
+    "latest_checkpoint_found": "PSCPP_Auditoria_Banco_a_Banco_2026-12-01_Manobrabilidade_Lote130.json",
+    "new_checkpoint_upload": "failed: library_storage_limit_exceeded",
+    "durable_git_checkpoint": "reports/audits/PSCPP_Auditoria_Banco_a_Banco_2026-12-03_Manobrabilidade_Lote143.json"
+  },
+  "reconciliation": {
+    "main_sha": "b3db0c3ddda46c7deb87ae239a0ef33f848c8341",
+    "canonical_bank_sha": "7d91a960b5901e1595e723d0382ddd3693616a62",
+    "canonical_bank_records": 4089,
+    "loader_main_sha": "a337a1ae264aec158c7e7926e7f331070b40e4a4",
+    "pr402_contains_lots": [
+      139,
+      140,
+      141,
+      142,
+      143
+    ],
+    "pr403": "closed to avoid same-path conflict"
+  }
+}

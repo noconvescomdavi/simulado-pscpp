@@ -1,0 +1,64 @@
+{
+  "schema_version": "1.0",
+  "bank": "manobrabilidade",
+  "audit_batch": 148,
+  "source": "IMO MSC.137(76)",
+  "questions": [
+    {
+      "id": "MAN-1632",
+      "question": "Segundo a Resolução IMO MSC.137(76), §5.2, em quais condições devem ser conduzidos os ensaios de manobra usados para avaliar o desempenho do navio?",
+      "options": [
+        {
+          "key": "A",
+          "text": "Somente para boreste, em águas restritas, com o navio em lastro e aproximação variável."
+        },
+        {
+          "key": "B",
+          "text": "Para ambos os bordos, em mar moderado, com qualquer condição de carga e sem velocidade de aproximação estabilizada."
+        },
+        {
+          "key": "C",
+          "text": "Para bombordo e boreste, em águas profundas e sem restrições, ambiente calmo, condição de plena carga (calado de verão) e quilha plana, com aproximação estabilizada na velocidade de ensaio."
+        },
+        {
+          "key": "D",
+          "text": "Em águas profundas e ambiente calmo, mas com trim livre e sem exigência de aproximação estabilizada."
+        },
+        {
+          "key": "E",
+          "text": "Em plena carga e quilha plana, mas apenas para um bordo e sem considerar as condições ambientais."
+        }
+      ],
+      "correct_answer": "C",
+      "explanation": "A alternativa C reproduz cumulativamente as quatro condições do §5.2.1–5.2.4 e a exigência de ensaios para bombordo e boreste: águas profundas e irrestritas; ambiente calmo; plena carga correspondente ao calado de verão, em quilha plana; e aproximação estabilizada na velocidade de ensaio. A omite a realização para ambos os bordos e substitui as condições de água/carga; B altera ambiente, carga e regime de aproximação; D elimina a condição de quilha plana e a aproximação estabilizada; E restringe o ensaio a um bordo e desconsidera as condições ambientais.",
+      "source": {
+        "author": "INTERNATIONAL MARITIME ORGANIZATION (IMO)",
+        "title": "Standards for Ship Manoeuvrability",
+        "edition": "Resolution MSC.137(76), adopted 4 December 2002",
+        "locator": "Annex 6, §5.2.1–5.2.4, Annex 6 p.4"
+      },
+      "provenance": {
+        "method": "individual-primary-source-audit",
+        "audit_batch": "Manobrabilidade lote 148",
+        "source_url": "https://wwwcdn.imo.org/localresources/en/KnowledgeCentre/IndexofIMOResolutions/MSCResolutions/MSC.137%2876%29.pdf#page=5"
+      },
+      "validation": {
+        "source_verified": true,
+        "key_verified": true,
+        "unique_answer_checked": true,
+        "duplicate_checked": false,
+        "verified_locator": true,
+        "verified_on": "2026-12-03",
+        "review": "Enunciado reconstruído para cobrar condições normativas cumulativas do §5.2. A alternativa C é a única que contém todos os requisitos; os quatro distratores omitem ou alteram pelo menos uma condição. Revisão semântica global e colisão de conceitos pendentes."
+      },
+      "taxonomy": {
+        "subject_id": "I",
+        "subject_slug": "manobrabilidade",
+        "bibliography_id": "msc137",
+        "chapter_id": "msc137::annex6",
+        "topic_id": "I-msc137-annex6-5-2-condicoes-ensaios",
+        "subtopic_id": null
+      }
+    }
+  ]
+}
