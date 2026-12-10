@@ -1,0 +1,467 @@
+{
+  "audit": {
+    "batch": "Manobrabilidade — revisão individual MAN-1675–MAN-1678",
+    "audit_id": "PSCPP-MAN-LEME-1675-1678",
+    "reviewed_on": "2026-12-10",
+    "baseline_main_sha": "7d91a960b5901e1595e723d0382ddd3693616a62",
+    "canonical_bank_path": "data/questions/manobrabilidade.json",
+    "canonical_bank_blob_sha": "7d91a960b5901e1595e723d0382ddd3693616a62",
+    "canonical_record_count": 4089,
+    "restoration_loader_path": "lib/question-restorations.js",
+    "catalog_path": "data/study/bibliography.js",
+    "catalog_blob_sha": "e5ab2901f77987859aa4148b8b08189a508e7472",
+    "source_files": [
+      {
+        "title": "Principles of Naval Architecture, Volume III",
+        "edition": "Second Revision, First Printing, November 1989",
+        "filename": "Lewis E.V. Principles of Naval Architecture Second Revision. Volume III, 1988.pdf",
+        "drive_url": "https://drive.google.com/file/d/1Za6N1Cbbo6v_ZZ-g1UxFWQ82SLsMrOjp/view",
+        "checked_locators": [
+          "Chapter IX §14.1, printed pp.292–293 / PDF pp.301–302",
+          "Chapter IX §14.2, printed pp.293–294 / PDF pp.302–303"
+        ]
+      },
+      {
+        "title": "Standards for Ship Manoeuvrability",
+        "edition": "Resolution MSC.137(76), adopted 4 December 2002",
+        "official_url": "https://navcen.uscg.gov/sites/default/files/pdf/marcomms/imo/msc_resolutions/Resolution%20MSC.137%2876%29.pdf",
+        "checked_locators": [
+          "Annex 6 §4.2.2, PDF p.3",
+          "Annex 6 §4.2.3, PDF p.3"
+        ]
+      }
+    ],
+    "records": [
+      {
+        "id": "MAN-1675",
+        "answer_before": "E",
+        "answer_after": "E",
+        "primary_locator": "Chapter IX §14.1, printed pp.292–293 / PDF pp.301–302",
+        "result": "reviewed-and-corrected",
+        "source_evidence": "Lewis states that the isolated-rudder equations assume no interaction; in practical cases interaction with the ship and appendages can increase total Y-force and move its center of action forward of the rudder CP."
+      },
+      {
+        "id": "MAN-1676",
+        "answer_before": "A",
+        "answer_after": "A",
+        "primary_locator": "Chapter IX §14.2, printed pp.293–294 / PDF pp.302–303",
+        "result": "reviewed-and-corrected",
+        "source_evidence": "Lewis defines stall as an abrupt discontinuity in lift versus angle of attack; separation advances along the downstream side, slope decreases, and lift falls beyond the critical stall angle."
+      },
+      {
+        "id": "MAN-1677",
+        "answer_before": "B",
+        "answer_after": "B",
+        "primary_locator": "MSC.137(76), Annex 6 §4.2.2, PDF p.3",
+        "result": "reviewed-and-corrected",
+        "source_evidence": "Turning circle manoeuvre is performed to both starboard and port with 35° rudder or maximum permissible at test speed, after steady approach with zero yaw rate."
+      },
+      {
+        "id": "MAN-1678",
+        "answer_before": "C",
+        "answer_after": "C",
+        "primary_locator": "MSC.137(76), Annex 6 §4.2.3, PDF p.3",
+        "result": "reviewed-and-corrected",
+        "source_evidence": "Advance is the distance travelled by the midship point in the direction of the original course from rudder order until heading changes 90°."
+      }
+    ],
+    "preserved_invariants": [
+      "Four original IDs preserved.",
+      "Original answer keys E/A/B/C preserved.",
+      "Module, topic_code, topic, difficulty, taxonomy, tracking and activity state preserved.",
+      "Canonical question bank unchanged.",
+      "Separate Simulado PSCPP bank unchanged.",
+      "No learner data, history or quarantine status changed."
+    ]
+  },
+  "questions": [
+    {
+      "id": "MAN-1675",
+      "style": "Conceitual",
+      "question": "Quando se compara um leme instalado sob a popa com o mesmo leme isolado em escoamento uniforme, qual efeito da interação com o casco e seus apêndices é descrito por Lewis?",
+      "options": [
+        {
+          "key": "A",
+          "text": "A interação é desprezível na configuração usual, de modo que a força total do conjunto permanece igual à do leme isolado."
+        },
+        {
+          "key": "B",
+          "text": "A esteira do casco reduz necessariamente a força lateral total do conjunto abaixo da força calculada para o leme isolado."
+        },
+        {
+          "key": "C",
+          "text": "A interação desloca o centro de ação para ré do centro de pressão do próprio leme."
+        },
+        {
+          "key": "D",
+          "text": "A interação decorre exclusivamente do torque do eixo propulsor e não envolve o campo de pressão junto ao casco."
+        },
+        {
+          "key": "E",
+          "text": "A interação altera o campo de pressão e o escoamento junto ao leme; em casos práticos, a força lateral total do sistema casco-leme pode superar a estimada para o leme isolado, com centro de ação mais a vante."
+        }
+      ],
+      "correct_answer": "E",
+      "explanation": "Lewis ressalva que as equações do leme isolado valem para a condição especial de ausência de interação. Em aplicações práticas, a interação entre o campo de pressão do leme, o casco e os apêndices pode aumentar a força Y do conjunto e deslocar seu centro de ação para vante do centro de pressão do leme. As alternativas A e B negam ou invertem esse efeito; C inverte o deslocamento; D reduz indevidamente a interação ao eixo propulsor.",
+      "source": {
+        "locator": "Chapter IX §14.1 — Geometry, Forces, and Moments, printed pp.292–293 (PDF pp.301–302)."
+      },
+      "provenance": {
+        "method": "individual-source-audit",
+        "rewrite_reason": "removed-repeated-template-and-rebuilt-item-around-a-distinct-source-supported-claim",
+        "source_audit": {
+          "audit_id": "PSCPP-MAN-LEME-1675-1678",
+          "reviewed_on": "2026-12-10",
+          "baseline_main_sha": "7d91a960b5901e1595e723d0382ddd3693616a62",
+          "canonical_blob_sha": "7d91a960b5901e1595e723d0382ddd3693616a62",
+          "prior_served_layer": "canonical",
+          "primary_source": {
+            "0": "L",
+            "1": "E",
+            "2": "W",
+            "3": "I",
+            "4": "S",
+            "5": ",",
+            "6": " ",
+            "7": "E",
+            "8": "d",
+            "9": "w",
+            "10": "a",
+            "11": "r",
+            "12": "d",
+            "13": " ",
+            "14": "V",
+            "15": ".",
+            "16": " ",
+            "17": "(",
+            "18": "e",
+            "19": "d",
+            "20": "i",
+            "21": "t",
+            "22": "o",
+            "23": "r",
+            "24": ")",
+            "locator": "Chapter IX §14.1 — Geometry, Forces, and Moments, printed pp.292–293 (PDF pp.301–302)."
+          },
+          "fields_reviewed": [
+            "stem",
+            "options A-E",
+            "correct_answer",
+            "explanation",
+            "author",
+            "edition",
+            "chapter",
+            "section",
+            "printed_page",
+            "style",
+            "taxonomy",
+            "catalog_entry",
+            "served_layer",
+            "duplicate_candidates",
+            "single_answer"
+          ],
+          "result": "reviewed-and-corrected"
+        }
+      }
+    },
+    {
+      "id": "MAN-1676",
+      "style": "Conceitual",
+      "question": "Ao aumentar progressivamente o ângulo de ataque de um leme, qual descrição corresponde ao estol hidrodinâmico definido por Lewis?",
+      "options": [
+        {
+          "key": "A",
+          "text": "A separação cresce a partir do lado de jusante; a inclinação da curva de sustentação diminui e, ao atingir o ângulo crítico, ocorre uma descontinuidade no crescimento da sustentação, que passa a cair."
+        },
+        {
+          "key": "B",
+          "text": "A pressão cai até a pressão de vapor, formando cavidades; esse fenômeno define o estol independentemente do ângulo de ataque."
+        },
+        {
+          "key": "C",
+          "text": "O ar atmosférico é aspirado pela superfície livre até o lado de sucção; esse fenômeno é sempre idêntico ao estol."
+        },
+        {
+          "key": "D",
+          "text": "A sustentação mantém a mesma inclinação linear após o ângulo crítico, enquanto apenas o arrasto deixa de variar."
+        },
+        {
+          "key": "E",
+          "text": "O escoamento se separa simultaneamente em toda a superfície e a força normal torna-se exatamente nula no primeiro instante de separação."
+        }
+      ],
+      "correct_answer": "A",
+      "explanation": "Na §14.2, estol é definido como descontinuidade mais ou menos abrupta da curva sustentação versus ângulo de ataque. À medida que o ângulo cresce, a separação no lado de jusante avança ao longo da corda, a inclinação da curva diminui e, no ângulo crítico, a sustentação começa a diminuir. Cavitação e aeração são fenômenos distintos, tratados separadamente na mesma seção.",
+      "source": {
+        "locator": "Chapter IX §14.2 — Flow Around a Ship’s Rudder, printed pp.293–294 (PDF pp.302–303)."
+      },
+      "provenance": {
+        "method": "individual-source-audit",
+        "rewrite_reason": "removed-repeated-template-and-rebuilt-item-around-a-distinct-source-supported-claim",
+        "source_audit": {
+          "audit_id": "PSCPP-MAN-LEME-1675-1678",
+          "reviewed_on": "2026-12-10",
+          "baseline_main_sha": "7d91a960b5901e1595e723d0382ddd3693616a62",
+          "canonical_blob_sha": "7d91a960b5901e1595e723d0382ddd3693616a62",
+          "prior_served_layer": "canonical",
+          "primary_source": {
+            "0": "L",
+            "1": "E",
+            "2": "W",
+            "3": "I",
+            "4": "S",
+            "5": ",",
+            "6": " ",
+            "7": "E",
+            "8": "d",
+            "9": "w",
+            "10": "a",
+            "11": "r",
+            "12": "d",
+            "13": " ",
+            "14": "V",
+            "15": ".",
+            "16": " ",
+            "17": "(",
+            "18": "e",
+            "19": "d",
+            "20": "i",
+            "21": "t",
+            "22": "o",
+            "23": "r",
+            "24": ")",
+            "locator": "Chapter IX §14.2 — Flow Around a Ship’s Rudder, printed pp.293–294 (PDF pp.302–303)."
+          },
+          "fields_reviewed": [
+            "stem",
+            "options A-E",
+            "correct_answer",
+            "explanation",
+            "author",
+            "edition",
+            "chapter",
+            "section",
+            "printed_page",
+            "style",
+            "taxonomy",
+            "catalog_entry",
+            "served_layer",
+            "duplicate_candidates",
+            "single_answer"
+          ],
+          "result": "reviewed-and-corrected"
+        }
+      }
+    },
+    {
+      "id": "MAN-1677",
+      "style": "Normativa",
+      "question": "Segundo a IMO MSC.137(76), como deve ser executada a manobra de turning circle usada no padrão de manobrabilidade?",
+      "options": [
+        {
+          "key": "A",
+          "text": "Somente para boreste, com 10° de leme, após a embarcação atingir velocidade nula."
+        },
+        {
+          "key": "B",
+          "text": "Para boreste e bombordo, com 35° de leme ou o máximo ângulo permitido na velocidade de teste, após aproximação estabilizada com taxa de guinada zero."
+        },
+        {
+          "key": "C",
+          "text": "Para ambos os bordos, com 20° de leme, iniciando a reversão quando a proa variar 10°."
+        },
+        {
+          "key": "D",
+          "text": "Somente em águas rasas, com o leme mantido a meio durante toda a trajetória."
+        },
+        {
+          "key": "E",
+          "text": "Para boreste e bombordo, mas apenas depois de uma ordem de máquina a ré e parada completa."
+        }
+      ],
+      "correct_answer": "B",
+      "explanation": "A definição normativa da turning circle manoeuvre exige execução para boreste e bombordo, com 35° de leme ou o máximo permissível na velocidade de teste, após aproximação estável com taxa de guinada zero. A alternativa C descreve parâmetros de ensaio zig-zag, não a turning circle.",
+      "source": {
+        "locator": "Resolution MSC.137(76), Annex 6, §4.2.2, PDF p.3."
+      },
+      "provenance": {
+        "method": "individual-source-audit",
+        "rewrite_reason": "removed-repeated-template-and-rebuilt-item-around-a-distinct-source-supported-claim",
+        "source_audit": {
+          "audit_id": "PSCPP-MAN-LEME-1675-1678",
+          "reviewed_on": "2026-12-10",
+          "baseline_main_sha": "7d91a960b5901e1595e723d0382ddd3693616a62",
+          "canonical_blob_sha": "7d91a960b5901e1595e723d0382ddd3693616a62",
+          "prior_served_layer": "canonical",
+          "primary_source": {
+            "0": "I",
+            "1": "N",
+            "2": "T",
+            "3": "E",
+            "4": "R",
+            "5": "N",
+            "6": "A",
+            "7": "T",
+            "8": "I",
+            "9": "O",
+            "10": "N",
+            "11": "A",
+            "12": "L",
+            "13": " ",
+            "14": "M",
+            "15": "A",
+            "16": "R",
+            "17": "I",
+            "18": "T",
+            "19": "I",
+            "20": "M",
+            "21": "E",
+            "22": " ",
+            "23": "O",
+            "24": "R",
+            "25": "G",
+            "26": "A",
+            "27": "N",
+            "28": "I",
+            "29": "Z",
+            "30": "A",
+            "31": "T",
+            "32": "I",
+            "33": "O",
+            "34": "N",
+            "35": " ",
+            "36": "(",
+            "37": "I",
+            "38": "M",
+            "39": "O",
+            "40": ")",
+            "locator": "Resolution MSC.137(76), Annex 6, §4.2.2, PDF p.3."
+          },
+          "fields_reviewed": [
+            "stem",
+            "options A-E",
+            "correct_answer",
+            "explanation",
+            "author",
+            "edition",
+            "chapter",
+            "section",
+            "printed_page",
+            "style",
+            "taxonomy",
+            "catalog_entry",
+            "served_layer",
+            "duplicate_candidates",
+            "single_answer"
+          ],
+          "result": "reviewed-and-corrected"
+        }
+      }
+    },
+    {
+      "id": "MAN-1678",
+      "style": "Normativa",
+      "question": "Na definição de advance da IMO MSC.137(76), qual distância deve ser medida durante a turning circle manoeuvre?",
+      "options": [
+        {
+          "key": "A",
+          "text": "A distância perpendicular ao rumo original entre a posição da ordem de leme e a posição em que a proa varia 180°."
+        },
+        {
+          "key": "B",
+          "text": "A distância ao longo da trajetória do ponto médio do navio desde a ordem de máquina a ré até a parada na água."
+        },
+        {
+          "key": "C",
+          "text": "A distância percorrida pelo ponto médio do navio na direção do rumo original, desde a ordem de leme até a proa variar 90° em relação ao rumo original."
+        },
+        {
+          "key": "D",
+          "text": "O ângulo entre o rumo inicial e a tangente à trajetória no regime de giro estabilizado."
+        },
+        {
+          "key": "E",
+          "text": "O raio do círculo descrito pelo centro de gravidade durante a fase de giro estabilizado."
+        }
+      ],
+      "correct_answer": "C",
+      "explanation": "A IMO define advance como a distância percorrida na direção do rumo original pelo ponto médio do navio, desde a posição em que a ordem de leme é dada até a posição em que o aproamento mudou 90°. A alternativa A descreve a dimensão transversal associada ao tactical diameter; B descreve track reach; D é angular e E é raio de giro.",
+      "source": {
+        "locator": "Resolution MSC.137(76), Annex 6, §4.2.3, PDF p.3."
+      },
+      "provenance": {
+        "method": "individual-source-audit",
+        "rewrite_reason": "removed-repeated-template-and-rebuilt-item-around-a-distinct-source-supported-claim",
+        "source_audit": {
+          "audit_id": "PSCPP-MAN-LEME-1675-1678",
+          "reviewed_on": "2026-12-10",
+          "baseline_main_sha": "7d91a960b5901e1595e723d0382ddd3693616a62",
+          "canonical_blob_sha": "7d91a960b5901e1595e723d0382ddd3693616a62",
+          "prior_served_layer": "canonical",
+          "primary_source": {
+            "0": "I",
+            "1": "N",
+            "2": "T",
+            "3": "E",
+            "4": "R",
+            "5": "N",
+            "6": "A",
+            "7": "T",
+            "8": "I",
+            "9": "O",
+            "10": "N",
+            "11": "A",
+            "12": "L",
+            "13": " ",
+            "14": "M",
+            "15": "A",
+            "16": "R",
+            "17": "I",
+            "18": "T",
+            "19": "I",
+            "20": "M",
+            "21": "E",
+            "22": " ",
+            "23": "O",
+            "24": "R",
+            "25": "G",
+            "26": "A",
+            "27": "N",
+            "28": "I",
+            "29": "Z",
+            "30": "A",
+            "31": "T",
+            "32": "I",
+            "33": "O",
+            "34": "N",
+            "35": " ",
+            "36": "(",
+            "37": "I",
+            "38": "M",
+            "39": "O",
+            "40": ")",
+            "locator": "Resolution MSC.137(76), Annex 6, §4.2.3, PDF p.3."
+          },
+          "fields_reviewed": [
+            "stem",
+            "options A-E",
+            "correct_answer",
+            "explanation",
+            "author",
+            "edition",
+            "chapter",
+            "section",
+            "printed_page",
+            "style",
+            "taxonomy",
+            "catalog_entry",
+            "served_layer",
+            "duplicate_candidates",
+            "single_answer"
+          ],
+          "result": "reviewed-and-corrected"
+        }
+      }
+    }
+  ]
+}
