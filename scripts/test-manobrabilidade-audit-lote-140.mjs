@@ -57,9 +57,13 @@ for (const [id,key,workId,chapterId] of expected) {
   assert.equal(taxonomy.chapter.id, chapterId);
   assert.equal(taxonomy.section, q.source.locator);
   assert.ok(questionMatchesFilters(q, {work_id:workId,chapter_id:chapterId}, "manobrabilidade"), `Filtro de obra/capítulo falhou: ${id}`);
-  const exactStemDuplicates = canonical.questions.filter(other => other.id !== id &&
+  const exactStemDuplicates = active.questions.filter(other => other.id !== id &&
     String(other.question||"").trim().replace(/\s+/g," ").toLocaleLowerCase("pt-BR") ===
     String(q.question||"").trim().replace(/\s+/g," ").toLocaleLowerCase("pt-BR"));
-  assert.equal(exactStemDuplicates.length, 0, `Enunciado duplicado exato: ${id}`);
+  assert.equal(exactStemDuplicates.length, 0, `Enunciado duplicado exato na camada servida: ${id}`);
+  const optionSignature = q.options.map(o => o.text.trim().toLocaleLowerCase("pt-BR")).sort().join("|");
+  const exactOptionDuplicates = active.questions.filter(other => other.id !== id &&
+    Array.isArray(other.options) && other.options.map(o => String(o.text||"").trim().toLocaleLowerCase("pt-BR")).sort().join("|") === optionSignature);
+  assert.equal(exactOptionDuplicates.length, 0, `Conjunto de alternativas duplicado na camada servida: ${id}`);
 }
 console.log("MAN-1634–1643: 10 questões ativas, IDs/gabaritos/taxonomia preservados; localizadores e filtros servidos; sem duplicidade exata de enunciado.");
