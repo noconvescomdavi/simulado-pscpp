@@ -13,8 +13,8 @@
         "title": "IMO Resolution MSC.137(76) — Standards for Ship Manoeuvrability",
         "edition": "adopted 4 December 2002",
         "checked_locators": [
-          "Annex 6 §§4.2.10–4.2.11 and §5.3.4, printed/PDF pp.4–5",
-          "Annex 6 §§5.1–5.2, printed/PDF pp.4–5"
+          "Annex 6, §5.1, printed/PDF p.4",
+          "Annex 6, §5.3.4, printed/PDF p.5"
         ],
         "url": "https://navcen.uscg.gov/sites/default/files/pdf/marcomms/imo/msc_resolutions/Resolution%20MSC.137%2876%29.pdf"
       },
@@ -37,9 +37,14 @@
         "answer_after": "A",
         "prior_served_layer": "canonical",
         "served_layer_after": "data/question-restorations/manobrabilidade-fontes-lote-139.json",
-        "primary_locator": "Annex 6, §§4.2.10–4.2.11 and §5.3.4; printed pp.4–5 (PDF pp.4–5).",
+        "primary_locator": "Annex 6, §5.3.4 — Stopping ability criterion, printed/PDF p.5.",
         "result": "reviewed-and-corrected",
-        "source_evidence": "A MSC.137(76), Annex 6, §4.2.10 define o full astern stopping test como a determinação do track reach desde a ordem de toda força a ré até a parada do navio na água. O §4.2.11 mede essa distância ao longo da trajetória do ponto médio do navio, desde a posição da ordem até a posição de parada. O critério de aceitação correspondente aparece no §5.3.4; não se trata de tempo de parada nem de distância sobre o fundo."
+        "source_evidence": "A MSC.137(76), Annex 6, §5.3.4 estabelece como critério normal que o track reach no full astern stopping test não exceda 15 comprimentos do navio. A Administração pode modificar esse valor quando o deslocamento elevado tornar o critério impraticável, mas o limite máximo não pode exceder 20 comprimentos. A definição de como medir track reach está separadamente no §4.2.11.",
+        "related_ids_checked": [
+          "MAN-167",
+          "MAN-2656",
+          "MAN-1576"
+        ]
       },
       {
         "id": "MAN-1037",
@@ -57,9 +62,14 @@
         "answer_after": "C",
         "prior_served_layer": "canonical",
         "served_layer_after": "data/question-restorations/manobrabilidade-fontes-lote-139.json",
-        "primary_locator": "Annex 6, §§5.1–5.2; printed pp.4–5 (PDF pp.4–5).",
+        "primary_locator": "Annex 6, §5.1 — Use of manoeuvring aids, printed/PDF p.4.",
         "result": "reviewed-and-corrected",
-        "source_evidence": "A MSC.137(76), Annex 6, §5.2 exige que as provas sejam conduzidas para ambos os bordos, em águas profundas e irrestritas, ambiente calmo, condição de plena carga correspondente ao calado da linha de carga de verão, quilha nivelada e aproximação estabilizada à velocidade de teste. O §5.1 também limita o uso de auxílios de manobra que não estejam continuamente disponíveis na operação normal."
+        "source_evidence": "A MSC.137(76), Annex 6, §5.1 determina que as manobras padronizadas sejam realizadas sem o uso de auxílios de manobra que não estejam continuamente e prontamente disponíveis na operação normal. A regra evita que a avaliação dependa de recursos excepcionais que não representem a capacidade operacional usual do navio.",
+        "related_ids_checked": [
+          "MAN-232",
+          "MAN-1526",
+          "MAN-601"
+        ]
       },
       {
         "id": "MAN-1039",
@@ -109,38 +119,38 @@
       "topic": "Parada crash stop",
       "difficulty": "Difícil",
       "style": "Normativa",
-      "question": "No ensaio de parada com ordem de máquina a toda força a ré (full astern stopping test), qual grandeza é determinada e entre quais instantes ela é medida?",
+      "question": "Conforme a MSC.137(76), qual limite de track reach deve ser observado no critério normal de stopping ability para o full astern stopping test?",
       "options": [
         {
           "key": "A",
-          "text": "A distância ao longo da trajetória do ponto médio do navio, desde a posição em que é dada a ordem de toda força a ré até a posição em que o navio para na água."
+          "text": "O track reach não deve exceder 15 comprimentos do navio; quando esse critério for impraticável para navios de grande deslocamento, a Administração pode modificá-lo, mas o limite não deve ultrapassar 20 comprimentos."
         },
         {
           "key": "B",
-          "text": "A distância longitudinal desde o instante em que a rotação do eixo começa a diminuir até o instante em que o hélice atinge rotação zero."
+          "text": "O track reach deve ser inferior a 10 comprimentos em todos os navios, sem exceção administrativa."
         },
         {
           "key": "C",
-          "text": "O tempo entre a ordem de toda força a ré e o instante em que o navio atinge velocidade nula sobre o fundo, independentemente da corrente."
+          "text": "O limite é de 20 comprimentos para qualquer navio, podendo ser ampliado quando houver corrente favorável."
         },
         {
           "key": "D",
-          "text": "A distância transversal entre a posição do centro de gravidade e o ponto em que o navio completa uma guinada de 180°."
+          "text": "O critério é expresso em tempo de parada, não em distância, e não admite ajuste para navios de grande deslocamento."
         },
         {
           "key": "E",
-          "text": "A distância percorrida somente durante a fase de aceleração do motor, excluindo a inércia do navio."
+          "text": "O track reach pode ultrapassar 20 comprimentos sempre que o navio utilizar propulsão convencional."
         }
       ],
       "correct_answer": "A",
-      "explanation": "A MSC.137(76), Annex 6, §4.2.10 define o full astern stopping test como a determinação do track reach desde a ordem de toda força a ré até a parada do navio na água. O §4.2.11 mede essa distância ao longo da trajetória do ponto médio do navio, desde a posição da ordem até a posição de parada. O critério de aceitação correspondente aparece no §5.3.4; não se trata de tempo de parada nem de distância sobre o fundo.",
+      "explanation": "A MSC.137(76), Annex 6, §5.3.4 estabelece como critério normal que o track reach no full astern stopping test não exceda 15 comprimentos do navio. A Administração pode modificar esse valor quando o deslocamento elevado tornar o critério impraticável, mas o limite máximo não pode exceder 20 comprimentos. A definição de como medir track reach está separadamente no §4.2.11.",
       "source": {
         "author": "INTERNATIONAL MARITIME ORGANIZATION (IMO)",
         "title": "Standards for Ship Manoeuvrability",
         "edition": "Resolution MSC.137(76), adopted 4 December 2002",
-        "locator": "Annex 6, §§4.2.10–4.2.11 and §5.3.4; printed pp.4–5 (PDF pp.4–5).",
-        "printed_page": "4–5",
-        "pdf_page": "4–5",
+        "locator": "Annex 6, §5.3.4 — Stopping ability criterion, printed/PDF p.5.",
+        "printed_page": "5",
+        "pdf_page": "5",
         "url": "https://navcen.uscg.gov/sites/default/files/pdf/marcomms/imo/msc_resolutions/Resolution%20MSC.137%2876%29.pdf"
       },
       "tags": [
@@ -214,7 +224,7 @@
             "estado de atividade"
           ],
           "result": "reviewed-and-corrected",
-          "source_evidence": "A MSC.137(76), Annex 6, §4.2.10 define o full astern stopping test como a determinação do track reach desde a ordem de toda força a ré até a parada do navio na água. O §4.2.11 mede essa distância ao longo da trajetória do ponto médio do navio, desde a posição da ordem até a posição de parada. O critério de aceitação correspondente aparece no §5.3.4; não se trata de tempo de parada nem de distância sobre o fundo."
+          "source_evidence": "A MSC.137(76), Annex 6, §5.3.4 estabelece como critério normal que o track reach no full astern stopping test não exceda 15 comprimentos do navio. A Administração pode modificar esse valor quando o deslocamento elevado tornar o critério impraticável, mas o limite máximo não pode exceder 20 comprimentos. A definição de como medir track reach está separadamente no §4.2.11."
         }
       }
     },
@@ -343,38 +353,38 @@
       "topic": "Critérios IMO",
       "difficulty": "Médio",
       "style": "Normativa",
-      "question": "Para que os resultados de uma prova de manobrabilidade sejam comparáveis aos critérios da MSC.137(76), qual conjunto de condições de ensaio deve ser observado?",
+      "question": "Segundo a MSC.137(76), qual restrição se aplica ao uso de auxílios durante a execução das manobras padronizadas?",
       "options": [
         {
           "key": "A",
-          "text": "Ensaios em qualquer profundidade, com vento moderado, condição de lastro e aproximação com taxa de guinada constante."
+          "text": "Qualquer auxílio disponível no estaleiro pode ser utilizado, desde que reduza o tempo de execução da prova."
         },
         {
           "key": "B",
-          "text": "Ensaios somente a boreste, em águas restritas, com carga parcial e velocidade escolhida após o início da manobra."
+          "text": "Auxílios de manobra podem ser utilizados livremente durante o ensaio, desde que o comandante os autorize."
         },
         {
           "key": "C",
-          "text": "Ensaios a bombordo e a boreste, em águas profundas e irrestritas, ambiente calmo, navio em plena carga de verão e quilha nivelada, com aproximação estabilizada à velocidade de teste."
+          "text": "Não devem ser utilizados auxílios de manobra que não estejam continuamente e prontamente disponíveis na operação normal do navio."
         },
         {
           "key": "D",
-          "text": "Ensaios em águas profundas, mas com corrente transversal representativa, trim livre e uso de auxílio de manobra não disponível na operação normal."
+          "text": "Os auxílios devem ser desligados inclusive quando façam parte da configuração normal e contínua de operação do navio."
         },
         {
           "key": "E",
-          "text": "Ensaios em condição leve, com velocidade máxima de serviço e aproximação deliberadamente instável para ampliar a resposta do leme."
+          "text": "A restrição aplica-se somente a ensaios de zigue-zague, não às demais manobras padronizadas."
         }
       ],
       "correct_answer": "C",
-      "explanation": "A MSC.137(76), Annex 6, §5.2 exige que as provas sejam conduzidas para ambos os bordos, em águas profundas e irrestritas, ambiente calmo, condição de plena carga correspondente ao calado da linha de carga de verão, quilha nivelada e aproximação estabilizada à velocidade de teste. O §5.1 também limita o uso de auxílios de manobra que não estejam continuamente disponíveis na operação normal.",
+      "explanation": "A MSC.137(76), Annex 6, §5.1 determina que as manobras padronizadas sejam realizadas sem o uso de auxílios de manobra que não estejam continuamente e prontamente disponíveis na operação normal. A regra evita que a avaliação dependa de recursos excepcionais que não representem a capacidade operacional usual do navio.",
       "source": {
         "author": "INTERNATIONAL MARITIME ORGANIZATION (IMO)",
         "title": "Standards for Ship Manoeuvrability",
         "edition": "Resolution MSC.137(76), adopted 4 December 2002",
-        "locator": "Annex 6, §§5.1–5.2; printed pp.4–5 (PDF pp.4–5).",
-        "printed_page": "4–5",
-        "pdf_page": "4–5",
+        "locator": "Annex 6, §5.1 — Use of manoeuvring aids, printed/PDF p.4.",
+        "printed_page": "4",
+        "pdf_page": "4",
         "url": "https://navcen.uscg.gov/sites/default/files/pdf/marcomms/imo/msc_resolutions/Resolution%20MSC.137%2876%29.pdf"
       },
       "tags": [
@@ -448,7 +458,7 @@
             "estado de atividade"
           ],
           "result": "reviewed-and-corrected",
-          "source_evidence": "A MSC.137(76), Annex 6, §5.2 exige que as provas sejam conduzidas para ambos os bordos, em águas profundas e irrestritas, ambiente calmo, condição de plena carga correspondente ao calado da linha de carga de verão, quilha nivelada e aproximação estabilizada à velocidade de teste. O §5.1 também limita o uso de auxílios de manobra que não estejam continuamente disponíveis na operação normal."
+          "source_evidence": "A MSC.137(76), Annex 6, §5.1 determina que as manobras padronizadas sejam realizadas sem o uso de auxílios de manobra que não estejam continuamente e prontamente disponíveis na operação normal. A regra evita que a avaliação dependa de recursos excepcionais que não representem a capacidade operacional usual do navio."
         }
       }
     },
