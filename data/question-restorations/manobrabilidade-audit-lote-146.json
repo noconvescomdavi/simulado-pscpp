@@ -1,0 +1,722 @@
+{
+  "audit": {
+    "audit_id": "PSCPP-MAN-146",
+    "reviewed_on": "2026-12-11",
+    "baseline_main_sha": "b3db0c3ddda46c7deb87ae239a0ef33f848c8341",
+    "canonical_bank_path": "data/questions/manobrabilidade.json",
+    "canonical_bank_blob_sha": "7d91a960b5901e1595e723d0382ddd3693616a62",
+    "canonical_record_count": 4089,
+    "runtime_source_path": "lib/question-banks-source.js",
+    "restoration_loader_path": "lib/question-restorations.js",
+    "separate_pscpp_bank": "not modified",
+    "reviewed_ids": [
+      "MAN-1697",
+      "MAN-1698",
+      "MAN-1699",
+      "MAN-1700",
+      "MAN-1701",
+      "MAN-1702"
+    ],
+    "answer_keys_preserved": true,
+    "primary_sources": [
+      {
+        "title": "IMO MSC.1/Circ.1228",
+        "edition": "11 January 2007",
+        "official_url": "https://wwwcdn.imo.org/localresources/en/OurWork/Safety/Documents/Stability/MSC.1-CIRC.1228.pdf",
+        "checked": "Annex §§3.1, 3.2, 3.3.1, 4.2.3.1–4.2.3.3"
+      },
+      {
+        "title": "IMO Resolution A.601(15)",
+        "edition": "adopted 19 November 1987",
+        "official_url": "https://wwwcdn.imo.org/localresources/en/KnowledgeCentre/IndexofIMOResolutions/AssemblyDocuments/A.601%2815%29.pdf",
+        "checked": "Annex §§1.1–1.2 and 3.1–3.3"
+      }
+    ]
+  },
+  "questions": [
+    {
+      "id": "MAN-1697",
+      "subject": "Manobrabilidade do Navio",
+      "module": "6. Mar adverso e informações de manobra a bordo",
+      "topic_code": "6.49",
+      "topic": "Rolamento síncrono",
+      "difficulty": "Fácil",
+      "style": "Situacional",
+      "question": "Segundo a MSC.1/Circ.1228, qual condição caracteriza o rolamento síncrono?",
+      "options": [
+        {
+          "key": "A",
+          "text": "A coincidência entre o período natural de arfagem e o período de encontro das ondas."
+        },
+        {
+          "key": "B",
+          "text": "A proximidade entre o período natural de jogo do navio e o período de encontro das ondas."
+        },
+        {
+          "key": "C",
+          "text": "A coincidência entre a frequência de rotação do propulsor e a frequência própria de guinada."
+        },
+        {
+          "key": "D",
+          "text": "A variação estática do calado entre proa e popa, sem excitação por ondas."
+        },
+        {
+          "key": "E",
+          "text": "A ocorrência exclusiva quando o navio está parado em água abrigada."
+        }
+      ],
+      "correct_answer": "B",
+      "explanation": "A IMO define o rolamento síncrono como a excitação de grandes movimentos de jogo quando o período natural de jogo do navio coincide com o período de encontro das ondas. Em mar de popa ou alheta, a estabilidade transversal marginal pode alongar o período natural. A orientação §4.2.3.1 recomenda evitar a condição em que o período de encontro se aproxima do período natural de jogo.",
+      "source": {
+        "author": "INTERNATIONAL MARITIME ORGANIZATION (IMO)",
+        "title": "Revised Guidance to the Master for Avoiding Dangerous Situations in Adverse Weather and Sea Conditions",
+        "edition": "MSC.1/Circ.1228, 11 January 2007",
+        "locator": "Annex §3.2 — Synchronous rolling motion; §4.2.3.1 — avoidance",
+        "official_url": "https://wwwcdn.imo.org/localresources/en/OurWork/Safety/Documents/Stability/MSC.1-CIRC.1228.pdf"
+      },
+      "tags": [
+        null,
+        "Rolamento síncrono",
+        "manobrabilidade",
+        "msc1228",
+        "msc1228::s3",
+        "rolamento-sincrono"
+      ],
+      "taxonomy": {
+        "subject_id": "I",
+        "subject_slug": "manobrabilidade",
+        "bibliography_id": "msc1228",
+        "chapter_id": "msc1228::s3",
+        "topic_id": "I-msc1228-s3-6-49-rolamento-sincrono",
+        "subtopic_id": null
+      },
+      "tracking": {
+        "subject_slug": "manobrabilidade",
+        "work": {
+          "id": "msc1228",
+          "title": "IMO MSC.1/Circ.1228 — Revised Guidance in Adverse Weather",
+          "author": "INTERNATIONAL MARITIME ORGANIZATION (IMO)"
+        },
+        "chapter": {
+          "id": "msc1228::s3",
+          "number": "s3",
+          "title": "3. Dangerous phenomena",
+          "label": "3. Dangerous phenomena"
+        },
+        "section": "Annex §3.2 — Synchronous rolling motion; §4.2.3.1 — avoidance",
+        "module": "6. Mar adverso e informações de manobra a bordo",
+        "topic": {
+          "id": "I-msc1228-s3-6-49-rolamento-sincrono",
+          "title": "Rolamento síncrono"
+        }
+      },
+      "provenance": {
+        "method": "individual-source-audit",
+        "source_audit": {
+          "audit_id": "PSCPP-MAN-146",
+          "reviewed_on": "2026-12-11",
+          "baseline_main_sha": "b3db0c3ddda46c7deb87ae239a0ef33f848c8341",
+          "canonical_bank_path": "data/questions/manobrabilidade.json",
+          "canonical_bank_blob_sha": "7d91a960b5901e1595e723d0382ddd3693616a62",
+          "primary_source": {
+            "title": "Revised Guidance to the Master for Avoiding Dangerous Situations in Adverse Weather and Sea Conditions",
+            "author": "INTERNATIONAL MARITIME ORGANIZATION (IMO)",
+            "edition": "MSC.1/Circ.1228, 11 January 2007",
+            "locator": "Annex §3.2 — Synchronous rolling motion; §4.2.3.1 — avoidance",
+            "official_url": "https://wwwcdn.imo.org/localresources/en/OurWork/Safety/Documents/Stability/MSC.1-CIRC.1228.pdf"
+          },
+          "fields_reviewed": [
+            "enunciado",
+            "alternativas A–E",
+            "gabarito",
+            "justificativa",
+            "obra",
+            "edição",
+            "capítulo",
+            "seção",
+            "taxonomia",
+            "tracking.section",
+            "resposta única",
+            "conteúdo servido"
+          ],
+          "source_evidence": "A §3.2 declara que grandes movimentos de jogo podem ser excitados quando o período natural de jogo coincide com o período de encontro; §4.2.3.1 determina prevenir a condição T_E ≈ T_R.",
+          "answer_key_before": "B",
+          "answer_key_after": "B",
+          "answer_key_changed": false,
+          "result": "editorially-reconstructed-source-reviewed",
+          "review_note": "Enunciado, alternativas e justificativa reconstruídos a partir da fonte primária oficial; ID, módulo, topic_code e gabarito preservados. A homologação final depende dos testes runtime, filtros e comparação com a baseline."
+        }
+      }
+    },
+    {
+      "id": "MAN-1698",
+      "subject": "Manobrabilidade do Navio",
+      "module": "6. Mar adverso e informações de manobra a bordo",
+      "topic_code": "6.50",
+      "topic": "Rolamento paramétrico",
+      "difficulty": "Médio",
+      "style": "Situacional",
+      "question": "Qual mecanismo físico a IMO associa ao rolamento paramétrico com grandes amplitudes?",
+      "options": [
+        {
+          "key": "A",
+          "text": "A ação periódica do leme, que altera diretamente o momento de inércia transversal."
+        },
+        {
+          "key": "B",
+          "text": "A variação contínua da pressão hidrostática média, independente da passagem das ondas."
+        },
+        {
+          "key": "C",
+          "text": "A variação da estabilidade do navio entre as posições na crista e no cavado da onda."
+        },
+        {
+          "key": "D",
+          "text": "A dissipação viscosa no casco, que transforma resistência friccional em movimento de jogo."
+        },
+        {
+          "key": "E",
+          "text": "A alternância do sentido de rotação do propulsor, que excita o balanço do casco."
+        }
+      ],
+      "correct_answer": "C",
+      "explanation": "A MSC.1/Circ.1228 atribui as grandes amplitudes perigosas do rolamento paramétrico à variação da estabilidade entre a posição do navio na crista e no cavado da onda. A circular descreve condições de excitação com período de encontro aproximadamente igual ao período de jogo ou à sua metade (§3.3.1) e orienta selecionar rumo e velocidade para evitar essas relações (§4.2.3.2).",
+      "source": {
+        "author": "INTERNATIONAL MARITIME ORGANIZATION (IMO)",
+        "title": "Revised Guidance to the Master for Avoiding Dangerous Situations in Adverse Weather and Sea Conditions",
+        "edition": "MSC.1/Circ.1228, 11 January 2007",
+        "locator": "Annex §3.3.1 — Parametric roll motions; §4.2.3.2 — avoidance",
+        "official_url": "https://wwwcdn.imo.org/localresources/en/OurWork/Safety/Documents/Stability/MSC.1-CIRC.1228.pdf"
+      },
+      "tags": [
+        null,
+        "Rolamento paramétrico",
+        "manobrabilidade",
+        "msc1228",
+        "msc1228::s3",
+        "rolamento-parametrico"
+      ],
+      "taxonomy": {
+        "subject_id": "I",
+        "subject_slug": "manobrabilidade",
+        "bibliography_id": "msc1228",
+        "chapter_id": "msc1228::s3",
+        "topic_id": "I-msc1228-s3-6-50-rolamento-parametrico",
+        "subtopic_id": null
+      },
+      "tracking": {
+        "subject_slug": "manobrabilidade",
+        "work": {
+          "id": "msc1228",
+          "title": "IMO MSC.1/Circ.1228 — Revised Guidance in Adverse Weather",
+          "author": "INTERNATIONAL MARITIME ORGANIZATION (IMO)"
+        },
+        "chapter": {
+          "id": "msc1228::s3",
+          "number": "s3",
+          "title": "3. Dangerous phenomena",
+          "label": "3. Dangerous phenomena"
+        },
+        "section": "Annex §3.3.1 — Parametric roll motions; §4.2.3.2 — avoidance",
+        "module": "6. Mar adverso e informações de manobra a bordo",
+        "topic": {
+          "id": "I-msc1228-s3-6-50-rolamento-parametrico",
+          "title": "Rolamento paramétrico"
+        }
+      },
+      "provenance": {
+        "method": "individual-source-audit",
+        "source_audit": {
+          "audit_id": "PSCPP-MAN-146",
+          "reviewed_on": "2026-12-11",
+          "baseline_main_sha": "b3db0c3ddda46c7deb87ae239a0ef33f848c8341",
+          "canonical_bank_path": "data/questions/manobrabilidade.json",
+          "canonical_bank_blob_sha": "7d91a960b5901e1595e723d0382ddd3693616a62",
+          "primary_source": {
+            "title": "Revised Guidance to the Master for Avoiding Dangerous Situations in Adverse Weather and Sea Conditions",
+            "author": "INTERNATIONAL MARITIME ORGANIZATION (IMO)",
+            "edition": "MSC.1/Circ.1228, 11 January 2007",
+            "locator": "Annex §3.3.1 — Parametric roll motions; §4.2.3.2 — avoidance",
+            "official_url": "https://wwwcdn.imo.org/localresources/en/OurWork/Safety/Documents/Stability/MSC.1-CIRC.1228.pdf"
+          },
+          "fields_reviewed": [
+            "enunciado",
+            "alternativas A–E",
+            "gabarito",
+            "justificativa",
+            "obra",
+            "edição",
+            "capítulo",
+            "seção",
+            "taxonomia",
+            "tracking.section",
+            "resposta única",
+            "conteúdo servido"
+          ],
+          "source_evidence": "A §3.3.1 relaciona o rolamento paramétrico à variação de estabilidade entre crista e cavado e descreve razões de encontro 1:1 e 1:0,5; §4.2.3.2 trata da seleção de rumo e velocidade.",
+          "answer_key_before": "C",
+          "answer_key_after": "C",
+          "answer_key_changed": false,
+          "result": "editorially-reconstructed-source-reviewed",
+          "review_note": "Enunciado, alternativas e justificativa reconstruídos a partir da fonte primária oficial; ID, módulo, topic_code e gabarito preservados. A homologação final depende dos testes runtime, filtros e comparação com a baseline."
+        }
+      }
+    },
+    {
+      "id": "MAN-1699",
+      "subject": "Manobrabilidade do Navio",
+      "module": "6. Mar adverso e informações de manobra a bordo",
+      "topic_code": "6.51",
+      "topic": "Orientação operacional em mau tempo",
+      "difficulty": "Médio",
+      "style": "Situacional",
+      "question": "Ao planejar rumo e velocidade em mar adverso, qual procedimento a MSC.1/Circ.1228 recomenda para reduzir o risco de rolamento síncrono ou paramétrico?",
+      "options": [
+        {
+          "key": "A",
+          "text": "Manter a velocidade constante e alterar apenas o ângulo do leme, sem considerar o período de encontro."
+        },
+        {
+          "key": "B",
+          "text": "Escolher o rumo que maximize a coincidência entre o período de encontro e o período natural de jogo."
+        },
+        {
+          "key": "C",
+          "text": "Aumentar a velocidade até que a estabilidade transversal deixe de variar com as ondas."
+        },
+        {
+          "key": "D",
+          "text": "Selecionar rumo e velocidade para evitar períodos de encontro próximos ao período natural de jogo ou à metade desse período, conforme o fenômeno."
+        },
+        {
+          "key": "E",
+          "text": "Usar exclusivamente a altura significativa da onda, pois período e ângulo de encontro não interferem na avaliação."
+        }
+      ],
+      "correct_answer": "D",
+      "explanation": "A §4.2.3.1 orienta prevenir o rolamento síncrono quando T_E se aproxima de T_R. Para o rolamento paramétrico, a §4.2.3.2 recomenda selecionar rumo e velocidade para evitar T_E próximo de T_R ou de 0,5 T_R. A §4.2.3.3 indica que o período de encontro depende da velocidade do navio, do ângulo de encontro e do período da onda.",
+      "source": {
+        "author": "INTERNATIONAL MARITIME ORGANIZATION (IMO)",
+        "title": "Revised Guidance to the Master for Avoiding Dangerous Situations in Adverse Weather and Sea Conditions",
+        "edition": "MSC.1/Circ.1228, 11 January 2007",
+        "locator": "Annex §4.2.3.1–4.2.3.3 — For synchronous rolling and parametric rolling motions",
+        "official_url": "https://wwwcdn.imo.org/localresources/en/OurWork/Safety/Documents/Stability/MSC.1-CIRC.1228.pdf"
+      },
+      "tags": [
+        null,
+        "Orientação operacional em mau tempo",
+        "manobrabilidade",
+        "msc1228",
+        "msc1228::s4",
+        "orientacao-operacional-em-mau-tempo"
+      ],
+      "taxonomy": {
+        "subject_id": "I",
+        "subject_slug": "manobrabilidade",
+        "bibliography_id": "msc1228",
+        "chapter_id": "msc1228::s4",
+        "topic_id": "I-msc1228-s4-6-51-orientacao-operacional-em-mau-tempo",
+        "subtopic_id": null
+      },
+      "tracking": {
+        "subject_slug": "manobrabilidade",
+        "work": {
+          "id": "msc1228",
+          "title": "IMO MSC.1/Circ.1228 — Revised Guidance in Adverse Weather",
+          "author": "INTERNATIONAL MARITIME ORGANIZATION (IMO)"
+        },
+        "chapter": {
+          "id": "msc1228::s4",
+          "number": "s4",
+          "title": "4. Operational guidance",
+          "label": "4. Operational guidance"
+        },
+        "section": "Annex §4.2.3.1–4.2.3.3 — For synchronous rolling and parametric rolling motions",
+        "module": "6. Mar adverso e informações de manobra a bordo",
+        "topic": {
+          "id": "I-msc1228-s4-6-51-orientacao-operacional-em-mau-tempo",
+          "title": "Orientação operacional em mau tempo"
+        }
+      },
+      "provenance": {
+        "method": "individual-source-audit",
+        "source_audit": {
+          "audit_id": "PSCPP-MAN-146",
+          "reviewed_on": "2026-12-11",
+          "baseline_main_sha": "b3db0c3ddda46c7deb87ae239a0ef33f848c8341",
+          "canonical_bank_path": "data/questions/manobrabilidade.json",
+          "canonical_bank_blob_sha": "7d91a960b5901e1595e723d0382ddd3693616a62",
+          "primary_source": {
+            "title": "Revised Guidance to the Master for Avoiding Dangerous Situations in Adverse Weather and Sea Conditions",
+            "author": "INTERNATIONAL MARITIME ORGANIZATION (IMO)",
+            "edition": "MSC.1/Circ.1228, 11 January 2007",
+            "locator": "Annex §4.2.3.1–4.2.3.3 — For synchronous rolling and parametric rolling motions",
+            "official_url": "https://wwwcdn.imo.org/localresources/en/OurWork/Safety/Documents/Stability/MSC.1-CIRC.1228.pdf"
+          },
+          "fields_reviewed": [
+            "enunciado",
+            "alternativas A–E",
+            "gabarito",
+            "justificativa",
+            "obra",
+            "edição",
+            "capítulo",
+            "seção",
+            "taxonomia",
+            "tracking.section",
+            "resposta única",
+            "conteúdo servido"
+          ],
+          "source_evidence": "As §§4.2.3.1–4.2.3.3 explicitam as relações de período a evitar e os parâmetros necessários para determinar T_E.",
+          "answer_key_before": "D",
+          "answer_key_after": "D",
+          "answer_key_changed": false,
+          "result": "editorially-reconstructed-source-reviewed",
+          "review_note": "Enunciado, alternativas e justificativa reconstruídos a partir da fonte primária oficial; ID, módulo, topic_code e gabarito preservados. A homologação final depende dos testes runtime, filtros e comparação com a baseline."
+        }
+      }
+    },
+    {
+      "id": "MAN-1700",
+      "subject": "Manobrabilidade do Navio",
+      "module": "6. Mar adverso e informações de manobra a bordo",
+      "topic_code": "6.52",
+      "topic": "Informação de manobra a bordo",
+      "difficulty": "Difícil",
+      "style": "Situacional",
+      "question": "Quais documentos compõem a apresentação padronizada das informações de manobra a bordo recomendada pela Resolução IMO A.601(15)?",
+      "options": [
+        {
+          "key": "A",
+          "text": "Somente o diário de navegação e o plano de viagem aprovado pelo comandante."
+        },
+        {
+          "key": "B",
+          "text": "Apenas o certificado de manobra emitido após prova de mar."
+        },
+        {
+          "key": "C",
+          "text": "O plano de carregamento, o manifesto de carga e o certificado de arqueação."
+        },
+        {
+          "key": "D",
+          "text": "Exclusivamente o manual do fabricante do sistema de governo e o plano de manutenção."
+        },
+        {
+          "key": "E",
+          "text": "Pilot card, wheelhouse poster e manoeuvring booklet."
+        }
+      ],
+      "correct_answer": "E",
+      "explanation": "A.601(15), Annex §1.2, estabelece três formas de apresentação: pilot card, wheelhouse poster e manoeuvring booklet. As §§3.1–3.3 descrevem a finalidade e o conteúdo de cada documento. A referência correta para esta questão é A.601(15), não a circular MSC.1/Circ.1228 sobre perigos em mau tempo.",
+      "source": {
+        "author": "INTERNATIONAL MARITIME ORGANIZATION (IMO)",
+        "title": "Provision and Display of Manoeuvring Information on Board Ships",
+        "edition": "Resolution A.601(15), adopted 19 November 1987",
+        "locator": "Annex §§1.1–1.2 e 3.1–3.3 — Manoeuvring information",
+        "official_url": "https://wwwcdn.imo.org/localresources/en/KnowledgeCentre/IndexofIMOResolutions/AssemblyDocuments/A.601%2815%29.pdf"
+      },
+      "tags": [
+        null,
+        "Informação de manobra a bordo",
+        "manobrabilidade",
+        "a601",
+        "a601::s1",
+        "informacao-de-manobra-a-bordo"
+      ],
+      "taxonomy": {
+        "subject_id": "I",
+        "subject_slug": "manobrabilidade",
+        "bibliography_id": "a601",
+        "chapter_id": "a601::s1",
+        "topic_id": "I-a601-s1-6-52-informacao-de-manobra-a-bordo",
+        "subtopic_id": null
+      },
+      "tracking": {
+        "subject_slug": "manobrabilidade",
+        "work": {
+          "id": "a601",
+          "title": "IMO Resolution A.601(15) — Provision and Display of Manoeuvring Information",
+          "author": "INTERNATIONAL MARITIME ORGANIZATION (IMO)"
+        },
+        "chapter": {
+          "id": "a601::s1",
+          "number": "s1",
+          "title": "1. Manoeuvring information",
+          "label": "1. Manoeuvring information"
+        },
+        "section": "Annex §§1.1–1.2 e 3.1–3.3 — Manoeuvring information",
+        "module": "6. Mar adverso e informações de manobra a bordo",
+        "topic": {
+          "id": "I-a601-s1-6-52-informacao-de-manobra-a-bordo",
+          "title": "Informação de manobra a bordo"
+        }
+      },
+      "provenance": {
+        "method": "individual-source-audit",
+        "source_audit": {
+          "audit_id": "PSCPP-MAN-146",
+          "reviewed_on": "2026-12-11",
+          "baseline_main_sha": "b3db0c3ddda46c7deb87ae239a0ef33f848c8341",
+          "canonical_bank_path": "data/questions/manobrabilidade.json",
+          "canonical_bank_blob_sha": "7d91a960b5901e1595e723d0382ddd3693616a62",
+          "primary_source": {
+            "title": "Provision and Display of Manoeuvring Information on Board Ships",
+            "author": "INTERNATIONAL MARITIME ORGANIZATION (IMO)",
+            "edition": "Resolution A.601(15), adopted 19 November 1987",
+            "locator": "Annex §§1.1–1.2 e 3.1–3.3 — Manoeuvring information",
+            "official_url": "https://wwwcdn.imo.org/localresources/en/KnowledgeCentre/IndexofIMOResolutions/AssemblyDocuments/A.601%2815%29.pdf"
+          },
+          "fields_reviewed": [
+            "enunciado",
+            "alternativas A–E",
+            "gabarito",
+            "justificativa",
+            "obra",
+            "edição",
+            "capítulo",
+            "seção",
+            "taxonomia",
+            "tracking.section",
+            "resposta única",
+            "conteúdo servido"
+          ],
+          "source_evidence": "O Annex §1.2 lista pilot card, wheelhouse poster e manoeuvring booklet; §§3.1–3.3 descrevem os três documentos.",
+          "answer_key_before": "E",
+          "answer_key_after": "E",
+          "answer_key_changed": false,
+          "result": "editorially-reconstructed-source-reviewed",
+          "review_note": "Enunciado, alternativas e justificativa reconstruídos a partir da fonte primária oficial; ID, módulo, topic_code e gabarito preservados. A homologação final depende dos testes runtime, filtros e comparação com a baseline."
+        }
+      }
+    },
+    {
+      "id": "MAN-1701",
+      "subject": "Manobrabilidade do Navio",
+      "module": "6. Mar adverso e informações de manobra a bordo",
+      "topic_code": "6.53",
+      "topic": "Condições de carregamento",
+      "difficulty": "Fácil",
+      "style": "Situacional",
+      "question": "Na preparação das informações de manobra previstas na A.601(15), como as condições de carregamento devem ser tratadas?",
+      "options": [
+        {
+          "key": "A",
+          "text": "O pilot card deve descrever a condição atual de carregamento; o desempenho indicado no wheelhouse poster pode diferir conforme as condições de carregamento e ambientais do navio."
+        },
+        {
+          "key": "B",
+          "text": "As condições de carregamento devem ser omitidas, pois não influenciam a informação de manobra."
+        },
+        {
+          "key": "C",
+          "text": "O carregamento só precisa ser informado quando houver alteração da potência nominal do motor."
+        },
+        {
+          "key": "D",
+          "text": "O wheelhouse poster deve apresentar exclusivamente valores de navio leve, sem ressalvas operacionais."
+        },
+        {
+          "key": "E",
+          "text": "A condição de carregamento é relevante apenas para o cálculo de estabilidade intacta, nunca para o desempenho de manobra."
+        }
+      ],
+      "correct_answer": "A",
+      "explanation": "A §3.1 determina que o pilot card descreva a condição atual do navio quanto ao carregamento, propulsão, equipamentos de manobra e outros equipamentos relevantes. A §3.2 adverte que o desempenho real pode diferir do indicado no wheelhouse poster em função das condições ambientais, do casco e do carregamento.",
+      "source": {
+        "author": "INTERNATIONAL MARITIME ORGANIZATION (IMO)",
+        "title": "Provision and Display of Manoeuvring Information on Board Ships",
+        "edition": "Resolution A.601(15), adopted 19 November 1987",
+        "locator": "Annex §§3.1–3.2 — Pilot card and wheelhouse poster",
+        "official_url": "https://wwwcdn.imo.org/localresources/en/KnowledgeCentre/IndexofIMOResolutions/AssemblyDocuments/A.601%2815%29.pdf"
+      },
+      "tags": [
+        null,
+        "Condições de carregamento",
+        "manobrabilidade",
+        "a601",
+        "a601::s1",
+        "condicoes-de-carregamento"
+      ],
+      "taxonomy": {
+        "subject_id": "I",
+        "subject_slug": "manobrabilidade",
+        "bibliography_id": "a601",
+        "chapter_id": "a601::s1",
+        "topic_id": "I-a601-s1-6-53-condicoes-de-carregamento",
+        "subtopic_id": null
+      },
+      "tracking": {
+        "subject_slug": "manobrabilidade",
+        "work": {
+          "id": "a601",
+          "title": "IMO Resolution A.601(15) — Provision and Display of Manoeuvring Information",
+          "author": "INTERNATIONAL MARITIME ORGANIZATION (IMO)"
+        },
+        "chapter": {
+          "id": "a601::s1",
+          "number": "s1",
+          "title": "1. Manoeuvring information",
+          "label": "1. Manoeuvring information"
+        },
+        "section": "Annex §§3.1–3.2 — Pilot card and wheelhouse poster",
+        "module": "6. Mar adverso e informações de manobra a bordo",
+        "topic": {
+          "id": "I-a601-s1-6-53-condicoes-de-carregamento",
+          "title": "Condições de carregamento"
+        }
+      },
+      "provenance": {
+        "method": "individual-source-audit",
+        "source_audit": {
+          "audit_id": "PSCPP-MAN-146",
+          "reviewed_on": "2026-12-11",
+          "baseline_main_sha": "b3db0c3ddda46c7deb87ae239a0ef33f848c8341",
+          "canonical_bank_path": "data/questions/manobrabilidade.json",
+          "canonical_bank_blob_sha": "7d91a960b5901e1595e723d0382ddd3693616a62",
+          "primary_source": {
+            "title": "Provision and Display of Manoeuvring Information on Board Ships",
+            "author": "INTERNATIONAL MARITIME ORGANIZATION (IMO)",
+            "edition": "Resolution A.601(15), adopted 19 November 1987",
+            "locator": "Annex §§3.1–3.2 — Pilot card and wheelhouse poster",
+            "official_url": "https://wwwcdn.imo.org/localresources/en/KnowledgeCentre/IndexofIMOResolutions/AssemblyDocuments/A.601%2815%29.pdf"
+          },
+          "fields_reviewed": [
+            "enunciado",
+            "alternativas A–E",
+            "gabarito",
+            "justificativa",
+            "obra",
+            "edição",
+            "capítulo",
+            "seção",
+            "taxonomia",
+            "tracking.section",
+            "resposta única",
+            "conteúdo servido"
+          ],
+          "source_evidence": "A §3.1 inclui a condição atual de carregamento no pilot card; §3.2 declara que o desempenho de manobra pode diferir conforme condições ambientais, do casco e de carregamento.",
+          "answer_key_before": "A",
+          "answer_key_after": "A",
+          "answer_key_changed": false,
+          "result": "editorially-reconstructed-source-reviewed",
+          "review_note": "Enunciado, alternativas e justificativa reconstruídos a partir da fonte primária oficial; ID, módulo, topic_code e gabarito preservados. A homologação final depende dos testes runtime, filtros e comparação com a baseline."
+        }
+      }
+    },
+    {
+      "id": "MAN-1702",
+      "subject": "Manobrabilidade do Navio",
+      "module": "6. Mar adverso e informações de manobra a bordo",
+      "topic_code": "6.54",
+      "topic": "Estado do mar",
+      "difficulty": "Médio",
+      "style": "Situacional",
+      "question": "Segundo a MSC.1/Circ.1228, por que a navegação em mar de popa ou de alheta exige atenção especial ao período de encontro das ondas?",
+      "options": [
+        {
+          "key": "A",
+          "text": "Porque o navio sempre encontra as ondas com período menor do que em mar de proa."
+        },
+        {
+          "key": "B",
+          "text": "Porque o navio encontra as ondas com período mais longo do que em mar de través, de proa ou de bochecha, alterando as condições dos fenômenos perigosos descritos na circular."
+        },
+        {
+          "key": "C",
+          "text": "Porque o período de encontro deixa de depender da velocidade do navio."
+        },
+        {
+          "key": "D",
+          "text": "Porque a circular considera que ondas de popa não produzem movimentos de jogo."
+        },
+        {
+          "key": "E",
+          "text": "Porque a direção relativa das ondas não altera os fenômenos de estabilidade tratados pela IMO."
+        }
+      ],
+      "correct_answer": "B",
+      "explanation": "A §3.1 informa que, em mar de popa ou de alheta, o navio encontra as ondas com período mais longo do que em mar de través, de proa ou de bochecha. A circular relaciona essas condições aos fenômenos perigosos discutidos nas subseções seguintes, incluindo surf-riding, broaching-to e movimentos de jogo.",
+      "source": {
+        "author": "INTERNATIONAL MARITIME ORGANIZATION (IMO)",
+        "title": "Revised Guidance to the Master for Avoiding Dangerous Situations in Adverse Weather and Sea Conditions",
+        "edition": "MSC.1/Circ.1228, 11 January 2007",
+        "locator": "Annex §3.1 — Phenomena occurring in following and quartering seas",
+        "official_url": "https://wwwcdn.imo.org/localresources/en/OurWork/Safety/Documents/Stability/MSC.1-CIRC.1228.pdf"
+      },
+      "tags": [
+        null,
+        "Estado do mar",
+        "manobrabilidade",
+        "msc1228",
+        "msc1228::s3",
+        "estado-do-mar"
+      ],
+      "taxonomy": {
+        "subject_id": "I",
+        "subject_slug": "manobrabilidade",
+        "bibliography_id": "msc1228",
+        "chapter_id": "msc1228::s3",
+        "topic_id": "I-msc1228-s3-6-54-estado-do-mar",
+        "subtopic_id": null
+      },
+      "tracking": {
+        "subject_slug": "manobrabilidade",
+        "work": {
+          "id": "msc1228",
+          "title": "IMO MSC.1/Circ.1228 — Revised Guidance in Adverse Weather",
+          "author": "INTERNATIONAL MARITIME ORGANIZATION (IMO)"
+        },
+        "chapter": {
+          "id": "msc1228::s3",
+          "number": "s3",
+          "title": "3. Dangerous phenomena",
+          "label": "3. Dangerous phenomena"
+        },
+        "section": "Annex §3.1 — Phenomena occurring in following and quartering seas",
+        "module": "6. Mar adverso e informações de manobra a bordo",
+        "topic": {
+          "id": "I-msc1228-s3-6-54-estado-do-mar",
+          "title": "Estado do mar"
+        }
+      },
+      "provenance": {
+        "method": "individual-source-audit",
+        "source_audit": {
+          "audit_id": "PSCPP-MAN-146",
+          "reviewed_on": "2026-12-11",
+          "baseline_main_sha": "b3db0c3ddda46c7deb87ae239a0ef33f848c8341",
+          "canonical_bank_path": "data/questions/manobrabilidade.json",
+          "canonical_bank_blob_sha": "7d91a960b5901e1595e723d0382ddd3693616a62",
+          "primary_source": {
+            "title": "Revised Guidance to the Master for Avoiding Dangerous Situations in Adverse Weather and Sea Conditions",
+            "author": "INTERNATIONAL MARITIME ORGANIZATION (IMO)",
+            "edition": "MSC.1/Circ.1228, 11 January 2007",
+            "locator": "Annex §3.1 — Phenomena occurring in following and quartering seas",
+            "official_url": "https://wwwcdn.imo.org/localresources/en/OurWork/Safety/Documents/Stability/MSC.1-CIRC.1228.pdf"
+          },
+          "fields_reviewed": [
+            "enunciado",
+            "alternativas A–E",
+            "gabarito",
+            "justificativa",
+            "obra",
+            "edição",
+            "capítulo",
+            "seção",
+            "taxonomia",
+            "tracking.section",
+            "resposta única",
+            "conteúdo servido"
+          ],
+          "source_evidence": "A §3.1 declara expressamente que o período de encontro é mais longo em mar de popa/alheta do que em ondas de través, proa ou bochecha.",
+          "answer_key_before": "B",
+          "answer_key_after": "B",
+          "answer_key_changed": false,
+          "result": "editorially-reconstructed-source-reviewed",
+          "review_note": "Enunciado, alternativas e justificativa reconstruídos a partir da fonte primária oficial; ID, módulo, topic_code e gabarito preservados. A homologação final depende dos testes runtime, filtros e comparação com a baseline."
+        }
+      }
+    }
+  ]
+}
