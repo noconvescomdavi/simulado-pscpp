@@ -94,3 +94,37 @@ Vercel Production permanece READY somente para main `b3db0c3...`, deployment `dp
 6. Só integrar após testes aprovados e proteção de main; acompanhar Production READY para o SHA integrado.
 
 **Saldo desta execução:** 6 questões corrigidas na camada de restauração; 4 itens com dependência de fonte; 6 gabaritos preservados; 0 alterações no banco canônico; 0 merge; 0 correções publicadas em produção.
+
+
+## 7. Lote independente adicional — MAN-1713–MAN-1716
+
+A busca da Biblioteca confirmou a cópia primária de Lewis, *Principles of Naval Architecture*, Volume II (file `file_00000000ef94820e8f9ae0718efd9071`, Library file `libfile_016a134222c08191acaaf65643ed7673`). Foram lidas as páginas do PDF correspondentes às páginas impressas 137–141 e 168–172.
+
+| ID | Gabarito | Resultado |
+|---|---:|---|
+| MAN-1713 | C | Corrigida redação/alternativas/justificativa. §2.5, printed pp.139–141 / PDF pp.148–150. A integração das componentes axiais fornece o empuxo. |
+| MAN-1714 | D | Corrigida redação/alternativas/justificativa. §2.5, printed pp.139–141 / PDF pp.148–150. A integração dos momentos das componentes tangenciais fornece o torque. |
+| MAN-1715 | E | Corrigida redação/alternativas/justificativa e taxonomia. §2.1, printed p.137 / PDF p.146 define o passo de face/geométrico como avanço axial da geratriz em uma revolução. A taxonomia foi corrigida de `pna-v2::ch6-s6` para `pna-v2::ch6-s2`, pois a definição consultada está em §2.1; topic_id e tracking foram sincronizados. |
+| MAN-1716 | A | Pendente. A definição de razão de avanço `J = V_A/(nD)` aparece em Lewis Volume II §3.1, mas a seção 3 não está entre as seções autorizadas da bibliografia PSCPP vigente para este item. Não usei essa seção para homologar o item. |
+
+A evidência primária de Lewis distingue as componentes axiais (empuxo) e tangenciais (torque) da força em cada elemento de pá, com integração radial. Também define o passo geométrico na descrição da superfície helicoidal e do avanço teórico em uma volta.
+
+**Dependência remanescente:** MAN-1703–1712 apontam para Larsson & Raven, *Ship Resistance and Flow*, Chapters 1–8. A cópia integral primária não foi localizada na Biblioteca nesta execução; os dez itens permanecem pendentes, sem substituição por fonte secundária. O Google Drive não estava acessível por conector nesta execução.
+
+### Implementação adicional
+
+- Novo pack: `data/question-restorations/manobrabilidade-audit-lote-147.json`.
+- Loader agrega o pack a `auditedContentEdits.manobrabilidade`.
+- Teste cumulativo agora cobre 37 IDs e verifica a taxonomia corrigida de MAN-1715.
+- Commits adicionais: pack `2549661`; loader `79663b5`; teste `60d4089`.
+
+### Correção do primeiro teste
+
+A primeira execução do teste do lote 146 falhou apenas na comparação literal da edição A.601(15): o PDF oficial identifica adoção em 19/11/1987 e emissão em 04/01/1988. O pack e a expectativa do teste foram alinhados à folha oficial. Essa correção foi commitada em `6d5357a` e `daf9156`. O resultado do teste após o ajuste precisa ser confirmado pelo workflow do head mais recente; não considero a falha inicial aprovada nem escondida.
+
+### Próxima sequência
+
+1. Confirmar o teste cumulativo de 37 IDs no head atualizado.
+2. Se passar, continuar a reconciliação dos PRs concorrentes e esperar os demais gates.
+3. Manter MAN-1703–1712 e MAN-1716 explicitamente pendentes até a fonte/capítulo autorizado estar disponível.
+4. Retomar os lotes anteriores pendentes de Manobrabilidade. Não iniciar Navegação em Águas Restritas.
