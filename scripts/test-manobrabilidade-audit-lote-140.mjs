@@ -50,7 +50,17 @@ for (const [id,key,workId,chapterId] of expected) {
   const original = canonical.questions.find(item => item.id === id);
   assert.ok(q && original, `Questão ausente: ${id}`);
   assert.equal(q.correct_answer, key, `Gabarito alterado: ${id}`);
-  assert.equal(q.correct_answer, original.correct_answer, `Gabarito diverge do canônico: ${id}`);
+  const auditEvidence = authored.get(id).provenance?.source_audit;
+  if (q.correct_answer !== original.correct_answer) {
+    assert.ok(auditEvidence, `Mudança de gabarito sem proveniência: ${id}`);
+    assert.equal(auditEvidence.answer_key_before, original.correct_answer, `Gabarito anterior não corresponde ao canônico: ${id}`);
+    assert.equal(auditEvidence.answer_key_after, q.correct_answer, `Gabarito revisado não corresponde ao servido: ${id}`);
+    assert.equal(auditEvidence.answer_key_changed, true, `Mudança de gabarito não declarada: ${id}`);
+    assert.ok(auditEvidence.source_evidence, `Justificativa documental da mudança ausente: ${id}`);
+  } else if (auditEvidence?.answer_key_changed === true) {
+    assert.equal(auditEvidence.answer_key_before, original.correct_answer, `Gabarito anterior não corresponde ao canônico: ${id}`);
+    assert.equal(auditEvidence.answer_key_after, q.correct_answer, `Gabarito revisado não corresponde ao servido: ${id}`);
+  }
   assert.equal(q.question, authored.get(id).question, `Enunciado servido diverge do override: ${id}`);
   assert.deepEqual(q.options, authored.get(id).options, `Alternativas servidas divergem do override: ${id}`);
   assert.equal(q.explanation, authored.get(id).explanation, `Justificativa servida diverge do override: ${id}`);
