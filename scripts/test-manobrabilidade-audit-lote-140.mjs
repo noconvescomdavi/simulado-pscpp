@@ -48,7 +48,10 @@ assert.ok(facets.chapters.some(item => item.id === "pna-v3::ch9-s13"), "Facet de
 assert.ok(facets.chapters.some(item => item.id === "msc1228::s3"), "Facet IMO §3 ausente");
 assert.ok(facets.chapters.some(item => item.id === "msc1228::s4"), "Facet IMO §4 ausente");
 for (const chapter of ["larsson-resistance::ch3","larsson-resistance::ch4","larsson-resistance::ch5","larsson-resistance::ch6","larsson-resistance::ch8"]) assert.ok(facets.chapters.some(item => item.id === chapter), `Facet Larsson ausente: ${chapter}`);
-assert.equal(served.length, 24, "A camada servida deve conter exatamente os vinte e quatro IDs auditados");
+const servedIds = new Set(served.map(q => q.id));
+const missingServedIds = expected.map(([id]) => id).filter(id => !servedIds.has(id));
+const duplicateServedIds = [...servedIds].filter(id => served.filter(q => q.id === id).length > 1);
+assert.equal(served.length, 24, `A camada servida deve conter exatamente os vinte e quatro IDs auditados; ausentes: ${missingServedIds.join(", ") || "nenhum"}; duplicados: ${duplicateServedIds.join(", ") || "nenhum"}`);
 assert.equal(canonical.questions.length, 4089, "Banco canônico não deve ser alterado por este override");
 
 for (const [id,key,workId,chapterId] of expected) {
