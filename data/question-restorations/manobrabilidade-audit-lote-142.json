@@ -1,0 +1,240 @@
+{
+  "audit": {
+    "audit_id": "PSCPP-MAN-142",
+    "reviewed_on": "2026-12-10",
+    "baseline_main_sha": "b3db0c3ddda46c7deb87ae239a0ef33f848c8341",
+    "canonical_bank_path": "data/questions/manobrabilidade.json",
+    "canonical_bank_blob_sha": "7d91a960b5901e1595e723d0382ddd3693616a62",
+    "canonical_record_count": 4089,
+    "runtime_source_path": "lib/question-banks-source.js",
+    "restoration_loader_path": "lib/question-restorations.js",
+    "separate_pscpp_bank": "not modified",
+    "reviewed_ids": [
+      "MAN-1647",
+      "MAN-1648"
+    ],
+    "answer_keys_preserved": true,
+    "primary_source": [
+      {
+        "title": "IMO Resolution A.601(15)",
+        "edition": "Adopted 19 November 1987; issued 4 January 1988",
+        "url": "https://wwwcdn.imo.org/localresources/en/KnowledgeCentre/IndexofIMOResolutions/AssemblyDocuments/A.601%2815%29.pdf",
+        "checked": "Annex §3.2, printed p.4"
+      },
+      {
+        "title": "IMO MSC.1/Circ.1228",
+        "edition": "11 January 2007",
+        "url": "https://wwwcdn.imo.org/localresources/en/OurWork/Safety/Documents/Stability/MSC.1-CIRC.1228.pdf",
+        "checked": "Annex §§1.1–1.2, printed p.3"
+      }
+    ],
+    "decisions": [
+      "MAN-1647: removida extrapolação não demonstrada sobre inércia e resposta hidrodinâmica; questão agora cobra somente o efeito documentado das condições ambientais, do casco e do carregamento no desempenho de manobra e o registro do estado atual de carregamento na pilot card.",
+      "MAN-1648: substituído enunciado genérico por questão sobre a vulnerabilidade variável em determinado estado de mar; restrita aos fatores expressamente listados pela IMO (estabilidade real, geometria, porte e velocidade) e às ondas/swell e movimentos perigosos."
+    ]
+  },
+  "questions": [
+    {
+      "id": "MAN-1647",
+      "question": "Ao conferir a pilot card e o desempenho de manobra indicado no wheelhouse poster, qual é a consideração correta sobre as condições de carregamento?",
+      "options": [
+        {
+          "key": "A",
+          "text": "O carregamento só precisa ser registrado para cálculo de estabilidade intacta e não integra a informação de manobra."
+        },
+        {
+          "key": "B",
+          "text": "A condição atual de carregamento deve constar da pilot card; além disso, o desempenho indicado no wheelhouse poster pode diferir em função das condições ambientais, do casco e do carregamento."
+        },
+        {
+          "key": "C",
+          "text": "O wheelhouse poster apresenta desempenho invariável, pois os dados de manobra independem de carregamento e condição ambiental."
+        },
+        {
+          "key": "D",
+          "text": "A pilot card deve registrar somente o deslocamento máximo de projeto, sem indicar a condição atual do navio."
+        },
+        {
+          "key": "E",
+          "text": "As condições de carregamento só afetam o desempenho em águas rasas e não podem alterar a informação de manobra em águas profundas."
+        }
+      ],
+      "correct_answer": "B",
+      "explanation": "A IMO Resolution A.601(15), Anexo §3.1, determina que a pilot card descreva a condição atual do navio, incluindo carregamento, propulsão e equipamentos de manobra. O §3.2 esclarece que o desempenho de manobra pode diferir do indicado no wheelhouse poster devido às condições ambientais, do casco e de carregamento. A questão limita a conclusão a esses enunciados normativos; não presume uma alteração quantitativa específica de inércia ou resistência.",
+      "source": {
+        "author": "INTERNATIONAL MARITIME ORGANIZATION (IMO)",
+        "title": "Provision and Display of Manoeuvring Information on Board Ships",
+        "edition": "Resolution A.601(15), adopted 19 November 1987; issued 4 January 1988",
+        "locator": "IMO Resolution A.601(15), Annex §§3.1–3.2, printed p.4."
+      },
+      "taxonomy": {
+        "subject_id": "I",
+        "subject_slug": "manobrabilidade",
+        "bibliography_id": "a601",
+        "chapter_id": "a601::s1",
+        "topic_id": "I-a601-s1-6-53-condicoes-de-carregamento",
+        "subtopic_id": null
+      },
+      "tracking": {
+        "subject_slug": "manobrabilidade",
+        "work": {
+          "id": "a601",
+          "title": "IMO Resolution A.601(15) — Provision and Display of Manoeuvring Information",
+          "author": "INTERNATIONAL MARITIME ORGANIZATION (IMO)"
+        },
+        "chapter": {
+          "id": "a601::s1",
+          "number": "s1",
+          "title": "1. Manoeuvring information",
+          "label": "1. Manoeuvring information"
+        },
+        "section": "IMO Resolution A.601(15), Annex §§3.1–3.2, printed p.4.",
+        "module": "6. Mar adverso e informações de manobra a bordo",
+        "topic": {
+          "id": "I-a601-s1-6-53-condicoes-de-carregamento",
+          "title": "Condições de carregamento"
+        }
+      },
+      "provenance": {
+        "method": "individual-source-audit",
+        "source_audit": {
+          "audit_id": "PSCPP-MAN-142",
+          "reviewed_on": "2026-12-10",
+          "baseline_main_sha": "b3db0c3ddda46c7deb87ae239a0ef33f848c8341",
+          "canonical_bank_path": "data/questions/manobrabilidade.json",
+          "canonical_bank_blob_sha": "7d91a960b5901e1595e723d0382ddd3693616a62",
+          "primary_source": {
+            "title": "IMO Resolution A.601(15)",
+            "author": "International Maritime Organization (IMO)",
+            "edition": "Resolution A.601(15), adopted 19 November 1987; issued 4 January 1988",
+            "locator": "Annex §§3.1–3.2, printed p.4",
+            "drive_file_id": null,
+            "url": "https://wwwcdn.imo.org/localresources/en/KnowledgeCentre/IndexofIMOResolutions/AssemblyDocuments/A.601%2815%29.pdf"
+          },
+          "fields_reviewed": [
+            "enunciado",
+            "alternativas A–E",
+            "gabarito",
+            "justificativa",
+            "obra",
+            "edição",
+            "capítulo",
+            "seção",
+            "página impressa",
+            "taxonomia",
+            "tracking.section",
+            "camada servida",
+            "resposta única"
+          ],
+          "source_evidence": "§3.1 lista o carregamento entre os dados da condição atual descritos na pilot card; §3.2 informa que o desempenho pode diferir conforme condições ambientais, do casco e de carregamento.",
+          "answer_key_before": "B",
+          "answer_key_after": "B",
+          "answer_key_changed": false,
+          "result": "reviewed-and-corrected",
+          "review_note": "Enunciado e distratores reconstruídos com limites explícitos da fonte primária; ID, gabarito, módulo, topic_code, topic_id e estado de atividade preservados."
+        }
+      }
+    },
+    {
+      "id": "MAN-1648",
+      "question": "Segundo a orientação da IMO para condições meteorológicas e de mar adversas, de quais fatores depende a sensibilidade de um navio a fenômenos perigosos em determinado estado de mar?",
+      "options": [
+        {
+          "key": "A",
+          "text": "Exclusivamente da altura significativa das ondas, sem relação com as características próprias do navio."
+        },
+        {
+          "key": "B",
+          "text": "Somente do rumo verdadeiro, pois estabilidade, geometria e velocidade não alteram a resposta."
+        },
+        {
+          "key": "C",
+          "text": "Dos parâmetros reais de estabilidade, da geometria do casco, do porte do navio e de sua velocidade; a vulnerabilidade pode variar entre navios no mesmo estado de mar."
+        },
+        {
+          "key": "D",
+          "text": "Apenas do tipo de propulsor e da potência nominal, independentemente das ondas e do swell."
+        },
+        {
+          "key": "E",
+          "text": "De um limite universal de estado de mar, idêntico para todos os navios que atendem ao IS Code."
+        }
+      ],
+      "correct_answer": "C",
+      "explanation": "A IMO MSC.1/Circ.1228, Anexo §§1.1–1.2, inclui ondas induzidas pelo vento e swell intenso no conceito de condições adversas e observa que combinações de comprimento e altura de onda podem produzir situações perigosas. A sensibilidade depende dos parâmetros reais de estabilidade, geometria do casco, porte e velocidade; por isso, a vulnerabilidade em determinado estado de mar pode diferir de navio para navio. A alternativa C reproduz esses fatores sem transformar a orientação em um limite universal.",
+      "source": {
+        "author": "INTERNATIONAL MARITIME ORGANIZATION (IMO)",
+        "title": "Revised Guidance to the Master for Avoiding Dangerous Situations in Adverse Weather and Sea Conditions",
+        "edition": "MSC.1/Circ.1228, 11 January 2007",
+        "locator": "MSC.1/Circ.1228, Annex §§1.1–1.2, printed p.3."
+      },
+      "taxonomy": {
+        "subject_id": "I",
+        "subject_slug": "manobrabilidade",
+        "bibliography_id": "msc1228",
+        "chapter_id": "msc1228::s1",
+        "topic_id": "I-msc1228-s1-6-54-estado-do-mar",
+        "subtopic_id": null
+      },
+      "tracking": {
+        "subject_slug": "manobrabilidade",
+        "work": {
+          "id": "msc1228",
+          "title": "IMO MSC.1/Circ.1228 — Revised Guidance in Adverse Weather",
+          "author": "INTERNATIONAL MARITIME ORGANIZATION (IMO)"
+        },
+        "chapter": {
+          "id": "msc1228::s1",
+          "number": "s1",
+          "title": "1. General",
+          "label": "1. General"
+        },
+        "section": "MSC.1/Circ.1228, Annex §§1.1–1.2, printed p.3.",
+        "module": "6. Mar adverso e informações de manobra a bordo",
+        "topic": {
+          "id": "I-msc1228-s1-6-54-estado-do-mar",
+          "title": "Estado do mar"
+        }
+      },
+      "provenance": {
+        "method": "individual-source-audit",
+        "source_audit": {
+          "audit_id": "PSCPP-MAN-142",
+          "reviewed_on": "2026-12-10",
+          "baseline_main_sha": "b3db0c3ddda46c7deb87ae239a0ef33f848c8341",
+          "canonical_bank_path": "data/questions/manobrabilidade.json",
+          "canonical_bank_blob_sha": "7d91a960b5901e1595e723d0382ddd3693616a62",
+          "primary_source": {
+            "title": "IMO MSC.1/Circ.1228",
+            "author": "International Maritime Organization (IMO)",
+            "edition": "MSC.1/Circ.1228, 11 January 2007",
+            "locator": "Annex §§1.1–1.2, printed p.3",
+            "drive_file_id": null,
+            "url": "https://wwwcdn.imo.org/localresources/en/OurWork/Safety/Documents/Stability/MSC.1-CIRC.1228.pdf"
+          },
+          "fields_reviewed": [
+            "enunciado",
+            "alternativas A–E",
+            "gabarito",
+            "justificativa",
+            "obra",
+            "edição",
+            "capítulo",
+            "seção",
+            "página impressa",
+            "taxonomia",
+            "tracking.section",
+            "camada servida",
+            "resposta única"
+          ],
+          "source_evidence": "§1.1 define as condições adversas por ondas geradas pelo vento ou swell intenso; §1.2 lista estabilidade real, geometria do casco, porte e velocidade como fatores de sensibilidade.",
+          "answer_key_before": "C",
+          "answer_key_after": "C",
+          "answer_key_changed": false,
+          "result": "reviewed-and-corrected",
+          "review_note": "Enunciado e distratores reconstruídos com limites explícitos da fonte primária; ID, gabarito, módulo, topic_code, topic_id e estado de atividade preservados."
+        }
+      }
+    }
+  ]
+}
