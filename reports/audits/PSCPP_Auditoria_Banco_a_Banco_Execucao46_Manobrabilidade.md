@@ -128,3 +128,40 @@ A primeira execução do teste do lote 146 falhou apenas na comparação literal
 2. Se passar, continuar a reconciliação dos PRs concorrentes e esperar os demais gates.
 3. Manter MAN-1703–1712 e MAN-1716 explicitamente pendentes até a fonte/capítulo autorizado estar disponível.
 4. Retomar os lotes anteriores pendentes de Manobrabilidade. Não iniciar Navegação em Águas Restritas.
+
+
+## 8. Segundo lote independente adicional — MAN-1717–MAN-1726
+
+Foram localizadas as cópias integrais primárias de Lewis Volume II e Volume III na Biblioteca e cotejados os trechos necessários.
+
+| ID | Gabarito | Resultado |
+|---|---:|---|
+| MAN-1717 | B | Refeito: cavitação inicia quando a pressão local cai suficientemente em direção à pressão de vapor; efeitos incluem ruído, vibração, erosão e perda de empuxo. Lewis Vol. II §7.1, printed pp.172–173 / PDF pp.181–182. |
+| MAN-1718 | C | Refeito: CPP tem pás montadas individualmente no cubo e permite variar/inverter o passo com o eixo girando. Lewis Vol. II §10.6, printed pp.230–231 / PDF pp.239–240. |
+| MAN-1719 | D | Refeito: interação casco-propulsor inclui esteira alterada e alteração do campo de pressão/velocidade na popa. Lewis Vol. II §4.1, printed pp.154–155 / PDF pp.163–164. |
+| MAN-1720 | E | Refeito: dedução de empuxo relaciona o empuxo requerido no ponto de autopropulsão à resistência do casco rebocado. Lewis Vol. II §4.5, printed p.161 / PDF p.170. |
+| MAN-1721 | A | Refeito para tratar eficiência ideal do propulsor: a rotação transmitida à esteira deixa energia cinética rotacional e reduz a eficiência ideal. Lewis Vol. II §§2.3–2.4, printed pp.133–134 / PDF pp.142–143. |
+| MAN-1722 | B | Refeito: hélices coaxiais em sentidos opostos recuperam parte da energia rotacional da esteira da hélice dianteira. Lewis Vol. II §10.7, printed pp.231–233 / PDF pp.240–242. |
+| MAN-1723 | C | Refeito: circulação induzida pelo ângulo de ataque produz sustentação no leme. Lewis Vol. III §14.1, printed pp.291–292 / PDF pp.300–301. |
+| MAN-1724 | D | Refeito: momento de guinada é a componente transversal da força do leme aplicada no centro de pressão, multiplicada pelo braço longitudinal. Lewis Vol. III §14.1, printed pp.292–293 / PDF pp.301–302. |
+| MAN-1725 | E | Refeito: razão de aspecto relaciona vão médio e corda média/área de perfil. Lewis Vol. III §14.1, printed p.291 / PDF p.300. |
+| MAN-1726 | A | Refeito: após o ângulo crítico de estol, a separação aumenta, a sustentação deixa de crescer e pode diminuir. Lewis Vol. III §14.2, printed pp.293–294 / PDF pp.302–303. |
+
+**Fontes primárias da Biblioteca:**
+- Lewis, *Principles of Naval Architecture*, Volume II, Second Revision, 1988; Library file `libfile_016a134222c08191acaaf65643ed7673`.
+- Lewis, *Principles of Naval Architecture*, Volume III, Second Revision, first printing November 1989; Library file `libfile_a1e618858e888191ad2c56aa36d4ad01`.
+
+A taxonomia existente dos itens 1717–1726 já correspondia aos capítulos/seções consultados e foi preservada. Enunciados, alternativas e justificativas foram reconstruídos; gabaritos, IDs, módulos e topic_code foram preservados.
+
+### Implementação do lote 148
+
+- Pack: `data/question-restorations/manobrabilidade-audit-lote-148.json`.
+- Loader importa e agrega o pack à camada de restauração.
+- Teste cumulativo ampliado de 37 para 47 IDs, incluindo PNA II §§2, 4, 7, 10 e PNA III §14.
+- Commits: pack `f2c9fcc`; loader `190a61e`; teste `3d20f54`.
+
+### Pendências após os lotes independentes
+
+- MAN-1703–1712: dependência de Larsson & Raven, *Ship Resistance and Flow*, Chapters 1–8; cópia integral primária ainda não localizada na Biblioteca.
+- MAN-1716: a definição da razão de avanço está em Lewis Vol. II §3.1, seção que não consta no recorte autorizado da bibliografia PSCPP para esta matéria; não homologada.
+- As pendências de lotes anteriores (MAN-1662, MAN-1664–1668, MAN-1679–1686) continuam na fila de revisão.
