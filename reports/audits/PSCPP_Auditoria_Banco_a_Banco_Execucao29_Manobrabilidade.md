@@ -1,0 +1,1 @@
+(relatório técnico anexado no checkpoint da execução 29; consulte issue #418, comentário mais recente)
