@@ -22,7 +22,7 @@ const expected = [
   ["MAN-1645","E","msc1228","msc1228::s4"],
   ["MAN-1647","B","a601","a601::s1"],
   ["MAN-1648","C","msc1228","msc1228::s1"],
-  ["MAN-1649","D","larsson-resistance","larsson-resistance::ch4"],
+  ["MAN-1649","A","larsson-resistance","larsson-resistance::ch4"],
   ["MAN-1650","E","larsson-resistance","larsson-resistance::ch6"],
   ["MAN-1651","A","larsson-resistance","larsson-resistance::ch5"],
   ["MAN-1652","B","larsson-resistance","larsson-resistance::ch3"],
