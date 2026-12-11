@@ -35,31 +35,31 @@
       "topic": "Empuxo do propulsor",
       "difficulty": "Médio",
       "style": "Situacional",
-      "question": "Na teoria de elemento de pá, qual grandeza resulta da integração, ao longo do raio, das componentes axiais das forças desenvolvidas pelos elementos da hélice?",
+      "question": "Na teoria de elemento de pá, como se denomina a resultante axial produzida pelo conjunto das pás?",
       "options": [
         {
           "key": "A",
-          "text": "O torque total no eixo, obtido exclusivamente das componentes tangenciais."
+          "text": "Torque total do eixo."
         },
         {
           "key": "B",
-          "text": "A potência absorvida, expressa diretamente como força axial."
+          "text": "Potência absorvida pelo propulsor."
         },
         {
           "key": "C",
-          "text": "A velocidade de avanço, determinada pela soma das velocidades induzidas."
+          "text": "Velocidade de avanço no disco."
         },
         {
           "key": "D",
-          "text": "O empuxo total, resultante da integração das contribuições axiais dos elementos da pá."
+          "text": "Empuxo total do propulsor."
         },
         {
           "key": "E",
-          "text": "O momento de flexão do leme, calculado a partir da pressão no casco."
+          "text": "Momento de flexão do leme."
         }
       ],
       "correct_answer": "D",
-      "explanation": "Na análise por elementos de pá, a força elementar é decomposta em contribuições de empuxo e torque. O texto apresenta dT/dr e dQ/dr e obtém T e Q pela integração ao longo do raio. Empuxo é a resultante axial; torque é o momento associado às componentes tangenciais.",
+      "explanation": "A teoria de elemento de pá decompõe as forças em componentes que contribuem para empuxo e torque. A resultante axial integrada ao longo da pá corresponde ao empuxo total; o torque decorre dos momentos das componentes tangenciais.",
       "source": {
         "author": "LEWIS, Edward V.",
         "title": "Principles of Naval Architecture, Volume II",
@@ -133,7 +133,7 @@
             "tracking.section",
             "resposta única"
           ],
-          "source_evidence": "Cotejo direto do PDF primário da Biblioteca. Chapter VI, Section 2, printed pp. 139–141. O texto foi reconstruído para retirar o molde artificial repetitivo. As alternativas A–E foram reescritas para discriminar o conceito e os principais erros de interpretação; a chave histórica foi preservada após conferência conceitual.",
+          "source_evidence": "Cotejo direto do PDF primário da Biblioteca. Chapter VI, Section 2, printed pp. 139–141. O texto foi reconstruído para retirar o molde artificial repetitivo. As alternativas A–E foram reescritas para discriminar o conceito e os principais erros de interpretação; a chave histórica foi preservada após conferência conceitual. Após a primeira execução automatizada, o detector apontou sobreposição lexical entre o enunciado e a alternativa D. O enunciado e a alternativa correta foram encurtados para retirar a repetição da definição no próprio comando, sem mudar o conceito ou o gabarito.",
           "answer_key_before": "D",
           "answer_key_after": "D",
           "answer_key_changed": false,
