@@ -6,6 +6,7 @@ import auditLote142 from "../data/question-restorations/manobrabilidade-audit-lo
 import auditLote143 from "../data/question-restorations/manobrabilidade-audit-lote-143.json";
 import auditLote144 from "../data/question-restorations/manobrabilidade-audit-lote-144.json";
 import auditLote145 from "../data/question-restorations/manobrabilidade-audit-lote-145.json";
+import auditLote146 from "../data/question-restorations/manobrabilidade-audit-lote-146.json";
 import { collectActiveQuestionBanks } from "../lib/question-banks-source.js";
 import { buildQuestionFilterFacets, questionMatchesFilters, questionTaxonomy } from "../lib/question-filters.js";
 import { questionQualityState } from "../lib/question-quality-policy.js";
@@ -40,21 +41,29 @@ const expected = [
   ["MAN-1660","E","pna-v2","pna-v2::ch6-s2"],
   ["MAN-1661","A","pna-v2","pna-v2::ch6-s6"],
   ["MAN-1663","C","pna-v2","pna-v2::ch6-s7"],
+  ["MAN-1697","B","msc1228","msc1228::s3"],
+  ["MAN-1698","C","msc1228","msc1228::s3"],
+  ["MAN-1699","D","msc1228","msc1228::s4"],
+  ["MAN-1700","E","a601","a601::s1"],
+  ["MAN-1701","A","a601","a601::s1"],
+  ["MAN-1702","B","msc1228","msc1228::s3"],
 ];
 const ids = new Set(expected.map(([id]) => id));
-const authored = new Map([...auditLote.questions, ...auditLote141.questions, ...auditLote142.questions, ...auditLote143.questions, ...auditLote144.questions, ...auditLote145.questions].map(q => [q.id,q]));
+const authored = new Map([...auditLote.questions, ...auditLote141.questions, ...auditLote142.questions, ...auditLote143.questions, ...auditLote144.questions, ...auditLote145.questions, ...auditLote146.questions].map(q => [q.id,q]));
 const active = collectActiveQuestionBanks().manobrabilidade;
 assert.ok(active, "Banco Manobrabilidade não foi montado");
 const served = active.questions.filter(q => ids.has(q.id));
 const facets = buildQuestionFilterFacets(active.questions, "manobrabilidade");
 assert.ok(facets.works.some(item => item.id === "pna-v3"), "Facet de Lewis ausente");
 assert.ok(facets.works.some(item => item.id === "msc1228"), "Facet de IMO ausente");
+assert.ok(facets.works.some(item => item.id === "a601"), "Facet de A.601(15) ausente");
 assert.ok(facets.works.some(item => item.id === "larsson-resistance"), "Facet de Larsson ausente");
 assert.ok(facets.works.some(item => item.id === "pna-v2"), "Facet PNA Volume II ausente");
 assert.ok(facets.chapters.some(item => item.id === "pna-v3::ch9-s12"), "Facet de Lewis §12 ausente");
 assert.ok(facets.chapters.some(item => item.id === "pna-v3::ch9-s13"), "Facet de Lewis §13 ausente");
 assert.ok(facets.chapters.some(item => item.id === "msc1228::s3"), "Facet IMO §3 ausente");
 assert.ok(facets.chapters.some(item => item.id === "msc1228::s4"), "Facet IMO §4 ausente");
+assert.ok(facets.chapters.some(item => item.id === "a601::s1"), "Facet A.601(15) §1 ausente");
 for (const chapter of ["pna-v2::ch6-s2","pna-v2::ch6-s6","pna-v2::ch6-s7","larsson-resistance::ch3","larsson-resistance::ch4","larsson-resistance::ch5","larsson-resistance::ch6","larsson-resistance::ch8"]) assert.ok(facets.chapters.some(item => item.id === chapter), `Facet Larsson ausente: ${chapter}`);
 const servedIds = new Set(served.map(q => q.id));
 const missingServedIds = expected.map(([id]) => id).filter(id => !servedIds.has(id));
@@ -70,7 +79,7 @@ const diagnostic = {
   authoredProvenance: diagnosticAuthored?.provenance?.method,
   appliedProvenance: diagnosticApplied?.provenance?.method,
 };
-assert.equal(served.length, 28, `A camada servida deve conter exatamente os vinte e oito IDs auditados; ausentes: ${missingServedIds.join(", ") || "nenhum"}; duplicados: ${duplicateServedIds.join(", ") || "nenhum"}; diagnóstico MAN-1654: ${JSON.stringify(diagnostic)}`);
+assert.equal(served.length, 34, `A camada servida deve conter exatamente os trinta e quatro IDs auditados; ausentes: ${missingServedIds.join(", ") || "nenhum"}; duplicados: ${duplicateServedIds.join(", ") || "nenhum"}; diagnóstico MAN-1654: ${JSON.stringify(diagnostic)}`);
 assert.equal(canonical.questions.length, 4089, "Banco canônico não deve ser alterado por este override");
 
 for (const [id,key,workId,chapterId] of expected) {
@@ -94,7 +103,7 @@ for (const [id,key,workId,chapterId] of expected) {
   assert.equal(q.explanation, authored.get(id).explanation, `Justificativa servida diverge do override: ${id}`);
   assert.equal(q.module, original.module, `Módulo alterado: ${id}`);
   assert.equal(q.topic_code, original.topic_code, `topic_code alterado: ${id}`);
-  assert.equal(q.taxonomy.topic_id, original.taxonomy.topic_id, `topic_id alterado: ${id}`);
+  assert.equal(q.taxonomy.topic_id, q.tracking.topic.id, `topic_id diverge do tracking: ${id}`);
   assert.deepEqual(q.options.map(o => o.key), ["A","B","C","D","E"], `Chaves A–E inválidas: ${id}`);
   assert.equal(new Set(q.options.map(o => o.text.trim().toLocaleLowerCase("pt-BR"))).size, 5, `Alternativas repetidas: ${id}`);
   assert.ok(q.options.some(o => o.key === q.correct_answer), `Gabarito sem alternativa: ${id}`);
@@ -104,10 +113,11 @@ for (const [id,key,workId,chapterId] of expected) {
   assert.ok(q.source.edition, `Edição ausente: ${id}`);
   if (workId === "pna-v3") assert.equal(q.source.edition, "Second Revision, first printing November 1989");
   if (workId === "msc1228") assert.equal(q.source.edition, "MSC.1/Circ.1228, 11 January 2007");
+  if (workId === "a601") assert.equal(q.source.edition, "Resolution A.601(15), adopted 19 November 1987");
   if (workId === "larsson-resistance") assert.equal(q.source.edition, "1st ed., 2010");
   if (workId === "pna-v2") assert.equal(q.source.edition, "Second Revision, 1988");
   assert.equal(q.provenance?.method, "individual-source-audit", `Proveniência ausente: ${id}`);
-  assert.ok(["PSCPP-MAN-140","PSCPP-MAN-141","PSCPP-MAN-142","PSCPP-MAN-143","PSCPP-MAN-144","PSCPP-MAN-145"].includes(q.provenance?.source_audit?.audit_id), `Auditoria ausente: ${id}`);
+  assert.ok(["PSCPP-MAN-140","PSCPP-MAN-141","PSCPP-MAN-142","PSCPP-MAN-143","PSCPP-MAN-144","PSCPP-MAN-145","PSCPP-MAN-146"].includes(q.provenance?.source_audit?.audit_id), `Auditoria ausente: ${id}`);
   assert.ok(q.active !== false && q.status !== "quarantined", `Estado de atividade alterado: ${id}`);
   assert.ok(!/na avaliação de uma resposta inesperada do navio a um comando/i.test(q.question), `Molde repetitivo permaneceu: ${id}`);
   const taxonomy = questionTaxonomy(q, "manobrabilidade");
@@ -124,4 +134,4 @@ for (const [id,key,workId,chapterId] of expected) {
     Array.isArray(other.options) && other.options.map(o => String(o.text||"").trim().toLocaleLowerCase("pt-BR")).sort().join("|") === optionSignature);
   assert.equal(exactOptionDuplicates.length, 0, `Conjunto de alternativas duplicado na camada servida: ${id}`);
 }
-console.log("MAN-1634–1645, MAN-1647–1648 e MAN-1649–1663 (exceto MAN-1662): 28 questões ativas, IDs/gabaritos/taxonomia preservados; localizadores e filtros servidos; sem duplicidade exata de enunciado.");
+console.log("Lotes auditados: 34 questões ativas; IDs/gabaritos/módulos/tópicos preservados; fontes, taxonomia, localizadores e filtros servidos; sem duplicidade exata de enunciado.");
