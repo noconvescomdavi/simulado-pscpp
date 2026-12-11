@@ -7,6 +7,8 @@ import auditLote143 from "../data/question-restorations/manobrabilidade-audit-lo
 import auditLote144 from "../data/question-restorations/manobrabilidade-audit-lote-144.json";
 import { collectActiveQuestionBanks } from "../lib/question-banks-source.js";
 import { buildQuestionFilterFacets, questionMatchesFilters, questionTaxonomy } from "../lib/question-filters.js";
+import { questionQualityState } from "../lib/question-quality-policy.js";
+import { applyContentEditorialRestoration } from "../lib/question-restorations.js";
 
 const expected = [
   ["MAN-1634","D","pna-v3","pna-v3::ch9-s12"],
@@ -51,7 +53,18 @@ for (const chapter of ["larsson-resistance::ch3","larsson-resistance::ch4","lars
 const servedIds = new Set(served.map(q => q.id));
 const missingServedIds = expected.map(([id]) => id).filter(id => !servedIds.has(id));
 const duplicateServedIds = [...servedIds].filter(id => served.filter(q => q.id === id).length > 1);
-assert.equal(served.length, 24, `A camada servida deve conter exatamente os vinte e quatro IDs auditados; ausentes: ${missingServedIds.join(", ") || "nenhum"}; duplicados: ${duplicateServedIds.join(", ") || "nenhum"}`);
+const diagnosticId = "MAN-1654";
+const diagnosticCanonical = canonical.questions.find(q => q.id === diagnosticId);
+const diagnosticAuthored = authored.get(diagnosticId);
+const diagnosticApplied = applyContentEditorialRestoration("manobrabilidade", diagnosticCanonical);
+const diagnostic = {
+  canonical: questionQualityState(diagnosticCanonical),
+  authored: questionQualityState(diagnosticAuthored),
+  applied: questionQualityState(diagnosticApplied),
+  authoredProvenance: diagnosticAuthored?.provenance?.method,
+  appliedProvenance: diagnosticApplied?.provenance?.method,
+};
+assert.equal(served.length, 24, `A camada servida deve conter exatamente os vinte e quatro IDs auditados; ausentes: ${missingServedIds.join(", ") || "nenhum"}; duplicados: ${duplicateServedIds.join(", ") || "nenhum"}; diagnóstico MAN-1654: ${JSON.stringify(diagnostic)}`);
 assert.equal(canonical.questions.length, 4089, "Banco canônico não deve ser alterado por este override");
 
 for (const [id,key,workId,chapterId] of expected) {
