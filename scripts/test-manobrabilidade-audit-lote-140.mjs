@@ -113,7 +113,7 @@ for (const [id,key,workId,chapterId] of expected) {
   assert.ok(q.source.edition, `Edição ausente: ${id}`);
   if (workId === "pna-v3") assert.equal(q.source.edition, "Second Revision, first printing November 1989");
   if (workId === "msc1228") assert.equal(q.source.edition, "MSC.1/Circ.1228, 11 January 2007");
-  if (workId === "a601") assert.equal(q.source.edition, "Resolution A.601(15), adopted 19 November 1987");
+  if (workId === "a601") assert.equal(q.source.edition, "Resolution A.601(15), adopted 19 November 1987; issued 4 January 1988");
   if (workId === "larsson-resistance") assert.equal(q.source.edition, "1st ed., 2010");
   if (workId === "pna-v2") assert.equal(q.source.edition, "Second Revision, 1988");
   assert.equal(q.provenance?.method, "individual-source-audit", `Proveniência ausente: ${id}`);
