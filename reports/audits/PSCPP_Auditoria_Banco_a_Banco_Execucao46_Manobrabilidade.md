@@ -144,7 +144,7 @@ Foram localizadas as cópias integrais primárias de Lewis Volume II e Volume II
 | MAN-1722 | B | Refeito: hélices coaxiais em sentidos opostos recuperam parte da energia rotacional da esteira da hélice dianteira. Lewis Vol. II §10.7, printed pp.231–233 / PDF pp.240–242. |
 | MAN-1723 | C | Refeito: circulação induzida pelo ângulo de ataque produz sustentação no leme. Lewis Vol. III §14.1, printed pp.291–292 / PDF pp.300–301. |
 | MAN-1724 | D | Refeito: momento de guinada é a componente transversal da força do leme aplicada no centro de pressão, multiplicada pelo braço longitudinal. Lewis Vol. III §14.1, printed pp.292–293 / PDF pp.301–302. |
-| MAN-1725 | E | Refeito: razão de aspecto relaciona vão médio e corda média/área de perfil. Lewis Vol. III §14.1, printed p.291 / PDF p.300. |
+| MAN-1725 | E | Refeito: razão de aspecto é AR = b²/S, com b como vão médio e S como área de perfil. Lewis Vol. III §14.1, printed p.291 / PDF p.300. |
 | MAN-1726 | A | Refeito: após o ângulo crítico de estol, a separação aumenta, a sustentação deixa de crescer e pode diminuir. Lewis Vol. III §14.2, printed pp.293–294 / PDF pp.302–303. |
 
 **Fontes primárias da Biblioteca:**
