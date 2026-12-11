@@ -4,6 +4,7 @@ import auditLote from "../data/question-restorations/manobrabilidade-audit-lote-
 import auditLote141 from "../data/question-restorations/manobrabilidade-audit-lote-141.json";
 import auditLote142 from "../data/question-restorations/manobrabilidade-audit-lote-142.json";
 import auditLote143 from "../data/question-restorations/manobrabilidade-audit-lote-143.json";
+import auditLote144 from "../data/question-restorations/manobrabilidade-audit-lote-144.json";
 import { collectActiveQuestionBanks } from "../lib/question-banks-source.js";
 import { buildQuestionFilterFacets, questionMatchesFilters, questionTaxonomy } from "../lib/question-filters.js";
 
@@ -27,9 +28,14 @@ const expected = [
   ["MAN-1651","A","larsson-resistance","larsson-resistance::ch5"],
   ["MAN-1652","B","larsson-resistance","larsson-resistance::ch3"],
   ["MAN-1653","C","larsson-resistance","larsson-resistance::ch3"],
+  ["MAN-1654","D","larsson-resistance","larsson-resistance::ch3"],
+  ["MAN-1655","E","larsson-resistance","larsson-resistance::ch6"],
+  ["MAN-1656","A","larsson-resistance","larsson-resistance::ch6"],
+  ["MAN-1657","B","larsson-resistance","larsson-resistance::ch8"],
+  ["MAN-1658","C","larsson-resistance","larsson-resistance::ch8"],
 ];
 const ids = new Set(expected.map(([id]) => id));
-const authored = new Map([...auditLote.questions, ...auditLote141.questions, ...auditLote142.questions, ...auditLote143.questions].map(q => [q.id,q]));
+const authored = new Map([...auditLote.questions, ...auditLote141.questions, ...auditLote142.questions, ...auditLote143.questions, ...auditLote144.questions].map(q => [q.id,q]));
 const active = collectActiveQuestionBanks().manobrabilidade;
 assert.ok(active, "Banco Manobrabilidade não foi montado");
 const served = active.questions.filter(q => ids.has(q.id));
@@ -41,8 +47,8 @@ assert.ok(facets.chapters.some(item => item.id === "pna-v3::ch9-s12"), "Facet de
 assert.ok(facets.chapters.some(item => item.id === "pna-v3::ch9-s13"), "Facet de Lewis §13 ausente");
 assert.ok(facets.chapters.some(item => item.id === "msc1228::s3"), "Facet IMO §3 ausente");
 assert.ok(facets.chapters.some(item => item.id === "msc1228::s4"), "Facet IMO §4 ausente");
-for (const chapter of ["larsson-resistance::ch3","larsson-resistance::ch4","larsson-resistance::ch5","larsson-resistance::ch6"]) assert.ok(facets.chapters.some(item => item.id === chapter), `Facet Larsson ausente: ${chapter}`);
-assert.equal(served.length, 19, "A camada servida deve conter exatamente os dezenove IDs auditados");
+for (const chapter of ["larsson-resistance::ch3","larsson-resistance::ch4","larsson-resistance::ch5","larsson-resistance::ch6","larsson-resistance::ch8"]) assert.ok(facets.chapters.some(item => item.id === chapter), `Facet Larsson ausente: ${chapter}`);
+assert.equal(served.length, 24, "A camada servida deve conter exatamente os vinte e quatro IDs auditados");
 assert.equal(canonical.questions.length, 4089, "Banco canônico não deve ser alterado por este override");
 
 for (const [id,key,workId,chapterId] of expected) {
@@ -78,7 +84,7 @@ for (const [id,key,workId,chapterId] of expected) {
   if (workId === "msc1228") assert.equal(q.source.edition, "MSC.1/Circ.1228, 11 January 2007");
   if (workId === "larsson-resistance") assert.equal(q.source.edition, "1st ed., 2010");
   assert.equal(q.provenance?.method, "individual-source-audit", `Proveniência ausente: ${id}`);
-  assert.ok(["PSCPP-MAN-140","PSCPP-MAN-141","PSCPP-MAN-142","PSCPP-MAN-143"].includes(q.provenance?.source_audit?.audit_id), `Auditoria ausente: ${id}`);
+  assert.ok(["PSCPP-MAN-140","PSCPP-MAN-141","PSCPP-MAN-142","PSCPP-MAN-143","PSCPP-MAN-144"].includes(q.provenance?.source_audit?.audit_id), `Auditoria ausente: ${id}`);
   assert.ok(q.active !== false && q.status !== "quarantined", `Estado de atividade alterado: ${id}`);
   assert.ok(!/na avaliação de uma resposta inesperada do navio a um comando/i.test(q.question), `Molde repetitivo permaneceu: ${id}`);
   const taxonomy = questionTaxonomy(q, "manobrabilidade");
@@ -95,4 +101,4 @@ for (const [id,key,workId,chapterId] of expected) {
     Array.isArray(other.options) && other.options.map(o => String(o.text||"").trim().toLocaleLowerCase("pt-BR")).sort().join("|") === optionSignature);
   assert.equal(exactOptionDuplicates.length, 0, `Conjunto de alternativas duplicado na camada servida: ${id}`);
 }
-console.log("MAN-1634–1645, MAN-1647–1648 e MAN-1649–1653: 19 questões ativas, IDs/gabaritos/taxonomia preservados; localizadores e filtros servidos; sem duplicidade exata de enunciado.");
+console.log("MAN-1634–1645, MAN-1647–1648 e MAN-1649–1658: 24 questões ativas, IDs/gabaritos/taxonomia preservados; localizadores e filtros servidos; sem duplicidade exata de enunciado.");
