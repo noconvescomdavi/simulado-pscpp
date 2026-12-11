@@ -8,6 +8,7 @@ import auditLote144 from "../data/question-restorations/manobrabilidade-audit-lo
 import auditLote145 from "../data/question-restorations/manobrabilidade-audit-lote-145.json";
 import auditLote146 from "../data/question-restorations/manobrabilidade-audit-lote-146.json";
 import auditLote147 from "../data/question-restorations/manobrabilidade-audit-lote-147.json";
+import auditLote148 from "../data/question-restorations/manobrabilidade-audit-lote-148.json";
 import { collectActiveQuestionBanks } from "../lib/question-banks-source.js";
 import { buildQuestionFilterFacets, questionMatchesFilters, questionTaxonomy } from "../lib/question-filters.js";
 import { questionQualityState } from "../lib/question-quality-policy.js";
@@ -51,9 +52,19 @@ const expected = [
   ["MAN-1713","C","pna-v2","pna-v2::ch6-s2"],
   ["MAN-1714","D","pna-v2","pna-v2::ch6-s2"],
   ["MAN-1715","E","pna-v2","pna-v2::ch6-s2"],
+  ["MAN-1717","B","pna-v2","pna-v2::ch6-s7"],
+  ["MAN-1718","C","pna-v2","pna-v2::ch6-s10"],
+  ["MAN-1719","D","pna-v2","pna-v2::ch6-s4"],
+  ["MAN-1720","E","pna-v2","pna-v2::ch6-s4"],
+  ["MAN-1721","A","pna-v2","pna-v2::ch6-s2"],
+  ["MAN-1722","B","pna-v2","pna-v2::ch6-s10"],
+  ["MAN-1723","C","pna-v3","pna-v3::ch9-s14"],
+  ["MAN-1724","D","pna-v3","pna-v3::ch9-s14"],
+  ["MAN-1725","E","pna-v3","pna-v3::ch9-s14"],
+  ["MAN-1726","A","pna-v3","pna-v3::ch9-s14"],
 ];
 const ids = new Set(expected.map(([id]) => id));
-const authored = new Map([...auditLote.questions, ...auditLote141.questions, ...auditLote142.questions, ...auditLote143.questions, ...auditLote144.questions, ...auditLote145.questions, ...auditLote146.questions, ...auditLote147.questions].map(q => [q.id,q]));
+const authored = new Map([...auditLote.questions, ...auditLote141.questions, ...auditLote142.questions, ...auditLote143.questions, ...auditLote144.questions, ...auditLote145.questions, ...auditLote146.questions, ...auditLote147.questions, ...auditLote148.questions].map(q => [q.id,q]));
 const active = collectActiveQuestionBanks().manobrabilidade;
 assert.ok(active, "Banco Manobrabilidade não foi montado");
 const served = active.questions.filter(q => ids.has(q.id));
@@ -83,7 +94,7 @@ const diagnostic = {
   authoredProvenance: diagnosticAuthored?.provenance?.method,
   appliedProvenance: diagnosticApplied?.provenance?.method,
 };
-assert.equal(served.length, 37, `A camada servida deve conter exatamente os trinta e sete IDs auditados; ausentes: ${missingServedIds.join(", ") || "nenhum"}; duplicados: ${duplicateServedIds.join(", ") || "nenhum"}; diagnóstico MAN-1654: ${JSON.stringify(diagnostic)}`);
+assert.equal(served.length, 47, `A camada servida deve conter exatamente os quarenta e sete IDs auditados; ausentes: ${missingServedIds.join(", ") || "nenhum"}; duplicados: ${duplicateServedIds.join(", ") || "nenhum"}; diagnóstico MAN-1654: ${JSON.stringify(diagnostic)}`);
 assert.equal(canonical.questions.length, 4089, "Banco canônico não deve ser alterado por este override");
 
 for (const [id,key,workId,chapterId] of expected) {
@@ -121,7 +132,7 @@ for (const [id,key,workId,chapterId] of expected) {
   if (workId === "larsson-resistance") assert.equal(q.source.edition, "1st ed., 2010");
   if (workId === "pna-v2") assert.equal(q.source.edition, "Second Revision, 1988");
   assert.equal(q.provenance?.method, "individual-source-audit", `Proveniência ausente: ${id}`);
-  assert.ok(["PSCPP-MAN-140","PSCPP-MAN-141","PSCPP-MAN-142","PSCPP-MAN-143","PSCPP-MAN-144","PSCPP-MAN-145","PSCPP-MAN-146","PSCPP-MAN-147"].includes(q.provenance?.source_audit?.audit_id), `Auditoria ausente: ${id}`);
+  assert.ok(["PSCPP-MAN-140","PSCPP-MAN-141","PSCPP-MAN-142","PSCPP-MAN-143","PSCPP-MAN-144","PSCPP-MAN-145","PSCPP-MAN-146","PSCPP-MAN-147","PSCPP-MAN-148"].includes(q.provenance?.source_audit?.audit_id), `Auditoria ausente: ${id}`);
   assert.ok(q.active !== false && q.status !== "quarantined", `Estado de atividade alterado: ${id}`);
   assert.ok(!/na avaliação de uma resposta inesperada do navio a um comando/i.test(q.question), `Molde repetitivo permaneceu: ${id}`);
   const taxonomy = questionTaxonomy(q, "manobrabilidade");
@@ -138,4 +149,4 @@ for (const [id,key,workId,chapterId] of expected) {
     Array.isArray(other.options) && other.options.map(o => String(o.text||"").trim().toLocaleLowerCase("pt-BR")).sort().join("|") === optionSignature);
   assert.equal(exactOptionDuplicates.length, 0, `Conjunto de alternativas duplicado na camada servida: ${id}`);
 }
-console.log("Lotes auditados: 37 questões ativas; IDs/gabaritos/módulos/tópicos preservados; fontes, taxonomia, localizadores e filtros servidos; sem duplicidade exata de enunciado.");
+console.log("Lotes auditados: 47 questões ativas; IDs/gabaritos/módulos/tópicos preservados; fontes, taxonomia, localizadores e filtros servidos; sem duplicidade exata de enunciado.");
