@@ -36,7 +36,7 @@
       "topic": "Similitude de modelos",
       "difficulty": "Médio",
       "style": "Situacional",
-      "question": "Em um ensaio de modelo geometricamente semelhante, usando água no modelo e no navio, por que não se consegue reproduzir simultaneamente a semelhança de Froude e a de Reynolds para uma escala diferente da unidade?",
+      "question": "Em ensaios de resistência com modelos geometricamente semelhantes, usando o mesmo fluido no modelo e no navio, qual condição explica a impossibilidade geral de reproduzir simultaneamente a semelhança de Froude e de Reynolds quando a escala geométrica difere da unidade?",
       "options": [
         {
           "key": "A",
@@ -52,7 +52,7 @@
         },
         {
           "key": "D",
-          "text": "Porque, com o mesmo fluido e escala geométrica diferente da unidade, as razões de velocidades exigidas por Froude e Reynolds são incompatíveis."
+          "text": "As condições de igualdade dos dois números impõem escalas de velocidade incompatíveis quando se mantém o mesmo fluido e a escala geométrica é diferente da unidade."
         },
         {
           "key": "E",
@@ -60,7 +60,7 @@
         }
       ],
       "correct_answer": "D",
-      "explanation": "O número de Froude governa a semelhança dos efeitos gravitacionais e do sistema de ondas; o número de Reynolds relaciona efeitos inerciais e viscosos. Com o mesmo fluido e escala geométrica diferente da unidade, as razões de velocidade necessárias para igualar cada número não coincidem. Por isso, os ensaios de resistência normalmente priorizam a semelhança de Froude e tratam a diferença de Reynolds por extrapolação/correções.",
+      "explanation": "O número de Froude governa a semelhança dos efeitos gravitacionais e do sistema de ondas; o número de Reynolds relaciona efeitos inerciais e viscosos. Com o mesmo fluido e escala geométrica diferente da unidade, as razões de velocidade necessárias para igualar cada número não coincidem. Por isso, os ensaios de resistência normalmente priorizam a semelhança de Froude e tratam a diferença de Reynolds por extrapolação e correções.",
       "source": {
         "author": "LARSSON, Lars; RAVEN, Hoyte C.",
         "title": "Ship Resistance and Flow",
@@ -139,12 +139,12 @@
             "camada servida",
             "resposta única"
           ],
-          "source_evidence": "Cotejo direto do PDF SNAME 2010: Chapter 3, §§3.2–3.3.2, printed pp. 10–12. A unicidade foi reexaminada após o teste runtime: o distrator A anterior também descrevia corretamente a incompatibilidade de escalas, tornando A e D simultaneamente defensáveis. A alternativa A foi substituída por uma inversão conceitual entre Froude e Reynolds.",
+          "source_evidence": "Cotejo direto do PDF SNAME 2010: Chapter 3, §§3.2–3.3.2, printed pp. 10–12. A unicidade foi reexaminada após o teste runtime: o distrator A anterior também descrevia corretamente a incompatibilidade de escalas, tornando A e D simultaneamente defensáveis. A alternativa A foi substituída por uma inversão conceitual entre Froude e Reynolds. A validação de runtime no commit 83df46b identificou que o enunciado interrogativo iniciado por 'por que' e a alternativa correta iniciada por 'Porque' constituíam continuação gramatical literal, acionando answer-leak:stem_answer_continuation. O enunciado foi convertido em pergunta de identificação da condição e a alternativa D passou a formular a relação sem responder como oração subordinada causal; gabarito D preservado.",
           "answer_key_before": "D",
           "answer_key_after": "D",
           "answer_key_changed": false,
           "result": "reviewed-and-editorially-corrected",
-          "review_note": "Enunciado e distratores reconstruídos para eliminar o molde genérico; chave e identidade taxonômica canônicas preservadas. Distrator A corrigido por duplicidade semântica de resposta; D permanece a única alternativa correta."
+          "review_note": "Enunciado e distratores reconstruídos para eliminar o molde genérico; chave e identidade taxonômica canônicas preservadas. Distrator A corrigido por duplicidade semântica de resposta; D permanece a única alternativa correta. Enunciado e alternativa D ajustados após diagnóstico do detector de continuação gramatical; a chave D e a identidade do item foram preservadas."
         }
       }
     },
