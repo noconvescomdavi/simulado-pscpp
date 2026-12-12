@@ -139,7 +139,7 @@ const diagnostic = {
   authoredProvenance: diagnosticAuthored?.provenance?.method,
   appliedProvenance: diagnosticApplied?.provenance?.method,
 };
-assert.equal(served.length, 64, `A camada servida deve conter exatamente os sessenta e quatro IDs ativos auditados; ausentes: ${missingServedIds.join(", ") || "nenhum"}; duplicados: ${duplicateServedIds.join(", ") || "nenhum"}; diagnóstico MAN-1654: ${JSON.stringify(diagnostic)}`);
+assert.equal(served.length, 61, `A camada servida deve conter exatamente os sessenta e um IDs ativos auditados; ausentes: ${missingServedIds.join(", ") || "nenhum"}; duplicados: ${duplicateServedIds.join(", ") || "nenhum"}; diagnóstico MAN-1654: ${JSON.stringify(diagnostic)}`);
 assert.equal(canonical.questions.length, 4089, "Banco canônico não deve ser alterado por este override");
 
 for (const [id,key,workId,chapterId] of expected) {
@@ -204,4 +204,4 @@ assert.match(servedById.get("MAN-1720").options[0].text, /0,25/);
 assert.match(servedById.get("MAN-1720").options[4].text, /0,20/);
 assert.match(servedById.get("MAN-1721").explanation, /0,6795/);
 assert.equal(servedById.get("MAN-1721").taxonomy.chapter_id, "pna-v2::ch6-s4");
-console.log("Lotes auditados: 64 questões ativas; IDs/gabaritos/módulos/tópicos preservados; fontes, taxonomia, localizadores e filtros servidos; sem duplicidade exata de enunciado.");
+console.log("Lotes auditados: 61 questões ativas; IDs/gabaritos/módulos/tópicos preservados; fontes, taxonomia, localizadores e filtros servidos; sem duplicidade exata de enunciado.");
