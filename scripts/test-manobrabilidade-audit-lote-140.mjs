@@ -65,11 +65,8 @@ const expected = [
   ["MAN-1713","C","pna-v2","pna-v2::ch6-s2"],
   ["MAN-1714","D","pna-v2","pna-v2::ch6-s2"],
   ["MAN-1715","E","pna-v2","pna-v2::ch6-s2"],
-  ["MAN-1716","A","pna-v2","pna-v2::ch6-s3"],
   ["MAN-1717","B","pna-v2","pna-v2::ch6-s7"],
   ["MAN-1718","C","pna-v2","pna-v2::ch6-s10"],
-  ["MAN-1719","D","pna-v2","pna-v2::ch6-s4"],
-  ["MAN-1720","E","pna-v2","pna-v2::ch6-s4"],
   ["MAN-1721","A","pna-v2","pna-v2::ch6-s4"],
   ["MAN-1722","B","pna-v2","pna-v2::ch6-s10"],
   ["MAN-1723","C","pna-v3","pna-v3::ch9-s14"],
@@ -139,7 +136,7 @@ const diagnostic = {
   authoredProvenance: diagnosticAuthored?.provenance?.method,
   appliedProvenance: diagnosticApplied?.provenance?.method,
 };
-assert.equal(served.length, 61, `A camada servida deve conter exatamente os sessenta e um IDs ativos auditados; ausentes: ${missingServedIds.join(", ") || "nenhum"}; duplicados: ${duplicateServedIds.join(", ") || "nenhum"}; diagnóstico MAN-1654: ${JSON.stringify(diagnostic)}`);
+assert.equal(served.length, 58, `A camada servida deve conter exatamente os cinquenta e oito IDs ativos auditados; ausentes: ${missingServedIds.join(", ") || "nenhum"}; duplicados: ${duplicateServedIds.join(", ") || "nenhum"}; diagnóstico MAN-1654: ${JSON.stringify(diagnostic)}`);
 assert.equal(canonical.questions.length, 4089, "Banco canônico não deve ser alterado por este override");
 
 for (const [id,key,workId,chapterId] of expected) {
@@ -196,12 +193,28 @@ for (const [id,key,workId,chapterId] of expected) {
   assert.equal(exactOptionDuplicates.length, 0, `Conjunto de alternativas duplicado na camada servida: ${id}`);
 }
 const servedById = new Map(served.map(q => [q.id,q]));
-assert.match(servedById.get("MAN-1716").question, /6,0 m\/s/);
-assert.match(servedById.get("MAN-1716").options[0].text, /2,00/);
-assert.equal(servedById.get("MAN-1716").taxonomy.chapter_id, "pna-v2::ch6-s3");
-assert.match(servedById.get("MAN-1720").explanation, /t = \(T − R\)\/T/);
-assert.match(servedById.get("MAN-1720").options[0].text, /0,25/);
-assert.match(servedById.get("MAN-1720").options[4].text, /0,20/);
+for (const id of ["MAN-1716","MAN-1719","MAN-1720"]) {
+  const original = canonical.questions.find(q => q.id === id);
+  const corrected = applyContentEditorialRestoration("manobrabilidade", original);
+  assert.ok(corrected, `Override individual ausente: ${id}`);
+  assert.deepEqual(questionQualityState(corrected), questionQualityState(original), `Política de atividade/quarentena alterada: ${id}`);
+  if (questionQualityState(original).active) {
+    assert.ok(servedIds.has(id), `Questão originalmente ativa deixou de ser servida: ${id}`);
+  } else {
+    assert.ok(!servedIds.has(id), `Questão inativa/quarentenada foi reativada: ${id}`);
+  }
+}
+const corrected1716 = applyContentEditorialRestoration("manobrabilidade", canonical.questions.find(q => q.id === "MAN-1716"));
+assert.equal(corrected1716.correct_answer, "A");
+assert.match(corrected1716.question, /6,0 m\/s/);
+assert.equal(corrected1716.taxonomy.chapter_id, "pna-v2::ch6-s3");
+const corrected1719 = applyContentEditorialRestoration("manobrabilidade", canonical.questions.find(q => q.id === "MAN-1719"));
+assert.equal(corrected1719.correct_answer, "D");
+assert.match(corrected1719.source.locator, /§§4\.1–4\.2/);
+const corrected1720 = applyContentEditorialRestoration("manobrabilidade", canonical.questions.find(q => q.id === "MAN-1720"));
+assert.equal(corrected1720.correct_answer, "E");
+assert.match(corrected1720.explanation, /t = \(T − R\)\/T/);
+
 assert.match(servedById.get("MAN-1721").explanation, /0,6795/);
 assert.equal(servedById.get("MAN-1721").taxonomy.chapter_id, "pna-v2::ch6-s4");
-console.log("Lotes auditados: 61 questões ativas; IDs/gabaritos/módulos/tópicos preservados; fontes, taxonomia, localizadores e filtros servidos; sem duplicidade exata de enunciado.");
+console.log("Lotes auditados: 58 questões ativas; IDs/gabaritos/módulos/tópicos preservados; fontes, taxonomia, localizadores e filtros servidos; sem duplicidade exata de enunciado.");
