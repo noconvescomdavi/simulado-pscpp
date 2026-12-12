@@ -13,6 +13,7 @@ import auditLote148 from "../data/question-restorations/manobrabilidade-audit-lo
 import auditLote149 from "../data/question-restorations/manobrabilidade-audit-lote-149.json";
 import auditLote150 from "../data/question-restorations/manobrabilidade-audit-lote-150.json";
 import auditLote151 from "../data/question-restorations/manobrabilidade-audit-lote-151.json";
+import auditLote152 from "../data/question-restorations/manobrabilidade-audit-lote-152.json";
 import auditLote163 from "../data/question-restorations/manobrabilidade-audit-lote-163.json";
 import { collectActiveQuestionBanks } from "../lib/question-banks-source.js";
 import { buildQuestionFilterFacets, questionMatchesFilters, questionTaxonomy } from "../lib/question-filters.js";
@@ -73,9 +74,15 @@ const expected = [
   ["MAN-1725","E","pna-v3","pna-v3::ch9-s14"],
   ["MAN-1726","A","pna-v3","pna-v3::ch9-s14"],
   ["MAN-1679","D","msc137","msc137::annex6"],
+  ["MAN-1680","E","msc137","msc137::annex6"],
+  ["MAN-1681","A","msc137","msc137::annex6"],
+  ["MAN-1682","B","msc1053","msc1053::ch1"],
+  ["MAN-1683","C","msc1053","msc1053::app4"],
+  ["MAN-1684","D","msc137","msc137::annex6"],
+  ["MAN-1686","A","msc137","msc137::annex6"],
 ];
 const ids = new Set(expected.map(([id]) => id));
-const authored = new Map([...auditLote.questions, ...auditLote141.questions, ...auditLote142.questions, ...auditLote143.questions, ...auditLote144.questions, ...auditLote145.questions, ...auditLote146.questions, ...auditLote147.questions, ...auditLote148.questions, ...auditLote149.questions, ...auditLote150.questions, ...auditLote151.questions, ...auditLote163.questions].map(q => [q.id,q]));
+const authored = new Map([...auditLote.questions, ...auditLote141.questions, ...auditLote142.questions, ...auditLote143.questions, ...auditLote144.questions, ...auditLote145.questions, ...auditLote146.questions, ...auditLote147.questions, ...auditLote148.questions, ...auditLote149.questions, ...auditLote150.questions, ...auditLote151.questions, ...auditLote152.questions, ...auditLote163.questions].map(q => [q.id,q]));
 const active = collectActiveQuestionBanks().manobrabilidade;
 assert.ok(active, "Banco Manobrabilidade não foi montado");
 const served = active.questions.filter(q => ids.has(q.id));
@@ -86,6 +93,7 @@ assert.ok(facets.works.some(item => item.id === "a601"), "Facet de A.601(15) aus
 assert.ok(facets.works.some(item => item.id === "larsson-resistance"), "Facet de Larsson ausente");
 assert.ok(facets.works.some(item => item.id === "pna-v2"), "Facet PNA Volume II ausente");
 assert.ok(facets.works.some(item => item.id === "msc137"), "Facet IMO MSC.137(76) ausente");
+assert.ok(facets.works.some(item => item.id === "msc1053"), "Facet IMO MSC/Circ.1053 ausente");
 const pnaV2 = BIBLIOGRAPHY.manobrabilidade.find(item => item.key === "pna-v2");
 assert.deepEqual(pnaV2.sections.find(item => item.key === "ch6-s4") && [pnaV2.sections.find(item => item.key === "ch6-s4").pageStart,pnaV2.sections.find(item => item.key === "ch6-s4").pageEnd], [145,153], "Catálogo PNA II §4 deve usar páginas impressas 145–153");
 assert.deepEqual(pnaV2.sections.find(item => item.key === "ch6-s3") && [pnaV2.sections.find(item => item.key === "ch6-s3").pageStart,pnaV2.sections.find(item => item.key === "ch6-s3").pageEnd], [143,145], "Catálogo PNA II §3 deve usar páginas impressas 143–145");
@@ -96,6 +104,8 @@ assert.ok(facets.chapters.some(item => item.id === "msc1228::s3"), "Facet IMO §
 assert.ok(facets.chapters.some(item => item.id === "msc1228::s4"), "Facet IMO §4 ausente");
 assert.ok(facets.chapters.some(item => item.id === "a601::s1"), "Facet A.601(15) §1 ausente");
 assert.ok(facets.chapters.some(item => item.id === "msc137::annex6"), "Facet MSC.137(76) Annex 6 ausente");
+assert.ok(facets.chapters.some(item => item.id === "msc1053::ch1"), "Facet MSC/Circ.1053 Chapter 1 ausente");
+assert.ok(facets.chapters.some(item => item.id === "msc1053::app4"), "Facet MSC/Circ.1053 Appendix 4 ausente");
 for (const chapter of ["pna-v2::ch6-s2","pna-v2::ch6-s3","pna-v2::ch6-s6","pna-v2::ch6-s7","larsson-resistance::ch3","larsson-resistance::ch4","larsson-resistance::ch5","larsson-resistance::ch6","larsson-resistance::ch8"]) assert.ok(facets.chapters.some(item => item.id === chapter), `Facet Larsson ausente: ${chapter}`);
 const servedIds = new Set(served.map(q => q.id));
 
@@ -163,7 +173,7 @@ for (const [id,key,workId,chapterId] of expected) {
   if (workId === "larsson-resistance") assert.equal(q.source.edition, "1st ed., 2010");
   if (workId === "pna-v2") assert.equal(q.source.edition, "Second Revision, 1988");
   assert.equal(q.provenance?.method, "individual-source-audit", `Proveniência ausente: ${id}`);
-  assert.ok(["PSCPP-MAN-140","PSCPP-MAN-141","PSCPP-MAN-142","PSCPP-MAN-143","PSCPP-MAN-144","PSCPP-MAN-145","PSCPP-MAN-146","PSCPP-MAN-147","PSCPP-MAN-148","PSCPP-MAN-149","PSCPP-MAN-150","PSCPP-MAN-151","PSCPP-MAN-163"].includes(q.provenance?.source_audit?.audit_id), `Auditoria ausente: ${id}`);
+  assert.ok(["PSCPP-MAN-140","PSCPP-MAN-141","PSCPP-MAN-142","PSCPP-MAN-143","PSCPP-MAN-144","PSCPP-MAN-145","PSCPP-MAN-146","PSCPP-MAN-147","PSCPP-MAN-148","PSCPP-MAN-149","PSCPP-MAN-150","PSCPP-MAN-151","PSCPP-MAN-152","PSCPP-MAN-163"].includes(q.provenance?.source_audit?.audit_id), `Auditoria ausente: ${id}`);
   assert.ok(q.active !== false && q.status !== "quarantined", `Estado de atividade alterado: ${id}`);
   assert.ok(!/na avaliação de uma resposta inesperada do navio a um comando/i.test(q.question), `Molde repetitivo permaneceu: ${id}`);
   const taxonomy = questionTaxonomy(q, "manobrabilidade");
@@ -180,4 +190,4 @@ for (const [id,key,workId,chapterId] of expected) {
     Array.isArray(other.options) && other.options.map(o => String(o.text||"").trim().toLocaleLowerCase("pt-BR")).sort().join("|") === optionSignature);
   assert.equal(exactOptionDuplicates.length, 0, `Conjunto de alternativas duplicado na camada servida: ${id}`);
 }
-console.log("Lotes auditados: 53 questões ativas; IDs/gabaritos/módulos/tópicos preservados; fontes, taxonomia, localizadores e filtros servidos; sem duplicidade exata de enunciado.");
+console.log("Lotes auditados: 59 questões ativas; IDs/gabaritos/módulos/tópicos preservados; fontes, taxonomia, localizadores e filtros servidos; sem duplicidade exata de enunciado.");
