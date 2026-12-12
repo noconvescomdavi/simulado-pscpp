@@ -126,6 +126,13 @@ for (const [id,key,workId,chapterId] of expected) {
   assert.deepEqual(q.options.map(o => o.key), ["A","B","C","D","E"], `Chaves A–E inválidas: ${id}`);
   assert.equal(new Set(q.options.map(o => o.text.trim().toLocaleLowerCase("pt-BR"))).size, 5, `Alternativas repetidas: ${id}`);
   assert.ok(q.options.some(o => o.key === q.correct_answer), `Gabarito sem alternativa: ${id}`);
+  if (id === "MAN-1666") {
+    const sequence = "( V ) ( F ) ( F ) ( F )";
+    assert.equal(q.options.filter(o => o.text === sequence).length, 1, "MAN-1666 deve ter uma única alternativa V–F–F–F");
+    assert.equal(q.options.find(o => o.key === q.correct_answer)?.text, sequence, "Gabarito A deve corresponder à sequência V–F–F–F");
+    assert.equal(q.source.printed_page, "161", "MAN-1666 deve apontar para a página impressa 161");
+    assert.match(q.provenance.source_audit.source_evidence, /resistance augment fraction.*thrust-deduction fraction/i);
+  }
   assert.equal(q.taxonomy.bibliography_id, workId, `Obra/taxonomia alterada: ${id}`);
   assert.equal(q.taxonomy.chapter_id, chapterId, `Capítulo/taxonomia alterado: ${id}`);
   assert.equal(q.source.locator, q.tracking.section, `Localizador não chegou ao tracking servido: ${id}`);
