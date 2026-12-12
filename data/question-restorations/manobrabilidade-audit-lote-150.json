@@ -1,0 +1,153 @@
+{
+  "audit": {
+    "audit_id": "PSCPP-MAN-150",
+    "reviewed_on": "2026-12-12",
+    "baseline_main_sha": "b3db0c3ddda46c7deb87ae239a0ef33f848c8341",
+    "canonical_bank_path": "data/questions/manobrabilidade.json",
+    "canonical_bank_blob_sha": "7d91a960b5901e1595e723d0382ddd3693616a62",
+    "canonical_record_count": 4089,
+    "runtime_source_path": "lib/question-banks-source.js",
+    "restoration_loader_path": "lib/question-restorations.js",
+    "catalog_path": "data/study/bibliography.js",
+    "separate_pscpp_bank": "not modified",
+    "reviewed_ids": [
+      "MAN-1666"
+    ],
+    "answer_keys_preserved": true,
+    "primary_sources": [
+      {
+        "title": "Principles of Naval Architecture, Volume II",
+        "edition": "Second Revision, 1988",
+        "library_file_id": "libfile_016a134222c08191acaaf65643ed7673",
+        "checked": "Chapter VI §4.5, printed p. 161."
+      }
+    ],
+    "decisions": [
+      "MAN-1666: a proposição II confundia resistance augment fraction com thrust-deduction fraction; reescrita como definição explicitamente incorreta.",
+      "Alternativa A ajustada para V–F–F–F; gabarito A preservado.",
+      "ID, módulo, topic_code, topic_id, capítulo, estado de atividade e banco canônico preservados."
+    ]
+  },
+  "questions": [
+    {
+      "id": "MAN-1666",
+      "subject": "Manobrabilidade do Navio",
+      "module": "2. Propulsão do navio e propulsores",
+      "topic": "Interação casco-propulsor",
+      "difficulty": "Difícil",
+      "style": "Sequência V/F",
+      "question_type": "Sequência V/F",
+      "taxonomy": {
+        "subject_id": "I",
+        "subject_slug": "manobrabilidade",
+        "bibliography_id": "pna-v2",
+        "chapter_id": "pna-v2::ch6-s4",
+        "topic_id": "I-pna-v2-ch6-s4-2-17-interacao-casco-propulsor",
+        "subtopic_id": null
+      },
+      "tracking": {
+        "subject_slug": "manobrabilidade",
+        "work": {
+          "id": "pna-v2",
+          "title": "LEWIS — Principles of Naval Architecture, Volume II",
+          "author": "LEWIS, Edward V."
+        },
+        "chapter": {
+          "id": "pna-v2::ch6-s4",
+          "number": "ch6-s4",
+          "title": "Chapter VI – Propulsion — Section 4: Interaction between Hull and Propeller",
+          "label": "Chapter VI – Propulsion — Section 4: Interaction between Hull and Propeller"
+        },
+        "section": "Chapter VI, §4.5 — Augment of Resistance and Thrust Deduction, printed p. 161.",
+        "module": "2. Propulsão do navio e propulsores",
+        "topic": {
+          "id": "I-pna-v2-ch6-s4-2-17-interacao-casco-propulsor",
+          "title": "Interação casco-propulsor"
+        }
+      },
+      "source": {
+        "author": "LEWIS, Edward V. (ed.)",
+        "title": "Principles of Naval Architecture, Volume II",
+        "edition": "2nd Revision, 1988",
+        "locator": "Chapter VI, §4.5 — Augment of Resistance and Thrust Deduction, printed p. 161.",
+        "library_file_id": "libfile_016a134222c08191acaaf65643ed7673",
+        "printed_page": "161"
+      },
+      "tags": [
+        "Propulsão do navio e propulsores",
+        "Interação casco-propulsor",
+        "interação casco-propulsor",
+        "manobrabilidade",
+        "pna-v2",
+        "pna-v2::ch6-s4",
+        "interacao-casco-propulsor",
+        "pscpp-style-v4",
+        "formato-pscpp-vf-v4"
+      ],
+      "provenance": {
+        "method": "individual-source-audit",
+        "source_audit": {
+          "audit_id": "PSCPP-MAN-150",
+          "reviewed_on": "2026-12-12",
+          "baseline_main_sha": "b3db0c3ddda46c7deb87ae239a0ef33f848c8341",
+          "canonical_bank_path": "data/questions/manobrabilidade.json",
+          "canonical_bank_blob_sha": "7d91a960b5901e1595e723d0382ddd3693616a62",
+          "primary_source": {
+            "title": "Principles of Naval Architecture, Volume II",
+            "author": "LEWIS, Edward V. (ed.)",
+            "edition": "Second Revision, 1988",
+            "locator": "Chapter VI, §4.5 — Augment of Resistance and Thrust Deduction, printed p. 161.",
+            "library_file_id": "libfile_016a134222c08191acaaf65643ed7673"
+          },
+          "fields_reviewed": [
+            "enunciado",
+            "alternativas A–E",
+            "gabarito",
+            "justificativa",
+            "obra",
+            "edição",
+            "capítulo",
+            "seção",
+            "página impressa",
+            "taxonomia",
+            "tracking.section",
+            "camada servida",
+            "resposta única"
+          ],
+          "source_evidence": "§4.5 distingue a resistance augment fraction — aumento da resistência em relação à resistência do casco rebocado — da thrust-deduction fraction, que expressa como fração do empuxo T a perda de empuxo disponível para superar a resistência; (1−t) é o fator de dedução.",
+          "answer_key_before": "A",
+          "answer_key_after": "A",
+          "answer_key_changed": false,
+          "result": "reviewed-and-editorially-corrected",
+          "review_note": "A proposição II confundia a fração de aumento de resistência com a fração de dedução de empuxo, produzindo uma sequência diferente da alternativa A no texto anterior. A proposição foi reescrita como uma definição inequivocamente incorreta; a alternativa A foi ajustada para V–F–F–F. Gabarito, ID, módulo, topic_code, topic_id e estado de atividade preservados."
+        }
+      },
+      "topic_code": "PSCPP.V4.VF.00011",
+      "question": "Sobre a interação casco-propulsor e a dedução de empuxo, julgue as proposições e assinale a sequência correta:",
+      "options": [
+        {
+          "key": "A",
+          "text": "( V ) ( F ) ( F ) ( F )"
+        },
+        {
+          "key": "B",
+          "text": "( V ) ( F ) ( V ) ( F )"
+        },
+        {
+          "key": "C",
+          "text": "( F ) ( V ) ( F ) ( V )"
+        },
+        {
+          "key": "D",
+          "text": "( F ) ( F ) ( V ) ( V )"
+        },
+        {
+          "key": "E",
+          "text": "( V ) ( V ) ( V ) ( V )"
+        }
+      ],
+      "correct_answer": "A",
+      "explanation": "I é verdadeira: o propulsor opera no campo de esteira produzido pelo casco, e a aceleração do escoamento altera a distribuição de pressão na popa. II é falsa: Lewis distingue a fração de aumento de resistência, calculada em relação à resistência do casco rebocado, da fração de dedução de empuxo, que expressa a parcela do empuxo do propulsor indisponível para vencer a resistência. III é falsa porque a interação não se limita a navios de dois eixos. IV é falsa porque a dedução de empuxo integra a análise de autopropulsão e do desempenho propulsivo. Assim, a sequência é V–F–F–F."
+    }
+  ]
+}
