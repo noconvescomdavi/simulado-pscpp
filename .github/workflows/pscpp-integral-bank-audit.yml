@@ -68,7 +68,7 @@ jobs:
           if-no-files-found: error
       - name: Question structure tests
         run: npm run test:question-structure
-      - name: Manobrabilidade MAN-1634–1643 runtime and filter regression
+      - name: Manobrabilidade audited batches runtime and filter regression
         run: npm run test:manobrabilidade-audit-lote-140
       - name: Taxonomy validation
         run: npm run validate:taxonomy
