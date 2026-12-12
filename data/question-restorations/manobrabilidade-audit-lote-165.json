@@ -1,0 +1,417 @@
+{
+  "audit": {
+    "audit_id": "PSCPP-MAN-165",
+    "reviewed_on": "2026-12-12",
+    "baseline_main_sha": "b3db0c3ddda46c7deb87ae239a0ef33f848c8341",
+    "canonical_bank_path": "data/questions/manobrabilidade.json",
+    "canonical_bank_blob_sha": "7d91a960b5901e1595e723d0382ddd3693616a62",
+    "canonical_record_count": 4089,
+    "runtime_source_path": "lib/question-banks-source.js",
+    "restoration_loader_path": "lib/question-restorations.js",
+    "catalog_path": "data/study/bibliography.js",
+    "separate_pscpp_bank": "not modified",
+    "reviewed_ids": [
+      "MAN-1716",
+      "MAN-1719",
+      "MAN-1720",
+      "MAN-1721"
+    ],
+    "answer_keys_preserved": true,
+    "primary_sources": [
+      {
+        "author": "Lewis, Edward V. (ed.)",
+        "title": "Principles of Naval Architecture, Volume II",
+        "edition": "Second Revision, 1988; copyright 1988",
+        "file": "Lewis E.V. Principles of Naval Architecture Second Revision. Volume II, 1988.pdf",
+        "drive_file_id": "12usJCuBo5b7MKuUdFjHE6OPx-Xq_WzVA",
+        "url": "https://drive.google.com/file/d/12usJCuBo5b7MKuUdFjHE6OPx-Xq_WzVA/view",
+        "checked": "Chapter VI §§3.1, 4.1–4.2, 4.5–4.7; printed pp. 145–146 and 152–153"
+      }
+    ],
+    "decisions": [
+      "MAN-1716: fórmula J=VA/(nD) e cálculo numérico conferidos em Chapter VI §3.1, p. 145; corrigida a taxonomia do item de §2 para §3.",
+      "MAN-1719: reescrito para distinguir águas abertas da interação atrás do casco e a esteira, com suporte em §§4.1–4.2, pp. 145–146.",
+      "MAN-1720: defeito conceitual comprovado: a resposta antiga descrevia augment of resistance, não thrust-deduction fraction. Reconstrução numérica distingue (T−R)/R de (T−R)/T; gabarito E preservado.",
+      "MAN-1721: substituída definição vaga por cálculo da decomposição de eficiência propulsiva de §§4.6–4.7; corrigida a taxonomia de §1 para §4.",
+      "IDs, gabaritos, módulo, topic_code, estados e histórico preservados; apenas conteúdo servido, fonte/localizador e capítulo incorreto corrigidos. Banco canônico não alterado."
+    ]
+  },
+  "questions": [
+    {
+      "id": "MAN-1716",
+      "subject": "Manobrabilidade do Navio",
+      "module": "2. Propulsão do navio e propulsores",
+      "topic_code": "2.14",
+      "topic": "Razão de avanço",
+      "difficulty": "Difícil",
+      "style": "Aplicada",
+      "question": "Em um ensaio de propulsor em águas abertas, a velocidade de avanço é 6,0 m/s, a rotação é 2,0 s⁻¹ e o diâmetro é 1,5 m. Qual é a razão de avanço J, definida para comparar as condições de operação do propulsor?",
+      "options": [
+        {
+          "key": "A",
+          "text": "2,00 — resultado de Vₐ/(nD)."
+        },
+        {
+          "key": "B",
+          "text": "1,50 — resultado de Vₐ/D, sem considerar a rotação."
+        },
+        {
+          "key": "C",
+          "text": "4,00 — resultado de nD/Vₐ."
+        },
+        {
+          "key": "D",
+          "text": "6,00 — resultado de Vₐ/n."
+        },
+        {
+          "key": "E",
+          "text": "0,75 — resultado de Vₐ/(2nD)."
+        }
+      ],
+      "correct_answer": "A",
+      "explanation": "A razão de avanço é J = Vₐ/(nD), em que Vₐ é a velocidade de avanço do propulsor, n é a rotação por unidade de tempo e D é o diâmetro. Substituindo os dados: J = 6,0/(2,0 × 1,5) = 2,00. A alternativa B omite n; C inverte a razão; D omite D; E introduz um fator 2 inexistente na definição. J é adimensional quando as unidades são coerentes.",
+      "source": {
+        "author": "LEWIS, Edward V.",
+        "title": "Principles of Naval Architecture, Volume II",
+        "edition": "Second Revision, 1988",
+        "locator": "Chapter VI – Propulsion — Section 3: Law of Similitude for Propellers, §3.1 (advance coefficient J)",
+        "url": "https://drive.google.com/file/d/12usJCuBo5b7MKuUdFjHE6OPx-Xq_WzVA/view",
+        "printed_page": "144–145"
+      },
+      "tags": [
+        "Propulsão do navio e propulsores",
+        "Razão de avanço",
+        "razão de avanço",
+        "manobrabilidade",
+        "pna-v2",
+        "razao-de-avanco",
+        "pna-v2::ch6-s3"
+      ],
+      "taxonomy": {
+        "subject_id": "I",
+        "subject_slug": "manobrabilidade",
+        "bibliography_id": "pna-v2",
+        "chapter_id": "pna-v2::ch6-s3",
+        "topic_id": "I-pna-v2-ch6-s2-2-14-razao-de-avanco",
+        "subtopic_id": null
+      },
+      "tracking": {
+        "subject_slug": "manobrabilidade",
+        "work": {
+          "id": "pna-v2",
+          "title": "LEWIS — Principles of Naval Architecture, Volume II",
+          "author": "LEWIS, Edward V."
+        },
+        "chapter": {
+          "id": "pna-v2::ch6-s3",
+          "number": "ch6-s3",
+          "title": "Chapter VI – Propulsion — Section 3: Law of Similitude for Propellers",
+          "label": "Chapter VI – Propulsion — Section 3: Law of Similitude for Propellers"
+        },
+        "section": "Chapter VI – Propulsion — Section 3: Law of Similitude for Propellers, §3.1 (advance coefficient J)",
+        "module": "2. Propulsão do navio e propulsores",
+        "topic": {
+          "id": "I-pna-v2-ch6-s2-2-14-razao-de-avanco",
+          "title": "Razão de avanço"
+        }
+      },
+      "provenance": {
+        "method": "individual-source-audit",
+        "source_audit": {
+          "audit_id": "PSCPP-MAN-165",
+          "reviewed_on": "2026-12-12",
+          "baseline_main_sha": "b3db0c3ddda46c7deb87ae239a0ef33f848c8341",
+          "answer_key_before": "A",
+          "answer_key_after": "A",
+          "answer_key_changed": false,
+          "source_evidence": "Lewis, Volume II, Chapter VI, Section 3.1 e discussão de J na p. impressa 145: o coeficiente de avanço é Vₐ/(nD); os coeficientes de empuxo, torque e eficiência em águas abertas são apresentados como funções de J.",
+          "source_pdf_page": "144–145",
+          "source_file": "Lewis E.V. Principles of Naval Architecture, Volume II, Second Revision, 1988.pdf",
+          "source_drive_file_id": "12usJCuBo5b7MKuUdFjHE6OPx-Xq_WzVA"
+        }
+      }
+    },
+    {
+      "id": "MAN-1719",
+      "subject": "Manobrabilidade do Navio",
+      "module": "2. Propulsão do navio e propulsores",
+      "topic_code": "2.17",
+      "topic": "Interação casco-propulsor",
+      "difficulty": "Médio",
+      "style": "Aplicada",
+      "question": "Um propulsor inicialmente caracterizado em águas abertas é instalado atrás do casco. Qual mudança hidrodinâmica deve ser considerada ao interpretar seus resultados de empuxo, torque e eficiência?",
+      "options": [
+        {
+          "key": "A",
+          "text": "O escoamento permanece uniforme e não perturbado; por isso, a velocidade de avanço é necessariamente igual à velocidade do navio."
+        },
+        {
+          "key": "B",
+          "text": "A esteira passa a ser causada exclusivamente pelo movimento orbital das ondas, sem contribuição do atrito e do escoamento potencial do casco."
+        },
+        {
+          "key": "C",
+          "text": "A velocidade de avanço torna-se necessariamente maior que a velocidade do navio, pois o casco acelera uniformemente toda a água a ré."
+        },
+        {
+          "key": "D",
+          "text": "O propulsor passa a receber o escoamento perturbado pelo casco; a velocidade de avanço efetiva pode ser inferior à velocidade do navio, e a ação do propulsor também altera a pressão no costado de popa e a resistência."
+        },
+        {
+          "key": "E",
+          "text": "A interação existe somente em navios de dois eixos, pois um propulsor único opera sempre em água não perturbada."
+        }
+      ],
+      "correct_answer": "D",
+      "explanation": "Atrás do casco, o propulsor trabalha em uma esteira modificada pela passagem do navio, não no escoamento uniforme de águas abertas. A velocidade de avanço Vₐ é, em geral, inferior à velocidade do navio V. Além disso, ao acelerar a água que entra no propulsor, este altera a pressão na região de popa e pode aumentar a resistência do casco. A alternativa A confunde a condição atrás do casco com águas abertas; B exclui indevidamente as contribuições viscosa e potencial da esteira; C transforma em regra uma relação oposta à descrita; E restringe falsamente o fenômeno a navios de dois eixos.",
+      "source": {
+        "author": "LEWIS, Edward V.",
+        "title": "Principles of Naval Architecture, Volume II",
+        "edition": "Second Revision, 1988",
+        "locator": "Chapter VI – Propulsion — Section 4, §§4.1–4.2 (general interaction and wake)",
+        "url": "https://drive.google.com/file/d/12usJCuBo5b7MKuUdFjHE6OPx-Xq_WzVA/view",
+        "printed_page": "145–146"
+      },
+      "tags": [
+        "Propulsão do navio e propulsores",
+        "Interação casco-propulsor",
+        "interação casco-propulsor",
+        "manobrabilidade",
+        "pna-v2",
+        "interacao-casco-propulsor",
+        "pna-v2::ch6-s4"
+      ],
+      "taxonomy": {
+        "subject_id": "I",
+        "subject_slug": "manobrabilidade",
+        "bibliography_id": "pna-v2",
+        "chapter_id": "pna-v2::ch6-s4",
+        "topic_id": "I-pna-v2-ch6-s4-2-17-interacao-casco-propulsor",
+        "subtopic_id": null
+      },
+      "tracking": {
+        "subject_slug": "manobrabilidade",
+        "work": {
+          "id": "pna-v2",
+          "title": "LEWIS — Principles of Naval Architecture, Volume II",
+          "author": "LEWIS, Edward V."
+        },
+        "chapter": {
+          "id": "pna-v2::ch6-s4",
+          "number": "ch6-s4",
+          "title": "Chapter VI – Propulsion — Section 4: Interaction between Hull and Propeller",
+          "label": "Chapter VI – Propulsion — Section 4: Interaction between Hull and Propeller"
+        },
+        "section": "Chapter VI – Propulsion — Section 4, §§4.1–4.2 (general interaction and wake)",
+        "module": "2. Propulsão do navio e propulsores",
+        "topic": {
+          "id": "I-pna-v2-ch6-s4-2-17-interacao-casco-propulsor",
+          "title": "Interação casco-propulsor"
+        }
+      },
+      "provenance": {
+        "method": "individual-source-audit",
+        "source_audit": {
+          "audit_id": "PSCPP-MAN-165",
+          "reviewed_on": "2026-12-12",
+          "baseline_main_sha": "b3db0c3ddda46c7deb87ae239a0ef33f848c8341",
+          "answer_key_before": "D",
+          "answer_key_after": "D",
+          "answer_key_changed": false,
+          "source_evidence": "Lewis, Volume II, Chapter VI, Section 4.1, p. impressa 145: compara o propulsor em águas abertas com a instalação atrás do casco, descreve a esteira e a redução da velocidade de avanço; a mesma seção explica a alteração de pressão e o aumento de resistência. §4.2, pp. 145–146, detalha as componentes da esteira.",
+          "source_pdf_page": "145–146",
+          "source_file": "Lewis E.V. Principles of Naval Architecture, Volume II, Second Revision, 1988.pdf",
+          "source_drive_file_id": "12usJCuBo5b7MKuUdFjHE6OPx-Xq_WzVA"
+        }
+      }
+    },
+    {
+      "id": "MAN-1720",
+      "subject": "Manobrabilidade do Navio",
+      "module": "2. Propulsão do navio e propulsores",
+      "topic_code": "2.18",
+      "topic": "Dedução de empuxo",
+      "difficulty": "Difícil",
+      "style": "Aplicada",
+      "question": "Em um ensaio à mesma velocidade, a resistência do casco rebocado é R = 100 kN e o empuxo necessário no ensaio autopropulsado é T = 125 kN. Qual é a fração de dedução de empuxo t, definida como a perda de empuxo expressa em relação ao empuxo T?",
+      "options": [
+        {
+          "key": "A",
+          "text": "0,25 — aumento de resistência dividido pela resistência rebocada."
+        },
+        {
+          "key": "B",
+          "text": "0,80 — fator de dedução de empuxo (1 − t)."
+        },
+        {
+          "key": "C",
+          "text": "1,25 — razão entre empuxo e resistência rebocada."
+        },
+        {
+          "key": "D",
+          "text": "0,05 — diferença entre empuxo e resistência dividida por T + R."
+        },
+        {
+          "key": "E",
+          "text": "0,20 — diferença entre empuxo e resistência dividida pelo empuxo T."
+        }
+      ],
+      "correct_answer": "E",
+      "explanation": "A fração de dedução de empuxo é t = (T − R)/T. Com T = 125 kN e R = 100 kN, t = 25/125 = 0,20. A alternativa A calcula a fração de aumento de resistência (T − R)/R, que é 0,25, e não a dedução de empuxo. B é o fator (1 − t); C inverte a razão entre T e R; D usa denominador sem base na definição. O texto distingue expressamente o aumento de resistência da dedução de empuxo.",
+      "source": {
+        "author": "LEWIS, Edward V.",
+        "title": "Principles of Naval Architecture, Volume II",
+        "edition": "Second Revision, 1988",
+        "locator": "Chapter VI – Propulsion — Section 4, §4.5 (augment of resistance and thrust deduction), eqs. (36)–(37)",
+        "url": "https://drive.google.com/file/d/12usJCuBo5b7MKuUdFjHE6OPx-Xq_WzVA/view",
+        "printed_page": "152"
+      },
+      "tags": [
+        "Propulsão do navio e propulsores",
+        "Dedução de empuxo",
+        "dedução de empuxo",
+        "manobrabilidade",
+        "pna-v2",
+        "deducao-de-empuxo",
+        "pna-v2::ch6-s4"
+      ],
+      "taxonomy": {
+        "subject_id": "I",
+        "subject_slug": "manobrabilidade",
+        "bibliography_id": "pna-v2",
+        "chapter_id": "pna-v2::ch6-s4",
+        "topic_id": "I-pna-v2-ch6-s4-2-18-deducao-de-empuxo",
+        "subtopic_id": null
+      },
+      "tracking": {
+        "subject_slug": "manobrabilidade",
+        "work": {
+          "id": "pna-v2",
+          "title": "LEWIS — Principles of Naval Architecture, Volume II",
+          "author": "LEWIS, Edward V."
+        },
+        "chapter": {
+          "id": "pna-v2::ch6-s4",
+          "number": "ch6-s4",
+          "title": "Chapter VI – Propulsion — Section 4: Interaction between Hull and Propeller",
+          "label": "Chapter VI – Propulsion — Section 4: Interaction between Hull and Propeller"
+        },
+        "section": "Chapter VI – Propulsion — Section 4, §4.5 (augment of resistance and thrust deduction), eqs. (36)–(37)",
+        "module": "2. Propulsão do navio e propulsores",
+        "topic": {
+          "id": "I-pna-v2-ch6-s4-2-18-deducao-de-empuxo",
+          "title": "Dedução de empuxo"
+        }
+      },
+      "provenance": {
+        "method": "individual-source-audit",
+        "source_audit": {
+          "audit_id": "PSCPP-MAN-165",
+          "reviewed_on": "2026-12-12",
+          "baseline_main_sha": "b3db0c3ddda46c7deb87ae239a0ef33f848c8341",
+          "answer_key_before": "E",
+          "answer_key_after": "E",
+          "answer_key_changed": false,
+          "source_evidence": "Lewis, Volume II, Chapter VI, Section 4.5, p. impressa 152, eq. (36) define a fração de aumento de resistência usando R como denominador; eq. (37) define a fração de dedução de empuxo t usando T como denominador e denomina (1 − t) o fator de dedução.",
+          "source_pdf_page": "152",
+          "source_file": "Lewis E.V. Principles of Naval Architecture, Volume II, Second Revision, 1988.pdf",
+          "source_drive_file_id": "12usJCuBo5b7MKuUdFjHE6OPx-Xq_WzVA"
+        }
+      }
+    },
+    {
+      "id": "MAN-1721",
+      "subject": "Manobrabilidade do Navio",
+      "module": "2. Propulsão do navio e propulsores",
+      "topic_code": "2.19",
+      "topic": "Eficiência propulsiva",
+      "difficulty": "Fácil",
+      "style": "Aplicada",
+      "question": "Em uma previsão de desempenho, foram obtidos: fração de dedução de empuxo t = 0,20; fração de esteira w = 0,25; eficiência rotativa relativa ηR = 0,98; eficiência do propulsor em águas abertas ηO = 0,65. Usando ηH = (1 − t)/(1 − w) e ηD = ηH × ηR × ηO, qual é a eficiência propulsiva aproximada ηD?",
+      "options": [
+        {
+          "key": "A",
+          "text": "0,68 (68%), resultado do produto das eficiências de casco, rotativa relativa e propulsor em águas abertas."
+        },
+        {
+          "key": "B",
+          "text": "0,52 (52%), resultado de multiplicar apenas ηR por ηO e omitir a eficiência do casco."
+        },
+        {
+          "key": "C",
+          "text": "0,65 (65%), igual à eficiência do propulsor em águas abertas, sem considerar as interações com o casco."
+        },
+        {
+          "key": "D",
+          "text": "0,80 (80%), igual ao fator de dedução de empuxo (1 − t), sem considerar a esteira e as demais eficiências."
+        },
+        {
+          "key": "E",
+          "text": "0,98 (98%), igual à eficiência rotativa relativa, sem considerar o casco e o propulsor em águas abertas."
+        }
+      ],
+      "correct_answer": "A",
+      "explanation": "A eficiência do casco é ηH = (1 − t)/(1 − w) = 0,80/0,75 ≈ 1,0667. A eficiência propulsiva é ηD = ηH × ηR × ηO ≈ 1,0667 × 0,98 × 0,65 ≈ 0,6795, ou aproximadamente 0,68. B omite ηH; C usa somente ηO; D usa somente o fator (1 − t); E usa somente ηR. A eficiência do casco pode superar 1 em razão da relação entre esteira e dedução de empuxo; isso não significa que a eficiência propulsiva total ultrapasse 1.",
+      "source": {
+        "author": "LEWIS, Edward V.",
+        "title": "Principles of Naval Architecture, Volume II",
+        "edition": "Second Revision, 1988",
+        "locator": "Chapter VI – Propulsion — Section 4, §§4.6–4.7, eqs. (38)–(39) (hull and propulsive efficiency)",
+        "url": "https://drive.google.com/file/d/12usJCuBo5b7MKuUdFjHE6OPx-Xq_WzVA/view",
+        "printed_page": "152–153"
+      },
+      "tags": [
+        "Propulsão do navio e propulsores",
+        "Eficiência propulsiva",
+        "eficiência propulsiva",
+        "manobrabilidade",
+        "pna-v2",
+        "eficiencia-propulsiva",
+        "pna-v2::ch6-s4"
+      ],
+      "taxonomy": {
+        "subject_id": "I",
+        "subject_slug": "manobrabilidade",
+        "bibliography_id": "pna-v2",
+        "chapter_id": "pna-v2::ch6-s4",
+        "topic_id": "I-pna-v2-ch6-s1-2-19-eficiencia-propulsiva",
+        "subtopic_id": null
+      },
+      "tracking": {
+        "subject_slug": "manobrabilidade",
+        "work": {
+          "id": "pna-v2",
+          "title": "LEWIS — Principles of Naval Architecture, Volume II",
+          "author": "LEWIS, Edward V."
+        },
+        "chapter": {
+          "id": "pna-v2::ch6-s4",
+          "number": "ch6-s4",
+          "title": "Chapter VI – Propulsion — Section 4: Interaction between Hull and Propeller",
+          "label": "Chapter VI – Propulsion — Section 4: Interaction between Hull and Propeller"
+        },
+        "section": "Chapter VI – Propulsion — Section 4, §§4.6–4.7, eqs. (38)–(39) (hull and propulsive efficiency)",
+        "module": "2. Propulsão do navio e propulsores",
+        "topic": {
+          "id": "I-pna-v2-ch6-s1-2-19-eficiencia-propulsiva",
+          "title": "Eficiência propulsiva"
+        }
+      },
+      "provenance": {
+        "method": "individual-source-audit",
+        "source_audit": {
+          "audit_id": "PSCPP-MAN-165",
+          "reviewed_on": "2026-12-12",
+          "baseline_main_sha": "b3db0c3ddda46c7deb87ae239a0ef33f848c8341",
+          "answer_key_before": "A",
+          "answer_key_after": "A",
+          "answer_key_changed": false,
+          "source_evidence": "Lewis, Volume II, Chapter VI, Section 4.6, p. impressa 152, define eficiência do casco pela razão entre potência efetiva e potência de empuxo; Section 4.7, p. impressa 153, eq. (39), decompõe a eficiência quase propulsiva no produto da eficiência do casco, eficiência rotativa relativa e eficiência do propulsor em águas abertas.",
+          "source_pdf_page": "152–153",
+          "source_file": "Lewis E.V. Principles of Naval Architecture, Volume II, Second Revision, 1988.pdf",
+          "source_drive_file_id": "12usJCuBo5b7MKuUdFjHE6OPx-Xq_WzVA"
+        }
+      }
+    }
+  ]
+}
