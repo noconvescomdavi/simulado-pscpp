@@ -1,0 +1,154 @@
+{
+  "audit": {
+    "audit_id": "PSCPP-MAN-164",
+    "reviewed_on": "2026-12-12",
+    "baseline_main_sha": "b3db0c3ddda46c7deb87ae239a0ef33f848c8341",
+    "canonical_bank_path": "data/questions/manobrabilidade.json",
+    "canonical_bank_blob_sha": "7d91a960b5901e1595e723d0382ddd3693616a62",
+    "canonical_record_count": 4089,
+    "runtime_source_path": "lib/question-banks-source.js",
+    "restoration_loader_path": "lib/question-restorations.js",
+    "catalog_path": "data/study/bibliography.js",
+    "separate_pscpp_bank": "not modified",
+    "reviewed_ids": [
+      "MAN-1685"
+    ],
+    "answer_keys_preserved": true,
+    "primary_sources": [
+      {
+        "author": "INTERNATIONAL MARITIME ORGANIZATION (IMO)",
+        "title": "Standards for Ship Manoeuvrability",
+        "edition": "Resolution MSC.137(76), adopted 4 December 2002",
+        "url": "https://navcen.uscg.gov/sites/default/files/pdf/marcomms/imo/msc_resolutions/Resolution%20MSC.137%2876%29.pdf",
+        "checked": "Annex 6 §§4.2.10–4.2.11 and 5.3.4"
+      }
+    ],
+    "decisions": [
+      "MAN-1685: o enunciado original fazia afirmações sobre o escoamento em movimento a ré que não são sustentadas por MSC.137(76), a fonte cadastrada no item.",
+      "Questão reconstruída para cobrar a definição normativa de full astern stopping test e track reach, expressamente estabelecida em Annex 6 §§4.2.10–4.2.11; critério de parada em §5.3.4.",
+      "Gabarito E preservado porque a alternativa E foi reconstruída para reproduzir a definição normativa de track reach; alternativas A–C distinguem advance, tactical diameter e first overshoot; D não corresponde ao intervalo normativo.",
+      "ID, módulo, topic_code 4.37, tópico Movimento a ré, taxonomia MSC.137, estado de atividade e histórico preservados. Banco canônico e banco separado do Simulado PSCPP não editados."
+    ]
+  },
+  "questions": [
+    {
+      "id": "MAN-1685",
+      "subject": "Manobrabilidade do Navio",
+      "module": "4. Controlabilidade e padrões de manobrabilidade",
+      "topic_code": "4.37",
+      "topic": "Movimento a ré",
+      "difficulty": "Fácil",
+      "style": "Situacional",
+      "question_type": "Conceitual",
+      "question": "Na prova de manobrabilidade prevista pela Resolução IMO MSC.137(76), o que a norma denomina track reach no ensaio de parada com máquina a ré total?",
+      "options": [
+        {
+          "key": "A",
+          "text": "A distância percorrida pelo ponto médio do navio na direção do rumo original, desde a ordem de leme até o aproamento mudar 90°."
+        },
+        {
+          "key": "B",
+          "text": "A distância medida perpendicularmente ao rumo original quando o aproamento muda 180° após a ordem de leme."
+        },
+        {
+          "key": "C",
+          "text": "O desvio adicional de aproamento observado após a segunda execução do leme no ensaio de zigue-zague."
+        },
+        {
+          "key": "D",
+          "text": "O intervalo entre a ordem de máquina a ré total e o instante em que o eixo propulsor deixa de girar."
+        },
+        {
+          "key": "E",
+          "text": "A distância ao longo da trajetória do ponto médio do navio, desde a ordem de máquina a ré total até o navio parar na água."
+        }
+      ],
+      "correct_answer": "E",
+      "explanation": "E é correta: MSC.137(76), Annex 6 §4.2.10 define o full astern stopping test como a determinação do track reach desde a ordem de máquina a ré total até o navio parar na água; §4.2.11 define track reach como a distância ao longo da trajetória do ponto médio do navio entre esses dois eventos. A descreve advance (§4.2.3); B descreve tactical diameter (§4.2.4); C descreve first overshoot (§4.2.7); D usa como término a parada do eixo, não a parada do navio na água. O critério de desempenho para stopping ability está em §5.3.4.",
+      "source": {
+        "author": "INTERNATIONAL MARITIME ORGANIZATION (IMO)",
+        "title": "Standards for Ship Manoeuvrability",
+        "edition": "Resolution MSC.137(76), adopted 4 December 2002",
+        "locator": "Annex 6 §§4.2.10–4.2.11 e 5.3.4",
+        "url": "https://navcen.uscg.gov/sites/default/files/pdf/marcomms/imo/msc_resolutions/Resolution%20MSC.137%2876%29.pdf",
+        "printed_page": "Annex 6, pp. 4–5"
+      },
+      "tags": [
+        "Controlabilidade e padrões de manobrabilidade",
+        "Movimento a ré",
+        "movimento a ré",
+        "track reach",
+        "full astern stopping test",
+        "manobrabilidade",
+        "msc137",
+        "msc137::annex6"
+      ],
+      "taxonomy": {
+        "subject_id": "I",
+        "subject_slug": "manobrabilidade",
+        "bibliography_id": "msc137",
+        "chapter_id": "msc137::annex6",
+        "topic_id": "I-msc137-annex6-4-37-movimento-a-re",
+        "subtopic_id": null
+      },
+      "tracking": {
+        "subject_slug": "manobrabilidade",
+        "work": {
+          "id": "msc137",
+          "title": "Standards for Ship Manoeuvrability",
+          "author": "INTERNATIONAL MARITIME ORGANIZATION (IMO)"
+        },
+        "chapter": {
+          "id": "msc137::annex6",
+          "number": "annex6",
+          "title": "Annex 6 – Standards for Ship Manoeuvrability",
+          "label": "Annex 6 – Standards for Ship Manoeuvrability"
+        },
+        "section": "Annex 6 §§4.2.10–4.2.11 e 5.3.4",
+        "module": "4. Controlabilidade e padrões de manobrabilidade",
+        "topic": {
+          "id": "I-msc137-annex6-4-37-movimento-a-re",
+          "title": "Movimento a ré"
+        }
+      },
+      "provenance": {
+        "method": "individual-source-audit",
+        "source_audit": {
+          "audit_id": "PSCPP-MAN-164",
+          "reviewed_on": "2026-12-12",
+          "baseline_main_sha": "b3db0c3ddda46c7deb87ae239a0ef33f848c8341",
+          "canonical_bank_path": "data/questions/manobrabilidade.json",
+          "canonical_bank_blob_sha": "7d91a960b5901e1595e723d0382ddd3693616a62",
+          "primary_source": {
+            "author": "INTERNATIONAL MARITIME ORGANIZATION (IMO)",
+            "title": "Standards for Ship Manoeuvrability",
+            "edition": "Resolution MSC.137(76), adopted 4 December 2002",
+            "locator": "Annex 6 §§4.2.10–4.2.11 e 5.3.4",
+            "url": "https://navcen.uscg.gov/sites/default/files/pdf/marcomms/imo/msc_resolutions/Resolution%20MSC.137%2876%29.pdf"
+          },
+          "fields_reviewed": [
+            "enunciado",
+            "alternativas A–E",
+            "gabarito",
+            "justificativa",
+            "obra",
+            "edição",
+            "capítulo",
+            "seção",
+            "página normativa",
+            "taxonomia",
+            "tracking.section",
+            "camada servida",
+            "resposta única"
+          ],
+          "source_evidence": "Annex 6 §4.2.10 defines the full astern stopping test; §4.2.11 defines track reach as the distance along the path of the ship's midship point from the full-astern order until the ship stops in the water; §5.3.4 sets the stopping-ability criterion.",
+          "answer_key_before": "E",
+          "answer_key_after": "E",
+          "answer_key_changed": false,
+          "result": "reviewed-and-corrected",
+          "review_note": "The unsupported generic astern-flow claim was replaced by a directly testable IMO definition. No new claim about hull/propeller/rudder flow is retained."
+        }
+      }
+    }
+  ]
+}
