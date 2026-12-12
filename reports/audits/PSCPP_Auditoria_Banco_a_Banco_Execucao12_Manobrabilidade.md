@@ -76,3 +76,27 @@ PR #422 continua aberto, sem merge. PRs Manobrabilidade concorrentes identificad
 ## Preservações
 
 Sem alterações no banco canônico, banco separado do Simulado PSCPP, dados/histórico dos alunos, estados de atividade, quarentena ou Neon. Nenhum merge ou deploy de produção nesta execução.
+
+
+## Continuação técnica — revisão MAN-1662 e catálogo PNA II §3 (12/12/2026)
+
+### Reconciliação do item e fonte primária
+- Main/base: `b3db0c3ddda46c7deb87ae239a0ef33f848c8341`.
+- Banco canônico: `data/questions/manobrabilidade.json`, blob `7d91a960b5901e1595e723d0382ddd3693616a62`, 4.089 registros.
+- Override MAN-1662: `data/question-restorations/manobrabilidade-audit-lote-149.json`, blob `9aeec76b22d27f35571a31ad72ef0f376156a266`.
+- Gabarito B preservado. A expressão J = VA/(nD) está sustentada por Lewis, PNA Vol. II, Chapter VI §3.1 (páginas impressas 143–144); §3.2 trata dos ensaios em águas livres (p. impressa 145). PDF da Biblioteca `libfile_016a134222c08191acaaf65643ed7673`: páginas PDF 152–154 foram lidas nesta execução e exibem os rótulos impressos 143–145 e o conteúdo das duas seções.
+- Enunciado, cinco alternativas e explicação foram relidos no pack de restauração. A definição possui uma única alternativa compatível: B. O banco canônico permanece sem alteração.
+
+### Defeito comprovado e correção aplicada
+A entrada `pna-v2::ch6-s3` no catálogo da branch registrava `pageStart:152,pageEnd:154`, embora o catálogo declare usar páginas impressas. Esses números eram índices do PDF, não páginas impressas. Corrigido para `143–145`.
+- Catálogo `data/study/bibliography.js`: blob anterior `c40427c0f4ebc16f2df28993fbea61c3716cfb60`; novo blob `6156dab96ca1f3f93d4ef21f828493070436e0b8`; commit `404e79d0316769f69a73e766a97830022c273dfb`.
+- Teste `scripts/test-manobrabilidade-audit-lote-140.mjs`: adicionada asserção de §3 = páginas impressas 143–145; blob novo `a4d9e91760e2a223f888f379c143730a3b62bfda`; commit `71756d132bd42648f01a21e11c15fa6354816ad3`.
+- Esta correção é específica do catálogo de Manobrabilidade; não altera IDs, respostas, atividade, canônico ou banco separado do Simulado PSCPP.
+
+### Serving e testes
+O caminho efetivo é: banco canônico + extensões/restaurações em `lib/question-banks-source.js`, com `applyContentEditorialRestoration` aplicado depois da montagem. `auditedContentEdits.manobrabilidade` inclui o lote 149. O filtro e catálogo runtime são construídos a partir da coleção ativa no build.
+- O teste cumulativo existente já inclui MAN-1662 e a faceta `pna-v2::ch6-s3`; esta execução acrescenta a validação explícita do intervalo impresso no catálogo.
+- Novo head após os dois commits: `71756d132bd42648f01a21e11c15fa6354816ad3`. Actions e Vercel Preview para esse SHA ainda precisam ser consultados; não declarar aprovação nem publicação nesta etapa.
+
+### Pendências que permanecem
+MAN-1664/1665/1667/1668 tiveram reconstrução e validação documental no lote 163; MAN-1666 permanece inelegível e não reativada. MAN-1679–1686 e outros itens da fila histórica ainda exigem reconciliação; MAN-1703–1712 dependem da fonte primária Larsson & Raven não localizada; MAN-1716 permanece dependente de delimitação bibliográfica autorizada. PRs concorrentes e sobreposição de IDs precisam ser reconciliados antes de merge. Manobrabilidade continua o único banco ativo; não iniciar NAR.
