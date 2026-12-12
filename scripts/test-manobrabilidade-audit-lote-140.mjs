@@ -1,0 +1,238 @@
+import assert from "node:assert/strict";
+import canonical from "../data/questions/manobrabilidade.json";
+import { BIBLIOGRAPHY } from "../data/study/bibliography.js";
+import auditLote from "../data/question-restorations/manobrabilidade-audit-lote-140.json";
+import auditLote141 from "../data/question-restorations/manobrabilidade-audit-lote-141.json";
+import auditLote142 from "../data/question-restorations/manobrabilidade-audit-lote-142.json";
+import auditLote143 from "../data/question-restorations/manobrabilidade-audit-lote-143.json";
+import auditLote144 from "../data/question-restorations/manobrabilidade-audit-lote-144.json";
+import auditLote145 from "../data/question-restorations/manobrabilidade-audit-lote-145.json";
+import auditLote146 from "../data/question-restorations/manobrabilidade-audit-lote-146.json";
+import auditLote147 from "../data/question-restorations/manobrabilidade-audit-lote-147.json";
+import auditLote148 from "../data/question-restorations/manobrabilidade-audit-lote-148.json";
+import auditLote149 from "../data/question-restorations/manobrabilidade-audit-lote-149.json";
+import auditLote150 from "../data/question-restorations/manobrabilidade-audit-lote-150.json";
+import auditLote151 from "../data/question-restorations/manobrabilidade-audit-lote-151.json";
+import auditLote152 from "../data/question-restorations/manobrabilidade-audit-lote-152.json";
+import auditLote163 from "../data/question-restorations/manobrabilidade-audit-lote-163.json";
+import auditLote164 from "../data/question-restorations/manobrabilidade-audit-lote-164.json";
+import auditLote165 from "../data/question-restorations/manobrabilidade-audit-lote-165.json";
+import { collectActiveQuestionBanks } from "../lib/question-banks-source.js";
+import { buildQuestionFilterFacets, questionMatchesFilters, questionTaxonomy } from "../lib/question-filters.js";
+import { questionQualityState } from "../lib/question-quality-policy.js";
+import { applyContentEditorialRestoration } from "../lib/question-restorations.js";
+
+const expected = [
+  ["MAN-1634","D","pna-v3","pna-v3::ch9-s12"],
+  ["MAN-1635","E","pna-v3","pna-v3::ch9-s13"],
+  ["MAN-1636","A","pna-v3","pna-v3::ch9-s13"],
+  ["MAN-1637","B","pna-v3","pna-v3::ch9-s13"],
+  ["MAN-1638","C","pna-v3","pna-v3::ch9-s13"],
+  ["MAN-1639","D","pna-v3","pna-v3::ch9-s13"],
+  ["MAN-1640","E","pna-v3","pna-v3::ch9-s13"],
+  ["MAN-1641","A","msc1228","msc1228::s3"],
+  ["MAN-1642","B","msc1228","msc1228::s3"],
+  ["MAN-1643","C","msc1228","msc1228::s3"],
+  ["MAN-1644","D","msc1228","msc1228::s3"],
+  ["MAN-1645","E","msc1228","msc1228::s4"],
+  ["MAN-1647","B","a601","a601::s1"],
+  ["MAN-1648","C","msc1228","msc1228::s1"],
+  ["MAN-1649","A","larsson-resistance","larsson-resistance::ch4"],
+  ["MAN-1650","E","larsson-resistance","larsson-resistance::ch6"],
+  ["MAN-1651","A","larsson-resistance","larsson-resistance::ch5"],
+  ["MAN-1652","B","larsson-resistance","larsson-resistance::ch3"],
+  ["MAN-1653","C","larsson-resistance","larsson-resistance::ch3"],
+  ["MAN-1654","D","larsson-resistance","larsson-resistance::ch3"],
+  ["MAN-1655","E","larsson-resistance","larsson-resistance::ch6"],
+  ["MAN-1656","A","larsson-resistance","larsson-resistance::ch6"],
+  ["MAN-1657","B","larsson-resistance","larsson-resistance::ch8"],
+  ["MAN-1658","C","larsson-resistance","larsson-resistance::ch8"],
+  ["MAN-1659","D","pna-v2","pna-v2::ch6-s2"],
+  ["MAN-1660","E","pna-v2","pna-v2::ch6-s2"],
+  ["MAN-1661","A","pna-v2","pna-v2::ch6-s6"],
+  ["MAN-1662","B","pna-v2","pna-v2::ch6-s3"],
+  ["MAN-1663","C","pna-v2","pna-v2::ch6-s7"],
+  ["MAN-1664","D","pna-v2","pna-v2::ch6-s10"],
+  ["MAN-1665","E","pna-v2","pna-v2::ch6-s4"],
+  ["MAN-1667","B","pna-v2","pna-v2::ch6-s4"],
+  ["MAN-1668","C","pna-v2","pna-v2::ch6-s10"],
+  ["MAN-1697","B","msc1228","msc1228::s3"],
+  ["MAN-1698","C","msc1228","msc1228::s3"],
+  ["MAN-1699","D","msc1228","msc1228::s4"],
+  ["MAN-1700","E","a601","a601::s1"],
+  ["MAN-1701","A","a601","a601::s1"],
+  ["MAN-1702","B","msc1228","msc1228::s3"],
+  ["MAN-1713","C","pna-v2","pna-v2::ch6-s2"],
+  ["MAN-1714","D","pna-v2","pna-v2::ch6-s2"],
+  ["MAN-1715","E","pna-v2","pna-v2::ch6-s2"],
+  ["MAN-1717","B","pna-v2","pna-v2::ch6-s7"],
+  ["MAN-1718","C","pna-v2","pna-v2::ch6-s10"],
+  ["MAN-1722","B","pna-v2","pna-v2::ch6-s10"],
+  ["MAN-1723","C","pna-v3","pna-v3::ch9-s14"],
+  ["MAN-1724","D","pna-v3","pna-v3::ch9-s14"],
+  ["MAN-1725","E","pna-v3","pna-v3::ch9-s14"],
+  ["MAN-1726","A","pna-v3","pna-v3::ch9-s14"],
+  ["MAN-1679","D","msc137","msc137::annex6"],
+  ["MAN-1680","E","msc137","msc137::annex6"],
+  ["MAN-1681","A","msc137","msc137::annex6"],
+  ["MAN-1682","B","msc1053","msc1053::ch1"],
+  ["MAN-1683","C","msc1053","msc1053::app4"],
+  ["MAN-1684","D","msc137","msc137::annex6"],
+  ["MAN-1685","E","msc137","msc137::annex6"],
+  ["MAN-1686","A","msc137","msc137::annex6"],
+];
+const ids = new Set(expected.map(([id]) => id));
+const authored = new Map([...auditLote.questions, ...auditLote141.questions, ...auditLote142.questions, ...auditLote143.questions, ...auditLote144.questions, ...auditLote145.questions, ...auditLote146.questions, ...auditLote147.questions, ...auditLote148.questions, ...auditLote149.questions, ...auditLote150.questions, ...auditLote151.questions, ...auditLote152.questions, ...auditLote163.questions, ...auditLote164.questions, ...auditLote165.questions].map(q => [q.id,q]));
+const active = collectActiveQuestionBanks().manobrabilidade;
+assert.ok(active, "Banco Manobrabilidade não foi montado");
+const served = active.questions.filter(q => ids.has(q.id));
+const facets = buildQuestionFilterFacets(active.questions, "manobrabilidade");
+assert.ok(facets.works.some(item => item.id === "pna-v3"), "Facet de Lewis ausente");
+assert.ok(facets.works.some(item => item.id === "msc1228"), "Facet de IMO ausente");
+assert.ok(facets.works.some(item => item.id === "a601"), "Facet de A.601(15) ausente");
+assert.ok(facets.works.some(item => item.id === "larsson-resistance"), "Facet de Larsson ausente");
+assert.ok(facets.works.some(item => item.id === "pna-v2"), "Facet PNA Volume II ausente");
+assert.ok(facets.works.some(item => item.id === "msc137"), "Facet IMO MSC.137(76) ausente");
+assert.ok(facets.works.some(item => item.id === "msc1053"), "Facet IMO MSC/Circ.1053 ausente");
+const pnaV2 = BIBLIOGRAPHY.manobrabilidade.find(item => item.key === "pna-v2");
+assert.deepEqual(pnaV2.sections.find(item => item.key === "ch6-s4") && [pnaV2.sections.find(item => item.key === "ch6-s4").pageStart,pnaV2.sections.find(item => item.key === "ch6-s4").pageEnd], [145,153], "Catálogo PNA II §4 deve usar páginas impressas 145–153");
+assert.deepEqual(pnaV2.sections.find(item => item.key === "ch6-s3") && [pnaV2.sections.find(item => item.key === "ch6-s3").pageStart,pnaV2.sections.find(item => item.key === "ch6-s3").pageEnd], [143,145], "Catálogo PNA II §3 deve usar páginas impressas 143–145");
+assert.deepEqual(pnaV2.sections.find(item => item.key === "ch6-s10") && [pnaV2.sections.find(item => item.key === "ch6-s10").pageStart,pnaV2.sections.find(item => item.key === "ch6-s10").pageEnd], [225,239], "Catálogo PNA II §10 deve usar páginas impressas 225–239");
+assert.ok(facets.chapters.some(item => item.id === "pna-v3::ch9-s12"), "Facet de Lewis §12 ausente");
+assert.ok(facets.chapters.some(item => item.id === "pna-v3::ch9-s13"), "Facet de Lewis §13 ausente");
+assert.ok(facets.chapters.some(item => item.id === "msc1228::s3"), "Facet IMO §3 ausente");
+assert.ok(facets.chapters.some(item => item.id === "msc1228::s4"), "Facet IMO §4 ausente");
+assert.ok(facets.chapters.some(item => item.id === "a601::s1"), "Facet A.601(15) §1 ausente");
+assert.ok(facets.chapters.some(item => item.id === "msc137::annex6"), "Facet MSC.137(76) Annex 6 ausente");
+assert.ok(facets.chapters.some(item => item.id === "msc1053::ch1"), "Facet MSC/Circ.1053 Chapter 1 ausente");
+assert.ok(facets.chapters.some(item => item.id === "msc1053::app4"), "Facet MSC/Circ.1053 Appendix 4 ausente");
+for (const chapter of ["pna-v2::ch6-s2","pna-v2::ch6-s3","pna-v2::ch6-s6","pna-v2::ch6-s7","larsson-resistance::ch3","larsson-resistance::ch4","larsson-resistance::ch5","larsson-resistance::ch6","larsson-resistance::ch8"]) assert.ok(facets.chapters.some(item => item.id === chapter), `Facet Larsson ausente: ${chapter}`);
+const servedIds = new Set(served.map(q => q.id));
+
+// MAN-1666 has a verified editorial override, but the canonical record carries
+// legacy pscpp-deep-refine-v4 provenance. The quality policy therefore keeps it
+// out of the active bank. Validate the correction independently without
+// reactivating or bypassing quarantine/quality rules.
+const canonical1666 = canonical.questions.find(q => q.id === "MAN-1666");
+const corrected1666 = applyContentEditorialRestoration("manobrabilidade", canonical1666);
+assert.ok(corrected1666, "Override individual de MAN-1666 ausente");
+assert.equal(corrected1666.correct_answer, "A", "Gabarito MAN-1666 deve ser preservado");
+assert.equal(corrected1666.source.printed_page, "152", "MAN-1666 deve apontar para a página impressa 152");
+assert.equal(corrected1666.options.filter(o => o.text === "( V ) ( F ) ( F ) ( F )").length, 1, "MAN-1666 deve conter uma única sequência V–F–F–F");
+assert.match(corrected1666.provenance.source_audit.source_evidence, /resistance augment fraction.*thrust-deduction fraction/i);
+assert.equal(servedIds.has("MAN-1666"), questionQualityState(corrected1666).active,
+  "MAN-1666 deve respeitar a política de qualidade: não servir se permanecer inelegível");
+const missingServedIds = expected.map(([id]) => id).filter(id => !servedIds.has(id));
+const duplicateServedIds = [...servedIds].filter(id => served.filter(q => q.id === id).length > 1);
+const diagnosticId = "MAN-1654";
+const diagnosticCanonical = canonical.questions.find(q => q.id === diagnosticId);
+const diagnosticAuthored = authored.get(diagnosticId);
+const diagnosticApplied = applyContentEditorialRestoration("manobrabilidade", diagnosticCanonical);
+const diagnostic = {
+  canonical: questionQualityState(diagnosticCanonical),
+  authored: questionQualityState(diagnosticAuthored),
+  applied: questionQualityState(diagnosticApplied),
+  authoredProvenance: diagnosticAuthored?.provenance?.method,
+  appliedProvenance: diagnosticApplied?.provenance?.method,
+};
+assert.equal(served.length, 57, `A camada servida deve conter exatamente os cinquenta e sete IDs ativos auditados; ausentes: ${missingServedIds.join(", ") || "nenhum"}; duplicados: ${duplicateServedIds.join(", ") || "nenhum"}; diagnóstico MAN-1654: ${JSON.stringify(diagnostic)}`);
+assert.equal(canonical.questions.length, 4089, "Banco canônico não deve ser alterado por este override");
+
+for (const [id,key,workId,chapterId] of expected) {
+  const q = served.find(item => item.id === id);
+  const original = canonical.questions.find(item => item.id === id);
+  assert.ok(q && original, `Questão ausente: ${id}`);
+  assert.equal(q.correct_answer, key, `Gabarito alterado: ${id}`);
+  const auditEvidence = authored.get(id).provenance?.source_audit;
+  if (q.correct_answer !== original.correct_answer) {
+    assert.ok(auditEvidence, `Mudança de gabarito sem proveniência: ${id}`);
+    assert.equal(auditEvidence.answer_key_before, original.correct_answer, `Gabarito anterior não corresponde ao canônico: ${id}`);
+    assert.equal(auditEvidence.answer_key_after, q.correct_answer, `Gabarito revisado não corresponde ao servido: ${id}`);
+    assert.equal(auditEvidence.answer_key_changed, true, `Mudança de gabarito não declarada: ${id}`);
+    assert.ok(auditEvidence.source_evidence, `Justificativa documental da mudança ausente: ${id}`);
+  } else if (auditEvidence?.answer_key_changed === true) {
+    assert.equal(auditEvidence.answer_key_before, original.correct_answer, `Gabarito anterior não corresponde ao canônico: ${id}`);
+    assert.equal(auditEvidence.answer_key_after, q.correct_answer, `Gabarito revisado não corresponde ao servido: ${id}`);
+  }
+  assert.equal(q.question, authored.get(id).question, `Enunciado servido diverge do override: ${id}`);
+  assert.deepEqual(q.options, authored.get(id).options, `Alternativas servidas divergem do override: ${id}`);
+  assert.equal(q.explanation, authored.get(id).explanation, `Justificativa servida diverge do override: ${id}`);
+  assert.equal(q.module, original.module, `Módulo alterado: ${id}`);
+  assert.equal(q.topic_code, original.topic_code, `topic_code alterado: ${id}`);
+  assert.equal(q.taxonomy.topic_id, q.tracking.topic.id, `topic_id diverge do tracking: ${id}`);
+  assert.deepEqual(q.options.map(o => o.key), ["A","B","C","D","E"], `Chaves A–E inválidas: ${id}`);
+  assert.equal(new Set(q.options.map(o => o.text.trim().toLocaleLowerCase("pt-BR"))).size, 5, `Alternativas repetidas: ${id}`);
+  assert.ok(q.options.some(o => o.key === q.correct_answer), `Gabarito sem alternativa: ${id}`);
+    assert.equal(q.taxonomy.bibliography_id, workId, `Obra/taxonomia alterada: ${id}`);
+  assert.equal(q.taxonomy.chapter_id, chapterId, `Capítulo/taxonomia alterado: ${id}`);
+  assert.equal(q.source.locator, q.tracking.section, `Localizador não chegou ao tracking servido: ${id}`);
+  assert.ok(q.source.edition, `Edição ausente: ${id}`);
+  if (workId === "pna-v3") assert.equal(q.source.edition, "Second Revision, first printing November 1989");
+  if (workId === "msc1228") assert.equal(q.source.edition, "MSC.1/Circ.1228, 11 January 2007");
+  if (workId === "a601") assert.equal(q.source.edition, "Resolution A.601(15), adopted 19 November 1987; issued 4 January 1988");
+  if (workId === "larsson-resistance") assert.equal(q.source.edition, "1st ed., 2010");
+  if (workId === "pna-v2") assert.equal(q.source.edition, "Second Revision, 1988");
+  if (workId === "msc137") assert.equal(q.source.edition, "Resolution MSC.137(76), adopted 4 December 2002");
+  assert.equal(q.provenance?.method, "individual-source-audit", `Proveniência ausente: ${id}`);
+  assert.ok(["PSCPP-MAN-140","PSCPP-MAN-141","PSCPP-MAN-142","PSCPP-MAN-143","PSCPP-MAN-144","PSCPP-MAN-145","PSCPP-MAN-146","PSCPP-MAN-147","PSCPP-MAN-148","PSCPP-MAN-149","PSCPP-MAN-150","PSCPP-MAN-151","PSCPP-MAN-152","PSCPP-MAN-163","PSCPP-MAN-164","PSCPP-MAN-165"].includes(q.provenance?.source_audit?.audit_id), `Auditoria ausente: ${id}`);
+  assert.ok(q.active !== false && q.status !== "quarantined", `Estado de atividade alterado: ${id}`);
+  assert.ok(!/na avaliação de uma resposta inesperada do navio a um comando/i.test(q.question), `Molde repetitivo permaneceu: ${id}`);
+  const taxonomy = questionTaxonomy(q, "manobrabilidade");
+  assert.equal(taxonomy.work.id, workId);
+  assert.equal(taxonomy.chapter.id, chapterId);
+  assert.equal(taxonomy.section, q.source.locator);
+  assert.ok(questionMatchesFilters(q, {work_id:workId,chapter_id:chapterId}, "manobrabilidade"), `Filtro de obra/capítulo falhou: ${id}`);
+  const exactStemDuplicates = active.questions.filter(other => other.id !== id &&
+    String(other.question||"").trim().replace(/\s+/g," ").toLocaleLowerCase("pt-BR") ===
+    String(q.question||"").trim().replace(/\s+/g," ").toLocaleLowerCase("pt-BR"));
+  assert.equal(exactStemDuplicates.length, 0, `Enunciado duplicado exato na camada servida: ${id}`);
+  const optionSignature = q.options.map(o => o.text.trim().toLocaleLowerCase("pt-BR")).sort().join("|");
+  const exactOptionDuplicates = active.questions.filter(other => other.id !== id &&
+    Array.isArray(other.options) && other.options.map(o => String(o.text||"").trim().toLocaleLowerCase("pt-BR")).sort().join("|") === optionSignature);
+  assert.equal(exactOptionDuplicates.length, 0, `Conjunto de alternativas duplicado na camada servida: ${id}`);
+}
+const servedById = new Map(served.map(q => [q.id,q]));
+for (const id of ["MAN-1716","MAN-1719","MAN-1720","MAN-1721"]) {
+  const original = canonical.questions.find(q => q.id === id);
+  const corrected = applyContentEditorialRestoration("manobrabilidade", original);
+  assert.ok(corrected, `Override individual ausente: ${id}`);
+  assert.deepEqual(questionQualityState(corrected), questionQualityState(original), `Política de atividade/quarentena alterada: ${id}`);
+  assert.equal(corrected.taxonomy.bibliography_id, "pna-v2", `Obra/taxonomia alterada: ${id}`);
+  assert.equal(corrected.taxonomy.topic_id, corrected.tracking.topic.id, `topic_id diverge do tracking: ${id}`);
+  assert.equal(corrected.source.locator, corrected.tracking.section, `Localizador não chega ao tracking: ${id}`);
+  assert.equal(corrected.source.edition, "Second Revision, 1988", `Edição ausente/incorreta: ${id}`);
+  if (questionQualityState(original).active) {
+    assert.ok(active.questions.some(q => q.id === id), `Questão originalmente ativa deixou de ser servida: ${id}`);
+  } else {
+    assert.ok(!active.questions.some(q => q.id === id), `Questão inativa/quarentenada foi reativada: ${id}`);
+  }
+}
+const corrected1716 = applyContentEditorialRestoration("manobrabilidade", canonical.questions.find(q => q.id === "MAN-1716"));
+assert.equal(corrected1716.correct_answer, "A");
+assert.match(corrected1716.question, /6,0 m\/s/);
+assert.equal(corrected1716.taxonomy.chapter_id, "pna-v2::ch6-s3");
+assert.equal(corrected1716.source.printed_page, "144–145");
+const corrected1719 = applyContentEditorialRestoration("manobrabilidade", canonical.questions.find(q => q.id === "MAN-1719"));
+assert.equal(corrected1719.correct_answer, "D");
+assert.match(corrected1719.source.locator, /§§4\.1–4\.2/);
+assert.equal(corrected1719.taxonomy.chapter_id, "pna-v2::ch6-s4");
+assert.equal(corrected1719.source.printed_page, "145–146");
+const corrected1720 = applyContentEditorialRestoration("manobrabilidade", canonical.questions.find(q => q.id === "MAN-1720"));
+assert.equal(corrected1720.correct_answer, "E");
+assert.match(corrected1720.explanation, /t = \(T − R\)\/T/);
+assert.equal(corrected1720.taxonomy.chapter_id, "pna-v2::ch6-s4");
+assert.equal(corrected1720.source.printed_page, "152");
+const corrected1721 = applyContentEditorialRestoration("manobrabilidade", canonical.questions.find(q => q.id === "MAN-1721"));
+assert.equal(corrected1721.correct_answer, "A");
+assert.match(corrected1721.question, /QPC = ηH × ηR × ηO/);
+assert.match(corrected1721.explanation, /coeficiente quase propulsivo.*0,6795/);
+assert.equal(corrected1721.taxonomy.chapter_id, "pna-v2::ch6-s4");
+assert.equal(corrected1721.source.printed_page, "152–153");
+if (questionQualityState(corrected1721).active) {
+  assert.ok(active.questions.some(q => q.id === "MAN-1721"), "MAN-1721 originalmente ativa deixou de ser servida");
+  assert.ok(questionMatchesFilters(corrected1721, {work_id:"pna-v2",chapter_id:"pna-v2::ch6-s4"}, "manobrabilidade"));
+} else {
+  assert.ok(!active.questions.some(q => q.id === "MAN-1721"), "MAN-1721 inativa/quarentenada foi reativada");
+}
+
+console.log("Lotes auditados: 57 questões ativas; IDs/gabaritos/módulos/tópicos preservados; fontes, taxonomia, localizadores e filtros servidos; sem duplicidade exata de enunciado.");

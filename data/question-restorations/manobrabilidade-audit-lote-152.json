@@ -1,0 +1,721 @@
+{
+  "audit": {
+    "audit_id": "PSCPP-MAN-152",
+    "reviewed_on": "2026-12-12",
+    "baseline_main_sha": "b3db0c3ddda46c7deb87ae239a0ef33f848c8341",
+    "canonical_bank_path": "data/questions/manobrabilidade.json",
+    "canonical_bank_blob_sha": "7d91a960b5901e1595e723d0382ddd3693616a62",
+    "canonical_record_count": 4089,
+    "runtime_source_path": "lib/question-banks-source.js",
+    "restoration_loader_path": "lib/question-restorations.js",
+    "catalog_path": "data/study/bibliography.js",
+    "separate_pscpp_bank": "not modified",
+    "reviewed_ids": [
+      "MAN-1680",
+      "MAN-1681",
+      "MAN-1682",
+      "MAN-1683",
+      "MAN-1684",
+      "MAN-1686"
+    ],
+    "pending_ids": [
+      "MAN-1685"
+    ],
+    "answer_keys_preserved": true,
+    "primary_sources": [
+      {
+        "author": "INTERNATIONAL MARITIME ORGANIZATION (IMO)",
+        "title": "Standards for Ship Manoeuvrability",
+        "edition": "Resolution MSC.137(76), adopted 4 December 2002",
+        "url": "https://navcen.uscg.gov/sites/default/files/pdf/marcomms/imo/msc_resolutions/Resolution%20MSC.137%2876%29.pdf",
+        "checked": "Annex 6 §§4.2.2–4.2.8 and 5.2–5.3"
+      },
+      {
+        "author": "INTERNATIONAL MARITIME ORGANIZATION (IMO)",
+        "title": "Explanatory Notes to the Standards for Ship Manoeuvrability",
+        "edition": "MSC/Circ.1053, 16 December 2002",
+        "url": "https://www.register-iri.com/wp-content/uploads/MSC.1-Circ.1053.pdf",
+        "checked": "Annex Chapter 1 §§1.2.2.3, 1.2.2.9, 1.2.3.2 and Appendix 4 §§1.2, 2.1.1–2.1.5"
+      }
+    ],
+    "decisions": [
+      "MAN-1680, MAN-1681, MAN-1684 and MAN-1686: editorial reconstruction and specific localizers; original answer keys preserved.",
+      "MAN-1682: corrected distinction between inherent dynamic stability and course-keeping/directional stability; source taxonomy moved to MSC/Circ.1053 Chapter 1.",
+      "MAN-1683: corrected source taxonomy/localizer to MSC/Circ.1053 Appendix 4; spiral test describes steady yaw-rate/rudder-angle relation.",
+      "MAN-1685: not changed; MSC.137(76) and MSC/Circ.1053 do not support the complete claim about astern flow over hull, propeller and rudder. Requires a separate primary hydrodynamics/shiphandling source.",
+      "Canonical bank and separate Simulado PSCPP bank unchanged; IDs, original answer keys, topic_code, module and activity state preserved."
+    ]
+  },
+  "questions": [
+    {
+      "id": "MAN-1680",
+      "subject": "Manobrabilidade do Navio",
+      "module": "4. Controlabilidade e padrões de manobrabilidade",
+      "topic_code": "4.32",
+      "topic": "Zigue-zague",
+      "difficulty": "Difícil",
+      "style": "Situacional",
+      "question": "Em um ensaio de zigue-zague 10°/10°, o navio aproxima-se em rumo estável, com taxa de guinada nula. Qual sequência corresponde ao procedimento padronizado pela IMO?",
+      "options": [
+        {
+          "key": "A",
+          "text": "Manter o leme no primeiro bordo até completar uma volta de 360°."
+        },
+        {
+          "key": "B",
+          "text": "Neutralizar o leme assim que a proa atingir 5° de desvio, sem aplicar leme oposto."
+        },
+        {
+          "key": "C",
+          "text": "Aplicar 10° de leme apenas uma vez; o restante do ensaio é feito com o leme a meio."
+        },
+        {
+          "key": "D",
+          "text": "Executar o ensaio somente com o navio parado e fundeado."
+        },
+        {
+          "key": "E",
+          "text": "Aplicar 10° de leme para um bordo e, ao atingir 10° de desvio do rumo original, inverter para 10° no bordo oposto; repetir as reversões nos desvios prescritos."
+        }
+      ],
+      "correct_answer": "E",
+      "explanation": "E é correta: o §4.2.5 define o zigue-zague pela aplicação alternada de leme quando se atinge o desvio especificado; §4.2.6 descreve a sequência 10°/10°. A é incorreta porque não se mantém o leme até completar uma volta; B porque o gatilho é o desvio de 10°, não 5°; C porque a inversão é parte essencial do ensaio; D porque o ensaio é realizado com o navio em movimento e aproximação estável.",
+      "source": {
+        "author": "INTERNATIONAL MARITIME ORGANIZATION (IMO)",
+        "title": "Standards for Ship Manoeuvrability",
+        "edition": "Resolution MSC.137(76), adopted 4 December 2002",
+        "url": "https://navcen.uscg.gov/sites/default/files/pdf/marcomms/imo/msc_resolutions/Resolution%20MSC.137%2876%29.pdf",
+        "locator": "Annex 6 §§4.2.5–4.2.6; MSC/Circ.1053 Annex, Chapter 1 §1.3.2"
+      },
+      "tags": [
+        "Controlabilidade e padrões de manobrabilidade",
+        "Zigue-zague",
+        "zigue-zague",
+        "manobrabilidade",
+        "msc137",
+        "msc137::annex6"
+      ],
+      "taxonomy": {
+        "subject_id": "I",
+        "subject_slug": "manobrabilidade",
+        "bibliography_id": "msc137",
+        "chapter_id": "msc137::annex6",
+        "topic_id": "I-msc137-annex6-4-32-zigue-zague",
+        "subtopic_id": null
+      },
+      "tracking": {
+        "subject_slug": "manobrabilidade",
+        "work": {
+          "id": "msc137",
+          "title": "Standards for Ship Manoeuvrability",
+          "author": "INTERNATIONAL MARITIME ORGANIZATION (IMO)"
+        },
+        "chapter": {
+          "id": "msc137::annex6",
+          "number": "annex6",
+          "title": "Annex 6 – Standards for Ship Manoeuvrability",
+          "label": "Annex 6 – Standards for Ship Manoeuvrability"
+        },
+        "section": "Annex 6 §§4.2.5–4.2.6; MSC/Circ.1053 Annex, Chapter 1 §1.3.2",
+        "module": "4. Controlabilidade e padrões de manobrabilidade",
+        "topic": {
+          "id": "I-msc137-annex6-4-32-zigue-zague",
+          "title": "Zigue-zague"
+        }
+      },
+      "provenance": {
+        "method": "individual-source-audit",
+        "source_audit": {
+          "audit_id": "PSCPP-MAN-152",
+          "reviewed_on": "2026-12-12",
+          "baseline_main_sha": "b3db0c3ddda46c7deb87ae239a0ef33f848c8341",
+          "canonical_bank_path": "data/questions/manobrabilidade.json",
+          "canonical_bank_blob_sha": "7d91a960b5901e1595e723d0382ddd3693616a62",
+          "primary_source": {
+            "author": "INTERNATIONAL MARITIME ORGANIZATION (IMO)",
+            "title": "Standards for Ship Manoeuvrability",
+            "edition": "Resolution MSC.137(76), adopted 4 December 2002",
+            "url": "https://navcen.uscg.gov/sites/default/files/pdf/marcomms/imo/msc_resolutions/Resolution%20MSC.137%2876%29.pdf",
+            "locator": "Annex 6 §§4.2.5–4.2.6; MSC/Circ.1053 Annex, Chapter 1 §1.3.2"
+          },
+          "fields_reviewed": [
+            "enunciado",
+            "alternativas A–E",
+            "gabarito",
+            "justificativa",
+            "obra",
+            "edição",
+            "capítulo",
+            "seção",
+            "taxonomia",
+            "tracking.section",
+            "resposta única"
+          ],
+          "source_evidence": "MSC.137(76) Annex 6 §§4.2.5–4.2.6 define alternating rudder and the 10°/10° procedure; MSC/Circ.1053 Annex Ch.1 §1.3.2 explains the trial.",
+          "limitations": "Cotejo restrito às fontes normativas citadas. Não foram usados ensaios de navio específico nem provas históricas do PSCPP."
+        }
+      }
+    },
+    {
+      "id": "MAN-1681",
+      "subject": "Manobrabilidade do Navio",
+      "module": "4. Controlabilidade e padrões de manobrabilidade",
+      "topic_code": "4.33",
+      "topic": "Primeiro sobressinal",
+      "difficulty": "Fácil",
+      "style": "Situacional",
+      "question": "No ensaio de zigue-zague, o que a IMO denomina primeiro ângulo de sobressinal (first overshoot angle)?",
+      "options": [
+        {
+          "key": "A",
+          "text": "A excursão adicional de aproamento experimentada após a segunda execução (second execute) do leme."
+        },
+        {
+          "key": "B",
+          "text": "A distância longitudinal percorrida desde a ordem de máquina a ré até a parada."
+        },
+        {
+          "key": "C",
+          "text": "O maior ângulo de leme aplicado durante a prova."
+        },
+        {
+          "key": "D",
+          "text": "A diferença entre calado de proa e calado de popa."
+        },
+        {
+          "key": "E",
+          "text": "O ângulo de banda máximo observado durante uma curva de giro."
+        }
+      ],
+      "correct_answer": "A",
+      "explanation": "A é correta: o §4.2.7 define o primeiro sobressinal como a excursão adicional de aproamento após a segunda execução. B descreve track reach; C é ângulo de leme, não sobressinal; D é trim; E é banda, grandeza distinta.",
+      "source": {
+        "author": "INTERNATIONAL MARITIME ORGANIZATION (IMO)",
+        "title": "Standards for Ship Manoeuvrability",
+        "edition": "Resolution MSC.137(76), adopted 4 December 2002",
+        "url": "https://navcen.uscg.gov/sites/default/files/pdf/marcomms/imo/msc_resolutions/Resolution%20MSC.137%2876%29.pdf",
+        "locator": "Annex 6 §4.2.7 e §5.3.3.1"
+      },
+      "tags": [
+        "Controlabilidade e padrões de manobrabilidade",
+        "Primeiro sobressinal",
+        "primeiro sobressinal",
+        "manobrabilidade",
+        "msc137",
+        "msc137::annex6",
+        "primeiro-sobressinal"
+      ],
+      "taxonomy": {
+        "subject_id": "I",
+        "subject_slug": "manobrabilidade",
+        "bibliography_id": "msc137",
+        "chapter_id": "msc137::annex6",
+        "topic_id": "I-msc137-annex6-4-33-primeiro-sobressinal",
+        "subtopic_id": null
+      },
+      "tracking": {
+        "subject_slug": "manobrabilidade",
+        "work": {
+          "id": "msc137",
+          "title": "Standards for Ship Manoeuvrability",
+          "author": "INTERNATIONAL MARITIME ORGANIZATION (IMO)"
+        },
+        "chapter": {
+          "id": "msc137::annex6",
+          "number": "annex6",
+          "title": "Annex 6 – Standards for Ship Manoeuvrability",
+          "label": "Annex 6 – Standards for Ship Manoeuvrability"
+        },
+        "section": "Annex 6 §4.2.7 e §5.3.3.1",
+        "module": "4. Controlabilidade e padrões de manobrabilidade",
+        "topic": {
+          "id": "I-msc137-annex6-4-33-primeiro-sobressinal",
+          "title": "Primeiro sobressinal"
+        }
+      },
+      "provenance": {
+        "method": "individual-source-audit",
+        "source_audit": {
+          "audit_id": "PSCPP-MAN-152",
+          "reviewed_on": "2026-12-12",
+          "baseline_main_sha": "b3db0c3ddda46c7deb87ae239a0ef33f848c8341",
+          "canonical_bank_path": "data/questions/manobrabilidade.json",
+          "canonical_bank_blob_sha": "7d91a960b5901e1595e723d0382ddd3693616a62",
+          "primary_source": {
+            "author": "INTERNATIONAL MARITIME ORGANIZATION (IMO)",
+            "title": "Standards for Ship Manoeuvrability",
+            "edition": "Resolution MSC.137(76), adopted 4 December 2002",
+            "url": "https://navcen.uscg.gov/sites/default/files/pdf/marcomms/imo/msc_resolutions/Resolution%20MSC.137%2876%29.pdf",
+            "locator": "Annex 6 §4.2.7 e §5.3.3.1"
+          },
+          "fields_reviewed": [
+            "enunciado",
+            "alternativas A–E",
+            "gabarito",
+            "justificativa",
+            "obra",
+            "edição",
+            "capítulo",
+            "seção",
+            "taxonomia",
+            "tracking.section",
+            "resposta única"
+          ],
+          "source_evidence": "MSC.137(76) Annex 6 §4.2.7 defines first overshoot after the second execute; §5.3.3.1 gives the acceptance criterion.",
+          "limitations": "Cotejo restrito às fontes normativas citadas. Não foram usados ensaios de navio específico nem provas históricas do PSCPP."
+        }
+      }
+    },
+    {
+      "id": "MAN-1682",
+      "subject": "Manobrabilidade do Navio",
+      "module": "4. Controlabilidade e padrões de manobrabilidade",
+      "topic_code": "4.34",
+      "topic": "Estabilidade direcional",
+      "difficulty": "Médio",
+      "style": "Situacional",
+      "question": "Nas notas explicativas da IMO, a capacidade de manutenção de rumo (course-keeping ability), também relacionada à estabilidade direcional, deve ser entendida como qual característica?",
+      "options": [
+        {
+          "key": "A",
+          "text": "Capacidade de parar o navio na menor distância possível após ordem de máquina a ré."
+        },
+        {
+          "key": "B",
+          "text": "Capacidade do sistema de governo em malha fechada — navio, leme, sensor de erro de rumo e controle — de manter a trajetória no rumo determinado sem oscilações excessivas de aproamento ou leme."
+        },
+        {
+          "key": "C",
+          "text": "Sinônimo de estabilidade transversal intacta, determinado exclusivamente pela altura metacêntrica."
+        },
+        {
+          "key": "D",
+          "text": "Propriedade independente das características do navio e do leme, determinada apenas pela potência propulsora."
+        },
+        {
+          "key": "E",
+          "text": "Capacidade de realizar uma curva de giro com o menor diâmetro tático, independentemente do controle de rumo."
+        }
+      ],
+      "correct_answer": "B",
+      "explanation": "B é correta: MSC/Circ.1053 §1.2.2.9 relaciona estabilidade direcional ao desempenho do sistema em malha fechada, incluindo navio, leme, sensor de erro de rumo e controle; §1.2.3.2 define course-keeping como manter trajetória reta sem oscilações excessivas de leme ou aproamento. A descreve parada; C confunde estabilidade direcional com estabilidade transversal; D ignora componentes do sistema de governo; E descreve capacidade de giro, não manutenção de rumo.",
+      "source": {
+        "author": "INTERNATIONAL MARITIME ORGANIZATION (IMO)",
+        "title": "Explanatory Notes to the Standards for Ship Manoeuvrability",
+        "edition": "MSC/Circ.1053, 16 December 2002",
+        "url": "https://www.register-iri.com/wp-content/uploads/MSC.1-Circ.1053.pdf",
+        "locator": "Annex, Chapter 1 §§1.2.2.3, 1.2.2.9 e 1.2.3.2"
+      },
+      "tags": [
+        "Controlabilidade e padrões de manobrabilidade",
+        "Estabilidade direcional",
+        "estabilidade direcional",
+        "manobrabilidade",
+        "msc137",
+        "msc137::annex6",
+        "estabilidade-direcional"
+      ],
+      "taxonomy": {
+        "subject_id": "I",
+        "subject_slug": "manobrabilidade",
+        "bibliography_id": "msc1053",
+        "chapter_id": "msc1053::ch1",
+        "topic_id": "I-msc1053-ch1-1-2-2-9-estabilidade-direcional",
+        "subtopic_id": null
+      },
+      "tracking": {
+        "subject_slug": "manobrabilidade",
+        "work": {
+          "id": "msc1053",
+          "title": "Explanatory Notes to the Standards for Ship Manoeuvrability",
+          "author": "INTERNATIONAL MARITIME ORGANIZATION (IMO)"
+        },
+        "chapter": {
+          "id": "msc1053::ch1",
+          "number": "ch1",
+          "title": "Chapter 1 – General principles",
+          "label": "Chapter 1 – General principles"
+        },
+        "section": "Annex, Chapter 1 §§1.2.2.3, 1.2.2.9 e 1.2.3.2",
+        "module": "4. Controlabilidade e padrões de manobrabilidade",
+        "topic": {
+          "id": "I-msc1053-ch1-1-2-2-9-estabilidade-direcional",
+          "title": "Estabilidade direcional"
+        }
+      },
+      "provenance": {
+        "method": "individual-source-audit",
+        "source_audit": {
+          "audit_id": "PSCPP-MAN-152",
+          "reviewed_on": "2026-12-12",
+          "baseline_main_sha": "b3db0c3ddda46c7deb87ae239a0ef33f848c8341",
+          "canonical_bank_path": "data/questions/manobrabilidade.json",
+          "canonical_bank_blob_sha": "7d91a960b5901e1595e723d0382ddd3693616a62",
+          "primary_source": {
+            "author": "INTERNATIONAL MARITIME ORGANIZATION (IMO)",
+            "title": "Explanatory Notes to the Standards for Ship Manoeuvrability",
+            "edition": "MSC/Circ.1053, 16 December 2002",
+            "url": "https://www.register-iri.com/wp-content/uploads/MSC.1-Circ.1053.pdf",
+            "locator": "Annex, Chapter 1 §§1.2.2.3, 1.2.2.9 e 1.2.3.2"
+          },
+          "fields_reviewed": [
+            "enunciado",
+            "alternativas A–E",
+            "gabarito",
+            "justificativa",
+            "obra",
+            "edição",
+            "capítulo",
+            "seção",
+            "taxonomia",
+            "tracking.section",
+            "resposta única"
+          ],
+          "source_evidence": "MSC/Circ.1053 Annex Ch.1 §§1.2.2.3, 1.2.2.9 and 1.2.3.2 address dynamic stability, directional stability/course-keeping and the closed-loop control system.",
+          "limitations": "Cotejo restrito às fontes normativas citadas. Não foram usados ensaios de navio específico nem provas históricas do PSCPP."
+        }
+      }
+    },
+    {
+      "id": "MAN-1683",
+      "subject": "Manobrabilidade do Navio",
+      "module": "4. Controlabilidade e padrões de manobrabilidade",
+      "topic_code": "4.35",
+      "topic": "Curva espiral",
+      "difficulty": "Médio",
+      "style": "Situacional",
+      "question": "Quando os ensaios padronizados indicam possível instabilidade dinâmica, qual informação adicional a manobra de espiral direta fornece?",
+      "options": [
+        {
+          "key": "A",
+          "text": "A resistência friccional do casco em função da velocidade."
+        },
+        {
+          "key": "B",
+          "text": "A ocorrência de cavitação nas pás do hélice."
+        },
+        {
+          "key": "C",
+          "text": "A relação entre taxa de guinada em regime e ângulo de leme, permitindo investigar o grau de estabilidade ou instabilidade direcional."
+        },
+        {
+          "key": "D",
+          "text": "A potência efetiva no eixo propulsor sem relação com o leme."
+        },
+        {
+          "key": "E",
+          "text": "A distribuição de calado ao longo do comprimento do navio."
+        }
+      ],
+      "correct_answer": "C",
+      "explanation": "C é correta: MSC/Circ.1053 Appendix 4 §2.1.1 descreve a sequência de ensaios para obter a relação entre taxa de guinada estabilizada e ângulo de leme; §§2.1.2–2.1.5 explicam seu uso para investigar instabilidade dinâmica e a curva/loop de espiral. A, B, D e E pertencem a outros fenômenos e não são o objetivo do ensaio.",
+      "source": {
+        "author": "INTERNATIONAL MARITIME ORGANIZATION (IMO)",
+        "title": "Explanatory Notes to the Standards for Ship Manoeuvrability",
+        "edition": "MSC/Circ.1053, 16 December 2002",
+        "url": "https://www.register-iri.com/wp-content/uploads/MSC.1-Circ.1053.pdf",
+        "locator": "Annex, Appendix 4 §§1.2 e 2.1.1–2.1.5"
+      },
+      "tags": [
+        "Controlabilidade e padrões de manobrabilidade",
+        "Curva espiral",
+        "curva espiral",
+        "manobrabilidade",
+        "msc137",
+        "msc137::annex6",
+        "curva-espiral"
+      ],
+      "taxonomy": {
+        "subject_id": "I",
+        "subject_slug": "manobrabilidade",
+        "bibliography_id": "msc1053",
+        "chapter_id": "msc1053::app4",
+        "topic_id": "I-msc1053-app4-2-1-curva-espiral",
+        "subtopic_id": null
+      },
+      "tracking": {
+        "subject_slug": "manobrabilidade",
+        "work": {
+          "id": "msc1053",
+          "title": "Explanatory Notes to the Standards for Ship Manoeuvrability",
+          "author": "INTERNATIONAL MARITIME ORGANIZATION (IMO)"
+        },
+        "chapter": {
+          "id": "msc1053::app4",
+          "number": "app4",
+          "title": "Appendix 4 – Additional manoeuvres",
+          "label": "Appendix 4 – Additional manoeuvres"
+        },
+        "section": "Annex, Appendix 4 §§1.2 e 2.1.1–2.1.5",
+        "module": "4. Controlabilidade e padrões de manobrabilidade",
+        "topic": {
+          "id": "I-msc1053-app4-2-1-curva-espiral",
+          "title": "Curva espiral"
+        }
+      },
+      "provenance": {
+        "method": "individual-source-audit",
+        "source_audit": {
+          "audit_id": "PSCPP-MAN-152",
+          "reviewed_on": "2026-12-12",
+          "baseline_main_sha": "b3db0c3ddda46c7deb87ae239a0ef33f848c8341",
+          "canonical_bank_path": "data/questions/manobrabilidade.json",
+          "canonical_bank_blob_sha": "7d91a960b5901e1595e723d0382ddd3693616a62",
+          "primary_source": {
+            "author": "INTERNATIONAL MARITIME ORGANIZATION (IMO)",
+            "title": "Explanatory Notes to the Standards for Ship Manoeuvrability",
+            "edition": "MSC/Circ.1053, 16 December 2002",
+            "url": "https://www.register-iri.com/wp-content/uploads/MSC.1-Circ.1053.pdf",
+            "locator": "Annex, Appendix 4 §§1.2 e 2.1.1–2.1.5"
+          },
+          "fields_reviewed": [
+            "enunciado",
+            "alternativas A–E",
+            "gabarito",
+            "justificativa",
+            "obra",
+            "edição",
+            "capítulo",
+            "seção",
+            "taxonomia",
+            "tracking.section",
+            "resposta única"
+          ],
+          "source_evidence": "MSC/Circ.1053 Annex Appendix 4 §§1.2 and 2.1.1–2.1.5 describe spiral manoeuvres and the steady yaw-rate/rudder-angle relation.",
+          "limitations": "Cotejo restrito às fontes normativas citadas. Não foram usados ensaios de navio específico nem provas históricas do PSCPP."
+        }
+      }
+    },
+    {
+      "id": "MAN-1684",
+      "subject": "Manobrabilidade do Navio",
+      "module": "4. Controlabilidade e padrões de manobrabilidade",
+      "topic": "Avanço",
+      "difficulty": "Difícil",
+      "style": "Assertivas I–IV",
+      "question_type": "Assertivas I–IV",
+      "taxonomy": {
+        "subject_id": "I",
+        "subject_slug": "manobrabilidade",
+        "bibliography_id": "msc137",
+        "chapter_id": "msc137::annex6",
+        "topic_id": "I-msc137-annex6-4-2-avanco",
+        "subtopic_id": null
+      },
+      "tracking": {
+        "subject_slug": "manobrabilidade",
+        "work": {
+          "id": "msc137",
+          "title": "Standards for Ship Manoeuvrability",
+          "author": "INTERNATIONAL MARITIME ORGANIZATION (IMO)"
+        },
+        "chapter": {
+          "id": "msc137::annex6",
+          "number": "annex6",
+          "title": "Annex 6 – Standards for Ship Manoeuvrability",
+          "label": "Annex 6 – Standards for Ship Manoeuvrability"
+        },
+        "section": "Annex 6 §§4.2.3–4.2.8 e 5.3.1–5.3.3",
+        "module": "4. Controlabilidade e padrões de manobrabilidade",
+        "topic": {
+          "id": "I-msc137-annex6-4-2-avanco",
+          "title": "Avanço"
+        }
+      },
+      "source": {
+        "author": "INTERNATIONAL MARITIME ORGANIZATION (IMO)",
+        "title": "Standards for Ship Manoeuvrability",
+        "edition": "Resolution MSC.137(76), adopted 4 December 2002",
+        "url": "https://navcen.uscg.gov/sites/default/files/pdf/marcomms/imo/msc_resolutions/Resolution%20MSC.137%2876%29.pdf",
+        "locator": "Annex 6 §§4.2.3–4.2.8 e 5.3.1–5.3.3"
+      },
+      "tags": [
+        "avanço",
+        "curva de giro",
+        "manobrabilidade",
+        "msc137",
+        "msc137::annex6",
+        "avanco",
+        "pscpp-style-v4",
+        "formato-pscpp-assertivas-v4"
+      ],
+      "provenance": {
+        "method": "individual-source-audit",
+        "derived_from_question_ids": [
+          "MAN-963",
+          "MAN-966",
+          "MAN-1029",
+          "MAN-1032"
+        ],
+        "benchmark": "PSCPP/DPC 2006, 2008, 2011, 2012 e 2023",
+        "replaces_question_id": "MAN-1684",
+        "rewrite_reason": "residual-medium-quality-v4",
+        "source_audit": {
+          "audit_id": "PSCPP-MAN-152",
+          "reviewed_on": "2026-12-12",
+          "baseline_main_sha": "b3db0c3ddda46c7deb87ae239a0ef33f848c8341",
+          "canonical_bank_path": "data/questions/manobrabilidade.json",
+          "canonical_bank_blob_sha": "7d91a960b5901e1595e723d0382ddd3693616a62",
+          "primary_source": {
+            "author": "INTERNATIONAL MARITIME ORGANIZATION (IMO)",
+            "title": "Standards for Ship Manoeuvrability",
+            "edition": "Resolution MSC.137(76), adopted 4 December 2002",
+            "url": "https://navcen.uscg.gov/sites/default/files/pdf/marcomms/imo/msc_resolutions/Resolution%20MSC.137%2876%29.pdf",
+            "locator": "Annex 6 §§4.2.3–4.2.8 e 5.3.1–5.3.3"
+          },
+          "fields_reviewed": [
+            "enunciado",
+            "alternativas A–E",
+            "gabarito",
+            "justificativa",
+            "obra",
+            "edição",
+            "capítulo",
+            "seção",
+            "taxonomia",
+            "tracking.section",
+            "resposta única"
+          ],
+          "source_evidence": "MSC.137(76) Annex 6 §§4.2.3–4.2.8 define advance, overshoot and zig-zag; §§5.3.1–5.3.3 establish turning and course-keeping criteria.",
+          "limitations": "Cotejo restrito às fontes normativas citadas. Não foram usados ensaios de navio específico nem provas históricas do PSCPP."
+        }
+      },
+      "topic_code": "PSCPP.V4.AST.00013",
+      "question": "Com base nas definições e nos ensaios de manobrabilidade do Anexo 6 da Resolução MSC.137(76), analise as proposições:\n\nI. Avanço é o diâmetro do hélice.\nII. Ângulo de sobressinal é uma medida de calado.\nIII. O ensaio de curva de giro fornece grandezas como avanço e diâmetro tático.\nIV. O ensaio de zigue-zague avalia a resposta de aproamento por aplicações alternadas de leme após desvios angulares especificados.\n\nAssinale a combinação correta.",
+      "options": [
+        {
+          "key": "A",
+          "text": "Apenas I e II são verdadeiras."
+        },
+        {
+          "key": "B",
+          "text": "Apenas I e III são verdadeiras."
+        },
+        {
+          "key": "C",
+          "text": "Apenas II e IV são verdadeiras."
+        },
+        {
+          "key": "D",
+          "text": "Apenas III e IV são verdadeiras."
+        },
+        {
+          "key": "E",
+          "text": "I, II, III e IV são verdadeiras."
+        }
+      ],
+      "correct_answer": "D",
+      "explanation": "D é correta. I é falsa: §4.2.3 define avanço como distância do ponto médio na direção do rumo original até a mudança de aproamento de 90°, não diâmetro do hélice. II é falsa: §§4.2.7–4.2.8 definem sobressinais como excursões adicionais de aproamento após as execuções do zigue-zague, não calado. III é verdadeira: §§4.2.2–4.2.4 definem curva de giro, avanço e diâmetro tático. IV é verdadeira: §§4.2.5–4.2.6 definem a aplicação alternada de leme no zigue-zague."
+    },
+    {
+      "id": "MAN-1686",
+      "subject": "Manobrabilidade do Navio",
+      "module": "4. Controlabilidade e padrões de manobrabilidade",
+      "topic_code": "4.38",
+      "topic": "Critérios IMO",
+      "difficulty": "Médio",
+      "style": "Situacional",
+      "question": "Ao avaliar se um navio atende aos padrões de manobrabilidade da IMO, qual procedimento é tecnicamente adequado?",
+      "options": [
+        {
+          "key": "A",
+          "text": "Aplicar as definições e os critérios da resolução, considerando também as condições de ensaio especificadas, como água profunda e irrestrita, ambiente calmo, condição de carga e aproximação na velocidade de teste."
+        },
+        {
+          "key": "B",
+          "text": "Aplicar os limites numéricos sem considerar as condições em que os ensaios foram realizados."
+        },
+        {
+          "key": "C",
+          "text": "Substituir os ensaios padronizados por comparação informal com qualquer navio de dimensões semelhantes."
+        },
+        {
+          "key": "D",
+          "text": "Tratar os critérios como recomendações exclusivamente relativas à pintura e ao acabamento do casco."
+        },
+        {
+          "key": "E",
+          "text": "Dispensar os ensaios de manobrabilidade sempre que o navio possuir potência propulsora elevada."
+        }
+      ],
+      "correct_answer": "A",
+      "explanation": "A é correta: §§5.2 e 5.3 vinculam a avaliação às condições de ensaio e aos critérios de desempenho definidos no Anexo 6; §4.2 estabelece as definições das manobras e grandezas. B ignora condições de aplicação; C substitui critérios normativos por comparação não padronizada; D trata de assunto alheio; E não constitui dispensa prevista na resolução.",
+      "source": {
+        "author": "INTERNATIONAL MARITIME ORGANIZATION (IMO)",
+        "title": "Standards for Ship Manoeuvrability",
+        "edition": "Resolution MSC.137(76), adopted 4 December 2002",
+        "url": "https://navcen.uscg.gov/sites/default/files/pdf/marcomms/imo/msc_resolutions/Resolution%20MSC.137%2876%29.pdf",
+        "locator": "Annex 6 §§4.2, 5.2 e 5.3"
+      },
+      "tags": [
+        "Controlabilidade e padrões de manobrabilidade",
+        "Critérios IMO",
+        "critérios imo",
+        "manobrabilidade",
+        "msc137",
+        "msc137::annex6",
+        "criterios-imo"
+      ],
+      "taxonomy": {
+        "subject_id": "I",
+        "subject_slug": "manobrabilidade",
+        "bibliography_id": "msc137",
+        "chapter_id": "msc137::annex6",
+        "topic_id": "I-msc137-annex6-5-2-criterios-e-condicoes",
+        "subtopic_id": null
+      },
+      "tracking": {
+        "subject_slug": "manobrabilidade",
+        "work": {
+          "id": "msc137",
+          "title": "Standards for Ship Manoeuvrability",
+          "author": "INTERNATIONAL MARITIME ORGANIZATION (IMO)"
+        },
+        "chapter": {
+          "id": "msc137::annex6",
+          "number": "annex6",
+          "title": "Annex 6 – Standards for Ship Manoeuvrability",
+          "label": "Annex 6 – Standards for Ship Manoeuvrability"
+        },
+        "section": "Annex 6 §§4.2, 5.2 e 5.3",
+        "module": "4. Controlabilidade e padrões de manobrabilidade",
+        "topic": {
+          "id": "I-msc137-annex6-5-2-criterios-e-condicoes",
+          "title": "Critérios IMO"
+        }
+      },
+      "provenance": {
+        "method": "individual-source-audit",
+        "source_audit": {
+          "audit_id": "PSCPP-MAN-152",
+          "reviewed_on": "2026-12-12",
+          "baseline_main_sha": "b3db0c3ddda46c7deb87ae239a0ef33f848c8341",
+          "canonical_bank_path": "data/questions/manobrabilidade.json",
+          "canonical_bank_blob_sha": "7d91a960b5901e1595e723d0382ddd3693616a62",
+          "primary_source": {
+            "author": "INTERNATIONAL MARITIME ORGANIZATION (IMO)",
+            "title": "Standards for Ship Manoeuvrability",
+            "edition": "Resolution MSC.137(76), adopted 4 December 2002",
+            "url": "https://navcen.uscg.gov/sites/default/files/pdf/marcomms/imo/msc_resolutions/Resolution%20MSC.137%2876%29.pdf",
+            "locator": "Annex 6 §§4.2, 5.2 e 5.3"
+          },
+          "fields_reviewed": [
+            "enunciado",
+            "alternativas A–E",
+            "gabarito",
+            "justificativa",
+            "obra",
+            "edição",
+            "capítulo",
+            "seção",
+            "taxonomia",
+            "tracking.section",
+            "resposta única"
+          ],
+          "source_evidence": "MSC.137(76) Annex 6 §§4.2, 5.2 and 5.3 establish terminology, trial conditions and performance criteria.",
+          "limitations": "Cotejo restrito às fontes normativas citadas. Não foram usados ensaios de navio específico nem provas históricas do PSCPP."
+        }
+      }
+    }
+  ]
+}

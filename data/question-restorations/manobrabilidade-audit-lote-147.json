@@ -1,0 +1,371 @@
+{
+  "audit": {
+    "audit_id": "PSCPP-MAN-147",
+    "reviewed_on": "2026-12-11",
+    "baseline_main_sha": "b3db0c3ddda46c7deb87ae239a0ef33f848c8341",
+    "canonical_bank_path": "data/questions/manobrabilidade.json",
+    "canonical_bank_blob_sha": "7d91a960b5901e1595e723d0382ddd3693616a62",
+    "canonical_record_count": 4089,
+    "runtime_source_path": "lib/question-banks-source.js",
+    "restoration_loader_path": "lib/question-restorations.js",
+    "separate_pscpp_bank": "not modified",
+    "reviewed_ids": [
+      "MAN-1713",
+      "MAN-1714",
+      "MAN-1715"
+    ],
+    "answer_keys_preserved": true,
+    "primary_source": [
+      {
+        "title": "Lewis, Principles of Naval Architecture, Volume II",
+        "edition": "Second Revision, 1988",
+        "library_file_id": "libfile_016a134222c08191acaaf65643ed7673",
+        "checked": "Chapter VI §2.1 printed p.137/PDF p.146; §2.5 printed pp.139–141/PDF pp.148–150"
+      }
+    ]
+  },
+  "questions": [
+    {
+      "id": "MAN-1713",
+      "subject": "Manobrabilidade do Navio",
+      "module": "2. Propulsão do navio e propulsores",
+      "topic_code": "2.11",
+      "topic": "Empuxo do propulsor",
+      "difficulty": "Fácil",
+      "style": "Conceitual",
+      "question": "Na teoria de elemento de pá descrita por Lewis, como se determina o empuxo total do propulsor?",
+      "options": [
+        {
+          "key": "A",
+          "text": "Pela soma dos momentos das forças tangenciais em torno do eixo do propulsor."
+        },
+        {
+          "key": "B",
+          "text": "Pela potência entregue ao eixo dividida pela rotação."
+        },
+        {
+          "key": "C",
+          "text": "Pela integração, ao longo do raio da pá, das componentes axiais das forças desenvolvidas pelos elementos da pá."
+        },
+        {
+          "key": "D",
+          "text": "Pela soma das forças laterais produzidas pelo leme e pelo casco."
+        },
+        {
+          "key": "E",
+          "text": "Pela diferença entre resistência de ondas e resistência friccional do casco."
+        }
+      ],
+      "correct_answer": "C",
+      "explanation": "Lewis decompõe as forças de sustentação e arrasto de cada elemento da pá em componentes que contribuem para empuxo e torque. O empuxo por unidade de raio é integrado ao longo da pá para obter o empuxo total; torque é uma grandeza distinta, obtida dos momentos das componentes tangenciais.",
+      "source": {
+        "author": "LEWIS, Edward V.",
+        "title": "Principles of Naval Architecture, Volume II",
+        "edition": "Second Revision, 1988",
+        "locator": "Chapter VI, §2.5 — Blade-element theory, printed pp. 139–141 (PDF pp. 148–150)",
+        "library_file_id": "libfile_016a134222c08191acaaf65643ed7673"
+      },
+      "tags": [
+        "2. Propulsão do navio e propulsores",
+        "Empuxo do propulsor",
+        "manobrabilidade",
+        "pna-v2",
+        "pna-v2::ch6-s2",
+        "empuxo-do-propulsor"
+      ],
+      "taxonomy": {
+        "subject_id": "I",
+        "subject_slug": "manobrabilidade",
+        "bibliography_id": "pna-v2",
+        "chapter_id": "pna-v2::ch6-s2",
+        "topic_id": "I-pna-v2-ch6-s2-2-11-empuxo-do-propulsor",
+        "subtopic_id": null
+      },
+      "tracking": {
+        "subject_slug": "manobrabilidade",
+        "work": {
+          "id": "pna-v2",
+          "title": "LEWIS — Principles of Naval Architecture, Volume II",
+          "author": "LEWIS, Edward V."
+        },
+        "chapter": {
+          "id": "pna-v2::ch6-s2",
+          "number": "ch6-s2",
+          "title": "Chapter VI – Propulsion — Section 2: Theory of Propeller Action",
+          "label": "Chapter VI – Propulsion — Section 2: Theory of Propeller Action"
+        },
+        "section": "Chapter VI, §2.5 — Blade-element theory, printed pp. 139–141 (PDF pp. 148–150)",
+        "module": "2. Propulsão do navio e propulsores",
+        "topic": {
+          "id": "I-pna-v2-ch6-s2-2-11-empuxo-do-propulsor",
+          "title": "Empuxo do propulsor"
+        }
+      },
+      "provenance": {
+        "method": "individual-source-audit",
+        "source_audit": {
+          "audit_id": "PSCPP-MAN-147",
+          "reviewed_on": "2026-12-11",
+          "baseline_main_sha": "b3db0c3ddda46c7deb87ae239a0ef33f848c8341",
+          "canonical_bank_path": "data/questions/manobrabilidade.json",
+          "canonical_bank_blob_sha": "7d91a960b5901e1595e723d0382ddd3693616a62",
+          "primary_source": {
+            "title": "Principles of Naval Architecture, Volume II",
+            "author": "Lewis, Edward V.",
+            "edition": "Second Revision, 1988",
+            "locator": "Chapter VI, §2.5 — Blade-element theory, printed pp. 139–141 (PDF pp. 148–150)",
+            "library_file_id": "libfile_016a134222c08191acaaf65643ed7673"
+          },
+          "fields_reviewed": [
+            "enunciado",
+            "alternativas A–E",
+            "gabarito",
+            "justificativa",
+            "obra",
+            "edição",
+            "capítulo",
+            "seção",
+            "taxonomia",
+            "tracking.section",
+            "resposta única",
+            "conteúdo servido"
+          ],
+          "source_evidence": "§2.5 apresenta as componentes de thrust e torque dos elementos dL e dD e indica a integração de dT/dr ao longo do raio para obter T.",
+          "answer_key_before": "C",
+          "answer_key_after": "C",
+          "answer_key_changed": false,
+          "result": "editorially-reconstructed-source-reviewed",
+          "review_note": "Reconstrução individual cotejada no PDF primário da Biblioteca; IDs, gabaritos, módulo, topic_code e atividade preservados. A homologação final depende dos testes runtime/filtros."
+        }
+      }
+    },
+    {
+      "id": "MAN-1714",
+      "subject": "Manobrabilidade do Navio",
+      "module": "2. Propulsão do navio e propulsores",
+      "topic_code": "2.12",
+      "topic": "Torque do propulsor",
+      "difficulty": "Médio",
+      "style": "Conceitual",
+      "question": "Na teoria de elemento de pá, qual operação conduz ao torque total transmitido pelo propulsor ao eixo?",
+      "options": [
+        {
+          "key": "A",
+          "text": "Somar apenas as componentes axiais das forças de cada elemento, sem considerar o raio."
+        },
+        {
+          "key": "B",
+          "text": "Dividir o empuxo total pela velocidade de avanço."
+        },
+        {
+          "key": "C",
+          "text": "Multiplicar a potência efetiva do navio pelo diâmetro do propulsor."
+        },
+        {
+          "key": "D",
+          "text": "Integrar os momentos das componentes tangenciais das forças dos elementos da pá em relação ao eixo."
+        },
+        {
+          "key": "E",
+          "text": "Somar a resistência longitudinal do casco à força lateral do leme."
+        }
+      ],
+      "correct_answer": "D",
+      "explanation": "Na análise de elemento de pá, as forças de sustentação e arrasto são resolvidas em componentes axiais e tangenciais. As componentes tangenciais produzem momentos em relação ao eixo; a integração desses momentos ao longo da pá fornece o torque total. O empuxo resulta das componentes axiais e não é sinônimo de torque.",
+      "source": {
+        "author": "LEWIS, Edward V.",
+        "title": "Principles of Naval Architecture, Volume II",
+        "edition": "Second Revision, 1988",
+        "locator": "Chapter VI, §2.5 — Blade-element theory, printed pp. 139–141 (PDF pp. 148–150)",
+        "library_file_id": "libfile_016a134222c08191acaaf65643ed7673"
+      },
+      "tags": [
+        "2. Propulsão do navio e propulsores",
+        "Torque do propulsor",
+        "manobrabilidade",
+        "pna-v2",
+        "pna-v2::ch6-s2",
+        "torque-do-propulsor"
+      ],
+      "taxonomy": {
+        "subject_id": "I",
+        "subject_slug": "manobrabilidade",
+        "bibliography_id": "pna-v2",
+        "chapter_id": "pna-v2::ch6-s2",
+        "topic_id": "I-pna-v2-ch6-s2-2-12-torque-do-propulsor",
+        "subtopic_id": null
+      },
+      "tracking": {
+        "subject_slug": "manobrabilidade",
+        "work": {
+          "id": "pna-v2",
+          "title": "LEWIS — Principles of Naval Architecture, Volume II",
+          "author": "LEWIS, Edward V."
+        },
+        "chapter": {
+          "id": "pna-v2::ch6-s2",
+          "number": "ch6-s2",
+          "title": "Chapter VI – Propulsion — Section 2: Theory of Propeller Action",
+          "label": "Chapter VI – Propulsion — Section 2: Theory of Propeller Action"
+        },
+        "section": "Chapter VI, §2.5 — Blade-element theory, printed pp. 139–141 (PDF pp. 148–150)",
+        "module": "2. Propulsão do navio e propulsores",
+        "topic": {
+          "id": "I-pna-v2-ch6-s2-2-12-torque-do-propulsor",
+          "title": "Torque do propulsor"
+        }
+      },
+      "provenance": {
+        "method": "individual-source-audit",
+        "source_audit": {
+          "audit_id": "PSCPP-MAN-147",
+          "reviewed_on": "2026-12-11",
+          "baseline_main_sha": "b3db0c3ddda46c7deb87ae239a0ef33f848c8341",
+          "canonical_bank_path": "data/questions/manobrabilidade.json",
+          "canonical_bank_blob_sha": "7d91a960b5901e1595e723d0382ddd3693616a62",
+          "primary_source": {
+            "title": "Principles of Naval Architecture, Volume II",
+            "author": "Lewis, Edward V.",
+            "edition": "Second Revision, 1988",
+            "locator": "Chapter VI, §2.5 — Blade-element theory, printed pp. 139–141 (PDF pp. 148–150)",
+            "library_file_id": "libfile_016a134222c08191acaaf65643ed7673"
+          },
+          "fields_reviewed": [
+            "enunciado",
+            "alternativas A–E",
+            "gabarito",
+            "justificativa",
+            "obra",
+            "edição",
+            "capítulo",
+            "seção",
+            "taxonomia",
+            "tracking.section",
+            "resposta única",
+            "conteúdo servido"
+          ],
+          "source_evidence": "§2.5 distingue expressamente thrust e torque dos elementos e define a obtenção do torque pela integração dos momentos das componentes tangenciais.",
+          "answer_key_before": "D",
+          "answer_key_after": "D",
+          "answer_key_changed": false,
+          "result": "editorially-reconstructed-source-reviewed",
+          "review_note": "Reconstrução individual cotejada no PDF primário da Biblioteca; IDs, gabaritos, módulo, topic_code e atividade preservados. A homologação final depende dos testes runtime/filtros."
+        }
+      }
+    },
+    {
+      "id": "MAN-1715",
+      "subject": "Manobrabilidade do Navio",
+      "module": "2. Propulsão do navio e propulsores",
+      "topic_code": "2.13",
+      "topic": "Passo geométrico",
+      "difficulty": "Médio",
+      "style": "Conceitual",
+      "question": "No desenho de uma hélice de passo constante, o que representa o passo geométrico (ou passo de face)?",
+      "options": [
+        {
+          "key": "A",
+          "text": "A distância radial entre o cubo e a ponta da pá."
+        },
+        {
+          "key": "B",
+          "text": "O ângulo entre a corda da pá e o plano do disco, em qualquer raio."
+        },
+        {
+          "key": "C",
+          "text": "O deslocamento real do navio em uma hora de navegação."
+        },
+        {
+          "key": "D",
+          "text": "A distância entre os bordos de ataque e de fuga da seção da pá."
+        },
+        {
+          "key": "E",
+          "text": "O avanço axial teórico de uma superfície helicoidal em uma volta completa, sem considerar o escorregamento no fluido."
+        }
+      ],
+      "correct_answer": "E",
+      "explanation": "Lewis define o passo de face ou geométrico como a distância axial percorrida pela geratriz da superfície helicoidal em uma revolução completa. O avanço real em água é menor quando há escorregamento; por isso passo geométrico não deve ser confundido com avanço efetivo do navio.",
+      "source": {
+        "author": "LEWIS, Edward V.",
+        "title": "Principles of Naval Architecture, Volume II",
+        "edition": "Second Revision, 1988",
+        "locator": "Chapter VI, §2.1 — Geometry of the helical blade surface, printed p. 137 (PDF p. 146)",
+        "library_file_id": "libfile_016a134222c08191acaaf65643ed7673"
+      },
+      "tags": [
+        "2. Propulsão do navio e propulsores",
+        "Passo geométrico",
+        "manobrabilidade",
+        "pna-v2",
+        "pna-v2::ch6-s2",
+        "passo-geometrico"
+      ],
+      "taxonomy": {
+        "subject_id": "I",
+        "subject_slug": "manobrabilidade",
+        "bibliography_id": "pna-v2",
+        "chapter_id": "pna-v2::ch6-s2",
+        "topic_id": "I-pna-v2-ch6-s2-2-13-passo-geometrico",
+        "subtopic_id": null
+      },
+      "tracking": {
+        "subject_slug": "manobrabilidade",
+        "work": {
+          "id": "pna-v2",
+          "title": "LEWIS — Principles of Naval Architecture, Volume II",
+          "author": "LEWIS, Edward V."
+        },
+        "chapter": {
+          "id": "pna-v2::ch6-s2",
+          "number": "ch6-s2",
+          "title": "Chapter VI – Propulsion — Section 2: Theory of Propeller Action",
+          "label": "Chapter VI – Propulsion — Section 2: Theory of Propeller Action"
+        },
+        "section": "Chapter VI, §2.1 — Geometry of the helical blade surface, printed p. 137 (PDF p. 146)",
+        "module": "2. Propulsão do navio e propulsores",
+        "topic": {
+          "id": "I-pna-v2-ch6-s2-2-13-passo-geometrico",
+          "title": "Passo geométrico"
+        }
+      },
+      "provenance": {
+        "method": "individual-source-audit",
+        "source_audit": {
+          "audit_id": "PSCPP-MAN-147",
+          "reviewed_on": "2026-12-11",
+          "baseline_main_sha": "b3db0c3ddda46c7deb87ae239a0ef33f848c8341",
+          "canonical_bank_path": "data/questions/manobrabilidade.json",
+          "canonical_bank_blob_sha": "7d91a960b5901e1595e723d0382ddd3693616a62",
+          "primary_source": {
+            "title": "Principles of Naval Architecture, Volume II",
+            "author": "Lewis, Edward V.",
+            "edition": "Second Revision, 1988",
+            "locator": "Chapter VI, §2.1 — Geometry of the helical blade surface, printed p. 137 (PDF p. 146)",
+            "library_file_id": "libfile_016a134222c08191acaaf65643ed7673"
+          },
+          "fields_reviewed": [
+            "enunciado",
+            "alternativas A–E",
+            "gabarito",
+            "justificativa",
+            "obra",
+            "edição",
+            "capítulo",
+            "seção",
+            "taxonomia",
+            "tracking.section",
+            "resposta única",
+            "conteúdo servido"
+          ],
+          "source_evidence": "§2.1 define face/geometrical pitch como a distância AA' avançada pela geratriz em uma revolução; §2.2 distingue o avanço real e o escorregamento.",
+          "answer_key_before": "E",
+          "answer_key_after": "E",
+          "answer_key_changed": false,
+          "result": "editorially-reconstructed-source-reviewed",
+          "review_note": "Reconstrução individual cotejada no PDF primário da Biblioteca; IDs, gabaritos, módulo, topic_code e atividade preservados. A homologação final depende dos testes runtime/filtros."
+        }
+      }
+    }
+  ]
+}

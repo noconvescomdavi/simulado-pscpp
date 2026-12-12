@@ -1,0 +1,632 @@
+{
+  "audit": {
+    "audit_id": "PSCPP-MAN-144",
+    "reviewed_on": "2026-12-11",
+    "baseline_main_sha": "b3db0c3ddda46c7deb87ae239a0ef33f848c8341",
+    "canonical_bank_path": "data/questions/manobrabilidade.json",
+    "canonical_bank_blob_sha": "7d91a960b5901e1595e723d0382ddd3693616a62",
+    "canonical_record_count": 4089,
+    "runtime_source_path": "lib/question-banks-source.js",
+    "restoration_loader_path": "lib/question-restorations.js",
+    "separate_pscpp_bank": "not modified",
+    "reviewed_ids": [
+      "MAN-1654",
+      "MAN-1655",
+      "MAN-1656",
+      "MAN-1657",
+      "MAN-1658"
+    ],
+    "answer_keys_preserved": true,
+    "primary_source": [
+      {
+        "title": "Ship Resistance and Flow",
+        "edition": "1st ed., 2010",
+        "drive_file_id": "13HdSKrNRXnV7T2tuKRleVVt7VTYmY7iZ",
+        "drive_url": "https://drive.google.com/file/d/13HdSKrNRXnV7T2tuKRleVVt7VTYmY7iZ/view",
+        "checked": "Chapter 3 §§3.2–3.3.2 pp.10–12; Chapter 6 §§6.2.1–6.2.3 pp.51–52 and §6.4.4 pp.60–61; Chapter 8 §§8.2.1 pp.99–100 and 8.4.2 pp.105–106."
+      }
+    ]
+  },
+  "questions": [
+    {
+      "id": "MAN-1654",
+      "subject": "Manobrabilidade do Navio",
+      "module": "1. Resistência do navio e métodos de obtenção",
+      "topic_code": "1.6",
+      "topic": "Similitude de modelos",
+      "difficulty": "Médio",
+      "style": "Situacional",
+      "question": "Em ensaios de resistência com modelos geometricamente semelhantes, usando o mesmo fluido no modelo e no navio, qual condição explica a impossibilidade geral de reproduzir simultaneamente a semelhança de Froude e de Reynolds quando a escala geométrica difere da unidade?",
+      "options": [
+        {
+          "key": "A",
+          "text": "Porque o número de Froude representa a razão entre forças viscosas e inerciais, enquanto o número de Reynolds representa a razão entre forças gravitacionais e inerciais."
+        },
+        {
+          "key": "B",
+          "text": "Porque a igualdade de Froude e a de Reynolds exigem sempre a mesma velocidade absoluta no modelo e no navio."
+        },
+        {
+          "key": "C",
+          "text": "Porque a semelhança dinâmica depende apenas de igualar o deslocamento dos dois corpos."
+        },
+        {
+          "key": "D",
+          "text": "As condições de igualdade dos dois números impõem escalas de velocidade incompatíveis quando se mantém o mesmo fluido e a escala geométrica é diferente da unidade."
+        },
+        {
+          "key": "E",
+          "text": "Porque igualar o número de Reynolds reproduz automaticamente os efeitos gravitacionais e o padrão de ondas."
+        }
+      ],
+      "correct_answer": "D",
+      "explanation": "O número de Froude governa a semelhança dos efeitos gravitacionais e do sistema de ondas; o número de Reynolds relaciona efeitos inerciais e viscosos. Com o mesmo fluido e escala geométrica diferente da unidade, as razões de velocidade necessárias para igualar cada número não coincidem. Por isso, os ensaios de resistência normalmente priorizam a semelhança de Froude e tratam a diferença de Reynolds por extrapolação e correções.",
+      "source": {
+        "author": "LARSSON, Lars; RAVEN, Hoyte C.",
+        "title": "Ship Resistance and Flow",
+        "edition": "1st ed., 2010",
+        "locator": "Chapter 3, §§3.2–3.3.2, printed pp. 10–12",
+        "printed_page": "10–12",
+        "drive_file_name": "LARSSON C. Ship resistance and flow..pdf",
+        "drive_file_id": "13HdSKrNRXnV7T2tuKRleVVt7VTYmY7iZ",
+        "drive_url": "https://drive.google.com/file/d/13HdSKrNRXnV7T2tuKRleVVt7VTYmY7iZ/view"
+      },
+      "tags": [
+        "Resistência do navio e métodos de obtenção",
+        "Similitude de modelos",
+        "similitude de modelos",
+        "manobrabilidade",
+        "larsson-resistance",
+        "larsson-resistance::ch3",
+        "similitude-de-modelos"
+      ],
+      "taxonomy": {
+        "subject_id": "I",
+        "subject_slug": "manobrabilidade",
+        "bibliography_id": "larsson-resistance",
+        "chapter_id": "larsson-resistance::ch3",
+        "topic_id": "I-larsson-resistance-ch3-1-6-similitude-de-modelos",
+        "subtopic_id": null
+      },
+      "tracking": {
+        "subject_slug": "manobrabilidade",
+        "work": {
+          "id": "larsson-resistance",
+          "title": "LARSSON & RAVEN — Ship Resistance and Flow",
+          "author": "LARSSON, Lars; RAVEN, Hoyte C."
+        },
+        "chapter": {
+          "id": "larsson-resistance::ch3",
+          "number": "ch3",
+          "title": "Chapter 3",
+          "label": "Chapter 3"
+        },
+        "section": "Chapter 3, §§3.2–3.3.2, printed pp. 10–12",
+        "module": "1. Resistência do navio e métodos de obtenção",
+        "topic": {
+          "id": "I-larsson-resistance-ch3-1-6-similitude-de-modelos",
+          "title": "Similitude de modelos"
+        }
+      },
+      "provenance": {
+        "method": "individual-source-audit",
+        "source_audit": {
+          "audit_id": "PSCPP-MAN-144",
+          "reviewed_on": "2026-12-11",
+          "baseline_main_sha": "b3db0c3ddda46c7deb87ae239a0ef33f848c8341",
+          "canonical_bank_path": "data/questions/manobrabilidade.json",
+          "canonical_bank_blob_sha": "7d91a960b5901e1595e723d0382ddd3693616a62",
+          "primary_source": {
+            "title": "Ship Resistance and Flow",
+            "author": "Lars Larsson; Hoyte C. Raven",
+            "edition": "1st ed., 2010",
+            "locator": "Chapter 3, §§3.2–3.3.2, printed pp. 10–12",
+            "drive_file_id": "13HdSKrNRXnV7T2tuKRleVVt7VTYmY7iZ",
+            "url": "https://drive.google.com/file/d/13HdSKrNRXnV7T2tuKRleVVt7VTYmY7iZ/view"
+          },
+          "fields_reviewed": [
+            "enunciado",
+            "alternativas A–E",
+            "gabarito",
+            "justificativa",
+            "obra",
+            "edição",
+            "capítulo",
+            "seção",
+            "página impressa",
+            "taxonomia",
+            "tracking.section",
+            "camada servida",
+            "resposta única"
+          ],
+          "source_evidence": "Cotejo direto do PDF SNAME 2010: Chapter 3, §§3.2–3.3.2, printed pp. 10–12. A unicidade foi reexaminada após o teste runtime: o distrator A anterior também descrevia corretamente a incompatibilidade de escalas, tornando A e D simultaneamente defensáveis. A alternativa A foi substituída por uma inversão conceitual entre Froude e Reynolds. A validação de runtime no commit 83df46b identificou que o enunciado interrogativo iniciado por 'por que' e a alternativa correta iniciada por 'Porque' constituíam continuação gramatical literal, acionando answer-leak:stem_answer_continuation. O enunciado foi convertido em pergunta de identificação da condição e a alternativa D passou a formular a relação sem responder como oração subordinada causal; gabarito D preservado.",
+          "answer_key_before": "D",
+          "answer_key_after": "D",
+          "answer_key_changed": false,
+          "result": "reviewed-and-editorially-corrected",
+          "review_note": "Enunciado e distratores reconstruídos para eliminar o molde genérico; chave e identidade taxonômica canônicas preservadas. Distrator A corrigido por duplicidade semântica de resposta; D permanece a única alternativa correta. Enunciado e alternativa D ajustados após diagnóstico do detector de continuação gramatical; a chave D e a identidade do item foram preservadas."
+        }
+      }
+    },
+    {
+      "id": "MAN-1655",
+      "subject": "Manobrabilidade do Navio",
+      "module": "1. Resistência do navio e métodos de obtenção",
+      "topic_code": "1.7",
+      "topic": "Separação do escoamento",
+      "difficulty": "Médio",
+      "style": "Situacional",
+      "question": "Na análise do escoamento ao longo do casco, qual condição pode provocar a separação da camada limite na região de popa?",
+      "options": [
+        {
+          "key": "A",
+          "text": "Um gradiente favorável de pressão suficientemente intenso, que acelera o fluido junto à parede e necessariamente interrompe o escoamento."
+        },
+        {
+          "key": "B",
+          "text": "A igualdade entre a velocidade na parede e a velocidade do escoamento externo."
+        },
+        {
+          "key": "C",
+          "text": "A ausência de viscosidade no fluido, que cria diretamente uma camada limite separada."
+        },
+        {
+          "key": "D",
+          "text": "A redução da pressão estática sem desaceleração do fluido junto à superfície."
+        },
+        {
+          "key": "E",
+          "text": "Um aumento de pressão no sentido do escoamento suficientemente intenso para desacelerar o fluido próximo à parede, podendo levá-lo à reversão local."
+        }
+      ],
+      "correct_answer": "E",
+      "explanation": "A separação está associada ao gradiente adverso de pressão: o aumento de pressão no sentido do escoamento impõe desaceleração à camada limite. Se o fluido próximo à parede perde momento suficiente, o escoamento pode atingir velocidade longitudinal nula e depois reversa, afastando-se da superfície. O fenômeno gera região de recirculação e contribui para a resistência de separação.",
+      "source": {
+        "author": "LARSSON, Lars; RAVEN, Hoyte C.",
+        "title": "Ship Resistance and Flow",
+        "edition": "1st ed., 2010",
+        "locator": "Chapter 6, §6.4.4, printed pp. 60–61",
+        "printed_page": "60–61",
+        "drive_file_name": "LARSSON C. Ship resistance and flow..pdf",
+        "drive_file_id": "13HdSKrNRXnV7T2tuKRleVVt7VTYmY7iZ",
+        "drive_url": "https://drive.google.com/file/d/13HdSKrNRXnV7T2tuKRleVVt7VTYmY7iZ/view"
+      },
+      "tags": [
+        "Resistência do navio e métodos de obtenção",
+        "Separação do escoamento",
+        "separação do escoamento",
+        "manobrabilidade",
+        "larsson-resistance",
+        "larsson-resistance::ch6",
+        "separacao-do-escoamento"
+      ],
+      "taxonomy": {
+        "subject_id": "I",
+        "subject_slug": "manobrabilidade",
+        "bibliography_id": "larsson-resistance",
+        "chapter_id": "larsson-resistance::ch6",
+        "topic_id": "I-larsson-resistance-ch6-1-7-separacao-do-escoamento",
+        "subtopic_id": null
+      },
+      "tracking": {
+        "subject_slug": "manobrabilidade",
+        "work": {
+          "id": "larsson-resistance",
+          "title": "LARSSON & RAVEN — Ship Resistance and Flow",
+          "author": "LARSSON, Lars; RAVEN, Hoyte C."
+        },
+        "chapter": {
+          "id": "larsson-resistance::ch6",
+          "number": "ch6",
+          "title": "Chapter 6",
+          "label": "Chapter 6"
+        },
+        "section": "Chapter 6, §6.4.4, printed pp. 60–61",
+        "module": "1. Resistência do navio e métodos de obtenção",
+        "topic": {
+          "id": "I-larsson-resistance-ch6-1-7-separacao-do-escoamento",
+          "title": "Separação do escoamento"
+        }
+      },
+      "provenance": {
+        "method": "individual-source-audit",
+        "source_audit": {
+          "audit_id": "PSCPP-MAN-144",
+          "reviewed_on": "2026-12-11",
+          "baseline_main_sha": "b3db0c3ddda46c7deb87ae239a0ef33f848c8341",
+          "canonical_bank_path": "data/questions/manobrabilidade.json",
+          "canonical_bank_blob_sha": "7d91a960b5901e1595e723d0382ddd3693616a62",
+          "primary_source": {
+            "title": "Ship Resistance and Flow",
+            "author": "Lars Larsson; Hoyte C. Raven",
+            "edition": "1st ed., 2010",
+            "locator": "Chapter 6, §6.4.4, printed pp. 60–61",
+            "drive_file_id": "13HdSKrNRXnV7T2tuKRleVVt7VTYmY7iZ",
+            "url": "https://drive.google.com/file/d/13HdSKrNRXnV7T2tuKRleVVt7VTYmY7iZ/view"
+          },
+          "fields_reviewed": [
+            "enunciado",
+            "alternativas A–E",
+            "gabarito",
+            "justificativa",
+            "obra",
+            "edição",
+            "capítulo",
+            "seção",
+            "página impressa",
+            "taxonomia",
+            "tracking.section",
+            "camada servida",
+            "resposta única"
+          ],
+          "source_evidence": "Cotejo direto do PDF SNAME 2010: Chapter 6, §6.4.4, printed pp. 60–61.",
+          "answer_key_before": "E",
+          "answer_key_after": "E",
+          "answer_key_changed": false,
+          "result": "reviewed-and-editorially-corrected",
+          "review_note": "Enunciado e distratores reconstruídos para eliminar o molde genérico; chave e identidade taxonômica canônicas preservadas."
+        }
+      }
+    },
+    {
+      "id": "MAN-1656",
+      "subject": "Manobrabilidade do Navio",
+      "module": "1. Resistência do navio e métodos de obtenção",
+      "topic_code": "1.8",
+      "topic": "Camada limite",
+      "difficulty": "Difícil",
+      "style": "Situacional",
+      "question": "Ao descrever o escoamento viscoso junto ao casco, qual definição caracteriza adequadamente a camada limite?",
+      "options": [
+        {
+          "key": "A",
+          "text": "É a região próxima à superfície em que a viscosidade produz gradientes de velocidade, com a velocidade passando do valor na parede para o escoamento externo."
+        },
+        {
+          "key": "B",
+          "text": "É toda a esteira distante a ré do navio, sem relação com o cisalhamento na superfície."
+        },
+        {
+          "key": "C",
+          "text": "É uma região invíscida na qual a velocidade é uniforme desde a parede até o escoamento externo."
+        },
+        {
+          "key": "D",
+          "text": "É uma camada em que a velocidade na parede é necessariamente igual à velocidade do escoamento externo."
+        },
+        {
+          "key": "E",
+          "text": "É uma região definida apenas pela distribuição de pressão, sem variação de velocidade normal à superfície."
+        }
+      ],
+      "correct_answer": "A",
+      "explanation": "A camada limite é a região adjacente à superfície na qual os efeitos viscosos são relevantes e a velocidade varia desde a condição de não deslizamento na parede até se aproximar da velocidade do escoamento externo. Sua espessura não possui uma borda física abrupta; é definida por um critério de velocidade em relação ao valor externo.",
+      "source": {
+        "author": "LARSSON, Lars; RAVEN, Hoyte C.",
+        "title": "Ship Resistance and Flow",
+        "edition": "1st ed., 2010",
+        "locator": "Chapter 6, §§6.2.1–6.2.3, printed pp. 51–52",
+        "printed_page": "51–52",
+        "drive_file_name": "LARSSON C. Ship resistance and flow..pdf",
+        "drive_file_id": "13HdSKrNRXnV7T2tuKRleVVt7VTYmY7iZ",
+        "drive_url": "https://drive.google.com/file/d/13HdSKrNRXnV7T2tuKRleVVt7VTYmY7iZ/view"
+      },
+      "tags": [
+        "Resistência do navio e métodos de obtenção",
+        "Camada limite",
+        "camada limite",
+        "manobrabilidade",
+        "larsson-resistance",
+        "larsson-resistance::ch6",
+        "camada-limite"
+      ],
+      "taxonomy": {
+        "subject_id": "I",
+        "subject_slug": "manobrabilidade",
+        "bibliography_id": "larsson-resistance",
+        "chapter_id": "larsson-resistance::ch6",
+        "topic_id": "I-larsson-resistance-ch6-1-8-camada-limite",
+        "subtopic_id": null
+      },
+      "tracking": {
+        "subject_slug": "manobrabilidade",
+        "work": {
+          "id": "larsson-resistance",
+          "title": "LARSSON & RAVEN — Ship Resistance and Flow",
+          "author": "LARSSON, Lars; RAVEN, Hoyte C."
+        },
+        "chapter": {
+          "id": "larsson-resistance::ch6",
+          "number": "ch6",
+          "title": "Chapter 6",
+          "label": "Chapter 6"
+        },
+        "section": "Chapter 6, §§6.2.1–6.2.3, printed pp. 51–52",
+        "module": "1. Resistência do navio e métodos de obtenção",
+        "topic": {
+          "id": "I-larsson-resistance-ch6-1-8-camada-limite",
+          "title": "Camada limite"
+        }
+      },
+      "provenance": {
+        "method": "individual-source-audit",
+        "source_audit": {
+          "audit_id": "PSCPP-MAN-144",
+          "reviewed_on": "2026-12-11",
+          "baseline_main_sha": "b3db0c3ddda46c7deb87ae239a0ef33f848c8341",
+          "canonical_bank_path": "data/questions/manobrabilidade.json",
+          "canonical_bank_blob_sha": "7d91a960b5901e1595e723d0382ddd3693616a62",
+          "primary_source": {
+            "title": "Ship Resistance and Flow",
+            "author": "Lars Larsson; Hoyte C. Raven",
+            "edition": "1st ed., 2010",
+            "locator": "Chapter 6, §§6.2.1–6.2.3, printed pp. 51–52",
+            "drive_file_id": "13HdSKrNRXnV7T2tuKRleVVt7VTYmY7iZ",
+            "url": "https://drive.google.com/file/d/13HdSKrNRXnV7T2tuKRleVVt7VTYmY7iZ/view"
+          },
+          "fields_reviewed": [
+            "enunciado",
+            "alternativas A–E",
+            "gabarito",
+            "justificativa",
+            "obra",
+            "edição",
+            "capítulo",
+            "seção",
+            "página impressa",
+            "taxonomia",
+            "tracking.section",
+            "camada servida",
+            "resposta única"
+          ],
+          "source_evidence": "Cotejo direto do PDF SNAME 2010: Chapter 6, §§6.2.1–6.2.3, printed pp. 51–52.",
+          "answer_key_before": "A",
+          "answer_key_after": "A",
+          "answer_key_changed": false,
+          "result": "reviewed-and-editorially-corrected",
+          "review_note": "Enunciado e distratores reconstruídos para eliminar o molde genérico; chave e identidade taxonômica canônicas preservadas."
+        }
+      }
+    },
+    {
+      "id": "MAN-1657",
+      "subject": "Manobrabilidade do Navio",
+      "module": "1. Resistência do navio e métodos de obtenção",
+      "topic_code": "1.9",
+      "topic": "Esteira nominal",
+      "difficulty": "Fácil",
+      "style": "Situacional",
+      "question": "Em um ensaio de esteira destinado a avaliar o escoamento que chega ao propulsor, o que distingue a esteira nominal da esteira com o propulsor em funcionamento?",
+      "options": [
+        {
+          "key": "A",
+          "text": "A esteira nominal é o campo de ondas medido à vante do navio, com o propulsor operando em carga."
+        },
+        {
+          "key": "B",
+          "text": "A esteira nominal é o campo de velocidades no plano do propulsor medido no modelo sem propulsor instalado/operando, antes de considerar a interação induzida pelo propulsor."
+        },
+        {
+          "key": "C",
+          "text": "A esteira nominal corresponde apenas à componente tangencial da velocidade, medida no eixo do propulsor."
+        },
+        {
+          "key": "D",
+          "text": "A esteira nominal é a distribuição de pressão atmosférica sobre a superfície livre do tanque."
+        },
+        {
+          "key": "E",
+          "text": "A esteira nominal é o campo de velocidades medido exclusivamente atrás do propulsor em funcionamento."
+        }
+      ],
+      "correct_answer": "B",
+      "explanation": "Larsson e Raven definem a medição convencional da esteira nominal como a determinação do campo de velocidades na localização do propulsor em um modelo sem propulsor. Ela se distingue do campo com o propulsor operando e fornece indicações sobre o escoamento incidente e o risco de cavitação.",
+      "source": {
+        "author": "LARSSON, Lars; RAVEN, Hoyte C.",
+        "title": "Ship Resistance and Flow",
+        "edition": "1st ed., 2010",
+        "locator": "Chapter 8, §8.4.2, printed pp. 105–106",
+        "printed_page": "105–106",
+        "drive_file_name": "LARSSON C. Ship resistance and flow..pdf",
+        "drive_file_id": "13HdSKrNRXnV7T2tuKRleVVt7VTYmY7iZ",
+        "drive_url": "https://drive.google.com/file/d/13HdSKrNRXnV7T2tuKRleVVt7VTYmY7iZ/view"
+      },
+      "tags": [
+        "Resistência do navio e métodos de obtenção",
+        "Esteira nominal",
+        "esteira nominal",
+        "manobrabilidade",
+        "larsson-resistance",
+        "larsson-resistance::ch8",
+        "esteira-nominal"
+      ],
+      "taxonomy": {
+        "subject_id": "I",
+        "subject_slug": "manobrabilidade",
+        "bibliography_id": "larsson-resistance",
+        "chapter_id": "larsson-resistance::ch8",
+        "topic_id": "I-larsson-resistance-ch8-1-9-esteira-nominal",
+        "subtopic_id": null
+      },
+      "tracking": {
+        "subject_slug": "manobrabilidade",
+        "work": {
+          "id": "larsson-resistance",
+          "title": "LARSSON & RAVEN — Ship Resistance and Flow",
+          "author": "LARSSON, Lars; RAVEN, Hoyte C."
+        },
+        "chapter": {
+          "id": "larsson-resistance::ch8",
+          "number": "ch8",
+          "title": "Chapter 8",
+          "label": "Chapter 8"
+        },
+        "section": "Chapter 8, §8.4.2, printed pp. 105–106",
+        "module": "1. Resistência do navio e métodos de obtenção",
+        "topic": {
+          "id": "I-larsson-resistance-ch8-1-9-esteira-nominal",
+          "title": "Esteira nominal"
+        }
+      },
+      "provenance": {
+        "method": "individual-source-audit",
+        "source_audit": {
+          "audit_id": "PSCPP-MAN-144",
+          "reviewed_on": "2026-12-11",
+          "baseline_main_sha": "b3db0c3ddda46c7deb87ae239a0ef33f848c8341",
+          "canonical_bank_path": "data/questions/manobrabilidade.json",
+          "canonical_bank_blob_sha": "7d91a960b5901e1595e723d0382ddd3693616a62",
+          "primary_source": {
+            "title": "Ship Resistance and Flow",
+            "author": "Lars Larsson; Hoyte C. Raven",
+            "edition": "1st ed., 2010",
+            "locator": "Chapter 8, §8.4.2, printed pp. 105–106",
+            "drive_file_id": "13HdSKrNRXnV7T2tuKRleVVt7VTYmY7iZ",
+            "url": "https://drive.google.com/file/d/13HdSKrNRXnV7T2tuKRleVVt7VTYmY7iZ/view"
+          },
+          "fields_reviewed": [
+            "enunciado",
+            "alternativas A–E",
+            "gabarito",
+            "justificativa",
+            "obra",
+            "edição",
+            "capítulo",
+            "seção",
+            "página impressa",
+            "taxonomia",
+            "tracking.section",
+            "camada servida",
+            "resposta única"
+          ],
+          "source_evidence": "Cotejo direto do PDF SNAME 2010: Chapter 8, §8.4.2, printed pp. 105–106.",
+          "answer_key_before": "B",
+          "answer_key_after": "B",
+          "answer_key_changed": false,
+          "result": "reviewed-and-editorially-corrected",
+          "review_note": "Enunciado e distratores reconstruídos para eliminar o molde genérico; chave e identidade taxonômica canônicas preservadas."
+        }
+      }
+    },
+    {
+      "id": "MAN-1658",
+      "subject": "Manobrabilidade do Navio",
+      "module": "1. Resistência do navio e métodos de obtenção",
+      "topic_code": "1.10",
+      "topic": "Ensaio de resistência",
+      "difficulty": "Médio",
+      "style": "Situacional",
+      "question": "Em um ensaio convencional de resistência em tanque de provas, como o modelo é preparado e qual grandeza principal é registrada durante cada corrida?",
+      "options": [
+        {
+          "key": "A",
+          "text": "O modelo é autopropelido, e registra-se somente a rotação do eixo para determinar diretamente a potência instalada."
+        },
+        {
+          "key": "B",
+          "text": "O modelo é mantido fixo no tanque, e a resistência é inferida apenas pela elevação das ondas."
+        },
+        {
+          "key": "C",
+          "text": "O modelo é lastrado e trimado para o deslocamento e a linha d'água requeridos, ligado ao dinamômetro do carro de reboque; mede-se a força de reboque em velocidades controladas."
+        },
+        {
+          "key": "D",
+          "text": "O modelo é ensaiado sem controle de velocidade, e a força é calculada exclusivamente pela massa de água deslocada."
+        },
+        {
+          "key": "E",
+          "text": "O modelo é ensaiado sempre com o propulsor operando, pois o teste de resistência não separa casco e sistema propulsivo."
+        }
+      ],
+      "correct_answer": "C",
+      "explanation": "No ensaio de resistência, o modelo é conectado ao carro de reboque, ajustado ao deslocamento e à linha d'água previstos e conduzido a velocidade constante. O dinamômetro registra a força de reboque; repetem-se corridas em diferentes velocidades para obter a curva de resistência. Esse procedimento é distinto do ensaio de propulsão com propulsor operando.",
+      "source": {
+        "author": "LARSSON, Lars; RAVEN, Hoyte C.",
+        "title": "Ship Resistance and Flow",
+        "edition": "1st ed., 2010",
+        "locator": "Chapter 8, §8.2.1, printed pp. 99–100",
+        "printed_page": "99–100",
+        "drive_file_name": "LARSSON C. Ship resistance and flow..pdf",
+        "drive_file_id": "13HdSKrNRXnV7T2tuKRleVVt7VTYmY7iZ",
+        "drive_url": "https://drive.google.com/file/d/13HdSKrNRXnV7T2tuKRleVVt7VTYmY7iZ/view"
+      },
+      "tags": [
+        "Resistência do navio e métodos de obtenção",
+        "Ensaio de resistência",
+        "ensaio de resistência",
+        "manobrabilidade",
+        "larsson-resistance",
+        "larsson-resistance::ch8",
+        "ensaio-de-resistencia"
+      ],
+      "taxonomy": {
+        "subject_id": "I",
+        "subject_slug": "manobrabilidade",
+        "bibliography_id": "larsson-resistance",
+        "chapter_id": "larsson-resistance::ch8",
+        "topic_id": "I-larsson-resistance-ch8-1-10-ensaio-de-resistencia",
+        "subtopic_id": null
+      },
+      "tracking": {
+        "subject_slug": "manobrabilidade",
+        "work": {
+          "id": "larsson-resistance",
+          "title": "LARSSON & RAVEN — Ship Resistance and Flow",
+          "author": "LARSSON, Lars; RAVEN, Hoyte C."
+        },
+        "chapter": {
+          "id": "larsson-resistance::ch8",
+          "number": "ch8",
+          "title": "Chapter 8",
+          "label": "Chapter 8"
+        },
+        "section": "Chapter 8, §8.2.1, printed pp. 99–100",
+        "module": "1. Resistência do navio e métodos de obtenção",
+        "topic": {
+          "id": "I-larsson-resistance-ch8-1-10-ensaio-de-resistencia",
+          "title": "Ensaio de resistência"
+        }
+      },
+      "provenance": {
+        "method": "individual-source-audit",
+        "source_audit": {
+          "audit_id": "PSCPP-MAN-144",
+          "reviewed_on": "2026-12-11",
+          "baseline_main_sha": "b3db0c3ddda46c7deb87ae239a0ef33f848c8341",
+          "canonical_bank_path": "data/questions/manobrabilidade.json",
+          "canonical_bank_blob_sha": "7d91a960b5901e1595e723d0382ddd3693616a62",
+          "primary_source": {
+            "title": "Ship Resistance and Flow",
+            "author": "Lars Larsson; Hoyte C. Raven",
+            "edition": "1st ed., 2010",
+            "locator": "Chapter 8, §8.2.1, printed pp. 99–100",
+            "drive_file_id": "13HdSKrNRXnV7T2tuKRleVVt7VTYmY7iZ",
+            "url": "https://drive.google.com/file/d/13HdSKrNRXnV7T2tuKRleVVt7VTYmY7iZ/view"
+          },
+          "fields_reviewed": [
+            "enunciado",
+            "alternativas A–E",
+            "gabarito",
+            "justificativa",
+            "obra",
+            "edição",
+            "capítulo",
+            "seção",
+            "página impressa",
+            "taxonomia",
+            "tracking.section",
+            "camada servida",
+            "resposta única"
+          ],
+          "source_evidence": "Cotejo direto do PDF SNAME 2010: Chapter 8, §8.2.1, printed pp. 99–100.",
+          "answer_key_before": "C",
+          "answer_key_after": "C",
+          "answer_key_changed": false,
+          "result": "reviewed-and-editorially-corrected",
+          "review_note": "Enunciado e distratores reconstruídos para eliminar o molde genérico; chave e identidade taxonômica canônicas preservadas."
+        }
+      }
+    }
+  ]
+}

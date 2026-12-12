@@ -1,0 +1,622 @@
+{
+  "audit": {
+    "audit_id": "PSCPP-MAN-149",
+    "reviewed_on": "2026-12-12",
+    "baseline_main_sha": "b3db0c3ddda46c7deb87ae239a0ef33f848c8341",
+    "canonical_bank_path": "data/questions/manobrabilidade.json",
+    "canonical_bank_blob_sha": "7d91a960b5901e1595e723d0382ddd3693616a62",
+    "canonical_record_count": 4089,
+    "runtime_source_path": "lib/question-banks-source.js",
+    "restoration_loader_path": "lib/question-restorations.js",
+    "catalog_path": "data/study/bibliography.js",
+    "separate_pscpp_bank": "not modified",
+    "reviewed_ids": [
+      "MAN-1659",
+      "MAN-1660",
+      "MAN-1661",
+      "MAN-1662",
+      "MAN-1663"
+    ],
+    "answer_keys_preserved": true,
+    "primary_sources": [
+      {
+        "title": "Principles of Naval Architecture, Volume II",
+        "edition": "Second Revision, 1988",
+        "library_file_id": "libfile_016a134222c08191acaaf65643ed7673",
+        "checked": "Chapter VI §§1.3, 2.1, 2.5, 3.1–3.2, 6.2 and 7.1; printed pp.130–145, 165, 171–173."
+      }
+    ],
+    "decisions": [
+      "MAN-1659–1663: five stems/options/explanations reconstructed from source; answer keys D,E,A,B,C retained.",
+      "MAN-1662: taxonomy corrected from §2 to §3 because J is defined in §3.1 and used in §3.2; current PSCPP bibliography explicitly includes Chapter VI Section 3.",
+      "All canonical IDs, modules, topic_code, activity state and student history identifiers preserved; canonical JSON unchanged."
+    ]
+  },
+  "questions": [
+    {
+      "id": "MAN-1659",
+      "subject": "Manobrabilidade do Navio",
+      "module": "2. Propulsão do navio e propulsores",
+      "topic_code": "2.11",
+      "topic": "Empuxo do propulsor",
+      "difficulty": "Médio",
+      "style": "Situacional",
+      "question": "Qual grandeza representa o empuxo total produzido por um propulsor em funcionamento?",
+      "options": [
+        {
+          "key": "A",
+          "text": "O momento aplicado ao eixo para manter a rotação sob carga."
+        },
+        {
+          "key": "B",
+          "text": "A potência útil transmitida ao casco, expressa em quilowatts."
+        },
+        {
+          "key": "C",
+          "text": "A força transversal resultante da deflexão do leme."
+        },
+        {
+          "key": "D",
+          "text": "A força axial transmitida ao fluido pelo propulsor, associada à variação de sua quantidade de movimento."
+        },
+        {
+          "key": "E",
+          "text": "A energia cinética total contida na esteira, independentemente da vazão."
+        }
+      ],
+      "correct_answer": "D",
+      "explanation": "A teoria de quantidade de movimento trata o empuxo como a força axial associada à mudança de quantidade de movimento do fluido acelerado pelo propulsor. Na teoria de elementos de pá, as componentes axiais elementares dT são integradas ao longo das pás para obter o empuxo total T. Torque é uma grandeza distinta, relacionada ao momento em torno do eixo.",
+      "source": {
+        "author": "LEWIS, Edward V.",
+        "title": "Principles of Naval Architecture, Volume II",
+        "edition": "Second Revision, 1988",
+        "library_file_id": "libfile_016a134222c08191acaaf65643ed7673",
+        "locator": "Chapter VI, §2.1 — Momentum Principle, printed p. 131; §2.5 — Blade Element Theory of Screw Propeller, printed pp. 135–140.",
+        "printed_page": "131; 135–140"
+      },
+      "tags": [
+        "Propulsão do navio e propulsores",
+        "Empuxo do propulsor",
+        "empuxo do propulsor",
+        "manobrabilidade",
+        "pna-v2",
+        "pna-v2::ch6-s2",
+        "empuxo-do-propulsor"
+      ],
+      "taxonomy": {
+        "subject_id": "I",
+        "subject_slug": "manobrabilidade",
+        "bibliography_id": "pna-v2",
+        "chapter_id": "pna-v2::ch6-s2",
+        "topic_id": "I-pna-v2-ch6-s2-2-11-empuxo-do-propulsor",
+        "subtopic_id": null
+      },
+      "tracking": {
+        "subject_slug": "manobrabilidade",
+        "work": {
+          "id": "pna-v2",
+          "title": "LEWIS — Principles of Naval Architecture, Volume II",
+          "author": "LEWIS, Edward V."
+        },
+        "chapter": {
+          "id": "pna-v2::ch6-s2",
+          "number": "ch6-s2",
+          "title": "Chapter VI – Propulsion — Section 2: Theory of Propeller Action",
+          "label": "Chapter VI – Propulsion — Section 2: Theory of Propeller Action"
+        },
+        "section": "Chapter VI, §2.1 — Momentum Principle, printed p. 131; §2.5 — Blade Element Theory of Screw Propeller, printed pp. 135–140.",
+        "module": "2. Propulsão do navio e propulsores",
+        "topic": {
+          "id": "I-pna-v2-ch6-s2-2-11-empuxo-do-propulsor",
+          "title": "Empuxo do propulsor"
+        }
+      },
+      "provenance": {
+        "method": "individual-source-audit",
+        "source_audit": {
+          "audit_id": "PSCPP-MAN-149",
+          "reviewed_on": "2026-12-12",
+          "baseline_main_sha": "b3db0c3ddda46c7deb87ae239a0ef33f848c8341",
+          "canonical_bank_path": "data/questions/manobrabilidade.json",
+          "canonical_bank_blob_sha": "7d91a960b5901e1595e723d0382ddd3693616a62",
+          "primary_source": {
+            "title": "Principles of Naval Architecture, Volume II",
+            "author": "LEWIS, Edward V.",
+            "edition": "Second Revision, 1988",
+            "locator": "Chapter VI, §2.1 — Momentum Principle, printed p. 131; §2.5 — Blade Element Theory of Screw Propeller, printed pp. 135–140.",
+            "library_file_id": "libfile_016a134222c08191acaaf65643ed7673"
+          },
+          "fields_reviewed": [
+            "enunciado",
+            "alternativas A–E",
+            "gabarito",
+            "justificativa",
+            "obra",
+            "edição",
+            "capítulo",
+            "seção",
+            "página impressa",
+            "taxonomia",
+            "tracking.section",
+            "camada servida",
+            "resposta única"
+          ],
+          "source_evidence": "§2.1 descreve a geração do empuxo pela aceleração do fluido e relaciona força à variação de quantidade de movimento; §2.5 resolve as forças das pás em componentes dT axiais e dQ no plano de rotação, integrando dT para obter T.",
+          "answer_key_before": "D",
+          "answer_key_after": "D",
+          "answer_key_changed": false,
+          "result": "reviewed-and-editorially-corrected",
+          "review_note": "Enunciado e alternativas reconstruídos; gabarito mantido. Identidade, módulo, topic_code e estado de atividade preservados."
+        }
+      }
+    },
+    {
+      "id": "MAN-1660",
+      "subject": "Manobrabilidade do Navio",
+      "module": "2. Propulsão do navio e propulsores",
+      "topic_code": "2.12",
+      "topic": "Torque do propulsor",
+      "difficulty": "Difícil",
+      "style": "Situacional",
+      "question": "Em um ensaio de propulsor, qual grandeza corresponde ao torque absorvido pela hélice?",
+      "options": [
+        {
+          "key": "A",
+          "text": "A força axial que acelera o navio na direção de avanço."
+        },
+        {
+          "key": "B",
+          "text": "A potência efetiva necessária para vencer a resistência do casco."
+        },
+        {
+          "key": "C",
+          "text": "A velocidade de avanço dividida pela rotação e pelo diâmetro."
+        },
+        {
+          "key": "D",
+          "text": "A força lateral gerada pela assimetria do escoamento sobre o leme."
+        },
+        {
+          "key": "E",
+          "text": "O momento em torno do eixo que representa a carga rotacional absorvida pelo propulsor."
+        }
+      ],
+      "correct_answer": "E",
+      "explanation": "Na teoria de elementos de pá, cada elemento desenvolve uma componente de força que contribui para o empuxo axial e uma componente de momento dQ no plano de rotação. A integração de dQ fornece o torque total Q absorvido pelo propulsor. O torque não é força axial nem potência; a potência transmitida pelo eixo depende do produto do torque pela velocidade angular.",
+      "source": {
+        "author": "LEWIS, Edward V.",
+        "title": "Principles of Naval Architecture, Volume II",
+        "edition": "Second Revision, 1988",
+        "library_file_id": "libfile_016a134222c08191acaaf65643ed7673",
+        "locator": "Chapter VI, §2.5 — Blade Element Theory of Screw Propeller, printed pp. 135–140; §1.3 — Definition of Power, printed p. 130.",
+        "printed_page": "130; 135–140"
+      },
+      "tags": [
+        "Propulsão do navio e propulsores",
+        "Torque do propulsor",
+        "torque do propulsor",
+        "manobrabilidade",
+        "pna-v2",
+        "pna-v2::ch6-s2",
+        "torque-do-propulsor"
+      ],
+      "taxonomy": {
+        "subject_id": "I",
+        "subject_slug": "manobrabilidade",
+        "bibliography_id": "pna-v2",
+        "chapter_id": "pna-v2::ch6-s2",
+        "topic_id": "I-pna-v2-ch6-s2-2-12-torque-do-propulsor",
+        "subtopic_id": null
+      },
+      "tracking": {
+        "subject_slug": "manobrabilidade",
+        "work": {
+          "id": "pna-v2",
+          "title": "LEWIS — Principles of Naval Architecture, Volume II",
+          "author": "LEWIS, Edward V."
+        },
+        "chapter": {
+          "id": "pna-v2::ch6-s2",
+          "number": "ch6-s2",
+          "title": "Chapter VI – Propulsion — Section 2: Theory of Propeller Action",
+          "label": "Chapter VI – Propulsion — Section 2: Theory of Propeller Action"
+        },
+        "section": "Chapter VI, §2.5 — Blade Element Theory of Screw Propeller, printed pp. 135–140; §1.3 — Definition of Power, printed p. 130.",
+        "module": "2. Propulsão do navio e propulsores",
+        "topic": {
+          "id": "I-pna-v2-ch6-s2-2-12-torque-do-propulsor",
+          "title": "Torque do propulsor"
+        }
+      },
+      "provenance": {
+        "method": "individual-source-audit",
+        "source_audit": {
+          "audit_id": "PSCPP-MAN-149",
+          "reviewed_on": "2026-12-12",
+          "baseline_main_sha": "b3db0c3ddda46c7deb87ae239a0ef33f848c8341",
+          "canonical_bank_path": "data/questions/manobrabilidade.json",
+          "canonical_bank_blob_sha": "7d91a960b5901e1595e723d0382ddd3693616a62",
+          "primary_source": {
+            "title": "Principles of Naval Architecture, Volume II",
+            "author": "LEWIS, Edward V.",
+            "edition": "Second Revision, 1988",
+            "locator": "Chapter VI, §2.5 — Blade Element Theory of Screw Propeller, printed pp. 135–140; §1.3 — Definition of Power, printed p. 130.",
+            "library_file_id": "libfile_016a134222c08191acaaf65643ed7673"
+          },
+          "fields_reviewed": [
+            "enunciado",
+            "alternativas A–E",
+            "gabarito",
+            "justificativa",
+            "obra",
+            "edição",
+            "capítulo",
+            "seção",
+            "página impressa",
+            "taxonomia",
+            "tracking.section",
+            "camada servida",
+            "resposta única"
+          ],
+          "source_evidence": "§2.5 define dQ como o torque elementar no plano de rotação e integra dQ para obter Q; §1.3 relaciona a potência de eixo ao torque transmitido e às rotações.",
+          "answer_key_before": "E",
+          "answer_key_after": "E",
+          "answer_key_changed": false,
+          "result": "reviewed-and-editorially-corrected",
+          "review_note": "Enunciado e alternativas reconstruídos; gabarito mantido. Identidade, módulo, topic_code e estado de atividade preservados."
+        }
+      }
+    },
+    {
+      "id": "MAN-1661",
+      "subject": "Manobrabilidade do Navio",
+      "module": "2. Propulsão do navio e propulsores",
+      "topic_code": "2.13",
+      "topic": "Passo geométrico",
+      "difficulty": "Fácil",
+      "style": "Situacional",
+      "question": "Para uma seção de pá de hélice, o que se entende por passo geométrico?",
+      "options": [
+        {
+          "key": "A",
+          "text": "A distância axial teórica percorrida pela hélice em uma volta completa, se avançasse em meio rígido sem escorregamento."
+        },
+        {
+          "key": "B",
+          "text": "A distância real avançada pelo navio em uma volta da hélice, já descontada a esteira."
+        },
+        {
+          "key": "C",
+          "text": "O deslocamento radial da ponta da pá entre duas posições angulares consecutivas."
+        },
+        {
+          "key": "D",
+          "text": "A diferença entre o diâmetro externo da hélice e o diâmetro do cubo."
+        },
+        {
+          "key": "E",
+          "text": "O ângulo entre o eixo da hélice e a direção instantânea do escoamento."
+        }
+      ],
+      "correct_answer": "A",
+      "explanation": "Lewis define o passo geométrico como o avanço axial correspondente a uma revolução completa da superfície helicoidal. Em fluido real, o avanço efetivo é menor devido ao escorregamento; portanto, passo geométrico não é o avanço real do navio por volta.",
+      "source": {
+        "author": "LEWIS, Edward V.",
+        "title": "Principles of Naval Architecture, Volume II",
+        "edition": "Second Revision, 1988",
+        "library_file_id": "libfile_016a134222c08191acaaf65643ed7673",
+        "locator": "Chapter VI, §2.5 — Blade Element Theory of Screw Propeller, printed pp. 136–137; §6.2 — Geometry of Helix, printed p. 165.",
+        "printed_page": "136–137; 165"
+      },
+      "tags": [
+        "Propulsão do navio e propulsores",
+        "Passo geométrico",
+        "passo geométrico",
+        "manobrabilidade",
+        "pna-v2",
+        "pna-v2::ch6-s6",
+        "passo-geometrico"
+      ],
+      "taxonomy": {
+        "subject_id": "I",
+        "subject_slug": "manobrabilidade",
+        "bibliography_id": "pna-v2",
+        "chapter_id": "pna-v2::ch6-s6",
+        "topic_id": "I-pna-v2-ch6-s6-2-13-passo-geometrico",
+        "subtopic_id": null
+      },
+      "tracking": {
+        "subject_slug": "manobrabilidade",
+        "work": {
+          "id": "pna-v2",
+          "title": "LEWIS — Principles of Naval Architecture, Volume II",
+          "author": "LEWIS, Edward V."
+        },
+        "chapter": {
+          "id": "pna-v2::ch6-s6",
+          "number": "ch6-s6",
+          "title": "Chapter VI – Propulsion — Section 6: Geometry of the Screw Propeller",
+          "label": "Chapter VI – Propulsion — Section 6: Geometry of the Screw Propeller"
+        },
+        "section": "Chapter VI, §2.5 — Blade Element Theory of Screw Propeller, printed pp. 136–137; §6.2 — Geometry of Helix, printed p. 165.",
+        "module": "2. Propulsão do navio e propulsores",
+        "topic": {
+          "id": "I-pna-v2-ch6-s6-2-13-passo-geometrico",
+          "title": "Passo geométrico"
+        }
+      },
+      "provenance": {
+        "method": "individual-source-audit",
+        "source_audit": {
+          "audit_id": "PSCPP-MAN-149",
+          "reviewed_on": "2026-12-12",
+          "baseline_main_sha": "b3db0c3ddda46c7deb87ae239a0ef33f848c8341",
+          "canonical_bank_path": "data/questions/manobrabilidade.json",
+          "canonical_bank_blob_sha": "7d91a960b5901e1595e723d0382ddd3693616a62",
+          "primary_source": {
+            "title": "Principles of Naval Architecture, Volume II",
+            "author": "LEWIS, Edward V.",
+            "edition": "Second Revision, 1988",
+            "locator": "Chapter VI, §2.5 — Blade Element Theory of Screw Propeller, printed pp. 136–137; §6.2 — Geometry of Helix, printed p. 165.",
+            "library_file_id": "libfile_016a134222c08191acaaf65643ed7673"
+          },
+          "fields_reviewed": [
+            "enunciado",
+            "alternativas A–E",
+            "gabarito",
+            "justificativa",
+            "obra",
+            "edição",
+            "capítulo",
+            "seção",
+            "página impressa",
+            "taxonomia",
+            "tracking.section",
+            "camada servida",
+            "resposta única"
+          ],
+          "source_evidence": "§2.5 define a face/geometrical pitch P como o avanço da geratriz durante uma revolução completa; §6.2 descreve P como a distância avançada em uma volta da hélice.",
+          "answer_key_before": "A",
+          "answer_key_after": "A",
+          "answer_key_changed": false,
+          "result": "reviewed-and-editorially-corrected",
+          "review_note": "Enunciado e alternativas reconstruídos; gabarito mantido. Identidade, módulo, topic_code e estado de atividade preservados."
+        }
+      }
+    },
+    {
+      "id": "MAN-1662",
+      "subject": "Manobrabilidade do Navio",
+      "module": "2. Propulsão do navio e propulsores",
+      "topic_code": "2.14",
+      "topic": "Razão de avanço",
+      "difficulty": "Médio",
+      "style": "Situacional",
+      "question": "Em ensaios de propulsor em águas livres, qual expressão define a razão de avanço J?",
+      "options": [
+        {
+          "key": "A",
+          "text": "A razão entre o calado do navio e o diâmetro da hélice."
+        },
+        {
+          "key": "B",
+          "text": "A razão entre a velocidade de avanço VA e o produto da rotação n pelo diâmetro D do propulsor."
+        },
+        {
+          "key": "C",
+          "text": "O produto entre o empuxo e o torque dividido pela potência de eixo."
+        },
+        {
+          "key": "D",
+          "text": "A razão entre a velocidade tangencial da ponta da pá e a velocidade do navio."
+        },
+        {
+          "key": "E",
+          "text": "A diferença entre o passo geométrico e o avanço real, dividida pelo diâmetro."
+        }
+      ],
+      "correct_answer": "B",
+      "explanation": "A razão de avanço é o parâmetro adimensional J = VA/(nD), em que VA é a velocidade de avanço do propulsor, n é a rotação por unidade de tempo e D é o diâmetro. Ela permite comparar o comportamento de propulsores em condições de avanço distintas. Não deve ser confundida com razão de passo nem com razão de escorregamento.",
+      "source": {
+        "author": "LEWIS, Edward V.",
+        "title": "Principles of Naval Architecture, Volume II",
+        "edition": "Second Revision, 1988",
+        "library_file_id": "libfile_016a134222c08191acaaf65643ed7673",
+        "locator": "Chapter VI, §3.1 — Dimensional Analysis, printed pp. 143–144; §3.2 — Open Water Tests, printed p. 145.",
+        "printed_page": "143–145"
+      },
+      "tags": [
+        "Propulsão do navio e propulsores",
+        "Razão de avanço",
+        "razão de avanço",
+        "manobrabilidade",
+        "pna-v2",
+        "pna-v2::ch6-s3",
+        "razao-de-avanco"
+      ],
+      "taxonomy": {
+        "subject_id": "I",
+        "subject_slug": "manobrabilidade",
+        "bibliography_id": "pna-v2",
+        "chapter_id": "pna-v2::ch6-s3",
+        "topic_id": "I-pna-v2-ch6-s3-2-14-razao-de-avanco",
+        "subtopic_id": null
+      },
+      "tracking": {
+        "subject_slug": "manobrabilidade",
+        "work": {
+          "id": "pna-v2",
+          "title": "LEWIS — Principles of Naval Architecture, Volume II",
+          "author": "LEWIS, Edward V."
+        },
+        "chapter": {
+          "id": "pna-v2::ch6-s3",
+          "number": "ch6-s3",
+          "title": "Chapter VI – Propulsion — Section 3: Law of Similitude for Propellers",
+          "label": "Chapter VI – Propulsion — Section 3: Law of Similitude for Propellers"
+        },
+        "section": "Chapter VI, §3.1 — Dimensional Analysis, printed pp. 143–144; §3.2 — Open Water Tests, printed p. 145.",
+        "module": "2. Propulsão do navio e propulsores",
+        "topic": {
+          "id": "I-pna-v2-ch6-s3-2-14-razao-de-avanco",
+          "title": "Razão de avanço"
+        }
+      },
+      "provenance": {
+        "method": "individual-source-audit",
+        "source_audit": {
+          "audit_id": "PSCPP-MAN-149",
+          "reviewed_on": "2026-12-12",
+          "baseline_main_sha": "b3db0c3ddda46c7deb87ae239a0ef33f848c8341",
+          "canonical_bank_path": "data/questions/manobrabilidade.json",
+          "canonical_bank_blob_sha": "7d91a960b5901e1595e723d0382ddd3693616a62",
+          "primary_source": {
+            "title": "Principles of Naval Architecture, Volume II",
+            "author": "LEWIS, Edward V.",
+            "edition": "Second Revision, 1988",
+            "locator": "Chapter VI, §3.1 — Dimensional Analysis, printed pp. 143–144; §3.2 — Open Water Tests, printed p. 145.",
+            "library_file_id": "libfile_016a134222c08191acaaf65643ed7673"
+          },
+          "fields_reviewed": [
+            "enunciado",
+            "alternativas A–E",
+            "gabarito",
+            "justificativa",
+            "obra",
+            "edição",
+            "capítulo",
+            "seção",
+            "página impressa",
+            "taxonomia",
+            "tracking.section",
+            "camada servida",
+            "resposta única"
+          ],
+          "source_evidence": "§3.1 introduz o parâmetro adimensional J a partir da velocidade de avanço, rotação e diâmetro; §3.2 apresenta as curvas de ensaio em águas livres em função de J.",
+          "answer_key_before": "B",
+          "answer_key_after": "B",
+          "answer_key_changed": false,
+          "result": "reviewed-and-editorially-corrected",
+          "review_note": "Enunciado e alternativas reconstruídos; gabarito mantido. Identidade, módulo, topic_code e estado de atividade preservados."
+        }
+      }
+    },
+    {
+      "id": "MAN-1663",
+      "subject": "Manobrabilidade do Navio",
+      "module": "2. Propulsão do navio e propulsores",
+      "topic_code": "2.15",
+      "topic": "Cavitação",
+      "difficulty": "Médio",
+      "style": "Situacional",
+      "question": "Em uma pá de propulsor, qual condição local desencadeia a formação de cavidades de vapor?",
+      "options": [
+        {
+          "key": "A",
+          "text": "A pressão na face da pá aumenta acima da pressão hidrostática."
+        },
+        {
+          "key": "B",
+          "text": "A velocidade de rotação torna-se nula enquanto o navio mantém seguimento."
+        },
+        {
+          "key": "C",
+          "text": "A pressão local, especialmente na face de sucção, cai até a pressão de vapor da água ou abaixo dela."
+        },
+        {
+          "key": "D",
+          "text": "A esteira atrás do propulsor passa a apresentar movimento exclusivamente axial."
+        },
+        {
+          "key": "E",
+          "text": "A pressão média em todo o disco do propulsor se iguala à pressão atmosférica."
+        }
+      ],
+      "correct_answer": "C",
+      "explanation": "A cavitação começa quando a pressão local do escoamento junto à pá cai até a pressão de vapor da água, permitindo a formação de cavidades. Em propulsores, a redução de pressão ocorre tipicamente na face de sucção; o fenômeno pode produzir ruído, vibração, erosão e perda de empuxo. A condição é local, não uma igualdade da pressão média em todo o disco.",
+      "source": {
+        "author": "LEWIS, Edward V.",
+        "title": "Principles of Naval Architecture, Volume II",
+        "edition": "Second Revision, 1988",
+        "library_file_id": "libfile_016a134222c08191acaaf65643ed7673",
+        "locator": "Chapter VI, §7.1 — The Nature of Cavitation, printed pp. 171–173.",
+        "printed_page": "171–173"
+      },
+      "tags": [
+        "Propulsão do navio e propulsores",
+        "Cavitação",
+        "cavitação",
+        "manobrabilidade",
+        "pna-v2",
+        "pna-v2::ch6-s7",
+        "cavitacao"
+      ],
+      "taxonomy": {
+        "subject_id": "I",
+        "subject_slug": "manobrabilidade",
+        "bibliography_id": "pna-v2",
+        "chapter_id": "pna-v2::ch6-s7",
+        "topic_id": "I-pna-v2-ch6-s7-2-15-cavitacao",
+        "subtopic_id": null
+      },
+      "tracking": {
+        "subject_slug": "manobrabilidade",
+        "work": {
+          "id": "pna-v2",
+          "title": "LEWIS — Principles of Naval Architecture, Volume II",
+          "author": "LEWIS, Edward V."
+        },
+        "chapter": {
+          "id": "pna-v2::ch6-s7",
+          "number": "ch6-s7",
+          "title": "Chapter VI – Propulsion — Section 7: Cavitation",
+          "label": "Chapter VI – Propulsion — Section 7: Cavitation"
+        },
+        "section": "Chapter VI, §7.1 — The Nature of Cavitation, printed pp. 171–173.",
+        "module": "2. Propulsão do navio e propulsores",
+        "topic": {
+          "id": "I-pna-v2-ch6-s7-2-15-cavitacao",
+          "title": "Cavitação"
+        }
+      },
+      "provenance": {
+        "method": "individual-source-audit",
+        "source_audit": {
+          "audit_id": "PSCPP-MAN-149",
+          "reviewed_on": "2026-12-12",
+          "baseline_main_sha": "b3db0c3ddda46c7deb87ae239a0ef33f848c8341",
+          "canonical_bank_path": "data/questions/manobrabilidade.json",
+          "canonical_bank_blob_sha": "7d91a960b5901e1595e723d0382ddd3693616a62",
+          "primary_source": {
+            "title": "Principles of Naval Architecture, Volume II",
+            "author": "LEWIS, Edward V.",
+            "edition": "Second Revision, 1988",
+            "locator": "Chapter VI, §7.1 — The Nature of Cavitation, printed pp. 171–173.",
+            "library_file_id": "libfile_016a134222c08191acaaf65643ed7673"
+          },
+          "fields_reviewed": [
+            "enunciado",
+            "alternativas A–E",
+            "gabarito",
+            "justificativa",
+            "obra",
+            "edição",
+            "capítulo",
+            "seção",
+            "página impressa",
+            "taxonomia",
+            "tracking.section",
+            "camada servida",
+            "resposta única"
+          ],
+          "source_evidence": "§7.1 explica que a cavitação se inicia quando a pressão local na face de sucção cai à pressão de vapor da água, formando bolhas/cavidades; descreve ruído, vibração, erosão e perda de empuxo como manifestações.",
+          "answer_key_before": "C",
+          "answer_key_after": "C",
+          "answer_key_changed": false,
+          "result": "reviewed-and-editorially-corrected",
+          "review_note": "Enunciado e alternativas reconstruídos; gabarito mantido. Identidade, módulo, topic_code e estado de atividade preservados."
+        }
+      }
+    }
+  ]
+}
