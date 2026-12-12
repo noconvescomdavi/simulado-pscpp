@@ -327,11 +327,11 @@
       "topic": "Eficiência propulsiva",
       "difficulty": "Fácil",
       "style": "Aplicada",
-      "question": "Em uma previsão de desempenho, foram obtidos: fração de dedução de empuxo t = 0,20; fração de esteira w = 0,25; eficiência rotativa relativa ηR = 0,98; eficiência do propulsor em águas abertas ηO = 0,65. Usando ηH = (1 − t)/(1 − w) e ηD = ηH × ηR × ηO, qual é a eficiência propulsiva aproximada ηD?",
+      "question": "Em uma previsão de desempenho, foram obtidos: fração de dedução de empuxo t = 0,20; fração de esteira w = 0,25; eficiência rotativa relativa ηR = 0,98; eficiência do propulsor em águas abertas ηO = 0,65. Usando ηH = (1 − t)/(1 − w) e QPC = ηH × ηR × ηO, qual é o coeficiente quase propulsivo aproximado?",
       "options": [
         {
           "key": "A",
-          "text": "0,68 (68%), resultado do produto das eficiências de casco, rotativa relativa e propulsor em águas abertas."
+          "text": "0,68 — produto da eficiência do casco, da eficiência rotativa relativa e da eficiência do propulsor em águas abertas."
         },
         {
           "key": "B",
@@ -351,7 +351,7 @@
         }
       ],
       "correct_answer": "A",
-      "explanation": "A eficiência do casco é ηH = (1 − t)/(1 − w) = 0,80/0,75 ≈ 1,0667. A eficiência propulsiva é ηD = ηH × ηR × ηO ≈ 1,0667 × 0,98 × 0,65 ≈ 0,6795, ou aproximadamente 0,68. B omite ηH; C usa somente ηO; D usa somente o fator (1 − t); E usa somente ηR. A eficiência do casco pode superar 1 em razão da relação entre esteira e dedução de empuxo; isso não significa que a eficiência propulsiva total ultrapasse 1.",
+      "explanation": "A eficiência do casco é ηH = (1 − t)/(1 − w) = 0,80/0,75 ≈ 1,0667. O coeficiente quase propulsivo é QPC = ηH × ηR × ηO ≈ 1,0667 × 0,98 × 0,65 ≈ 0,6795, ou aproximadamente 0,68. A alternativa B omite ηH; C usa somente ηO; D usa somente o fator (1 − t); E usa somente ηR. A eficiência do casco pode superar 1 em razão da relação entre esteira e dedução de empuxo; isso não significa que o coeficiente quase propulsivo total ultrapasse 1.",
       "source": {
         "author": "LEWIS, Edward V.",
         "title": "Principles of Naval Architecture, Volume II",
@@ -406,7 +406,7 @@
           "answer_key_before": "A",
           "answer_key_after": "A",
           "answer_key_changed": false,
-          "source_evidence": "Lewis, Volume II, Chapter VI, Section 4.6, p. impressa 152, define eficiência do casco pela razão entre potência efetiva e potência de empuxo; Section 4.7, p. impressa 153, eq. (39), decompõe a eficiência quase propulsiva no produto da eficiência do casco, eficiência rotativa relativa e eficiência do propulsor em águas abertas.",
+          "source_evidence": "Lewis, Volume II, Chapter VI, Section 4.6, p. impressa 152, define eficiência do casco pela razão entre potência efetiva e potência de empuxo; Section 4.7, p. impressa 153, eq. (39), identifica o coeficiente quase propulsivo como produto da eficiência do casco, eficiência rotativa relativa e eficiência do propulsor em águas abertas.",
           "source_pdf_page": "152–153",
           "source_file": "Lewis E.V. Principles of Naval Architecture, Volume II, Second Revision, 1988.pdf",
           "source_drive_file_id": "12usJCuBo5b7MKuUdFjHE6OPx-Xq_WzVA"
