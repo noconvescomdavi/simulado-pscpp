@@ -215,6 +215,7 @@ const corrected1720 = applyContentEditorialRestoration("manobrabilidade", canoni
 assert.equal(corrected1720.correct_answer, "E");
 assert.match(corrected1720.explanation, /t = \(T − R\)\/T/);
 
-assert.match(servedById.get("MAN-1721").explanation, /0,6795/);
+assert.match(servedById.get("MAN-1721").question, /QPC = ηH × ηR × ηO/);
+assert.match(servedById.get("MAN-1721").explanation, /coeficiente quase propulsivo.*0,6795/);
 assert.equal(servedById.get("MAN-1721").taxonomy.chapter_id, "pna-v2::ch6-s4");
 console.log("Lotes auditados: 58 questões ativas; IDs/gabaritos/módulos/tópicos preservados; fontes, taxonomia, localizadores e filtros servidos; sem duplicidade exata de enunciado.");
