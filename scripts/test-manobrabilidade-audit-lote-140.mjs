@@ -130,7 +130,7 @@ for (const [id,key,workId,chapterId] of expected) {
     const sequence = "( V ) ( F ) ( F ) ( F )";
     assert.equal(q.options.filter(o => o.text === sequence).length, 1, "MAN-1666 deve ter uma única alternativa V–F–F–F");
     assert.equal(q.options.find(o => o.key === q.correct_answer)?.text, sequence, "Gabarito A deve corresponder à sequência V–F–F–F");
-    assert.equal(q.source.printed_page, "152", "MAN-1666 deve apontar para a página impressa 161");
+    assert.equal(q.source.printed_page, "152", "MAN-1666 deve apontar para a página impressa 152");
     assert.match(q.provenance.source_audit.source_evidence, /resistance augment fraction.*thrust-deduction fraction/i);
   }
   assert.equal(q.taxonomy.bibliography_id, workId, `Obra/taxonomia alterada: ${id}`);
