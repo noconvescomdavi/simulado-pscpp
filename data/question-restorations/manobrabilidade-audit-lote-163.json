@@ -1,0 +1,503 @@
+{
+  "audit": {
+    "audit_id": "PSCPP-MAN-163",
+    "reviewed_on": "2026-12-12",
+    "baseline_main_sha": "b3db0c3ddda46c7deb87ae239a0ef33f848c8341",
+    "canonical_bank_path": "data/questions/manobrabilidade.json",
+    "canonical_bank_blob_sha": "7d91a960b5901e1595e723d0382ddd3693616a62",
+    "canonical_record_count": 4089,
+    "runtime_source_path": "lib/question-banks-source.js",
+    "restoration_loader_path": "lib/question-restorations.js",
+    "catalog_path": "data/study/bibliography.js",
+    "separate_pscpp_bank": "not modified",
+    "reviewed_ids": [
+      "MAN-1664",
+      "MAN-1665",
+      "MAN-1667",
+      "MAN-1668"
+    ],
+    "answer_keys_preserved": true,
+    "primary_sources": [
+      {
+        "title": "Principles of Naval Architecture, Volume II",
+        "author": "LEWIS, Edward V. (ed.)",
+        "edition": "Second Revision, 1988",
+        "library_file_id": "libfile_016a134222c08191acaaf65643ed7673",
+        "checked": "Chapter VI §§4.1, 4.7, 10.6 and 10.7; printed pp.145, 153, 230–232; PDF pp.154, 162, 239–241."
+      }
+    ],
+    "decisions": [
+      "MAN-1664: enunciado, alternativas e justificativa reconstruídos; gabarito D preservado; localizador e taxonomia alinhados ao trecho primário.",
+      "MAN-1665: enunciado, alternativas e justificativa reconstruídos; gabarito E preservado; localizador e taxonomia alinhados ao trecho primário.",
+      "MAN-1667: enunciado, alternativas e justificativa reconstruídos; gabarito B preservado; localizador e taxonomia alinhados ao trecho primário.",
+      "MAN-1668: enunciado, alternativas e justificativa reconstruídos; gabarito C preservado; localizador e taxonomia alinhados ao trecho primário."
+    ]
+  },
+  "questions": [
+    {
+      "id": "MAN-1664",
+      "subject": "Manobrabilidade do Navio",
+      "module": "2. Propulsão do navio e propulsores",
+      "topic_code": "2.16",
+      "topic": "Propulsor de passo controlável",
+      "difficulty": "Difícil",
+      "style": "Situacional",
+      "question": "Sobre os propulsores de passo controlável (CPP), assinale a alternativa que descreve corretamente seu princípio construtivo e operacional.",
+      "options": [
+        {
+          "key": "A",
+          "text": "As pás são rigidamente fixadas ao cubo; a variação de empuxo depende exclusivamente da rotação do eixo."
+        },
+        {
+          "key": "B",
+          "text": "O passo somente pode ser alterado com o propulsor parado e desmontado."
+        },
+        {
+          "key": "C",
+          "text": "O mecanismo permite variar o passo, mas não inverter o empuxo durante a operação."
+        },
+        {
+          "key": "D",
+          "text": "Cada pá é montada no cubo sobre um eixo próprio, permitindo alterar — e até inverter — seu passo enquanto o propulsor está em funcionamento."
+        },
+        {
+          "key": "E",
+          "text": "A alteração do passo exige necessariamente inverter o sentido de rotação do eixo propulsor."
+        }
+      ],
+      "correct_answer": "D",
+      "explanation": "A alternativa D está correta. No CPP, as pás são montadas separadamente no cubo, cada uma em seu eixo, e um mecanismo interno permite variar ou inverter o passo com o propulsor em funcionamento. Assim, é possível inverter o empuxo sem exigir que o eixo e a máquina motriz invertam seu sentido de rotação. A descrição corresponde à definição de Lewis para controllable-pitch propellers, §10.6, pp. impressas 230–231.",
+      "source": {
+        "author": "LEWIS, Edward V. (ed.)",
+        "title": "Principles of Naval Architecture, Volume II",
+        "edition": "Second Revision, 1988",
+        "locator": "Chapter VI, §10.6 — Controllable-Pitch Propellers, páginas impressas 230–231",
+        "library_file_id": "libfile_016a134222c08191acaaf65643ed7673",
+        "printed_page": "230–231"
+      },
+      "tags": [
+        "Propulsão do navio e propulsores",
+        "Propulsor de passo controlável",
+        "propulsor de passo controlável",
+        "manobrabilidade",
+        "pna-v2",
+        "pna-v2::ch6-s10",
+        "propulsor-de-passo-controlavel"
+      ],
+      "taxonomy": {
+        "subject_id": "I",
+        "subject_slug": "manobrabilidade",
+        "bibliography_id": "pna-v2",
+        "chapter_id": "pna-v2::ch6-s10",
+        "topic_id": "I-pna-v2-ch6-s10-2-16-propulsor-de-passo-controlavel",
+        "subtopic_id": null
+      },
+      "tracking": {
+        "subject_slug": "manobrabilidade",
+        "work": {
+          "id": "pna-v2",
+          "title": "LEWIS — Principles of Naval Architecture, Volume II",
+          "author": "LEWIS, Edward V."
+        },
+        "chapter": {
+          "id": "pna-v2::ch6-s10",
+          "number": "ch6-s10",
+          "title": "Chapter VI – Propulsion — Section 10: Other propulsion devices",
+          "label": "Chapter VI – Propulsion — Section 10: Other propulsion devices"
+        },
+        "section": "Chapter VI, §10.6 — Controllable-Pitch Propellers, páginas impressas 230–231",
+        "module": "2. Propulsão do navio e propulsores",
+        "topic": {
+          "id": "I-pna-v2-ch6-s10-2-16-propulsor-de-passo-controlavel",
+          "title": "Propulsor de passo controlável"
+        }
+      },
+      "provenance": {
+        "method": "individual-source-audit",
+        "source_audit": {
+          "audit_id": "PSCPP-MAN-163",
+          "reviewed_on": "2026-12-12",
+          "baseline_main_sha": "b3db0c3ddda46c7deb87ae239a0ef33f848c8341",
+          "canonical_bank_path": "data/questions/manobrabilidade.json",
+          "canonical_bank_blob_sha": "7d91a960b5901e1595e723d0382ddd3693616a62",
+          "primary_source": {
+            "title": "Principles of Naval Architecture, Volume II",
+            "author": "LEWIS, Edward V. (ed.)",
+            "edition": "Second Revision, 1988",
+            "locator": "Chapter VI, §10.6 — Controllable-Pitch Propellers, páginas impressas 230–231",
+            "library_file_id": "libfile_016a134222c08191acaaf65643ed7673"
+          },
+          "fields_reviewed": [
+            "enunciado",
+            "alternativas A–E",
+            "gabarito",
+            "justificativa",
+            "obra",
+            "edição",
+            "capítulo",
+            "seção",
+            "página impressa",
+            "taxonomia",
+            "tracking.section",
+            "resposta única"
+          ],
+          "source_evidence": "§10.6 define CPP como hélices cujas pás são montadas separadamente no cubo, cada uma em seu eixo, permitindo variar e até inverter o passo durante o funcionamento; a fonte também descreve empuxo a ré sem inverter a rotação da máquina motriz.",
+          "answer_key_before": "D",
+          "answer_key_after": "D",
+          "answer_key_changed": false,
+          "result": "reviewed-and-editorially-corrected",
+          "review_note": "Enunciado, alternativas e justificativa reconstruídos a partir do trecho primário localizado; ID, gabarito, módulo, topic_code e estado de atividade preservados."
+        }
+      }
+    },
+    {
+      "id": "MAN-1665",
+      "subject": "Manobrabilidade do Navio",
+      "module": "2. Propulsão do navio e propulsores",
+      "topic_code": "2.17",
+      "topic": "Interação casco-propulsor",
+      "difficulty": "Fácil",
+      "style": "Situacional",
+      "question": "Considerando um navio autopropelido, qual alternativa descreve corretamente a interação entre o casco e o propulsor?",
+      "options": [
+        {
+          "key": "A",
+          "text": "O propulsor trabalha em água necessariamente não perturbada pelo casco, com velocidade de avanço igual à velocidade do navio."
+        },
+        {
+          "key": "B",
+          "text": "A esteira do casco não altera o escoamento que chega ao propulsor nem sua eficiência."
+        },
+        {
+          "key": "C",
+          "text": "A aceleração da água pelo propulsor eleva a pressão na popa e reduz a resistência do casco em qualquer condição."
+        },
+        {
+          "key": "D",
+          "text": "A interação existe somente em navios de dois eixos, pois um propulsor único opera isoladamente do casco."
+        },
+        {
+          "key": "E",
+          "text": "O propulsor opera no escoamento modificado pela passagem do casco; ao acelerar a água, também altera a pressão e a velocidade junto à popa, podendo aumentar a resistência do navio."
+        }
+      ],
+      "correct_answer": "E",
+      "explanation": "A alternativa E está correta. Atrás do casco, o propulsor recebe água com movimento longitudinal — a esteira —, de modo que sua velocidade de avanço VA é inferior à velocidade do navio V. Além disso, ao acelerar a água, o propulsor modifica a pressão e a velocidade na região de popa; Lewis descreve que isso reduz a componente favorável de pressão e aumenta a resistência em relação ao casco rebocado. A interação não depende de haver dois eixos. Referência: Chapter VI, §4.1, página impressa 145.",
+      "source": {
+        "author": "LEWIS, Edward V. (ed.)",
+        "title": "Principles of Naval Architecture, Volume II",
+        "edition": "Second Revision, 1988",
+        "locator": "Chapter VI, §4.1 — General, página impressa 145",
+        "library_file_id": "libfile_016a134222c08191acaaf65643ed7673",
+        "printed_page": "145"
+      },
+      "tags": [
+        "Propulsão do navio e propulsores",
+        "Interação casco-propulsor",
+        "interação casco-propulsor",
+        "manobrabilidade",
+        "pna-v2",
+        "pna-v2::ch6-s4",
+        "interacao-casco-propulsor"
+      ],
+      "taxonomy": {
+        "subject_id": "I",
+        "subject_slug": "manobrabilidade",
+        "bibliography_id": "pna-v2",
+        "chapter_id": "pna-v2::ch6-s4",
+        "topic_id": "I-pna-v2-ch6-s4-2-17-interacao-casco-propulsor",
+        "subtopic_id": null
+      },
+      "tracking": {
+        "subject_slug": "manobrabilidade",
+        "work": {
+          "id": "pna-v2",
+          "title": "LEWIS — Principles of Naval Architecture, Volume II",
+          "author": "LEWIS, Edward V."
+        },
+        "chapter": {
+          "id": "pna-v2::ch6-s4",
+          "number": "ch6-s4",
+          "title": "Chapter VI – Propulsion — Section 4: Interaction between Hull and Propeller",
+          "label": "Chapter VI – Propulsion — Section 4: Interaction between Hull and Propeller"
+        },
+        "section": "Chapter VI, §4.1 — General, página impressa 145",
+        "module": "2. Propulsão do navio e propulsores",
+        "topic": {
+          "id": "I-pna-v2-ch6-s4-2-17-interacao-casco-propulsor",
+          "title": "Interação casco-propulsor"
+        }
+      },
+      "provenance": {
+        "method": "individual-source-audit",
+        "source_audit": {
+          "audit_id": "PSCPP-MAN-163",
+          "reviewed_on": "2026-12-12",
+          "baseline_main_sha": "b3db0c3ddda46c7deb87ae239a0ef33f848c8341",
+          "canonical_bank_path": "data/questions/manobrabilidade.json",
+          "canonical_bank_blob_sha": "7d91a960b5901e1595e723d0382ddd3693616a62",
+          "primary_source": {
+            "title": "Principles of Naval Architecture, Volume II",
+            "author": "LEWIS, Edward V. (ed.)",
+            "edition": "Second Revision, 1988",
+            "locator": "Chapter VI, §4.1 — General, página impressa 145",
+            "library_file_id": "libfile_016a134222c08191acaaf65643ed7673"
+          },
+          "fields_reviewed": [
+            "enunciado",
+            "alternativas A–E",
+            "gabarito",
+            "justificativa",
+            "obra",
+            "edição",
+            "capítulo",
+            "seção",
+            "página impressa",
+            "taxonomia",
+            "tracking.section",
+            "resposta única"
+          ],
+          "source_evidence": "§4.1 afirma que o propulsor atrás do casco opera em água perturbada pela passagem do casco (esteira), com velocidade de avanço inferior à velocidade do navio; a aceleração da água pelo propulsor reduz a pressão junto à popa e aumenta a resistência do navio.",
+          "answer_key_before": "E",
+          "answer_key_after": "E",
+          "answer_key_changed": false,
+          "result": "reviewed-and-editorially-corrected",
+          "review_note": "Enunciado, alternativas e justificativa reconstruídos a partir do trecho primário localizado; ID, gabarito, módulo, topic_code e estado de atividade preservados."
+        }
+      }
+    },
+    {
+      "id": "MAN-1667",
+      "subject": "Manobrabilidade do Navio",
+      "module": "2. Propulsão do navio e propulsores",
+      "topic_code": "2.19",
+      "topic": "Coeficiente quasi-propulsivo",
+      "difficulty": "Médio",
+      "style": "Situacional",
+      "question": "Segundo a decomposição apresentada por Lewis para o coeficiente quasi-propulsivo, qual relação está correta?",
+      "options": [
+        {
+          "key": "A",
+          "text": "O coeficiente quasi-propulsivo é o produto apenas da eficiência do propulsor em águas abertas pela eficiência rotativa relativa."
+        },
+        {
+          "key": "B",
+          "text": "O coeficiente quasi-propulsivo é o produto da eficiência do casco, da eficiência rotativa relativa e da eficiência do propulsor em águas abertas."
+        },
+        {
+          "key": "C",
+          "text": "O coeficiente quasi-propulsivo é a soma das eficiências do casco, rotativa relativa e do propulsor em águas abertas."
+        },
+        {
+          "key": "D",
+          "text": "O coeficiente quasi-propulsivo corresponde exclusivamente à eficiência do casco."
+        },
+        {
+          "key": "E",
+          "text": "O coeficiente quasi-propulsivo é obtido multiplicando a eficiência do casco pela fração de dedução de empuxo."
+        }
+      ],
+      "correct_answer": "B",
+      "explanation": "A alternativa B está correta. Na §4.7, Lewis decompõe a eficiência quasi-propulsiva no produto de três fatores: eficiência do casco, eficiência rotativa relativa e eficiência do propulsor em águas abertas. Não se trata da soma desses fatores nem de uma medida isolada do propulsor. A expressão é apresentada na página impressa 153, após o desenvolvimento das relações de esteira, dedução de empuxo e eficiência do casco.",
+      "source": {
+        "author": "LEWIS, Edward V. (ed.)",
+        "title": "Principles of Naval Architecture, Volume II",
+        "edition": "Second Revision, 1988",
+        "locator": "Chapter VI, §4.7 — Propulsive Efficiency, página impressa 153",
+        "library_file_id": "libfile_016a134222c08191acaaf65643ed7673",
+        "printed_page": "153"
+      },
+      "tags": [
+        "Propulsão do navio e propulsores",
+        "manobrabilidade",
+        "pna-v2",
+        "pna-v2::ch6-s1",
+        "eficiencia-propulsiva",
+        "Coeficiente quasi-propulsivo",
+        "eficiência quasi-propulsiva",
+        "pna-v2::ch6-s4"
+      ],
+      "taxonomy": {
+        "subject_id": "I",
+        "subject_slug": "manobrabilidade",
+        "bibliography_id": "pna-v2",
+        "chapter_id": "pna-v2::ch6-s4",
+        "topic_id": "I-pna-v2-ch6-s4-2-19-coeficiente-quasi-propulsivo",
+        "subtopic_id": null
+      },
+      "tracking": {
+        "subject_slug": "manobrabilidade",
+        "work": {
+          "id": "pna-v2",
+          "title": "LEWIS — Principles of Naval Architecture, Volume II",
+          "author": "LEWIS, Edward V."
+        },
+        "chapter": {
+          "id": "pna-v2::ch6-s4",
+          "number": "ch6-s4",
+          "title": "Chapter VI – Propulsion — Section 4: Interaction between Hull and Propeller",
+          "label": "Chapter VI – Propulsion — Section 4: Interaction between Hull and Propeller"
+        },
+        "section": "Chapter VI, §4.7 — Propulsive Efficiency, página impressa 153",
+        "module": "2. Propulsão do navio e propulsores",
+        "topic": {
+          "id": "I-pna-v2-ch6-s4-2-19-coeficiente-quasi-propulsivo",
+          "title": "Coeficiente quasi-propulsivo"
+        }
+      },
+      "provenance": {
+        "method": "individual-source-audit",
+        "source_audit": {
+          "audit_id": "PSCPP-MAN-163",
+          "reviewed_on": "2026-12-12",
+          "baseline_main_sha": "b3db0c3ddda46c7deb87ae239a0ef33f848c8341",
+          "canonical_bank_path": "data/questions/manobrabilidade.json",
+          "canonical_bank_blob_sha": "7d91a960b5901e1595e723d0382ddd3693616a62",
+          "primary_source": {
+            "title": "Principles of Naval Architecture, Volume II",
+            "author": "LEWIS, Edward V. (ed.)",
+            "edition": "Second Revision, 1988",
+            "locator": "Chapter VI, §4.7 — Propulsive Efficiency, página impressa 153",
+            "library_file_id": "libfile_016a134222c08191acaaf65643ed7673"
+          },
+          "fields_reviewed": [
+            "enunciado",
+            "alternativas A–E",
+            "gabarito",
+            "justificativa",
+            "obra",
+            "edição",
+            "capítulo",
+            "seção",
+            "página impressa",
+            "taxonomia",
+            "tracking.section",
+            "resposta única"
+          ],
+          "source_evidence": "§4.7 define a eficiência quasi-propulsiva como o produto da eficiência do casco, eficiência rotativa relativa e eficiência do propulsor em águas abertas.",
+          "answer_key_before": "B",
+          "answer_key_after": "B",
+          "answer_key_changed": false,
+          "result": "reviewed-and-editorially-corrected",
+          "review_note": "Enunciado, alternativas e justificativa reconstruídos a partir do trecho primário localizado; ID, gabarito, módulo, topic_code e estado de atividade preservados."
+        }
+      }
+    },
+    {
+      "id": "MAN-1668",
+      "subject": "Manobrabilidade do Navio",
+      "module": "2. Propulsão do navio e propulsores",
+      "topic_code": "2.20",
+      "topic": "Propulsores contra-rotativos",
+      "difficulty": "Difícil",
+      "style": "Situacional",
+      "question": "Qual característica distingue os propulsores contra-rotativos dos propulsores tandem?",
+      "options": [
+        {
+          "key": "A",
+          "text": "Nos propulsores contra-rotativos, as duas hélices giram no mesmo sentido e ficam montadas em sequência no mesmo eixo."
+        },
+        {
+          "key": "B",
+          "text": "Os propulsores contra-rotativos utilizam hélices independentes, sem alinhamento coaxial e sem interação entre os escoamentos."
+        },
+        {
+          "key": "C",
+          "text": "Os propulsores contra-rotativos empregam hélices coaxiais em eixos que giram em sentidos opostos; a hélice de ré pode recuperar parte da energia rotacional deixada no escoamento pela hélice de vante."
+        },
+        {
+          "key": "D",
+          "text": "Os propulsores contra-rotativos eliminam integralmente a esteira do casco e dispensam dimensionamento de torque."
+        },
+        {
+          "key": "E",
+          "text": "A configuração contra-rotativa só pode ser utilizada com uma hélice fora d'água e outra submersa."
+        }
+      ],
+      "correct_answer": "C",
+      "explanation": "A alternativa C está correta. Lewis diferencia as hélices tandem, montadas no mesmo eixo e girando no mesmo sentido, das contra-rotativas, instaladas em eixos coaxiais que giram em sentidos opostos. A hélice de ré aproveita parte da energia rotacional presente na esteira da hélice de vante; seu diâmetro e passo devem ser ajustados ao escoamento contraído. Referência: Chapter VI, §10.7, páginas impressas 231–232.",
+      "source": {
+        "author": "LEWIS, Edward V. (ed.)",
+        "title": "Principles of Naval Architecture, Volume II",
+        "edition": "Second Revision, 1988",
+        "locator": "Chapter VI, §10.7 — Tandem and Contrarotating Propellers, páginas impressas 231–232",
+        "library_file_id": "libfile_016a134222c08191acaaf65643ed7673",
+        "printed_page": "231–232"
+      },
+      "tags": [
+        "Propulsão do navio e propulsores",
+        "Propulsores contra-rotativos",
+        "propulsores contra-rotativos",
+        "manobrabilidade",
+        "pna-v2",
+        "pna-v2::ch6-s10",
+        "propulsores-contra-rotativos"
+      ],
+      "taxonomy": {
+        "subject_id": "I",
+        "subject_slug": "manobrabilidade",
+        "bibliography_id": "pna-v2",
+        "chapter_id": "pna-v2::ch6-s10",
+        "topic_id": "I-pna-v2-ch6-s10-2-20-propulsores-contra-rotativos",
+        "subtopic_id": null
+      },
+      "tracking": {
+        "subject_slug": "manobrabilidade",
+        "work": {
+          "id": "pna-v2",
+          "title": "LEWIS — Principles of Naval Architecture, Volume II",
+          "author": "LEWIS, Edward V."
+        },
+        "chapter": {
+          "id": "pna-v2::ch6-s10",
+          "number": "ch6-s10",
+          "title": "Chapter VI – Propulsion — Section 10: Other propulsion devices",
+          "label": "Chapter VI – Propulsion — Section 10: Other propulsion devices"
+        },
+        "section": "Chapter VI, §10.7 — Tandem and Contrarotating Propellers, páginas impressas 231–232",
+        "module": "2. Propulsão do navio e propulsores",
+        "topic": {
+          "id": "I-pna-v2-ch6-s10-2-20-propulsores-contra-rotativos",
+          "title": "Propulsores contra-rotativos"
+        }
+      },
+      "provenance": {
+        "method": "individual-source-audit",
+        "source_audit": {
+          "audit_id": "PSCPP-MAN-163",
+          "reviewed_on": "2026-12-12",
+          "baseline_main_sha": "b3db0c3ddda46c7deb87ae239a0ef33f848c8341",
+          "canonical_bank_path": "data/questions/manobrabilidade.json",
+          "canonical_bank_blob_sha": "7d91a960b5901e1595e723d0382ddd3693616a62",
+          "primary_source": {
+            "title": "Principles of Naval Architecture, Volume II",
+            "author": "LEWIS, Edward V. (ed.)",
+            "edition": "Second Revision, 1988",
+            "locator": "Chapter VI, §10.7 — Tandem and Contrarotating Propellers, páginas impressas 231–232",
+            "library_file_id": "libfile_016a134222c08191acaaf65643ed7673"
+          },
+          "fields_reviewed": [
+            "enunciado",
+            "alternativas A–E",
+            "gabarito",
+            "justificativa",
+            "obra",
+            "edição",
+            "capítulo",
+            "seção",
+            "página impressa",
+            "taxonomia",
+            "tracking.section",
+            "resposta única"
+          ],
+          "source_evidence": "§10.7 distingue tandem (mesmo eixo e mesmo sentido) de contra-rotação (eixos coaxiais em sentidos opostos), cuja hélice posterior recupera parte da energia rotacional do escoamento da hélice anterior.",
+          "answer_key_before": "C",
+          "answer_key_after": "C",
+          "answer_key_changed": false,
+          "result": "reviewed-and-editorially-corrected",
+          "review_note": "Enunciado, alternativas e justificativa reconstruídos a partir do trecho primário localizado; ID, gabarito, módulo, topic_code e estado de atividade preservados."
+        }
+      }
+    }
+  ]
+}
