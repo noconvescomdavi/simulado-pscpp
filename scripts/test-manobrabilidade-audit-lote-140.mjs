@@ -197,6 +197,10 @@ for (const id of ["MAN-1716","MAN-1719","MAN-1720","MAN-1721"]) {
   const corrected = applyContentEditorialRestoration("manobrabilidade", original);
   assert.ok(corrected, `Override individual ausente: ${id}`);
   assert.deepEqual(questionQualityState(corrected), questionQualityState(original), `Política de atividade/quarentena alterada: ${id}`);
+  assert.equal(corrected.taxonomy.bibliography_id, "pna-v2", `Obra/taxonomia alterada: ${id}`);
+  assert.equal(corrected.taxonomy.topic_id, corrected.tracking.topic.id, `topic_id diverge do tracking: ${id}`);
+  assert.equal(corrected.source.locator, corrected.tracking.section, `Localizador não chega ao tracking: ${id}`);
+  assert.equal(corrected.source.edition, "Second Revision, 1988", `Edição ausente/incorreta: ${id}`);
   if (questionQualityState(original).active) {
     assert.ok(active.questions.some(q => q.id === id), `Questão originalmente ativa deixou de ser servida: ${id}`);
   } else {
@@ -207,16 +211,23 @@ const corrected1716 = applyContentEditorialRestoration("manobrabilidade", canoni
 assert.equal(corrected1716.correct_answer, "A");
 assert.match(corrected1716.question, /6,0 m\/s/);
 assert.equal(corrected1716.taxonomy.chapter_id, "pna-v2::ch6-s3");
+assert.equal(corrected1716.source.printed_page, "144–145");
 const corrected1719 = applyContentEditorialRestoration("manobrabilidade", canonical.questions.find(q => q.id === "MAN-1719"));
 assert.equal(corrected1719.correct_answer, "D");
 assert.match(corrected1719.source.locator, /§§4\.1–4\.2/);
+assert.equal(corrected1719.taxonomy.chapter_id, "pna-v2::ch6-s4");
+assert.equal(corrected1719.source.printed_page, "145–146");
 const corrected1720 = applyContentEditorialRestoration("manobrabilidade", canonical.questions.find(q => q.id === "MAN-1720"));
 assert.equal(corrected1720.correct_answer, "E");
 assert.match(corrected1720.explanation, /t = \(T − R\)\/T/);
+assert.equal(corrected1720.taxonomy.chapter_id, "pna-v2::ch6-s4");
+assert.equal(corrected1720.source.printed_page, "152");
 const corrected1721 = applyContentEditorialRestoration("manobrabilidade", canonical.questions.find(q => q.id === "MAN-1721"));
 assert.equal(corrected1721.correct_answer, "A");
 assert.match(corrected1721.question, /QPC = ηH × ηR × ηO/);
 assert.match(corrected1721.explanation, /coeficiente quase propulsivo.*0,6795/);
+assert.equal(corrected1721.taxonomy.chapter_id, "pna-v2::ch6-s4");
+assert.equal(corrected1721.source.printed_page, "152–153");
 if (questionQualityState(corrected1721).active) {
   assert.ok(active.questions.some(q => q.id === "MAN-1721"), "MAN-1721 originalmente ativa deixou de ser servida");
   assert.ok(questionMatchesFilters(corrected1721, {work_id:"pna-v2",chapter_id:"pna-v2::ch6-s4"}, "manobrabilidade"));
