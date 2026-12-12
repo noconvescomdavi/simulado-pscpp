@@ -10,6 +10,7 @@ import auditLote146 from "../data/question-restorations/manobrabilidade-audit-lo
 import auditLote147 from "../data/question-restorations/manobrabilidade-audit-lote-147.json";
 import auditLote148 from "../data/question-restorations/manobrabilidade-audit-lote-148.json";
 import auditLote149 from "../data/question-restorations/manobrabilidade-audit-lote-149.json";
+import auditLote150 from "../data/question-restorations/manobrabilidade-audit-lote-150.json";
 import { collectActiveQuestionBanks } from "../lib/question-banks-source.js";
 import { buildQuestionFilterFacets, questionMatchesFilters, questionTaxonomy } from "../lib/question-filters.js";
 import { questionQualityState } from "../lib/question-quality-policy.js";
@@ -64,9 +65,10 @@ const expected = [
   ["MAN-1724","D","pna-v3","pna-v3::ch9-s14"],
   ["MAN-1725","E","pna-v3","pna-v3::ch9-s14"],
   ["MAN-1726","A","pna-v3","pna-v3::ch9-s14"],
+  ["MAN-1666","A","pna-v2","pna-v2::ch6-s4"],
 ];
 const ids = new Set(expected.map(([id]) => id));
-const authored = new Map([...auditLote.questions, ...auditLote141.questions, ...auditLote142.questions, ...auditLote143.questions, ...auditLote144.questions, ...auditLote145.questions, ...auditLote146.questions, ...auditLote147.questions, ...auditLote148.questions, ...auditLote149.questions].map(q => [q.id,q]));
+const authored = new Map([...auditLote.questions, ...auditLote141.questions, ...auditLote142.questions, ...auditLote143.questions, ...auditLote144.questions, ...auditLote145.questions, ...auditLote146.questions, ...auditLote147.questions, ...auditLote148.questions, ...auditLote149.questions, ...auditLote150.questions].map(q => [q.id,q]));
 const active = collectActiveQuestionBanks().manobrabilidade;
 assert.ok(active, "Banco Manobrabilidade não foi montado");
 const served = active.questions.filter(q => ids.has(q.id));
@@ -96,7 +98,7 @@ const diagnostic = {
   authoredProvenance: diagnosticAuthored?.provenance?.method,
   appliedProvenance: diagnosticApplied?.provenance?.method,
 };
-assert.equal(served.length, 48, `A camada servida deve conter exatamente os quarenta e oito IDs auditados; ausentes: ${missingServedIds.join(", ") || "nenhum"}; duplicados: ${duplicateServedIds.join(", ") || "nenhum"}; diagnóstico MAN-1654: ${JSON.stringify(diagnostic)}`);
+assert.equal(served.length, 49, `A camada servida deve conter exatamente os quarenta e nove IDs auditados; ausentes: ${missingServedIds.join(", ") || "nenhum"}; duplicados: ${duplicateServedIds.join(", ") || "nenhum"}; diagnóstico MAN-1654: ${JSON.stringify(diagnostic)}`);
 assert.equal(canonical.questions.length, 4089, "Banco canônico não deve ser alterado por este override");
 
 for (const [id,key,workId,chapterId] of expected) {
