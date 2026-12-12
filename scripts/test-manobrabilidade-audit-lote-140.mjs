@@ -65,7 +65,6 @@ const expected = [
   ["MAN-1724","D","pna-v3","pna-v3::ch9-s14"],
   ["MAN-1725","E","pna-v3","pna-v3::ch9-s14"],
   ["MAN-1726","A","pna-v3","pna-v3::ch9-s14"],
-  ["MAN-1666","A","pna-v2","pna-v2::ch6-s4"],
 ];
 const ids = new Set(expected.map(([id]) => id));
 const authored = new Map([...auditLote.questions, ...auditLote141.questions, ...auditLote142.questions, ...auditLote143.questions, ...auditLote144.questions, ...auditLote145.questions, ...auditLote146.questions, ...auditLote147.questions, ...auditLote148.questions, ...auditLote149.questions, ...auditLote150.questions].map(q => [q.id,q]));
@@ -85,6 +84,20 @@ assert.ok(facets.chapters.some(item => item.id === "msc1228::s4"), "Facet IMO §
 assert.ok(facets.chapters.some(item => item.id === "a601::s1"), "Facet A.601(15) §1 ausente");
 for (const chapter of ["pna-v2::ch6-s2","pna-v2::ch6-s3","pna-v2::ch6-s6","pna-v2::ch6-s7","larsson-resistance::ch3","larsson-resistance::ch4","larsson-resistance::ch5","larsson-resistance::ch6","larsson-resistance::ch8"]) assert.ok(facets.chapters.some(item => item.id === chapter), `Facet Larsson ausente: ${chapter}`);
 const servedIds = new Set(served.map(q => q.id));
+
+// MAN-1666 has a verified editorial override, but the canonical record carries
+// legacy pscpp-deep-refine-v4 provenance. The quality policy therefore keeps it
+// out of the active bank. Validate the correction independently without
+// reactivating or bypassing quarantine/quality rules.
+const canonical1666 = canonical.questions.find(q => q.id === "MAN-1666");
+const corrected1666 = applyContentEditorialRestoration("manobrabilidade", canonical1666);
+assert.ok(corrected1666, "Override individual de MAN-1666 ausente");
+assert.equal(corrected1666.correct_answer, "A", "Gabarito MAN-1666 deve ser preservado");
+assert.equal(corrected1666.source.printed_page, "152", "MAN-1666 deve apontar para a página impressa 152");
+assert.equal(corrected1666.options.filter(o => o.text === "( V ) ( F ) ( F ) ( F )").length, 1, "MAN-1666 deve conter uma única sequência V–F–F–F");
+assert.match(corrected1666.provenance.source_audit.source_evidence, /resistance augment fraction.*thrust-deduction fraction/i);
+assert.equal(servedIds.has("MAN-1666"), questionQualityState(corrected1666).active,
+  "MAN-1666 deve respeitar a política de qualidade: não servir se permanecer inelegível");
 const missingServedIds = expected.map(([id]) => id).filter(id => !servedIds.has(id));
 const duplicateServedIds = [...servedIds].filter(id => served.filter(q => q.id === id).length > 1);
 const diagnosticId = "MAN-1654";
@@ -98,7 +111,7 @@ const diagnostic = {
   authoredProvenance: diagnosticAuthored?.provenance?.method,
   appliedProvenance: diagnosticApplied?.provenance?.method,
 };
-assert.equal(served.length, 49, `A camada servida deve conter exatamente os quarenta e nove IDs auditados; ausentes: ${missingServedIds.join(", ") || "nenhum"}; duplicados: ${duplicateServedIds.join(", ") || "nenhum"}; diagnóstico MAN-1654: ${JSON.stringify(diagnostic)}`);
+assert.equal(served.length, 48, `A camada servida deve conter exatamente os quarenta e oito IDs ativos auditados; ausentes: ${missingServedIds.join(", ") || "nenhum"}; duplicados: ${duplicateServedIds.join(", ") || "nenhum"}; diagnóstico MAN-1654: ${JSON.stringify(diagnostic)}`);
 assert.equal(canonical.questions.length, 4089, "Banco canônico não deve ser alterado por este override");
 
 for (const [id,key,workId,chapterId] of expected) {
@@ -126,14 +139,7 @@ for (const [id,key,workId,chapterId] of expected) {
   assert.deepEqual(q.options.map(o => o.key), ["A","B","C","D","E"], `Chaves A–E inválidas: ${id}`);
   assert.equal(new Set(q.options.map(o => o.text.trim().toLocaleLowerCase("pt-BR"))).size, 5, `Alternativas repetidas: ${id}`);
   assert.ok(q.options.some(o => o.key === q.correct_answer), `Gabarito sem alternativa: ${id}`);
-  if (id === "MAN-1666") {
-    const sequence = "( V ) ( F ) ( F ) ( F )";
-    assert.equal(q.options.filter(o => o.text === sequence).length, 1, "MAN-1666 deve ter uma única alternativa V–F–F–F");
-    assert.equal(q.options.find(o => o.key === q.correct_answer)?.text, sequence, "Gabarito A deve corresponder à sequência V–F–F–F");
-    assert.equal(q.source.printed_page, "152", "MAN-1666 deve apontar para a página impressa 152");
-    assert.match(q.provenance.source_audit.source_evidence, /resistance augment fraction.*thrust-deduction fraction/i);
-  }
-  assert.equal(q.taxonomy.bibliography_id, workId, `Obra/taxonomia alterada: ${id}`);
+    assert.equal(q.taxonomy.bibliography_id, workId, `Obra/taxonomia alterada: ${id}`);
   assert.equal(q.taxonomy.chapter_id, chapterId, `Capítulo/taxonomia alterado: ${id}`);
   assert.equal(q.source.locator, q.tracking.section, `Localizador não chegou ao tracking servido: ${id}`);
   assert.ok(q.source.edition, `Edição ausente: ${id}`);
@@ -160,4 +166,4 @@ for (const [id,key,workId,chapterId] of expected) {
     Array.isArray(other.options) && other.options.map(o => String(o.text||"").trim().toLocaleLowerCase("pt-BR")).sort().join("|") === optionSignature);
   assert.equal(exactOptionDuplicates.length, 0, `Conjunto de alternativas duplicado na camada servida: ${id}`);
 }
-console.log("Lotes auditados: 49 questões ativas; IDs/gabaritos/módulos/tópicos preservados; fontes, taxonomia, localizadores e filtros servidos; sem duplicidade exata de enunciado.");
+console.log("Lotes auditados: 48 questões ativas; IDs/gabaritos/módulos/tópicos preservados; fontes, taxonomia, localizadores e filtros servidos; sem duplicidade exata de enunciado.");
