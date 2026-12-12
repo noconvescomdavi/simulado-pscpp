@@ -85,6 +85,7 @@ assert.ok(facets.works.some(item => item.id === "larsson-resistance"), "Facet de
 assert.ok(facets.works.some(item => item.id === "pna-v2"), "Facet PNA Volume II ausente");
 const pnaV2 = BIBLIOGRAPHY.manobrabilidade.find(item => item.key === "pna-v2");
 assert.deepEqual(pnaV2.sections.find(item => item.key === "ch6-s4") && [pnaV2.sections.find(item => item.key === "ch6-s4").pageStart,pnaV2.sections.find(item => item.key === "ch6-s4").pageEnd], [145,153], "Catálogo PNA II §4 deve usar páginas impressas 145–153");
+assert.deepEqual(pnaV2.sections.find(item => item.key === "ch6-s3") && [pnaV2.sections.find(item => item.key === "ch6-s3").pageStart,pnaV2.sections.find(item => item.key === "ch6-s3").pageEnd], [143,145], "Catálogo PNA II §3 deve usar páginas impressas 143–145");
 assert.deepEqual(pnaV2.sections.find(item => item.key === "ch6-s10") && [pnaV2.sections.find(item => item.key === "ch6-s10").pageStart,pnaV2.sections.find(item => item.key === "ch6-s10").pageEnd], [225,239], "Catálogo PNA II §10 deve usar páginas impressas 225–239");
 assert.ok(facets.chapters.some(item => item.id === "pna-v3::ch9-s12"), "Facet de Lewis §12 ausente");
 assert.ok(facets.chapters.some(item => item.id === "pna-v3::ch9-s13"), "Facet de Lewis §13 ausente");
