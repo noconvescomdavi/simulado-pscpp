@@ -136,7 +136,7 @@ for (const [id,key,workId,chapterId] of expected) {
   if (workId === "larsson-resistance") assert.equal(q.source.edition, "1st ed., 2010");
   if (workId === "pna-v2") assert.equal(q.source.edition, "Second Revision, 1988");
   assert.equal(q.provenance?.method, "individual-source-audit", `Proveniência ausente: ${id}`);
-  assert.ok(["PSCPP-MAN-140","PSCPP-MAN-141","PSCPP-MAN-142","PSCPP-MAN-143","PSCPP-MAN-144","PSCPP-MAN-145","PSCPP-MAN-146","PSCPP-MAN-147","PSCPP-MAN-148","PSCPP-MAN-149"].includes(q.provenance?.source_audit?.audit_id), `Auditoria ausente: ${id}`);
+  assert.ok(["PSCPP-MAN-140","PSCPP-MAN-141","PSCPP-MAN-142","PSCPP-MAN-143","PSCPP-MAN-144","PSCPP-MAN-145","PSCPP-MAN-146","PSCPP-MAN-147","PSCPP-MAN-148","PSCPP-MAN-149","PSCPP-MAN-150"].includes(q.provenance?.source_audit?.audit_id), `Auditoria ausente: ${id}`);
   assert.ok(q.active !== false && q.status !== "quarantined", `Estado de atividade alterado: ${id}`);
   assert.ok(!/na avaliação de uma resposta inesperada do navio a um comando/i.test(q.question), `Molde repetitivo permaneceu: ${id}`);
   const taxonomy = questionTaxonomy(q, "manobrabilidade");
