@@ -85,6 +85,7 @@ assert.ok(facets.works.some(item => item.id === "msc1228"), "Facet de IMO ausent
 assert.ok(facets.works.some(item => item.id === "a601"), "Facet de A.601(15) ausente");
 assert.ok(facets.works.some(item => item.id === "larsson-resistance"), "Facet de Larsson ausente");
 assert.ok(facets.works.some(item => item.id === "pna-v2"), "Facet PNA Volume II ausente");
+assert.ok(facets.works.some(item => item.id === "msc137"), "Facet IMO MSC.137(76) ausente");
 const pnaV2 = BIBLIOGRAPHY.manobrabilidade.find(item => item.key === "pna-v2");
 assert.deepEqual(pnaV2.sections.find(item => item.key === "ch6-s4") && [pnaV2.sections.find(item => item.key === "ch6-s4").pageStart,pnaV2.sections.find(item => item.key === "ch6-s4").pageEnd], [145,153], "Catálogo PNA II §4 deve usar páginas impressas 145–153");
 assert.deepEqual(pnaV2.sections.find(item => item.key === "ch6-s3") && [pnaV2.sections.find(item => item.key === "ch6-s3").pageStart,pnaV2.sections.find(item => item.key === "ch6-s3").pageEnd], [143,145], "Catálogo PNA II §3 deve usar páginas impressas 143–145");
@@ -94,6 +95,7 @@ assert.ok(facets.chapters.some(item => item.id === "pna-v3::ch9-s13"), "Facet de
 assert.ok(facets.chapters.some(item => item.id === "msc1228::s3"), "Facet IMO §3 ausente");
 assert.ok(facets.chapters.some(item => item.id === "msc1228::s4"), "Facet IMO §4 ausente");
 assert.ok(facets.chapters.some(item => item.id === "a601::s1"), "Facet A.601(15) §1 ausente");
+assert.ok(facets.chapters.some(item => item.id === "msc137::annex6"), "Facet MSC.137(76) Annex 6 ausente");
 for (const chapter of ["pna-v2::ch6-s2","pna-v2::ch6-s3","pna-v2::ch6-s6","pna-v2::ch6-s7","larsson-resistance::ch3","larsson-resistance::ch4","larsson-resistance::ch5","larsson-resistance::ch6","larsson-resistance::ch8"]) assert.ok(facets.chapters.some(item => item.id === chapter), `Facet Larsson ausente: ${chapter}`);
 const servedIds = new Set(served.map(q => q.id));
 
@@ -123,7 +125,7 @@ const diagnostic = {
   authoredProvenance: diagnosticAuthored?.provenance?.method,
   appliedProvenance: diagnosticApplied?.provenance?.method,
 };
-assert.equal(served.length, 52, `A camada servida deve conter exatamente os cinquenta e dois IDs ativos auditados; ausentes: ${missingServedIds.join(", ") || "nenhum"}; duplicados: ${duplicateServedIds.join(", ") || "nenhum"}; diagnóstico MAN-1654: ${JSON.stringify(diagnostic)}`);
+assert.equal(served.length, 53, `A camada servida deve conter exatamente os cinquenta e três IDs ativos auditados; ausentes: ${missingServedIds.join(", ") || "nenhum"}; duplicados: ${duplicateServedIds.join(", ") || "nenhum"}; diagnóstico MAN-1654: ${JSON.stringify(diagnostic)}`);
 assert.equal(canonical.questions.length, 4089, "Banco canônico não deve ser alterado por este override");
 
 for (const [id,key,workId,chapterId] of expected) {
@@ -178,4 +180,4 @@ for (const [id,key,workId,chapterId] of expected) {
     Array.isArray(other.options) && other.options.map(o => String(o.text||"").trim().toLocaleLowerCase("pt-BR")).sort().join("|") === optionSignature);
   assert.equal(exactOptionDuplicates.length, 0, `Conjunto de alternativas duplicado na camada servida: ${id}`);
 }
-console.log("Lotes auditados: 52 questões ativas; IDs/gabaritos/módulos/tópicos preservados; fontes, taxonomia, localizadores e filtros servidos; sem duplicidade exata de enunciado.");
+console.log("Lotes auditados: 53 questões ativas; IDs/gabaritos/módulos/tópicos preservados; fontes, taxonomia, localizadores e filtros servidos; sem duplicidade exata de enunciado.");
