@@ -199,9 +199,9 @@ for (const id of ["MAN-1716","MAN-1719","MAN-1720"]) {
   assert.ok(corrected, `Override individual ausente: ${id}`);
   assert.deepEqual(questionQualityState(corrected), questionQualityState(original), `Política de atividade/quarentena alterada: ${id}`);
   if (questionQualityState(original).active) {
-    assert.ok(servedIds.has(id), `Questão originalmente ativa deixou de ser servida: ${id}`);
+    assert.ok(active.questions.some(q => q.id === id), `Questão originalmente ativa deixou de ser servida: ${id}`);
   } else {
-    assert.ok(!servedIds.has(id), `Questão inativa/quarentenada foi reativada: ${id}`);
+    assert.ok(!active.questions.some(q => q.id === id), `Questão inativa/quarentenada foi reativada: ${id}`);
   }
 }
 const corrected1716 = applyContentEditorialRestoration("manobrabilidade", canonical.questions.find(q => q.id === "MAN-1716"));
