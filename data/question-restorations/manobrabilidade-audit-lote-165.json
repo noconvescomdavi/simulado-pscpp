@@ -14,7 +14,9 @@
       "MAN-1716",
       "MAN-1719",
       "MAN-1720",
-      "MAN-1721"
+      "MAN-1721",
+      "MAN-1717",
+      "MAN-1718"
     ],
     "answer_keys_preserved": true,
     "primary_sources": [
@@ -33,7 +35,10 @@
       "MAN-1719: reescrito para distinguir águas abertas da interação atrás do casco e a esteira, com suporte em §§4.1–4.2, pp. 145–146.",
       "MAN-1720: defeito conceitual comprovado: a resposta antiga descrevia augment of resistance, não thrust-deduction fraction. Reconstrução numérica distingue (T−R)/R de (T−R)/T; gabarito E preservado.",
       "MAN-1721: substituída definição vaga por cálculo da decomposição de eficiência propulsiva de §§4.6–4.7; corrigida a taxonomia de §1 para §4.",
-      "IDs, gabaritos, módulo, topic_code, estados e histórico preservados; apenas conteúdo servido, fonte/localizador e capítulo incorreto corrigidos. Banco canônico não alterado."
+      "IDs, gabaritos, módulo, topic_code, estados e histórico preservados; apenas conteúdo servido, fonte/localizador e capítulo incorreto corrigidos. Banco canônico não alterado.",
+      "MAN-1717: reconstruída com base em §7.1 p.172 e §7.6 p.180; cavitação, degradação/perda de empuxo e efeitos de erosão, ruído e vibração; gabarito B preservado.",
+      "MAN-1718: reconstruída com base em §10.6 pp.230–231; mecanismo interno permite variar/inverter o passo durante a rotação e obter empuxo a ré sem inverter o eixo; gabarito C preservado.",
+      "MAN-1716: explicação ajustada para não acionar falsamente o detector de divergência por mencionar a letra de distratores; isso preserva o estado de atividade original, mas o cotejo permanece condicionado porque §3.1 não consta entre os recortes autorizados no inventário bibliográfico vigente."
     ]
   },
   "questions": [
@@ -69,7 +74,7 @@
         }
       ],
       "correct_answer": "A",
-      "explanation": "A razão de avanço é J = Vₐ/(nD), em que Vₐ é a velocidade de avanço do propulsor, n é a rotação por unidade de tempo e D é o diâmetro. Substituindo os dados: J = 6,0/(2,0 × 1,5) = 2,00. A alternativa B omite n; C inverte a razão; D omite D; E introduz um fator 2 inexistente na definição. J é adimensional quando as unidades são coerentes.",
+      "explanation": "A razão de avanço é J = Vₐ/(nD), em que Vₐ é a velocidade de avanço do propulsor, n é a rotação por unidade de tempo e D é o diâmetro. Substituindo os dados: J = 6,0/(2,0 × 1,5) = 2,00. O cálculo que omite n não representa o coeficiente; a inversão da razão também está incorreta; omitir D ou introduzir um fator 2 altera indevidamente a definição. J é adimensional quando as unidades são coerentes.",
       "source": {
         "author": "LEWIS, Edward V.",
         "title": "Principles of Naval Architecture, Volume II",
@@ -163,7 +168,7 @@
         }
       ],
       "correct_answer": "D",
-      "explanation": "Atrás do casco, o propulsor trabalha em uma esteira modificada pela passagem do navio, não no escoamento uniforme de águas abertas. A velocidade de avanço Vₐ é, em geral, inferior à velocidade do navio V. Além disso, ao acelerar a água que entra no propulsor, este altera a pressão na região de popa e pode aumentar a resistência do casco. A alternativa A confunde a condição atrás do casco com águas abertas; B exclui indevidamente as contribuições viscosa e potencial da esteira; C transforma em regra uma relação oposta à descrita; E restringe falsamente o fenômeno a navios de dois eixos.",
+      "explanation": "Atrás do casco, o propulsor trabalha em uma esteira modificada pela passagem do navio, não no escoamento uniforme de águas abertas. A velocidade de avanço Vₐ é, em geral, inferior à velocidade do navio V. Além disso, ao acelerar a água que entra no propulsor, este altera a pressão na região de popa e pode aumentar a resistência do casco. A confusão entre a condição atrás do casco e águas abertas, a atribuição da esteira somente às ondas e a restrição do fenômeno a navios de dois eixos não são compatíveis com a fonte.",
       "source": {
         "author": "LEWIS, Edward V.",
         "title": "Principles of Naval Architecture, Volume II",
@@ -257,7 +262,7 @@
         }
       ],
       "correct_answer": "E",
-      "explanation": "A fração de dedução de empuxo é t = (T − R)/T. Com T = 125 kN e R = 100 kN, t = 25/125 = 0,20. A alternativa A calcula a fração de aumento de resistência (T − R)/R, que é 0,25, e não a dedução de empuxo. B é o fator (1 − t); C inverte a razão entre T e R; D usa denominador sem base na definição. O texto distingue expressamente o aumento de resistência da dedução de empuxo.",
+      "explanation": "A fração de dedução de empuxo é t = (T − R)/T. Com T = 125 kN e R = 100 kN, t = 25/125 = 0,20. O valor 0,25 corresponde à fração de aumento de resistência (T − R)/R, que usa R como denominador. O fator (1 − t), a razão T/R e a divisão por T + R são grandezas diferentes da definição pedida.",
       "source": {
         "author": "LEWIS, Edward V.",
         "title": "Principles of Naval Architecture, Volume II",
@@ -351,7 +356,7 @@
         }
       ],
       "correct_answer": "A",
-      "explanation": "A eficiência do casco é ηH = (1 − t)/(1 − w) = 0,80/0,75 ≈ 1,0667. O coeficiente quase propulsivo é QPC = ηH × ηR × ηO ≈ 1,0667 × 0,98 × 0,65 ≈ 0,6795, ou aproximadamente 0,68. A alternativa B omite ηH; C usa somente ηO; D usa somente o fator (1 − t); E usa somente ηR. A eficiência do casco pode superar 1 em razão da relação entre esteira e dedução de empuxo; isso não significa que o coeficiente quase propulsivo total ultrapasse 1.",
+      "explanation": "A eficiência do casco é ηH = (1 − t)/(1 − w) = 0,80/0,75 ≈ 1,0667. O coeficiente quase propulsivo é QPC = ηH × ηR × ηO ≈ 1,0667 × 0,98 × 0,65 ≈ 0,6795, ou aproximadamente 0,68. O cálculo que omite ηH, utiliza somente ηO, utiliza apenas (1 − t) ou considera apenas ηR não representa o produto definido. A eficiência do casco pode superar 1 em razão da relação entre esteira e dedução de empuxo; isso não implica que o coeficiente quase propulsivo total ultrapasse 1.",
       "source": {
         "author": "LEWIS, Edward V.",
         "title": "Principles of Naval Architecture, Volume II",
@@ -409,6 +414,194 @@
           "source_evidence": "Lewis, Volume II, Chapter VI, Section 4.6, p. impressa 152, define eficiência do casco pela razão entre potência efetiva e potência de empuxo; Section 4.7, p. impressa 153, eq. (39), identifica o coeficiente quase propulsivo como produto da eficiência do casco, eficiência rotativa relativa e eficiência do propulsor em águas abertas.",
           "source_pdf_page": "152–153",
           "source_file": "Lewis E.V. Principles of Naval Architecture, Volume II, Second Revision, 1988.pdf",
+          "source_drive_file_id": "12usJCuBo5b7MKuUdFjHE6OPx-Xq_WzVA"
+        }
+      }
+    },
+    {
+      "id": "MAN-1717",
+      "subject": "Manobrabilidade do Navio",
+      "module": "2. Propulsão do navio e propulsores",
+      "topic_code": "2.15",
+      "topic": "Cavitação",
+      "difficulty": "Fácil",
+      "style": "Aplicada",
+      "question": "Segundo Lewis, qual consequência caracteriza a cavitação em um propulsor muito carregado quando a rotação ultrapassa determinado limite crítico?",
+      "options": [
+        {
+          "key": "A",
+          "text": "O aumento progressivo da pressão na face de sucção, que eleva o empuxo sem alterar o escoamento."
+        },
+        {
+          "key": "B",
+          "text": "A formação de cavidades quando a pressão local cai até a região de pressão de vapor; em condição severa, o colapso dessas cavidades pode produzir erosão, ruído, vibração e perda de desempenho."
+        },
+        {
+          "key": "C",
+          "text": "A interrupção do fenômeno assim que o propulsor começa a girar em regime permanente."
+        },
+        {
+          "key": "D",
+          "text": "A conversão integral da energia rotacional do escoamento em empuxo útil, sem perdas."
+        },
+        {
+          "key": "E",
+          "text": "A separação da camada-limite no casco, fenômeno independente da pressão nas pás."
+        }
+      ],
+      "correct_answer": "B",
+      "explanation": "A cavitação decorre de reduções locais de pressão no escoamento sobre as pás. Em propulsores muito carregados, o desenvolvimento do fenômeno pode provocar degradação do escoamento e perda de empuxo; o colapso de bolhas junto às superfícies está associado a erosão, enquanto a cavitação também modifica vibrações e ruído. A fonte distingue esses efeitos de uma simples separação da camada-limite do casco.",
+      "source": {
+        "author": "LEWIS, Edward V.",
+        "title": "Principles of Naval Architecture, Volume II",
+        "edition": "Second Revision, 1988",
+        "locator": "Chapter VI — Section 7: Cavitation, §§7.1 e 7.6",
+        "url": "https://drive.google.com/file/d/12usJCuBo5b7MKuUdFjHE6OPx-Xq_WzVA/view",
+        "printed_page": "172 e 180"
+      },
+      "tags": [
+        "Propulsão do navio e propulsores",
+        "Cavitação",
+        "cavitação",
+        "manobrabilidade",
+        "pna-v2",
+        "pna-v2::ch6-s7",
+        "cavitacao"
+      ],
+      "taxonomy": {
+        "subject_id": "I",
+        "subject_slug": "manobrabilidade",
+        "bibliography_id": "pna-v2",
+        "chapter_id": "pna-v2::ch6-s7",
+        "topic_id": "I-pna-v2-ch6-s7-2-15-cavitacao",
+        "subtopic_id": null
+      },
+      "tracking": {
+        "subject_slug": "manobrabilidade",
+        "work": {
+          "id": "pna-v2",
+          "title": "LEWIS — Principles of Naval Architecture, Volume II",
+          "author": "LEWIS, Edward V."
+        },
+        "chapter": {
+          "id": "pna-v2::ch6-s7",
+          "number": "ch6-s7",
+          "title": "Chapter VI – Propulsion — Section 7: Cavitation",
+          "label": "Chapter VI – Propulsion — Section 7: Cavitation"
+        },
+        "section": "Chapter VI – Propulsion — Section 7: Cavitation",
+        "module": "2. Propulsão do navio e propulsores",
+        "topic": {
+          "id": "I-pna-v2-ch6-s7-2-15-cavitacao",
+          "title": "Cavitação"
+        }
+      },
+      "provenance": {
+        "method": "individual-source-audit",
+        "source_audit": {
+          "audit_id": "PSCPP-MAN-165",
+          "reviewed_on": "2026-12-12",
+          "baseline_main_sha": "b3db0c3ddda46c7deb87ae239a0ef33f848c8341",
+          "answer_key_before": "B",
+          "answer_key_after": "B",
+          "answer_key_changed": false,
+          "source_evidence": "Lewis, Volume II, Chapter VI §7.1, p. impressa 172: define cavitação em propulsores muito carregados e relaciona o fenômeno à degradação do escoamento/perda de empuxo, ruído, vibração e erosão antes da condição extrema; §7.6, p. impressa 180: descreve colapso de bolhas e erosão.",
+          "source_pdf_page": "172 e 180",
+          "source_file": "Lewis E.V. Principles of Naval Architecture Second Revision. Volume II, 1988.pdf",
+          "source_drive_file_id": "12usJCuBo5b7MKuUdFjHE6OPx-Xq_WzVA"
+        }
+      }
+    },
+    {
+      "id": "MAN-1718",
+      "subject": "Manobrabilidade do Navio",
+      "module": "2. Propulsão do navio e propulsores",
+      "topic_code": "2.16",
+      "topic": "Propulsor de passo controlável",
+      "difficulty": "Médio",
+      "style": "Aplicada",
+      "question": "Em um propulsor de passo controlável, qual característica do mecanismo permite atender a operações que exigem mudança rápida entre empuxo avante e a ré?",
+      "options": [
+        {
+          "key": "A",
+          "text": "As pás são rigidamente integradas ao cubo e só podem ser substituídas em docagem."
+        },
+        {
+          "key": "B",
+          "text": "O passo permanece constante durante a operação; a reversão depende obrigatoriamente de inverter a rotação do eixo."
+        },
+        {
+          "key": "C",
+          "text": "As pás são montadas individualmente no cubo e seu passo pode ser alterado, inclusive invertido, enquanto o propulsor gira, por mecanismo interno ao cubo."
+        },
+        {
+          "key": "D",
+          "text": "O mecanismo altera apenas o diâmetro efetivo, sem modificar o ângulo das pás."
+        },
+        {
+          "key": "E",
+          "text": "O passo é ajustado somente pela variação automática do calado do navio."
+        }
+      ],
+      "correct_answer": "C",
+      "explanation": "No propulsor de passo controlável, cada pá é montada separadamente no cubo, com eixo próprio, e um mecanismo interno permite alterar ou inverter o passo durante a rotação. Assim, pode-se inverter o empuxo sem inverter o sentido de rotação do eixo, vantagem relevante em embarcações que precisam alternar frequentemente entre avante e ré.",
+      "source": {
+        "author": "LEWIS, Edward V.",
+        "title": "Principles of Naval Architecture, Volume II",
+        "edition": "Second Revision, 1988",
+        "locator": "Chapter VI — Section 10: Other Propulsion Devices, §10.6",
+        "url": "https://drive.google.com/file/d/12usJCuBo5b7MKuUdFjHE6OPx-Xq_WzVA/view",
+        "printed_page": "230–231"
+      },
+      "tags": [
+        "Propulsão do navio e propulsores",
+        "Propulsor de passo controlável",
+        "propulsor de passo controlável",
+        "manobrabilidade",
+        "pna-v2",
+        "pna-v2::ch6-s10",
+        "propulsor-de-passo-controlavel"
+      ],
+      "taxonomy": {
+        "subject_id": "I",
+        "subject_slug": "manobrabilidade",
+        "bibliography_id": "pna-v2",
+        "chapter_id": "pna-v2::ch6-s10",
+        "topic_id": "I-pna-v2-ch6-s10-2-16-propulsor-de-passo-controlavel",
+        "subtopic_id": null
+      },
+      "tracking": {
+        "subject_slug": "manobrabilidade",
+        "work": {
+          "id": "pna-v2",
+          "title": "LEWIS — Principles of Naval Architecture, Volume II",
+          "author": "LEWIS, Edward V."
+        },
+        "chapter": {
+          "id": "pna-v2::ch6-s10",
+          "number": "ch6-s10",
+          "title": "Chapter VI – Propulsion — Section 10: Other propulsion devices",
+          "label": "Chapter VI – Propulsion — Section 10: Other propulsion devices"
+        },
+        "section": "Chapter VI – Propulsion — Section 10: Other propulsion devices",
+        "module": "2. Propulsão do navio e propulsores",
+        "topic": {
+          "id": "I-pna-v2-ch6-s10-2-16-propulsor-de-passo-controlavel",
+          "title": "Propulsor de passo controlável"
+        }
+      },
+      "provenance": {
+        "method": "individual-source-audit",
+        "source_audit": {
+          "audit_id": "PSCPP-MAN-165",
+          "reviewed_on": "2026-12-12",
+          "baseline_main_sha": "b3db0c3ddda46c7deb87ae239a0ef33f848c8341",
+          "answer_key_before": "C",
+          "answer_key_after": "C",
+          "answer_key_changed": false,
+          "source_evidence": "Lewis, Volume II, Chapter VI §10.6, pp. impressas 230–231: define CPP como pás montadas separadamente no cubo, com passo alterável/invertível durante a rotação por mecanismo interno; descreve empuxo a ré por inversão do passo mantendo o motor no mesmo sentido.",
+          "source_pdf_page": "230–231",
+          "source_file": "Lewis E.V. Principles of Naval Architecture Second Revision. Volume II, 1988.pdf",
           "source_drive_file_id": "12usJCuBo5b7MKuUdFjHE6OPx-Xq_WzVA"
         }
       }
