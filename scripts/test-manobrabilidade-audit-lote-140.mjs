@@ -123,7 +123,8 @@ assert.equal(corrected1666.options.filter(o => o.text === "( V ) ( F ) ( F ) ( F
 assert.match(corrected1666.provenance.source_audit.source_evidence, /resistance augment fraction.*thrust-deduction fraction/i);
 assert.equal(servedIds.has("MAN-1666"), questionQualityState(corrected1666).active,
   "MAN-1666 deve respeitar a política de qualidade: não servir se permanecer inelegível");
-const missingServedIds = expected.map(([id]) => id).filter(id => !servedIds.has(id));
+const expectedActive = expected.filter(([id]) => questionQualityState(canonical.questions.find(q => q.id === id)).active);
+const missingServedIds = expectedActive.map(([id]) => id).filter(id => !servedIds.has(id));
 const duplicateServedIds = [...servedIds].filter(id => served.filter(q => q.id === id).length > 1);
 const diagnosticId = "MAN-1654";
 const diagnosticCanonical = canonical.questions.find(q => q.id === diagnosticId);
@@ -136,13 +137,21 @@ const diagnostic = {
   authoredProvenance: diagnosticAuthored?.provenance?.method,
   appliedProvenance: diagnosticApplied?.provenance?.method,
 };
-assert.equal(served.length, 57, `A camada servida deve conter exatamente os cinquenta e sete IDs ativos auditados; ausentes: ${missingServedIds.join(", ") || "nenhum"}; duplicados: ${duplicateServedIds.join(", ") || "nenhum"}; diagnóstico MAN-1654: ${JSON.stringify(diagnostic)}`);
+assert.equal(served.length, expectedActive.length, `A camada servida deve conter exatamente os IDs auditados elegíveis pela política de qualidade (${expectedActive.length}); ausentes: ${missingServedIds.join(", ") || "nenhum"}; duplicados: ${duplicateServedIds.join(", ") || "nenhum"}; diagnóstico MAN-1654: ${JSON.stringify(diagnostic)}`);
 assert.equal(canonical.questions.length, 4089, "Banco canônico não deve ser alterado por este override");
 
 for (const [id,key,workId,chapterId] of expected) {
-  const q = served.find(item => item.id === id);
   const original = canonical.questions.find(item => item.id === id);
-  assert.ok(q && original, `Questão ausente: ${id}`);
+  assert.ok(original, `Questão canônica ausente: ${id}`);
+  const effectiveOverride = applyContentEditorialRestoration("manobrabilidade", original);
+  const originalState = questionQualityState(original);
+  if (!originalState.active) {
+    assert.ok(!servedIds.has(id), `Questão inativa/quarentenada foi reativada: ${id}`);
+    assert.deepEqual(questionQualityState(effectiveOverride), originalState, `Política de atividade/quarentena alterada: ${id}`);
+    continue;
+  }
+  const q = served.find(item => item.id === id);
+  assert.ok(q, `Questão ativa ausente da camada servida: ${id}`);
   assert.equal(q.correct_answer, key, `Gabarito alterado: ${id}`);
   const auditEvidence = authored.get(id).provenance?.source_audit;
   if (q.correct_answer !== original.correct_answer) {
@@ -159,7 +168,6 @@ for (const [id,key,workId,chapterId] of expected) {
   // Compare against the actual layered editorial result. A later metadata-only
   // pack may omit text fields while an earlier content pack supplies them;
   // the last raw pack object is not the effective override.
-  const effectiveOverride = applyContentEditorialRestoration("manobrabilidade", original);
   assert.ok(authoredOverride, `Registro de auditoria ausente: ${id}`);
   assert.equal(q.question, effectiveOverride.question, `Enunciado servido diverge da restauração editorial efetiva: ${id}`);
   assert.deepEqual(q.options, effectiveOverride.options, `Alternativas servidas divergem da restauração editorial efetiva: ${id}`);
@@ -182,7 +190,6 @@ for (const [id,key,workId,chapterId] of expected) {
   if (workId === "msc137") assert.equal(q.source.edition, "Resolution MSC.137(76), adopted 4 December 2002");
   assert.ok(q.provenance?.method === "individual-source-audit" || q.provenance?.audit_method === "individual-source-audit", `Proveniência de auditoria individual ausente: ${id}`);
   assert.ok(["PSCPP-MAN-140","PSCPP-MAN-141","PSCPP-MAN-142","PSCPP-MAN-143","PSCPP-MAN-144","PSCPP-MAN-145","PSCPP-MAN-146","PSCPP-MAN-147","PSCPP-MAN-148","PSCPP-MAN-149","PSCPP-MAN-150","PSCPP-MAN-151","PSCPP-MAN-152","PSCPP-MAN-163","PSCPP-MAN-164","PSCPP-MAN-165","PSCPP-MAN-166"].includes(q.provenance?.source_audit?.audit_id), `Auditoria ausente: ${id}`);
-  const originalState = questionQualityState(original);
   if (originalState.reason?.startsWith("legacy-generator:")) {
     assert.equal(q.provenance?.quality_quarantine_method, original.provenance?.method, `Marcador de quarentena legado não preservado: ${id}`);
   }
