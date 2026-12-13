@@ -18,6 +18,7 @@ import auditLote163 from "../data/question-restorations/manobrabilidade-audit-lo
 import auditLote164 from "../data/question-restorations/manobrabilidade-audit-lote-164.json";
 import auditLote165 from "../data/question-restorations/manobrabilidade-audit-lote-165.json";
 import auditLote166 from "../data/question-restorations/manobrabilidade-audit-lote-166.json";
+import auditLote167 from "../data/question-restorations/manobrabilidade-audit-lote-167.json";
 import { collectActiveQuestionBanks } from "../lib/question-banks-source.js";
 import { buildQuestionFilterFacets, questionMatchesFilters, questionTaxonomy } from "../lib/question-filters.js";
 import { questionQualityState } from "../lib/question-quality-policy.js";
@@ -63,6 +64,10 @@ const expected = [
   ["MAN-1700","E","a601","a601::s1"],
   ["MAN-1701","A","a601","a601::s1"],
   ["MAN-1702","B","msc1228","msc1228::s3"],
+  ["MAN-1703","C","larsson-resistance","larsson-resistance::ch4"],
+  ["MAN-1704","D","larsson-resistance","larsson-resistance::ch6"],
+  ["MAN-1705","E","larsson-resistance","larsson-resistance::ch5"],
+  ["MAN-1706","A","larsson-resistance","larsson-resistance::ch3"],
   ["MAN-1713","C","pna-v2","pna-v2::ch6-s2"],
   ["MAN-1714","D","pna-v2","pna-v2::ch6-s2"],
   ["MAN-1715","E","pna-v2","pna-v2::ch6-s2"],
@@ -83,7 +88,7 @@ const expected = [
   ["MAN-1686","A","msc137","msc137::annex6"],
 ];
 const ids = new Set(expected.map(([id]) => id));
-const authored = new Map([...auditLote.questions, ...auditLote141.questions, ...auditLote142.questions, ...auditLote143.questions, ...auditLote144.questions, ...auditLote145.questions, ...auditLote146.questions, ...auditLote147.questions, ...auditLote148.questions, ...auditLote149.questions, ...auditLote150.questions, ...auditLote151.questions, ...auditLote152.questions, ...auditLote163.questions, ...auditLote164.questions, ...auditLote165.questions, ...auditLote166.questions].map(q => [q.id,q]));
+const authored = new Map([...auditLote.questions, ...auditLote141.questions, ...auditLote142.questions, ...auditLote143.questions, ...auditLote144.questions, ...auditLote145.questions, ...auditLote146.questions, ...auditLote147.questions, ...auditLote148.questions, ...auditLote149.questions, ...auditLote150.questions, ...auditLote151.questions, ...auditLote152.questions, ...auditLote163.questions, ...auditLote164.questions, ...auditLote165.questions, ...auditLote166.questions, ...auditLote167.questions].map(q => [q.id,q]));
 const active = collectActiveQuestionBanks().manobrabilidade;
 assert.ok(active, "Banco Manobrabilidade não foi montado");
 const served = active.questions.filter(q => ids.has(q.id));
@@ -189,7 +194,7 @@ for (const [id,key,workId,chapterId] of expected) {
   if (workId === "pna-v2") assert.equal(q.source.edition, "Second Revision, 1988");
   if (workId === "msc137") assert.equal(q.source.edition, "Resolution MSC.137(76), adopted 4 December 2002");
   assert.ok(q.provenance?.method === "individual-source-audit" || q.provenance?.audit_method === "individual-source-audit", `Proveniência de auditoria individual ausente: ${id}`);
-  assert.ok(["PSCPP-MAN-140","PSCPP-MAN-141","PSCPP-MAN-142","PSCPP-MAN-143","PSCPP-MAN-144","PSCPP-MAN-145","PSCPP-MAN-146","PSCPP-MAN-147","PSCPP-MAN-148","PSCPP-MAN-149","PSCPP-MAN-150","PSCPP-MAN-151","PSCPP-MAN-152","PSCPP-MAN-163","PSCPP-MAN-164","PSCPP-MAN-165","PSCPP-MAN-166"].includes(q.provenance?.source_audit?.audit_id), `Auditoria ausente: ${id}`);
+  assert.ok(["PSCPP-MAN-140","PSCPP-MAN-141","PSCPP-MAN-142","PSCPP-MAN-143","PSCPP-MAN-144","PSCPP-MAN-145","PSCPP-MAN-146","PSCPP-MAN-147","PSCPP-MAN-148","PSCPP-MAN-149","PSCPP-MAN-150","PSCPP-MAN-151","PSCPP-MAN-152","PSCPP-MAN-163","PSCPP-MAN-164","PSCPP-MAN-165","PSCPP-MAN-166","PSCPP-MAN-167"].includes(q.provenance?.source_audit?.audit_id), `Auditoria ausente: ${id}`);
   if (originalState.reason?.startsWith("legacy-generator:")) {
     assert.equal(q.provenance?.quality_quarantine_method, original.provenance?.method, `Marcador de quarentena legado não preservado: ${id}`);
   }
