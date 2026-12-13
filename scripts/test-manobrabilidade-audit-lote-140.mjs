@@ -155,9 +155,13 @@ for (const [id,key,workId,chapterId] of expected) {
     assert.equal(auditEvidence.answer_key_before, original.correct_answer, `Gabarito anterior não corresponde ao canônico: ${id}`);
     assert.equal(auditEvidence.answer_key_after, q.correct_answer, `Gabarito revisado não corresponde ao servido: ${id}`);
   }
-  assert.equal(q.question, authored.get(id).question, `Enunciado servido diverge do override: ${id}`);
-  assert.deepEqual(q.options, authored.get(id).options, `Alternativas servidas divergem do override: ${id}`);
-  assert.equal(q.explanation, authored.get(id).explanation, `Justificativa servida diverge do override: ${id}`);
+  const authoredOverride = authored.get(id);
+  // Some packs intentionally carry metadata-only corrections. In that case,
+  // the content remains inherited from the canonical record; compare the
+  // effective merged question rather than treating omitted fields as undefined.
+  assert.equal(q.question, authoredOverride.question ?? original.question, `Enunciado servido diverge do override efetivo: ${id}`);
+  assert.deepEqual(q.options, authoredOverride.options ?? original.options, `Alternativas servidas divergem do override efetivo: ${id}`);
+  assert.equal(q.explanation, authoredOverride.explanation ?? original.explanation, `Justificativa servida diverge do override efetivo: ${id}`);
   assert.equal(q.module, original.module, `Módulo alterado: ${id}`);
   assert.equal(q.topic_code, original.topic_code, `topic_code alterado: ${id}`);
   assert.equal(q.taxonomy.topic_id, q.tracking.topic.id, `topic_id diverge do tracking: ${id}`);
