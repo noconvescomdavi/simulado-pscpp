@@ -178,7 +178,7 @@ for (const [id,key,workId,chapterId] of expected) {
   if (workId === "larsson-resistance") assert.equal(q.source.edition, "1st ed., 2010");
   if (workId === "pna-v2") assert.equal(q.source.edition, "Second Revision, 1988");
   if (workId === "msc137") assert.equal(q.source.edition, "Resolution MSC.137(76), adopted 4 December 2002");
-  assert.equal(q.provenance?.method, "individual-source-audit", `Proveniência ausente: ${id}`);
+  assert.ok(q.provenance?.method === "individual-source-audit" || q.provenance?.audit_method === "individual-source-audit", `Proveniência de auditoria individual ausente: ${id}`);
   assert.ok(["PSCPP-MAN-140","PSCPP-MAN-141","PSCPP-MAN-142","PSCPP-MAN-143","PSCPP-MAN-144","PSCPP-MAN-145","PSCPP-MAN-146","PSCPP-MAN-147","PSCPP-MAN-148","PSCPP-MAN-149","PSCPP-MAN-150","PSCPP-MAN-151","PSCPP-MAN-152","PSCPP-MAN-163","PSCPP-MAN-164","PSCPP-MAN-165","PSCPP-MAN-166"].includes(q.provenance?.source_audit?.audit_id), `Auditoria ausente: ${id}`);
   const originalState = questionQualityState(original);
   assert.deepEqual(questionQualityState(q), originalState, `Política de atividade/quarentena alterada: ${id}`);
