@@ -156,12 +156,14 @@ for (const [id,key,workId,chapterId] of expected) {
     assert.equal(auditEvidence.answer_key_after, q.correct_answer, `Gabarito revisado não corresponde ao servido: ${id}`);
   }
   const authoredOverride = authored.get(id);
-  // Some packs intentionally carry metadata-only corrections. In that case,
-  // the content remains inherited from the canonical record; compare the
-  // effective merged question rather than treating omitted fields as undefined.
-  assert.equal(q.question, authoredOverride.question ?? original.question, `Enunciado servido diverge do override efetivo: ${id}`);
-  assert.deepEqual(q.options, authoredOverride.options ?? original.options, `Alternativas servidas divergem do override efetivo: ${id}`);
-  assert.equal(q.explanation, authoredOverride.explanation ?? original.explanation, `Justificativa servida diverge do override efetivo: ${id}`);
+  // Compare against the actual layered editorial result. A later metadata-only
+  // pack may omit text fields while an earlier content pack supplies them;
+  // the last raw pack object is not the effective override.
+  const effectiveOverride = applyContentEditorialRestoration("manobrabilidade", original);
+  assert.ok(authoredOverride, `Registro de auditoria ausente: ${id}`);
+  assert.equal(q.question, effectiveOverride.question, `Enunciado servido diverge da restauração editorial efetiva: ${id}`);
+  assert.deepEqual(q.options, effectiveOverride.options, `Alternativas servidas divergem da restauração editorial efetiva: ${id}`);
+  assert.equal(q.explanation, effectiveOverride.explanation, `Justificativa servida diverge da restauração editorial efetiva: ${id}`);
   assert.equal(q.module, original.module, `Módulo alterado: ${id}`);
   assert.equal(q.topic_code, original.topic_code, `topic_code alterado: ${id}`);
   assert.equal(q.taxonomy.topic_id, q.tracking.topic.id, `topic_id diverge do tracking: ${id}`);
