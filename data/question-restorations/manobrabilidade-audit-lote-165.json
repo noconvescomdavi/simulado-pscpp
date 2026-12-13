@@ -336,27 +336,27 @@
       "options": [
         {
           "key": "A",
-          "text": "0,68 — produto da eficiência do casco, da eficiência rotativa relativa e da eficiência do propulsor em águas abertas."
+          "text": "0,68"
         },
         {
           "key": "B",
-          "text": "0,52 (52%), resultado de multiplicar apenas ηR por ηO e omitir a eficiência do casco."
+          "text": "0,52"
         },
         {
           "key": "C",
-          "text": "0,65 (65%), igual à eficiência do propulsor em águas abertas, sem considerar as interações com o casco."
+          "text": "0,65"
         },
         {
           "key": "D",
-          "text": "0,80 (80%), igual ao fator de dedução de empuxo (1 − t), sem considerar a esteira e as demais eficiências."
+          "text": "0,80"
         },
         {
           "key": "E",
-          "text": "0,98 (98%), igual à eficiência rotativa relativa, sem considerar o casco e o propulsor em águas abertas."
+          "text": "0,98"
         }
       ],
       "correct_answer": "A",
-      "explanation": "A eficiência do casco é ηH = (1 − t)/(1 − w) = 0,80/0,75 ≈ 1,0667. O coeficiente quase propulsivo é QPC = ηH × ηR × ηO ≈ 1,0667 × 0,98 × 0,65 ≈ 0,6795, ou aproximadamente 0,68. O cálculo que omite ηH, utiliza somente ηO, utiliza apenas (1 − t) ou considera apenas ηR não representa o produto definido. A eficiência do casco pode superar 1 em razão da relação entre esteira e dedução de empuxo; isso não implica que o coeficiente quase propulsivo total ultrapasse 1.",
+      "explanation": "A eficiência do casco é ηH = (1 − t)/(1 − w) = 0,80/0,75 ≈ 1,0667. Assim, QPC = ηH × ηR × ηO ≈ 1,0667 × 0,98 × 0,65 ≈ 0,6795, ou 0,68. Os demais valores correspondem a cálculos parciais: 0,52 = (1 − t) × ηO; 0,65 = ηO isoladamente; 0,80 = (1 − t); e 0,98 = ηR. A eficiência do casco pode superar 1 por causa da relação entre esteira e dedução de empuxo, sem que isso implique coeficiente quase propulsivo total superior a 1.",
       "source": {
         "author": "LEWIS, Edward V.",
         "title": "Principles of Naval Architecture, Volume II",
