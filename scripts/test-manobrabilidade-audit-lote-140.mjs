@@ -181,6 +181,9 @@ for (const [id,key,workId,chapterId] of expected) {
   assert.ok(q.provenance?.method === "individual-source-audit" || q.provenance?.audit_method === "individual-source-audit", `Proveniência de auditoria individual ausente: ${id}`);
   assert.ok(["PSCPP-MAN-140","PSCPP-MAN-141","PSCPP-MAN-142","PSCPP-MAN-143","PSCPP-MAN-144","PSCPP-MAN-145","PSCPP-MAN-146","PSCPP-MAN-147","PSCPP-MAN-148","PSCPP-MAN-149","PSCPP-MAN-150","PSCPP-MAN-151","PSCPP-MAN-152","PSCPP-MAN-163","PSCPP-MAN-164","PSCPP-MAN-165","PSCPP-MAN-166"].includes(q.provenance?.source_audit?.audit_id), `Auditoria ausente: ${id}`);
   const originalState = questionQualityState(original);
+  if (originalState.reason?.startsWith("legacy-generator:")) {
+    assert.equal(q.provenance?.quality_quarantine_method, original.provenance?.method, `Marcador de quarentena legado não preservado: ${id}`);
+  }
   assert.deepEqual(questionQualityState(q), originalState, `Política de atividade/quarentena alterada: ${id}`);
   if (originalState.active) {
     assert.ok(active.questions.some(item => item.id === id), `Questão originalmente ativa deixou de ser servida: ${id}`);
