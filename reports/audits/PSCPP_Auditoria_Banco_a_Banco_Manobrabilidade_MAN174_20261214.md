@@ -20,7 +20,7 @@ https://navcen.uscg.gov/sites/default/files/pdf/marcomms/imo/msc_resolutions/Res
 - §5.3.3.1.3, document page 5 / PDF p.6, estabelece (5 + 1/2(L/V)) graus para 10 s ≤ L/V < 30 s.
 
 ## Fonte primária — PNA III
-Lewis (ed.), *Principles of Naval Architecture*, Volume III, Second Revision, First Printing, November 1989. PDF da Biblioteca: `file_00000000cc94820e96e089a66666040b`, Library ID `libfile_a1e618858e888191ad2c56aa36d4ad01`.
+Lewis (ed.), *Principles of Naval Architecture*, Volume III, Second Revision, first printing November 1989. PDF da Biblioteca: `file_00000000cc94820e96e089a66666040b`, Library ID `libfile_a1e618858e888191ad2c56aa36d4ad01`.
 - Chapter IX §4.1, printed p.199 / PDF p.208: solução linear (13); quando ambos os índices de estabilidade são negativos, v' e r' tendem a zero com o tempo e o navio retoma uma trajetória retilínea em nova direção.
 - §4.2, printed pp.200–201 / PDF pp.209–210: critério de estabilidade e sinais de B/A e C/A.
 
