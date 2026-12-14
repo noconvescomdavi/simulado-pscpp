@@ -175,6 +175,7 @@ assert.equal(servedIds.has("MAN-1666"), questionQualityState(corrected1666).acti
   "MAN-1666 deve respeitar a política de qualidade: não servir se permanecer inelegível");
 const expectedActive = expected.filter(([id]) => questionQualityState(canonical.questions.find(q => q.id === id)).active);
 const missingServedIds = expectedActive.map(([id]) => id).filter(id => !servedIds.has(id));
+for (const id of ["MAN-1683","MAN-1684","MAN-1685","MAN-1686"]) { const original = canonical.questions.find(q=>q.id===id); const effective = applyContentEditorialRestoration("manobrabilidade", original); console.log("Lote175 quality diagnostic", id, questionQualityState(original), questionQualityState(effective), effective?.taxonomy, effective?.source?.locator); }
 const duplicateServedIds = [...servedIds].filter(id => served.filter(q => q.id === id).length > 1);
 const diagnosticId = "MAN-1654";
 const diagnosticCanonical = canonical.questions.find(q => q.id === diagnosticId);
