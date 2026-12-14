@@ -285,4 +285,4 @@ if (questionQualityState(corrected1721).active) {
   assert.ok(!active.questions.some(q => q.id === "MAN-1721"), "MAN-1721 inativa/quarentenada foi reativada");
 }
 
-console.log("Lotes auditados: 63 questões ativas; IDs/gabaritos/módulos/tópicos preservados; fontes, taxonomia, localizadores e filtros servidos; sem duplicidade exata de enunciado.");
+console.log("Lotes auditados: 79 questões ativas; IDs/gabaritos/módulos/tópicos preservados; fontes, taxonomia, localizadores e filtros servidos; sem duplicidade exata de enunciado.");
