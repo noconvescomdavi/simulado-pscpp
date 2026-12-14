@@ -339,7 +339,7 @@ console.log("Lotes auditados: 79 questões ativas; IDs/gabaritos/módulos/tópic
 
 const batch174Pages = {
   "MAN-1680": ["3–4","4–5","Annex 6, §4.2.6 — 10°/10° zig-zag test"],
-  "MAN-1682": ["199–201","208–210","Chapter IX, §§4.1–4.2 — Analysis of Coursekeeping and Controls-Fixed Stability"],
+  "MAN-1682": ["199–201","208–210","Chapter IX, §§4.1–4.2 — Analysis of Course Keeping and Controls-fixed Stability"],
 };
 for (const [id, [printedPage, pdfPage, locator]] of Object.entries(batch174Pages)) {
   const original = canonical.questions.find(q => q.id === id);
