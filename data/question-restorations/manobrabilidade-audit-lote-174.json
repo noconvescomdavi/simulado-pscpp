@@ -1,0 +1,466 @@
+{
+  "audit": {
+    "audit_id": "PSCPP-MAN-174",
+    "batch": "Manobrabilidade — revisão individual MAN-1680–MAN-1682; MAN-1679 mantida pendente por duplicidade candidata",
+    "reviewed_on": "2026-12-14",
+    "baseline_main_sha": "b3db0c3ddda46c7deb87ae239a0ef33f848c8341",
+    "canonical_bank_path": "data/questions/manobrabilidade.json",
+    "canonical_bank_blob_sha": "7d91a960b5901e1595e723d0382ddd3693616a62",
+    "canonical_record_count": 4089,
+    "runtime_source_path": "lib/question-banks-source.js",
+    "restoration_loader_path": "lib/question-restorations.js",
+    "catalog_path": "data/study/bibliography.js",
+    "taxonomy_path": "scripts/taxonomy-maps/manobrabilidade.mjs",
+    "separate_pscpp_bank": "not modified",
+    "reviewed_ids": [
+      "MAN-1680",
+      "MAN-1681",
+      "MAN-1682"
+    ],
+    "pending_ids": [
+      "MAN-1679"
+    ],
+    "pending_reason": "MAN-1679 apresenta sobreposição semântica/estrutural com MAN-750, MAN-753, MAN-807 e MAN-813; além disso, MAN-1678 já cobre diretamente a definição de advance. A redação atual mistura cinco subtemas em um item de assinale a incorreta. Mantido sem alteração até definir objetivo de aprendizagem não redundante; nenhuma questão foi desativada ou reativada.",
+    "answer_keys_preserved": true,
+    "primary_sources": [
+      {
+        "title": "IMO Resolution MSC.137(76) — Standards for Ship Manoeuvrability",
+        "author": "International Maritime Organization",
+        "edition": "Adopted 4 December 2002",
+        "drive_file_id": "1rP2AhivTqpSnufo_W3DhvYF1A4B4wWZr",
+        "drive_url": "https://drive.google.com/file/d/1rP2AhivTqpSnufo_W3DhvYF1A4B4wWZr/view",
+        "official_url": "https://navcen.uscg.gov/sites/default/files/pdf/marcomms/imo/msc_resolutions/Resolution%20MSC.137%2876%29.pdf",
+        "checked": "Annex 6 §§4.2.5–4.2.7 and 5.3.3; document pages 3–5 / PDF pages 4–6."
+      },
+      {
+        "title": "Principles of Naval Architecture, Volume III",
+        "author": "Edward V. Lewis (editor)",
+        "edition": "Second Revision, First Printing, November 1989",
+        "file_id": "file_00000000cc94820e96e089a66666040b",
+        "library_file_id": "libfile_a1e618858e888191ad2c56aa36d4ad01",
+        "filename": "Lewis E.V. Principles of Naval Architecture Second Revision. Volume III, 1988.pdf",
+        "checked": "Chapter IX §§4.1–4.2, printed pp.199–201 / PDF pp.208–210."
+      }
+    ],
+    "decisions": [
+      "MAN-1680: reconstruído como aplicação da sequência do segundo execute no ensaio 10°/10°; gabarito E preservado; localizador reduzido a Annex 6 §4.2.6.",
+      "MAN-1681: reconstruído como cálculo do limite do primeiro overshoot para L=180 m e V=12 m/s; L/V=15 s; limite = 5 + 0,5×15 = 12,5°; gabarito A preservado; referência §5.3.3.1.3.",
+      "MAN-1682: fonte canônica estava incorretamente atribuída à MSC.137(76), que não define estabilidade direcional. Reclassificado para Lewis PNA Volume III Chapter IX §§4.1–4.2; gabarito B preservado; topic_id original mantido para não quebrar identidade histórica.",
+      "MAN-1679: não alterado; risco de duplicidade com MAN-750/MAN-753/MAN-807/MAN-813 e redundância de conceito com MAN-1678 documentados."
+    ],
+    "answer_key_changes": [],
+    "preserved_invariants": [
+      "IDs de questão preservados",
+      "Gabaritos E/A/B preservados",
+      "module, topic_code, difficulty, style, topic_id e tracking.topic.id preservados",
+      "Estado de atividade/quarentena herdado do canônico",
+      "Banco canônico não alterado",
+      "Banco separado do Simulado PSCPP não alterado",
+      "Histórico de alunos não alterado",
+      "Neon não utilizado"
+    ]
+  },
+  "questions": [
+    {
+      "id": "MAN-1680",
+      "subject": "Manobrabilidade do Navio",
+      "module": "4. Controlabilidade e padrões de manobrabilidade",
+      "topic_code": "4.32",
+      "topic": "Zigue-zague",
+      "difficulty": "Difícil",
+      "style": "Situacional",
+      "question": "No ensaio 10°/10° de zigue-zague da Resolução MSC.137(76), qual ação caracteriza o segundo execute?",
+      "options": [
+        {
+          "key": "A",
+          "text": "Após aproximação estável, aplicar 10° de leme e mantê-lo nesse bordo mesmo depois de a proa variar 10° em relação ao rumo original."
+        },
+        {
+          "key": "B",
+          "text": "Aplicar 20° de leme e inverter quando a proa variar 20° em relação ao rumo original."
+        },
+        {
+          "key": "C",
+          "text": "Inverter o leme somente depois de a proa completar 90° de alteração em relação ao rumo original."
+        },
+        {
+          "key": "D",
+          "text": "Manter o leme a meio durante todo o ensaio, registrando apenas a trajetória do navio."
+        },
+        {
+          "key": "E",
+          "text": "Depois da aproximação estável com taxa de guinada zero e da primeira aplicação de 10° de leme, inverter para 10° no bordo oposto quando a proa atingir 10° de desvio em relação ao rumo original."
+        }
+      ],
+      "correct_answer": "E",
+      "explanation": "E é a correta: no teste 10°/10°, após aproximação estável com taxa de guinada zero, aplica-se 10° de leme (primeiro execute); quando a proa se afasta 10° do rumo original, o leme é invertido para 10° no bordo oposto (segundo execute). A descreve a não inversão do leme. B confunde o ensaio 10°/10° com 20°/20°. C usa 90°, próprio de uma referência da curva de giro, não do zigue-zague. D contradiz o procedimento de alternância do leme. Fonte: MSC.137(76), Annex 6, §4.2.6.",
+      "source": {
+        "author": "INTERNATIONAL MARITIME ORGANIZATION (IMO)",
+        "title": "Standards for Ship Manoeuvrability",
+        "edition": "Resolution MSC.137(76), adopted 4 December 2002",
+        "locator": "Annex 6, §4.2.6 — 10°/10° zig-zag test",
+        "detail_locator": "§4.2.6, itens .1–.3: aproximação estável, primeiro execute, segundo execute e terceiro execute",
+        "printed_page": "3–4",
+        "pdf_page": "4–5",
+        "drive_file_id": "1rP2AhivTqpSnufo_W3DhvYF1A4B4wWZr",
+        "drive_url": "https://drive.google.com/file/d/1rP2AhivTqpSnufo_W3DhvYF1A4B4wWZr/view",
+        "official_url": "https://navcen.uscg.gov/sites/default/files/pdf/marcomms/imo/msc_resolutions/Resolution%20MSC.137%2876%29.pdf"
+      },
+      "tags": [
+        "Controlabilidade e padrões de manobrabilidade",
+        "Zigue-zague",
+        "zigue-zague",
+        "manobrabilidade",
+        "msc137",
+        "msc137::annex6"
+      ],
+      "taxonomy": {
+        "subject_id": "I",
+        "subject_slug": "manobrabilidade",
+        "bibliography_id": "msc137",
+        "chapter_id": "msc137::annex6",
+        "topic_id": "I-msc137-annex6-4-32-zigue-zague",
+        "subtopic_id": null
+      },
+      "tracking": {
+        "subject_slug": "manobrabilidade",
+        "work": {
+          "id": "msc137",
+          "title": "IMO Resolution MSC.137(76) — Standards for Ship Manoeuvrability",
+          "author": "INTERNATIONAL MARITIME ORGANIZATION (IMO)"
+        },
+        "chapter": {
+          "id": "msc137::annex6",
+          "number": "annex6",
+          "title": "Annex 6 — Standards for Ship Manoeuvrability",
+          "label": "Annex 6 — Standards for Ship Manoeuvrability"
+        },
+        "section": "Annex 6, §4.2.6 — 10°/10° zig-zag test",
+        "module": "4. Controlabilidade e padrões de manobrabilidade",
+        "topic": {
+          "id": "I-msc137-annex6-4-32-zigue-zague",
+          "title": "Zigue-zague"
+        }
+      },
+      "provenance": {
+        "method": "individual-source-audit",
+        "source_audit": {
+          "audit_id": "PSCPP-MAN-174",
+          "reviewed_on": "2026-12-14",
+          "baseline_main_sha": "b3db0c3ddda46c7deb87ae239a0ef33f848c8341",
+          "canonical_bank_path": "data/questions/manobrabilidade.json",
+          "canonical_bank_blob_sha": "7d91a960b5901e1595e723d0382ddd3693616a62",
+          "primary_source": {
+            "title": "IMO Resolution MSC.137(76)",
+            "edition": "adopted 4 Dec 2002",
+            "drive_file_id": "1rP2AhivTqpSnufo_W3DhvYF1A4B4wWZr",
+            "official_url": "https://navcen.uscg.gov/sites/default/files/pdf/marcomms/imo/msc_resolutions/Resolution%20MSC.137%2876%29.pdf",
+            "locator": "Annex 6 §4.2.6, printed pp.3–4 / PDF pp.4–5"
+          },
+          "fields_reviewed": [
+            "enunciado",
+            "alternativas A–E",
+            "gabarito",
+            "justificativa",
+            "obra",
+            "edição",
+            "capítulo",
+            "seção",
+            "página impressa",
+            "página PDF",
+            "taxonomia",
+            "catálogo",
+            "serving",
+            "filtros",
+            "resposta única",
+            "duplicidade"
+          ],
+          "source_evidence": "A resolução determina aproximação estável com taxa de guinada zero; primeiro execute com 10° para um bordo; ao atingir 10° de desvio de proa, inverte-se para 10° no bordo oposto; a sequência continua no terceiro execute.",
+          "related_ids_checked": [
+            "MAN-807",
+            "MAN-1679"
+          ],
+          "answer_key_before": "E",
+          "answer_key_after": "E",
+          "answer_key_changed": false,
+          "result": "individually-reviewed-and-corrected",
+          "student_history_identity_preserved": true,
+          "catalog_page_check": {
+            "catalog_path": "data/study/bibliography.js",
+            "catalog_entry": "msc137",
+            "status": "matched",
+            "note": "MSC.137(76) Annex 6 is present in the bibliography catalog; section and page references checked against the official resolution."
+          }
+        }
+      }
+    },
+    {
+      "id": "MAN-1681",
+      "subject": "Manobrabilidade do Navio",
+      "module": "4. Controlabilidade e padrões de manobrabilidade",
+      "topic_code": "4.33",
+      "topic": "Primeiro sobressinal",
+      "difficulty": "Fácil",
+      "style": "Situacional",
+      "question": "Em um ensaio 10°/10° de zigue-zague, um navio tem comprimento L = 180 m e velocidade de teste V = 12 m/s. Qual é o limite máximo do primeiro ângulo de overshoot previsto pela MSC.137(76)?",
+      "options": [
+        {
+          "key": "A",
+          "text": "12,5°."
+        },
+        {
+          "key": "B",
+          "text": "10°."
+        },
+        {
+          "key": "C",
+          "text": "15°."
+        },
+        {
+          "key": "D",
+          "text": "17,5°."
+        },
+        {
+          "key": "E",
+          "text": "20°."
+        }
+      ],
+      "correct_answer": "A",
+      "explanation": "Calcula-se L/V = 180/12 = 15 s. Como 10 s ≤ L/V < 30 s, aplica-se o critério da MSC.137(76), Annex 6, §5.3.3.1.3: primeiro overshoot máximo = 5 + 0,5(L/V) = 5 + 7,5 = 12,5°. B e E são limites das faixas abaixo de 10 s e a partir de 30 s, respectivamente. C e D não resultam da expressão normativa para L/V = 15 s.",
+      "source": {
+        "author": "INTERNATIONAL MARITIME ORGANIZATION (IMO)",
+        "title": "Standards for Ship Manoeuvrability",
+        "edition": "Resolution MSC.137(76), adopted 4 December 2002",
+        "locator": "Annex 6, §5.3.3.1.3 — first overshoot angle in the 10°/10° zig-zag test",
+        "detail_locator": "§5.3.3.1.3 — (5 + 1/2(L/V)) degrees for 10 s ≤ L/V < 30 s",
+        "printed_page": "5",
+        "pdf_page": "6",
+        "drive_file_id": "1rP2AhivTqpSnufo_W3DhvYF1A4B4wWZr",
+        "drive_url": "https://drive.google.com/file/d/1rP2AhivTqpSnufo_W3DhvYF1A4B4wWZr/view",
+        "official_url": "https://navcen.uscg.gov/sites/default/files/pdf/marcomms/imo/msc_resolutions/Resolution%20MSC.137%2876%29.pdf"
+      },
+      "tags": [
+        "Controlabilidade e padrões de manobrabilidade",
+        "Primeiro sobressinal",
+        "primeiro sobressinal",
+        "manobrabilidade",
+        "msc137",
+        "msc137::annex6",
+        "primeiro-sobressinal"
+      ],
+      "taxonomy": {
+        "subject_id": "I",
+        "subject_slug": "manobrabilidade",
+        "bibliography_id": "msc137",
+        "chapter_id": "msc137::annex6",
+        "topic_id": "I-msc137-annex6-4-33-primeiro-sobressinal",
+        "subtopic_id": null
+      },
+      "tracking": {
+        "subject_slug": "manobrabilidade",
+        "work": {
+          "id": "msc137",
+          "title": "IMO Resolution MSC.137(76) — Standards for Ship Manoeuvrability",
+          "author": "INTERNATIONAL MARITIME ORGANIZATION (IMO)"
+        },
+        "chapter": {
+          "id": "msc137::annex6",
+          "number": "annex6",
+          "title": "Annex 6 — Standards for Ship Manoeuvrability",
+          "label": "Annex 6 — Standards for Ship Manoeuvrability"
+        },
+        "section": "Annex 6, §5.3.3.1.3 — first overshoot angle",
+        "module": "4. Controlabilidade e padrões de manobrabilidade",
+        "topic": {
+          "id": "I-msc137-annex6-4-33-primeiro-sobressinal",
+          "title": "Primeiro sobressinal"
+        }
+      },
+      "provenance": {
+        "method": "individual-source-audit",
+        "source_audit": {
+          "audit_id": "PSCPP-MAN-174",
+          "reviewed_on": "2026-12-14",
+          "baseline_main_sha": "b3db0c3ddda46c7deb87ae239a0ef33f848c8341",
+          "canonical_bank_path": "data/questions/manobrabilidade.json",
+          "canonical_bank_blob_sha": "7d91a960b5901e1595e723d0382ddd3693616a62",
+          "primary_source": {
+            "title": "IMO Resolution MSC.137(76)",
+            "edition": "adopted 4 Dec 2002",
+            "drive_file_id": "1rP2AhivTqpSnufo_W3DhvYF1A4B4wWZr",
+            "official_url": "https://navcen.uscg.gov/sites/default/files/pdf/marcomms/imo/msc_resolutions/Resolution%20MSC.137%2876%29.pdf",
+            "locator": "Annex 6 §5.3.3.1.3, printed p.5 / PDF p.6"
+          },
+          "fields_reviewed": [
+            "enunciado",
+            "alternativas A–E",
+            "gabarito",
+            "justificativa",
+            "obra",
+            "edição",
+            "capítulo",
+            "seção",
+            "página impressa",
+            "página PDF",
+            "taxonomia",
+            "catálogo",
+            "serving",
+            "filtros",
+            "resposta única",
+            "duplicidade"
+          ],
+          "source_evidence": "Para L/V=15 s, a faixa intermediária 10–30 s exige (5 + 1/2(L/V))°, resultando em 12,5°.",
+          "related_ids_checked": [
+            "MAN-708",
+            "MAN-753",
+            "MAN-813"
+          ],
+          "answer_key_before": "A",
+          "answer_key_after": "A",
+          "answer_key_changed": false,
+          "result": "individually-reviewed-and-corrected",
+          "student_history_identity_preserved": true,
+          "catalog_page_check": {
+            "catalog_path": "data/study/bibliography.js",
+            "catalog_entry": "msc137",
+            "status": "matched",
+            "note": "MSC.137(76) Annex 6 is present in the bibliography catalog; section and page references checked against the official resolution."
+          }
+        }
+      }
+    },
+    {
+      "id": "MAN-1682",
+      "subject": "Manobrabilidade do Navio",
+      "module": "4. Controlabilidade e padrões de manobrabilidade",
+      "topic_code": "4.34",
+      "topic": "Estabilidade direcional",
+      "difficulty": "Médio",
+      "style": "Situacional",
+      "question": "Na análise linear da estabilidade direcional com controles fixos, qual resposta caracteriza um navio estável após uma pequena perturbação em movimento retilíneo?",
+      "options": [
+        {
+          "key": "A",
+          "text": "Se qualquer índice de estabilidade for positivo, as velocidades lateral e angular de guinada necessariamente decaem a zero."
+        },
+        {
+          "key": "B",
+          "text": "Quando os dois índices de estabilidade são negativos, as componentes de velocidade lateral e de guinada decaem com o tempo, e o navio retoma uma trajetória retilínea em nova direção."
+        },
+        {
+          "key": "C",
+          "text": "O navio somente é estável se mantiver o leme permanentemente defletido para sustentar uma curva de raio constante."
+        },
+        {
+          "key": "D",
+          "text": "Estabilidade direcional é sinônimo de estabilidade transversal intacta e é determinada pelo valor de GM."
+        },
+        {
+          "key": "E",
+          "text": "A estabilidade direcional depende exclusivamente da rotação do propulsor e não das derivadas hidrodinâmicas de sway e yaw."
+        }
+      ],
+      "correct_answer": "B",
+      "explanation": "B é a correta: Lewis apresenta as soluções das equações lineares de sway e yaw; quando ambos os índices de estabilidade são negativos, as componentes v' e r' tendem a zero com o tempo e o navio retoma uma trajetória retilínea em nova direção. A inverte a condição: índice positivo implica crescimento da resposta. C descreve uma manobra controlada, não estabilidade com controles fixos. D confunde estabilidade direcional no plano horizontal com estabilidade transversal intacta. E ignora que os índices são obtidos das equações e derivadas hidrodinâmicas de sway e yaw. Fonte: PNA Volume III, Chapter IX, §§4.1–4.2, pp. impressas 199–201.",
+      "source": {
+        "author": "LEWIS, Edward V. (ed.)",
+        "title": "Principles of Naval Architecture, Volume III",
+        "edition": "Second Revision, First Printing, November 1989",
+        "locator": "Chapter IX, §§4.1–4.2 — Analysis of Coursekeeping and Controls-Fixed Stability",
+        "detail_locator": "§4.1, solução (13): ambos os índices negativos implicam decaimento de v' e r' e retorno a uma nova trajetória retilínea; §4.2, critério de estabilidade",
+        "printed_page": "199–201",
+        "pdf_page": "208–210",
+        "file_id": "file_00000000cc94820e96e089a66666040b",
+        "library_file_id": "libfile_a1e618858e888191ad2c56aa36d4ad01"
+      },
+      "tags": [
+        "Controlabilidade e padrões de manobrabilidade",
+        "Estabilidade direcional",
+        "estabilidade direcional",
+        "manobrabilidade",
+        "pna-v3",
+        "pna-v3::ch9-s4"
+      ],
+      "taxonomy": {
+        "subject_id": "I",
+        "subject_slug": "manobrabilidade",
+        "bibliography_id": "pna-v3",
+        "chapter_id": "pna-v3::ch9-s4",
+        "topic_id": "I-msc137-annex6-4-34-estabilidade-direcional",
+        "subtopic_id": null
+      },
+      "tracking": {
+        "subject_slug": "manobrabilidade",
+        "work": {
+          "id": "pna-v3",
+          "title": "LEWIS — Principles of Naval Architecture, Volume III",
+          "author": "LEWIS, Edward V."
+        },
+        "chapter": {
+          "id": "pna-v3::ch9-s4",
+          "number": "ch9-s4",
+          "title": "Chapter IX — Section 4: Analysis of Coursekeeping and Controls-Fixed Stability",
+          "label": "Chapter IX — Section 4: Analysis of Coursekeeping and Controls-Fixed Stability"
+        },
+        "section": "Chapter IX, §§4.1–4.2 — Analysis of Coursekeeping and Controls-Fixed Stability",
+        "module": "4. Controlabilidade e padrões de manobrabilidade",
+        "topic": {
+          "id": "I-msc137-annex6-4-34-estabilidade-direcional",
+          "title": "Estabilidade direcional"
+        }
+      },
+      "provenance": {
+        "method": "individual-source-audit",
+        "source_audit": {
+          "audit_id": "PSCPP-MAN-174",
+          "reviewed_on": "2026-12-14",
+          "baseline_main_sha": "b3db0c3ddda46c7deb87ae239a0ef33f848c8341",
+          "canonical_bank_path": "data/questions/manobrabilidade.json",
+          "canonical_bank_blob_sha": "7d91a960b5901e1595e723d0382ddd3693616a62",
+          "primary_source": {
+            "title": "Principles of Naval Architecture, Volume III",
+            "author": "Edward V. Lewis (editor)",
+            "edition": "Second Revision, First Printing, November 1989",
+            "file_id": "file_00000000cc94820e96e089a66666040b",
+            "library_file_id": "libfile_a1e618858e888191ad2c56aa36d4ad01",
+            "locator": "Chapter IX §§4.1–4.2, printed pp.199–201 / PDF pp.208–210"
+          },
+          "fields_reviewed": [
+            "enunciado",
+            "alternativas A–E",
+            "gabarito",
+            "justificativa",
+            "obra",
+            "edição",
+            "capítulo",
+            "seção",
+            "página impressa",
+            "página PDF",
+            "taxonomia",
+            "catálogo",
+            "serving",
+            "filtros",
+            "resposta única",
+            "duplicidade"
+          ],
+          "source_evidence": "§4.1 apresenta a solução (13): ambos os índices negativos fazem v' e r' tenderem a zero, permitindo que o navio retome uma trajetória retilínea em nova direção. §4.2 estabelece os requisitos de sinal para estabilidade. A fonte canônica MSC.137(76) não trata da definição de estabilidade direcional; a atribuição foi corrigida para PNA III.",
+          "related_ids_checked": [
+            "MAN-807",
+            "MAN-1679"
+          ],
+          "answer_key_before": "B",
+          "answer_key_after": "B",
+          "answer_key_changed": false,
+          "result": "individually-reviewed-and-corrected",
+          "student_history_identity_preserved": true,
+          "catalog_page_check": {
+            "catalog_path": "data/study/bibliography.js",
+            "catalog_entry": "pna-v3",
+            "status": "matched",
+            "note": "pna-v3::ch9-s4 catalog interval 208–213 is PDF pagination; printed pages 199–201 were checked in the source PDF."
+          }
+        }
+      }
+    }
+  ]
+}
