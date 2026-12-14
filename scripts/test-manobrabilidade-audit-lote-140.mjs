@@ -369,7 +369,7 @@ const corrected1682 = servedById.get("MAN-1682");
 assert.equal(corrected1682.taxonomy.bibliography_id, "pna-v3");
 assert.equal(corrected1682.taxonomy.chapter_id, "pna-v3::ch9-s4");
 assert.equal(corrected1682.tracking.chapter.title, "Chapter IX — Section 4: Analysis of Course Keeping and Controls-fixed Stability");
-assert.equal(corrected1682.source.edition, "Second Revision, First Printing, November 1989");
+assert.equal(corrected1682.source.edition, "Second Revision, first printing November 1989");
 assert.match(corrected1682.explanation, /v' e r'/);
 assert.ok(auditLote174.audit.pending_ids.includes("MAN-1679"), "MAN-1679 deve permanecer documentado como pendência de duplicidade");
 assert.ok(auditLote174.audit.pending_ids.includes("MAN-1681"), "MAN-1681 deve permanecer documentado como duplicidade com MAN-218");
