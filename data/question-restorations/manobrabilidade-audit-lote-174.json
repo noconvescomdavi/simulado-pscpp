@@ -14,13 +14,13 @@
     "separate_pscpp_bank": "not modified",
     "reviewed_ids": [
       "MAN-1680",
-      "MAN-1681",
       "MAN-1682"
     ],
     "pending_ids": [
-      "MAN-1679"
+      "MAN-1679",
+      "MAN-1681"
     ],
-    "pending_reason": "MAN-1679 apresenta sobreposição semântica/estrutural com MAN-750, MAN-753, MAN-807 e MAN-813; além disso, MAN-1678 já cobre diretamente a definição de advance. A redação atual mistura cinco subtemas em um item de assinale a incorreta. Mantido sem alteração até definir objetivo de aprendizagem não redundante; nenhuma questão foi desativada ou reativada.",
+    "pending_reason": "MAN-1679 apresenta sobreposição semântica/estrutural com MAN-750, MAN-753, MAN-807 e MAN-813; MAN-1678 já cobre diretamente a definição de advance. MAN-1681 repete o mesmo subtema normativo e a mesma operação de cálculo de MAN-218 (L/V=20 s); variações numéricas do mesmo critério não justificam outro item. Ambos permanecem inalterados até se estabelecer objetivo de aprendizagem distinto; nenhuma questão foi desativada ou reativada.",
     "answer_keys_preserved": true,
     "primary_sources": [
       {
@@ -44,9 +44,9 @@
     ],
     "decisions": [
       "MAN-1680: reconstruído como aplicação da sequência do segundo execute no ensaio 10°/10°; gabarito E preservado; localizador reduzido a Annex 6 §4.2.6.",
-      "MAN-1681: reconstruído como cálculo do limite do primeiro overshoot para L=180 m e V=12 m/s; L/V=15 s; limite = 5 + 0,5×15 = 12,5°; gabarito A preservado; referência §5.3.3.1.3.",
       "MAN-1682: fonte canônica estava incorretamente atribuída à MSC.137(76), que não define estabilidade direcional. Reclassificado para Lewis PNA Volume III Chapter IX §§4.1–4.2; gabarito B preservado; topic_id original mantido para não quebrar identidade histórica.",
-      "MAN-1679: não alterado; risco de duplicidade com MAN-750/MAN-753/MAN-807/MAN-813 e redundância de conceito com MAN-1678 documentados."
+      "MAN-1679: não alterado; risco de duplicidade com MAN-750/MAN-753/MAN-807/MAN-813 e redundância de conceito com MAN-1678 documentados.",
+      "MAN-1681: não alterado; duplicidade semântica com MAN-218, que já calcula o limite do primeiro overshoot na faixa intermediária; mantido pendente."
     ],
     "answer_key_changes": [],
     "preserved_invariants": [
@@ -182,141 +182,6 @@
           ],
           "answer_key_before": "E",
           "answer_key_after": "E",
-          "answer_key_changed": false,
-          "result": "individually-reviewed-and-corrected",
-          "student_history_identity_preserved": true,
-          "catalog_page_check": {
-            "catalog_path": "data/study/bibliography.js",
-            "catalog_entry": "msc137",
-            "status": "matched",
-            "note": "MSC.137(76) Annex 6 is present in the bibliography catalog; section and page references checked against the official resolution."
-          }
-        }
-      }
-    },
-    {
-      "id": "MAN-1681",
-      "subject": "Manobrabilidade do Navio",
-      "module": "4. Controlabilidade e padrões de manobrabilidade",
-      "topic_code": "4.33",
-      "topic": "Primeiro sobressinal",
-      "difficulty": "Fácil",
-      "style": "Situacional",
-      "question": "Em um ensaio 10°/10° de zigue-zague, um navio tem comprimento L = 180 m e velocidade de teste V = 12 m/s. Qual é o limite máximo do primeiro ângulo de overshoot previsto pela MSC.137(76)?",
-      "options": [
-        {
-          "key": "A",
-          "text": "12,5°."
-        },
-        {
-          "key": "B",
-          "text": "10°."
-        },
-        {
-          "key": "C",
-          "text": "15°."
-        },
-        {
-          "key": "D",
-          "text": "17,5°."
-        },
-        {
-          "key": "E",
-          "text": "20°."
-        }
-      ],
-      "correct_answer": "A",
-      "explanation": "Calcula-se L/V = 180/12 = 15 s. Como 10 s ≤ L/V < 30 s, aplica-se o critério da MSC.137(76), Annex 6, §5.3.3.1.3: primeiro overshoot máximo = 5 + 0,5(L/V) = 5 + 7,5 = 12,5°. B e E são limites das faixas abaixo de 10 s e a partir de 30 s, respectivamente. C e D não resultam da expressão normativa para L/V = 15 s.",
-      "source": {
-        "author": "INTERNATIONAL MARITIME ORGANIZATION (IMO)",
-        "title": "Standards for Ship Manoeuvrability",
-        "edition": "Resolution MSC.137(76), adopted 4 December 2002",
-        "locator": "Annex 6, §5.3.3.1.3 — first overshoot angle in the 10°/10° zig-zag test",
-        "detail_locator": "§5.3.3.1.3 — (5 + 1/2(L/V)) degrees for 10 s ≤ L/V < 30 s",
-        "printed_page": "5",
-        "pdf_page": "6",
-        "drive_file_id": "1rP2AhivTqpSnufo_W3DhvYF1A4B4wWZr",
-        "drive_url": "https://drive.google.com/file/d/1rP2AhivTqpSnufo_W3DhvYF1A4B4wWZr/view",
-        "official_url": "https://navcen.uscg.gov/sites/default/files/pdf/marcomms/imo/msc_resolutions/Resolution%20MSC.137%2876%29.pdf"
-      },
-      "tags": [
-        "Controlabilidade e padrões de manobrabilidade",
-        "Primeiro sobressinal",
-        "primeiro sobressinal",
-        "manobrabilidade",
-        "msc137",
-        "msc137::annex6",
-        "primeiro-sobressinal"
-      ],
-      "taxonomy": {
-        "subject_id": "I",
-        "subject_slug": "manobrabilidade",
-        "bibliography_id": "msc137",
-        "chapter_id": "msc137::annex6",
-        "topic_id": "I-msc137-annex6-4-33-primeiro-sobressinal",
-        "subtopic_id": null
-      },
-      "tracking": {
-        "subject_slug": "manobrabilidade",
-        "work": {
-          "id": "msc137",
-          "title": "IMO Resolution MSC.137(76) — Standards for Ship Manoeuvrability",
-          "author": "INTERNATIONAL MARITIME ORGANIZATION (IMO)"
-        },
-        "chapter": {
-          "id": "msc137::annex6",
-          "number": "annex6",
-          "title": "Annex 6 — Standards for Ship Manoeuvrability",
-          "label": "Annex 6 — Standards for Ship Manoeuvrability"
-        },
-        "section": "Annex 6, §5.3.3.1.3 — first overshoot angle",
-        "module": "4. Controlabilidade e padrões de manobrabilidade",
-        "topic": {
-          "id": "I-msc137-annex6-4-33-primeiro-sobressinal",
-          "title": "Primeiro sobressinal"
-        }
-      },
-      "provenance": {
-        "method": "individual-source-audit",
-        "source_audit": {
-          "audit_id": "PSCPP-MAN-174",
-          "reviewed_on": "2026-12-14",
-          "baseline_main_sha": "b3db0c3ddda46c7deb87ae239a0ef33f848c8341",
-          "canonical_bank_path": "data/questions/manobrabilidade.json",
-          "canonical_bank_blob_sha": "7d91a960b5901e1595e723d0382ddd3693616a62",
-          "primary_source": {
-            "title": "IMO Resolution MSC.137(76)",
-            "edition": "adopted 4 Dec 2002",
-            "drive_file_id": "1rP2AhivTqpSnufo_W3DhvYF1A4B4wWZr",
-            "official_url": "https://navcen.uscg.gov/sites/default/files/pdf/marcomms/imo/msc_resolutions/Resolution%20MSC.137%2876%29.pdf",
-            "locator": "Annex 6 §5.3.3.1.3, printed p.5 / PDF p.6"
-          },
-          "fields_reviewed": [
-            "enunciado",
-            "alternativas A–E",
-            "gabarito",
-            "justificativa",
-            "obra",
-            "edição",
-            "capítulo",
-            "seção",
-            "página impressa",
-            "página PDF",
-            "taxonomia",
-            "catálogo",
-            "serving",
-            "filtros",
-            "resposta única",
-            "duplicidade"
-          ],
-          "source_evidence": "Para L/V=15 s, a faixa intermediária 10–30 s exige (5 + 1/2(L/V))°, resultando em 12,5°.",
-          "related_ids_checked": [
-            "MAN-708",
-            "MAN-753",
-            "MAN-813"
-          ],
-          "answer_key_before": "A",
-          "answer_key_after": "A",
           "answer_key_changed": false,
           "result": "individually-reviewed-and-corrected",
           "student_history_identity_preserved": true,
