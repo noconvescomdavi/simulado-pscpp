@@ -581,31 +581,31 @@
       "topic": "Razão de avanço",
       "difficulty": "Médio",
       "style": "Situacional",
-      "question": "Na comparação de propulsores geometricamente semelhantes, qual parâmetro adimensional relaciona a velocidade de avanço da água, a rotação e o diâmetro da hélice?",
+      "question": "Em curvas de desempenho de um propulsor em água aberta, qual variável adimensional é usada no eixo horizontal para organizar os resultados?",
       "options": [
         {
           "key": "A",
-          "text": "O coeficiente de empuxo KT, que relaciona o empuxo à densidade, à rotação e à quinta potência do diâmetro."
+          "text": "K_T — coeficiente de empuxo."
         },
         {
           "key": "B",
-          "text": "A razão de avanço J, definida por VA/(nD), em que VA é a velocidade de avanço, n é a rotação em revoluções por segundo e D é o diâmetro."
+          "text": "J — razão de avanço."
         },
         {
           "key": "C",
-          "text": "O coeficiente de torque KQ, que relaciona o momento torsor à densidade, à rotação e à quinta potência do diâmetro."
+          "text": "K_Q — coeficiente de torque."
         },
         {
           "key": "D",
-          "text": "A razão de passo P/D, que compara o passo geométrico da hélice com seu diâmetro."
+          "text": "P/D — razão de passo."
         },
         {
           "key": "E",
-          "text": "A fração de esteira w, que expressa a diferença entre a velocidade do navio e a velocidade de avanço como fração da velocidade do navio."
+          "text": "w — fração de esteira."
         }
       ],
       "correct_answer": "B",
-      "explanation": "A análise dimensional e os ensaios em água aberta usam a razão de avanço J=VA/(nD). O parâmetro compara a velocidade de avanço com o produto da rotação (em revoluções por segundo) pelo diâmetro e é adimensional. KT é coeficiente de empuxo, KQ é coeficiente de torque, P/D é razão geométrica de passo e w é fração de esteira; nenhum deles representa essa relação.",
+      "explanation": "Nas curvas de desempenho em água aberta, a variável do eixo horizontal é a razão de avanço J. Ela é definida por J = VA/(nD), em que VA é a velocidade de avanço, n é a rotação em revoluções por segundo e D é o diâmetro. K_T é o coeficiente de empuxo, K_Q o coeficiente de torque, P/D a razão de passo e w a fração de esteira.",
       "source": {
         "author": "LEWIS, Edward V. (ed.)",
         "title": "Principles of Naval Architecture, Volume II",
@@ -686,7 +686,7 @@
             "resposta única",
             "duplicidade"
           ],
-          "source_evidence": "A seção 3.1 estabelece a análise dimensional do propulsor; a seção 3.2 apresenta ensaios em água aberta e curvas em função de J. A razão de avanço é J=VA/(nD), com VA como velocidade de avanço, n em revoluções por segundo e D como diâmetro.",
+          "source_evidence": "As seções 3.1 e 3.2 apresentam a análise dimensional e os ensaios em água aberta; as curvas características são organizadas em função da razão de avanço J, definida por J=VA/(nD).",
           "answer_key_before": "B",
           "answer_key_after": "B",
           "answer_key_changed": false,
