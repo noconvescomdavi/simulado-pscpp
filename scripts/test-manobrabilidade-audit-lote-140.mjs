@@ -21,6 +21,7 @@ import auditLote166 from "../data/question-restorations/manobrabilidade-audit-lo
 import auditLote167 from "../data/question-restorations/manobrabilidade-audit-lote-167.json";
 import auditLote168 from "../data/question-restorations/manobrabilidade-audit-lote-168.json";
 import auditLote169 from "../data/question-restorations/manobrabilidade-audit-lote-169.json";
+import auditLote170 from "../data/question-restorations/manobrabilidade-audit-lote-170.json";
 import { collectActiveQuestionBanks } from "../lib/question-banks-source.js";
 import { buildQuestionFilterFacets, questionMatchesFilters, questionTaxonomy } from "../lib/question-filters.js";
 import { questionQualityState } from "../lib/question-quality-policy.js";
@@ -100,9 +101,15 @@ const expected = [
   ["MAN-1736","A","pna-v3","pna-v3::ch9-s4"],
   ["MAN-1737","B","pna-v3","pna-v3::ch9-s4"],
   ["MAN-1738","C","msc137","msc137::annex6"],
+  ["MAN-1739","D","pna-v3","pna-v3::ch9-s10"],
+  ["MAN-1740","E","msc137","msc137::annex6"],
+  ["MAN-1741","A","pna-v3","pna-v3::ch9-s12"],
+  ["MAN-1742","B","pna-v3","pna-v3::ch9-s12"],
+  ["MAN-1743","C","pna-v3","pna-v3::ch9-s13"],
+  ["MAN-1744","D","pna-v3","pna-v3::ch9-s13"],
 ];
 const ids = new Set(expected.map(([id]) => id));
-const authored = new Map([...auditLote.questions, ...auditLote141.questions, ...auditLote142.questions, ...auditLote143.questions, ...auditLote144.questions, ...auditLote145.questions, ...auditLote146.questions, ...auditLote147.questions, ...auditLote148.questions, ...auditLote149.questions, ...auditLote150.questions, ...auditLote151.questions, ...auditLote152.questions, ...auditLote163.questions, ...auditLote164.questions, ...auditLote165.questions, ...auditLote166.questions, ...auditLote167.questions, ...auditLote168.questions, ...auditLote169.questions].map(q => [q.id,q]));
+const authored = new Map([...auditLote.questions, ...auditLote141.questions, ...auditLote142.questions, ...auditLote143.questions, ...auditLote144.questions, ...auditLote145.questions, ...auditLote146.questions, ...auditLote147.questions, ...auditLote148.questions, ...auditLote149.questions, ...auditLote150.questions, ...auditLote151.questions, ...auditLote152.questions, ...auditLote163.questions, ...auditLote164.questions, ...auditLote165.questions, ...auditLote166.questions, ...auditLote167.questions, ...auditLote168.questions, ...auditLote169.questions, ...auditLote170.questions].map(q => [q.id,q]));
 const active = collectActiveQuestionBanks().manobrabilidade;
 assert.ok(active, "Banco Manobrabilidade não foi montado");
 const served = active.questions.filter(q => ids.has(q.id));
@@ -209,7 +216,7 @@ for (const [id,key,workId,chapterId] of expected) {
   if (workId === "pna-v2") assert.equal(q.source.edition, "Second Revision, 1988");
   if (workId === "msc137") assert.equal(q.source.edition, "Resolution MSC.137(76), adopted 4 December 2002");
   assert.ok(q.provenance?.method === "individual-source-audit" || q.provenance?.audit_method === "individual-source-audit", `Proveniência de auditoria individual ausente: ${id}`);
-  assert.ok(["PSCPP-MAN-140","PSCPP-MAN-141","PSCPP-MAN-142","PSCPP-MAN-143","PSCPP-MAN-144","PSCPP-MAN-145","PSCPP-MAN-146","PSCPP-MAN-147","PSCPP-MAN-148","PSCPP-MAN-149","PSCPP-MAN-150","PSCPP-MAN-151","PSCPP-MAN-152","PSCPP-MAN-163","PSCPP-MAN-164","PSCPP-MAN-165","PSCPP-MAN-166","PSCPP-MAN-167","PSCPP-MAN-168"].includes(q.provenance?.source_audit?.audit_id), `Auditoria ausente: ${id}`);
+  assert.ok(["PSCPP-MAN-140","PSCPP-MAN-141","PSCPP-MAN-142","PSCPP-MAN-143","PSCPP-MAN-144","PSCPP-MAN-145","PSCPP-MAN-146","PSCPP-MAN-147","PSCPP-MAN-148","PSCPP-MAN-149","PSCPP-MAN-150","PSCPP-MAN-151","PSCPP-MAN-152","PSCPP-MAN-163","PSCPP-MAN-164","PSCPP-MAN-165","PSCPP-MAN-166","PSCPP-MAN-167","PSCPP-MAN-168","PSCPP-MAN-169","PSCPP-MAN-170"].includes(q.provenance?.source_audit?.audit_id), `Auditoria ausente: ${id}`);
   if (originalState.reason?.startsWith("legacy-generator:")) {
     assert.equal(q.provenance?.quality_quarantine_method, original.provenance?.method, `Marcador de quarentena legado não preservado: ${id}`);
   }
@@ -278,4 +285,4 @@ if (questionQualityState(corrected1721).active) {
   assert.ok(!active.questions.some(q => q.id === "MAN-1721"), "MAN-1721 inativa/quarentenada foi reativada");
 }
 
-console.log("Lotes auditados: 57 questões ativas; IDs/gabaritos/módulos/tópicos preservados; fontes, taxonomia, localizadores e filtros servidos; sem duplicidade exata de enunciado.");
+console.log("Lotes auditados: 63 questões ativas; IDs/gabaritos/módulos/tópicos preservados; fontes, taxonomia, localizadores e filtros servidos; sem duplicidade exata de enunciado.");
