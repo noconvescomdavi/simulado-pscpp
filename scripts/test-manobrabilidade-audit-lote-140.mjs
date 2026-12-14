@@ -97,6 +97,8 @@ const expected = [
   ["MAN-1733","A","msc137","msc137::annex6"],
   ["MAN-1734","D","msc137","msc137::annex6"],
   ["MAN-1735","E","msc137","msc137::annex6"],
+  ["MAN-1736","A","pna-v3","pna-v3::ch9-s4"],
+  ["MAN-1737","B","pna-v3","pna-v3::ch9-s4"],
   ["MAN-1738","C","msc137","msc137::annex6"],
 ];
 const ids = new Set(expected.map(([id]) => id));
@@ -118,6 +120,7 @@ assert.deepEqual(pnaV2.sections.find(item => item.key === "ch6-s3") && [pnaV2.se
 assert.deepEqual(pnaV2.sections.find(item => item.key === "ch6-s10") && [pnaV2.sections.find(item => item.key === "ch6-s10").pageStart,pnaV2.sections.find(item => item.key === "ch6-s10").pageEnd], [225,239], "Catálogo PNA II §10 deve usar páginas impressas 225–239");
 assert.ok(facets.chapters.some(item => item.id === "pna-v3::ch9-s12"), "Facet de Lewis §12 ausente");
 assert.ok(facets.chapters.some(item => item.id === "pna-v3::ch9-s13"), "Facet de Lewis §13 ausente");
+assert.ok(facets.chapters.some(item => item.id === "pna-v3::ch9-s4"), "Facet de Lewis §4 ausente");
 assert.ok(facets.chapters.some(item => item.id === "msc1228::s3"), "Facet IMO §3 ausente");
 assert.ok(facets.chapters.some(item => item.id === "msc1228::s4"), "Facet IMO §4 ausente");
 assert.ok(facets.chapters.some(item => item.id === "a601::s1"), "Facet A.601(15) §1 ausente");
