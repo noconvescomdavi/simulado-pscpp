@@ -23,6 +23,7 @@ import auditLote168 from "../data/question-restorations/manobrabilidade-audit-lo
 import auditLote169 from "../data/question-restorations/manobrabilidade-audit-lote-169.json";
 import auditLote170 from "../data/question-restorations/manobrabilidade-audit-lote-170.json";
 import auditLote171 from "../data/question-restorations/manobrabilidade-audit-lote-171.json";
+import auditLote172 from "../data/question-restorations/manobrabilidade-audit-lote-172.json";
 import { collectActiveQuestionBanks } from "../lib/question-banks-source.js";
 import { buildQuestionFilterFacets, questionMatchesFilters, questionTaxonomy } from "../lib/question-filters.js";
 import { questionQualityState } from "../lib/question-quality-policy.js";
@@ -110,7 +111,7 @@ const expected = [
   ["MAN-1744","D","pna-v3","pna-v3::ch9-s13"],
 ];
 const ids = new Set(expected.map(([id]) => id));
-const authored = new Map([...auditLote.questions, ...auditLote141.questions, ...auditLote142.questions, ...auditLote143.questions, ...auditLote144.questions, ...auditLote145.questions, ...auditLote146.questions, ...auditLote147.questions, ...auditLote148.questions, ...auditLote149.questions, ...auditLote150.questions, ...auditLote151.questions, ...auditLote152.questions, ...auditLote163.questions, ...auditLote164.questions, ...auditLote165.questions, ...auditLote166.questions, ...auditLote167.questions, ...auditLote168.questions, ...auditLote169.questions, ...auditLote170.questions, ...auditLote171.questions].map(q => [q.id,q]));
+const authored = new Map([...auditLote.questions, ...auditLote141.questions, ...auditLote142.questions, ...auditLote143.questions, ...auditLote144.questions, ...auditLote145.questions, ...auditLote146.questions, ...auditLote147.questions, ...auditLote148.questions, ...auditLote149.questions, ...auditLote150.questions, ...auditLote151.questions, ...auditLote152.questions, ...auditLote163.questions, ...auditLote164.questions, ...auditLote165.questions, ...auditLote166.questions, ...auditLote167.questions, ...auditLote168.questions, ...auditLote169.questions, ...auditLote170.questions, ...auditLote171.questions, ...auditLote172.questions].map(q => [q.id,q]));
 const active = collectActiveQuestionBanks().manobrabilidade;
 assert.ok(active, "Banco Manobrabilidade não foi montado");
 const served = active.questions.filter(q => ids.has(q.id));
@@ -304,6 +305,33 @@ if (questionQualityState(corrected1721).active) {
   assert.ok(questionMatchesFilters(corrected1721, {work_id:"pna-v2",chapter_id:"pna-v2::ch6-s4"}, "manobrabilidade"));
 } else {
   assert.ok(!active.questions.some(q => q.id === "MAN-1721"), "MAN-1721 inativa/quarentenada foi reativada");
+}
+
+
+const batch172Pages = {
+  "MAN-1664": ["230–231","239–240"],
+  "MAN-1665": ["145","154"],
+  "MAN-1667": ["153","162"],
+  "MAN-1668": ["231–232","240–241"],
+};
+for (const [id, printedPage, pdfPage] of Object.entries(Object.fromEntries(Object.entries(batch172Pages).map(([id,p])=>[id,p])))) {
+  const original = canonical.questions.find(q => q.id === id);
+  const corrected = applyContentEditorialRestoration("manobrabilidade", original);
+  assert.ok(corrected, `Override reconciliado ausente: ${id}`);
+  assert.equal(corrected.provenance?.source_audit?.audit_id, "PSCPP-MAN-172", `Pack final não prevaleceu: ${id}`);
+  assert.equal(corrected.correct_answer, original.correct_answer, `Gabarito alterado: ${id}`);
+  assert.equal(corrected.source.locator, corrected.tracking.section, `Localizador/tracking divergente: ${id}`);
+  assert.equal(corrected.source.edition, "Second Revision, 1988");
+  assert.equal(corrected.source.printed_page, printedPage[0]);
+  assert.equal(corrected.source.pdf_page, printedPage[1]);
+  assert.equal(corrected.taxonomy.topic_id, original.taxonomy.topic_id, `topic_id/histórico alterado: ${id}`);
+  assert.equal(corrected.tracking.topic.id, original.tracking.topic.id, `tracking.topic.id/histórico alterado: ${id}`);
+  assert.equal(corrected.topic, original.topic, `Rótulo de tópico alterado: ${id}`);
+  assert.equal(corrected.topic_code, original.topic_code, `topic_code alterado: ${id}`);
+  assert.equal(corrected.module, original.module, `Módulo alterado: ${id}`);
+  assert.equal(corrected.taxonomy.chapter_id, expected.find(([expectedId]) => expectedId === id)[3]);
+  assert.deepEqual(questionQualityState(corrected), questionQualityState(original), `Atividade/quarentena alterada: ${id}`);
+  assert.ok(questionMatchesFilters(corrected, {work_id:"pna-v2",chapter_id:corrected.taxonomy.chapter_id}, "manobrabilidade"), `Filtro de obra/capítulo falhou: ${id}`);
 }
 
 console.log("Lotes auditados: 79 questões ativas; IDs/gabaritos/módulos/tópicos preservados; fontes, taxonomia, localizadores e filtros servidos; sem duplicidade exata de enunciado.");
