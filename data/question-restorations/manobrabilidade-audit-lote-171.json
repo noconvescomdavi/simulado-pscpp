@@ -1,0 +1,581 @@
+{
+  "audit": {
+    "audit_id": "PSCPP-MAN-171",
+    "batch": "Manobrabilidade — revisão individual MAN-1659–MAN-1663",
+    "reviewed_on": "2026-12-14",
+    "baseline_main_sha": "b3db0c3ddda46c7deb87ae239a0ef33f848c8341",
+    "canonical_bank_path": "data/questions/manobrabilidade.json",
+    "canonical_bank_blob_sha": "7d91a960b5901e1595e723d0382ddd3693616a62",
+    "canonical_record_count": 4089,
+    "runtime_source_path": "lib/question-banks-source.js",
+    "restoration_loader_path": "lib/question-restorations.js",
+    "catalog_path": "data/study/bibliography.js",
+    "separate_pscpp_bank": "not modified",
+    "reviewed_ids": [
+      "MAN-1659",
+      "MAN-1660",
+      "MAN-1661",
+      "MAN-1663"
+    ],
+    "pending_ids": [
+      {
+        "id": "MAN-1662",
+        "reason": "A definição J=VA/(nD) foi localizada em Chapter VI §3.1–3.2, mas o localizador/taxonomia vigente aponta §2 e a bibliografia PSCPP seleciona §§1,2,4,6,7,10, não §3. Necessária reconciliação com fonte/escopo antes de corrigir ou marcar source_verified."
+      }
+    ],
+    "answer_keys_preserved": true,
+    "primary_sources": [
+      {
+        "title": "Principles of Naval Architecture, Volume II",
+        "edition": "Second Revision (third edition), first printing November 1988",
+        "library_file_id": "file_00000000ef94820e8f9ae0718efd9071",
+        "checked": "Chapter VI §2.5, printed pp.135–136; §§6.1–6.2, printed pp.164–165; §7.1, printed p.173; §7.6, printed pp.178–180."
+      }
+    ],
+    "catalog_reconciliation": {
+      "status": "pending",
+      "finding": "O catálogo data/study/bibliography.js registra intervalos do Chapter VI que não coincidem com os números impressos observados no corpo do PDF. A extensão do desvio por seção deve ser reconciliada antes de alterar a bibliografia compartilhada."
+    },
+    "duplicate_findings": [
+      {
+        "id": "MAN-1659",
+        "other_pool": "Simulado PSCPP",
+        "other_id": "pscpp::generated::man::1144",
+        "result": "exact cross-pool mirror; retained"
+      }
+    ],
+    "answer_key_changes": [],
+    "preserved_invariants": [
+      "IDs preservados",
+      "Gabaritos D,E,A,C preservados nos quatro registros corrigidos",
+      "Módulo, topic_code, topic_id, dificuldade, estilo e estado de atividade preservados",
+      "Banco canônico não alterado",
+      "Banco separado do Simulado PSCPP não alterado",
+      "Histórico de alunos não alterado",
+      "Nenhuma questão em quarentena reativada",
+      "Neon não utilizado"
+    ]
+  },
+  "questions": [
+    {
+      "id": "MAN-1659",
+      "subject": "Manobrabilidade do Navio",
+      "module": "2. Propulsão do navio e propulsores",
+      "topic_code": "2.11",
+      "topic": "Empuxo do propulsor",
+      "difficulty": "Médio",
+      "style": "Situacional",
+      "question": "Em um ensaio de propulsor, a força transmitida na direção do eixo é registrada separadamente do momento torsor no eixo. Qual grandeza representa essa força axial?",
+      "options": [
+        {
+          "key": "A",
+          "text": "O torque, isto é, o momento em torno do eixo necessário para manter a rotação do propulsor."
+        },
+        {
+          "key": "B",
+          "text": "A potência entregue ao eixo, expressa como energia por unidade de tempo."
+        },
+        {
+          "key": "C",
+          "text": "A velocidade de avanço da água relativamente ao propulsor, expressa em unidades de velocidade."
+        },
+        {
+          "key": "D",
+          "text": "O empuxo, resultante axial desenvolvida pelo propulsor ao comunicar quantidade de movimento à água."
+        },
+        {
+          "key": "E",
+          "text": "O passo geométrico, distância teórica avançada pela hélice em uma volta."
+        }
+      ],
+      "correct_answer": "D",
+      "explanation": "Na teoria de elementos de pá, as forças elementares são resolvidas em duas componentes distintas: dT, na direção de avanço, e dQ, no plano de rotação. A integração ao longo das pás fornece o empuxo total T e o torque total Q. Portanto, o empuxo é a ação axial; não é o momento torsor (A), a potência (B), a velocidade de avanço (C) nem uma medida geométrica de passo (E).",
+      "source": {
+        "author": "LEWIS, Edward V. (ed.)",
+        "title": "Principles of Naval Architecture, Volume II",
+        "edition": "Second Revision (third edition), first printing November 1988",
+        "locator": "Chapter VI, §2.5 — Blade Element Theory of Screw Propeller, printed pp.135–136 (PDF pp.144–145)",
+        "printed_page": "135–136",
+        "pdf_page": "144–145",
+        "library_file_id": "file_00000000ef94820e8f9ae0718efd9071"
+      },
+      "tags": [
+        "Propulsão do navio e propulsores",
+        "Empuxo do propulsor",
+        "empuxo do propulsor",
+        "manobrabilidade",
+        "pna-v2",
+        "pna-v2::ch6-s2",
+        "empuxo-do-propulsor"
+      ],
+      "taxonomy": {
+        "subject_id": "I",
+        "subject_slug": "manobrabilidade",
+        "bibliography_id": "pna-v2",
+        "chapter_id": "pna-v2::ch6-s2",
+        "topic_id": "I-pna-v2-ch6-s2-2-11-empuxo-do-propulsor",
+        "subtopic_id": null
+      },
+      "tracking": {
+        "subject_slug": "manobrabilidade",
+        "work": {
+          "id": "pna-v2",
+          "title": "LEWIS — Principles of Naval Architecture, Volume II",
+          "author": "LEWIS, Edward V."
+        },
+        "chapter": {
+          "id": "pna-v2::ch6-s2",
+          "number": "ch6-s2",
+          "title": "Chapter VI – Propulsion — Section 2: Theory of Propeller Action",
+          "label": "Chapter VI – Propulsion — Section 2: Theory of Propeller Action"
+        },
+        "section": "Chapter VI – Propulsion — Section 2: Theory of Propeller Action",
+        "module": "2. Propulsão do navio e propulsores",
+        "topic": {
+          "id": "I-pna-v2-ch6-s2-2-11-empuxo-do-propulsor",
+          "title": "Empuxo do propulsor"
+        }
+      },
+      "provenance": {
+        "method": "individual-source-audit",
+        "audit_method": "individual-source-audit",
+        "source_audit": {
+          "audit_id": "PSCPP-MAN-171",
+          "reviewed_on": "2026-12-14",
+          "baseline_main_sha": "b3db0c3ddda46c7deb87ae239a0ef33f848c8341",
+          "canonical_bank_path": "data/questions/manobrabilidade.json",
+          "canonical_bank_blob_sha": "7d91a960b5901e1595e723d0382ddd3693616a62",
+          "primary_source": {
+            "title": "Principles of Naval Architecture, Volume II",
+            "author": "Edward V. Lewis (editor)",
+            "edition": "Second Revision (third edition), first printing November 1988",
+            "library_file_id": "file_00000000ef94820e8f9ae0718efd9071",
+            "filename": "Lewis E.V. Principles of Naval Architecture Second Revision. Volume II, 1988.pdf",
+            "locator": "Chapter VI, §2.5 — Blade Element Theory of Screw Propeller, printed pp.135–136 (PDF pp.144–145)"
+          },
+          "fields_reviewed": [
+            "enunciado",
+            "alternativas A–E",
+            "gabarito",
+            "justificativa",
+            "obra",
+            "edição",
+            "capítulo",
+            "seção",
+            "página impressa",
+            "página PDF",
+            "taxonomia",
+            "catálogo",
+            "serving",
+            "resposta única",
+            "duplicidade"
+          ],
+          "source_evidence": "A fonte resolve as forças de cada elemento de pá em dT na direção de avanço e dQ no plano de rotação; a integração fornece o empuxo total T e o torque total Q.",
+          "answer_key_before": "D",
+          "answer_key_after": "D",
+          "answer_key_changed": false,
+          "result": "content-reviewed-and-corrected-catalog-pagination-reconciliation-pending",
+          "catalog_page_check": {
+            "catalog_path": "data/study/bibliography.js",
+            "catalog_entry": "pna-v2",
+            "status": "mismatch-pending-reconciliation",
+            "note": "As páginas impressas observadas no corpo do PDF não coincidem com os intervalos atualmente cadastrados no catálogo para os capítulos/seções do Volume II; não ajustar o catálogo por inferência nesta rodada."
+          },
+          "related_ids_checked": [
+            "pscpp::generated::man::1144"
+          ],
+          "cross_pool_duplicate": {
+            "pool": "Simulado PSCPP",
+            "id": "pscpp::generated::man::1144",
+            "finding": "Correspondência textual integral do enunciado e das alternativas, com mesmo gabarito D; espelhamento entre bancos distintos, não duplicidade interna do caderno.",
+            "action": "Preservado; banco separado não alterado."
+          }
+        }
+      }
+    },
+    {
+      "id": "MAN-1660",
+      "subject": "Manobrabilidade do Navio",
+      "module": "2. Propulsão do navio e propulsores",
+      "topic_code": "2.12",
+      "topic": "Torque do propulsor",
+      "difficulty": "Difícil",
+      "style": "Situacional",
+      "question": "Durante a prova de propulsor, além da força axial, mede-se a solicitação que o eixo precisa transmitir para manter a hélice girando sob carga hidrodinâmica. Qual grandeza corresponde a essa solicitação?",
+      "options": [
+        {
+          "key": "A",
+          "text": "O empuxo axial desenvolvido pelo propulsor na direção do eixo."
+        },
+        {
+          "key": "B",
+          "text": "A velocidade de avanço da água que chega ao disco do propulsor."
+        },
+        {
+          "key": "C",
+          "text": "O passo geométrico da hélice, medido como distância por revolução."
+        },
+        {
+          "key": "D",
+          "text": "A potência efetiva do navio, obtida pelo produto da resistência pela velocidade do navio."
+        },
+        {
+          "key": "E",
+          "text": "O torque do propulsor, momento em torno do eixo associado à rotação das pás e à transferência de momento angular para a água."
+        }
+      ],
+      "correct_answer": "E",
+      "explanation": "A fonte separa o empuxo T, componente axial, do torque Q, componente de momento no plano de rotação. Na teoria de elementos de pá, dQ é integrado ao longo das pás para obter o torque total. A alternativa E descreve essa grandeza. A alternativa A é empuxo; B é velocidade; C é geometria; D é potência efetiva do casco, não o momento torsor medido no eixo.",
+      "source": {
+        "author": "LEWIS, Edward V. (ed.)",
+        "title": "Principles of Naval Architecture, Volume II",
+        "edition": "Second Revision (third edition), first printing November 1988",
+        "locator": "Chapter VI, §2.5 — Blade Element Theory of Screw Propeller, printed pp.135–136 (PDF pp.144–145)",
+        "printed_page": "135–136",
+        "pdf_page": "144–145",
+        "library_file_id": "file_00000000ef94820e8f9ae0718efd9071"
+      },
+      "tags": [
+        "Propulsão do navio e propulsores",
+        "Torque do propulsor",
+        "torque do propulsor",
+        "manobrabilidade",
+        "pna-v2",
+        "pna-v2::ch6-s2",
+        "torque-do-propulsor"
+      ],
+      "taxonomy": {
+        "subject_id": "I",
+        "subject_slug": "manobrabilidade",
+        "bibliography_id": "pna-v2",
+        "chapter_id": "pna-v2::ch6-s2",
+        "topic_id": "I-pna-v2-ch6-s2-2-12-torque-do-propulsor",
+        "subtopic_id": null
+      },
+      "tracking": {
+        "subject_slug": "manobrabilidade",
+        "work": {
+          "id": "pna-v2",
+          "title": "LEWIS — Principles of Naval Architecture, Volume II",
+          "author": "LEWIS, Edward V."
+        },
+        "chapter": {
+          "id": "pna-v2::ch6-s2",
+          "number": "ch6-s2",
+          "title": "Chapter VI – Propulsion — Section 2: Theory of Propeller Action",
+          "label": "Chapter VI – Propulsion — Section 2: Theory of Propeller Action"
+        },
+        "section": "Chapter VI – Propulsion — Section 2: Theory of Propeller Action",
+        "module": "2. Propulsão do navio e propulsores",
+        "topic": {
+          "id": "I-pna-v2-ch6-s2-2-12-torque-do-propulsor",
+          "title": "Torque do propulsor"
+        }
+      },
+      "provenance": {
+        "method": "individual-source-audit",
+        "audit_method": "individual-source-audit",
+        "source_audit": {
+          "audit_id": "PSCPP-MAN-171",
+          "reviewed_on": "2026-12-14",
+          "baseline_main_sha": "b3db0c3ddda46c7deb87ae239a0ef33f848c8341",
+          "canonical_bank_path": "data/questions/manobrabilidade.json",
+          "canonical_bank_blob_sha": "7d91a960b5901e1595e723d0382ddd3693616a62",
+          "primary_source": {
+            "title": "Principles of Naval Architecture, Volume II",
+            "author": "Edward V. Lewis (editor)",
+            "edition": "Second Revision (third edition), first printing November 1988",
+            "library_file_id": "file_00000000ef94820e8f9ae0718efd9071",
+            "filename": "Lewis E.V. Principles of Naval Architecture Second Revision. Volume II, 1988.pdf",
+            "locator": "Chapter VI, §2.5 — Blade Element Theory of Screw Propeller, printed pp.135–136 (PDF pp.144–145)"
+          },
+          "fields_reviewed": [
+            "enunciado",
+            "alternativas A–E",
+            "gabarito",
+            "justificativa",
+            "obra",
+            "edição",
+            "capítulo",
+            "seção",
+            "página impressa",
+            "página PDF",
+            "taxonomia",
+            "catálogo",
+            "serving",
+            "resposta única",
+            "duplicidade"
+          ],
+          "source_evidence": "A fonte distingue dT, componente axial, de dQ, componente no plano de rotação; a integração de dQ fornece o torque total Q.",
+          "answer_key_before": "E",
+          "answer_key_after": "E",
+          "answer_key_changed": false,
+          "result": "content-reviewed-and-corrected-catalog-pagination-reconciliation-pending",
+          "catalog_page_check": {
+            "catalog_path": "data/study/bibliography.js",
+            "catalog_entry": "pna-v2",
+            "status": "mismatch-pending-reconciliation",
+            "note": "As páginas impressas observadas no corpo do PDF não coincidem com os intervalos atualmente cadastrados no catálogo para os capítulos/seções do Volume II; não ajustar o catálogo por inferência nesta rodada."
+          },
+          "related_ids_checked": []
+        }
+      }
+    },
+    {
+      "id": "MAN-1661",
+      "subject": "Manobrabilidade do Navio",
+      "module": "2. Propulsão do navio e propulsores",
+      "topic_code": "2.13",
+      "topic": "Passo geométrico",
+      "difficulty": "Fácil",
+      "style": "Situacional",
+      "question": "Ao especificar a geometria de uma hélice de passo constante, o que representa o passo geométrico (ou passo de face)?",
+      "options": [
+        {
+          "key": "A",
+          "text": "A distância axial teórica avançada por um ponto da hélice em uma volta completa, supondo que a hélice se mova em um meio rígido, sem escorregamento."
+        },
+        {
+          "key": "B",
+          "text": "A distância axial efetivamente percorrida pelo navio em uma volta da hélice, já considerando a deformação do escoamento."
+        },
+        {
+          "key": "C",
+          "text": "O diâmetro do círculo descrito pelas pontas das pás durante a rotação."
+        },
+        {
+          "key": "D",
+          "text": "O ângulo entre o eixo do propulsor e a linha de centro do navio."
+        },
+        {
+          "key": "E",
+          "text": "A distância radial entre o cubo e a extremidade da pá, medida no plano do disco."
+        }
+      ],
+      "correct_answer": "A",
+      "explanation": "Lewis define o passo de face ou geométrico como o avanço axial da hélice em uma revolução quando o meio é considerado não deformável. Em água real, o propulsor não avança a distância teórica P por volta: a diferença corresponde ao escorregamento. Assim, B descreve avanço real, C é diâmetro, D é uma orientação do eixo e E é o comprimento radial da pá.",
+      "source": {
+        "author": "LEWIS, Edward V. (ed.)",
+        "title": "Principles of Naval Architecture, Volume II",
+        "edition": "Second Revision (third edition), first printing November 1988",
+        "locator": "Chapter VI, §§6.1–6.2 — General Characteristics; Geometry of Helix, printed pp.164–165 (PDF pp.173–174)",
+        "printed_page": "164–165",
+        "pdf_page": "173–174",
+        "library_file_id": "file_00000000ef94820e8f9ae0718efd9071"
+      },
+      "tags": [
+        "Propulsão do navio e propulsores",
+        "Passo geométrico",
+        "passo geométrico",
+        "manobrabilidade",
+        "pna-v2",
+        "pna-v2::ch6-s6",
+        "passo-geometrico"
+      ],
+      "taxonomy": {
+        "subject_id": "I",
+        "subject_slug": "manobrabilidade",
+        "bibliography_id": "pna-v2",
+        "chapter_id": "pna-v2::ch6-s6",
+        "topic_id": "I-pna-v2-ch6-s6-2-13-passo-geometrico",
+        "subtopic_id": null
+      },
+      "tracking": {
+        "subject_slug": "manobrabilidade",
+        "work": {
+          "id": "pna-v2",
+          "title": "LEWIS — Principles of Naval Architecture, Volume II",
+          "author": "LEWIS, Edward V."
+        },
+        "chapter": {
+          "id": "pna-v2::ch6-s6",
+          "number": "ch6-s6",
+          "title": "Chapter VI – Propulsion — Section 6: Geometry of the Screw Propeller",
+          "label": "Chapter VI – Propulsion — Section 6: Geometry of the Screw Propeller"
+        },
+        "section": "Chapter VI – Propulsion — Section 6: Geometry of the Screw Propeller",
+        "module": "2. Propulsão do navio e propulsores",
+        "topic": {
+          "id": "I-pna-v2-ch6-s6-2-13-passo-geometrico",
+          "title": "Passo geométrico"
+        }
+      },
+      "provenance": {
+        "method": "individual-source-audit",
+        "audit_method": "individual-source-audit",
+        "source_audit": {
+          "audit_id": "PSCPP-MAN-171",
+          "reviewed_on": "2026-12-14",
+          "baseline_main_sha": "b3db0c3ddda46c7deb87ae239a0ef33f848c8341",
+          "canonical_bank_path": "data/questions/manobrabilidade.json",
+          "canonical_bank_blob_sha": "7d91a960b5901e1595e723d0382ddd3693616a62",
+          "primary_source": {
+            "title": "Principles of Naval Architecture, Volume II",
+            "author": "Edward V. Lewis (editor)",
+            "edition": "Second Revision (third edition), first printing November 1988",
+            "library_file_id": "file_00000000ef94820e8f9ae0718efd9071",
+            "filename": "Lewis E.V. Principles of Naval Architecture Second Revision. Volume II, 1988.pdf",
+            "locator": "Chapter VI, §§6.1–6.2 — General Characteristics; Geometry of Helix, printed pp.164–165 (PDF pp.173–174)"
+          },
+          "fields_reviewed": [
+            "enunciado",
+            "alternativas A–E",
+            "gabarito",
+            "justificativa",
+            "obra",
+            "edição",
+            "capítulo",
+            "seção",
+            "página impressa",
+            "página PDF",
+            "taxonomia",
+            "catálogo",
+            "serving",
+            "resposta única",
+            "duplicidade"
+          ],
+          "source_evidence": "A superfície helicoidal tem avanço por revolução igual ao passo P; a seção 6.2 define P como a distância axial avançada enquanto a hélice completa uma revolução. O texto anterior, §2.5, p.137, identifica esse valor como passo de face ou geométrico em meio não deformável.",
+          "answer_key_before": "A",
+          "answer_key_after": "A",
+          "answer_key_changed": false,
+          "result": "content-reviewed-and-corrected-catalog-pagination-reconciliation-pending",
+          "catalog_page_check": {
+            "catalog_path": "data/study/bibliography.js",
+            "catalog_entry": "pna-v2",
+            "status": "mismatch-pending-reconciliation",
+            "note": "As páginas impressas observadas no corpo do PDF não coincidem com os intervalos atualmente cadastrados no catálogo para os capítulos/seções do Volume II; não ajustar o catálogo por inferência nesta rodada."
+          },
+          "related_ids_checked": []
+        }
+      }
+    },
+    {
+      "id": "MAN-1663",
+      "subject": "Manobrabilidade do Navio",
+      "module": "2. Propulsão do navio e propulsores",
+      "topic_code": "2.15",
+      "topic": "Cavitação",
+      "difficulty": "Médio",
+      "style": "Situacional",
+      "question": "Ao examinar uma seção de pá, verifica-se uma redução acentuada da pressão no dorso. Qual condição física caracteriza a cavitação e explica seus efeitos sobre o propulsor?",
+      "options": [
+        {
+          "key": "A",
+          "text": "A pressão local aumenta acima da pressão hidrostática, comprimindo a água e elevando necessariamente o empuxo."
+        },
+        {
+          "key": "B",
+          "text": "O escoamento se separa da superfície por gradiente adverso, sem formação de cavidades de vapor."
+        },
+        {
+          "key": "C",
+          "text": "A pressão local atinge a pressão de vapor da água — podendo a presença de núcleos no mar favorecer o início em pressão um pouco maior — e surgem cavidades que podem alterar empuxo e torque, reduzir eficiência e provocar erosão, vibração e ruído."
+        },
+        {
+          "key": "D",
+          "text": "A temperatura da água cai até o congelamento, formando gelo aderido ao bordo de ataque."
+        },
+        {
+          "key": "E",
+          "text": "O ar atmosférico é necessariamente aspirado pela ponta da pá, sem relação com a pressão local do escoamento."
+        }
+      ],
+      "correct_answer": "C",
+      "explanation": "A seção sobre a natureza da cavitação relaciona sua ocorrência à queda da pressão local até a pressão de vapor. Lewis ressalva que água do mar contém ar dissolvido e núcleos que podem antecipar a formação de cavidades. A seção sobre efeitos prejudiciais descreve mudanças na distribuição de pressão, alterações de empuxo e torque, queda de eficiência, erosão por colapso de bolhas, vibração e ruído. B descreve separação, não a condição de cavitação; A, D e E não correspondem ao mecanismo.",
+      "source": {
+        "author": "LEWIS, Edward V. (ed.)",
+        "title": "Principles of Naval Architecture, Volume II",
+        "edition": "Second Revision (third edition), first printing November 1988",
+        "locator": "Chapter VI, §7.1 — The Nature of Cavitation, printed p.173 (PDF p.182); §7.6 — Detrimental Effects of Cavitation, printed pp.178–180 (PDF pp.187–189)",
+        "printed_page": "173; 178–180",
+        "pdf_page": "182; 187–189",
+        "library_file_id": "file_00000000ef94820e8f9ae0718efd9071"
+      },
+      "tags": [
+        "Propulsão do navio e propulsores",
+        "Cavitação",
+        "cavitação",
+        "manobrabilidade",
+        "pna-v2",
+        "pna-v2::ch6-s7",
+        "cavitacao"
+      ],
+      "taxonomy": {
+        "subject_id": "I",
+        "subject_slug": "manobrabilidade",
+        "bibliography_id": "pna-v2",
+        "chapter_id": "pna-v2::ch6-s7",
+        "topic_id": "I-pna-v2-ch6-s7-2-15-cavitacao",
+        "subtopic_id": null
+      },
+      "tracking": {
+        "subject_slug": "manobrabilidade",
+        "work": {
+          "id": "pna-v2",
+          "title": "LEWIS — Principles of Naval Architecture, Volume II",
+          "author": "LEWIS, Edward V."
+        },
+        "chapter": {
+          "id": "pna-v2::ch6-s7",
+          "number": "ch6-s7",
+          "title": "Chapter VI – Propulsion — Section 7: Cavitation",
+          "label": "Chapter VI – Propulsion — Section 7: Cavitation"
+        },
+        "section": "Chapter VI – Propulsion — Section 7: Cavitation",
+        "module": "2. Propulsão do navio e propulsores",
+        "topic": {
+          "id": "I-pna-v2-ch6-s7-2-15-cavitacao",
+          "title": "Cavitação"
+        }
+      },
+      "provenance": {
+        "method": "individual-source-audit",
+        "audit_method": "individual-source-audit",
+        "source_audit": {
+          "audit_id": "PSCPP-MAN-171",
+          "reviewed_on": "2026-12-14",
+          "baseline_main_sha": "b3db0c3ddda46c7deb87ae239a0ef33f848c8341",
+          "canonical_bank_path": "data/questions/manobrabilidade.json",
+          "canonical_bank_blob_sha": "7d91a960b5901e1595e723d0382ddd3693616a62",
+          "primary_source": {
+            "title": "Principles of Naval Architecture, Volume II",
+            "author": "Edward V. Lewis (editor)",
+            "edition": "Second Revision (third edition), first printing November 1988",
+            "library_file_id": "file_00000000ef94820e8f9ae0718efd9071",
+            "filename": "Lewis E.V. Principles of Naval Architecture Second Revision. Volume II, 1988.pdf",
+            "locator": "Chapter VI, §7.1 — The Nature of Cavitation, printed p.173 (PDF p.182); §7.6 — Detrimental Effects of Cavitation, printed pp.178–180 (PDF pp.187–189)"
+          },
+          "fields_reviewed": [
+            "enunciado",
+            "alternativas A–E",
+            "gabarito",
+            "justificativa",
+            "obra",
+            "edição",
+            "capítulo",
+            "seção",
+            "página impressa",
+            "página PDF",
+            "taxonomia",
+            "catálogo",
+            "serving",
+            "resposta única",
+            "duplicidade"
+          ],
+          "source_evidence": "§7.1 relaciona cavitação à queda de pressão local até a pressão de vapor e ressalva a influência de ar dissolvido e núcleos na água do mar. §7.6 descreve alterações de empuxo/torque e eficiência, erosão por colapso de bolhas, vibração e ruído.",
+          "answer_key_before": "C",
+          "answer_key_after": "C",
+          "answer_key_changed": false,
+          "result": "content-reviewed-and-corrected-catalog-pagination-reconciliation-pending",
+          "catalog_page_check": {
+            "catalog_path": "data/study/bibliography.js",
+            "catalog_entry": "pna-v2",
+            "status": "mismatch-pending-reconciliation",
+            "note": "As páginas impressas observadas no corpo do PDF não coincidem com os intervalos atualmente cadastrados no catálogo para os capítulos/seções do Volume II; não ajustar o catálogo por inferência nesta rodada."
+          },
+          "related_ids_checked": []
+        }
+      }
+    }
+  ]
+}
