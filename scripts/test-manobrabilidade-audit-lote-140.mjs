@@ -22,6 +22,7 @@ import auditLote167 from "../data/question-restorations/manobrabilidade-audit-lo
 import auditLote168 from "../data/question-restorations/manobrabilidade-audit-lote-168.json";
 import auditLote169 from "../data/question-restorations/manobrabilidade-audit-lote-169.json";
 import auditLote170 from "../data/question-restorations/manobrabilidade-audit-lote-170.json";
+import auditLote171 from "../data/question-restorations/manobrabilidade-audit-lote-171.json";
 import { collectActiveQuestionBanks } from "../lib/question-banks-source.js";
 import { buildQuestionFilterFacets, questionMatchesFilters, questionTaxonomy } from "../lib/question-filters.js";
 import { questionQualityState } from "../lib/question-quality-policy.js";
@@ -55,7 +56,6 @@ const expected = [
   ["MAN-1659","D","pna-v2","pna-v2::ch6-s2"],
   ["MAN-1660","E","pna-v2","pna-v2::ch6-s2"],
   ["MAN-1661","A","pna-v2","pna-v2::ch6-s6"],
-  ["MAN-1662","B","pna-v2","pna-v2::ch6-s3"],
   ["MAN-1663","C","pna-v2","pna-v2::ch6-s7"],
   ["MAN-1664","D","pna-v2","pna-v2::ch6-s10"],
   ["MAN-1665","E","pna-v2","pna-v2::ch6-s4"],
@@ -109,7 +109,7 @@ const expected = [
   ["MAN-1744","D","pna-v3","pna-v3::ch9-s13"],
 ];
 const ids = new Set(expected.map(([id]) => id));
-const authored = new Map([...auditLote.questions, ...auditLote141.questions, ...auditLote142.questions, ...auditLote143.questions, ...auditLote144.questions, ...auditLote145.questions, ...auditLote146.questions, ...auditLote147.questions, ...auditLote148.questions, ...auditLote149.questions, ...auditLote150.questions, ...auditLote151.questions, ...auditLote152.questions, ...auditLote163.questions, ...auditLote164.questions, ...auditLote165.questions, ...auditLote166.questions, ...auditLote167.questions, ...auditLote168.questions, ...auditLote169.questions, ...auditLote170.questions].map(q => [q.id,q]));
+const authored = new Map([...auditLote.questions, ...auditLote141.questions, ...auditLote142.questions, ...auditLote143.questions, ...auditLote144.questions, ...auditLote145.questions, ...auditLote146.questions, ...auditLote147.questions, ...auditLote148.questions, ...auditLote149.questions, ...auditLote150.questions, ...auditLote151.questions, ...auditLote152.questions, ...auditLote163.questions, ...auditLote164.questions, ...auditLote165.questions, ...auditLote166.questions, ...auditLote167.questions, ...auditLote168.questions, ...auditLote169.questions, ...auditLote170.questions, ...auditLote171.questions].map(q => [q.id,q]));
 const active = collectActiveQuestionBanks().manobrabilidade;
 assert.ok(active, "Banco Manobrabilidade não foi montado");
 const served = active.questions.filter(q => ids.has(q.id));
@@ -136,6 +136,27 @@ assert.ok(facets.chapters.some(item => item.id === "msc1053::ch1"), "Facet MSC/C
 assert.ok(facets.chapters.some(item => item.id === "msc1053::app4"), "Facet MSC/Circ.1053 Appendix 4 ausente");
 for (const chapter of ["pna-v2::ch6-s2","pna-v2::ch6-s3","pna-v2::ch6-s6","pna-v2::ch6-s7","larsson-resistance::ch3","larsson-resistance::ch4","larsson-resistance::ch5","larsson-resistance::ch6","larsson-resistance::ch8"]) assert.ok(facets.chapters.some(item => item.id === chapter), `Facet Larsson ausente: ${chapter}`);
 const servedIds = new Set(served.map(q => q.id));
+
+const pending1662 = canonical.questions.find(q => q.id === "MAN-1662");
+assert.ok(pending1662, "Questão canônica MAN-1662 ausente");
+assert.deepEqual(applyContentEditorialRestoration("manobrabilidade", pending1662), pending1662,
+  "MAN-1662 deve permanecer sem override até a reconciliação da bibliografia da §3");
+assert.ok(questionQualityState(pending1662).active, "MAN-1662 deve conservar o estado canônico enquanto a fonte é reconciliada");
+assert.ok(servedIds.has("MAN-1662"), "MAN-1662 não pode desaparecer da camada servida por estar pendente de auditoria");
+assert.ok(!authored.has("MAN-1662"), "MAN-1662 não pode ser marcado como tecnicamente auditado nesta rodada");
+for (const q of auditLote171.questions) {
+  const original = canonical.questions.find(item => item.id === q.id);
+  assert.ok(original, `Questão canônica ausente no lote 171: ${q.id}`);
+  assert.equal(q.correct_answer, original.correct_answer, `Gabarito alterado no lote 171: ${q.id}`);
+  assert.equal(q.answer, original.answer, `Campo legado de gabarito alterado no lote 171: ${q.id}`);
+  assert.deepEqual(q.options.map(o => o.key), ["A","B","C","D","E"], `Alternativas fora de ordem no lote 171: ${q.id}`);
+  assert.equal(new Set(q.options.map(o => o.text.trim())).size, 5, `Alternativas duplicadas no lote 171: ${q.id}`);
+  assert.ok(q.explanation && q.source?.locator, `Justificativa ou localizador ausente no lote 171: ${q.id}`);
+  assert.equal(q.provenance?.source_audit?.answer_key_changed, false, `Mudança de gabarito não autorizada no lote 171: ${q.id}`);
+  assert.equal(q.provenance?.source_audit?.catalog_page_check?.status, "mismatch-pending-reconciliation",
+    `Pendência de paginação do catálogo não registrada: ${q.id}`);
+}
+
 
 // MAN-1666 has a verified editorial override, but the canonical record carries
 // legacy pscpp-deep-refine-v4 provenance. The quality policy therefore keeps it
