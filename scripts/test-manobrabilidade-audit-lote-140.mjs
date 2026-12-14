@@ -25,6 +25,7 @@ import auditLote170 from "../data/question-restorations/manobrabilidade-audit-lo
 import auditLote171 from "../data/question-restorations/manobrabilidade-audit-lote-171.json";
 import auditLote172 from "../data/question-restorations/manobrabilidade-audit-lote-172.json";
 import auditLote174 from "../data/question-restorations/manobrabilidade-audit-lote-174.json";
+import auditLote175 from "../data/question-restorations/manobrabilidade-audit-lote-175.json";
 import { collectActiveQuestionBanks } from "../lib/question-banks-source.js";
 import { buildQuestionFilterFacets, questionMatchesFilters, questionTaxonomy } from "../lib/question-filters.js";
 import { questionQualityState } from "../lib/question-quality-policy.js";
@@ -375,3 +376,23 @@ assert.ok(auditLote174.audit.pending_ids.includes("MAN-1679"), "MAN-1679 deve pe
 assert.ok(auditLote174.audit.pending_ids.includes("MAN-1681"), "MAN-1681 deve permanecer documentado como duplicidade com MAN-218");
 assert.ok(!auditLote174.questions.some(q=>["MAN-1679","MAN-1681"].includes(q.id)), "MAN-1679/MAN-1681 não devem ser alterados neste lote");
 console.log("Lote 174: MAN-1680–MAN-1682 servidos; teste 10°/10°, cálculo de overshoot, correção de fonte/taxonomia, filtros e preservação de atividade aprovados; MAN-1679 permanece pendente por duplicidade candidata.");
+
+// Lote 175: quatro itens cotejados individualmente com Lewis PNA III e IMO MSC.137(76).
+for (const original of auditLote175.questions) {
+  const served = servedById.get(original.id);
+  assert.ok(served, `Questão não servida: ${original.id}`);
+  assert.equal(served.provenance?.source_audit?.audit_id, "PSCPP-MAN-175");
+  assert.equal(served.correct_answer, canonical.questions.find(q=>q.id===original.id).correct_answer);
+  assert.equal(served.source.locator, served.tracking.section);
+  assert.equal(served.taxonomy.topic_id, canonical.questions.find(q=>q.id===original.id).taxonomy.topic_id);
+  assert.equal(served.topic_code, canonical.questions.find(q=>q.id===original.id).topic_code);
+  assert.deepEqual(questionQualityState(served), questionQualityState(canonical.questions.find(q=>q.id===original.id)));
+  assert.deepEqual(served.options.map(o=>o.key).sort(), ["A","B","C","D","E"]);
+  assert.equal(new Set(served.options.map(o=>o.text.trim().toLowerCase())).size, 5);
+  assert.ok(questionMatchesFilters(served, {work_id:served.taxonomy.bibliography_id,chapter_id:served.taxonomy.chapter_id}, "manobrabilidade"));
+}
+assert.equal(auditLote175.questions.find(q=>q.id==="MAN-1683").source.printed_page,"202–204");
+assert.equal(auditLote175.questions.find(q=>q.id==="MAN-1684").source.locator,"Annex 6, §4.2.3 — Definition of advance, printed Annex 6 p.3 (PDF p.3).");
+assert.equal(auditLote175.questions.find(q=>q.id==="MAN-1685").source.printed_page,"263");
+assert.equal(auditLote175.questions.find(q=>q.id==="MAN-1686").source.printed_page,"Annex 6, p.5");
+console.log("Lote 175: MAN-1683–1686 servidas, fontes/localizadores/taxonomia/filtros/gabaritos/atividade verificados.");
