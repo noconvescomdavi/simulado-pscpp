@@ -24,6 +24,7 @@ import auditLote169 from "../data/question-restorations/manobrabilidade-audit-lo
 import auditLote170 from "../data/question-restorations/manobrabilidade-audit-lote-170.json";
 import auditLote171 from "../data/question-restorations/manobrabilidade-audit-lote-171.json";
 import auditLote172 from "../data/question-restorations/manobrabilidade-audit-lote-172.json";
+import auditLote173 from "../data/question-restorations/manobrabilidade-audit-lote-173.json";
 import { collectActiveQuestionBanks } from "../lib/question-banks-source.js";
 import { buildQuestionFilterFacets, questionMatchesFilters, questionTaxonomy } from "../lib/question-filters.js";
 import { questionQualityState } from "../lib/question-quality-policy.js";
@@ -63,6 +64,10 @@ const expected = [
   ["MAN-1665","E","pna-v2","pna-v2::ch6-s4"],
   ["MAN-1667","B","pna-v2","pna-v2::ch6-s4"],
   ["MAN-1668","C","pna-v2","pna-v2::ch6-s10"],
+  ["MAN-1669","D","pna-v3","pna-v3::ch9-s14"],
+  ["MAN-1670","E","pna-v3","pna-v3::ch9-s14"],
+  ["MAN-1671","A","pna-v3","pna-v3::ch9-s14"],
+  ["MAN-1672","B","pna-v3","pna-v3::ch9-s14"],
   ["MAN-1697","B","msc1228","msc1228::s3"],
   ["MAN-1698","C","msc1228","msc1228::s3"],
   ["MAN-1699","D","msc1228","msc1228::s4"],
@@ -111,7 +116,7 @@ const expected = [
   ["MAN-1744","D","pna-v3","pna-v3::ch9-s13"],
 ];
 const ids = new Set(expected.map(([id]) => id));
-const authored = new Map([...auditLote.questions, ...auditLote141.questions, ...auditLote142.questions, ...auditLote143.questions, ...auditLote144.questions, ...auditLote145.questions, ...auditLote146.questions, ...auditLote147.questions, ...auditLote148.questions, ...auditLote149.questions, ...auditLote150.questions, ...auditLote151.questions, ...auditLote152.questions, ...auditLote163.questions, ...auditLote164.questions, ...auditLote165.questions, ...auditLote166.questions, ...auditLote167.questions, ...auditLote168.questions, ...auditLote169.questions, ...auditLote170.questions, ...auditLote171.questions, ...auditLote172.questions].map(q => [q.id,q]));
+const authored = new Map([...auditLote.questions, ...auditLote141.questions, ...auditLote142.questions, ...auditLote143.questions, ...auditLote144.questions, ...auditLote145.questions, ...auditLote146.questions, ...auditLote147.questions, ...auditLote148.questions, ...auditLote149.questions, ...auditLote150.questions, ...auditLote151.questions, ...auditLote152.questions, ...auditLote163.questions, ...auditLote164.questions, ...auditLote165.questions, ...auditLote166.questions, ...auditLote167.questions, ...auditLote168.questions, ...auditLote169.questions, ...auditLote170.questions, ...auditLote171.questions, ...auditLote172.questions, ...auditLote173.questions].map(q => [q.id,q]));
 const active = collectActiveQuestionBanks().manobrabilidade;
 assert.ok(active, "Banco Manobrabilidade não foi montado");
 const served = active.questions.filter(q => ids.has(q.id));
@@ -335,3 +340,40 @@ for (const [id, [printedPage, pdfPage]] of Object.entries(batch172Pages)) {
 }
 
 console.log("Lotes auditados: 79 questões ativas; IDs/gabaritos/módulos/tópicos preservados; fontes, taxonomia, localizadores e filtros servidos; sem duplicidade exata de enunciado.");
+
+
+const batch173Pages = {
+  "MAN-1669": ["291–292","300–301","Chapter IX, §14.1 — Geometry, Forces, and Moments"],
+  "MAN-1670": ["292–293","301–302","Chapter IX, §14.1 — Geometry, Forces, and Moments"],
+  "MAN-1671": ["291, 298–299","300, 307–308","Chapter IX, §§14.1 and 14.4 — Geometry and Effect of Aspect Ratio"],
+  "MAN-1672": ["293","302","Chapter IX, §14.2 — Flow Around a Ship's Rudder"],
+};
+for (const [id, [printedPage, pdfPage, locator]] of Object.entries(batch173Pages)) {
+  const original = canonical.questions.find(q => q.id === id);
+  const corrected = servedById.get(id);
+  assert.ok(corrected, `Questão não servida após pack 173: ${id}`);
+  assert.equal(corrected.provenance?.source_audit?.audit_id, "PSCPP-MAN-173", `Pack 173 não prevaleceu: ${id}`);
+  assert.equal(corrected.correct_answer, original.correct_answer, `Gabarito alterado: ${id}`);
+  assert.equal(corrected.source.locator, corrected.tracking.section, `Localizador/tracking divergente: ${id}`);
+  assert.equal(corrected.source.locator, locator);
+  assert.equal(corrected.source.edition, "2nd Revision, 1989");
+  assert.equal(corrected.source.printed_page, printedPage);
+  assert.equal(corrected.source.pdf_page, pdfPage);
+  assert.equal(corrected.taxonomy.bibliography_id, "pna-v3");
+  assert.equal(corrected.taxonomy.chapter_id, "pna-v3::ch9-s14");
+  assert.equal(corrected.taxonomy.topic_id, original.taxonomy.topic_id, `topic_id/histórico alterado: ${id}`);
+  assert.equal(corrected.tracking.topic.id, original.tracking.topic.id, `tracking.topic.id alterado: ${id}`);
+  assert.equal(corrected.topic, original.topic, `rótulo de tópico alterado: ${id}`);
+  assert.equal(corrected.topic_code, original.topic_code, `topic_code alterado: ${id}`);
+  assert.equal(corrected.module, original.module, `módulo alterado: ${id}`);
+  assert.deepEqual(questionQualityState(corrected), questionQualityState(original), `Atividade/quarentena alterada: ${id}`);
+  assert.ok(questionMatchesFilters(corrected, {work_id:"pna-v3",chapter_id:"pna-v3::ch9-s14"}, "manobrabilidade"), `Filtro PNA III §14 falhou: ${id}`);
+  assert.deepEqual(corrected.options.map(o=>o.key).sort(), ["A","B","C","D","E"]);
+  assert.equal(new Set(corrected.options.map(o=>o.text.trim().toLocaleLowerCase("pt-BR"))).size, 5, `Alternativas repetidas: ${id}`);
+  assert.ok(!/ao preparar uma nota técnica para uma prova de aceitação/i.test(corrected.question), `Molde contextual permaneceu: ${id}`);
+  const exactStemDuplicates = active.questions.filter(other => other.id !== id &&
+    String(other.question||"").trim().replace(/\\s+/g," ").toLocaleLowerCase("pt-BR") ===
+    String(corrected.question||"").trim().replace(/\\s+/g," ").toLocaleLowerCase("pt-BR"));
+  assert.equal(exactStemDuplicates.length, 0, `Enunciado duplicado exato servido: ${id}`);
+}
+console.log("Lote 173: MAN-1669–MAN-1672 servidos com gabaritos, taxonomia, proveniência, páginas e estado de atividade preservados; filtros PNA III §14 aprovados.");
