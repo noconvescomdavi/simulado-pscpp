@@ -50,6 +50,9 @@
       "Histórico de alunos não alterado",
       "Nenhuma questão em quarentena reativada",
       "Neon não utilizado"
+    ],
+    "invariants": [
+      "topic_id MAN-1662 preservado para continuidade do histórico; apenas chapter_id/tracking.chapter corrigidos para a seção documental §3."
     ]
   },
   "questions": [
@@ -642,7 +645,7 @@
         "subject_slug": "manobrabilidade",
         "bibliography_id": "pna-v2",
         "chapter_id": "pna-v2::ch6-s3",
-        "topic_id": "I-pna-v2-ch6-s3-2-14-razao-de-avanco",
+        "topic_id": "I-pna-v2-ch6-s2-2-14-razao-de-avanco",
         "subtopic_id": null
       },
       "tracking": {
@@ -661,7 +664,7 @@
         "section": "Chapter VI – Propulsion — Section 3: Law of Similitude for Propellers",
         "module": "2. Propulsão do navio e propulsores",
         "topic": {
-          "id": "I-pna-v2-ch6-s3-2-14-razao-de-avanco",
+          "id": "I-pna-v2-ch6-s2-2-14-razao-de-avanco",
           "title": "Razão de avanço"
         }
       },
@@ -711,7 +714,8 @@
             "note": "O localizador impresso da questão está contido no intervalo atualizado da seção correspondente no catálogo runtime."
           },
           "taxonomy_before": "pna-v2::ch6-s2",
-          "taxonomy_after": "pna-v2::ch6-s3"
+          "taxonomy_after": "pna-v2::ch6-s3",
+          "topic_id_preserved_for_history": true
         }
       }
     }
