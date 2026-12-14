@@ -1,0 +1,31 @@
+name: Manobrabilidade Audit Lote 171
+
+on:
+  pull_request:
+    types: [opened, synchronize, reopened]
+    paths:
+      - "data/question-restorations/manobrabilidade-audit-lote-171.json"
+      - "lib/question-restorations.js"
+      - "data/study/bibliography.js"
+      - "scripts/test-manobrabilidade-audit-lote-140.mjs"
+      - ".github/workflows/manobrabilidade-audit-lote-171.yml"
+  workflow_dispatch:
+
+permissions:
+  contents: read
+
+jobs:
+  validate:
+    runs-on: ubuntu-latest
+    steps:
+      - name: Checkout
+        uses: actions/checkout@v4
+      - name: Setup Node
+        uses: actions/setup-node@v4
+        with:
+          node-version: 20
+          cache: npm
+      - name: Install
+        run: npm ci
+      - name: Manobrabilidade runtime, serving, taxonomy and filters
+        run: npm run test:manobrabilidade-audit-lote-140
