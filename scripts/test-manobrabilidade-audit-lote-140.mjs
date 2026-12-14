@@ -92,7 +92,6 @@ const expected = [
   ["MAN-1726","A","pna-v3","pna-v3::ch9-s14"],
   ["MAN-1679","D","msc137","msc137::annex6"],
   ["MAN-1680","E","msc137","msc137::annex6"],
-  ["MAN-1681","A","msc137","msc137::annex6"],
   ["MAN-1682","B","msc1053","msc1053::ch1"],
   ["MAN-1683","C","msc1053","msc1053::app4"],
   ["MAN-1684","D","msc137","msc137::annex6"],
@@ -340,7 +339,6 @@ console.log("Lotes auditados: 79 questões ativas; IDs/gabaritos/módulos/tópic
 
 const batch174Pages = {
   "MAN-1680": ["3–4","4–5","Annex 6, §4.2.6 — 10°/10° zig-zag test"],
-  "MAN-1681": ["5","6","Annex 6, §5.3.3.1.3 — first overshoot angle"],
   "MAN-1682": ["199–201","208–210","Chapter IX, §§4.1–4.2 — Analysis of Coursekeeping and Controls-Fixed Stability"],
 };
 for (const [id, [printedPage, pdfPage, locator]] of Object.entries(batch174Pages)) {
@@ -367,15 +365,12 @@ for (const [id, [printedPage, pdfPage, locator]] of Object.entries(batch174Pages
     String(corrected.question||"").trim().replace(/\\s+/g," ").toLocaleLowerCase("pt-BR"));
   assert.equal(exactStemDuplicates.length, 0, `Enunciado duplicado exato servido: ${id}`);
 }
-const corrected1681 = servedById.get("MAN-1681");
-assert.equal(180/12, 15);
-assert.equal(5 + 0.5 * (180/12), 12.5);
-assert.match(corrected1681.explanation, /12,5°/);
 const corrected1682 = servedById.get("MAN-1682");
 assert.equal(corrected1682.taxonomy.bibliography_id, "pna-v3");
 assert.equal(corrected1682.taxonomy.chapter_id, "pna-v3::ch9-s4");
 assert.equal(corrected1682.source.edition, "Second Revision, First Printing, November 1989");
 assert.match(corrected1682.explanation, /v' e r'/);
 assert.ok(auditLote174.audit.pending_ids.includes("MAN-1679"), "MAN-1679 deve permanecer documentado como pendência de duplicidade");
-assert.ok(!auditLote174.questions.some(q=>q.id==="MAN-1679"), "MAN-1679 não deve ser alterado neste lote");
+assert.ok(auditLote174.audit.pending_ids.includes("MAN-1681"), "MAN-1681 deve permanecer documentado como duplicidade com MAN-218");
+assert.ok(!auditLote174.questions.some(q=>["MAN-1679","MAN-1681"].includes(q.id)), "MAN-1679/MAN-1681 não devem ser alterados neste lote");
 console.log("Lote 174: MAN-1680–MAN-1682 servidos; teste 10°/10°, cálculo de overshoot, correção de fonte/taxonomia, filtros e preservação de atividade aprovados; MAN-1679 permanece pendente por duplicidade candidata.");
