@@ -15,14 +15,10 @@
       "MAN-1659",
       "MAN-1660",
       "MAN-1661",
+      "MAN-1662",
       "MAN-1663"
     ],
-    "pending_ids": [
-      {
-        "id": "MAN-1662",
-        "reason": "A definição J=VA/(nD) foi localizada em Chapter VI §3.1–3.2, mas o localizador/taxonomia vigente aponta §2 e a bibliografia PSCPP seleciona §§1,2,4,6,7,10, não §3. Necessária reconciliação com fonte/escopo antes de corrigir ou marcar source_verified."
-      }
-    ],
+    "pending_ids": [],
     "answer_keys_preserved": true,
     "primary_sources": [
       {
@@ -33,8 +29,8 @@
       }
     ],
     "catalog_reconciliation": {
-      "status": "pending",
-      "finding": "O catálogo data/study/bibliography.js registra intervalos do Chapter VI que não coincidem com os números impressos observados no corpo do PDF. A extensão do desvio por seção deve ser reconciliada antes de alterar a bibliografia compartilhada."
+      "status": "verified-for-reviewed-sections",
+      "finding": "Os intervalos do catálogo foram alinhados ao rodapé impresso do PDF para Chapter VI §§2,3,4,6,7 e 10; as seções 1,5,8,9 não foram reavaliadas nesta rodada."
     },
     "duplicate_findings": [
       {
@@ -174,12 +170,12 @@
           "answer_key_before": "D",
           "answer_key_after": "D",
           "answer_key_changed": false,
-          "result": "content-reviewed-and-corrected-catalog-pagination-reconciliation-pending",
+          "result": "reviewed-and-corrected",
           "catalog_page_check": {
             "catalog_path": "data/study/bibliography.js",
             "catalog_entry": "pna-v2",
-            "status": "mismatch-pending-reconciliation",
-            "note": "As páginas impressas observadas no corpo do PDF não coincidem com os intervalos atualmente cadastrados no catálogo para os capítulos/seções do Volume II; não ajustar o catálogo por inferência nesta rodada."
+            "status": "matched",
+            "note": "O localizador impresso da questão está contido no intervalo atualizado da seção correspondente no catálogo runtime."
           },
           "related_ids_checked": [
             "pscpp::generated::man::1144"
@@ -310,12 +306,12 @@
           "answer_key_before": "E",
           "answer_key_after": "E",
           "answer_key_changed": false,
-          "result": "content-reviewed-and-corrected-catalog-pagination-reconciliation-pending",
+          "result": "reviewed-and-corrected",
           "catalog_page_check": {
             "catalog_path": "data/study/bibliography.js",
             "catalog_entry": "pna-v2",
-            "status": "mismatch-pending-reconciliation",
-            "note": "As páginas impressas observadas no corpo do PDF não coincidem com os intervalos atualmente cadastrados no catálogo para os capítulos/seções do Volume II; não ajustar o catálogo por inferência nesta rodada."
+            "status": "matched",
+            "note": "O localizador impresso da questão está contido no intervalo atualizado da seção correspondente no catálogo runtime."
           },
           "related_ids_checked": []
         }
@@ -438,12 +434,12 @@
           "answer_key_before": "A",
           "answer_key_after": "A",
           "answer_key_changed": false,
-          "result": "content-reviewed-and-corrected-catalog-pagination-reconciliation-pending",
+          "result": "reviewed-and-corrected",
           "catalog_page_check": {
             "catalog_path": "data/study/bibliography.js",
             "catalog_entry": "pna-v2",
-            "status": "mismatch-pending-reconciliation",
-            "note": "As páginas impressas observadas no corpo do PDF não coincidem com os intervalos atualmente cadastrados no catálogo para os capítulos/seções do Volume II; não ajustar o catálogo por inferência nesta rodada."
+            "status": "matched",
+            "note": "O localizador impresso da questão está contido no intervalo atualizado da seção correspondente no catálogo runtime."
           },
           "related_ids_checked": []
         }
@@ -566,14 +562,141 @@
           "answer_key_before": "C",
           "answer_key_after": "C",
           "answer_key_changed": false,
-          "result": "content-reviewed-and-corrected-catalog-pagination-reconciliation-pending",
+          "result": "reviewed-and-corrected",
           "catalog_page_check": {
             "catalog_path": "data/study/bibliography.js",
             "catalog_entry": "pna-v2",
-            "status": "mismatch-pending-reconciliation",
-            "note": "As páginas impressas observadas no corpo do PDF não coincidem com os intervalos atualmente cadastrados no catálogo para os capítulos/seções do Volume II; não ajustar o catálogo por inferência nesta rodada."
+            "status": "matched",
+            "note": "O localizador impresso da questão está contido no intervalo atualizado da seção correspondente no catálogo runtime."
           },
           "related_ids_checked": []
+        }
+      }
+    },
+    {
+      "id": "MAN-1662",
+      "subject": "Manobrabilidade do Navio",
+      "module": "2. Propulsão do navio e propulsores",
+      "topic_code": "2.14",
+      "topic": "Razão de avanço",
+      "difficulty": "Médio",
+      "style": "Situacional",
+      "question": "Na comparação de propulsores geometricamente semelhantes, qual parâmetro adimensional relaciona a velocidade de avanço da água, a rotação e o diâmetro da hélice?",
+      "options": [
+        {
+          "key": "A",
+          "text": "O coeficiente de empuxo KT, que relaciona o empuxo à densidade, à rotação e à quinta potência do diâmetro."
+        },
+        {
+          "key": "B",
+          "text": "A razão de avanço J, definida por VA/(nD), em que VA é a velocidade de avanço, n é a rotação em revoluções por segundo e D é o diâmetro."
+        },
+        {
+          "key": "C",
+          "text": "O coeficiente de torque KQ, que relaciona o momento torsor à densidade, à rotação e à quinta potência do diâmetro."
+        },
+        {
+          "key": "D",
+          "text": "A razão de passo P/D, que compara o passo geométrico da hélice com seu diâmetro."
+        },
+        {
+          "key": "E",
+          "text": "A fração de esteira w, que expressa a diferença entre a velocidade do navio e a velocidade de avanço como fração da velocidade do navio."
+        }
+      ],
+      "correct_answer": "B",
+      "explanation": "A análise dimensional e os ensaios em água aberta usam a razão de avanço J=VA/(nD). O parâmetro compara a velocidade de avanço com o produto da rotação (em revoluções por segundo) pelo diâmetro e é adimensional. KT é coeficiente de empuxo, KQ é coeficiente de torque, P/D é razão geométrica de passo e w é fração de esteira; nenhum deles representa essa relação.",
+      "source": {
+        "author": "LEWIS, Edward V. (ed.)",
+        "title": "Principles of Naval Architecture, Volume II",
+        "edition": "Second Revision (third edition), first printing November 1988",
+        "locator": "Chapter VI, §3.1 — Dimensional Analysis; §3.2 — Open-water Tests, printed pp.143–145 (PDF pp.152–154)",
+        "printed_page": "143–145",
+        "pdf_page": "152–154",
+        "library_file_id": "file_00000000ef94820e8f9ae0718efd9071"
+      },
+      "tags": [
+        "Propulsão do navio e propulsores",
+        "Razão de avanço",
+        "razão de avanço",
+        "manobrabilidade",
+        "pna-v2",
+        "pna-v2::ch6-s2",
+        "razao-de-avanco"
+      ],
+      "taxonomy": {
+        "subject_id": "I",
+        "subject_slug": "manobrabilidade",
+        "bibliography_id": "pna-v2",
+        "chapter_id": "pna-v2::ch6-s2",
+        "topic_id": "I-pna-v2-ch6-s2-2-14-razao-de-avanco",
+        "subtopic_id": null
+      },
+      "tracking": {
+        "subject_slug": "manobrabilidade",
+        "work": {
+          "id": "pna-v2",
+          "title": "LEWIS — Principles of Naval Architecture, Volume II",
+          "author": "LEWIS, Edward V."
+        },
+        "chapter": {
+          "id": "pna-v2::ch6-s2",
+          "number": "ch6-s2",
+          "title": "Chapter VI – Propulsion — Section 2: Theory of Propeller Action",
+          "label": "Chapter VI – Propulsion — Section 2: Theory of Propeller Action"
+        },
+        "section": "Chapter VI – Propulsion — Section 2: Theory of Propeller Action",
+        "module": "2. Propulsão do navio e propulsores",
+        "topic": {
+          "id": "I-pna-v2-ch6-s2-2-14-razao-de-avanco",
+          "title": "Razão de avanço"
+        }
+      },
+      "provenance": {
+        "method": "individual-source-audit",
+        "audit_method": "individual-source-audit",
+        "source_audit": {
+          "audit_id": "PSCPP-MAN-171",
+          "reviewed_on": "2026-12-14",
+          "baseline_main_sha": "b3db0c3ddda46c7deb87ae239a0ef33f848c8341",
+          "canonical_bank_path": "data/questions/manobrabilidade.json",
+          "canonical_bank_blob_sha": "7d91a960b5901e1595e723d0382ddd3693616a62",
+          "primary_source": {
+            "title": "Principles of Naval Architecture, Volume II",
+            "author": "Edward V. Lewis (editor)",
+            "edition": "Second Revision (third edition), first printing November 1988",
+            "library_file_id": "file_00000000ef94820e8f9ae0718efd9071",
+            "filename": "Lewis E.V. Principles of Naval Architecture Second Revision. Volume II, 1988.pdf",
+            "locator": "Chapter VI, §3.1 — Dimensional Analysis; §3.2 — Open-water Tests, printed pp.143–145 (PDF pp.152–154)"
+          },
+          "fields_reviewed": [
+            "enunciado",
+            "alternativas A–E",
+            "gabarito",
+            "justificativa",
+            "obra",
+            "edição",
+            "capítulo",
+            "seção",
+            "página impressa",
+            "página PDF",
+            "taxonomia",
+            "catálogo",
+            "serving",
+            "resposta única",
+            "duplicidade"
+          ],
+          "source_evidence": "A seção 3.1 estabelece a análise dimensional do propulsor; a seção 3.2 apresenta ensaios em água aberta e curvas em função de J. A razão de avanço é J=VA/(nD), com VA como velocidade de avanço, n em revoluções por segundo e D como diâmetro.",
+          "answer_key_before": "B",
+          "answer_key_after": "B",
+          "answer_key_changed": false,
+          "result": "reviewed-and-corrected",
+          "catalog_page_check": {
+            "catalog_path": "data/study/bibliography.js",
+            "catalog_entry": "pna-v2",
+            "status": "matched",
+            "note": "O localizador impresso da questão está contido no intervalo atualizado da seção correspondente no catálogo runtime."
+          }
         }
       }
     }
