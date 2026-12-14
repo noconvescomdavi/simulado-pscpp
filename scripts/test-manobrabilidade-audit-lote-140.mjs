@@ -322,8 +322,8 @@ for (const [id, [printedPage, pdfPage]] of Object.entries(batch172Pages)) {
   assert.equal(corrected.correct_answer, original.correct_answer, `Gabarito alterado: ${id}`);
   assert.equal(corrected.source.locator, corrected.tracking.section, `Localizador/tracking divergente: ${id}`);
   assert.equal(corrected.source.edition, "Second Revision, 1988");
-  assert.equal(corrected.source.printed_page, printedPage[0]);
-  assert.equal(corrected.source.pdf_page, printedPage[1]);
+  assert.equal(corrected.source.printed_page, printedPage);
+  assert.equal(corrected.source.pdf_page, pdfPage);
   assert.equal(corrected.taxonomy.topic_id, original.taxonomy.topic_id, `topic_id/histórico alterado: ${id}`);
   assert.equal(corrected.tracking.topic.id, original.tracking.topic.id, `tracking.topic.id/histórico alterado: ${id}`);
   assert.equal(corrected.topic, original.topic, `Rótulo de tópico alterado: ${id}`);
