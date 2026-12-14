@@ -19,6 +19,10 @@ https://navcen.uscg.gov/sites/default/files/pdf/marcomms/imo/msc_resolutions/Res
 - §4.2.7, document page 4 / PDF p.5, define o primeiro overshoot como a desviação adicional de proa após o segundo execute.
 - §5.3.3.1.3, document page 5 / PDF p.6, estabelece (5 + 1/2(L/V)) graus para 10 s ≤ L/V < 30 s.
 
+## Bibliografia oficial vigente do PSCPP
+DPC, *Bibliografia sugerida para o Processo Seletivo à Categoria de Praticante de Prático*, Anexo 2-B, edição disponibilizada em abril de 2026. A lista de Manobrabilidade inclui PNA Volume III, Chapter IX Sections 1, 3, 4, 5, 6, 10, 12, 13 e 14; inclui também a Resolution MSC.137(76), Annex 6 §§4–6. Isso confirma que PNA III §4 é fonte autorizada para MAN-1682 e MSC.137(76) é fonte autorizada para MAN-1680.
+Fonte oficial: https://www.marinha.mil.br/dpc/sites/www.marinha.mil.br.dpc/files/2026-04/BIBLIOGRAFIA%20-%20FINAL.pdf
+
 ## Fonte primária — PNA III
 Lewis (ed.), *Principles of Naval Architecture*, Volume III, Second Revision, first printing November 1989. PDF da Biblioteca: `file_00000000cc94820e96e089a66666040b`, Library ID `libfile_a1e618858e888191ad2c56aa36d4ad01`.
 - Chapter IX §4.1, printed p.199 / PDF p.208: solução linear (13); quando ambos os índices de estabilidade são negativos, v' e r' tendem a zero com o tempo e o navio retoma uma trajetória retilínea em nova direção.
