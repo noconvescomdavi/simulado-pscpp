@@ -314,7 +314,7 @@ const batch172Pages = {
   "MAN-1667": ["153","162"],
   "MAN-1668": ["231–232","240–241"],
 };
-for (const [id, printedPage, pdfPage] of Object.entries(Object.fromEntries(Object.entries(batch172Pages).map(([id,p])=>[id,p])))) {
+for (const [id, [printedPage, pdfPage]] of Object.entries(batch172Pages)) {
   const original = canonical.questions.find(q => q.id === id);
   const corrected = applyContentEditorialRestoration("manobrabilidade", original);
   assert.ok(corrected, `Override reconciliado ausente: ${id}`);
