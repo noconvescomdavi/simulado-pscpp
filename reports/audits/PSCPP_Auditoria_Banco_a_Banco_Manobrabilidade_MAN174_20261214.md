@@ -51,4 +51,10 @@ Lewis (ed.), *Principles of Naval Architecture*, Volume III, Second Revision, fi
 IDs e gabaritos E/A/B preservados; topic_id, tracking.topic.id, módulo, topic_code, dificuldade, estilo e estados de atividade/quarentena preservados. Banco canônico e banco separado do Simulado PSCPP não alterados; nenhum dado/histórico de aluno ou Neon alterado.
 
 ## Estado de validação e publicação
-Correções de MAN-1680 e MAN-1682 propostas no PR #422, branch `audit/manobrabilidade-1634-1643`. Ainda não há aprovação técnica integral: aguardar GitHub Actions, Vercel Preview e comparação com baseline. PR permanece OPEN; sem merge. Produção permanece na main anterior até integração comprovada.
+- Workflow dedicado `Manobrabilidade Audit Lote 174`: SUCCESS no run 49390898309. O teste cumulativo de serving, taxonomia, filtros, gabaritos, alternativas, páginas e preservação de atividade passou; `npm run build` também passou.
+- Vercel Preview: READY para SHA `c7b51e5180e398101cc64a1849f7fc7926d58a70`, deployment `dpl_GmcuaKyw4PrV2zJec5d94pkn8nni`, URL https://estibordo-pscpp-bcjzrf9fe-estibordo.vercel.app.
+- `Audit Main Question Banks` e `Full Question Bank Audit`: SUCCESS no mesmo head.
+- Gates globais ainda falham por Arte Naval, fora do escopo desta execução: `test-notebook-complete-stems` falha em ANV-0003 porque o item permanece quarantined/inactive enquanto o teste exige ativo; os arquivos canônicos, restauração e teste de Arte Naval têm os mesmos blobs em main e branch. O baseline main falha antes em ANV-0006, portanto não se afirma que o mesmo erro ANV-0003 tenha sido observado após esse ponto no baseline. Não reativar a questão.
+- `PSCPP Integral Bank Audit`: falha na validação de taxonomia com 3.523 expansões de Arte Naval (IDs esperados ANV-..., expansões AN-C10-... sem `question_type`/`provenance`). Os arquivos de Arte Naval e a lógica de geração não foram modificados neste lote; não corrigir outro banco nesta execução.
+- PR #422 permanece OPEN, sem merge. PR #419 permanece OPEN/DRAFT e cobre MAN-1669–1678; ambos alteram o loader compartilhado e exigem reconciliação antes de qualquer integração.
+- Produção permanece READY apenas para main `b3db0c3ddda46c7deb87ae239a0ef33f848c8341`, deployment `dpl_HkzNv6SxobosrpxCDTcK6Y57fgfX`. Nenhuma correção do lote 174 está publicada.
