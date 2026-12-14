@@ -20,6 +20,7 @@ import auditLote165 from "../data/question-restorations/manobrabilidade-audit-lo
 import auditLote166 from "../data/question-restorations/manobrabilidade-audit-lote-166.json";
 import auditLote167 from "../data/question-restorations/manobrabilidade-audit-lote-167.json";
 import auditLote168 from "../data/question-restorations/manobrabilidade-audit-lote-168.json";
+import auditLote169 from "../data/question-restorations/manobrabilidade-audit-lote-169.json";
 import { collectActiveQuestionBanks } from "../lib/question-banks-source.js";
 import { buildQuestionFilterFacets, questionMatchesFilters, questionTaxonomy } from "../lib/question-filters.js";
 import { questionQualityState } from "../lib/question-quality-policy.js";
@@ -93,9 +94,13 @@ const expected = [
   ["MAN-1684","D","msc137","msc137::annex6"],
   ["MAN-1685","E","msc137","msc137::annex6"],
   ["MAN-1686","A","msc137","msc137::annex6"],
+  ["MAN-1733","A","msc137","msc137::annex6"],
+  ["MAN-1734","D","msc137","msc137::annex6"],
+  ["MAN-1735","E","msc137","msc137::annex6"],
+  ["MAN-1738","C","msc137","msc137::annex6"],
 ];
 const ids = new Set(expected.map(([id]) => id));
-const authored = new Map([...auditLote.questions, ...auditLote141.questions, ...auditLote142.questions, ...auditLote143.questions, ...auditLote144.questions, ...auditLote145.questions, ...auditLote146.questions, ...auditLote147.questions, ...auditLote148.questions, ...auditLote149.questions, ...auditLote150.questions, ...auditLote151.questions, ...auditLote152.questions, ...auditLote163.questions, ...auditLote164.questions, ...auditLote165.questions, ...auditLote166.questions, ...auditLote167.questions, ...auditLote168.questions].map(q => [q.id,q]));
+const authored = new Map([...auditLote.questions, ...auditLote141.questions, ...auditLote142.questions, ...auditLote143.questions, ...auditLote144.questions, ...auditLote145.questions, ...auditLote146.questions, ...auditLote147.questions, ...auditLote148.questions, ...auditLote149.questions, ...auditLote150.questions, ...auditLote151.questions, ...auditLote152.questions, ...auditLote163.questions, ...auditLote164.questions, ...auditLote165.questions, ...auditLote166.questions, ...auditLote167.questions, ...auditLote168.questions, ...auditLote169.questions].map(q => [q.id,q]));
 const active = collectActiveQuestionBanks().manobrabilidade;
 assert.ok(active, "Banco Manobrabilidade não foi montado");
 const served = active.questions.filter(q => ids.has(q.id));
