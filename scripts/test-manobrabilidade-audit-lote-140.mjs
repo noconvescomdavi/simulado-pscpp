@@ -24,6 +24,7 @@ import auditLote169 from "../data/question-restorations/manobrabilidade-audit-lo
 import auditLote170 from "../data/question-restorations/manobrabilidade-audit-lote-170.json";
 import auditLote171 from "../data/question-restorations/manobrabilidade-audit-lote-171.json";
 import auditLote172 from "../data/question-restorations/manobrabilidade-audit-lote-172.json";
+import auditLote174 from "../data/question-restorations/manobrabilidade-audit-lote-174.json";
 import { collectActiveQuestionBanks } from "../lib/question-banks-source.js";
 import { buildQuestionFilterFacets, questionMatchesFilters, questionTaxonomy } from "../lib/question-filters.js";
 import { questionQualityState } from "../lib/question-quality-policy.js";
@@ -111,7 +112,7 @@ const expected = [
   ["MAN-1744","D","pna-v3","pna-v3::ch9-s13"],
 ];
 const ids = new Set(expected.map(([id]) => id));
-const authored = new Map([...auditLote.questions, ...auditLote141.questions, ...auditLote142.questions, ...auditLote143.questions, ...auditLote144.questions, ...auditLote145.questions, ...auditLote146.questions, ...auditLote147.questions, ...auditLote148.questions, ...auditLote149.questions, ...auditLote150.questions, ...auditLote151.questions, ...auditLote152.questions, ...auditLote163.questions, ...auditLote164.questions, ...auditLote165.questions, ...auditLote166.questions, ...auditLote167.questions, ...auditLote168.questions, ...auditLote169.questions, ...auditLote170.questions, ...auditLote171.questions, ...auditLote172.questions].map(q => [q.id,q]));
+const authored = new Map([...auditLote.questions, ...auditLote141.questions, ...auditLote142.questions, ...auditLote143.questions, ...auditLote144.questions, ...auditLote145.questions, ...auditLote146.questions, ...auditLote147.questions, ...auditLote148.questions, ...auditLote149.questions, ...auditLote150.questions, ...auditLote151.questions, ...auditLote152.questions, ...auditLote163.questions, ...auditLote164.questions, ...auditLote165.questions, ...auditLote166.questions, ...auditLote167.questions, ...auditLote168.questions, ...auditLote169.questions, ...auditLote170.questions, ...auditLote171.questions, ...auditLote172.questions, ...auditLote174.questions].map(q => [q.id,q]));
 const active = collectActiveQuestionBanks().manobrabilidade;
 assert.ok(active, "Banco Manobrabilidade não foi montado");
 const served = active.questions.filter(q => ids.has(q.id));
@@ -335,3 +336,46 @@ for (const [id, [printedPage, pdfPage]] of Object.entries(batch172Pages)) {
 }
 
 console.log("Lotes auditados: 79 questões ativas; IDs/gabaritos/módulos/tópicos preservados; fontes, taxonomia, localizadores e filtros servidos; sem duplicidade exata de enunciado.");
+
+
+const batch174Pages = {
+  "MAN-1680": ["3–4","4–5","Annex 6, §4.2.6 — 10°/10° zig-zag test"],
+  "MAN-1681": ["5","6","Annex 6, §5.3.3.1.3 — first overshoot angle"],
+  "MAN-1682": ["199–201","208–210","Chapter IX, §§4.1–4.2 — Analysis of Coursekeeping and Controls-Fixed Stability"],
+};
+for (const [id, [printedPage, pdfPage, locator]] of Object.entries(batch174Pages)) {
+  const original = canonical.questions.find(q => q.id === id);
+  const corrected = servedById.get(id);
+  assert.ok(corrected, `Questão não servida após pack 174: ${id}`);
+  assert.equal(corrected.provenance?.source_audit?.audit_id, "PSCPP-MAN-174", `Pack 174 não prevaleceu: ${id}`);
+  assert.equal(corrected.correct_answer, original.correct_answer, `Gabarito alterado: ${id}`);
+  assert.equal(corrected.source.locator, corrected.tracking.section, `Localizador/tracking divergente: ${id}`);
+  assert.equal(corrected.source.locator, locator);
+  assert.equal(corrected.source.printed_page, printedPage);
+  assert.equal(corrected.source.pdf_page, pdfPage);
+  assert.equal(corrected.taxonomy.topic_id, original.taxonomy.topic_id, `topic_id/histórico alterado: ${id}`);
+  assert.equal(corrected.tracking.topic.id, original.tracking.topic.id, `tracking.topic.id alterado: ${id}`);
+  assert.equal(corrected.topic, original.topic, `rótulo de tópico alterado: ${id}`);
+  assert.equal(corrected.topic_code, original.topic_code, `topic_code alterado: ${id}`);
+  assert.equal(corrected.module, original.module, `módulo alterado: ${id}`);
+  assert.deepEqual(questionQualityState(corrected), questionQualityState(original), `Atividade/quarentena alterada: ${id}`);
+  assert.ok(questionMatchesFilters(corrected, {work_id:corrected.taxonomy.bibliography_id,chapter_id:corrected.taxonomy.chapter_id}, "manobrabilidade"), `Filtro de obra/capítulo falhou: ${id}`);
+  assert.deepEqual(corrected.options.map(o=>o.key).sort(), ["A","B","C","D","E"]);
+  assert.equal(new Set(corrected.options.map(o=>o.text.trim().toLocaleLowerCase("pt-BR"))).size, 5, `Alternativas repetidas: ${id}`);
+  const exactStemDuplicates = active.questions.filter(other => other.id !== id &&
+    String(other.question||"").trim().replace(/\\s+/g," ").toLocaleLowerCase("pt-BR") ===
+    String(corrected.question||"").trim().replace(/\\s+/g," ").toLocaleLowerCase("pt-BR"));
+  assert.equal(exactStemDuplicates.length, 0, `Enunciado duplicado exato servido: ${id}`);
+}
+const corrected1681 = servedById.get("MAN-1681");
+assert.equal(180/12, 15);
+assert.equal(5 + 0.5 * (180/12), 12.5);
+assert.match(corrected1681.explanation, /12,5°/);
+const corrected1682 = servedById.get("MAN-1682");
+assert.equal(corrected1682.taxonomy.bibliography_id, "pna-v3");
+assert.equal(corrected1682.taxonomy.chapter_id, "pna-v3::ch9-s4");
+assert.equal(corrected1682.source.edition, "Second Revision, First Printing, November 1989");
+assert.match(corrected1682.explanation, /v' e r'/);
+assert.ok(auditLote174.audit.pending_ids.includes("MAN-1679"), "MAN-1679 deve permanecer documentado como pendência de duplicidade");
+assert.ok(!auditLote174.questions.some(q=>q.id==="MAN-1679"), "MAN-1679 não deve ser alterado neste lote");
+console.log("Lote 174: MAN-1680–MAN-1682 servidos; teste 10°/10°, cálculo de overshoot, correção de fonte/taxonomia, filtros e preservação de atividade aprovados; MAN-1679 permanece pendente por duplicidade candidata.");
