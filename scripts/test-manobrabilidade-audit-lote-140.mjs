@@ -403,10 +403,10 @@ assert.equal(corrected1682.taxonomy.chapter_id, "pna-v3::ch9-s4");
 assert.equal(corrected1682.tracking.chapter.title, "Chapter IX — Section 4: Analysis of Course Keeping and Controls-fixed Stability");
 assert.equal(corrected1682.source.edition, "Second Revision, first printing November 1989");
 assert.match(corrected1682.explanation, /v' e r'/);
-assert.ok(auditLote174.audit.pending_ids.includes("MAN-1679"), "MAN-1679 deve permanecer documentado como pendência de duplicidade");
-assert.ok(auditLote174.audit.pending_ids.includes("MAN-1681"), "MAN-1681 deve permanecer documentado como duplicidade com MAN-218");
+assert.ok(auditLote174.audit.pending_ids.includes("MAN-1679"), "MAN-1679 deve permanecer documentada como sobreposição temática pendente");
+assert.ok(auditLote174.audit.pending_ids.includes("MAN-1681"), "MAN-1681 deve permanecer documentada para revisão de sobreposição com MAN-753/MAN-813; MAN-218 é cálculo distinto");
 assert.ok(!auditLote174.questions.some(q=>["MAN-1679","MAN-1681"].includes(q.id)), "MAN-1679/MAN-1681 não devem ser alterados neste lote");
-console.log("Lote 174: MAN-1680–MAN-1682 servidos; teste 10°/10°, cálculo de overshoot, correção de fonte/taxonomia, filtros e preservação de atividade aprovados; MAN-1679 permanece pendente por duplicidade candidata.");
+console.log("Lote 174: MAN-1680/1682 servidos; MAN-1679/1681 permanecem pendentes por sobreposições temáticas distintas; MAN-218 não é duplicata direta.");
 
 // Lote 175: quatro itens cotejados individualmente com Lewis PNA III e IMO MSC.137(76).
 for (const original of auditLote175.questions) {
