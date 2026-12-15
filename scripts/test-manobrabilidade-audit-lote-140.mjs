@@ -400,7 +400,10 @@ for (const original of auditLote175.questions) {
   assert.ok(questionMatchesFilters(served, {work_id:served.taxonomy.bibliography_id,chapter_id:served.taxonomy.chapter_id}, "manobrabilidade"));
 }
 assert.equal(auditLote175.questions.find(q=>q.id==="MAN-1683").source.printed_page,"202–204");
-assert.equal(auditLote175.questions.find(q=>q.id==="MAN-1684").source.locator,"Annex 6, §4.2.3 — Definition of advance, printed Annex 6 p.3 (PDF p.3).");
+const quarantined1684 = canonical.questions.find(q => q.id === "MAN-1684");
+assert.equal(questionQualityState(quarantined1684).active, false, "MAN-1684 deve permanecer em quarentena canônica");
+assert.equal(servedById.get("MAN-1684"), undefined, "MAN-1684 em quarentena não pode ser servida");
+assert.ok(auditLote175.audit.pending_ids.includes("MAN-1684"), "MAN-1684 deve permanecer documentada como pendência de serving por quarentena");
 assert.equal(auditLote175.questions.find(q=>q.id==="MAN-1685").source.printed_page,"263");
 assert.equal(auditLote175.questions.find(q=>q.id==="MAN-1686").source.printed_page,"Annex 6, p.5");
 console.log("Lote 175: MAN-1683–1686 servidas, fontes/localizadores/taxonomia/filtros/gabaritos/atividade verificados.");
