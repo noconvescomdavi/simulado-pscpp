@@ -5,7 +5,8 @@ Data: 2026-12-15
 - Repositório: noconvescomdavi/simulado-pscpp
 - PR: #422 — OPEN, sem merge
 - Branch: audit/manobrabilidade-1634-1643
-- Último commit desta execução: 68a51db767aab9dbc3fb91757234027aee859a79
+- Último commit funcional/testes: 68a51db767aab9dbc3fb91757234027aee859a79
+- Commit do checkpoint documental: f836fbaa56e86c69a0a74bac29792d0a49f2f708
 - Main: b3db0c3ddda46c7deb87ae239a0ef33f848c8341
 - Banco canônico: data/questions/manobrabilidade.json
 - Blob do banco: 7d91a960b5901e1595e723d0382ddd3693616a62
@@ -80,3 +81,9 @@ O teste cumulativo passou a conferir todas essas faixas. IDs de banco, banco can
 
 ## Próximo lote
 Permanecer em Manobrabilidade. Revisar MAN-1689 a MAN-1696 individualmente contra PNA III Chapter IX §§13.2–13.5 e a fonte IMO MSC.1/Circ.1228 quando aplicável. Manter MAN-1684 em quarentena e reavaliar os gates globais sem contorná-los.
+
+
+## Addendum — checkpoint e armazenamento
+- O relatório foi commitado no GitHub em f836fbaa56e86c69a0a74bac29792d0a49f2f708.
+- O upload para a Biblioteca foi tentado em /PSCPP_Auditoria/Checkpoints/ e recusado com library_storage_limit_exceeded. O checkpoint durável alternativo permanece no GitHub (este relatório e comentários da Issue #418/PR #422).
+- O Preview para o SHA funcional 68a51db ainda estava QUEUED na última consulta; o deployment do commit documental f836fbaa será reconciliado separadamente. Produção permanece na main b3db0c3.
