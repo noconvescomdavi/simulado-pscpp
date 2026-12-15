@@ -1,0 +1,336 @@
+{
+  "audit": {
+    "audit_id": "PSCPP-MAN-181",
+    "batch": "Manobrabilidade — reconstrução individual MAN-1689 e MAN-1690",
+    "reviewed_on": "2026-12-15",
+    "baseline_main_sha": "b3db0c3ddda46c7deb87ae239a0ef33f848c8341",
+    "canonical_bank_path": "data/questions/manobrabilidade.json",
+    "canonical_bank_blob_sha": "7d91a960b5901e1595e723d0382ddd3693616a62",
+    "canonical_record_count": 4089,
+    "runtime_source_path": "lib/question-banks-source.js",
+    "restoration_loader_path": "lib/question-restorations.js",
+    "catalog_path": "data/study/bibliography.js",
+    "separate_pscpp_bank": "not modified",
+    "reviewed_ids": [
+      "MAN-1689",
+      "MAN-1690"
+    ],
+    "answer_keys_preserved": true,
+    "pending_ids": [
+      "MAN-1691",
+      "MAN-1692",
+      "MAN-1693",
+      "MAN-1694",
+      "MAN-1695",
+      "MAN-1696"
+    ],
+    "primary_sources": [
+      {
+        "author": "LEWIS, Edward V. (ed.)",
+        "title": "Principles of Naval Architecture, Volume III",
+        "edition": "Second Revision, first printing November 1989",
+        "file_id": "file_00000000cc94820e96e089a66666040b",
+        "library_file_id": "libfile_a1e618858e888191ad2c56aa36d4ad01",
+        "filename": "Lewis E.V. Principles of Naval Architecture Second Revision. Volume III, 1988.pdf",
+        "checked": "Chapter IX §13.2, printed pp.280–281/PDF pp.289–290; §13.5, printed p.290/PDF p.299."
+      }
+    ],
+    "decisions": [
+      "MAN-1689: enunciado e alternativas reconstruídos; gabarito D preservado; locator específico §13.2.",
+      "MAN-1690: enunciado e alternativas reconstruídos; justificativa explicita que o trim não é sempre positivo; gabarito E preservado; locator específico §13.5."
+    ],
+    "answer_key_changes": [],
+    "preserved_invariants": [
+      "IDs e gabaritos preservados",
+      "topic_id, topic_code, módulo, dificuldade e estilo preservados",
+      "chapter_id/tracking.chapter alinhados à seção 13 do catálogo",
+      "Estado de atividade/quarentena herdado do canônico",
+      "Banco canônico não alterado",
+      "Banco separado do Simulado PSCPP não alterado",
+      "Histórico dos alunos não alterado",
+      "Neon não utilizado"
+    ]
+  },
+  "questions": [
+    {
+      "id": "MAN-1689",
+      "subject": "Manobrabilidade do Navio",
+      "module": "5. Efeitos ambientais, águas rasas e interações",
+      "topic_code": "5.41",
+      "topic": "Águas rasas",
+      "difficulty": "Fácil",
+      "style": "Situacional",
+      "question": "Ao manobrar em água rasa, qual efeito hidrodinâmico deve ser considerado na avaliação da resposta do navio ao leme?",
+      "options": [
+        {
+          "key": "A",
+          "text": "A proximidade do fundo elimina a influência da profundidade sobre as forças laterais e o momento de guinada."
+        },
+        {
+          "key": "B",
+          "text": "O diâmetro de giro diminui necessariamente, pois a restrição vertical reduz a resistência do casco."
+        },
+        {
+          "key": "C",
+          "text": "A água rasa altera somente a resistência longitudinal, sem modificar a estabilidade direcional ou a resposta de guinada."
+        },
+        {
+          "key": "D",
+          "text": "A interação entre casco e fundo modifica as forças e os momentos hidrodinâmicos, podendo aumentar substancialmente o diâmetro de giro."
+        },
+        {
+          "key": "E",
+          "text": "A condição de água rasa é determinada apenas pela largura do canal, independentemente da relação entre profundidade e calado."
+        }
+      ],
+      "correct_answer": "D",
+      "explanation": "A alternativa D está correta. Lewis, §13.2, descreve a influência da relação profundidade/calado sobre os coeficientes hidrodinâmicos e sobre as forças laterais e o momento de guinada. A resposta direcional e a trajetória de giro são afetadas; o texto registra aumento substancial do diâmetro de giro em água rasa. A nega a influência do fundo; B inverte a tendência descrita; C restringe indevidamente o efeito à resistência longitudinal; E confunde profundidade relativa com largura do canal.",
+      "source": {
+        "author": "LEWIS, Edward V. (ed.)",
+        "title": "Principles of Naval Architecture, Volume III",
+        "edition": "Second Revision, first printing November 1989",
+        "file_id": "file_00000000cc94820e96e089a66666040b",
+        "library_file_id": "libfile_a1e618858e888191ad2c56aa36d4ad01",
+        "filename": "Lewis E.V. Principles of Naval Architecture Second Revision. Volume III, 1988.pdf",
+        "locator": "Chapter IX, §13.2 — Shallow-Water Effects",
+        "printed_page": "280–281",
+        "pdf_page": "289–290",
+        "detail_locator": "Chapter IX, §13.2 — Shallow-Water Effects, páginas impressas 280–281 (PDF 289–290)"
+      },
+      "tags": [
+        "Efeitos ambientais, águas rasas e interações",
+        "Águas rasas",
+        "águas rasas",
+        "manobrabilidade",
+        "pna-v3",
+        "pna-v3::ch9-s13",
+        "aguas-rasas"
+      ],
+      "taxonomy": {
+        "subject_id": "I",
+        "subject_slug": "manobrabilidade",
+        "bibliography_id": "pna-v3",
+        "chapter_id": "pna-v3::ch9-s13",
+        "topic_id": "I-pna-v3-ch9-s13-5-41-aguas-rasas",
+        "subtopic_id": null
+      },
+      "tracking": {
+        "subject_slug": "manobrabilidade",
+        "work": {
+          "id": "pna-v3",
+          "title": "LEWIS — Principles of Naval Architecture, Volume III",
+          "author": "LEWIS, Edward V."
+        },
+        "chapter": {
+          "id": "pna-v3::ch9-s13",
+          "number": "ch9-s13",
+          "title": "Chapter IX — Section 13: Vessel Waterway Interactions",
+          "label": "Chapter IX — Section 13: Vessel Waterway Interactions"
+        },
+        "section": "Chapter IX, §13.2 — Shallow-Water Effects",
+        "module": "5. Efeitos ambientais, águas rasas e interações",
+        "topic": {
+          "id": "I-pna-v3-ch9-s13-5-41-aguas-rasas",
+          "title": "Águas rasas"
+        }
+      },
+      "provenance": {
+        "method": "individual-source-audit",
+        "source_audit": {
+          "audit_id": "PSCPP-MAN-181",
+          "reviewed_on": "2026-12-15",
+          "baseline_main_sha": "b3db0c3ddda46c7deb87ae239a0ef33f848c8341",
+          "canonical_bank_path": "data/questions/manobrabilidade.json",
+          "canonical_bank_blob_sha": "7d91a960b5901e1595e723d0382ddd3693616a62",
+          "primary_source": {
+            "author": "LEWIS, Edward V. (ed.)",
+            "title": "Principles of Naval Architecture, Volume III",
+            "edition": "Second Revision, first printing November 1989",
+            "file_id": "file_00000000cc94820e96e089a66666040b",
+            "library_file_id": "libfile_a1e618858e888191ad2c56aa36d4ad01",
+            "filename": "Lewis E.V. Principles of Naval Architecture Second Revision. Volume III, 1988.pdf",
+            "locator": "Chapter IX, §13.2 — Shallow-Water Effects"
+          },
+          "fields_reviewed": [
+            "enunciado",
+            "alternativas A–E",
+            "gabarito",
+            "justificativa",
+            "obra",
+            "edição",
+            "capítulo",
+            "seção",
+            "página impressa",
+            "página PDF",
+            "taxonomia",
+            "catálogo",
+            "serving",
+            "filtros",
+            "resposta única",
+            "duplicidade"
+          ],
+          "source_evidence": "Chapter IX §13.2 discute os efeitos de água rasa sobre coeficientes de força lateral e momento de guinada em função da relação profundidade/calado e registra alteração das características de giro, com aumento substancial do diâmetro em água rasa.",
+          "answer_key_before": "D",
+          "answer_key_after": "D",
+          "answer_key_changed": false,
+          "result": "reconciled-and-editorially-corrected",
+          "review_note": "Enunciado e cinco alternativas reconstruídos para testar efeitos hidrodinâmicos e de manobra; gabarito D e identidade histórica preservados.",
+          "catalog_page_check": {
+            "catalog_path": "data/study/bibliography.js",
+            "catalog_entry": "pna-v3::ch9-s13",
+            "status": "matched",
+            "note": "O catálogo runtime cobre Chapter IX §13 nas páginas impressas 279–290; o PDF consultado usa paginação deslocada em nove páginas. O locator específico foi reconciliado com a seção impressa."
+          },
+          "related_ids_checked": [
+            "MAN-1637",
+            "MAN-1640"
+          ],
+          "related_id_assessment": "Os itens relacionados tratam efeitos de águas rasas em outros objetivos; este item testa especificamente a alteração de forças/momentos e diâmetro de giro.",
+          "taxonomy_before": "pna-v3::ch9-s13",
+          "taxonomy_after": "pna-v3::ch9-s13; topic_id histórico preservado",
+          "student_history_identity_preserved": true
+        },
+        "audit_method": "individual-source-audit"
+      }
+    },
+    {
+      "id": "MAN-1690",
+      "subject": "Manobrabilidade do Navio",
+      "module": "5. Efeitos ambientais, águas rasas e interações",
+      "topic_code": "5.42",
+      "topic": "Squat",
+      "difficulty": "Médio",
+      "style": "Situacional",
+      "question": "Durante a navegação com seguimento em água de profundidade limitada, o que caracteriza o squat do navio?",
+      "options": [
+        {
+          "key": "A",
+          "text": "Uma oscilação de jogo provocada principalmente pela ação transversal do vento."
+        },
+        {
+          "key": "B",
+          "text": "Um fenômeno equivalente à cavitação nas pás do hélice."
+        },
+        {
+          "key": "C",
+          "text": "Uma alteração de trim que ocorre exclusivamente quando o navio está parado."
+        },
+        {
+          "key": "D",
+          "text": "Um aumento obrigatório da folga sob a quilha à medida que a velocidade cresce."
+        },
+        {
+          "key": "E",
+          "text": "O movimento dinâmico resultante do afundamento do navio (sinkage) combinado com a alteração de trim durante o avanço em água rasa."
+        }
+      ],
+      "correct_answer": "E",
+      "explanation": "A alternativa E está correta. Lewis, §13.5, trata sinkage como deslocamento vertical descendente do centro de gravidade e trim como rotação longitudinal; o squat corresponde ao movimento resultante desses componentes durante a navegação em profundidade limitada. A combinação não implica que o trim seja sempre bow-up: a própria discussão ressalva que o sinal do trim pode variar com as condições. A confunde o fenômeno com jogo; B com cavitação; C ignora que depende do movimento; D afirma incorretamente que a folga aumenta obrigatoriamente.",
+      "source": {
+        "author": "LEWIS, Edward V. (ed.)",
+        "title": "Principles of Naval Architecture, Volume III",
+        "edition": "Second Revision, first printing November 1989",
+        "file_id": "file_00000000cc94820e96e089a66666040b",
+        "library_file_id": "libfile_a1e618858e888191ad2c56aa36d4ad01",
+        "filename": "Lewis E.V. Principles of Naval Architecture Second Revision. Volume III, 1988.pdf",
+        "locator": "Chapter IX, §13.5 — Sinkage and Trim",
+        "printed_page": "290",
+        "pdf_page": "299",
+        "detail_locator": "Chapter IX, §13.5 — Sinkage and Trim, páginas impressas 290 (PDF 299)"
+      },
+      "tags": [
+        "Efeitos ambientais, águas rasas e interações",
+        "Squat",
+        "squat",
+        "manobrabilidade",
+        "pna-v3",
+        "pna-v3::ch9-s13"
+      ],
+      "taxonomy": {
+        "subject_id": "I",
+        "subject_slug": "manobrabilidade",
+        "bibliography_id": "pna-v3",
+        "chapter_id": "pna-v3::ch9-s13",
+        "topic_id": "I-pna-v3-ch9-s13-5-42-squat",
+        "subtopic_id": null
+      },
+      "tracking": {
+        "subject_slug": "manobrabilidade",
+        "work": {
+          "id": "pna-v3",
+          "title": "LEWIS — Principles of Naval Architecture, Volume III",
+          "author": "LEWIS, Edward V."
+        },
+        "chapter": {
+          "id": "pna-v3::ch9-s13",
+          "number": "ch9-s13",
+          "title": "Chapter IX — Section 13: Vessel Waterway Interactions",
+          "label": "Chapter IX — Section 13: Vessel Waterway Interactions"
+        },
+        "section": "Chapter IX, §13.5 — Sinkage and Trim",
+        "module": "5. Efeitos ambientais, águas rasas e interações",
+        "topic": {
+          "id": "I-pna-v3-ch9-s13-5-42-squat",
+          "title": "Squat"
+        }
+      },
+      "provenance": {
+        "method": "individual-source-audit",
+        "source_audit": {
+          "audit_id": "PSCPP-MAN-181",
+          "reviewed_on": "2026-12-15",
+          "baseline_main_sha": "b3db0c3ddda46c7deb87ae239a0ef33f848c8341",
+          "canonical_bank_path": "data/questions/manobrabilidade.json",
+          "canonical_bank_blob_sha": "7d91a960b5901e1595e723d0382ddd3693616a62",
+          "primary_source": {
+            "author": "LEWIS, Edward V. (ed.)",
+            "title": "Principles of Naval Architecture, Volume III",
+            "edition": "Second Revision, first printing November 1989",
+            "file_id": "file_00000000cc94820e96e089a66666040b",
+            "library_file_id": "libfile_a1e618858e888191ad2c56aa36d4ad01",
+            "filename": "Lewis E.V. Principles of Naval Architecture Second Revision. Volume III, 1988.pdf",
+            "locator": "Chapter IX, §13.5 — Sinkage and Trim"
+          },
+          "fields_reviewed": [
+            "enunciado",
+            "alternativas A–E",
+            "gabarito",
+            "justificativa",
+            "obra",
+            "edição",
+            "capítulo",
+            "seção",
+            "página impressa",
+            "página PDF",
+            "taxonomia",
+            "catálogo",
+            "serving",
+            "filtros",
+            "resposta única",
+            "duplicidade"
+          ],
+          "source_evidence": "Chapter IX §13.5 define os componentes sinkage e trim que compõem o squat e ressalva que a direção do trim depende das condições, podendo ser negativa em determinados casos de baixa velocidade em água rasa.",
+          "answer_key_before": "E",
+          "answer_key_after": "E",
+          "answer_key_changed": false,
+          "result": "reconciled-and-editorially-corrected",
+          "review_note": "Enunciado e alternativas reconstruídos; explicitação da ressalva sobre sinal do trim acrescentada à justificativa. Gabarito E e identidade histórica preservados.",
+          "catalog_page_check": {
+            "catalog_path": "data/study/bibliography.js",
+            "catalog_entry": "pna-v3::ch9-s13",
+            "status": "matched",
+            "note": "O catálogo runtime cobre Chapter IX §13 nas páginas impressas 279–290; o PDF consultado usa paginação deslocada em nove páginas. O locator específico foi reconciliado com a seção impressa."
+          },
+          "related_ids_checked": [
+            "MAN-1694"
+          ],
+          "related_id_assessment": "MAN-1694 trata folga sob a quilha; a nova formulação de MAN-1690 isola a definição cinemática de squat, sem duplicar a avaliação operacional da folga.",
+          "taxonomy_before": "pna-v3::ch9-s13",
+          "taxonomy_after": "pna-v3::ch9-s13; topic_id histórico preservado",
+          "student_history_identity_preserved": true
+        },
+        "audit_method": "individual-source-audit"
+      }
+    }
+  ]
+}
