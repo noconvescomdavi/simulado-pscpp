@@ -437,3 +437,36 @@ assert.ok(auditLote175.audit.pending_ids.includes("MAN-1684"), "MAN-1684 deve pe
 assert.equal(auditLote175.questions.find(q=>q.id==="MAN-1685").source.printed_page,"263");
 assert.equal(auditLote175.questions.find(q=>q.id==="MAN-1686").source.printed_page,"Annex 6, p.5");
 console.log("Lote 175: MAN-1683–1686 servidas, fontes/localizadores/taxonomia/filtros/gabaritos/atividade verificados.");
+
+
+// Lote 177: revisão individual de MAN-1674 com Lewis PNA III §14.7.
+{
+  const original = canonical.questions.find(q => q.id === "MAN-1674");
+  const corrected = applyContentEditorialRestoration("manobrabilidade", original);
+  assert.ok(corrected, "MAN-1674 não foi reconstruída");
+  assert.equal(corrected.provenance?.source_audit?.audit_id, "PSCPP-MAN-177");
+  assert.equal(corrected.correct_answer, original.correct_answer, "Gabarito de MAN-1674 alterado");
+  assert.equal(corrected.correct_answer, "D");
+  assert.equal(corrected.source.locator, corrected.tracking.section);
+  assert.equal(corrected.source.locator, "Chapter IX, §14.7 — Influence of Fixed Structure and Flapped Control Surfaces, printed pp.309–310 (PDF pp.318–319).");
+  assert.equal(corrected.source.printed_page, "309–310");
+  assert.equal(corrected.source.pdf_page, "318–319");
+  assert.equal(corrected.taxonomy.bibliography_id, "pna-v3");
+  assert.equal(corrected.taxonomy.chapter_id, "pna-v3::ch9-s14");
+  assert.equal(corrected.taxonomy.topic_id, original.taxonomy.topic_id, "topic_id/histórico alterado");
+  assert.equal(corrected.tracking.topic.id, original.tracking.topic.id, "tracking.topic.id alterado");
+  assert.equal(corrected.topic_code, original.topic_code);
+  assert.equal(corrected.module, original.module);
+  assert.deepEqual(questionQualityState(corrected), questionQualityState(original), "atividade/quarentena alterada");
+  assert.deepEqual(corrected.options.map(o=>o.key).sort(), ["A","B","C","D","E"]);
+  assert.equal(new Set(corrected.options.map(o=>o.text.trim().toLocaleLowerCase("pt-BR"))).size, 5);
+  assert.ok(corrected.options.find(o=>o.key==="D").text.includes("a vante"));
+  assert.ok(questionMatchesFilters(corrected, {work_id:"pna-v3",chapter_id:"pna-v3::ch9-s14"}, "manobrabilidade"));
+  const exactStemDuplicates = active.questions.filter(other => other.id !== "MAN-1674" &&
+    String(other.question||"").trim().replace(/\\s+/g," ").toLocaleLowerCase("pt-BR") ===
+    String(corrected.question||"").trim().replace(/\\s+/g," ").toLocaleLowerCase("pt-BR"));
+  assert.equal(exactStemDuplicates.length, 0, "Enunciado duplicado exato servido para MAN-1674");
+  if (questionQualityState(original).active) assert.ok(servedById.has("MAN-1674"), "MAN-1674 ativa não chegou ao serving");
+  else assert.equal(servedById.has("MAN-1674"), false, "MAN-1674 inelegível foi servida");
+}
+console.log("Lote 177: MAN-1674 — Lewis PNA III §14.7, gabarito D, localizador, taxonomia, serving, filtros e preservação de atividade verificados.");
