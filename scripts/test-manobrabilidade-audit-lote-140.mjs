@@ -264,7 +264,7 @@ for (const [id,key,workId,chapterId] of expected) {
   }
   if (workId === "msc137") assert.equal(q.source.edition, "Resolution MSC.137(76), adopted 4 December 2002");
   assert.ok(q.provenance?.method === "individual-source-audit" || q.provenance?.audit_method === "individual-source-audit", `Proveniência de auditoria individual ausente: ${id}`);
-  assert.ok(["PSCPP-MAN-140","PSCPP-MAN-141","PSCPP-MAN-142","PSCPP-MAN-143","PSCPP-MAN-144","PSCPP-MAN-145","PSCPP-MAN-146","PSCPP-MAN-147","PSCPP-MAN-148","PSCPP-MAN-149","PSCPP-MAN-150","PSCPP-MAN-151","PSCPP-MAN-152","PSCPP-MAN-163","PSCPP-MAN-164","PSCPP-MAN-165","PSCPP-MAN-166","PSCPP-MAN-167","PSCPP-MAN-168","PSCPP-MAN-169","PSCPP-MAN-170","PSCPP-MAN-171","PSCPP-MAN-172","PSCPP-MAN-174","PSCPP-MAN-175","PSCPP-MAN-176"].includes(q.provenance?.source_audit?.audit_id), `Auditoria ausente: ${id}`);
+  assert.ok(["PSCPP-MAN-140","PSCPP-MAN-141","PSCPP-MAN-142","PSCPP-MAN-143","PSCPP-MAN-144","PSCPP-MAN-145","PSCPP-MAN-146","PSCPP-MAN-147","PSCPP-MAN-148","PSCPP-MAN-149","PSCPP-MAN-150","PSCPP-MAN-151","PSCPP-MAN-152","PSCPP-MAN-163","PSCPP-MAN-164","PSCPP-MAN-165","PSCPP-MAN-166","PSCPP-MAN-167","PSCPP-MAN-168","PSCPP-MAN-169","PSCPP-MAN-170","PSCPP-MAN-171","PSCPP-MAN-172","PSCPP-MAN-174","PSCPP-MAN-175","PSCPP-MAN-176","PSCPP-MAN-180"].includes(q.provenance?.source_audit?.audit_id), `Auditoria ausente: ${id}`);
   if (originalState.reason?.startsWith("legacy-generator:")) {
     assert.equal(q.provenance?.quality_quarantine_method, original.provenance?.method, `Marcador de quarentena legado não preservado: ${id}`);
   }
