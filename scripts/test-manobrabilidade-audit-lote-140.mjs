@@ -380,16 +380,23 @@ console.log("Lote 174: MAN-1680–MAN-1682 servidos; teste 10°/10°, cálculo d
 
 // Lote 175: quatro itens cotejados individualmente com Lewis PNA III e IMO MSC.137(76).
 for (const original of auditLote175.questions) {
+  const canonicalQuestion = canonical.questions.find(q => q.id === original.id);
   const served = servedById.get(original.id);
-  assert.ok(served, `Questão não servida: ${original.id}`);
+  const expectedState = questionQualityState(canonicalQuestion);
+  if (!expectedState.active) {
+    assert.equal(served, undefined, `Questão inativa/quarentenada foi servida: ${original.id}`);
+    assert.deepEqual(questionQualityState(original), expectedState, `Override alterou estado de atividade/quarentena: ${original.id}`);
+    continue;
+  }
+  assert.ok(served, `Questão ativa não servida: ${original.id}`);
   assert.equal(served.provenance?.source_audit?.audit_id, "PSCPP-MAN-175");
-  assert.equal(served.correct_answer, canonical.questions.find(q=>q.id===original.id).correct_answer);
+  assert.equal(served.correct_answer, canonicalQuestion.correct_answer);
   assert.equal(served.source.locator, served.tracking.section);
-  assert.equal(served.taxonomy.topic_id, canonical.questions.find(q=>q.id===original.id).taxonomy.topic_id);
-  assert.equal(served.topic_code, canonical.questions.find(q=>q.id===original.id).topic_code);
-  assert.deepEqual(questionQualityState(served), questionQualityState(canonical.questions.find(q=>q.id===original.id)));
-  assert.deepEqual(served.options.map(o=>o.key).sort(), ["A","B","C","D","E"]);
-  assert.equal(new Set(served.options.map(o=>o.text.trim().toLowerCase())).size, 5);
+  assert.equal(served.taxonomy.topic_id, canonicalQuestion.taxonomy.topic_id);
+  assert.equal(served.topic_code, canonicalQuestion.topic_code);
+  assert.deepEqual(questionQualityState(served), expectedState);
+  assert.deepEqual(served.options.map(o => o.key).sort(), ["A","B","C","D","E"]);
+  assert.equal(new Set(served.options.map(o => o.text.trim().toLowerCase())).size, 5);
   assert.ok(questionMatchesFilters(served, {work_id:served.taxonomy.bibliography_id,chapter_id:served.taxonomy.chapter_id}, "manobrabilidade"));
 }
 assert.equal(auditLote175.questions.find(q=>q.id==="MAN-1683").source.printed_page,"202–204");
