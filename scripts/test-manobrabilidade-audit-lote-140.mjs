@@ -238,7 +238,12 @@ for (const [id,key,workId,chapterId] of expected) {
   if (workId === "msc1228") assert.equal(q.source.edition, "MSC.1/Circ.1228, 11 January 2007");
   if (workId === "a601") assert.equal(q.source.edition, "Resolution A.601(15), adopted 19 November 1987; issued 4 January 1988");
   if (workId === "larsson-resistance") assert.equal(q.source.edition, "1st ed., 2010");
-  if (workId === "pna-v2") assert.equal(q.source.edition, "Second Revision, 1988");
+  if (workId === "pna-v2") {
+    const expectedEdition = ["MAN-1664", "MAN-1665"].includes(id)
+      ? "Second Revision / third edition, first printing November 1988"
+      : "Second Revision, 1988";
+    assert.equal(q.source.edition, expectedEdition, `Edição incompatível com a ficha auditada: ${id}`);
+  }
   if (workId === "msc137") assert.equal(q.source.edition, "Resolution MSC.137(76), adopted 4 December 2002");
   assert.ok(q.provenance?.method === "individual-source-audit" || q.provenance?.audit_method === "individual-source-audit", `Proveniência de auditoria individual ausente: ${id}`);
   assert.ok(["PSCPP-MAN-140","PSCPP-MAN-141","PSCPP-MAN-142","PSCPP-MAN-143","PSCPP-MAN-144","PSCPP-MAN-145","PSCPP-MAN-146","PSCPP-MAN-147","PSCPP-MAN-148","PSCPP-MAN-149","PSCPP-MAN-150","PSCPP-MAN-151","PSCPP-MAN-152","PSCPP-MAN-163","PSCPP-MAN-164","PSCPP-MAN-165","PSCPP-MAN-166","PSCPP-MAN-167","PSCPP-MAN-168","PSCPP-MAN-169","PSCPP-MAN-170","PSCPP-MAN-171","PSCPP-MAN-172","PSCPP-MAN-174","PSCPP-MAN-175"].includes(q.provenance?.source_audit?.audit_id), `Auditoria ausente: ${id}`);
