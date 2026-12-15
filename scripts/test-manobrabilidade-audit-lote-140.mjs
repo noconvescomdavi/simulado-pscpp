@@ -29,6 +29,7 @@ import auditLote175 from "../data/question-restorations/manobrabilidade-audit-lo
 import auditLote176 from "../data/question-restorations/manobrabilidade-audit-lote-176.json";
 import auditLote178 from "../data/question-restorations/manobrabilidade-audit-lote-178.json";
 import auditLote179 from "../data/question-restorations/manobrabilidade-audit-lote-179.json";
+import auditLote180 from "../data/question-restorations/manobrabilidade-audit-lote-180.json";
 import { collectActiveQuestionBanks } from "../lib/question-banks-source.js";
 import { buildQuestionFilterFacets, questionMatchesFilters, questionTaxonomy } from "../lib/question-filters.js";
 import { questionQualityState } from "../lib/question-quality-policy.js";
@@ -101,6 +102,8 @@ const expected = [
   ["MAN-1684","D","msc137","msc137::annex6"],
   ["MAN-1685","E","pna-v3","pna-v3::ch9-s10"],
   ["MAN-1686","A","msc137","msc137::annex6"],
+  ["MAN-1687","B","pna-v3","pna-v3::ch9-s12"],
+  ["MAN-1688","C","pna-v3","pna-v3::ch9-s12"],
   ["MAN-1733","A","msc137","msc137::annex6"],
   ["MAN-1734","D","msc137","msc137::annex6"],
   ["MAN-1735","E","msc137","msc137::annex6"],
@@ -115,7 +118,7 @@ const expected = [
   ["MAN-1744","D","pna-v3","pna-v3::ch9-s13"],
 ];
 const ids = new Set(expected.map(([id]) => id));
-const authored = new Map([...auditLote.questions, ...auditLote141.questions, ...auditLote142.questions, ...auditLote143.questions, ...auditLote144.questions, ...auditLote145.questions, ...auditLote146.questions, ...auditLote147.questions, ...auditLote148.questions, ...auditLote149.questions, ...auditLote150.questions, ...auditLote151.questions, ...auditLote152.questions, ...auditLote163.questions, ...auditLote164.questions, ...auditLote165.questions, ...auditLote166.questions, ...auditLote167.questions, ...auditLote168.questions, ...auditLote169.questions, ...auditLote170.questions, ...auditLote171.questions, ...auditLote172.questions, ...auditLote174.questions, ...auditLote175.questions, ...auditLote176.questions].map(q => [q.id,q]));
+const authored = new Map([...auditLote.questions, ...auditLote141.questions, ...auditLote142.questions, ...auditLote143.questions, ...auditLote144.questions, ...auditLote145.questions, ...auditLote146.questions, ...auditLote147.questions, ...auditLote148.questions, ...auditLote149.questions, ...auditLote150.questions, ...auditLote151.questions, ...auditLote152.questions, ...auditLote163.questions, ...auditLote164.questions, ...auditLote165.questions, ...auditLote166.questions, ...auditLote167.questions, ...auditLote168.questions, ...auditLote169.questions, ...auditLote170.questions, ...auditLote171.questions, ...auditLote172.questions, ...auditLote174.questions, ...auditLote175.questions, ...auditLote176.questions, ...auditLote180.questions].map(q => [q.id,q]));
 const active = collectActiveQuestionBanks().manobrabilidade;
 assert.ok(active, "Banco Manobrabilidade não foi montado");
 const served = active.questions.filter(q => ids.has(q.id));
@@ -132,6 +135,19 @@ assert.deepEqual(pnaV2.sections.find(item => item.key === "ch6-s4") && [pnaV2.se
 assert.deepEqual(pnaV2.sections.find(item => item.key === "ch6-s2") && [pnaV2.sections.find(item => item.key === "ch6-s2").pageStart,pnaV2.sections.find(item => item.key === "ch6-s2").pageEnd], [131,142], "Catálogo PNA II §2 deve usar páginas impressas 131–142");
 assert.deepEqual(pnaV2.sections.find(item => item.key === "ch6-s6") && [pnaV2.sections.find(item => item.key === "ch6-s6").pageStart,pnaV2.sections.find(item => item.key === "ch6-s6").pageEnd], [164,171], "Catálogo PNA II §6 deve usar páginas impressas 164–171");
 assert.deepEqual(pnaV2.sections.find(item => item.key === "ch6-s7") && [pnaV2.sections.find(item => item.key === "ch6-s7").pageStart,pnaV2.sections.find(item => item.key === "ch6-s7").pageEnd], [172,182], "Catálogo PNA II §7 deve usar páginas impressas 172–182");
+
+const pnaV3 = BIBLIOGRAPHY.manobrabilidade.find(item => item.key === "pna-v3");
+const pnaV3PrintedRanges = {
+  "ch9-s1":[191,191], "ch9-s3":[195,198], "ch9-s4":[199,204],
+  "ch9-s5":[205,208], "ch9-s6":[209,214], "ch9-s10":[251,263],
+  "ch9-s12":[268,278], "ch9-s13":[279,290], "ch9-s14":[291,315]
+};
+for (const [key,range] of Object.entries(pnaV3PrintedRanges)) {
+  const section = pnaV3.sections.find(item => item.key === key);
+  assert.ok(section, `Catálogo PNA III ausente: ${key}`);
+  assert.deepEqual([section.pageStart,section.pageEnd], range, `PNA III ${key} deve usar páginas impressas`);
+}
+
 
 assert.deepEqual(pnaV2.sections.find(item => item.key === "ch6-s3") && [pnaV2.sections.find(item => item.key === "ch6-s3").pageStart,pnaV2.sections.find(item => item.key === "ch6-s3").pageEnd], [143,145], "Catálogo PNA II §3 deve usar páginas impressas 143–145");
 assert.deepEqual(pnaV2.sections.find(item => item.key === "ch6-s10") && [pnaV2.sections.find(item => item.key === "ch6-s10").pageStart,pnaV2.sections.find(item => item.key === "ch6-s10").pageEnd], [225,239], "Catálogo PNA II §10 deve usar páginas impressas 225–239");
@@ -534,3 +550,39 @@ console.log("Lote 178: MAN-1681 — definição IMO §4.2.7 corrigida; gabarito 
   else assert.equal(servedById.has("MAN-1679"), false, "MAN-1679 inelegível foi servida");
 }
 console.log("Lote 179: MAN-1679 — avanço IMO §4.2.3; chave D→A, identidade, taxonomia, filtros e atividade preservados.");
+
+
+// Lote 180: revisão individual de vento e corrente contra Lewis PNA III, Chapter IX §12.
+for (const [id,answer,locator,printed,pdf] of [
+  ["MAN-1687","B","Chapter IX, §12.2 — Dynamic Behavior in Wind","268–271","277–280"],
+  ["MAN-1688","C","Chapter IX, §12.3 — Current Effects","271–272","280–281"],
+]) {
+  const original = canonical.questions.find(q => q.id === id);
+  const corrected = applyContentEditorialRestoration("manobrabilidade", original);
+  assert.ok(corrected, `${id} não foi reconstruída`);
+  assert.equal(corrected.provenance?.source_audit?.audit_id, "PSCPP-MAN-180");
+  assert.equal(corrected.correct_answer, original.correct_answer, `${id}: gabarito alterado`);
+  assert.equal(corrected.correct_answer, answer);
+  assert.equal(corrected.source.locator, locator);
+  assert.equal(corrected.source.printed_page, printed);
+  assert.equal(corrected.source.pdf_page, pdf);
+  assert.equal(corrected.taxonomy.bibliography_id, "pna-v3");
+  assert.equal(corrected.taxonomy.chapter_id, "pna-v3::ch9-s12");
+  assert.equal(corrected.taxonomy.topic_id, original.taxonomy.topic_id, `${id}: topic_id histórico alterado`);
+  assert.equal(corrected.tracking.topic.id, original.tracking.topic.id, `${id}: tracking.topic.id alterado`);
+  assert.equal(corrected.topic_code, original.topic_code);
+  assert.equal(corrected.module, original.module);
+  assert.equal(corrected.difficulty, original.difficulty);
+  assert.equal(corrected.style, original.style);
+  assert.deepEqual(questionQualityState(corrected), questionQualityState(original), `${id}: atividade/quarentena alterada`);
+  assert.deepEqual(corrected.options.map(o=>o.key).sort(), ["A","B","C","D","E"]);
+  assert.equal(new Set(corrected.options.map(o=>o.text.trim().toLocaleLowerCase("pt-BR"))).size, 5);
+  assert.ok(questionMatchesFilters(corrected, {work_id:"pna-v3",chapter_id:"pna-v3::ch9-s12"}, "manobrabilidade"));
+  const exactStemDuplicates = active.questions.filter(other => other.id !== id &&
+    String(other.question||"").trim().replace(/\\s+/g," ").toLocaleLowerCase("pt-BR") ===
+    String(corrected.question||"").trim().replace(/\\s+/g," ").toLocaleLowerCase("pt-BR"));
+  assert.equal(exactStemDuplicates.length, 0, `${id}: enunciado duplicado exato servido`);
+  if (questionQualityState(original).active) assert.ok(active.questions.some(q=>q.id===id), `${id} ativa não chegou ao serving`);
+  else assert.equal(active.questions.some(q=>q.id===id), false, `${id} inelegível foi servida`);
+}
+console.log("Lote 180: MAN-1687/1688 — Lewis PNA III §§12.2–12.3, gabaritos B/C, catálogo impresso, serving, filtros e estado preservados.");
