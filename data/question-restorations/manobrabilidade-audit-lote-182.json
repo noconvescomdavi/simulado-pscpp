@@ -1,0 +1,348 @@
+{
+  "audit": {
+    "audit_id": "PSCPP-MAN-182",
+    "batch": "Manobrabilidade — reconstrução individual MAN-1691 e MAN-1692",
+    "reviewed_on": "2026-12-15",
+    "baseline_main_sha": "b3db0c3ddda46c7deb87ae239a0ef33f848c8341",
+    "canonical_bank_path": "data/questions/manobrabilidade.json",
+    "canonical_bank_blob_sha": "7d91a960b5901e1595e723d0382ddd3693616a62",
+    "canonical_record_count": 4089,
+    "runtime_source_path": "lib/question-banks-source.js",
+    "restoration_loader_path": "lib/question-restorations.js",
+    "catalog_path": "data/study/bibliography.js",
+    "separate_pscpp_bank": "not modified",
+    "reviewed_ids": [
+      "MAN-1691",
+      "MAN-1692"
+    ],
+    "answer_keys_preserved": true,
+    "pending_ids": [
+      "MAN-1693",
+      "MAN-1694",
+      "MAN-1695",
+      "MAN-1696"
+    ],
+    "primary_sources": [
+      {
+        "author": "LEWIS, Edward V. (ed.)",
+        "title": "Principles of Naval Architecture, Volume III",
+        "edition": "Second Revision (third edition), first printing November 1989",
+        "file_id": "file_00000000cc94820e96e089a66666040b",
+        "library_file_id": "libfile_a1e618858e888191ad2c56aa36d4ad01",
+        "filename": "Lewis E.V. Principles of Naval Architecture Second Revision. Volume III, 1988.pdf",
+        "checked": "Chapter IX §13.3, printed pp.282–283/PDF pp.291–292; §13.4, printed pp.287–289/PDF pp.296–298."
+      }
+    ],
+    "decisions": [
+      "MAN-1691: foco alterado de afirmação genérica de efeito de banco para estabilidade posicional em canal simétrico e necessidade de realimentação de distância às margens; gabarito A preservado.",
+      "MAN-1692: foco alterado de afirmação genérica de interação navio-navio para posições críticas 3 e 5 na ultrapassagem, inversão de leme e limitação de correção por separação transversal; gabarito B preservado."
+    ],
+    "answer_key_changes": [],
+    "preserved_invariants": [
+      "IDs e gabaritos preservados",
+      "topic_id, topic_code, módulo, dificuldade e estilo preservados",
+      "chapter_id/tracking.chapter alinhados à seção 13 do catálogo",
+      "Estado de atividade/quarentena herdado do canônico",
+      "Banco canônico não alterado",
+      "Banco separado do Simulado PSCPP não alterado",
+      "Histórico dos alunos não alterado",
+      "Neon não utilizado"
+    ]
+  },
+  "questions": [
+    {
+      "id": "MAN-1691",
+      "subject": "Manobrabilidade do Navio",
+      "module": "5. Efeitos ambientais, águas rasas e interações",
+      "topic_code": "5.43",
+      "topic": "Efeito de banco",
+      "difficulty": "Médio",
+      "style": "Situacional",
+      "question": "Em um canal retilíneo, de seção constante e simétrica, um navio simétrico navega paralelo ao eixo, mas fora do centro. Segundo Lewis, qual afirmação descreve a estabilidade posicional do navio com os controles fixos?",
+      "options": [
+        {
+          "key": "A",
+          "text": "O navio não possui estabilidade posicional com controles fixos em relação ao eixo do canal; manter a trajetória exige ação de governo, e o controle automático precisa receber informação contínua da distância às margens."
+        },
+        {
+          "key": "B",
+          "text": "A assimetria do escoamento produz sempre uma força restauradora que recoloca o navio no eixo sem intervenção do leme."
+        },
+        {
+          "key": "C",
+          "text": "A orientação paralela às paredes garante estabilidade posicional, mesmo quando o navio permanece deslocado do centro do canal."
+        },
+        {
+          "key": "D",
+          "text": "A estabilidade posicional depende apenas da folga sob a quilha; a posição transversal e a largura do canal não influenciam o controle."
+        },
+        {
+          "key": "E",
+          "text": "O controle automático pode manter o eixo medindo somente o rumo, sem qualquer informação sobre a distância às margens."
+        }
+      ],
+      "correct_answer": "A",
+      "explanation": "A alternativa A está correta. Em canal simétrico, um navio simétrico alinhado ao eixo não sofre força lateral ou momento de guinada apenas nessa condição ideal. Entretanto, quando se considera a posição transversal e as perturbações, Lewis conclui que nenhum navio possui estabilidade posicional com controles fixos em relação ao eixo do canal. A trajetória só pode ser mantida com controles manuais ou automáticos; neste último caso, é necessário um sinal contínuo de distância às margens. B e C atribuem estabilidade restauradora que o texto nega; D elimina indevidamente a sensibilidade à posição; E omite a variável de realimentação indicada.",
+      "source": {
+        "author": "LEWIS, Edward V. (ed.)",
+        "title": "Principles of Naval Architecture, Volume III",
+        "edition": "Second Revision (third edition), first printing November 1989",
+        "file_id": "file_00000000cc94820e96e089a66666040b",
+        "library_file_id": "libfile_a1e618858e888191ad2c56aa36d4ad01",
+        "filename": "Lewis E.V. Principles of Naval Architecture Second Revision. Volume III, 1988.pdf",
+        "locator": "Chapter IX, §13.3 — Effects of Narrow Channels",
+        "printed_page": "282–283",
+        "pdf_page": "291–292",
+        "detail_locator": "Chapter IX, §13.3 — Effects of Narrow Channels; estabilidade posicional e realimentação de distância às margens, página impressa 283 (PDF 292)"
+      },
+      "tags": [
+        "Efeitos ambientais, águas rasas e interações",
+        "Efeito de banco",
+        "efeito de banco",
+        "manobrabilidade",
+        "pna-v3",
+        "pna-v3::ch9-s13",
+        "efeito-de-banco"
+      ],
+      "taxonomy": {
+        "subject_id": "I",
+        "subject_slug": "manobrabilidade",
+        "bibliography_id": "pna-v3",
+        "chapter_id": "pna-v3::ch9-s13",
+        "topic_id": "I-pna-v3-ch9-s13-5-43-efeito-de-banco",
+        "subtopic_id": null
+      },
+      "tracking": {
+        "subject_slug": "manobrabilidade",
+        "work": {
+          "id": "pna-v3",
+          "title": "LEWIS — Principles of Naval Architecture, Volume III",
+          "author": "LEWIS, Edward V."
+        },
+        "chapter": {
+          "id": "pna-v3::ch9-s13",
+          "number": "ch9-s13",
+          "title": "Chapter IX — Section 13: Vessel Waterway Interactions",
+          "label": "Chapter IX — Section 13: Vessel Waterway Interactions"
+        },
+        "section": "Chapter IX — Section 13: Vessel Waterway Interactions",
+        "module": "5. Efeitos ambientais, águas rasas e interações",
+        "topic": {
+          "id": "I-pna-v3-ch9-s13-5-43-efeito-de-banco",
+          "title": "Efeito de banco"
+        }
+      },
+      "provenance": {
+        "method": "individual-source-audit",
+        "audit_method": "individual-source-audit",
+        "source_audit": {
+          "audit_id": "PSCPP-MAN-182",
+          "reviewed_on": "2026-12-15",
+          "baseline_main_sha": "b3db0c3ddda46c7deb87ae239a0ef33f848c8341",
+          "canonical_bank_path": "data/questions/manobrabilidade.json",
+          "canonical_bank_blob_sha": "7d91a960b5901e1595e723d0382ddd3693616a62",
+          "primary_source": {
+            "author": "LEWIS, Edward V. (ed.)",
+            "title": "Principles of Naval Architecture, Volume III",
+            "edition": "Second Revision (third edition), first printing November 1989",
+            "file_id": "file_00000000cc94820e96e089a66666040b",
+            "library_file_id": "libfile_a1e618858e888191ad2c56aa36d4ad01",
+            "filename": "Lewis E.V. Principles of Naval Architecture Second Revision. Volume III, 1988.pdf",
+            "locator": "Chapter IX, §13.3 — Effects of Narrow Channels"
+          },
+          "fields_reviewed": [
+            "enunciado",
+            "alternativas A–E",
+            "gabarito",
+            "justificativa",
+            "obra",
+            "edição",
+            "capítulo",
+            "seção",
+            "página impressa",
+            "página PDF",
+            "taxonomia",
+            "catálogo",
+            "serving",
+            "filtros",
+            "resposta única",
+            "duplicidade semântica"
+          ],
+          "source_evidence": "§13.3 explica que a posição transversal altera a simetria do escoamento e os derivados hidrodinâmicos. O texto afirma que nenhum navio possui estabilidade posicional com controles fixos em relação ao eixo do canal; a trajetória só é mantida com controles, e o controle automático requer sinal contínuo da distância a cada margem.",
+          "answer_key_before": "A",
+          "answer_key_after": "A",
+          "answer_key_changed": false,
+          "result": "reconciled-and-editorially-corrected",
+          "review_note": "Enunciado e cinco alternativas reconstruídos para avaliar um mecanismo específico da fonte, sem alterar a chave; identidade e taxonomia histórica preservadas.",
+          "catalog_page_check": {
+            "catalog_path": "data/study/bibliography.js",
+            "catalog_entry": "pna-v3::ch9-s13",
+            "status": "matched",
+            "note": "A seção 13 de Chapter IX está cadastrada no catálogo vigente; o locator individual abaixo distingue a paginação impressa da paginação PDF."
+          },
+          "related_ids_checked": [
+            "MAN-259",
+            "MAN-260",
+            "MAN-1151",
+            "MAN-2231",
+            "MAN-2771",
+            "MAN-3311",
+            "MAN-1043",
+            "MAN-1259",
+            "MAN-2879",
+            "MAN-1907",
+            "MAN-2447",
+            "MAN-1475"
+          ],
+          "related_id_assessment": "Os itens MAN-259/260 avaliam a combinação clássica de almofada de pressão/sucção e a compensação de leme; os demais IDs repetem formulações genéricas sobre forças laterais e momentos. MAN-1691 foi delimitada à estabilidade posicional com controles fixos e à necessidade de realimentação de distância às margens, um objetivo diferente."
+        }
+      }
+    },
+    {
+      "id": "MAN-1692",
+      "subject": "Manobrabilidade do Navio",
+      "module": "5. Efeitos ambientais, águas rasas e interações",
+      "topic_code": "5.44",
+      "topic": "Interação navio-navio",
+      "difficulty": "Difícil",
+      "style": "Situacional",
+      "question": "Durante a ultrapassagem de um navio por outro em cursos aproximadamente paralelos, em quais fases Lewis identifica o maior risco de colisão e qual é a razão operacional?",
+      "options": [
+        {
+          "key": "A",
+          "text": "Quando os navios ainda estão longitudinalmente afastados, pois a interação depende somente da distância transversal e não produz momento de guinada."
+        },
+        {
+          "key": "B",
+          "text": "Nas posições imediatamente antes e depois de ficarem exatamente través a través (posições 3 e 5), quando atração e momento de interação exigem rápida inversão do leme e a separação transversal pode ser insuficiente para corrigir o movimento para dentro."
+        },
+        {
+          "key": "C",
+          "text": "Somente no instante em que as proas ficam alinhadas, porque as forças laterais e os momentos desaparecem quando os navios estão lado a lado."
+        },
+        {
+          "key": "D",
+          "text": "Após a ultrapassagem estar completa, pois a interação passa a ser exclusivamente aerodinâmica e afasta permanentemente as popas."
+        },
+        {
+          "key": "E",
+          "text": "Em qualquer posição com a mesma intensidade, independentemente da separação longitudinal, da distância transversal, da velocidade e do porte relativo dos navios."
+        }
+      ],
+      "correct_answer": "B",
+      "explanation": "A alternativa B está correta. Na análise de Newton reproduzida por Lewis, as posições 3 e 5 — imediatamente antes e depois da posição diretamente través a través — são as fases de maior risco. Nelas, as forças e os momentos podem atrair os navios; a deflexão que compensa o momento pode ainda aumentar a atração lateral, exigindo leme suficiente para contrariar ambos. A mudança rápida de uma grande deflexão para bombordo para outra para boreste torna o momento de inversão crítico. Se a separação transversal for pequena demais, a força disponível do leme pode não corrigir o movimento para dentro. A ignora a dependência longitudinal; C contradiz o resultado descrito; D e E eliminam indevidamente a variação espacial da interação.",
+      "source": {
+        "author": "LEWIS, Edward V. (ed.)",
+        "title": "Principles of Naval Architecture, Volume III",
+        "edition": "Second Revision (third edition), first printing November 1989",
+        "file_id": "file_00000000cc94820e96e089a66666040b",
+        "library_file_id": "libfile_a1e618858e888191ad2c56aa36d4ad01",
+        "filename": "Lewis E.V. Principles of Naval Architecture Second Revision. Volume III, 1988.pdf",
+        "locator": "Chapter IX, §13.4 — Interaction Between Two Vessels",
+        "printed_page": "287–289",
+        "pdf_page": "296–298",
+        "detail_locator": "Chapter IX, §13.4 — Interaction Between Two Vessels; Fig. 113 e discussão das posições 3, 4 e 5, páginas impressas 288–289 (PDF 297–298)"
+      },
+      "tags": [
+        "Efeitos ambientais, águas rasas e interações",
+        "Interação navio-navio",
+        "interação navio-navio",
+        "manobrabilidade",
+        "pna-v3",
+        "pna-v3::ch9-s13",
+        "interacao-navio-navio"
+      ],
+      "taxonomy": {
+        "subject_id": "I",
+        "subject_slug": "manobrabilidade",
+        "bibliography_id": "pna-v3",
+        "chapter_id": "pna-v3::ch9-s13",
+        "topic_id": "I-pna-v3-ch9-s13-5-44-interacao-navio-navio",
+        "subtopic_id": null
+      },
+      "tracking": {
+        "subject_slug": "manobrabilidade",
+        "work": {
+          "id": "pna-v3",
+          "title": "LEWIS — Principles of Naval Architecture, Volume III",
+          "author": "LEWIS, Edward V."
+        },
+        "chapter": {
+          "id": "pna-v3::ch9-s13",
+          "number": "ch9-s13",
+          "title": "Chapter IX — Section 13: Vessel Waterway Interactions",
+          "label": "Chapter IX — Section 13: Vessel Waterway Interactions"
+        },
+        "section": "Chapter IX — Section 13: Vessel Waterway Interactions",
+        "module": "5. Efeitos ambientais, águas rasas e interações",
+        "topic": {
+          "id": "I-pna-v3-ch9-s13-5-44-interacao-navio-navio",
+          "title": "Interação navio-navio"
+        }
+      },
+      "provenance": {
+        "method": "individual-source-audit",
+        "audit_method": "individual-source-audit",
+        "source_audit": {
+          "audit_id": "PSCPP-MAN-182",
+          "reviewed_on": "2026-12-15",
+          "baseline_main_sha": "b3db0c3ddda46c7deb87ae239a0ef33f848c8341",
+          "canonical_bank_path": "data/questions/manobrabilidade.json",
+          "canonical_bank_blob_sha": "7d91a960b5901e1595e723d0382ddd3693616a62",
+          "primary_source": {
+            "author": "LEWIS, Edward V. (ed.)",
+            "title": "Principles of Naval Architecture, Volume III",
+            "edition": "Second Revision (third edition), first printing November 1989",
+            "file_id": "file_00000000cc94820e96e089a66666040b",
+            "library_file_id": "libfile_a1e618858e888191ad2c56aa36d4ad01",
+            "filename": "Lewis E.V. Principles of Naval Architecture Second Revision. Volume III, 1988.pdf",
+            "locator": "Chapter IX, §13.4 — Interaction Between Two Vessels"
+          },
+          "fields_reviewed": [
+            "enunciado",
+            "alternativas A–E",
+            "gabarito",
+            "justificativa",
+            "obra",
+            "edição",
+            "capítulo",
+            "seção",
+            "página impressa",
+            "página PDF",
+            "taxonomia",
+            "catálogo",
+            "serving",
+            "filtros",
+            "resposta única",
+            "duplicidade semântica"
+          ],
+          "source_evidence": "§13.4 descreve as forças e momentos entre navios próximos como funções das separações longitudinal e transversal, ângulos de guinada e dimensões relativas. A discussão das Figuras 113–116 identifica as posições 3 e 5 como as de maior risco durante a passagem, pela atração e pelo momento de interação e pela necessidade de inverter rapidamente o leme.",
+          "answer_key_before": "B",
+          "answer_key_after": "B",
+          "answer_key_changed": false,
+          "result": "reconciled-and-editorially-corrected",
+          "review_note": "Enunciado e cinco alternativas reconstruídos para avaliar um mecanismo específico da fonte, sem alterar a chave; identidade e taxonomia histórica preservadas.",
+          "catalog_page_check": {
+            "catalog_path": "data/study/bibliography.js",
+            "catalog_entry": "pna-v3::ch9-s13",
+            "status": "matched",
+            "note": "A seção 13 de Chapter IX está cadastrada no catálogo vigente; o locator individual abaixo distingue a paginação impressa da paginação PDF."
+          },
+          "related_ids_checked": [
+            "MAN-3312",
+            "MAN-1044",
+            "MAN-2772",
+            "MAN-1152",
+            "MAN-2232",
+            "MAN-1908",
+            "MAN-1476",
+            "MAN-2016",
+            "MAN-2448",
+            "MAN-2664"
+          ],
+          "related_id_assessment": "Os IDs relacionados repetem o enunciado genérico de que encontros e ultrapassagens próximos produzem sucções, repulsões e momentos variáveis. MAN-1692 foi reconstruída para avaliar o resultado operacional específico da análise de Newton: posições críticas 3 e 5, inversão de leme e limitação da capacidade de correção pela separação transversal."
+        }
+      }
+    }
+  ]
+}
