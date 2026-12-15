@@ -30,6 +30,7 @@ import auditLote176 from "../data/question-restorations/manobrabilidade-audit-lo
 import auditLote178 from "../data/question-restorations/manobrabilidade-audit-lote-178.json";
 import auditLote179 from "../data/question-restorations/manobrabilidade-audit-lote-179.json";
 import auditLote180 from "../data/question-restorations/manobrabilidade-audit-lote-180.json";
+import auditLote181 from "../data/question-restorations/manobrabilidade-audit-lote-181.json";
 import { collectActiveQuestionBanks } from "../lib/question-banks-source.js";
 import { buildQuestionFilterFacets, questionMatchesFilters, questionTaxonomy } from "../lib/question-filters.js";
 import { questionQualityState } from "../lib/question-quality-policy.js";
@@ -588,3 +589,48 @@ for (const [id,answer,locator,printed,pdf] of [
 console.log("Lote 180: MAN-1687/1688 — Lewis PNA III §§12.2–12.3, gabaritos B/C, catálogo impresso, serving, filtros e estado preservados.");
 
 
+
+
+// Lote 181: águas rasas e squat — Lewis PNA III, Chapter IX §§13.2 e 13.5.
+assert.deepEqual(auditLote181.audit.reviewed_ids, ["MAN-1689","MAN-1690"]);
+assert.deepEqual(auditLote181.audit.pending_ids, ["MAN-1691","MAN-1692","MAN-1693","MAN-1694","MAN-1695","MAN-1696"]);
+for (const [id,answer,locator,printed,pdf] of [
+  ["MAN-1689","D","Chapter IX, §13.2 — Shallow-Water Effects","280–281","289–290"],
+  ["MAN-1690","E","Chapter IX, §13.5 — Sinkage and Trim","290","299"],
+]) {
+  const original = canonical.questions.find(q => q.id === id);
+  const corrected = applyContentEditorialRestoration("manobrabilidade", original);
+  assert.ok(corrected, `${id} não foi reconstruída`);
+  assert.equal(corrected.provenance?.source_audit?.audit_id, "PSCPP-MAN-181");
+  assert.equal(corrected.provenance?.source_audit?.result, "reconciled-and-editorially-corrected");
+  assert.equal(corrected.correct_answer, original.correct_answer, `${id}: gabarito alterado`);
+  assert.equal(corrected.correct_answer, answer);
+  assert.equal(corrected.source.locator, locator);
+  assert.equal(corrected.source.printed_page, printed);
+  assert.equal(corrected.source.pdf_page, pdf);
+  assert.equal(corrected.taxonomy.bibliography_id, "pna-v3");
+  assert.equal(corrected.taxonomy.chapter_id, "pna-v3::ch9-s13");
+  assert.equal(corrected.taxonomy.topic_id, original.taxonomy.topic_id, `${id}: topic_id histórico alterado`);
+  assert.equal(corrected.tracking.topic.id, original.tracking.topic.id, `${id}: tracking.topic.id alterado`);
+  assert.equal(corrected.tracking.chapter.id, "pna-v3::ch9-s13");
+  assert.equal(corrected.tracking.section, locator);
+  assert.equal(corrected.topic_code, original.topic_code);
+  assert.equal(corrected.module, original.module);
+  assert.equal(corrected.difficulty, original.difficulty);
+  assert.equal(corrected.style, original.style);
+  assert.deepEqual(questionQualityState(corrected), questionQualityState(original), `${id}: atividade/quarentena alterada`);
+  assert.deepEqual(corrected.options.map(o=>o.key).sort(), ["A","B","C","D","E"]);
+  assert.equal(new Set(corrected.options.map(o=>o.text.trim().toLocaleLowerCase("pt-BR"))).size, 5);
+  assert.ok(!/nota técnica para uma prova de aceitação/i.test(corrected.question));
+  assert.ok(corrected.options.every(o=>!/nota técnica para uma prova de aceitação/i.test(o.text)));
+  assert.ok(questionMatchesFilters(corrected, {work_id:"pna-v3",chapter_id:"pna-v3::ch9-s13"}, "manobrabilidade"));
+  const exactStemDuplicates = active.questions.filter(other => other.id !== id &&
+    String(other.question||"").trim().replace(/\\s+/g," ").toLocaleLowerCase("pt-BR") ===
+    String(corrected.question||"").trim().replace(/\\s+/g," ").toLocaleLowerCase("pt-BR"));
+  assert.equal(exactStemDuplicates.length, 0, `${id}: enunciado duplicado exato servido`);
+  if (questionQualityState(original).active) assert.ok(active.questions.some(q=>q.id===id), `${id} ativa não chegou ao serving`);
+  else assert.equal(active.questions.some(q=>q.id===id), false, `${id} inelegível foi servida`);
+}
+assert.equal(auditLote181.questions.find(q=>q.id==="MAN-1690").provenance.source_audit.answer_key_changed,false);
+assert.match(auditLote181.questions.find(q=>q.id==="MAN-1690").explanation,/trim.*não implica|trim.*varia|sinal do trim/i);
+console.log("Lote 181: MAN-1689/1690 — Lewis PNA III §§13.2/13.5, gabaritos D/E, taxonomy, catalog, serving, filters and activity preserved.");
