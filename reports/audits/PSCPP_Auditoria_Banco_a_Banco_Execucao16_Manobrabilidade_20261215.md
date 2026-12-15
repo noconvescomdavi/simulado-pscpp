@@ -5,8 +5,8 @@ Data: 2026-12-15
 - Repositório: noconvescomdavi/simulado-pscpp
 - PR: #422 — OPEN, sem merge
 - Branch: audit/manobrabilidade-1634-1643
-- Último commit funcional/testes: 68a51db767aab9dbc3fb91757234027aee859a79
-- Commit do checkpoint documental: f836fbaa56e86c69a0a74bac29792d0a49f2f708
+- Último commit funcional/testes após reversão da duplicata MAN-1666: 4f5160ba11d672cf8d78301f413b7f796270e4c6
+- Commit do checkpoint documental anterior: 07c53fbeaa30e9e548768a2eeb0cd9abe5ee3de3
 - Main: b3db0c3ddda46c7deb87ae239a0ef33f848c8341
 - Banco canônico: data/questions/manobrabilidade.json
 - Blob do banco: 7d91a960b5901e1595e723d0382ddd3693616a62
@@ -28,20 +28,8 @@ Branch:
 - .github/workflows/manobrabilidade-audit-lote-180.yml: df2923e5fc6b0bb218f95250298c33b1e079f000
 - .github/workflows/manobrabilidade-audit-lote-181.yml: criada no commit 7e18b66; blob a confirmar na próxima reconciliação.
 
-## Lote 181 — MAN-1666
-Fonte primária: Lewis (ed.), Principles of Naval Architecture, Volume II, Second Revision, 1988, Chapter VI §4.5, páginas impressas 151–152 / PDF 160–161; também §4.1, página impressa 145 / PDF 154.
-Arquivo da Biblioteca: file_00000000ef94820e8f9ae0718efd9071; library_file_id libfile_016a134222c08191acaaf65643ed7673; Drive ID 12usJCuBo5b7MKuUdFjHE6OPx-Xq_WzVA.
-
-Defeito comprovado: o enunciado original afirmava que thrust deduction representava o aumento da resistência. Lewis distingue a fração de augmento de resistência (a) da fração de dedução de empuxo (t). A sequência factual do enunciado original era V-F-F-F, sem alternativa correspondente; o gabarito A não podia ser escolhido corretamente.
-
-Correção: reconstrução de quatro proposições para avaliar as definições de §4.5:
-- I: augmento de resistência = aumento da resistência do casco autopropelido frente ao casco rebocado à mesma velocidade — V.
-- II: thrust deduction = fração do empuxo perdido/não disponível para vencer a resistência — V.
-- III: fator de dedução de empuxo = (1+a) — F; (1+a) é o fator de augmento, enquanto (1-t) é o fator de dedução.
-- IV: augmento de resistência e dedução de empuxo são sinônimos — F.
-Sequência V-V-F-F; alternativa A. Gabarito A preservado.
-MAN-1665 foi comparada: ela avalia a interação geral casco/esteira/propulsor (§4.1); MAN-1666 agora testa as definições quantitativas de §4.5, sem repetir o objetivo.
-ID, módulo, topic_code, dificuldade, estilo, topic_id, estado de atividade/quarentena e histórico do aluno preservados.
+## MAN-1666 — verificação de não repetição
+O teste cumulativo já continha uma asserção dedicada a MAN-1666: a restauração editorial existente deve apontar para a página impressa 152, preservar o gabarito A e oferecer a sequência V-F-F-F, mantendo a questão fora do banco ativo por causa da proveniência de quarentena herdada. Esta execução inicialmente tentou abrir um pack adicional, mas a asserção existente demonstrou que a revisão já estava implementada. O pack 181, seu workflow e suas alterações de teste/loader foram removidos para não sobrepor a revisão anterior. Nenhum dado, gabarito ou estado de MAN-1666 foi alterado nesta execução.
 
 ## Lote 180 — MAN-1687 e MAN-1688
 Fonte primária: Lewis (ed.), Principles of Naval Architecture, Volume III, Second Revision, primeira impressão novembro de 1989. Arquivo da Biblioteca file_00000000cc94820e96e089a66666040b; library_file_id libfile_a1e618858e888191ad2c56aa36d4ad01.
@@ -65,12 +53,14 @@ O catálogo branch usava páginas do PDF, enquanto o restante do catálogo e os 
 O teste cumulativo passou a conferir todas essas faixas. IDs de banco, banco canônico e banco separado do Simulado PSCPP não foram alterados.
 
 ## Testes e deploy
-- Workflow Manobrabilidade Audit Lote 180, run 49618441841: FAILURE por divergência entre tracking.section e source.locator nos itens MAN-1687/1688. Corrigido nos commits 8a8ae5a e 68a51db; novo resultado para o SHA final ainda não retornou.
-- Workflow Manobrabilidade Audit Lote 181, run 49618749298: QUEUED no SHA 7e18b66; correção de tracking.section aplicada depois, novo resultado pendente.
-- CI, Full Question Bank Audit, Audit Main Question Banks, PSCPP Integral Bank Audit e lotes anteriores ainda precisam concluir no SHA final. Nenhuma aprovação técnica declarada.
-- Preview Vercel mais recente para SHA 68a51db: QUEUED, deployment dpl_DHE1pxw6k3b5mxhEB861ETw7M3SQ.
+- Manobrabilidade Audit Lote 180, run 49618441841: falhou inicialmente porque tracking.section tinha paginação adicional. Packs 180 foram corrigidos para tracking.section = source.locator.
+- Runs seguintes dos lotes 180/181 e do teste cumulativo falharam porque o pack 181 criado nesta execução sobrepunha a restauração preexistente de MAN-1666; a falha apontou divergência de página e sequência. Pack 181, workflow 181 e referências correspondentes foram removidos. O teste existente de MAN-1666 foi preservado. Reexecução após a reversão ainda pendente.
+- Em SHA 68a51db: Full Question Bank Audit, Audit Main Question Banks e PIANC quarantine SUCCESS; CI FAILURE por ANV-0003 em test-notebook-complete-stems; PSCPP Integral Bank Audit FAILURE no teste cumulativo de Manobrabilidade devido à sobreposição MAN-1666 agora revertida.
+- O novo SHA funcional após a reversão é 4f5160ba11d672cf8d78301f413b7f796270e4c6; a consulta de Actions ainda não retornou runs associados a esse SHA.
+- Preview Vercel para SHA 4f5160ba: QUEUED, deployment dpl_4yoE46MdhSTMwoXK3jKEJePVi64V.
 - Produção: READY somente para main b3db0c3ddda46c7deb87ae239a0ef33f848c8341.
-- Sem merge; os gates globais continuam pendentes.
+- Sem merge; gates globais pendentes.
+- Upload do checkpoint à Biblioteca recusado com library_storage_limit_exceeded. Relatório e comentários cumulativos preservados no GitHub.
 
 ## Preservações
 - Banco canônico não alterado.
