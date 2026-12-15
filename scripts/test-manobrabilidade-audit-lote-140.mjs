@@ -395,8 +395,8 @@ for (const [id, [printedPage, pdfPage, locator]] of Object.entries(batch174Pages
   assert.deepEqual(corrected.options.map(o=>o.key).sort(), ["A","B","C","D","E"]);
   assert.equal(new Set(corrected.options.map(o=>o.text.trim().toLocaleLowerCase("pt-BR"))).size, 5, `Alternativas repetidas: ${id}`);
   const exactStemDuplicates = active.questions.filter(other => other.id !== id &&
-    String(other.question||"").trim().replace(/\\s+/g," ").toLocaleLowerCase("pt-BR") ===
-    String(corrected.question||"").trim().replace(/\\s+/g," ").toLocaleLowerCase("pt-BR"));
+    String(other.question||"").trim().replace(/\s+/g," ").toLocaleLowerCase("pt-BR") ===
+    String(corrected.question||"").trim().replace(/\s+/g," ").toLocaleLowerCase("pt-BR"));
   assert.equal(exactStemDuplicates.length, 0, `Enunciado duplicado exato servido: ${id}`);
 }
 const corrected1682 = servedById.get("MAN-1682");
@@ -465,8 +465,8 @@ console.log("Lote 175: MAN-1683–1686 servidas, fontes/localizadores/taxonomia/
   assert.ok(corrected.options.find(o=>o.key==="D").text.includes("a vante"));
   assert.ok(questionMatchesFilters(corrected, {work_id:"pna-v3",chapter_id:"pna-v3::ch9-s14"}, "manobrabilidade"));
   const exactStemDuplicates = active.questions.filter(other => other.id !== "MAN-1674" &&
-    String(other.question||"").trim().replace(/\\s+/g," ").toLocaleLowerCase("pt-BR") ===
-    String(corrected.question||"").trim().replace(/\\s+/g," ").toLocaleLowerCase("pt-BR"));
+    String(other.question||"").trim().replace(/\s+/g," ").toLocaleLowerCase("pt-BR") ===
+    String(corrected.question||"").trim().replace(/\s+/g," ").toLocaleLowerCase("pt-BR"));
   assert.equal(exactStemDuplicates.length, 0, "Enunciado duplicado exato servido para MAN-1674");
   if (questionQualityState(original).active) assert.ok(servedById.has("MAN-1674"), "MAN-1674 ativa não chegou ao serving");
   else assert.equal(servedById.has("MAN-1674"), false, "MAN-1674 inelegível foi servida");
@@ -527,8 +527,8 @@ console.log("Lote 178: MAN-1681 — definição IMO §4.2.7 corrigida; gabarito 
   assert.equal(new Set(corrected.options.map(o=>o.text.trim().toLocaleLowerCase("pt-BR"))).size, 5);
   assert.ok(questionMatchesFilters(corrected, {work_id:"msc137",chapter_id:"msc137::annex6"}, "manobrabilidade"));
   const exactStemDuplicates = active.questions.filter(other => other.id !== "MAN-1679" &&
-    String(other.question||"").trim().replace(/\\s+/g," ").toLocaleLowerCase("pt-BR") ===
-    String(corrected.question||"").trim().replace(/\\s+/g," ").toLocaleLowerCase("pt-BR"));
+    String(other.question||"").trim().replace(/\s+/g," ").toLocaleLowerCase("pt-BR") ===
+    String(corrected.question||"").trim().replace(/\s+/g," ").toLocaleLowerCase("pt-BR"));
   assert.equal(exactStemDuplicates.length, 0, "Enunciado duplicado exato servido para MAN-1679");
   if (questionQualityState(original).active) assert.ok(servedById.has("MAN-1679"), "MAN-1679 ativa não chegou ao serving");
   else assert.equal(servedById.has("MAN-1679"), false, "MAN-1679 inelegível foi servida");
