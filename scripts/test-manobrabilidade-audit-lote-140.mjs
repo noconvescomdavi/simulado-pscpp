@@ -96,7 +96,7 @@ const expected = [
   ["MAN-1682","B","pna-v3","pna-v3::ch9-s4"],
   ["MAN-1683","C","pna-v3","pna-v3::ch9-s4"],
   ["MAN-1684","D","msc137","msc137::annex6"],
-  ["MAN-1685","E","msc137","msc137::annex6"],
+  ["MAN-1685","E","pna-v3","pna-v3::ch9-s10"],
   ["MAN-1686","A","msc137","msc137::annex6"],
   ["MAN-1733","A","msc137","msc137::annex6"],
   ["MAN-1734","D","msc137","msc137::annex6"],
