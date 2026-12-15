@@ -65,3 +65,20 @@ Produção continua apontando para a main `b3db0c3...`; nenhum merge ou deploy d
 ## Preservações
 
 Nenhuma alteração ao banco canônico, ao banco separado do Simulado PSCPP, aos dados/históricos dos alunos, aos estados de atividade/quarentena ou ao Neon.
+
+
+## Addendum final da execução 20
+
+O teste foi refinado antes da coleta dos resultados:
+- Corrigida a normalização de whitespace no teste de duplicidade exata para usar regex `/\\s+/g`.
+- Registrado `PSCPP-MAN-181` na allowlist de auditorias individuais do teste cumulativo.
+
+Head final da branch: `bfc2a4ad3edb53f4a8a24ae9099dfe61e7b871ab`.
+
+GitHub Actions para esse SHA foram criadas e estavam **QUEUED** na última consulta (15/12/2026): Manobrabilidade Lote 181, lotes 171/172/174/175/176/180, Full Question Bank Audit, Audit Main Question Banks, PIANC Quarantine, CI e PSCPP Integral Bank Audit. Nenhum resultado SUCCESS/FAILURE foi presumido.
+
+Vercel Preview para o SHA exato: deployment `dpl_5rFyPBLXXZucS6SwSQPpyEZRjcAH`, estado **QUEUED**. Produção segue READY para main `b3db0c3...`, não para o SHA de auditoria.
+
+PRs concorrentes ainda OPEN: #404 (MAN-1646), #411 e #417 (MAN-1624–1633), #419 (MAN-1669–1678). Necessária reconciliação de escopo/overlap antes de merge. PR #422 segue OPEN, sem merge.
+
+A consulta de proteção específica da branch main retornou 403 (permissão de integração insuficiente); portanto, não afirmo leitura independente das regras de proteção. Não foi feita tentativa de merge.
