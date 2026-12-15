@@ -6,6 +6,7 @@ Data: 2026-12-15
 - PR: #422 — OPEN, sem merge
 - Branch: audit/manobrabilidade-1634-1643
 - Último commit funcional/testes após reversão da duplicata MAN-1666: 4f5160ba11d672cf8d78301f413b7f796270e4c6
+- Último commit de dados/documentação: 23b062e666d696274861b046e6edd146943ea634
 - Commit do checkpoint documental anterior: 07c53fbeaa30e9e548768a2eeb0cd9abe5ee3de3
 - Main: b3db0c3ddda46c7deb87ae239a0ef33f848c8341
 - Banco canônico: data/questions/manobrabilidade.json
@@ -20,13 +21,13 @@ Main:
 - data/study/bibliography.js: e5ab2901f77987859aa4148b8b08189a508e7472
 
 Branch:
-- data/question-restorations/manobrabilidade-audit-lote-180.json: fa4f7a33659c4fa135167dc57944342f996dd4a5
+- data/question-restorations/manobrabilidade-audit-lote-180.json: 353a35e8407b67a45eb6ab88ac9e9e88ec3eaa57
 - data/question-restorations/manobrabilidade-audit-lote-181.json: fab8ff00110874fcb524a10932b2ed0531a78688
 - lib/question-restorations.js: e70c45762a0c213d59b5d588301768efa8b80462
 - data/study/bibliography.js: 9d0d531cb4bcb89f73580b09789d2091ff1b6ee8
 - scripts/test-manobrabilidade-audit-lote-140.mjs: 4cdaf4ff5c62e0c2e3d59ca8d5f820f854d92a0e
 - .github/workflows/manobrabilidade-audit-lote-180.yml: df2923e5fc6b0bb218f95250298c33b1e079f000
-- .github/workflows/manobrabilidade-audit-lote-181.yml: criada no commit 7e18b66; blob a confirmar na próxima reconciliação.
+- Pack/workflow 181: removidos; nenhuma referência residual no loader ou no teste.
 
 ## MAN-1666 — verificação de não repetição
 O teste cumulativo já continha uma asserção dedicada a MAN-1666: a restauração editorial existente deve apontar para a página impressa 152, preservar o gabarito A e oferecer a sequência V-F-F-F, mantendo a questão fora do banco ativo por causa da proveniência de quarentena herdada. Esta execução inicialmente tentou abrir um pack adicional, mas a asserção existente demonstrou que a revisão já estava implementada. O pack 181, seu workflow e suas alterações de teste/loader foram removidos para não sobrepor a revisão anterior. Nenhum dado, gabarito ou estado de MAN-1666 foi alterado nesta execução.
@@ -57,7 +58,7 @@ O teste cumulativo passou a conferir todas essas faixas. IDs de banco, banco can
 - Runs seguintes dos lotes 180/181 e do teste cumulativo falharam porque o pack 181 criado nesta execução sobrepunha a restauração preexistente de MAN-1666; a falha apontou divergência de página e sequência. Pack 181, workflow 181 e referências correspondentes foram removidos. O teste existente de MAN-1666 foi preservado. Reexecução após a reversão ainda pendente.
 - Em SHA 68a51db: Full Question Bank Audit, Audit Main Question Banks e PIANC quarantine SUCCESS; CI FAILURE por ANV-0003 em test-notebook-complete-stems; PSCPP Integral Bank Audit FAILURE no teste cumulativo de Manobrabilidade devido à sobreposição MAN-1666 agora revertida.
 - O novo SHA funcional após a reversão é 4f5160ba11d672cf8d78301f413b7f796270e4c6; a consulta de Actions ainda não retornou runs associados a esse SHA.
-- Preview Vercel para SHA 4f5160ba: QUEUED, deployment dpl_4yoE46MdhSTMwoXK3jKEJePVi64V.
+- Preview Vercel para o último SHA 23b062e: QUEUED, deployment dpl_83KRoneWMrpBV4ASDJmqb63c1bDq. A execução de Actions para esse SHA ainda não retornou.
 - Produção: READY somente para main b3db0c3ddda46c7deb87ae239a0ef33f848c8341.
 - Sem merge; gates globais pendentes.
 - Upload do checkpoint à Biblioteca recusado com library_storage_limit_exceeded. Relatório e comentários cumulativos preservados no GitHub.
