@@ -317,8 +317,6 @@ if (questionQualityState(corrected1721).active) {
 
 
 const batch172Pages = {
-  "MAN-1664": ["230–231","239–240"],
-  "MAN-1665": ["145","154"],
   "MAN-1667": ["153","162"],
   "MAN-1668": ["231–232","240–241"],
 };
@@ -343,6 +341,32 @@ for (const [id, [printedPage, pdfPage]] of Object.entries(batch172Pages)) {
 }
 
 console.log("Lotes auditados: 79 questões ativas; IDs/gabaritos/módulos/tópicos preservados; fontes, taxonomia, localizadores e filtros servidos; sem duplicidade exata de enunciado.");
+
+const batch176Expected = {
+  "MAN-1664": { printed: "230–231", pdf: "239–240", audit: "PSCPP-MAN-176" },
+  "MAN-1665": { printed: "154–155; 158–161", pdf: "163–164; 167–170", audit: "PSCPP-MAN-176" },
+};
+for (const [id, expected176] of Object.entries(batch176Expected)) {
+  const original = canonical.questions.find(q => q.id === id);
+  const corrected = applyContentEditorialRestoration("manobrabilidade", original);
+  assert.ok(corrected, `Override do lote 176 ausente: ${id}`);
+  assert.equal(corrected.provenance?.source_audit?.audit_id, expected176.audit, `Override mais recente não prevaleceu: ${id}`);
+  assert.equal(corrected.source.edition, "Second Revision / third edition, first printing November 1988");
+  assert.equal(corrected.source.printed_page, expected176.printed);
+  assert.equal(corrected.source.pdf_page, expected176.pdf);
+  assert.equal(corrected.correct_answer, original.correct_answer, `Gabarito alterado no lote 176: ${id}`);
+  assert.equal(corrected.source.locator, corrected.tracking.section);
+  assert.equal(corrected.taxonomy.topic_id, original.taxonomy.topic_id);
+  assert.equal(corrected.tracking.topic.id, original.tracking.topic.id);
+  assert.deepEqual(questionQualityState(corrected), questionQualityState(original));
+  if (questionQualityState(original).active) {
+    assert.ok(servedIds.has(id), `Questão ativa do lote 176 ausente do serving: ${id}`);
+    assert.ok(questionMatchesFilters(corrected, {work_id:"pna-v2",chapter_id:corrected.taxonomy.chapter_id}, "manobrabilidade"));
+  } else {
+    assert.ok(!servedIds.has(id), `Questão inelegível do lote 176 foi servida: ${id}`);
+  }
+}
+
 
 
 const batch174Pages = {
