@@ -30,6 +30,7 @@ import auditLote176 from "../data/question-restorations/manobrabilidade-audit-lo
 import auditLote178 from "../data/question-restorations/manobrabilidade-audit-lote-178.json";
 import auditLote179 from "../data/question-restorations/manobrabilidade-audit-lote-179.json";
 import auditLote180 from "../data/question-restorations/manobrabilidade-audit-lote-180.json";
+import auditLote181 from "../data/question-restorations/manobrabilidade-audit-lote-181.json";
 import { collectActiveQuestionBanks } from "../lib/question-banks-source.js";
 import { buildQuestionFilterFacets, questionMatchesFilters, questionTaxonomy } from "../lib/question-filters.js";
 import { questionQualityState } from "../lib/question-quality-policy.js";
@@ -67,6 +68,7 @@ const expected = [
   ["MAN-1663","C","pna-v2","pna-v2::ch6-s7"],
   ["MAN-1664","D","pna-v2","pna-v2::ch6-s10"],
   ["MAN-1665","E","pna-v2","pna-v2::ch6-s4"],
+  ["MAN-1666","A","pna-v2","pna-v2::ch6-s4"],
   ["MAN-1667","B","pna-v2","pna-v2::ch6-s4"],
   ["MAN-1668","C","pna-v2","pna-v2::ch6-s10"],
   ["MAN-1697","B","msc1228","msc1228::s3"],
@@ -118,7 +120,7 @@ const expected = [
   ["MAN-1744","D","pna-v3","pna-v3::ch9-s13"],
 ];
 const ids = new Set(expected.map(([id]) => id));
-const authored = new Map([...auditLote.questions, ...auditLote141.questions, ...auditLote142.questions, ...auditLote143.questions, ...auditLote144.questions, ...auditLote145.questions, ...auditLote146.questions, ...auditLote147.questions, ...auditLote148.questions, ...auditLote149.questions, ...auditLote150.questions, ...auditLote151.questions, ...auditLote152.questions, ...auditLote163.questions, ...auditLote164.questions, ...auditLote165.questions, ...auditLote166.questions, ...auditLote167.questions, ...auditLote168.questions, ...auditLote169.questions, ...auditLote170.questions, ...auditLote171.questions, ...auditLote172.questions, ...auditLote174.questions, ...auditLote175.questions, ...auditLote176.questions, ...auditLote180.questions].map(q => [q.id,q]));
+const authored = new Map([...auditLote.questions, ...auditLote141.questions, ...auditLote142.questions, ...auditLote143.questions, ...auditLote144.questions, ...auditLote145.questions, ...auditLote146.questions, ...auditLote147.questions, ...auditLote148.questions, ...auditLote149.questions, ...auditLote150.questions, ...auditLote151.questions, ...auditLote152.questions, ...auditLote163.questions, ...auditLote164.questions, ...auditLote165.questions, ...auditLote166.questions, ...auditLote167.questions, ...auditLote168.questions, ...auditLote169.questions, ...auditLote170.questions, ...auditLote171.questions, ...auditLote172.questions, ...auditLote174.questions, ...auditLote175.questions, ...auditLote176.questions, ...auditLote180.questions, ...auditLote181.questions].map(q => [q.id,q]));
 const active = collectActiveQuestionBanks().manobrabilidade;
 assert.ok(active, "Banco Manobrabilidade não foi montado");
 const served = active.questions.filter(q => ids.has(q.id));
@@ -586,3 +588,36 @@ for (const [id,answer,locator,printed,pdf] of [
   else assert.equal(active.questions.some(q=>q.id===id), false, `${id} inelegível foi servida`);
 }
 console.log("Lote 180: MAN-1687/1688 — Lewis PNA III §§12.2–12.3, gabaritos B/C, catálogo impresso, serving, filtros e estado preservados.");
+
+
+// Lote 181: MAN-1666 distingue augmento de resistência e dedução de empuxo (Lewis PNA II §4.5).
+{
+  const original = canonical.questions.find(q => q.id === "MAN-1666");
+  const corrected = applyContentEditorialRestoration("manobrabilidade", original);
+  assert.ok(corrected, "MAN-1666 não foi reconstruída");
+  assert.equal(corrected.provenance?.source_audit?.audit_id, "PSCPP-MAN-181");
+  assert.equal(corrected.correct_answer, original.correct_answer, "Gabarito de MAN-1666 alterado");
+  assert.equal(corrected.correct_answer, "A");
+  assert.equal(corrected.question, "Com base em Lewis, Chapter VI, §4.5, julgue as proposições sobre augmento de resistência e dedução de empuxo e assinale a sequência correta:\nI) O augmento de resistência corresponde ao aumento da resistência do casco autopropelido em relação à resistência do casco rebocado à mesma velocidade.\nII) A dedução de empuxo expressa, como fração do empuxo, a parcela perdida, isto é, o empuxo que não fica disponível para vencer a resistência.\nIII) O fator de dedução de empuxo é (1+a), em que a representa a fração de augmento de resistência.\nIV) Augmento de resistência e dedução de empuxo são a mesma grandeza e podem ser usados como sinônimos.");
+  assert.equal(corrected.source.locator, "Chapter VI, §4.5 — Augment of Resistance and Thrust Deduction");
+  assert.equal(corrected.source.printed_page, "151–152");
+  assert.equal(corrected.source.pdf_page, "160–161");
+  assert.equal(corrected.taxonomy.bibliography_id, "pna-v2");
+  assert.equal(corrected.taxonomy.chapter_id, "pna-v2::ch6-s4");
+  assert.equal(corrected.taxonomy.topic_id, original.taxonomy.topic_id, "topic_id histórico alterado");
+  assert.equal(corrected.tracking.topic.id, original.tracking.topic.id, "tracking.topic.id alterado");
+  assert.equal(corrected.topic_code, original.topic_code);
+  assert.equal(corrected.module, original.module);
+  assert.deepEqual(questionQualityState(corrected), questionQualityState(original), "atividade/quarentena alterada");
+  assert.deepEqual(corrected.options.map(o=>o.key).sort(), ["A","B","C","D","E"]);
+  assert.equal(new Set(corrected.options.map(o=>o.text.trim().toLocaleLowerCase("pt-BR"))).size, 5);
+  assert.equal(corrected.options.find(o=>o.key==="A").text, "( V ) ( V ) ( F ) ( F )");
+  assert.ok(questionMatchesFilters(corrected, {work_id:"pna-v2",chapter_id:"pna-v2::ch6-s4"}, "manobrabilidade"));
+  const exactStemDuplicates = active.questions.filter(other => other.id !== "MAN-1666" &&
+    String(other.question||"").trim().replace(/\\s+/g," ").toLocaleLowerCase("pt-BR") ===
+    String(corrected.question||"").trim().replace(/\\s+/g," ").toLocaleLowerCase("pt-BR"));
+  assert.equal(exactStemDuplicates.length, 0, "Enunciado duplicado exato servido para MAN-1666");
+  if (questionQualityState(original).active) assert.ok(active.questions.some(q=>q.id==="MAN-1666"), "MAN-1666 ativa não chegou ao serving");
+  else assert.equal(active.questions.some(q=>q.id==="MAN-1666"), false, "MAN-1666 inelegível foi servida");
+}
+console.log("Lote 181: MAN-1666 — Lewis PNA II §4.5; sequência V-V-F-F, gabarito A, serving, filtros e estado preservados.");
