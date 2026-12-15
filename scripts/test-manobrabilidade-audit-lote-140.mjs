@@ -271,7 +271,7 @@ for (const [id,key,workId,chapterId] of expected) {
     Array.isArray(other.options) && other.options.map(o => String(o.text||"").trim().toLocaleLowerCase("pt-BR")).sort().join("|") === optionSignature);
   assert.equal(exactOptionDuplicates.length, 0, `Conjunto de alternativas duplicado na camada servida: ${id}`);
 }
-const servedById = new Map(served.map(q => [q.id,q]));
+const servedById = new Map(active.questions.map(q => [q.id,q]));
 for (const id of ["MAN-1716","MAN-1719","MAN-1720","MAN-1721"]) {
   const original = canonical.questions.find(q => q.id === id);
   const corrected = applyContentEditorialRestoration("manobrabilidade", original);
