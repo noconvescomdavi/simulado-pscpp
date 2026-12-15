@@ -15,7 +15,8 @@
     "answer_keys_preserved": true,
     "pending_ids": [
       "MAN-1679",
-      "MAN-1681"
+      "MAN-1681",
+      "MAN-1684"
     ],
     "sources": [
       {
@@ -47,6 +48,9 @@
       "topic_id histórico",
       "estado de atividade/quarentena",
       "banco separado do Simulado PSCPP"
+    ],
+    "notes": [
+      "MAN-1684 foi cotejada documentalmente, mas permanece fora do override/serving por quarentena canônica; nenhuma restauração de atividade autorizada."
     ]
   },
   "questions": [
@@ -157,125 +161,6 @@
           "result": "reviewed-and-corrected"
         }
       }
-    },
-    {
-      "id": "MAN-1684",
-      "subject": "Manobrabilidade do Navio",
-      "module": "4. Controlabilidade e padrões de manobrabilidade",
-      "topic": "Avanço",
-      "difficulty": "Difícil",
-      "style": "Assertivas I–IV",
-      "question_type": "Assertivas I–IV",
-      "taxonomy": {
-        "subject_id": "I",
-        "subject_slug": "manobrabilidade",
-        "bibliography_id": "msc137",
-        "chapter_id": "msc137::annex6",
-        "topic_id": "I-msc137-annex6-4-2-avanco",
-        "subtopic_id": null
-      },
-      "tracking": {
-        "subject_slug": "manobrabilidade",
-        "work": {
-          "id": "msc137",
-          "title": "IMO Resolution MSC.137(76) — Standards for Ship Manoeuvrability",
-          "author": "International Maritime Organization"
-        },
-        "chapter": {
-          "id": "msc137::annex6",
-          "number": "annex6",
-          "title": "Annex 6 — Standards for Ship Manoeuvrability",
-          "label": "Annex 6 — Standards for Ship Manoeuvrability"
-        },
-        "section": "Annex 6, §4.2.3 — Definition of advance, printed Annex 6 p.3 (PDF p.3).",
-        "module": "4. Controlabilidade e padrões de manobrabilidade",
-        "topic": {
-          "id": "I-msc137-annex6-4-2-avanco",
-          "title": "Avanço"
-        }
-      },
-      "source": {
-        "author": "International Maritime Organization",
-        "title": "IMO Resolution MSC.137(76) — Standards for Ship Manoeuvrability",
-        "edition": "Resolution MSC.137(76), adopted 4 December 2002",
-        "locator": "Annex 6, §4.2.3 — Definition of advance, printed Annex 6 p.3 (PDF p.3).",
-        "printed_page": "Annex 6, p.3",
-        "pdf_page": "3"
-      },
-      "tags": [
-        "avanço",
-        "curva de giro",
-        "manobrabilidade",
-        "msc137",
-        "msc137::annex6",
-        "avanco",
-        "pscpp-style-v4",
-        "formato-pscpp-assertivas-v4"
-      ],
-      "provenance": {
-        "method": "individual-source-audit",
-        "derived_from_question_ids": [
-          "MAN-963",
-          "MAN-966",
-          "MAN-1029",
-          "MAN-1032"
-        ],
-        "benchmark": "PSCPP/DPC 2006, 2008, 2011, 2012 e 2023",
-        "replaces_question_id": "MAN-1684",
-        "rewrite_reason": "residual-medium-quality-v4",
-        "audit_method": "individual-source-audit",
-        "source_audit": {
-          "audit_id": "PSCPP-MAN-175",
-          "reviewed_on": "2026-12-14",
-          "baseline_main_sha": "b3db0c3ddda46c7deb87ae239a0ef33f848c8341",
-          "canonical_blob_sha": "7d91a960b5901e1595e723d0382ddd3693616a62",
-          "primary_source": "IMO Resolution MSC.137(76) — Standards for Ship Manoeuvrability",
-          "edition": "Resolution MSC.137(76), adopted 4 December 2002",
-          "locator": "Annex 6, §4.2.3 — Definition of advance, printed Annex 6 p.3 (PDF p.3).",
-          "fields_reviewed": [
-            "enunciado",
-            "alternativas A-E",
-            "gabarito",
-            "justificativa",
-            "obra",
-            "edição",
-            "capítulo",
-            "seção",
-            "página impressa",
-            "taxonomia",
-            "tracking",
-            "conteúdo servido",
-            "resposta única"
-          ],
-          "result": "reviewed-and-corrected"
-        }
-      },
-      "topic_code": "PSCPP.V4.AST.00013",
-      "question": "De acordo com a definição de avanço da IMO MSC.137(76), analise as afirmativas e assinale a combinação correta:\nI) O avanço é medido perpendicularmente ao rumo original.\nII) O avanço termina quando o aproamento muda 180° em relação ao rumo original.\nIII) O avanço é a distância percorrida pelo ponto médio do navio na direção do rumo original.\nIV) A medição começa na posição em que a ordem de leme é dada e termina quando o aproamento muda 90°.",
-      "options": [
-        {
-          "key": "A",
-          "text": "Apenas I e II são verdadeiras."
-        },
-        {
-          "key": "B",
-          "text": "Apenas I e III são verdadeiras."
-        },
-        {
-          "key": "C",
-          "text": "Apenas II e IV são verdadeiras."
-        },
-        {
-          "key": "D",
-          "text": "Apenas III e IV são verdadeiras."
-        },
-        {
-          "key": "E",
-          "text": "I, II, III e IV são verdadeiras."
-        }
-      ],
-      "correct_answer": "D",
-      "explanation": "A §4.2.3 define advance como a distância percorrida pelo ponto médio do navio na direção do rumo original, desde a posição em que a ordem de leme é dada até o aproamento mudar 90°. Portanto, III e IV são verdadeiras. I confunde avanço com uma distância transversal; II confunde o marco de 90° do avanço com o de 180° associado ao diâmetro tático (§4.2.4)."
     },
     {
       "id": "MAN-1685",
