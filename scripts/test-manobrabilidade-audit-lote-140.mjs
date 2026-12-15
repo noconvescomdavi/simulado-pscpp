@@ -27,6 +27,7 @@ import auditLote172 from "../data/question-restorations/manobrabilidade-audit-lo
 import auditLote174 from "../data/question-restorations/manobrabilidade-audit-lote-174.json";
 import auditLote175 from "../data/question-restorations/manobrabilidade-audit-lote-175.json";
 import auditLote176 from "../data/question-restorations/manobrabilidade-audit-lote-176.json";
+import auditLote178 from "../data/question-restorations/manobrabilidade-audit-lote-178.json";
 import { collectActiveQuestionBanks } from "../lib/question-banks-source.js";
 import { buildQuestionFilterFacets, questionMatchesFilters, questionTaxonomy } from "../lib/question-filters.js";
 import { questionQualityState } from "../lib/question-quality-policy.js";
@@ -404,8 +405,8 @@ assert.equal(corrected1682.tracking.chapter.title, "Chapter IX — Section 4: An
 assert.equal(corrected1682.source.edition, "Second Revision, first printing November 1989");
 assert.match(corrected1682.explanation, /v' e r'/);
 assert.ok(auditLote174.audit.pending_ids.includes("MAN-1679"), "MAN-1679 deve permanecer documentada como sobreposição temática pendente");
-assert.ok(auditLote174.audit.pending_ids.includes("MAN-1681"), "MAN-1681 deve permanecer documentada para revisão de sobreposição com MAN-753/MAN-813; MAN-218 é cálculo distinto");
-assert.ok(!auditLote174.questions.some(q=>["MAN-1679","MAN-1681"].includes(q.id)), "MAN-1679/MAN-1681 não devem ser alterados neste lote");
+assert.ok(auditLote178.audit.reviewed_ids.includes("MAN-1681"), "MAN-1681 deve estar individualmente revisada no lote 178");
+assert.ok(!auditLote174.questions.some(q=>["MAN-1679","MAN-1681"].includes(q.id)), "MAN-1679/MAN-1681 não devem ser incorporadas retroativamente ao lote 174");
 console.log("Lote 174: MAN-1680/1682 servidos; MAN-1679/1681 permanecem pendentes por sobreposições temáticas distintas; MAN-218 não é duplicata direta.");
 
 // Lote 175: quatro itens cotejados individualmente com Lewis PNA III e IMO MSC.137(76).
@@ -470,3 +471,37 @@ console.log("Lote 175: MAN-1683–1686 servidas, fontes/localizadores/taxonomia/
   else assert.equal(servedById.has("MAN-1674"), false, "MAN-1674 inelegível foi servida");
 }
 console.log("Lote 177: MAN-1674 — Lewis PNA III §14.7, gabarito D, localizador, taxonomia, serving, filtros e preservação de atividade verificados.");
+
+// Lote 178: correção normativa individual de MAN-1681 conforme IMO MSC.137(76) §4.2.7.
+{
+  const original = canonical.questions.find(q => q.id === "MAN-1681");
+  const corrected = applyContentEditorialRestoration("manobrabilidade", original);
+  assert.ok(corrected, "MAN-1681 não foi reconstruída");
+  assert.equal(corrected.provenance?.source_audit?.audit_id, "PSCPP-MAN-178");
+  assert.equal(corrected.correct_answer, original.correct_answer, "Gabarito de MAN-1681 alterado");
+  assert.equal(corrected.correct_answer, "A");
+  assert.equal(corrected.question, "Segundo a Resolução IMO MSC.137(76), qual evento define o primeiro ângulo de sobressinal no ensaio zig-zag?");
+  assert.equal(corrected.source.locator, "Annex 6, §4.2.7 — First overshoot angle");
+  assert.equal(corrected.source.printed_page, "4");
+  assert.equal(corrected.source.pdf_page, "5");
+  assert.equal(corrected.taxonomy.bibliography_id, "msc137");
+  assert.equal(corrected.taxonomy.chapter_id, "msc137::annex6");
+  assert.equal(corrected.taxonomy.topic_id, original.taxonomy.topic_id, "topic_id/histórico alterado");
+  assert.equal(corrected.tracking.topic.id, original.tracking.topic.id, "tracking.topic.id alterado");
+  assert.equal(corrected.topic_code, original.topic_code);
+  assert.equal(corrected.module, original.module);
+  assert.deepEqual(questionQualityState(corrected), questionQualityState(original), "atividade/quarentena alterada");
+  assert.deepEqual(corrected.options.map(o=>o.key).sort(), ["A","B","C","D","E"]);
+  assert.equal(new Set(corrected.options.map(o=>o.text.trim().toLocaleLowerCase("pt-BR"))).size, 5);
+  assert.match(corrected.options.find(o=>o.key==="A").text, /após o segundo execute/);
+  assert.match(corrected.options.find(o=>o.key==="B").text, /após o terceiro execute/);
+  assert.ok(questionMatchesFilters(corrected, {work_id:"msc137",chapter_id:"msc137::annex6"}, "manobrabilidade"));
+  const exactStemDuplicates = active.questions.filter(other => other.id !== "MAN-1681" &&
+    String(other.question||"").trim().replace(/\s+/g," ").toLocaleLowerCase("pt-BR") ===
+    String(corrected.question||"").trim().replace(/\s+/g," ").toLocaleLowerCase("pt-BR"));
+  assert.equal(exactStemDuplicates.length, 0, "Enunciado duplicado exato servido para MAN-1681");
+  if (questionQualityState(original).active) assert.ok(servedById.has("MAN-1681"), "MAN-1681 ativa não chegou ao serving");
+  else assert.equal(servedById.has("MAN-1681"), false, "MAN-1681 inelegível foi servida");
+}
+console.log("Lote 178: MAN-1681 — definição IMO §4.2.7 corrigida; gabarito A, taxonomia, serving, filtros e estado preservados.");
+
