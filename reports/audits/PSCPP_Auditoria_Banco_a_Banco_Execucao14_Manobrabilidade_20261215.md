@@ -4,7 +4,7 @@
 **Repositório:** noconvescomdavi/simulado-pscpp  
 **PR:** #422 — `audit/manobrabilidade-1634-1643`  
 **Main consultada:** `b3db0c3ddda46c7deb87ae239a0ef33f848c8341`  
-**HEAD após implementação:** commit de teste MAN-1679 (consultar branch atual)
+**HEAD após implementação:** `b5fe5c707bab1739940a82c6cb8a10036981593b` (teste cumulativo e serving)
 
 ## Reconciliação
 - Banco canônico: `data/questions/manobrabilidade.json`, blob `7d91a960b5901e1595e723d0382ddd3693616a62`, 4.089 questões declaradas no checkpoint vigente.
