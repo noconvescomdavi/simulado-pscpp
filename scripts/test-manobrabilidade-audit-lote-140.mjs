@@ -28,6 +28,7 @@ import auditLote174 from "../data/question-restorations/manobrabilidade-audit-lo
 import auditLote175 from "../data/question-restorations/manobrabilidade-audit-lote-175.json";
 import auditLote176 from "../data/question-restorations/manobrabilidade-audit-lote-176.json";
 import auditLote178 from "../data/question-restorations/manobrabilidade-audit-lote-178.json";
+import auditLote179 from "../data/question-restorations/manobrabilidade-audit-lote-179.json";
 import { collectActiveQuestionBanks } from "../lib/question-banks-source.js";
 import { buildQuestionFilterFacets, questionMatchesFilters, questionTaxonomy } from "../lib/question-filters.js";
 import { questionQualityState } from "../lib/question-quality-policy.js";
@@ -505,3 +506,31 @@ console.log("Lote 177: MAN-1674 — Lewis PNA III §14.7, gabarito D, localizado
 }
 console.log("Lote 178: MAN-1681 — definição IMO §4.2.7 corrigida; gabarito A, taxonomia, serving, filtros e estado preservados.");
 
+
+// Lote 179: MAN-1679 reconstruída como item focado em avanço, conforme IMO MSC.137(76) §4.2.3.
+{
+  const original = canonical.questions.find(q => q.id === "MAN-1679");
+  const corrected = applyContentEditorialRestoration("manobrabilidade", original);
+  assert.ok(corrected, "MAN-1679 não foi reconstruída");
+  assert.equal(corrected.provenance?.source_audit?.audit_id, "PSCPP-MAN-179");
+  assert.equal(corrected.correct_answer, "A");
+  assert.equal(corrected.correct_answer, auditLote179.questions[0].correct_answer);
+  assert.equal(corrected.source.locator, "Annex 6, §4.2.3 — Advance");
+  assert.equal(corrected.source.printed_page, "3");
+  assert.equal(corrected.source.pdf_page, "3");
+  assert.equal(corrected.taxonomy.topic_id, original.taxonomy.topic_id, "topic_id histórico alterado");
+  assert.equal(corrected.tracking.topic.id, original.tracking.topic.id, "tracking.topic.id alterado");
+  assert.equal(corrected.topic_code, original.topic_code);
+  assert.equal(corrected.module, original.module);
+  assert.deepEqual(questionQualityState(corrected), questionQualityState(original), "atividade/quarentena alterada");
+  assert.deepEqual(corrected.options.map(o=>o.key).sort(), ["A","B","C","D","E"]);
+  assert.equal(new Set(corrected.options.map(o=>o.text.trim().toLocaleLowerCase("pt-BR"))).size, 5);
+  assert.ok(questionMatchesFilters(corrected, {work_id:"msc137",chapter_id:"msc137::annex6"}, "manobrabilidade"));
+  const exactStemDuplicates = active.questions.filter(other => other.id !== "MAN-1679" &&
+    String(other.question||"").trim().replace(/\\s+/g," ").toLocaleLowerCase("pt-BR") ===
+    String(corrected.question||"").trim().replace(/\\s+/g," ").toLocaleLowerCase("pt-BR"));
+  assert.equal(exactStemDuplicates.length, 0, "Enunciado duplicado exato servido para MAN-1679");
+  if (questionQualityState(original).active) assert.ok(servedById.has("MAN-1679"), "MAN-1679 ativa não chegou ao serving");
+  else assert.equal(servedById.has("MAN-1679"), false, "MAN-1679 inelegível foi servida");
+}
+console.log("Lote 179: MAN-1679 — avanço IMO §4.2.3; chave D→A, identidade, taxonomia, filtros e atividade preservados.");
