@@ -1,0 +1,203 @@
+{
+  "audit": {
+    "audit_id": "PSCPP-MAN-181",
+    "batch": "Manobrabilidade — correção da sequência V/F MAN-1666, Lewis PNA II §4.5",
+    "reviewed_on": "2026-12-15",
+    "baseline_main_sha": "b3db0c3ddda46c7deb87ae239a0ef33f848c8341",
+    "canonical_bank_path": "data/questions/manobrabilidade.json",
+    "canonical_bank_blob_sha": "7d91a960b5901e1595e723d0382ddd3693616a62",
+    "canonical_record_count": 4089,
+    "runtime_source_path": "lib/question-banks-source.js",
+    "restoration_loader_path": "lib/question-restorations.js",
+    "catalog_path": "data/study/bibliography.js",
+    "separate_pscpp_bank": "not modified",
+    "reviewed_ids": [
+      "MAN-1666"
+    ],
+    "answer_keys_preserved": true,
+    "pending_ids": [],
+    "primary_sources": [
+      {
+        "author": "LEWIS, Edward V. (ed.)",
+        "title": "Principles of Naval Architecture, Volume II",
+        "edition": "Second Revision, 1988",
+        "file_id": "file_00000000ef94820e8f9ae0718efd9071",
+        "library_file_id": "libfile_016a134222c08191acaaf65643ed7673",
+        "drive_file_id": "12usJCuBo5b7MKuUdFjHE6OPx-Xq_WzVA",
+        "filename": "Lewis E.V. Principles of Naval Architecture Second Revision. Volume II, 1988.pdf",
+        "checked": "Chapter VI §4.1 printed p.145/PDF p.154; §4.5 printed pp.151–152/PDF pp.160–161."
+      }
+    ],
+    "decisions": [
+      "MAN-1666: sequência original incompatível com as quatro proposições; alternativa A corrigida para V-V-F-F, gabarito A preservado."
+    ],
+    "answer_key_changes": [],
+    "preserved_invariants": [
+      "ID MAN-1666 preservado",
+      "Gabarito A preservado",
+      "module, topic_code, difficulty, style and topic_id preserved",
+      "Estado de atividade/quarentena herdado do canônico",
+      "Banco canônico não alterado",
+      "Banco separado do Simulado PSCPP não alterado",
+      "Histórico de alunos não alterado",
+      "Neon não utilizado"
+    ]
+  },
+  "questions": [
+    {
+      "id": "MAN-1666",
+      "subject": "Manobrabilidade do Navio",
+      "module": "2. Propulsão do navio e propulsores",
+      "topic": "Interação casco-propulsor",
+      "difficulty": "Difícil",
+      "style": "Sequência V/F",
+      "question_type": "Sequência V/F",
+      "taxonomy": {
+        "subject_id": "I",
+        "subject_slug": "manobrabilidade",
+        "bibliography_id": "pna-v2",
+        "chapter_id": "pna-v2::ch6-s4",
+        "topic_id": "I-pna-v2-ch6-s4-2-17-interacao-casco-propulsor",
+        "subtopic_id": null
+      },
+      "tracking": {
+        "subject_slug": "manobrabilidade",
+        "work": {
+          "id": "pna-v2",
+          "title": "LEWIS — Principles of Naval Architecture, Volume II",
+          "author": "LEWIS, Edward V."
+        },
+        "chapter": {
+          "id": "pna-v2::ch6-s4",
+          "number": "ch6-s4",
+          "title": "Chapter VI — Section 4: Interaction Between Hull and Propeller",
+          "label": "Chapter VI — Section 4: Interaction Between Hull and Propeller"
+        },
+        "section": "Chapter VI, §4.5 — Augment of Resistance and Thrust Deduction, páginas impressas 151–152 (PDF 160–161)",
+        "module": "2. Propulsão do navio e propulsores",
+        "topic": {
+          "id": "I-pna-v2-ch6-s4-2-17-interacao-casco-propulsor",
+          "title": "Interação casco-propulsor"
+        }
+      },
+      "source": {
+        "author": "LEWIS, Edward V. (ed.)",
+        "title": "Principles of Naval Architecture, Volume II",
+        "edition": "Second Revision, 1988",
+        "file_id": "file_00000000ef94820e8f9ae0718efd9071",
+        "library_file_id": "libfile_016a134222c08191acaaf65643ed7673",
+        "drive_file_id": "12usJCuBo5b7MKuUdFjHE6OPx-Xq_WzVA",
+        "filename": "Lewis E.V. Principles of Naval Architecture Second Revision. Volume II, 1988.pdf",
+        "locator": "Chapter VI, §4.5 — Augment of Resistance and Thrust Deduction",
+        "printed_page": "151–152",
+        "pdf_page": "160–161",
+        "detail_locator": "§4.5 — Augment of Resistance and Thrust Deduction, printed pp.151–152 (PDF pp.160–161)",
+        "url": "https://drive.google.com/file/d/12usJCuBo5b7MKuUdFjHE6OPx-Xq_WzVA/view"
+      },
+      "tags": [
+        "Propulsão do navio e propulsores",
+        "Interação casco-propulsor",
+        "interação casco-propulsor",
+        "manobrabilidade",
+        "pna-v2",
+        "pna-v2::ch6-s4",
+        "interacao-casco-propulsor",
+        "pscpp-style-v4",
+        "formato-pscpp-vf-v4"
+      ],
+      "provenance": {
+        "method": "individual-source-audit",
+        "derived_from_question_ids": [
+          "MAN-2421",
+          "MAN-2476",
+          "MAN-2583",
+          "MAN-2638"
+        ],
+        "benchmark": "PSCPP/DPC 2006, 2008, 2011, 2012 e 2023",
+        "replaces_question_id": "MAN-1666",
+        "rewrite_reason": "residual-medium-quality-v4",
+        "source_audit": {
+          "audit_id": "PSCPP-MAN-181",
+          "reviewed_on": "2026-12-15",
+          "baseline_main_sha": "b3db0c3ddda46c7deb87ae239a0ef33f848c8341",
+          "canonical_bank_path": "data/questions/manobrabilidade.json",
+          "canonical_bank_blob_sha": "7d91a960b5901e1595e723d0382ddd3693616a62",
+          "primary_source": {
+            "author": "LEWIS, Edward V. (ed.)",
+            "title": "Principles of Naval Architecture, Volume II",
+            "edition": "Second Revision, 1988",
+            "file_id": "file_00000000ef94820e8f9ae0718efd9071",
+            "library_file_id": "libfile_016a134222c08191acaaf65643ed7673",
+            "drive_file_id": "12usJCuBo5b7MKuUdFjHE6OPx-Xq_WzVA",
+            "filename": "Lewis E.V. Principles of Naval Architecture Second Revision. Volume II, 1988.pdf",
+            "locator": "Chapter VI, §4.5 — Augment of Resistance and Thrust Deduction"
+          },
+          "fields_reviewed": [
+            "enunciado",
+            "alternativas A–E",
+            "gabarito",
+            "justificativa",
+            "obra",
+            "edição",
+            "capítulo",
+            "seção",
+            "página impressa",
+            "página PDF",
+            "taxonomia",
+            "catálogo",
+            "serving",
+            "filtros",
+            "resposta única",
+            "duplicidade"
+          ],
+          "source_evidence": "§4.5 distingue a fração de augmento de resistência a, definida pelo aumento da resistência ao autopropelir o casco em comparação com o casco rebocado, da fração de dedução de empuxo t, que expressa como fração do empuxo a perda de empuxo disponível para vencer a resistência. O texto denomina (1+a) fator de augmento de resistência e (1−t) fator de dedução de empuxo. Portanto, as proposições I e II são verdadeiras; III e IV são falsas; V-V-F-F é a única sequência correta.",
+          "answer_key_before": "A",
+          "answer_key_after": "A",
+          "answer_key_changed": false,
+          "result": "reconciled-and-corrected-no-valid-original-sequence",
+          "review_note": "O banco original não continha alternativa correspondente à sequência tecnicamente correta V-V-F-F. A alternativa A foi ajustada para a sequência correta; o gabarito A foi preservado.",
+          "catalog_page_check": {
+            "catalog_path": "data/study/bibliography.js",
+            "catalog_entry": "pna-v2::ch6-s4",
+            "status": "matched",
+            "note": "§4.5 está dentro das páginas impressas 145–153 cadastradas para Chapter VI, Section 4."
+          },
+          "related_ids_checked": [
+            "MAN-1665"
+          ],
+          "related_id_assessment": "MAN-1665 avalia a interação geral entre casco, esteira e propulsor (§4.1); MAN-1666 passa a distinguir as definições quantitativas de augmento de resistência e dedução de empuxo (§4.5), sem repetir o mesmo objetivo.",
+          "taxonomy_before": "canonical topic identity",
+          "taxonomy_after": "topic_id and chapter_id preserved and aligned to §4.5",
+          "student_history_identity_preserved": true
+        },
+        "audit_method": "individual-source-audit"
+      },
+      "topic_code": "PSCPP.V4.VF.00011",
+      "question": "Com base em Lewis, Chapter VI, §4.5, julgue as proposições sobre augmento de resistência e dedução de empuxo e assinale a sequência correta:\nI) O augmento de resistência corresponde ao aumento da resistência do casco autopropelido em relação à resistência do casco rebocado à mesma velocidade.\nII) A dedução de empuxo expressa, como fração do empuxo, a parcela perdida, isto é, o empuxo que não fica disponível para vencer a resistência.\nIII) O fator de dedução de empuxo é (1+a), em que a representa a fração de augmento de resistência.\nIV) Augmento de resistência e dedução de empuxo são a mesma grandeza e podem ser usados como sinônimos.",
+      "options": [
+        {
+          "key": "A",
+          "text": "( V ) ( V ) ( F ) ( F )"
+        },
+        {
+          "key": "B",
+          "text": "( V ) ( F ) ( V ) ( F )"
+        },
+        {
+          "key": "C",
+          "text": "( F ) ( V ) ( F ) ( V )"
+        },
+        {
+          "key": "D",
+          "text": "( F ) ( F ) ( V ) ( V )"
+        },
+        {
+          "key": "E",
+          "text": "( V ) ( V ) ( V ) ( V )"
+        }
+      ],
+      "correct_answer": "A",
+      "explanation": "A sequência correta é V–V–F–F, alternativa A. I é verdadeira: o augmento de resistência é o aumento da resistência quando o casco é autopropelido em comparação com o casco rebocado à mesma velocidade. II é verdadeira: a dedução de empuxo t representa, como fração do empuxo T, a perda de empuxo disponível para vencer a resistência. III é falsa: (1+a) é o fator de augmento de resistência; o fator de dedução de empuxo é (1−t). IV é falsa: as grandezas são relacionadas, mas não são sinônimas. Referência: Chapter VI, §4.5, páginas impressas 151–152."
+    }
+  ]
+}
