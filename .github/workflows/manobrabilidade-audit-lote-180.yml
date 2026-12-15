@@ -1,0 +1,30 @@
+name: Manobrabilidade Audit Lote 180
+
+on:
+  pull_request:
+    types: [opened, synchronize, reopened]
+    paths:
+      - "data/question-restorations/manobrabilidade-audit-lote-180.json"
+      - "data/study/bibliography.js"
+      - "lib/question-restorations.js"
+      - "scripts/test-manobrabilidade-audit-lote-140.mjs"
+      - ".github/workflows/manobrabilidade-audit-lote-180.yml"
+  workflow_dispatch:
+
+permissions:
+  contents: read
+
+jobs:
+  validate:
+    runs-on: ubuntu-latest
+    steps:
+      - uses: actions/checkout@v4
+      - uses: actions/setup-node@v4
+        with:
+          node-version: 20
+          cache: npm
+      - run: npm ci
+      - name: Manobrabilidade batch 180 — runtime, serving, taxonomy, catalog and filters
+        run: npm run test:manobrabilidade-audit-lote-140
+      - name: Production build
+        run: npm run build
