@@ -670,8 +670,8 @@ for (const [id,answer,locator,printed,pdf] of [
   assert.ok(corrected.options.every(o=>!/nota técnica para uma prova de aceitação/i.test(o.text)));
   assert.ok(questionMatchesFilters(corrected, {work_id:"pna-v3",chapter_id:"pna-v3::ch9-s13"}, "manobrabilidade"));
   const exactStemDuplicates = active.questions.filter(other => other.id !== id &&
-    String(other.question||"").trim().replace(/\\s+/g," ").toLocaleLowerCase("pt-BR") ===
-    String(corrected.question||"").trim().replace(/\\s+/g," ").toLocaleLowerCase("pt-BR"));
+    String(other.question||"").trim().replace(/\s+/g," ").toLocaleLowerCase("pt-BR") ===
+    String(corrected.question||"").trim().replace(/\s+/g," ").toLocaleLowerCase("pt-BR"));
   assert.equal(exactStemDuplicates.length, 0, `${id}: enunciado duplicado exato servido`);
   if (questionQualityState(original).active) assert.ok(active.questions.some(q=>q.id===id), `${id} ativa não chegou ao serving`);
   else assert.equal(active.questions.some(q=>q.id===id), false, `${id} inelegível foi servida`);
