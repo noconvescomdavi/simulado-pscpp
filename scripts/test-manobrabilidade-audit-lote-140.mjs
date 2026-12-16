@@ -32,6 +32,7 @@ import auditLote179 from "../data/question-restorations/manobrabilidade-audit-lo
 import auditLote180 from "../data/question-restorations/manobrabilidade-audit-lote-180.json";
 import auditLote181 from "../data/question-restorations/manobrabilidade-audit-lote-181.json";
 import auditLote182 from "../data/question-restorations/manobrabilidade-audit-lote-182.json";
+import auditLote183 from "../data/question-restorations/manobrabilidade-audit-lote-183.json";
 import { collectActiveQuestionBanks } from "../lib/question-banks-source.js";
 import { buildQuestionFilterFacets, questionMatchesFilters, questionTaxonomy } from "../lib/question-filters.js";
 import { questionQualityState } from "../lib/question-quality-policy.js";
@@ -120,7 +121,7 @@ const expected = [
   ["MAN-1744","D","pna-v3","pna-v3::ch9-s13"],
 ];
 const ids = new Set(expected.map(([id]) => id));
-const authored = new Map([...auditLote.questions, ...auditLote141.questions, ...auditLote142.questions, ...auditLote143.questions, ...auditLote144.questions, ...auditLote145.questions, ...auditLote146.questions, ...auditLote147.questions, ...auditLote148.questions, ...auditLote149.questions, ...auditLote150.questions, ...auditLote151.questions, ...auditLote152.questions, ...auditLote163.questions, ...auditLote164.questions, ...auditLote165.questions, ...auditLote166.questions, ...auditLote167.questions, ...auditLote168.questions, ...auditLote169.questions, ...auditLote170.questions, ...auditLote171.questions, ...auditLote172.questions, ...auditLote174.questions, ...auditLote175.questions, ...auditLote176.questions, ...auditLote180.questions].map(q => [q.id,q]));
+const authored = new Map([...auditLote.questions, ...auditLote141.questions, ...auditLote142.questions, ...auditLote143.questions, ...auditLote144.questions, ...auditLote145.questions, ...auditLote146.questions, ...auditLote147.questions, ...auditLote148.questions, ...auditLote149.questions, ...auditLote150.questions, ...auditLote151.questions, ...auditLote152.questions, ...auditLote163.questions, ...auditLote164.questions, ...auditLote165.questions, ...auditLote166.questions, ...auditLote167.questions, ...auditLote168.questions, ...auditLote169.questions, ...auditLote170.questions, ...auditLote171.questions, ...auditLote172.questions, ...auditLote174.questions, ...auditLote175.questions, ...auditLote176.questions, ...auditLote180.questions, ...auditLote181.questions, ...auditLote182.questions, ...auditLote183.questions].map(q => [q.id,q]));
 const active = collectActiveQuestionBanks().manobrabilidade;
 assert.ok(active, "Banco Manobrabilidade não foi montado");
 const served = active.questions.filter(q => ids.has(q.id));
@@ -268,7 +269,7 @@ for (const [id,key,workId,chapterId] of expected) {
   }
   if (workId === "msc137") assert.equal(q.source.edition, "Resolution MSC.137(76), adopted 4 December 2002");
   assert.ok(q.provenance?.method === "individual-source-audit" || q.provenance?.audit_method === "individual-source-audit", `Proveniência de auditoria individual ausente: ${id}`);
-  assert.ok(["PSCPP-MAN-140","PSCPP-MAN-141","PSCPP-MAN-142","PSCPP-MAN-143","PSCPP-MAN-144","PSCPP-MAN-145","PSCPP-MAN-146","PSCPP-MAN-147","PSCPP-MAN-148","PSCPP-MAN-149","PSCPP-MAN-150","PSCPP-MAN-151","PSCPP-MAN-152","PSCPP-MAN-163","PSCPP-MAN-164","PSCPP-MAN-165","PSCPP-MAN-166","PSCPP-MAN-167","PSCPP-MAN-168","PSCPP-MAN-169","PSCPP-MAN-170","PSCPP-MAN-171","PSCPP-MAN-172","PSCPP-MAN-174","PSCPP-MAN-175","PSCPP-MAN-176","PSCPP-MAN-180","PSCPP-MAN-181"].includes(q.provenance?.source_audit?.audit_id), `Auditoria ausente: ${id}`);
+  assert.ok(["PSCPP-MAN-140","PSCPP-MAN-141","PSCPP-MAN-142","PSCPP-MAN-143","PSCPP-MAN-144","PSCPP-MAN-145","PSCPP-MAN-146","PSCPP-MAN-147","PSCPP-MAN-148","PSCPP-MAN-149","PSCPP-MAN-150","PSCPP-MAN-151","PSCPP-MAN-152","PSCPP-MAN-163","PSCPP-MAN-164","PSCPP-MAN-165","PSCPP-MAN-166","PSCPP-MAN-167","PSCPP-MAN-168","PSCPP-MAN-169","PSCPP-MAN-170","PSCPP-MAN-171","PSCPP-MAN-172","PSCPP-MAN-174","PSCPP-MAN-175","PSCPP-MAN-176","PSCPP-MAN-180","PSCPP-MAN-181","PSCPP-MAN-182","PSCPP-MAN-183"].includes(q.provenance?.source_audit?.audit_id), `Auditoria ausente: ${id}`);
   if (originalState.reason?.startsWith("legacy-generator:")) {
     assert.equal(q.provenance?.quality_quarantine_method, original.provenance?.method, `Marcador de quarentena legado não preservado: ${id}`);
   }
