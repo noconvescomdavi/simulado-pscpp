@@ -81,3 +81,34 @@ Busca Library pelo prefixo `PSCPP_Auditoria_Banco_a_Banco` não encontrou checkp
 3. Retomar MAN-1664/MAN-1665 e rastrear cada um dos oito IDs nas restaurações e no payload final servido.
 4. Prosseguir MAN-1694 somente após inspeção visual da Fig. 120; manter MAN-1695/1696 pendentes até cotejo com a fonte oficial IMO.
 5. Reconciliar PRs concorrentes antes de merge; não iniciar Navegação em Águas Restritas.
+
+
+## Atualização cumulativa — MAN-1694 e preservação de quarentena (16/12/2026)
+
+### MAN-1694 — revisão individual concluída em conteúdo
+A página impressa 290 (PDF 299) foi materializada e inspecionada visualmente. A Fig. 120 está intitulada *Limiting speeds in canals based on squat*. O texto adjacente afirma que as curvas representam velocidades limitantes em canais de diferentes dimensões para permitir que o navio mantenha folga em relação ao fundo; são baseadas em equação semiempírica apoiada em ensaios de modelo. A questão foi reconstruída em pack 184 com gabarito D e ID preservados. A pergunta trata apenas da finalidade da figura; não exige interpolação numérica.
+Busca direcionada no banco encontrou MAN-270 (cálculo de folga operacional com squat/trim/ondas) e MAN-556/871/925 (itens genéricos de folga/confinamento), mas nenhum item sobre a finalidade da Fig. 120 ou curvas de velocidade limite. A distinção é pedagógica; não se declara deduplicação exaustiva.
+
+### Defeito de serving descoberto — preservação de quarentena
+O teste de runtime identificou que MAN-3900, cujo estado de qualidade canônico é inativo, chegava ao banco ativo depois de uma restauração editorial. A cadeia `applyContentEditorialRestoration` substituía tags/proveniência e preservava apenas métodos legados explicitamente listados; isso podia reativar registros cuja `questionQualityState` original era inativa por outros motivos. O teste anterior também tentou exigir que ANV-0003 chegasse ao aluno, embora o canônico tenha `active:false` e `status:"quarantined"`; essa expectativa era incompatível com a política de não reativação.
+Correção implementada no loader: helper `preserveCanonicalQualityState` agora captura `questionQualityState` do registro canônico antes de restaurações, overrides e reformulações; se o original está inativo, o payload restaurado continua `active:false`/quarantined e registra o motivo, sem descartar a proveniência editorial. Aplicado tanto em `applyContentEditorialRestoration` quanto em `applyQuestionRestorations`.
+O teste `test-notebook-complete-stems.mjs` foi ajustado para comparar o estado canônico e exigir que itens em quarentena permaneçam fora do runtime, contabilizando-os separadamente. Não houve reativação manual de MAN-3900, ANV-0003 ou qualquer outro item.
+
+### Commits e validação
+- MAN-1694 pack update: `68d1a4e00f4cf1cc0d7bef8d5046632579066199`.
+- Teste específico MAN-1693/1694: `5999e3bfecaf6f9e2995607bebea9ecbc4988801`.
+- Loader preservando estado canônico: `c450c9eb1f252e27def09b8e6a20e129c17e84b8`.
+- Teste geral com contagem separada de quarentenas: `9539c02b303003d242976cbbab640ca7786da15a`.
+- Lote 184 run 5 SUCCESS para o estado anterior contendo apenas MAN-1693; não cobre MAN-1694.
+- Lote 184 run 8 no SHA c450 e run 9 no SHA 9539 ainda IN_PROGRESS no último polling; run 9 é o que inclui MAN-1693 e MAN-1694 e o teste atualizado.
+- CI run 3402 falhou em ANV-0003 explicitamente quarantined; teste corrigido para não exigir que item quarantined seja ativo. CI run 3403 ainda IN_PROGRESS. Main CI baseline run 2816 falhou em ANV-0006 (diferença de alternativas), portanto a falha ANV-0003 não deve ser confundida com a falha histórica ANV-0006.
+- PSCPP Integral Bank Audit run 1364 falhou em Taxonomy validation: 3.523 expansões AN-C10 em Arte Naval sem IDs esperados/proveniência. Não alteramos Arte Naval; gate segue como dependência separada.
+- Lote 184 run 9, CI 3403 e Integral 1365/1366 ainda pendentes no último polling; não há aprovação técnica global.
+- Preview para SHA c450 `dpl_5n68Do7fXpfQpb4m1M4tVK6KyjXA` BUILDING. Preview para HEAD 9539 ainda não apareceu no último polling. Produção continua READY somente para main `b3db0c3`.
+
+### Próximo lote
+1. Aguardar Lote 184 run 9 e validar o serving de MAN-1693/1694; corrigir apenas se a prova de runtime apontar defeito.
+2. Aguardar CI e auditar o efeito quantitativo da preservação de quarentena; não relaxar o filtro para satisfazer teste antigo.
+3. Manter a falha de taxonomia AN-C10 de Arte Naval registrada como bloqueio externo, sem alterar esse banco nesta rodada.
+4. Retomar MAN-1664/MAN-1665 e as restaurações dos oito IDs, depois MAN-1695/1696 com fonte oficial IMO.
+5. Não fazer merge nem iniciar Navegação em Águas Restritas enquanto gates e PRs concorrentes não forem reconciliados.
