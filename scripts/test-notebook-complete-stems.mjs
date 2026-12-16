@@ -91,6 +91,7 @@ const revisedOptionsHashes = {
 const byBank = {};
 const reasons = {};
 for (const edit of completeNotebookStemEdits) {
+  for (const reason of edit.reasons) reasons[reason] = (reasons[reason] || 0) + 1;
   const question = banks[edit.bank].questions.find(q => q.id === edit.id);
   const rawQuestion = rawBanks[edit.bank]?.find(q => q.id === edit.id);
   if (rawQuestion && !questionQualityState(rawQuestion).active) {
@@ -107,7 +108,6 @@ for (const edit of completeNotebookStemEdits) {
     const html = renderToStaticMarkup(React.createElement(StructuredQuestion, { question: notebookPublicQuestion(question) }));
     assert.ok(html.includes("assertion"), `Reviewed propositions must render: ${edit.id}`);
     byBank[edit.bank] = (byBank[edit.bank] || 0) + 1;
-    for (const reason of edit.reasons) reasons[reason] = (reasons[reason] || 0) + 1;
     continue;
   }
   assert.equal(question.question, edit.question);
@@ -215,6 +215,6 @@ const missingSantosIds=expectedSantosIds.filter(id=>!santosIds.has(id));
 assert.deepEqual(missingSantosIds,[],"Faltam questões do lote Santos no runtime dos Cadernos");
 assert.ok(audited >= 10000,"Regressão inesperada no tamanho do corpus ativo de cadernos");
 assert.equal(pack.edits.length, 506);
-assert.equal(Object.keys(byBank).length, 7);
+assert.equal(new Set([...Object.keys(byBank), ...Object.keys(quarantinedByBank)]).size, 7);
 assert.deepEqual(reasons, {inline_assertions_removed: 365, fill_sentence_removed: 10, association_columns_missing: 45, empty_fill_context: 72, incomplete_association_command: 1, source_stem_replaced_by_runtime_normalization: 13});
-console.log(JSON.stringify({verified:pack.edits.length,by_bank:byBank,reasons,component_html_verified:true},null,2));
+console.log(JSON.stringify({verified:pack.edits.length,by_bank:byBank,quarantined_by_bank:quarantinedByBank,reasons,component_html_verified:true},null,2));
