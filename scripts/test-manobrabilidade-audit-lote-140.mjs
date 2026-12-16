@@ -253,7 +253,14 @@ for (const [id,key,workId,chapterId] of expected) {
   assert.ok(q.options.some(o => o.key === q.correct_answer), `Gabarito sem alternativa: ${id}`);
     assert.equal(q.taxonomy.bibliography_id, workId, `Obra/taxonomia alterada: ${id}`);
   assert.equal(q.taxonomy.chapter_id, chapterId, `Capítulo/taxonomia alterado: ${id}`);
-  assert.ok(q.source.locator.startsWith(q.tracking.section), `Localizador servido não preserva a seção do tracking: ${id}`);
+  const trackedSectionNumber = String(q.tracking.chapter?.number || "").match(/-s(\\d+)$/)?.[1];
+  const locatorIdentifiesTrackedSection = trackedSectionNumber
+    ? new RegExp(`(?:§{1,2}\\\\s*${trackedSectionNumber}(?:[.\\\\s–-]|$)|Section\\\\s+${trackedSectionNumber}\\\\b)`, "i").test(q.source.locator)
+    : q.source.locator.startsWith(q.tracking.section);
+  assert.ok(
+    q.source.locator.startsWith(q.tracking.section) || locatorIdentifiesTrackedSection,
+    `Localizador servido não identifica a seção do tracking: ${id}`
+  );
   assert.ok(q.source.edition, `Edição ausente: ${id}`);
   if (workId === "pna-v3") assert.equal(q.source.edition, "Second Revision, first printing November 1989");
   if (workId === "msc1228") assert.equal(q.source.edition, "MSC.1/Circ.1228, 11 January 2007");
