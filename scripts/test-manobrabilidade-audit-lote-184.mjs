@@ -5,37 +5,52 @@ import { collectActiveQuestionBanks } from "../lib/question-banks-source.js";
 import { buildQuestionFilterFacets } from "../lib/question-filters.js";
 import { questionQualityState } from "../lib/question-quality-policy.js";
 
-const original = canonical.questions.find(q => q.id === "MAN-1693");
-const replacement = audit.questions.find(q => q.id === "MAN-1693");
 assert.equal(canonical.questions.length, 4089);
 assert.deepEqual(audit.audit.reviewed_ids, ["MAN-1693", "MAN-1694"]);
 assert.deepEqual(audit.audit.pending_ids, ["MAN-1695", "MAN-1696"]);
-assert.ok(original && replacement, "MAN-1693 deve existir no canônico e na restauração");
-assert.equal(replacement.correct_answer, original.correct_answer, "gabarito histórico preservado");
-assert.equal(replacement.taxonomy?.topic_id, original.taxonomy?.topic_id, "topic_id preservado");
-assert.equal(replacement.taxonomy?.chapter_id, original.taxonomy?.chapter_id, "chapter_id preservado");
-assert.equal(replacement.options.length, 5);
-assert.deepEqual(replacement.options.map(o => o.key).sort(), ["A","B","C","D","E"]);
-assert.equal(new Set(replacement.options.map(o => o.text.trim().toLowerCase())).size, 5);
-assert.match(replacement.source?.locator || "", /§13\.3/);
-assert.equal(questionQualityState(replacement).active, questionQualityState(original).active,
-  "a restauração não pode reativar item que já estivesse em quarentena/inativo");
 
 const bank = collectActiveQuestionBanks().manobrabilidade;
 assert.ok(bank, "banco Manobrabilidade não foi montado");
 const served = new Map(bank.questions.map(q => [q.id, q]));
-const baselineActive = questionQualityState(original).active;
-const delivered = served.get("MAN-1693");
-if (baselineActive) {
-  assert.ok(delivered, "MAN-1693 ativo deve chegar ao serving");
-  assert.equal(delivered.correct_answer, original.correct_answer);
-  assert.match(delivered.source?.locator || "", /§13\.3/);
-  assert.match(delivered.question || "", /largura.*restrita/i);
-  assert.match(delivered.options.find(o => o.key === "C")?.text || "", /mais severamente/i);
-  const facets = buildQuestionFilterFacets(bank.questions, "manobrabilidade");
-  assert.ok(facets.works.some(w => w.id === "pna-v3"), "faceta PNA III ausente");
-  assert.ok(facets.chapters.some(c => c.id === "pna-v3::ch9-s13"), "faceta Chapter IX §13 ausente");
-} else {
-  assert.ok(!delivered, "questão em quarentena/inativa não pode chegar ao aluno");
+
+for (const [id, answer, locator] of [
+  ["MAN-1693", "C", "§13.3"],
+  ["MAN-1694", "D", "§13.5"],
+]) {
+  const original = canonical.questions.find(q => q.id === id);
+  const replacement = audit.questions.find(q => q.id === id);
+  assert.ok(original && replacement, `${id} deve existir no canônico e na restauração`);
+  assert.equal(replacement.correct_answer, original.correct_answer, `${id}: gabarito histórico preservado`);
+  assert.equal(replacement.correct_answer, answer);
+  assert.equal(replacement.taxonomy?.topic_id, original.taxonomy?.topic_id, `${id}: topic_id preservado`);
+  assert.equal(replacement.taxonomy?.chapter_id, original.taxonomy?.chapter_id, `${id}: chapter_id preservado`);
+  assert.equal(replacement.options.length, 5);
+  assert.deepEqual(replacement.options.map(o => o.key).sort(), ["A","B","C","D","E"]);
+  assert.equal(new Set(replacement.options.map(o => o.text.trim().toLowerCase())).size, 5);
+  assert.ok(replacement.source?.locator?.includes(locator), `${id}: localizador específico ausente`);
+  assert.equal(questionQualityState(replacement).active, questionQualityState(original).active,
+    `${id}: restauração não pode reativar item em quarentena/inativo`);
+  const delivered = served.get(id);
+  if (questionQualityState(original).active) {
+    assert.ok(delivered, `${id} ativo deve chegar ao serving`);
+    assert.equal(delivered.correct_answer, answer);
+    assert.ok(delivered.source?.locator?.includes(locator));
+  } else {
+    assert.ok(!delivered, `${id} em quarentena/inativo não pode chegar ao aluno`);
+  }
 }
-console.log(`MAN-1693: serving/estado preservado (baseline active=${baselineActive}), gabarito, taxonomia, §13.3, cinco alternativas e filtros verificados.`);
+const q1693 = served.get("MAN-1693");
+if (q1693) {
+  assert.match(q1693.question || "", /largura.*restrita/i);
+  assert.match(q1693.options.find(o => o.key === "C")?.text || "", /mais severamente/i);
+}
+const q1694 = served.get("MAN-1694");
+if (q1694) {
+  assert.match(q1694.question || "", /Fig\\. 120/);
+  assert.match(q1694.options.find(o => o.key === "D")?.text || "", /velocidades limitantes/i);
+  assert.match(q1694.explanation || "", /folga.*fundo.*squat/i);
+}
+const facets = buildQuestionFilterFacets(bank.questions, "manobrabilidade");
+assert.ok(facets.works.some(w => w.id === "pna-v3"), "faceta PNA III ausente");
+assert.ok(facets.chapters.some(c => c.id === "pna-v3::ch9-s13"), "faceta Chapter IX §13 ausente");
+console.log("MAN-1693/1694: serving/estado de qualidade, gabaritos, taxonomia, localizadores, alternativas e filtros verificados.");
