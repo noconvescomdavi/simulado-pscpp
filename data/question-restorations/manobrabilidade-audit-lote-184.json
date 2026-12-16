@@ -1,7 +1,7 @@
 {
   "audit": {
     "audit_id": "PSCPP-MAN-184",
-    "batch": "Manobrabilidade — revisão individual e reconstrução específica de MAN-1693",
+    "batch": "Manobrabilidade — reconstrução individual MAN-1693 e MAN-1694",
     "reviewed_on": "2026-12-16",
     "baseline_main_sha": "b3db0c3ddda46c7deb87ae239a0ef33f848c8341",
     "canonical_bank_path": "data/questions/manobrabilidade.json",
@@ -12,11 +12,11 @@
     "catalog_path": "data/study/bibliography.js",
     "separate_pscpp_bank": "not modified",
     "reviewed_ids": [
-      "MAN-1693"
+      "MAN-1693",
+      "MAN-1694"
     ],
     "answer_keys_preserved": true,
     "pending_ids": [
-      "MAN-1694",
       "MAN-1695",
       "MAN-1696"
     ],
@@ -33,11 +33,25 @@
         "printed_page": "282–283",
         "pdf_page": "291–292",
         "detail_locator": "§13.3, parágrafos iniciais: alteração dos coeficientes hidrodinâmicos por restrição de largura adicional à água rasa; simetria no eixo do canal e efeito da posição transversal."
+      },
+      {
+        "author": "LEWIS, Edward V. (ed.)",
+        "title": "Principles of Naval Architecture, Volume III",
+        "edition": "Second Revision (third edition), first printing November 1989",
+        "file_id": "file_00000000cc94820e96e089a66666040b",
+        "library_file_id": "libfile_a1e618858e888191ad2c56aa36d4ad01",
+        "filename": "Lewis E.V. Principles of Naval Architecture Second Revision. Volume III, 1988.pdf",
+        "url": "https://drive.google.com/file/d/1Za6N1Cbbo6v_ZZ-g1UxFWQ82SLsMrOjp/view",
+        "locator": "Chapter IX, §13.5 — Sinkage and Trim, Fig. 120",
+        "printed_page": "290",
+        "pdf_page": "299",
+        "detail_locator": "Fig. 120 — Limiting speeds in canals based on squat; curvas de velocidade limite para permitir folga suficiente em relação ao fundo."
       }
     ],
     "decisions": [
       "MAN-1693: enunciado, alternativas e justificativa reconstruídos para testar especificamente a alteração mais severa dos coeficientes hidrodinâmicos quando a largura também é restrita; gabarito C e ID preservados.",
-      "Não foi alterado active/status nem removida quarentena; o teste de serving exige igualdade do estado de qualidade entre registro canônico e restauração."
+      "Não foi alterado active/status nem removida quarentena; o teste de serving exige igualdade do estado de qualidade entre registro canônico e restauração.",
+      "MAN-1694: enunciado, alternativas e justificativa reconstruídos para testar a finalidade da Fig. 120 (velocidades limitantes em canais para manter folga em relação ao fundo, considerando squat); gabarito D e ID preservados."
     ],
     "answer_key_changes": [],
     "preserved_invariants": [
@@ -48,7 +62,8 @@
       "Banco canônico não alterado",
       "Banco separado do Simulado PSCPP não alterado",
       "Histórico dos alunos não alterado",
-      "Neon não utilizado"
+      "Neon não utilizado",
+      "Estado de atividade/quarentena não forçado; teste exige equivalência do estado de qualidade entre canônico e restauração."
     ]
   },
   "questions": [
@@ -178,6 +193,135 @@
           "source_evidence": "§13.3 afirma que a restrição adicional de largura altera os coeficientes hidrodinâmicos mais severamente do que a água rasa de largura irrestrita; também descreve ausência de força lateral/momento no caso simétrico centrado e efeito da posição transversal fora do eixo.",
           "visual_limit": "Texto extraído das páginas PDF 291–292; figuras 105–106 e convenção gráfica de sinais não foram inspecionadas visualmente. A questão usa apenas a comparação textual da intensidade de alteração dos coeficientes.",
           "duplicate_review": "Comparação direcionada com MAN-500, MAN-502, MAN-552, MAN-554, MAN-556, MAN-767, MAN-820, MAN-870, MAN-978, MAN-1045, MAN-1099, MAN-1153, MAN-1207 e MAN-1261. Esses registros repetem o efeito genérico de confinamento; a nova proposição testa especificamente a diferença entre canal estreito e água rasa de largura irrestrita. Não constitui busca exaustiva de todas as duplicidades semânticas do banco."
+        }
+      }
+    },
+    {
+      "id": "MAN-1694",
+      "subject": "Manobrabilidade do Navio",
+      "module": "5. Efeitos ambientais, águas rasas e interações",
+      "topic_code": "5.46",
+      "topic": "Folga sob a quilha",
+      "difficulty": "Médio",
+      "style": "Situacional",
+      "question": "Na §13.5 de Lewis, qual é a finalidade da Fig. 120 para a operação de navios em canais?",
+      "options": [
+        {
+          "key": "A",
+          "text": "Relacionar a rotação do propulsor ao diâmetro tático, sem considerar a profundidade do canal."
+        },
+        {
+          "key": "B",
+          "text": "Determinar o afastamento lateral mínimo entre o casco e a margem para assegurar estabilidade posicional."
+        },
+        {
+          "key": "C",
+          "text": "Estimar somente o trim de proa em função da velocidade, sem avaliar a folga em relação ao fundo."
+        },
+        {
+          "key": "D",
+          "text": "Apresentar velocidades limitantes para canais de diferentes dimensões, de modo a permitir que o navio mantenha folga suficiente em relação ao fundo, considerando o squat."
+        },
+        {
+          "key": "E",
+          "text": "Definir uma velocidade única aplicável a qualquer navio e canal, independentemente das dimensões envolvidas."
+        }
+      ],
+      "correct_answer": "D",
+      "explanation": "A alternativa D está correta. Lewis, Chapter IX, §13.5, identifica a Fig. 120 como curvas de velocidades limitantes em canais de diferentes dimensões, calculadas para permitir que o navio mantenha folga em relação ao fundo. O texto afirma que a folga inferior suficiente é requisito crucial e que as curvas se baseiam em uma equação semiempírica apoiada em ensaios de modelo. A figura não define uma velocidade universal nem trata apenas de trim, propulsor ou afastamento lateral.",
+      "source": {
+        "author": "LEWIS, Edward V. (ed.)",
+        "title": "Principles of Naval Architecture, Volume III",
+        "edition": "Second Revision (third edition), first printing November 1989",
+        "file_id": "file_00000000cc94820e96e089a66666040b",
+        "library_file_id": "libfile_a1e618858e888191ad2c56aa36d4ad01",
+        "filename": "Lewis E.V. Principles of Naval Architecture Second Revision. Volume III, 1988.pdf",
+        "url": "https://drive.google.com/file/d/1Za6N1Cbbo6v_ZZ-g1UxFWQ82SLsMrOjp/view",
+        "locator": "Chapter IX, §13.5 — Sinkage and Trim, Fig. 120",
+        "printed_page": "290",
+        "pdf_page": "299",
+        "detail_locator": "Fig. 120 — Limiting speeds in canals based on squat; curvas de velocidade limite para permitir folga suficiente em relação ao fundo."
+      },
+      "tags": [
+        "Efeitos ambientais, águas rasas e interações",
+        "Folga sob a quilha",
+        "folga sob a quilha",
+        "manobrabilidade",
+        "pna-v3",
+        "pna-v3::ch9-s13",
+        "folga-sob-a-quilha",
+        "figura-120",
+        "velocidade-limite",
+        "squat",
+        "folga-sob-a-quilha"
+      ],
+      "taxonomy": {
+        "subject_id": "I",
+        "subject_slug": "manobrabilidade",
+        "bibliography_id": "pna-v3",
+        "chapter_id": "pna-v3::ch9-s13",
+        "topic_id": "I-pna-v3-ch9-s13-5-46-folga-sob-a-quilha",
+        "subtopic_id": null
+      },
+      "tracking": {
+        "subject_slug": "manobrabilidade",
+        "work": {
+          "id": "pna-v3",
+          "title": "LEWIS — Principles of Naval Architecture, Volume III",
+          "author": "LEWIS, Edward V."
+        },
+        "chapter": {
+          "id": "pna-v3::ch9-s13",
+          "number": "ch9-s13",
+          "title": "Chapter IX — Section 13: Vessel Waterway Interactions",
+          "label": "Chapter IX — Section 13: Vessel Waterway Interactions"
+        },
+        "section": "Chapter IX, §13.5 — Sinkage and Trim, Fig. 120",
+        "module": "5. Efeitos ambientais, águas rasas e interações",
+        "topic": {
+          "id": "I-pna-v3-ch9-s13-5-46-folga-sob-a-quilha",
+          "title": "Folga sob a quilha"
+        }
+      },
+      "provenance": {
+        "method": "individual-source-audit",
+        "audit_method": "individual-source-audit",
+        "source_audit": {
+          "audit_id": "PSCPP-MAN-184",
+          "reviewed_on": "2026-12-16",
+          "baseline_main_sha": "b3db0c3ddda46c7deb87ae239a0ef33f848c8341",
+          "canonical_bank_path": "data/questions/manobrabilidade.json",
+          "canonical_bank_blob_sha": "7d91a960b5901e1595e723d0382ddd3693616a62",
+          "primary_source": {
+            "author": "LEWIS, Edward V. (ed.)",
+            "title": "Principles of Naval Architecture, Volume III",
+            "edition": "Second Revision (third edition), first printing November 1989",
+            "file_id": "file_00000000cc94820e96e089a66666040b",
+            "library_file_id": "libfile_a1e618858e888191ad2c56aa36d4ad01",
+            "filename": "Lewis E.V. Principles of Naval Architecture Second Revision. Volume III, 1988.pdf",
+            "url": "https://drive.google.com/file/d/1Za6N1Cbbo6v_ZZ-g1UxFWQ82SLsMrOjp/view",
+            "locator": "Chapter IX, §13.5 — Sinkage and Trim, Fig. 120",
+            "printed_page": "290",
+            "pdf_page": "299",
+            "detail_locator": "Fig. 120 — Limiting speeds in canals based on squat; curvas de velocidade limite para permitir folga suficiente em relação ao fundo."
+          },
+          "fields_reviewed": [
+            "enunciado",
+            "alternativas A–E",
+            "gabarito",
+            "justificativa",
+            "edição",
+            "capítulo",
+            "seção",
+            "página impressa",
+            "página PDF",
+            "Fig. 120 inspecionada visualmente",
+            "taxonomia",
+            "catálogo",
+            "duplicidade direcionada"
+          ],
+          "source_evidence": "Página impressa 290/PDF 299: a Fig. 120 é intitulada Limiting speeds in canals based on squat; o texto afirma que as curvas mostram velocidades limitadas em canais de vários tamanhos para permitir que o navio mantenha folga em relação ao fundo, com base em equação semiempírica derivada de ensaios de modelo.",
+          "visual_limit": "Figura 120 inspecionada visualmente; não foram extraídos valores numéricos de curvas nem feita interpolação. A questão pergunta somente a finalidade da figura."
         }
       }
     }
