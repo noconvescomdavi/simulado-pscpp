@@ -9,7 +9,7 @@ Data: 16/12/2026
 - Registros: 4.089 (validation.total = 4.089).
 - Serving/loader/filtros/catálogo: lib/question-banks-source.js; lib/question-restorations.js; lib/question-filters.js; data/study/bibliography.js.
 - Banco separado do Simulado PSCPP não foi lido nem alterado.
-- PR de auditoria ativo: #422, branch audit/manobrabilidade-1634-1643, aberto e sem merge. Head mais recente documentado na conversa do PR: e5d54ea833b30cd539231ab23f7a5e1e55bcfbb4. Não foi obtida nesta execução uma confirmação independente de SHA de branch além do último checkpoint/comentário do PR.
+- PR de auditoria ativo: #422, branch audit/manobrabilidade-1634-1643, aberto e sem merge. Head atual do branch após os dois commits documentais desta execução: 2360d8080885ad3b288eb2d62c7c3476c1c52141.
 - PRs concorrentes identificados na busca: #404, #411, #417, #419; requerem reconciliação de sobreposição antes de merge.
 - A busca na Biblioteca pelo prefixo PSCPP_Auditoria_Banco_a_Banco não retornou arquivo. A pasta /PSCPP_Auditoria/Checkpoints contém checkpoints antigos até 02/11/2026, sem nome com o prefixo pedido. Não foi criado nem substituído arquivo na Biblioteca nesta execução.
 
@@ -43,7 +43,7 @@ A evidência anterior no PR #422 identifica o PDF da Biblioteca:
 ## Situação técnica
 - Nenhum conteúdo de questão foi alterado nesta execução.
 - Nenhum gabarito, ID, topic_id, estado de atividade ou quarentena foi alterado.
-- Nenhum teste novo foi executado nesta execução; os resultados mais recentes recuperados para SHA e5d54ea indicavam 12 workflows SUCCESS e 2 FAILURE: CI e PSCPP Integral Bank Audit, com falhas globais reportadas em Arte Naval. Após o commit documental 00d3e885ba0bdcf5dd4f77490b082e0eb773e884, 14 workflows foram disparados e estavam IN_PROGRESS na última consulta. 
+- Nenhum teste local foi executado nesta execução. Os resultados recuperados para SHA e5d54ea indicavam 12 workflows SUCCESS e 2 FAILURE: CI e PSCPP Integral Bank Audit, com falhas globais reportadas em Arte Naval. Após o commit documental 00d3e885ba0bdcf5dd4f77490b082e0eb773e884, 14 workflows foram disparados e estavam IN_PROGRESS na última consulta. 
 - Vercel: o Preview do commit documental 00d3e885 foi solicitado/aberto; não houve confirmação textual final READY nesta execução. Produção continua documentada como READY para a main b3db0c3, sem as alterações do PR.
 - Sem merge, sem deploy de produção das correções, sem acesso de escrita ao Neon.
 - Upload do checkpoint na Biblioteca falhou por library_storage_limit_exceeded; o arquivo está versionado no branch do PR.
