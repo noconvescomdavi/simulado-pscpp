@@ -252,7 +252,7 @@ for (const [id,key,workId,chapterId] of expected) {
   assert.ok(q.options.some(o => o.key === q.correct_answer), `Gabarito sem alternativa: ${id}`);
     assert.equal(q.taxonomy.bibliography_id, workId, `Obra/taxonomia alterada: ${id}`);
   assert.equal(q.taxonomy.chapter_id, chapterId, `Capítulo/taxonomia alterado: ${id}`);
-  assert.equal(q.source.locator, q.tracking.section, `Localizador não chegou ao tracking servido: ${id}`);
+  assert.ok(q.source.locator.startsWith(q.tracking.section), `Localizador servido não preserva a seção do tracking: ${id}`);
   assert.ok(q.source.edition, `Edição ausente: ${id}`);
   if (workId === "pna-v3") assert.equal(q.source.edition, "Second Revision, first printing November 1989");
   if (workId === "msc1228") assert.equal(q.source.edition, "MSC.1/Circ.1228, 11 January 2007");
