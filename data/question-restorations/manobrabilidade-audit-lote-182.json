@@ -58,31 +58,31 @@
       "topic": "Efeito de banco",
       "difficulty": "Médio",
       "style": "Situacional",
-      "question": "Em um canal retilíneo, de seção constante e simétrica, um navio simétrico navega paralelo ao eixo, mas fora do centro. Segundo Lewis, qual afirmação descreve a estabilidade posicional do navio com os controles fixos?",
+      "question": "Para manter automaticamente a trajetória de um navio em um canal estreito, além do rumo, qual informação transversal deve alimentar continuamente o sistema de governo?",
       "options": [
         {
           "key": "A",
-          "text": "O navio não possui estabilidade posicional com controles fixos em relação ao eixo do canal; manter a trajetória exige ação de governo, e o controle automático precisa receber informação contínua da distância às margens."
+          "text": "A distância do navio a cada uma das margens do canal."
         },
         {
           "key": "B",
-          "text": "A assimetria do escoamento produz sempre uma força restauradora que recoloca o navio no eixo sem intervenção do leme."
+          "text": "A variação da profundidade sob a quilha, sem referência à posição transversal."
         },
         {
           "key": "C",
-          "text": "A orientação paralela às paredes garante estabilidade posicional, mesmo quando o navio permanece deslocado do centro do canal."
+          "text": "A rotação instantânea do eixo propulsor, usada como substituta da posição do navio."
         },
         {
           "key": "D",
-          "text": "A estabilidade posicional depende apenas da folga sob a quilha; a posição transversal e a largura do canal não influenciam o controle."
+          "text": "A velocidade longitudinal sobre o fundo, isoladamente."
         },
         {
           "key": "E",
-          "text": "O controle automático pode manter o eixo medindo somente o rumo, sem qualquer informação sobre a distância às margens."
+          "text": "A diferença entre calado de proa e calado de popa, sem medição lateral."
         }
       ],
       "correct_answer": "A",
-      "explanation": "A alternativa A está correta. Em canal simétrico, um navio simétrico alinhado ao eixo não sofre força lateral ou momento de guinada apenas nessa condição ideal. Entretanto, quando se considera a posição transversal e as perturbações, Lewis conclui que nenhum navio possui estabilidade posicional com controles fixos em relação ao eixo do canal. A trajetória só pode ser mantida com controles manuais ou automáticos; neste último caso, é necessário um sinal contínuo de distância às margens. B e C atribuem estabilidade restauradora que o texto nega; D elimina indevidamente a sensibilidade à posição; E omite a variável de realimentação indicada.",
+      "explanation": "A alternativa A está correta. Lewis, Chapter IX, §13.3, explica que a manutenção automática da trajetória em canal estreito requer realimentação contínua da distância às margens. O rumo, sozinho, não informa o afastamento transversal do eixo ou das paredes. As demais grandezas podem ser úteis a outros controles de navegação, mas não substituem a medição lateral necessária para essa função.",
       "source": {
         "author": "LEWIS, Edward V. (ed.)",
         "title": "Principles of Naval Architecture, Volume III",
@@ -173,7 +173,7 @@
           "answer_key_after": "A",
           "answer_key_changed": false,
           "result": "reconciled-and-editorially-corrected",
-          "review_note": "Enunciado e cinco alternativas reconstruídos para avaliar um mecanismo específico da fonte, sem alterar a chave; identidade e taxonomia histórica preservadas.",
+          "review_note": "Redação ajustada após o gate detectar continuação semântica da resposta no enunciado anterior. O novo comando pergunta diretamente qual variável transversal deve alimentar o controlador, sem repetir a formulação da alternativa correta. Gabarito A e identidade histórica preservados; validar novamente pela política real de qualidade.",
           "catalog_page_check": {
             "catalog_path": "data/study/bibliography.js",
             "catalog_entry": "pna-v3::ch9-s13",
