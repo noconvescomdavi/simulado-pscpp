@@ -352,30 +352,8 @@ for (const [id, expected183] of Object.entries(batch183Sections)) {
   assert.equal(corrected.source.edition, "Second Revision (third edition), first printing November 1988");
   assert.equal(corrected.source.printed_page, expected183.printed);
   assert.equal(corrected.source.pdf_page, expected183.pdf);
-  assert.match(corrected.source.locator, new RegExp(expected183.section.replace(/[.*+?^${}()|[\\]\\]/g, "\\\\const batch172Pages = {
-  "MAN-1667": ["153","162"],
-  "MAN-1668": ["231–232","240–241"],
-};
-for (const [id, [printedPage, pdfPage]] of Object.entries(batch172Pages)) {
-  const original = canonical.questions.find(q => q.id === id);
-  const corrected = applyContentEditorialRestoration("manobrabilidade", original);
-  assert.ok(corrected, `Override reconciliado ausente: ${id}`);
-  assert.equal(corrected.provenance?.source_audit?.audit_id, "PSCPP-MAN-172", `Pack final não prevaleceu: ${id}`);
-  assert.equal(corrected.correct_answer, original.correct_answer, `Gabarito alterado: ${id}`);
-  assert.equal(corrected.source.locator, corrected.tracking.section, `Localizador/tracking divergente: ${id}`);
-  assert.equal(corrected.source.edition, "Second Revision, 1988");
-  assert.equal(corrected.source.printed_page, printedPage);
-  assert.equal(corrected.source.pdf_page, pdfPage);
-  assert.equal(corrected.taxonomy.topic_id, original.taxonomy.topic_id, `topic_id/histórico alterado: ${id}`);
-  assert.equal(corrected.tracking.topic.id, original.tracking.topic.id, `tracking.topic.id/histórico alterado: ${id}`);
-  assert.equal(corrected.topic, original.topic, `Rótulo de tópico alterado: ${id}`);
-  assert.equal(corrected.topic_code, original.topic_code, `topic_code alterado: ${id}`);
-  assert.equal(corrected.module, original.module, `Módulo alterado: ${id}`);
-  assert.equal(corrected.taxonomy.chapter_id, expected.find(([expectedId]) => expectedId === id)[3]);
-  assert.deepEqual(questionQualityState(corrected), questionQualityState(original), `Atividade/quarentena alterada: ${id}`);
-  assert.ok(questionMatchesFilters(corrected, {work_id:"pna-v2",chapter_id:corrected.taxonomy.chapter_id}, "manobrabilidade"), `Filtro de obra/capítulo falhou: ${id}`);
-}")));
-  assert.match(corrected.tracking.section, expected183.tracking);
+  assert.ok(corrected.source.locator.includes(expected183.section), `Localizador da fonte não aponta para a seção auditada: ${id}`);
+  assert.match(corrected.tracking.section, expected183.tracking, `Tracking não aponta para a seção catalogada: ${id}`);
   assert.equal(corrected.taxonomy.topic_id, original.taxonomy.topic_id, `topic_id/histórico alterado: ${id}`);
   assert.equal(corrected.tracking.topic.id, original.tracking.topic.id, `tracking.topic.id/histórico alterado: ${id}`);
   assert.equal(corrected.topic_code, original.topic_code, `topic_code alterado: ${id}`);
