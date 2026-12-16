@@ -348,8 +348,8 @@ if (questionQualityState(corrected1721).active) {
 
 
 const batch183Sections = {
-  "MAN-1667": { printed: "153", pdf: "162", section: "§4.7", tracking: /(?:Section\s+4|§4\.)/i },
-  "MAN-1668": { printed: "231–232", pdf: "240–241", section: "§10.7", tracking: /Section 10/i },
+  "MAN-1667": { printed: "153", pdf: "162", section: "§4.7", tracking: /(?:Section\s+4|§4\.)/i, topic_id: "I-pna-v2-ch6-s4-2-19-eficiencia-propulsiva" },
+  "MAN-1668": { printed: "231–232", pdf: "240–241", section: "§10.7", tracking: /Section 10/i, topic_id: "I-pna-v2-ch6-s10-2-20-propulsores-contra-rotativos" },
 };
 for (const [id, expected183] of Object.entries(batch183Sections)) {
   const original = canonical.questions.find(q => q.id === id);
@@ -362,8 +362,10 @@ for (const [id, expected183] of Object.entries(batch183Sections)) {
   assert.equal(corrected.source.pdf_page, expected183.pdf);
   assert.ok(corrected.source.locator.includes(expected183.section), `Localizador da fonte não aponta para a seção auditada: ${id}`);
   assert.match(corrected.tracking.section, expected183.tracking, `Tracking não aponta para a seção catalogada: ${id}`);
-  assert.equal(corrected.taxonomy.topic_id, original.taxonomy.topic_id, `topic_id/histórico alterado: ${id}`);
-  assert.equal(corrected.tracking.topic.id, original.tracking.topic.id, `tracking.topic.id/histórico alterado: ${id}`);
+  // MAN-1667's primary-source audit corrects its taxonomy from ch6-s1 to ch6-s4.
+  // Keep stable question identity, topic_code and module; assert the audited topic.
+  assert.equal(corrected.taxonomy.topic_id, expected183.topic_id, `topic_id não corresponde à taxonomia auditada: ${id}`);
+  assert.equal(corrected.tracking.topic.id, expected183.topic_id, `tracking.topic.id não corresponde à taxonomia auditada: ${id}`);
   assert.equal(corrected.topic_code, original.topic_code, `topic_code alterado: ${id}`);
   assert.equal(corrected.module, original.module, `Módulo alterado: ${id}`);
   assert.equal(corrected.taxonomy.chapter_id, expected.find(([expectedId]) => expectedId === id)[3]);
