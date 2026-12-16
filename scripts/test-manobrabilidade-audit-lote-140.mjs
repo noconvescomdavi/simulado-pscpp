@@ -259,9 +259,11 @@ for (const [id,key,workId,chapterId] of expected) {
   if (workId === "a601") assert.equal(q.source.edition, "Resolution A.601(15), adopted 19 November 1987; issued 4 January 1988");
   if (workId === "larsson-resistance") assert.equal(q.source.edition, "1st ed., 2010");
   if (workId === "pna-v2") {
-    const expectedEdition = ["MAN-1664", "MAN-1665", "MAN-1667", "MAN-1668"].includes(id)
-      ? "Second Revision / third edition, first printing November 1988"
-      : "Second Revision, 1988";
+    const expectedEdition = ["MAN-1667", "MAN-1668"].includes(id)
+      ? "Second Revision (third edition), first printing November 1988"
+      : ["MAN-1664", "MAN-1665"].includes(id)
+        ? "Second Revision / third edition, first printing November 1988"
+        : "Second Revision, 1988";
     assert.equal(q.source.edition, expectedEdition, `Edição incompatível com a ficha auditada: ${id}`);
   }
   if (workId === "msc137") assert.equal(q.source.edition, "Resolution MSC.137(76), adopted 4 December 2002");
