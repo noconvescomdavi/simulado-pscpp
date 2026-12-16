@@ -27,6 +27,6 @@ jobs:
           cache: npm
       - run: npm ci
       - name: Manobrabilidade MAN-1693 — serving, quality-state, taxonomy and filters
-        run: node scripts/test-manobrabilidade-audit-lote-184.mjs
+        run: node --no-warnings --experimental-loader ./scripts/pscpp-json-loader.mjs scripts/test-manobrabilidade-audit-lote-184.mjs
       - name: Production build
         run: npm run build
