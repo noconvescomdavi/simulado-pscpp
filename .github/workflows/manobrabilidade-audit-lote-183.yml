@@ -24,6 +24,6 @@ jobs:
           cache: npm
       - run: npm ci
       - name: Manobrabilidade lote 183 — runtime, quality, taxonomy and filters
-        run: node scripts/test-manobrabilidade-audit-lote-183.mjs
+        run: node --no-warnings --experimental-loader ./scripts/pscpp-json-loader.mjs scripts/test-manobrabilidade-audit-lote-183.mjs
       - name: Production build
         run: npm run build
