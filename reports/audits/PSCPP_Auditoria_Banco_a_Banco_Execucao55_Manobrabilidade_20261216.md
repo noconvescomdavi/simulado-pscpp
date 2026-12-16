@@ -28,9 +28,9 @@ Conclusão: redundância pedagógica muito forte entre os quatro registros. Não
 - MAN-1665: gabarito E; tracking PNA Volume II, Chapter VI, Section 4; tópico 2.17. Enunciado usa “nota técnica para uma prova de aceitação”. A alternativa E descreve o escoamento alterado pelo casco e a ação do propulsor modificando forças no casco. Todas as alternativas repetem o mesmo cenário. Justificativa repete a resposta e é genérica.
 - MAN-1017: gabarito B; mesmo núcleo de resposta e distratores essenciais de MAN-1665, cenário “prova de mar em água livre”.
 - MAN-2205: gabarito E; mesmo núcleo de resposta e distratores essenciais, cenário “procedimento operacional para águas confinadas”.
-- MAN-3285: incluído como candidato de redundância em checkpoints anteriores; não foi possível reproduzir nesta execução a leitura completa do objeto no recorte de saída disponível. Manter como candidato, não como duplicidade individualmente reconfirmada nesta rodada.
+- MAN-3285: gabarito E; leitura integral do objeto canônico nesta execução confirmou o mesmo núcleo de resposta e os mesmos distratores essenciais de MAN-1665, com cenário “avaliação de uma alteração no escoamento relativo ao casco”.
 
-Conclusão: redundância pedagógica forte entre MAN-1665, MAN-1017 e MAN-2205; MAN-3285 permanece candidato pendente de leitura completa. Não se propôs exclusão, inativação ou mudança de gabarito.
+Conclusão: redundância pedagógica muito forte entre os quatro registros. Não é duplicidade textual literal. Não se propôs exclusão, inativação ou mudança de gabarito.
 
 ## Fonte primária e correção de localizador
 A evidência anterior no PR #422 identifica o PDF da Biblioteca:
@@ -43,15 +43,15 @@ A evidência anterior no PR #422 identifica o PDF da Biblioteca:
 ## Situação técnica
 - Nenhum conteúdo de questão foi alterado nesta execução.
 - Nenhum gabarito, ID, topic_id, estado de atividade ou quarentena foi alterado.
-- Nenhum teste novo foi executado nesta execução; os resultados mais recentes recuperados para SHA e PR indicam 12 workflows SUCCESS e 2 FAILURE no SHA e5d54ea: CI (falha preexistente reportada em Arte Naval/ANV-0003 ou ANV-0006 conforme baseline) e PSCPP Integral Bank Audit (gate global de taxonomia Arte Naval). Os 12 sucessos incluem os lotes 171, 172, 174, 175, 176, 180, 181, 182 e 183, Audit Main Question Banks, Full Question Bank Audit e PIANC Quarantine. O combined status do SHA e5d54ea ainda reportava Vercel pending no momento da consulta.
-- Vercel: deployment de Preview documentado no PR para SHA e5d54ea estava BUILDING; a chamada de acompanhamento abriu os cartões de deployment, mas não retornou confirmação textual final READY. Produção continua documentada como READY para a main b3db0c3, sem as alterações do PR.
+- Nenhum teste novo foi executado nesta execução; os resultados mais recentes recuperados para SHA e5d54ea indicavam 12 workflows SUCCESS e 2 FAILURE: CI e PSCPP Integral Bank Audit, com falhas globais reportadas em Arte Naval. Após o commit documental 00d3e885ba0bdcf5dd4f77490b082e0eb773e884, 14 workflows foram disparados e estavam IN_PROGRESS na última consulta. 
+- Vercel: o Preview do commit documental 00d3e885 foi solicitado/aberto; não houve confirmação textual final READY nesta execução. Produção continua documentada como READY para a main b3db0c3, sem as alterações do PR.
 - Sem merge, sem deploy de produção das correções, sem acesso de escrita ao Neon.
+- Upload do checkpoint na Biblioteca falhou por library_storage_limit_exceeded; o arquivo está versionado no branch do PR.
 
 ## Próximo lote
-1. Ler integralmente MAN-3285 e os packs/overrides efetivos no branch.
-2. Comparar serving final para os oito IDs, inclusive precedência de restaurações e filtros.
-3. Delimitar objetivos distintos para cada grupo e só então reconstruir enunciados, alternativas e justificativas com localizadores específicos.
-4. Resolver a discrepância do catálogo §10 e validar a referência de MAN-1664.
-5. Executar testes de runtime/filtros e cumulativos; comparar com baseline main.
-6. Recolher checks e Preview do SHA exato mais recente; não fazer merge enquanto os gates obrigatórios estiverem falhando.
-7. Permanecer em Manobrabilidade; NAR e os demais bancos ainda não iniciados.
+1. Comparar os quatro itens de cada família no serving efetivo, inclusive precedência de restaurações e filtros.
+2. Delimitar objetivos de aprendizagem distintos e só então reconstruir enunciados, alternativas e justificativas com localizadores específicos.
+3. Resolver a discrepância do catálogo §10 e validar a referência de MAN-1664.
+4. Executar testes de runtime/filtros e cumulativos; comparar com baseline main.
+5. Recolher checks e Preview do SHA exato mais recente; não fazer merge enquanto os gates obrigatórios estiverem falhando.
+6. Permanecer em Manobrabilidade; NAR e os demais bancos ainda não iniciados.
