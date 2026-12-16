@@ -67,7 +67,7 @@ Commits:
 - Sem merge: checks ainda em execução, gates globais não aprovados e PRs concorrentes com sobreposição de loader.
 
 ## Biblioteca
-Busca Library pelo prefixo `PSCPP_Auditoria_Banco_a_Banco` não encontrou checkpoint correspondente nesta execução. Os checkpoints recentes permanecem no GitHub Issue #418/PR #422; isso não equivale a salvar na Biblioteca. Tentativa de upload deve ser registrada separadamente e não pressupor sucesso.
+Busca Library pelo prefixo `PSCPP_Auditoria_Banco_a_Banco` não encontrou checkpoint correspondente nesta execução. Os checkpoints recentes permanecem no GitHub Issue #418/PR #422; isso não equivale a salvar na Biblioteca. Tentativa de upload à Biblioteca realizada e recusada por library_storage_limit_exceeded; nenhum arquivo anterior foi removido.
 
 ## Preservações
 - Nenhuma alteração no banco canônico ou banco separado do Simulado PSCPP.
