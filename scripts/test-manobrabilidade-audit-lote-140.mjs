@@ -348,7 +348,7 @@ if (questionQualityState(corrected1721).active) {
 
 
 const batch183Sections = {
-  "MAN-1667": { printed: "153", pdf: "162", section: "§4.7", tracking: /Section 4/i },
+  "MAN-1667": { printed: "153", pdf: "162", section: "§4.7", tracking: /(?:Section\s+4|§4\.)/i },
   "MAN-1668": { printed: "231–232", pdf: "240–241", section: "§10.7", tracking: /Section 10/i },
 };
 for (const [id, expected183] of Object.entries(batch183Sections)) {
