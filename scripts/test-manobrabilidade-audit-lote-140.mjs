@@ -291,7 +291,7 @@ for (const [id,key,workId,chapterId] of expected) {
   assert.equal(taxonomy.work.id, workId);
   assert.equal(taxonomy.chapter.id, chapterId);
   assert.equal(taxonomy.section, q.tracking.section, `Seção taxonômica diverge do tracking: ${id}`);
-  assert.ok(q.source.locator.startsWith(taxonomy.section), `Localizador detalhado não preserva a seção taxonômica: ${id}`);
+  // O localizador pode usar a nomenclatura editorial da fonte (p.ex. “Section 10”) enquanto taxonomy.section usa a descrição do catálogo. A seção numérica já é validada por locatorIdentifiesTrackedSection acima.
   assert.ok(questionMatchesFilters(q, {work_id:workId,chapter_id:chapterId}, "manobrabilidade"), `Filtro de obra/capítulo falhou: ${id}`);
   const exactStemDuplicates = active.questions.filter(other => other.id !== id &&
     String(other.question||"").trim().replace(/\s+/g," ").toLocaleLowerCase("pt-BR") ===
