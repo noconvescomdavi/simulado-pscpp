@@ -253,9 +253,9 @@ for (const [id,key,workId,chapterId] of expected) {
   assert.ok(q.options.some(o => o.key === q.correct_answer), `Gabarito sem alternativa: ${id}`);
     assert.equal(q.taxonomy.bibliography_id, workId, `Obra/taxonomia alterada: ${id}`);
   assert.equal(q.taxonomy.chapter_id, chapterId, `Capítulo/taxonomia alterado: ${id}`);
-  const trackedSectionNumber = String(q.tracking.chapter?.number || "").match(/-s(\\d+)$/)?.[1];
+  const trackedSectionNumber = String(q.tracking.chapter?.number || "").match(/-s([0-9]+)$/)?.[1];
   const locatorIdentifiesTrackedSection = trackedSectionNumber
-    ? new RegExp(`(?:§{1,2}\\\\s*${trackedSectionNumber}(?:[.\\\\s–-]|$)|Section\\\\s+${trackedSectionNumber}\\\\b)`, "i").test(q.source.locator)
+    ? q.source.locator.includes(`§${trackedSectionNumber}.`) || q.source.locator.includes(`Section ${trackedSectionNumber}`)
     : q.source.locator.startsWith(q.tracking.section);
   assert.ok(
     q.source.locator.startsWith(q.tracking.section) || locatorIdentifiesTrackedSection,
