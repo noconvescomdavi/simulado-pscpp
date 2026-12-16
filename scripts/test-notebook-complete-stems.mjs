@@ -8,6 +8,7 @@ import { classifyQuestionStructure, structuredPublicQuestion } from "../lib/ques
 import { publicQuestion as notebookPublicQuestion } from "../lib/question-banks.js";
 import { createHash } from "node:crypto";
 import { completeNotebookStemEdits } from "../lib/notebook-stem-restorations.js";
+import { questionQualityState } from "../lib/question-quality-policy.js";
 
 const require = createRequire(import.meta.url);
 const filename = fileURLToPath(new URL("../app/components/StructuredQuestion.js", import.meta.url));
@@ -37,6 +38,16 @@ const report = JSON.parse(fs.readFileSync(new URL("../reports/notebook-incomplet
 const primaryCorrections = JSON.parse(fs.readFileSync(new URL("../docs/auditoria-pscpp/CORRECOES_RUNTIME.json", import.meta.url))).corrections;
 const primaryRestorations = JSON.parse(fs.readFileSync(new URL("../data/question-restorations/arte-naval.json", import.meta.url))).questions;
 const primaryMainBank = JSON.parse(fs.readFileSync(new URL("../data/questions/arte-naval.json", import.meta.url))).questions;
+const rawBanks = {
+  manobrabilidade: JSON.parse(fs.readFileSync(new URL("../data/questions/manobrabilidade.json", import.meta.url))).questions,
+  "arte-naval": primaryMainBank,
+  "navegacao-aguas-restritas": JSON.parse(fs.readFileSync(new URL("../data/questions/navegacao-aguas-restritas.json", import.meta.url))).questions,
+  "legislacao-regulamentacao": JSON.parse(fs.readFileSync(new URL("../data/questions/legislacao-regulamentacao.json", import.meta.url))).questions,
+  "meteorologia-oceanografia": JSON.parse(fs.readFileSync(new URL("../data/questions/meteorologia-oceanografia.json", import.meta.url))).questions,
+  comunicacoes: JSON.parse(fs.readFileSync(new URL("../data/questions/comunicacoes.json", import.meta.url))).questions,
+  "conhecimentos-gerais": JSON.parse(fs.readFileSync(new URL("../data/questions/conhecimentos-gerais.json", import.meta.url))).questions,
+};
+const quarantinedByBank = {};
 const stable = value => Array.isArray(value) ? value.map(stable) : value && typeof value === "object"
   ? Object.fromEntries(Object.keys(value).sort().map(key => [key, stable(value[key])])) : value;
 // These later technical corrections change the explanation after the stem-only audit.
@@ -81,7 +92,13 @@ const byBank = {};
 const reasons = {};
 for (const edit of completeNotebookStemEdits) {
   const question = banks[edit.bank].questions.find(q => q.id === edit.id);
-  assert.ok(question, `Inactive or missing corrected question: ${edit.bank}/${edit.id}`);
+  const rawQuestion = rawBanks[edit.bank]?.find(q => q.id === edit.id);
+  if (rawQuestion && !questionQualityState(rawQuestion).active) {
+    assert.ok(!question, `Quarantined question must remain excluded: ${edit.bank}/${edit.id}`);
+    quarantinedByBank[edit.bank] = (quarantinedByBank[edit.bank] || 0) + 1;
+    continue;
+  }
+  assert.ok(question, `Active corrected question missing from runtime: ${edit.bank}/${edit.id}`);
   const replacement = cap45Review.edits.find(e => e.pool === "Cadernos" && e.id === edit.id);
   if (replacement) {
     assert.equal(question.question, replacement.question.question);
