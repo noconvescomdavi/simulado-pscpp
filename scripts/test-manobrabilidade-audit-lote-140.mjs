@@ -283,7 +283,8 @@ for (const [id,key,workId,chapterId] of expected) {
   const taxonomy = questionTaxonomy(q, "manobrabilidade");
   assert.equal(taxonomy.work.id, workId);
   assert.equal(taxonomy.chapter.id, chapterId);
-  assert.equal(taxonomy.section, q.source.locator);
+  assert.equal(taxonomy.section, q.tracking.section, `Seção taxonômica diverge do tracking: ${id}`);
+  assert.ok(q.source.locator.startsWith(taxonomy.section), `Localizador detalhado não preserva a seção taxonômica: ${id}`);
   assert.ok(questionMatchesFilters(q, {work_id:workId,chapter_id:chapterId}, "manobrabilidade"), `Filtro de obra/capítulo falhou: ${id}`);
   const exactStemDuplicates = active.questions.filter(other => other.id !== id &&
     String(other.question||"").trim().replace(/\s+/g," ").toLocaleLowerCase("pt-BR") ===
