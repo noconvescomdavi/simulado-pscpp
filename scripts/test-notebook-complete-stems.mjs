@@ -40,7 +40,7 @@ const primaryRestorations = JSON.parse(fs.readFileSync(new URL("../data/question
 const primaryMainBank = JSON.parse(fs.readFileSync(new URL("../data/questions/arte-naval.json", import.meta.url))).questions;
 const extensionDirectory = fileURLToPath(new URL("../data/question-extensions/", import.meta.url));
 const cadernoExtensionsByBank = new Map();
-for (const filename of fs.readdirSync(extensionDirectory).filter(name => /^pscpp-caderno-bloco-\\d+\\.json$/.test(name)).sort()) {
+for (const filename of fs.readdirSync(extensionDirectory).filter(name => /^pscpp-caderno-bloco-\d+\.json$/.test(name)).sort()) {
   const extension = JSON.parse(fs.readFileSync(new URL(`../data/question-extensions/${filename}`, import.meta.url)));
   for (const question of extension.questions || []) {
     const bank = question?.taxonomy?.subject_slug;
