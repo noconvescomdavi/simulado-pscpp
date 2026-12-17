@@ -1,6 +1,7 @@
 import assert from "node:assert/strict";
 import canonical from "../data/questions/manobrabilidade.json";
 import audit from "../data/question-restorations/manobrabilidade-audit-lote-184.json";
+import audit185 from "../data/question-restorations/manobrabilidade-audit-lote-185.json";
 import { collectActiveQuestionBanks } from "../lib/question-banks-source.js";
 import { buildQuestionFilterFacets } from "../lib/question-filters.js";
 import { questionQualityState } from "../lib/question-quality-policy.js";
@@ -8,6 +9,8 @@ import { questionQualityState } from "../lib/question-quality-policy.js";
 assert.equal(canonical.questions.length, 4089);
 assert.deepEqual(audit.audit.reviewed_ids, ["MAN-1693", "MAN-1694", "MAN-1695", "MAN-1696"]);
 assert.deepEqual(audit.audit.pending_ids, []);
+assert.deepEqual(audit185.audit.reviewed_ids, ["MAN-1691"]);
+assert.deepEqual(audit185.audit.pending_ids, []);
 
 const bank = collectActiveQuestionBanks().manobrabilidade;
 assert.ok(bank, "banco Manobrabilidade não foi montado");
@@ -69,3 +72,28 @@ const facets = buildQuestionFilterFacets(bank.questions, "manobrabilidade");
 assert.ok(facets.works.some(w => w.id === "pna-v3"), "faceta PNA III ausente");
 assert.ok(facets.chapters.some(c => c.id === "pna-v3::ch9-s13"), "faceta Chapter IX §13 ausente");
 console.log("MAN-1693/1694: serving/estado de qualidade, gabaritos, taxonomia, localizadores, alternativas e filtros verificados.");
+
+const original1691 = canonical.questions.find(q => q.id === "MAN-1691");
+const replacement1691 = audit185.questions.find(q => q.id === "MAN-1691");
+assert.ok(original1691 && replacement1691, "MAN-1691 deve existir no canônico e no lote 185");
+assert.equal(replacement1691.correct_answer, original1691.correct_answer, "MAN-1691: gabarito histórico preservado");
+assert.equal(replacement1691.correct_answer, "A");
+assert.equal(replacement1691.taxonomy?.topic_id, original1691.taxonomy?.topic_id, "MAN-1691: topic_id preservado");
+assert.equal(replacement1691.taxonomy?.chapter_id, original1691.taxonomy?.chapter_id, "MAN-1691: chapter_id preservado");
+assert.equal(replacement1691.options.length, 5);
+assert.deepEqual(replacement1691.options.map(o => o.key).sort(), ["A","B","C","D","E"]);
+assert.equal(new Set(replacement1691.options.map(o => o.text.trim().toLowerCase())).size, 5);
+assert.ok(replacement1691.source?.locator?.includes("§13.3"));
+assert.equal(questionQualityState(replacement1691).active, questionQualityState(original1691).active,
+  "MAN-1691: restauração não pode reativar item em quarentena/inativo");
+const delivered1691 = served.get("MAN-1691");
+if (questionQualityState(original1691).active) {
+  assert.ok(delivered1691, "MAN-1691 ativa deve chegar ao serving");
+  assert.equal(delivered1691.correct_answer, "A");
+  assert.match(delivered1691.question || "", /deslocado lateralmente do centro/i);
+  assert.match(delivered1691.options.find(o => o.key === "A")?.text || "", /margem próxima/i);
+  assert.match(delivered1691.options.find(o => o.key === "A")?.text || "", /proa para a margem oposta/i);
+  assert.ok(delivered1691.source?.locator?.includes("§13.3"));
+} else {
+  assert.ok(!delivered1691, "MAN-1691 em quarentena/inativa não pode chegar ao aluno");
+}
