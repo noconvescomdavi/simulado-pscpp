@@ -54,3 +54,14 @@ Data local: 2026-12-16 (22:40–22:43 BRT)
 3. Reexecutar CI e Integral Audit e classificar cada baseline.
 4. Rastrear MAN-1664/1665 e seis relacionados na cadeia final de serving; corrigir catálogo e conteúdo somente após fonte primária e unicidade.
 5. Permanecer em Manobrabilidade; não iniciar Navegação em Águas Restritas até fechar itens pendentes e gates.
+
+## Atualização de conteúdo — MAN-1695 e MAN-1696 (16/12/2026)
+
+Fonte primária localizada e lida diretamente na Biblioteca: IMO, MSC.1/Circ.1228, 11 Jan. 2007, arquivo “Livro 10 - REVISED GUIDANCE TO THE MASTER FOR AVOIDING DANGEROUS.pdf” (library_file_id libfile_f34ce4711de48191b5523786da484911). Anexo §3.1.1, página impressa 3 (PDF p.5); orientação de prevenção §4.2.1, página impressa 4 (PDF p.6). A bibliografia vigente BIBLIOGRAFIA - FINAL inclui MSC.1/Circ.1228 e especificamente §§3.1.1 e 4.2.1.
+
+- MAN-1695: canônico E. A §3.1.1 define surf-riding como aceleração do navio na face dianteira íngreme de onda alta em mar de popa/alheta, passando a acompanhar a onda. As alternativas foram reconstruídas para separar surf-riding de balanço síncrono, balanço paramétrico e ataque sucessivo de ondas. Gabarito E preservado.
+- MAN-1696: canônico A. A mesma §3.1.1 associa broaching-to a mudança súbita do aproamento e banda inesperadamente elevada, com risco de emborcamento. As alternativas distinguem broaching-to de resistência viscosa, balanço síncrono, perda de estabilidade na crista e cavitação. Gabarito A preservado.
+- Ambos foram adicionados ao pack lote 184, já importado por lib/question-restorations.js; taxonomia usa o registro vigente msc1228::s3 do catálogo, sem nova entrada bibliográfica. IDs, topic_id, module, difficulty, style, estado de qualidade e gabaritos foram preservados.
+- O teste dedicado foi ampliado para MAN-1695/1696: presença no canônico/override, igualdade do estado de qualidade, cinco alternativas únicas, chave existente, localizador §3.1.1, serving condicional e conteúdo distintivo da alternativa correta.
+- Commits de conteúdo/teste: 4a385f686f0be5ef12850cdc51ba533ab156945c (pack), 83e9d87994c9b3aad4900479cffaa4b05ade0e9b (teste); atualização adicional do teste: 3c9927cd47201aedde4c8df6f75635bb301ccf7b.
+- Resultado: revisão individual com suporte primário para 4 IDs no lote 184; homologação runtime pendente do novo workflow.
