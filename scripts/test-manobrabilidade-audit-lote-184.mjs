@@ -53,6 +53,18 @@ if (q1694) {
   assert.match(q1694.options.find(o => o.key === "D")?.text || "", /squat/i);
   assert.match(q1694.explanation || "", /folga.*fundo/i);
 }
+const q1695 = served.get("MAN-1695");
+if (q1695) {
+  assert.match(q1695.question || "", /surf-riding/i);
+  assert.match(q1695.options.find(o => o.key === "E")?.text || "", /mar de popa ou alheta/i);
+  assert.match(q1695.options.find(o => o.key === "E")?.text || "", /face dianteira íngreme/i);
+}
+const q1696 = served.get("MAN-1696");
+if (q1696) {
+  assert.match(q1696.question || "", /broaching-to/i);
+  assert.match(q1696.options.find(o => o.key === "A")?.text || "", /mudança súbita do aproamento/i);
+  assert.match(q1696.options.find(o => o.key === "A")?.text || "", /banda inesperadamente elevada/i);
+}
 const facets = buildQuestionFilterFacets(bank.questions, "manobrabilidade");
 assert.ok(facets.works.some(w => w.id === "pna-v3"), "faceta PNA III ausente");
 assert.ok(facets.chapters.some(c => c.id === "pna-v3::ch9-s13"), "faceta Chapter IX §13 ausente");
