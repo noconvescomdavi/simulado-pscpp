@@ -8,6 +8,7 @@ import { classifyQuestionStructure, structuredPublicQuestion } from "../lib/ques
 import { publicQuestion as notebookPublicQuestion } from "../lib/question-banks.js";
 import { createHash } from "node:crypto";
 import { completeNotebookStemEdits } from "../lib/notebook-stem-restorations.js";
+import { restoreCompleteNotebookStem } from "../lib/notebook-stem-restorations.js";
 import { questionQualityState } from "../lib/question-quality-policy.js";
 
 const require = createRequire(import.meta.url);
@@ -109,7 +110,10 @@ for (const edit of completeNotebookStemEdits) {
   for (const reason of edit.reasons) reasons[reason] = (reasons[reason] || 0) + 1;
   const question = banks[edit.bank].questions.find(q => q.id === edit.id);
   const rawQuestion = rawBanks[edit.bank]?.find(q => q.id === edit.id);
-  if (rawQuestion && !questionQualityState(rawQuestion).active) {
+  // Quarantine must be evaluated after the same explicit stem restoration used by the runtime.
+  // Raw quoted stems may be flagged as answer leaks even when the reviewed replacement is safe.
+  const effectiveRawQuestion = rawQuestion ? restoreCompleteNotebookStem(edit.bank, rawQuestion) : null;
+  if (effectiveRawQuestion && !questionQualityState(effectiveRawQuestion).active) {
     assert.ok(!question, `Quarantined question must remain excluded: ${edit.bank}/${edit.id}`);
     quarantinedByBank[edit.bank] = (quarantinedByBank[edit.bank] || 0) + 1;
     continue;
