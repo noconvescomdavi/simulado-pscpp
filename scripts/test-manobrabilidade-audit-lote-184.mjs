@@ -92,7 +92,7 @@ if (questionQualityState(original1691).active) {
   assert.equal(delivered1691.correct_answer, "A");
   assert.match(delivered1691.question || "", /manter o navio no rumo ao longo do canal/i);
   assert.match(delivered1691.options.find(o => o.key === "A")?.text || "", /equilíbrio instável/i);
-  assert.match(delivered1691.options.find(o => o.key === "A")?.text || "", /controles manuais ou automáticos/i);
+  assert.match(delivered1691.options.find(o => o.key === "A")?.text || "", /controle manual ou automático/i);
   assert.ok(delivered1691.source?.locator?.includes("§13.3"));
 } else {
   assert.ok(!delivered1691, "MAN-1691 em quarentena/inativa não pode chegar ao aluno");
