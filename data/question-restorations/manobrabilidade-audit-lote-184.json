@@ -13,13 +13,12 @@
     "separate_pscpp_bank": "not modified",
     "reviewed_ids": [
       "MAN-1693",
-      "MAN-1694"
-    ],
-    "answer_keys_preserved": true,
-    "pending_ids": [
+      "MAN-1694",
       "MAN-1695",
       "MAN-1696"
     ],
+    "answer_keys_preserved": true,
+    "pending_ids": [],
     "primary_sources": [
       {
         "author": "LEWIS, Edward V. (ed.)",
@@ -46,12 +45,25 @@
         "printed_page": "290",
         "pdf_page": "299",
         "detail_locator": "Fig. 120 — Limiting speeds in canals based on squat; curvas de velocidade limite para permitir folga suficiente em relação ao fundo."
+      },
+      {
+        "author": "INTERNATIONAL MARITIME ORGANIZATION (IMO)",
+        "title": "Revised Guidance to the Master for Avoiding Dangerous Situations in Adverse Weather and Sea Conditions",
+        "edition": "MSC.1/Circ.1228, 11 January 2007",
+        "library_file_id": "libfile_f34ce4711de48191b5523786da484911",
+        "filename": "Livro 10 - REVISED GUIDANCE TO THE MASTER FOR AVOIDING DANGEROUS.pdf",
+        "locators": [
+          "Annex §3.1.1, printed p.3 (PDF p.5)",
+          "Annex §4.2.1, printed p.4 (PDF p.6)"
+        ]
       }
     ],
     "decisions": [
       "MAN-1693: enunciado, alternativas e justificativa reconstruídos para testar especificamente a alteração mais severa dos coeficientes hidrodinâmicos quando a largura também é restrita; gabarito C e ID preservados.",
       "Não foi alterado active/status nem removida quarentena; o teste de serving exige igualdade do estado de qualidade entre registro canônico e restauração.",
-      "MAN-1694: enunciado, alternativas e justificativa reconstruídos para testar a finalidade da Fig. 120 (velocidades limitantes em canais para manter folga em relação ao fundo, considerando squat); gabarito D e ID preservados."
+      "MAN-1694: enunciado, alternativas e justificativa reconstruídos para testar a finalidade da Fig. 120 (velocidades limitantes em canais para manter folga em relação ao fundo, considerando squat); gabarito D e ID preservados.",
+      "MAN-1695: reconstruída para testar a definição operacional de surf-riding em mar de popa/alheta; gabarito E e ID preservados.",
+      "MAN-1696: reconstruída para testar a consequência de broaching-to (mudança súbita de aproamento e banda inesperadamente elevada); gabarito A e ID preservados."
     ],
     "answer_key_changes": [],
     "preserved_invariants": [
@@ -322,6 +334,236 @@
           ],
           "source_evidence": "Página impressa 290/PDF 299: a Fig. 120 é intitulada Limiting speeds in canals based on squat; o texto afirma que as curvas mostram velocidades limitadas em canais de vários tamanhos para permitir que o navio mantenha folga em relação ao fundo, com base em equação semiempírica derivada de ensaios de modelo.",
           "visual_limit": "Figura 120 inspecionada visualmente; não foram extraídos valores numéricos de curvas nem feita interpolação. A questão pergunta somente a finalidade da figura."
+        }
+      }
+    },
+    {
+      "id": "MAN-1695",
+      "subject": "Manobrabilidade do Navio",
+      "module": "6. Mar adverso e informações de manobra a bordo",
+      "topic_code": "6.47",
+      "topic": "Surf-riding",
+      "difficulty": "Médio",
+      "style": "Situacional",
+      "question": "Segundo a MSC.1/Circ.1228, em que condição pode ocorrer o fenômeno de surf-riding?",
+      "options": [
+        {
+          "key": "A",
+          "text": "Quando o navio permanece em mar de proa e o período de encontro coincide com seu período natural de balanço."
+        },
+        {
+          "key": "B",
+          "text": "Quando o navio está parado sobre uma crista, sem movimento relativo entre casco e onda."
+        },
+        {
+          "key": "C",
+          "text": "Quando a estabilidade transversal varia duas vezes por período de balanço, produzindo resposta paramétrica."
+        },
+        {
+          "key": "D",
+          "text": "Quando ondas sucessivas atingem o navio com período de encontro próximo ao dobro do período da onda."
+        },
+        {
+          "key": "E",
+          "text": "Quando o navio, em mar de popa ou alheta, ocupa a face dianteira íngreme de uma onda alta e é acelerado até passar a acompanhar a onda."
+        }
+      ],
+      "correct_answer": "E",
+      "explanation": "A MSC.1/Circ.1228, Anexo §3.1.1, define surf-riding como a situação em que o navio, na face dianteira íngreme de uma onda alta em mar de popa ou alheta, é acelerado e passa a acompanhar a onda. A alternativa E reproduz esse mecanismo. As alternativas A, C e D descrevem, respectivamente, condições associadas a balanço síncrono, balanço paramétrico e ataque sucessivo de ondas; B não corresponde à definição. Para prevenção, o §4.2.1 recomenda manter velocidade, rumo ou ambos fora da região perigosa indicada pela circular.",
+      "source": {
+        "author": "INTERNATIONAL MARITIME ORGANIZATION (IMO)",
+        "title": "Revised Guidance to the Master for Avoiding Dangerous Situations in Adverse Weather and Sea Conditions",
+        "edition": "MSC.1/Circ.1228, 11 January 2007",
+        "locator": "Anexo, §3.1.1 (definição de surf-riding), p. impressa 3 (PDF p.5); §4.2.1 (orientação operacional), p. impressa 4 (PDF p.6)."
+      },
+      "tags": [
+        "Mar adverso e informações de manobra a bordo",
+        "Surf-riding",
+        "surf-riding",
+        "manobrabilidade",
+        "msc1228",
+        "msc1228::s3",
+        "MSC.1/Circ.1228",
+        "MSC.1/Circ.1228::s3.1.1",
+        "broaching-to"
+      ],
+      "taxonomy": {
+        "subject_id": "I",
+        "subject_slug": "manobrabilidade",
+        "bibliography_id": "msc1228",
+        "chapter_id": "msc1228::s3",
+        "topic_id": "I-msc1228-s3-6-47-surf-riding",
+        "subtopic_id": null
+      },
+      "tracking": {
+        "subject_slug": "manobrabilidade",
+        "work": {
+          "id": "msc1228",
+          "title": "IMO MSC.1/Circ.1228 — Revised Guidance in Adverse Weather",
+          "author": "INTERNATIONAL MARITIME ORGANIZATION (IMO)"
+        },
+        "chapter": {
+          "id": "msc1228::s3",
+          "number": "s3",
+          "title": "3. Dangerous phenomena",
+          "label": "3. Dangerous phenomena"
+        },
+        "section": "3.1.1 — Surf-riding and broaching-to",
+        "module": "6. Mar adverso e informações de manobra a bordo",
+        "topic": {
+          "id": "I-msc1228-s3-6-47-surf-riding",
+          "title": "Surf-riding"
+        }
+      },
+      "provenance": {
+        "method": "individual-source-audit",
+        "rewrite_reason": "reconstructed-from-primary-IMO-source-to-remove-templated-stem-and-generic-explanation",
+        "source_audit": {
+          "audit_id": "PSCPP-MAN-184",
+          "reviewed_on": "2026-12-16",
+          "baseline_main_sha": "b3db0c3ddda46c7deb87ae239a0ef33f848c8341",
+          "canonical_blob_sha": "7d91a960b5901e1595e723d0382ddd3693616a62",
+          "primary_source": {
+            "author": "IMO",
+            "title": "Revised Guidance to the Master for Avoiding Dangerous Situations in Adverse Weather and Sea Conditions",
+            "edition": "MSC.1/Circ.1228, 11 January 2007",
+            "library_file_id": "libfile_f34ce4711de48191b5523786da484911",
+            "filename": "Livro 10 - REVISED GUIDANCE TO THE MASTER FOR AVOIDING DANGEROUS.pdf",
+            "locator": "Anexo, §3.1.1 (definição de surf-riding), p. impressa 3 (PDF p.5); §4.2.1 (orientação operacional), p. impressa 4 (PDF p.6).",
+            "printed_page": "3",
+            "pdf_page": "5"
+          },
+          "fields_reviewed": [
+            "enunciado",
+            "alternativas A–E",
+            "gabarito",
+            "justificativa",
+            "obra",
+            "edição",
+            "seção",
+            "página impressa",
+            "página PDF",
+            "taxonomia",
+            "camada canônica",
+            "resposta única"
+          ],
+          "result": "reviewed-and-reconstructed",
+          "source_evidence": "MSC.1/Circ.1228 Annex §3.1.1 states that a ship on the steep forefront of a high wave in following or quartering seas can be accelerated to ride on the wave (surf-riding); broaching-to may then occur, endangering the ship through a sudden heading change and unexpected large heeling. Annex §4.2.1 gives operational avoidance guidance by changing speed, course or both."
+        }
+      }
+    },
+    {
+      "id": "MAN-1696",
+      "subject": "Manobrabilidade do Navio",
+      "module": "6. Mar adverso e informações de manobra a bordo",
+      "topic_code": "6.48",
+      "topic": "Broaching-to",
+      "difficulty": "Difícil",
+      "style": "Situacional",
+      "question": "Na MSC.1/Circ.1228, qual consequência caracteriza o fenômeno de broaching-to que pode acompanhar o surf-riding?",
+      "options": [
+        {
+          "key": "A",
+          "text": "Uma mudança súbita do aproamento, acompanhada de banda inesperadamente elevada, que pode levar ao emborcamento."
+        },
+        {
+          "key": "B",
+          "text": "Uma redução gradual da velocidade causada exclusivamente pelo aumento da resistência viscosa do casco."
+        },
+        {
+          "key": "C",
+          "text": "A coincidência entre o período de encontro das ondas e o período natural de balanço, sem alteração do aproamento."
+        },
+        {
+          "key": "D",
+          "text": "A diminuição da estabilidade intacta apenas quando o navio permanece exatamente sobre a crista amidships, sem guinada."
+        },
+        {
+          "key": "E",
+          "text": "A ocorrência de cavitação no propulsor por aumento momentâneo da rotação do eixo."
+        }
+      ],
+      "correct_answer": "A",
+      "explanation": "O Anexo §3.1.1 da MSC.1/Circ.1228 explica que, durante o surf-riding, pode ocorrer broaching-to: uma mudança súbita do aproamento que produz banda inesperadamente elevada e ameaça a segurança do navio por risco de emborcamento. A alternativa A é a única que reúne esses elementos. As demais descrevem resistência, balanço síncrono, redução de estabilidade na crista ou cavitação, fenômenos distintos da definição de broaching-to.",
+      "source": {
+        "author": "INTERNATIONAL MARITIME ORGANIZATION (IMO)",
+        "title": "Revised Guidance to the Master for Avoiding Dangerous Situations in Adverse Weather and Sea Conditions",
+        "edition": "MSC.1/Circ.1228, 11 January 2007",
+        "locator": "Anexo, §3.1.1 (broaching-to), p. impressa 3 (PDF p.5)."
+      },
+      "tags": [
+        "Mar adverso e informações de manobra a bordo",
+        "Broaching-to",
+        "broaching-to",
+        "manobrabilidade",
+        "msc1228",
+        "msc1228::s3",
+        "MSC.1/Circ.1228",
+        "MSC.1/Circ.1228::s3.1.1",
+        "surf-riding"
+      ],
+      "taxonomy": {
+        "subject_id": "I",
+        "subject_slug": "manobrabilidade",
+        "bibliography_id": "msc1228",
+        "chapter_id": "msc1228::s3",
+        "topic_id": "I-msc1228-s3-6-48-broaching-to",
+        "subtopic_id": null
+      },
+      "tracking": {
+        "subject_slug": "manobrabilidade",
+        "work": {
+          "id": "msc1228",
+          "title": "IMO MSC.1/Circ.1228 — Revised Guidance in Adverse Weather",
+          "author": "INTERNATIONAL MARITIME ORGANIZATION (IMO)"
+        },
+        "chapter": {
+          "id": "msc1228::s3",
+          "number": "s3",
+          "title": "3. Dangerous phenomena",
+          "label": "3. Dangerous phenomena"
+        },
+        "section": "3.1.1 — Surf-riding and broaching-to",
+        "module": "6. Mar adverso e informações de manobra a bordo",
+        "topic": {
+          "id": "I-msc1228-s3-6-48-broaching-to",
+          "title": "Broaching-to"
+        }
+      },
+      "provenance": {
+        "method": "individual-source-audit",
+        "rewrite_reason": "reconstructed-from-primary-IMO-source-to-remove-templated-stem-and-generic-explanation",
+        "source_audit": {
+          "audit_id": "PSCPP-MAN-184",
+          "reviewed_on": "2026-12-16",
+          "baseline_main_sha": "b3db0c3ddda46c7deb87ae239a0ef33f848c8341",
+          "canonical_blob_sha": "7d91a960b5901e1595e723d0382ddd3693616a62",
+          "primary_source": {
+            "author": "IMO",
+            "title": "Revised Guidance to the Master for Avoiding Dangerous Situations in Adverse Weather and Sea Conditions",
+            "edition": "MSC.1/Circ.1228, 11 January 2007",
+            "library_file_id": "libfile_f34ce4711de48191b5523786da484911",
+            "filename": "Livro 10 - REVISED GUIDANCE TO THE MASTER FOR AVOIDING DANGEROUS.pdf",
+            "locator": "Anexo, §3.1.1 (broaching-to), p. impressa 3 (PDF p.5).",
+            "printed_page": "3",
+            "pdf_page": "5"
+          },
+          "fields_reviewed": [
+            "enunciado",
+            "alternativas A–E",
+            "gabarito",
+            "justificativa",
+            "obra",
+            "edição",
+            "seção",
+            "página impressa",
+            "página PDF",
+            "taxonomia",
+            "camada canônica",
+            "resposta única"
+          ],
+          "result": "reviewed-and-reconstructed",
+          "source_evidence": "MSC.1/Circ.1228 Annex §3.1.1 states that a ship on the steep forefront of a high wave in following or quartering seas can be accelerated to ride on the wave (surf-riding); broaching-to may then occur, endangering the ship through a sudden heading change and unexpected large heeling. Annex §4.2.1 gives operational avoidance guidance by changing speed, course or both."
         }
       }
     }
