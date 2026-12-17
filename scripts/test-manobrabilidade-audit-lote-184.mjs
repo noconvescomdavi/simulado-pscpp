@@ -6,8 +6,8 @@ import { buildQuestionFilterFacets } from "../lib/question-filters.js";
 import { questionQualityState } from "../lib/question-quality-policy.js";
 
 assert.equal(canonical.questions.length, 4089);
-assert.deepEqual(audit.audit.reviewed_ids, ["MAN-1693", "MAN-1694"]);
-assert.deepEqual(audit.audit.pending_ids, ["MAN-1695", "MAN-1696"]);
+assert.deepEqual(audit.audit.reviewed_ids, ["MAN-1693", "MAN-1694", "MAN-1695", "MAN-1696"]);
+assert.deepEqual(audit.audit.pending_ids, []);
 
 const bank = collectActiveQuestionBanks().manobrabilidade;
 assert.ok(bank, "banco Manobrabilidade não foi montado");
@@ -16,6 +16,8 @@ const served = new Map(bank.questions.map(q => [q.id, q]));
 for (const [id, answer, locator] of [
   ["MAN-1693", "C", "§13.3"],
   ["MAN-1694", "D", "§13.5"],
+  ["MAN-1695", "E", "§3.1.1"],
+  ["MAN-1696", "A", "§3.1.1"],
 ]) {
   const original = canonical.questions.find(q => q.id === id);
   const replacement = audit.questions.find(q => q.id === id);
