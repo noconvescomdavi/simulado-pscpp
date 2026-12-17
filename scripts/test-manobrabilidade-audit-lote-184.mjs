@@ -90,9 +90,9 @@ const delivered1691 = served.get("MAN-1691");
 if (questionQualityState(original1691).active) {
   assert.ok(delivered1691, "MAN-1691 ativa deve chegar ao serving");
   assert.equal(delivered1691.correct_answer, "A");
-  assert.match(delivered1691.question || "", /deslocado lateralmente do centro/i);
-  assert.match(delivered1691.options.find(o => o.key === "A")?.text || "", /margem próxima/i);
-  assert.match(delivered1691.options.find(o => o.key === "A")?.text || "", /proa para a margem oposta/i);
+  assert.match(delivered1691.question || "", /estabilidade posicional/i);
+  assert.match(delivered1691.options.find(o => o.key === "A")?.text || "", /equilíbrio instável/i);
+  assert.match(delivered1691.options.find(o => o.key === "A")?.text || "", /controles manuais ou automáticos/i);
   assert.ok(delivered1691.source?.locator?.includes("§13.3"));
 } else {
   assert.ok(!delivered1691, "MAN-1691 em quarentena/inativa não pode chegar ao aluno");
