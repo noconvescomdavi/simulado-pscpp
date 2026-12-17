@@ -25,9 +25,9 @@ A fonte descreve o caso específico: navio simétrico paralelo ao eixo do canal,
 - Novo pack: `data/question-restorations/manobrabilidade-audit-lote-185.json`.
 - Commit do pack: `f878f10aa7ac576532b4a9c22a5d1851f95b8f66`.
 - Loader atualizado: `lib/question-restorations.js`, import e registro no mapa `auditedContentEdits.manobrabilidade`.
-- Commit do loader: `57e0654a30fe3936796c6051ed81b7e2c3ce36ee`.
+- Commit do loader: `57e0654a30fe3936796c6051ed81b7e2c3ce36ee`; pack revisto para reduzir sobreposição semântica: `241ec7c6fbd0464724dc21471ea1b6b710900f97`.
 - Teste cumulativo do lote 184 ampliado para verificar MAN-1691: ID, gabarito, cinco opções, localizador, taxonomia, serving e preservação do estado de qualidade/quarentena.
-- Commit do teste: `f75d734d752e07d8d8175fab81617549e384c667`.
+- Commit do teste inicial: `f75d734d752e07d8d8175fab81617549e384c667`; teste ajustado ao objetivo mais específico: `feca3d972a5619eae04927741c9e11c85bdd93bf`.
 
 Nenhuma questão foi reativada por esta alteração: o teste compara o estado de qualidade do registro canônico com a restauração e exige que itens inativos/em quarentena permaneçam fora do serving.
 
