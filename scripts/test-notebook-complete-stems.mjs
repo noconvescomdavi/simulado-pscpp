@@ -118,7 +118,8 @@ for (const edit of completeNotebookStemEdits) {
     quarantinedByBank[edit.bank] = (quarantinedByBank[edit.bank] || 0) + 1;
     continue;
   }
-  assert.ok(question, `Active corrected question missing from runtime: ${edit.bank}/${edit.id}; raw quality state: ${JSON.stringify(rawQuestion ? questionQualityState(rawQuestion) : { active: null, reason: "raw-question-not-found" })}`);
+  const effectiveQualityState = effectiveRawQuestion ? questionQualityState(effectiveRawQuestion) : { active: null, reason: "raw-question-not-found" };
+  assert.ok(question, `Active corrected question missing from runtime: ${edit.bank}/${edit.id}; effective quality state: ${JSON.stringify(effectiveQualityState)}; raw quality state: ${JSON.stringify(rawQuestion ? questionQualityState(rawQuestion) : { active: null, reason: "raw-question-not-found" })}`);
   const replacement = cap45Review.edits.find(e => e.pool === "Cadernos" && e.id === edit.id);
   if (replacement) {
     assert.equal(question.question, replacement.question.question);
