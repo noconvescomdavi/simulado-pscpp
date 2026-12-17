@@ -38,8 +38,12 @@ const report = JSON.parse(fs.readFileSync(new URL("../reports/notebook-incomplet
 const primaryCorrections = JSON.parse(fs.readFileSync(new URL("../docs/auditoria-pscpp/CORRECOES_RUNTIME.json", import.meta.url))).corrections;
 const primaryRestorations = JSON.parse(fs.readFileSync(new URL("../data/question-restorations/arte-naval.json", import.meta.url))).questions;
 const primaryMainBank = JSON.parse(fs.readFileSync(new URL("../data/questions/arte-naval.json", import.meta.url))).questions;
+const manobrabilidadeBlock003 = JSON.parse(fs.readFileSync(new URL("../data/question-extensions/pscpp-caderno-bloco-003.json", import.meta.url))).questions;
 const rawBanks = {
-  manobrabilidade: JSON.parse(fs.readFileSync(new URL("../data/questions/manobrabilidade.json", import.meta.url))).questions,
+  manobrabilidade: [
+    ...JSON.parse(fs.readFileSync(new URL("../data/questions/manobrabilidade.json", import.meta.url))).questions,
+    ...manobrabilidadeBlock003,
+  ],
   "arte-naval": primaryMainBank,
   "navegacao-aguas-restritas": JSON.parse(fs.readFileSync(new URL("../data/questions/navegacao-aguas-restritas.json", import.meta.url))).questions,
   "legislacao-regulamentacao": JSON.parse(fs.readFileSync(new URL("../data/questions/legislacao-regulamentacao.json", import.meta.url))).questions,
@@ -99,7 +103,7 @@ for (const edit of completeNotebookStemEdits) {
     quarantinedByBank[edit.bank] = (quarantinedByBank[edit.bank] || 0) + 1;
     continue;
   }
-  assert.ok(question, `Active corrected question missing from runtime: ${edit.bank}/${edit.id}`);
+  assert.ok(question, `Active corrected question missing from runtime: ${edit.bank}/${edit.id}; raw quality state: ${JSON.stringify(rawQuestion ? questionQualityState(rawQuestion) : { active: null, reason: "raw-question-not-found" })}`);
   const replacement = cap45Review.edits.find(e => e.pool === "Cadernos" && e.id === edit.id);
   if (replacement) {
     assert.equal(question.question, replacement.question.question);
