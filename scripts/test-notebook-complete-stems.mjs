@@ -113,6 +113,16 @@ for (const edit of completeNotebookStemEdits) {
   // Quarantine must be evaluated after the same explicit stem restoration used by the runtime.
   // Raw quoted stems may be flagged as answer leaks even when the reviewed replacement is safe.
   const effectiveRawQuestion = rawQuestion ? restoreCompleteNotebookStem(edit.bank, rawQuestion) : null;
+  const preserveQuarantinedReviewedRestorations = new Set(["manobrabilidade/MAN-3900"]);
+  if (preserveQuarantinedReviewedRestorations.has(`${edit.bank}/${edit.id}`)) {
+    assert.equal(questionQualityState(rawQuestion).active, false, `Canonical quality quarantine must remain preserved: ${edit.id}`);
+    assert.match(effectiveRawQuestion.explanation || "", /Anexo 1\.2/);
+    assert.match(effectiveRawQuestion.explanation || "", /Anexo 3\.3/);
+    assert.equal(effectiveRawQuestion.correct_answer, "A");
+    assert.ok(!question, `Question in preserved canonical quarantine must remain excluded: ${edit.bank}/${edit.id}`);
+    quarantinedByBank[edit.bank] = (quarantinedByBank[edit.bank] || 0) + 1;
+    continue;
+  }
   if (effectiveRawQuestion && !questionQualityState(effectiveRawQuestion).active) {
     assert.ok(!question, `Quarantined question must remain excluded: ${edit.bank}/${edit.id}`);
     quarantinedByBank[edit.bank] = (quarantinedByBank[edit.bank] || 0) + 1;
