@@ -30,7 +30,7 @@
       }
     ],
     "decisions": [
-      "MAN-1691: mantido o gabarito A; reconstruídos enunciado, cinco alternativas e justificativa para testar a direção específica da força lateral e do momento de guinada descrita na §13.3. ID, módulo, tópico, topic_id, chapter_id e estado de atividade/quarentena preservados."
+      "MAN-1691: mantido o gabarito A; reconstruídos enunciado, cinco alternativas e justificativa para testar a estabilidade posicional com controles fixos no eixo do canal e o requisito de realimentação de distância às margens em controle automático, conforme §13.3. ID, módulo, tópico, topic_id, chapter_id e estado de atividade/quarentena preservados."
     ],
     "answer_key_changes": [],
     "preserved_invariants": [
@@ -52,31 +52,31 @@
       "topic": "Efeito de banco",
       "difficulty": "Médio",
       "style": "Situacional",
-      "question": "Um navio simétrico navega em um canal de seção transversal simétrica, com o eixo longitudinal paralelo ao canal, mas deslocado lateralmente do centro. Segundo Lewis, §13.3, qual combinação descreve o efeito hidrodinâmico da assimetria do escoamento?",
+      "question": "Segundo Lewis, §13.3, qual condição caracteriza a estabilidade posicional de um navio em relação ao eixo de um canal?",
       "options": [
         {
           "key": "A",
-          "text": "O escoamento acelera no vão entre o casco e a margem próxima e desacelera no vão oposto; a força lateral atrai o navio para a margem próxima e o momento tende a levar a proa para a margem oposta."
+          "text": "Sem atuação do controle, o navio não possui estabilidade posicional em relação ao eixo; a condição no centro do canal é um equilíbrio instável, e manter a trajetória exige controle manual ou automático."
         },
         {
           "key": "B",
-          "text": "O escoamento acelera no vão próximo, mas a força lateral afasta o navio dessa margem e o momento aproxima a proa dela."
+          "text": "O navio possui estabilidade posicional natural no eixo, pois a simetria do escoamento gera uma força lateral restauradora."
         },
         {
           "key": "C",
-          "text": "O deslocamento lateral não quebra a simetria do escoamento quando o eixo longitudinal permanece paralelo ao canal; por isso não surgem força lateral nem momento de guinada."
+          "text": "A estabilidade posicional independe da posição transversal e da distância entre o casco e as margens."
         },
         {
           "key": "D",
-          "text": "A força lateral atrai o navio para a margem oposta, enquanto o momento tende a levar a proa para a margem próxima."
+          "text": "O controle automático pode manter a trajetória no eixo sem receber sinal contínuo da distância às margens."
         },
         {
           "key": "E",
-          "text": "A assimetria altera apenas a resistência longitudinal; não produz força lateral nem momento de guinada."
+          "text": "A condição de equilíbrio instável ocorre somente quando o navio navega fora do eixo do canal."
         }
       ],
       "correct_answer": "A",
-      "explanation": "Lewis descreve que, quando o navio permanece paralelo ao eixo do canal, mas deslocado lateralmente do centro, a folga menor junto à margem próxima acelera o escoamento nesse lado, enquanto a velocidade diminui no vão oposto. A assimetria produz uma força que atrai o navio para a margem próxima e, simultaneamente, um momento que tende a girar a proa para a margem oposta. O caso simétrico centrado é diferente: nele, as forças laterais e o momento de guinada se anulam.",
+      "explanation": "Lewis afirma que nenhum navio possui estabilidade posicional com controles fixos em relação ao eixo do canal; o navio que opera sobre esse eixo está em equilíbrio instável. A trajetória só pode ser mantida com atuação de controles manuais ou automáticos. Quando o controle é automático, deve receber sinal contínuo da distância a cada margem e incorporar a sensibilidade à posição transversal. Portanto, A é a única alternativa compatível com a §13.3.",
       "source": {
         "author": "LEWIS, Edward V. (ed.)",
         "title": "Principles of Naval Architecture, Volume III",
@@ -155,9 +155,9 @@
             "catálogo",
             "resposta única"
           ],
-          "source_evidence": "PDF páginas 291–292, páginas impressas 282–283, §13.3: o fluxo acelera no vão entre casco e parede próxima e diminui no lado oposto; a força atrai o navio para a parede próxima e o momento tende a girar a proa para a parede distante. No caso centrado e simétrico, não há força lateral nem momento de guinada.",
+          "source_evidence": "PDF p.292, página impressa 283, §13.3: nenhum navio possui controls-fixed positional stability em relação ao eixo do canal; o navio no eixo está em equilíbrio instável; manter a trajetória exige controles manuais/automáticos e, no automático, sinal contínuo da distância a cada margem.",
           "visual_limit": "A reconstrução usa a explicação textual da §13.3; as figuras 105–106 e a convenção gráfica de sinais não foram usadas nem inspecionadas.",
-          "duplicate_review": "Comparação direcionada com os itens de efeito de banco da família MAN-500/502/552/554/556/767/820/870/978/1045/1099/1153/1207/1261. Não constitui busca exaustiva de duplicidade semântica em todo o banco."
+          "duplicate_review": "Comparação direcionada com MAN-B003-08 e itens da família de efeito de banco MAN-500/502/552/554/556/767/820/870/978/1045/1099/1153/1207/1261. A reconstrução foca estabilidade posicional com controles fixos e requisito de realimentação da distância às margens, objetivo distinto das questões sobre sucção, força lateral e direção do momento. Não é busca exaustiva de duplicidades semânticas."
         }
       }
     }
