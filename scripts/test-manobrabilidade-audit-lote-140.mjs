@@ -616,7 +616,11 @@ for (const [id,answer,locator,printed,pdf] of [
   const corrected = applyContentEditorialRestoration("manobrabilidade", original);
   assert.ok(corrected, `${id} não foi reconstruída`);
   assert.equal(corrected.provenance?.source_audit?.audit_id, "PSCPP-MAN-181");
-  assert.equal(corrected.provenance?.source_audit?.result, "reconciled-and-editorially-corrected");
+  if (id === "MAN-1692") {
+    assert.equal(corrected.provenance?.source_audit?.result, "reconciled-and-editorially-corrected");
+  } else {
+    assert.equal(corrected.provenance?.source_audit?.audit_id, "PSCPP-MAN-185", "MAN-1691: lote individual posterior prevalece");
+  }
   assert.equal(corrected.correct_answer, original.correct_answer, `${id}: gabarito alterado`);
   assert.equal(corrected.correct_answer, answer);
   assert.equal(corrected.source.locator, locator);
