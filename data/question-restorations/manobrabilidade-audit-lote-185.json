@@ -1,0 +1,165 @@
+{
+  "audit": {
+    "audit_id": "PSCPP-MAN-185",
+    "batch": "Manobrabilidade — reconstrução individual de MAN-1691 (efeito de banco)",
+    "reviewed_on": "2026-12-17",
+    "baseline_main_sha": "b3db0c3ddda46c7deb87ae239a0ef33f848c8341",
+    "canonical_bank_path": "data/questions/manobrabilidade.json",
+    "canonical_bank_blob_sha": "7d91a960b5901e1595e723d0382ddd3693616a62",
+    "canonical_record_count": 4089,
+    "runtime_source_path": "lib/question-banks-source.js",
+    "restoration_loader_path": "lib/question-restorations.js",
+    "catalog_path": "data/study/bibliography.js",
+    "separate_pscpp_bank": "not modified",
+    "reviewed_ids": [
+      "MAN-1691"
+    ],
+    "answer_keys_preserved": true,
+    "pending_ids": [],
+    "primary_sources": [
+      {
+        "author": "LEWIS, Edward V. (ed.)",
+        "title": "Principles of Naval Architecture, Volume III",
+        "edition": "Second Revision (third edition); copyright 1989",
+        "library_file_id": "libfile_a1e618858e888191ad2c56aa36d4ad01",
+        "filename": "Lewis E.V. Principles of Naval Architecture Second Revision. Volume III, 1988.pdf",
+        "url": "https://drive.google.com/file/d/1Za6N1Cbbo6v_ZZ-g1UxFWQ82SLsMrOjp/view",
+        "locator": "Chapter IX, §13.3 — Effects of Narrow Channels",
+        "printed_page": "282–283",
+        "pdf_page": "291–292"
+      }
+    ],
+    "decisions": [
+      "MAN-1691: mantido o gabarito A; reconstruídos enunciado, cinco alternativas e justificativa para testar a direção específica da força lateral e do momento de guinada descrita na §13.3. ID, módulo, tópico, topic_id, chapter_id e estado de atividade/quarentena preservados."
+    ],
+    "answer_key_changes": [],
+    "preserved_invariants": [
+      "ID e gabarito A preservados",
+      "Módulo, topic_code, topic_id e chapter_id preservados",
+      "Estado canônico de atividade/quarentena preservado; nenhuma reativação",
+      "Banco canônico não alterado",
+      "Banco separado do Simulado PSCPP não alterado",
+      "Histórico dos alunos não alterado",
+      "Neon não utilizado"
+    ]
+  },
+  "questions": [
+    {
+      "id": "MAN-1691",
+      "subject": "Manobrabilidade do Navio",
+      "module": "5. Efeitos ambientais, águas rasas e interações",
+      "topic_code": "5.43",
+      "topic": "Efeito de banco",
+      "difficulty": "Médio",
+      "style": "Situacional",
+      "question": "Um navio simétrico navega em um canal de seção transversal simétrica, com o eixo longitudinal paralelo ao canal, mas deslocado lateralmente do centro. Segundo Lewis, §13.3, qual combinação descreve o efeito hidrodinâmico da assimetria do escoamento?",
+      "options": [
+        {
+          "key": "A",
+          "text": "O escoamento acelera no vão entre o casco e a margem próxima e desacelera no vão oposto; a força lateral atrai o navio para a margem próxima e o momento tende a levar a proa para a margem oposta."
+        },
+        {
+          "key": "B",
+          "text": "O escoamento acelera no vão próximo, mas a força lateral afasta o navio dessa margem e o momento aproxima a proa dela."
+        },
+        {
+          "key": "C",
+          "text": "O deslocamento lateral não quebra a simetria do escoamento quando o eixo longitudinal permanece paralelo ao canal; por isso não surgem força lateral nem momento de guinada."
+        },
+        {
+          "key": "D",
+          "text": "A força lateral atrai o navio para a margem oposta, enquanto o momento tende a levar a proa para a margem próxima."
+        },
+        {
+          "key": "E",
+          "text": "A assimetria altera apenas a resistência longitudinal; não produz força lateral nem momento de guinada."
+        }
+      ],
+      "correct_answer": "A",
+      "explanation": "Lewis descreve que, quando o navio permanece paralelo ao eixo do canal, mas deslocado lateralmente do centro, a folga menor junto à margem próxima acelera o escoamento nesse lado, enquanto a velocidade diminui no vão oposto. A assimetria produz uma força que atrai o navio para a margem próxima e, simultaneamente, um momento que tende a girar a proa para a margem oposta. O caso simétrico centrado é diferente: nele, as forças laterais e o momento de guinada se anulam.",
+      "source": {
+        "author": "LEWIS, Edward V. (ed.)",
+        "title": "Principles of Naval Architecture, Volume III",
+        "edition": "Second Revision (third edition); copyright 1989",
+        "locator": "Chapter IX, §13.3 — Effects of Narrow Channels",
+        "printed_page": "282–283",
+        "pdf_page": "291–292"
+      },
+      "tags": [
+        "Efeitos ambientais, águas rasas e interações",
+        "Efeito de banco",
+        "efeito de banco",
+        "manobrabilidade",
+        "pna-v3",
+        "pna-v3::ch9-s13",
+        "efeito-de-banco"
+      ],
+      "taxonomy": {
+        "subject_id": "I",
+        "subject_slug": "manobrabilidade",
+        "bibliography_id": "pna-v3",
+        "chapter_id": "pna-v3::ch9-s13",
+        "topic_id": "I-pna-v3-ch9-s13-5-43-efeito-de-banco",
+        "subtopic_id": null
+      },
+      "tracking": {
+        "subject_slug": "manobrabilidade",
+        "work": {
+          "id": "pna-v3",
+          "title": "LEWIS — Principles of Naval Architecture, Volume III",
+          "author": "LEWIS, Edward V."
+        },
+        "chapter": {
+          "id": "pna-v3::ch9-s13",
+          "number": "ch9-s13",
+          "title": "Chapter IX — Section 13: Vessel Waterway Interactions",
+          "label": "Chapter IX — Section 13: Vessel Waterway Interactions"
+        },
+        "section": "Chapter IX, §13.3 — Effects of Narrow Channels",
+        "module": "5. Efeitos ambientais, águas rasas e interações",
+        "topic": {
+          "id": "I-pna-v3-ch9-s13-5-43-efeito-de-banco",
+          "title": "Efeito de banco"
+        }
+      },
+      "provenance": {
+        "method": "individual-source-audit",
+        "audit_method": "individual-source-audit",
+        "source_audit": {
+          "audit_id": "PSCPP-MAN-185",
+          "reviewed_on": "2026-12-17",
+          "baseline_main_sha": "b3db0c3ddda46c7deb87ae239a0ef33f848c8341",
+          "canonical_blob_sha": "7d91a960b5901e1595e723d0382ddd3693616a62",
+          "primary_source": {
+            "author": "LEWIS, Edward V. (ed.)",
+            "title": "Principles of Naval Architecture, Volume III",
+            "edition": "Second Revision (third edition); copyright 1989",
+            "library_file_id": "libfile_a1e618858e888191ad2c56aa36d4ad01",
+            "filename": "Lewis E.V. Principles of Naval Architecture Second Revision. Volume III, 1988.pdf",
+            "drive_url": "https://drive.google.com/file/d/1Za6N1Cbbo6v_ZZ-g1UxFWQ82SLsMrOjp/view",
+            "locator": "Chapter IX, §13.3 — Effects of Narrow Channels",
+            "printed_page": "282–283",
+            "pdf_page": "291–292"
+          },
+          "fields_reviewed": [
+            "enunciado",
+            "alternativas A–E",
+            "gabarito",
+            "justificativa",
+            "edição",
+            "capítulo",
+            "seção",
+            "página impressa",
+            "página PDF",
+            "taxonomia",
+            "catálogo",
+            "resposta única"
+          ],
+          "source_evidence": "PDF páginas 291–292, páginas impressas 282–283, §13.3: o fluxo acelera no vão entre casco e parede próxima e diminui no lado oposto; a força atrai o navio para a parede próxima e o momento tende a girar a proa para a parede distante. No caso centrado e simétrico, não há força lateral nem momento de guinada.",
+          "visual_limit": "A reconstrução usa a explicação textual da §13.3; as figuras 105–106 e a convenção gráfica de sinais não foram usadas nem inspecionadas.",
+          "duplicate_review": "Comparação direcionada com os itens de efeito de banco da família MAN-500/502/552/554/556/767/820/870/978/1045/1099/1153/1207/1261. Não constitui busca exaustiva de duplicidade semântica em todo o banco."
+        }
+      }
+    }
+  ]
+}
