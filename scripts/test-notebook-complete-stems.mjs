@@ -38,18 +38,29 @@ const report = JSON.parse(fs.readFileSync(new URL("../reports/notebook-incomplet
 const primaryCorrections = JSON.parse(fs.readFileSync(new URL("../docs/auditoria-pscpp/CORRECOES_RUNTIME.json", import.meta.url))).corrections;
 const primaryRestorations = JSON.parse(fs.readFileSync(new URL("../data/question-restorations/arte-naval.json", import.meta.url))).questions;
 const primaryMainBank = JSON.parse(fs.readFileSync(new URL("../data/questions/arte-naval.json", import.meta.url))).questions;
-const manobrabilidadeBlock003 = JSON.parse(fs.readFileSync(new URL("../data/question-extensions/pscpp-caderno-bloco-003.json", import.meta.url))).questions;
+const extensionDirectory = fileURLToPath(new URL("../data/question-extensions/", import.meta.url));
+const cadernoExtensionsByBank = new Map();
+for (const filename of fs.readdirSync(extensionDirectory).filter(name => /^pscpp-caderno-bloco-\\d+\\.json$/.test(name)).sort()) {
+  const extension = JSON.parse(fs.readFileSync(new URL(`../data/question-extensions/${filename}`, import.meta.url)));
+  for (const question of extension.questions || []) {
+    const bank = question?.taxonomy?.subject_slug;
+    if (!bank) continue;
+    if (!cadernoExtensionsByBank.has(bank)) cadernoExtensionsByBank.set(bank, []);
+    cadernoExtensionsByBank.get(bank).push(question);
+  }
+}
+const rawBank = (bank, path) => [
+  ...JSON.parse(fs.readFileSync(new URL(path, import.meta.url))).questions,
+  ...(cadernoExtensionsByBank.get(bank) || []),
+];
 const rawBanks = {
-  manobrabilidade: [
-    ...JSON.parse(fs.readFileSync(new URL("../data/questions/manobrabilidade.json", import.meta.url))).questions,
-    ...manobrabilidadeBlock003,
-  ],
-  "arte-naval": primaryMainBank,
-  "navegacao-aguas-restritas": JSON.parse(fs.readFileSync(new URL("../data/questions/navegacao-aguas-restritas.json", import.meta.url))).questions,
-  "legislacao-regulamentacao": JSON.parse(fs.readFileSync(new URL("../data/questions/legislacao-regulamentacao.json", import.meta.url))).questions,
-  "meteorologia-oceanografia": JSON.parse(fs.readFileSync(new URL("../data/questions/meteorologia-oceanografia.json", import.meta.url))).questions,
-  comunicacoes: JSON.parse(fs.readFileSync(new URL("../data/questions/comunicacoes.json", import.meta.url))).questions,
-  "conhecimentos-gerais": JSON.parse(fs.readFileSync(new URL("../data/questions/conhecimentos-gerais.json", import.meta.url))).questions,
+  manobrabilidade: rawBank("manobrabilidade", "../data/questions/manobrabilidade.json"),
+  "arte-naval": [...primaryMainBank, ...(cadernoExtensionsByBank.get("arte-naval") || [])],
+  "navegacao-aguas-restritas": rawBank("navegacao-aguas-restritas", "../data/questions/navegacao-aguas-restritas.json"),
+  "legislacao-regulamentacao": rawBank("legislacao-regulamentacao", "../data/questions/legislacao-regulamentacao.json"),
+  "meteorologia-oceanografia": rawBank("meteorologia-oceanografia", "../data/questions/meteorologia-oceanografia.json"),
+  comunicacoes: rawBank("comunicacoes", "../data/questions/comunicacoes.json"),
+  "conhecimentos-gerais": rawBank("conhecimentos-gerais", "../data/questions/conhecimentos-gerais.json"),
 };
 const quarantinedByBank = {};
 const stable = value => Array.isArray(value) ? value.map(stable) : value && typeof value === "object"
