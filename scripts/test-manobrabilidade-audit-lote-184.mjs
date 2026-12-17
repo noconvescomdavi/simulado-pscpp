@@ -46,9 +46,10 @@ if (q1693) {
 }
 const q1694 = served.get("MAN-1694");
 if (q1694) {
-  assert.match(q1694.question || "", /Fig\. 120/);
+  assert.match(q1694.question || "", /Fig\\. 120/);
   assert.match(q1694.options.find(o => o.key === "D")?.text || "", /velocidades limitantes/i);
-  assert.match(q1694.explanation || "", /folga.*fundo.*squat/i);
+  assert.match(q1694.options.find(o => o.key === "D")?.text || "", /squat/i);
+  assert.match(q1694.explanation || "", /folga.*fundo/i);
 }
 const facets = buildQuestionFilterFacets(bank.questions, "manobrabilidade");
 assert.ok(facets.works.some(w => w.id === "pna-v3"), "faceta PNA III ausente");
