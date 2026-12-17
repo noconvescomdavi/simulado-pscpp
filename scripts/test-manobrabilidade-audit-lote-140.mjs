@@ -660,7 +660,8 @@ for (const [id,answer,locator,printed,pdf] of [
   const original = canonical.questions.find(q => q.id === id);
   const corrected = applyContentEditorialRestoration("manobrabilidade", original);
   assert.ok(corrected, `${id} não foi reconstruída`);
-  assert.equal(corrected.provenance?.source_audit?.audit_id, "PSCPP-MAN-182");
+  const expectedAuditId = id === "MAN-1691" ? "PSCPP-MAN-185" : "PSCPP-MAN-182";
+  assert.equal(corrected.provenance?.source_audit?.audit_id, expectedAuditId, `${id}: auditoria efetiva mais recente`);
   assert.equal(corrected.provenance?.source_audit?.result, "reconciled-and-editorially-corrected");
   assert.equal(corrected.correct_answer, original.correct_answer, `${id}: gabarito alterado`);
   assert.equal(corrected.correct_answer, answer);
