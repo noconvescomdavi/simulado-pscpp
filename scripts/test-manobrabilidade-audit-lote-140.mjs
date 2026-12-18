@@ -191,8 +191,8 @@ const corrected1666 = applyContentEditorialRestoration("manobrabilidade", canoni
 assert.ok(corrected1666, "Override individual de MAN-1666 ausente");
 assert.equal(corrected1666.correct_answer, "A", "Gabarito MAN-1666 deve ser preservado");
 assert.ok(corrected1666.source.printed_page.split(";").map(p => p.trim()).includes("152"), "MAN-1666 deve incluir a página impressa 152");
-assert.equal(corrected1666.options.filter(o => o.text === "( V ) ( F ) ( F ) ( F )").length, 1, "MAN-1666 deve conter uma única sequência V–F–F–F");
-assert.match(corrected1666.provenance.source_audit.source_evidence, /resistance augment fraction.*thrust-deduction fraction/i);
+assert.equal(corrected1666.options.filter(o => o.text === "( V ) ( V ) ( F ) ( F )").length, 1, "MAN-1666 deve conter uma única sequência V–V–F–F");
+assert.match(corrected1666.provenance.source_audit.source_evidence, /augment of resistance.*thrust-deduction fraction/i);
 assert.equal(servedIds.has("MAN-1666"), questionQualityState(corrected1666).active,
   "MAN-1666 deve respeitar a política de qualidade: não servir se permanecer inelegível");
 const expectedActive = expected.filter(([id]) => questionQualityState(canonical.questions.find(q => q.id === id)).active);
