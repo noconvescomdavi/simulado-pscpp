@@ -37,8 +37,8 @@ const pna = BIBLIOGRAPHY.manobrabilidade.find(item => item.key === "pna-v3");
 assert.ok(pna, "PNA Volume III deve existir no catálogo");
 const s13 = pna.sections.find(s => s.key === "ch9-s13");
 const s6 = pna.sections.find(s => s.key === "ch9-s6");
-assert.deepEqual([s13?.pageStart, s13?.pageEnd], [288, 299]);
-assert.deepEqual([s6?.pageStart, s6?.pageEnd], [218, 223]);
+assert.deepEqual([s13?.pageStart, s13?.pageEnd], [279, 290]);
+assert.deepEqual([s6?.pageStart, s6?.pageEnd], [209, 214]);
 
 const corrected = applyContentEditorialRestoration("manobrabilidade", original);
 assert.ok(corrected, "MAN-3903 deve receber a restauração individual");
