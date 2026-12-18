@@ -135,8 +135,16 @@ for (const edit of completeNotebookStemEdits) {
     quarantinedByBank[edit.bank] = (quarantinedByBank[edit.bank] || 0) + 1;
     continue;
   }
+  // Canonical inactivity/quarantine takes precedence over editorial stem repair.
+  // A safe replacement stem removes the automatic answer-leak flag, but must not
+  // reactivate a question whose source record is explicitly inactive.
+  if (rawQuestion && !questionQualityState(rawQuestion).active) {
+    assert.ok(!question, `Canonically inactive/quarantined question must remain excluded: ${edit.bank}/${edit.id}`);
+    quarantinedByBank[edit.bank] = (quarantinedByBank[edit.bank] || 0) + 1;
+    continue;
+  }
   if (effectiveRawQuestion && !questionQualityState(effectiveRawQuestion).active) {
-    assert.ok(!question, `Quarantined question must remain excluded: ${edit.bank}/${edit.id}`);
+    assert.ok(!question, `Question still failing effective quality checks must remain excluded: ${edit.bank}/${edit.id}`);
     quarantinedByBank[edit.bank] = (quarantinedByBank[edit.bank] || 0) + 1;
     continue;
   }
