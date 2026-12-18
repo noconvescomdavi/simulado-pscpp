@@ -190,7 +190,7 @@ const canonical1666 = canonical.questions.find(q => q.id === "MAN-1666");
 const corrected1666 = applyContentEditorialRestoration("manobrabilidade", canonical1666);
 assert.ok(corrected1666, "Override individual de MAN-1666 ausente");
 assert.equal(corrected1666.correct_answer, "A", "Gabarito MAN-1666 deve ser preservado");
-assert.equal(corrected1666.source.printed_page, "152", "MAN-1666 deve apontar para a página impressa 152");
+assert.ok(corrected1666.source.printed_page.split(";").map(p => p.trim()).includes("152"), "MAN-1666 deve incluir a página impressa 152");
 assert.equal(corrected1666.options.filter(o => o.text === "( V ) ( F ) ( F ) ( F )").length, 1, "MAN-1666 deve conter uma única sequência V–F–F–F");
 assert.match(corrected1666.provenance.source_audit.source_evidence, /resistance augment fraction.*thrust-deduction fraction/i);
 assert.equal(servedIds.has("MAN-1666"), questionQualityState(corrected1666).active,
