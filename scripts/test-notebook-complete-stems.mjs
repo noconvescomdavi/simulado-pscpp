@@ -135,11 +135,16 @@ for (const edit of completeNotebookStemEdits) {
     quarantinedByBank[edit.bank] = (quarantinedByBank[edit.bank] || 0) + 1;
     continue;
   }
-  // Canonical inactivity/quarantine takes precedence over editorial stem repair.
-  // A safe replacement stem removes the automatic answer-leak flag, but must not
-  // reactivate a question whose source record is explicitly inactive.
-  if (rawQuestion && !questionQualityState(rawQuestion).active) {
-    assert.ok(!question, `Canonically inactive/quarantined question must remain excluded: ${edit.bank}/${edit.id}`);
+  // Preserve only an explicit source-level inactivity/quarantine here.
+  // Heuristic quality failures (for example a quoted stem) are re-evaluated
+  // after the reviewed restoration below; treating every heuristic failure as
+  // canonical quarantine incorrectly excludes restored supplemental questions.
+  const explicitlyInactive = rawQuestion && (
+    rawQuestion.active === false
+    || ["inactive", "deactivated", "quarantined"].includes(String(rawQuestion.status || "").toLowerCase())
+  );
+  if (explicitlyInactive) {
+    assert.ok(!question, `Explicitly inactive/quarantined question must remain excluded: ${edit.bank}/${edit.id}`);
     quarantinedByBank[edit.bank] = (quarantinedByBank[edit.bank] || 0) + 1;
     continue;
   }
