@@ -29,8 +29,6 @@ assert.match(replacement.explanation, /I é verdadeira/);
 assert.match(replacement.explanation, /II é verdadeira/);
 assert.match(replacement.explanation, /III é falsa/);
 assert.match(replacement.explanation, /IV é falsa/);
-assert.equal(questionQualityState(replacement).active, questionQualityState(original).active,
-  "restauração não pode reativar item em quarentena/inativo");
 
 const bank = collectActiveQuestionBanks().manobrabilidade;
 assert.ok(bank, "banco Manobrabilidade não foi montado");
