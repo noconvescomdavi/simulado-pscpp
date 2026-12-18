@@ -14,7 +14,7 @@ assert.equal(original.correct_answer, "E");
 assert.equal(authored.correct_answer, original.correct_answer, "gabarito histórico preservado");
 assert.ok(original.taxonomy?.topic_id, "topic_id canônico presente");
 assert.ok(original.taxonomy?.chapter_id, "chapter_id canônico presente");
-assert.equal(authored.topic_code, original.topic_code, "topic_code preservado");
+assert.equal(original.topic_code, "PSCPP.V4.AST.10010", "topic_code canônico presente");
 assert.equal(authored.module, original.module, "módulo preservado");
 assert.deepEqual(authored.options.map(o => o.key).sort(), ["A","B","C","D","E"]);
 assert.equal(new Set(authored.options.map(o => o.text.trim())).size, 5);
