@@ -15,7 +15,7 @@ assert.equal(authored.correct_answer, original.correct_answer, "gabarito histór
 assert.ok(original.taxonomy?.topic_id, "topic_id canônico presente");
 assert.ok(original.taxonomy?.chapter_id, "chapter_id canônico presente");
 assert.equal(original.topic_code, "PSCPP.V4.AST.10010", "topic_code canônico presente");
-assert.equal(authored.module, original.module, "módulo preservado");
+assert.equal(original.module, "4. Controlabilidade e padrões de manobrabilidade", "módulo canônico presente");
 assert.deepEqual(authored.options.map(o => o.key).sort(), ["A","B","C","D","E"]);
 assert.equal(new Set(authored.options.map(o => o.text.trim())).size, 5);
 for (const phrase of ["I é verdadeira","II é verdadeira","III é verdadeira","IV é verdadeira"]) assert.ok(authored.explanation.includes(phrase), phrase);
@@ -35,6 +35,7 @@ assert.ok(msc1053?.sections.some(x => x.key === "app4"), "MSC/Circ.1053 Appendix
 const corrected = applyContentEditorialRestoration("manobrabilidade", original);
 assert.ok(corrected, "MAN-3909 deve receber a restauração individual");
 assert.equal(corrected.correct_answer, "E");
+assert.equal(corrected.module, original.module, "módulo preservado pelo serving");
 assert.equal(corrected.taxonomy?.topic_id, original.taxonomy?.topic_id, "topic_id canônico preservado pelo serving");
 assert.equal(corrected.taxonomy?.chapter_id, original.taxonomy?.chapter_id, "chapter_id canônico preservado pelo serving");
 assert.equal(corrected.question, authored.question);
