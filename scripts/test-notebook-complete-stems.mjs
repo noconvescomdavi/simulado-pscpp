@@ -134,7 +134,7 @@ for (const edit of completeNotebookStemEdits) {
     else if (edit.id === "MAN-3909") {
       assert.equal(questionQualityState(effectiveRawQuestion).active, true, "Stem repair removes the automatic quoted-stem flag");
       assert.equal(effectiveRawQuestion.correct_answer, "E", "Preserve MAN-3909 answer key");
-      assert.match(effectiveRawQuestion.question || "", /parada crash stop/i);
+      assert.match(effectiveRawQuestion.question || "", /prova de toda força a ré/i);
       assert.ok(!question, "MAN-3909 must remain excluded while its canonical quarantine is preserved");
     }
     assert.ok(!question, `Question in preserved canonical quarantine must remain excluded: ${edit.bank}/${edit.id}`);
