@@ -268,7 +268,7 @@ for (const [id,key,workId,chapterId] of expected) {
   if (workId === "larsson-resistance") assert.equal(q.source.edition, "1st ed., 2010");
   if (workId === "pna-v2") {
     const expectedEdition = ["MAN-1667", "MAN-1668"].includes(id)
-      ? "Second Revision (third edition), first printing November 1988"
+      ? "Second Revision / third edition, first printing November 1988"
       : ["MAN-1664", "MAN-1665"].includes(id)
         ? "Second Revision / third edition, first printing November 1988"
         : "Second Revision, 1988";
