@@ -357,7 +357,7 @@ for (const [id, expected183] of Object.entries(batch183Sections)) {
   assert.ok(corrected, `Override reconciliado ausente: ${id}`);
   assert.equal(corrected.provenance?.source_audit?.audit_id, "PSCPP-MAN-195", `Override individual mais recente (pack 195) não prevaleceu: ${id}`);
   assert.equal(corrected.correct_answer, original.correct_answer, `Gabarito alterado: ${id}`);
-  assert.equal(corrected.source.edition, "Second Revision (third edition), first printing November 1988");
+  assert.equal(corrected.source.edition, "Second Revision / third edition, first printing November 1988");
   assert.equal(corrected.source.printed_page, expected183.printed);
   assert.equal(corrected.source.pdf_page, expected183.pdf);
   assert.ok(corrected.source.locator.includes(expected183.section), `Localizador da fonte não aponta para a seção auditada: ${id}`);

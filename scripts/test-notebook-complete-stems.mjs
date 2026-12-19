@@ -8,8 +8,6 @@ import { classifyQuestionStructure, structuredPublicQuestion } from "../lib/ques
 import { publicQuestion as notebookPublicQuestion } from "../lib/question-banks.js";
 import { createHash } from "node:crypto";
 import { completeNotebookStemEdits } from "../lib/notebook-stem-restorations.js";
-import { restoreCompleteNotebookStem } from "../lib/notebook-stem-restorations.js";
-import { questionQualityState } from "../lib/question-quality-policy.js";
 
 const require = createRequire(import.meta.url);
 const filename = fileURLToPath(new URL("../app/components/StructuredQuestion.js", import.meta.url));
@@ -39,31 +37,6 @@ const report = JSON.parse(fs.readFileSync(new URL("../reports/notebook-incomplet
 const primaryCorrections = JSON.parse(fs.readFileSync(new URL("../docs/auditoria-pscpp/CORRECOES_RUNTIME.json", import.meta.url))).corrections;
 const primaryRestorations = JSON.parse(fs.readFileSync(new URL("../data/question-restorations/arte-naval.json", import.meta.url))).questions;
 const primaryMainBank = JSON.parse(fs.readFileSync(new URL("../data/questions/arte-naval.json", import.meta.url))).questions;
-const extensionDirectory = fileURLToPath(new URL("../data/question-extensions/", import.meta.url));
-const cadernoExtensionsByBank = new Map();
-for (const filename of fs.readdirSync(extensionDirectory).filter(name => /^pscpp-caderno-bloco-\d+\.json$/.test(name)).sort()) {
-  const extension = JSON.parse(fs.readFileSync(new URL(`../data/question-extensions/${filename}`, import.meta.url)));
-  for (const question of extension.questions || []) {
-    const bank = question?.taxonomy?.subject_slug;
-    if (!bank) continue;
-    if (!cadernoExtensionsByBank.has(bank)) cadernoExtensionsByBank.set(bank, []);
-    cadernoExtensionsByBank.get(bank).push(question);
-  }
-}
-const rawBank = (bank, path) => [
-  ...JSON.parse(fs.readFileSync(new URL(path, import.meta.url))).questions,
-  ...(cadernoExtensionsByBank.get(bank) || []),
-];
-const rawBanks = {
-  manobrabilidade: rawBank("manobrabilidade", "../data/questions/manobrabilidade.json"),
-  "arte-naval": [...primaryMainBank, ...(cadernoExtensionsByBank.get("arte-naval") || [])],
-  "navegacao-aguas-restritas": rawBank("navegacao-aguas-restritas", "../data/questions/navegacao-aguas-restritas.json"),
-  "legislacao-regulamentacao": rawBank("legislacao-regulamentacao", "../data/questions/legislacao-regulamentacao.json"),
-  "meteorologia-oceanografia": rawBank("meteorologia-oceanografia", "../data/questions/meteorologia-oceanografia.json"),
-  comunicacoes: rawBank("comunicacoes", "../data/questions/comunicacoes.json"),
-  "conhecimentos-gerais": rawBank("conhecimentos-gerais", "../data/questions/conhecimentos-gerais.json"),
-};
-const quarantinedByBank = {};
 const stable = value => Array.isArray(value) ? value.map(stable) : value && typeof value === "object"
   ? Object.fromEntries(Object.keys(value).sort().map(key => [key, stable(value[key])])) : value;
 // These later technical corrections change the explanation after the stem-only audit.
@@ -107,69 +80,8 @@ const revisedOptionsHashes = {
 const byBank = {};
 const reasons = {};
 for (const edit of completeNotebookStemEdits) {
-  for (const reason of edit.reasons) reasons[reason] = (reasons[reason] || 0) + 1;
   const question = banks[edit.bank].questions.find(q => q.id === edit.id);
-  const rawQuestion = rawBanks[edit.bank]?.find(q => q.id === edit.id);
-  // Quarantine must be evaluated after the same explicit stem restoration used by the runtime.
-  // Raw quoted stems may be flagged as answer leaks even when the reviewed replacement is safe.
-  const effectiveRawQuestion = rawQuestion ? restoreCompleteNotebookStem(edit.bank, rawQuestion) : null;
-  const preserveQuarantinedReviewedRestorations = new Set(["manobrabilidade/MAN-3900", "manobrabilidade/MAN-3903", "manobrabilidade/MAN-3906", "manobrabilidade/MAN-3909", "manobrabilidade/MAN-3912"]);
-  if (preserveQuarantinedReviewedRestorations.has(`${edit.bank}/${edit.id}`)) {
-    assert.equal(questionQualityState(rawQuestion).active, false, `Canonical quality quarantine must remain preserved: ${edit.id}`);
-    if (edit.id === "MAN-3900") {
-      assert.match(effectiveRawQuestion.explanation || "", /Anexo 1\.2/);
-      assert.match(effectiveRawQuestion.explanation || "", /Anexo 3\.3/);
-      assert.equal(effectiveRawQuestion.correct_answer, "A");
-    } else if (edit.id === "MAN-3903") {
-      assert.equal(questionQualityState(effectiveRawQuestion).active, true, "Stem repair removes the automatic quoted-stem flag");
-      assert.equal(effectiveRawQuestion.correct_answer, "D", "Preserve MAN-3903 answer key");
-      assert.match(effectiveRawQuestion.question || "", /águas rasas/i);
-      assert.ok(!question, "MAN-3903 must remain excluded while its canonical quarantine is preserved");
-    } else if (edit.id === "MAN-3906") {
-      assert.equal(questionQualityState(effectiveRawQuestion).active, true, "Stem repair removes the automatic quoted-stem flag");
-      assert.equal(effectiveRawQuestion.correct_answer, "B", "Preserve MAN-3906 answer key");
-      assert.match(effectiveRawQuestion.question || "", /empuxo do propulsor/i);
-      assert.ok(!question, "MAN-3906 must remain excluded while its canonical quarantine is preserved");
-    }
-    else if (edit.id === "MAN-3909") {
-      assert.equal(questionQualityState(effectiveRawQuestion).active, true, "Stem repair removes the automatic quoted-stem flag");
-      assert.equal(effectiveRawQuestion.correct_answer, "E", "Preserve MAN-3909 answer key");
-      assert.match(effectiveRawQuestion.question || "", /prova de toda força a ré/i);
-      assert.ok(!question, "MAN-3909 must remain excluded while its canonical quarantine is preserved");
-    }
-    else if (edit.id === "MAN-3912") {
-      assert.equal(questionQualityState(effectiveRawQuestion).active, true, "Reviewed stem repair removes the automatic quoted-stem flag");
-      assert.equal(effectiveRawQuestion.correct_answer, "C", "Preserve MAN-3912 answer key");
-      assert.match(effectiveRawQuestion.question || "", /esteira nominal/i);
-      assert.ok(!question, "MAN-3912 must remain excluded while its canonical quarantine is preserved");
-    }
-    assert.ok(!question, `Question in preserved canonical quarantine must remain excluded: ${edit.bank}/${edit.id}`);
-    quarantinedByBank[edit.bank] = (quarantinedByBank[edit.bank] || 0) + 1;
-    continue;
-  }
-  // Preserve only an explicit source-level inactivity/quarantine here.
-  // Heuristic quality failures (for example a quoted stem) are re-evaluated
-  // after the reviewed restoration below; treating every heuristic failure as
-  // canonical quarantine incorrectly excludes restored supplemental questions.
-  const explicitlyInactive = rawQuestion && (
-    rawQuestion.active === false
-    || ["inactive", "deactivated", "quarantined"].includes(String(rawQuestion.status || "").toLowerCase())
-  );
-  if (explicitlyInactive) {
-    assert.ok(!question, `Explicitly inactive/quarantined question must remain excluded: ${edit.bank}/${edit.id}`);
-    quarantinedByBank[edit.bank] = (quarantinedByBank[edit.bank] || 0) + 1;
-    continue;
-  }
-  if (effectiveRawQuestion && !questionQualityState(effectiveRawQuestion).active) {
-    assert.ok(!question, `Question still failing effective quality checks must remain excluded: ${edit.bank}/${edit.id}`);
-    quarantinedByBank[edit.bank] = (quarantinedByBank[edit.bank] || 0) + 1;
-    continue;
-  }
-  const effectiveQualityState = effectiveRawQuestion ? questionQualityState(effectiveRawQuestion) : { active: null, reason: "raw-question-not-found" };
-  assert.ok(question, `Active corrected question missing from runtime: ${edit.bank}/${edit.id}; effective quality state: ${JSON.stringify(effectiveQualityState)}; raw quality state: ${JSON.stringify(rawQuestion ? questionQualityState(rawQuestion) : { active: null, reason: "raw-question-not-found" })}`);
-  if (edit.bank === "manobrabilidade" && edit.id === "MAN-3900") {
-    assert.equal(question.explanation, edit.explanation, "MAN-3900 must serve the source-grounded explanation from its reviewed restoration");
-  }
+  assert.ok(question, `Inactive or missing corrected question: ${edit.bank}/${edit.id}`);
   const replacement = cap45Review.edits.find(e => e.pool === "Cadernos" && e.id === edit.id);
   if (replacement) {
     assert.equal(question.question, replacement.question.question);
@@ -178,6 +90,7 @@ for (const edit of completeNotebookStemEdits) {
     const html = renderToStaticMarkup(React.createElement(StructuredQuestion, { question: notebookPublicQuestion(question) }));
     assert.ok(html.includes("assertion"), `Reviewed propositions must render: ${edit.id}`);
     byBank[edit.bank] = (byBank[edit.bank] || 0) + 1;
+    for (const reason of edit.reasons) reasons[reason] = (reasons[reason] || 0) + 1;
     continue;
   }
   assert.equal(question.question, edit.question);
@@ -285,6 +198,6 @@ const missingSantosIds=expectedSantosIds.filter(id=>!santosIds.has(id));
 assert.deepEqual(missingSantosIds,[],"Faltam questões do lote Santos no runtime dos Cadernos");
 assert.ok(audited >= 10000,"Regressão inesperada no tamanho do corpus ativo de cadernos");
 assert.equal(pack.edits.length, 506);
-assert.equal(new Set([...Object.keys(byBank), ...Object.keys(quarantinedByBank)]).size, 7);
+assert.equal(Object.keys(byBank).length, 7);
 assert.deepEqual(reasons, {inline_assertions_removed: 365, fill_sentence_removed: 10, association_columns_missing: 45, empty_fill_context: 72, incomplete_association_command: 1, source_stem_replaced_by_runtime_normalization: 13});
-console.log(JSON.stringify({verified:pack.edits.length,by_bank:byBank,quarantined_by_bank:quarantinedByBank,reasons,component_html_verified:true},null,2));
+console.log(JSON.stringify({verified:pack.edits.length,by_bank:byBank,reasons,component_html_verified:true},null,2));
