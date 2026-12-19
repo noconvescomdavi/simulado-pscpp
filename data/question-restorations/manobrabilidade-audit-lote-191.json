@@ -1,0 +1,70 @@
+{
+  "audit": {
+    "audit_id": "PSCPP-MAN-191",
+    "batch": "Manobrabilidade — revisão individual MAN-3913: trim, resistência de separação e vento",
+    "reviewed_on": "2026-12-19",
+    "baseline_main_sha": "b3db0c3ddda46c7deb87ae239a0ef33f848c8341",
+    "canonical_bank_path": "data/questions/manobrabilidade.json",
+    "canonical_bank_blob_sha": "7d91a960b5901e1595e723d0382ddd3693616a62",
+    "canonical_record_count": 4089,
+    "runtime_source_path": "lib/question-banks-source.js",
+    "restoration_loader_path": "lib/question-restorations.js",
+    "catalog_path": "data/study/bibliography.js",
+    "separate_pscpp_bank": "not modified",
+    "reviewed_ids": [
+      "MAN-3913"
+    ],
+    "pending_ids": [],
+    "answer_keys_preserved": true,
+    "primary_sources": [
+      {
+        "authority": "Edward V. Lewis, editor; J. D. van Manen and P. van Oossanen",
+        "title": "Principles of Naval Architecture, Volume II — Resistance, Propulsion and Vibration",
+        "edition": "Second Revision (identified in the source inventory as the third edition), 1988",
+        "locator": "Chapter V §§5.1, 5.2 and 5.5; §5.6 consulted to distinguish lateral restriction from separation resistance",
+        "printed_pages": "29–31, 41–42",
+        "pdf_pages": "39–41, 51–52",
+        "library_file_id": "libfile_016a134222c08191acaaf65643ed7673"
+      }
+    ],
+    "scope_note": "Revisão individual da classificação das quatro proposições, resposta única, justificativa e localizadores. ID, gabarito D, taxonomia, tracking, módulo, topic_code e estado canônico de atividade/quarentena preservados."
+  },
+  "questions": [
+    {
+      "id": "MAN-3913",
+      "explanation": "A sequência correta é F–F–V–V, correspondente à alternativa D. I é falsa: a proposição descreve o vento relativo/aparente, definido em Chapter V §5.2 como a soma vetorial das velocidades e direções do vento verdadeiro e do movimento do navio; não define efeito do trim (página impressa 30; PDF p.40). II é falsa: a descrição de arrasto por separação do escoamento corresponde à resistência de separação tratada em §5.1, enquanto restrição lateral é um efeito de água rasa em canal/curso confinado, tratado em §5.6; os conceitos não são equivalentes (pp.29 e 42; PDF pp.39 e 52). III é verdadeira: §5.5 explica que alterações de trim mudam a forma imersa e podem aumentar a resistência de forma/separação em baixa velocidade ou reduzir a resistência de ondas em velocidade mais alta (pp.41–42; PDF pp.51–52). IV é verdadeira: §5.2 estabelece que a resistência do ar depende da velocidade do navio, da área e da forma das obras mortas e, com vento, também da velocidade e direção do vento relativo (pp.29–31; PDF pp.39–41). Portanto, somente III e IV são verdadeiras; a chave D é mantida.",
+      "source": {
+        "locator": "Chapter V — Resistance, §§5.1 (separation resistance), 5.2 (air and wind resistance), 5.5 (trim effects); §5.6 consulted to distinguish shallow-water lateral restriction. Printed pp.29–31 and 41–42 (PDF pp.39–41 and 51–52)."
+      },
+      "provenance": {
+        "method": "individual-source-audit",
+        "audit_method": "individual-source-audit",
+        "source_audit": {
+          "result": "all-four-assertions-source-verified; locator-and-explanation-expanded",
+          "answer_key_changed": false,
+          "original_answer": "D",
+          "revised_answer": "D",
+          "assertions": [
+            "I=false",
+            "II=false",
+            "III=true",
+            "IV=true"
+          ],
+          "evidence_by_assertion": {
+            "I": "Lewis PNA II, Chapter V §5.2, printed p.30 / PDF p.40: apparent/relative wind is vectorial summation of ship and true-wind velocities and directions; this is not trim.",
+            "II": "Lewis PNA II, Chapter V §5.1, printed p.29 / PDF p.39: separation drag follows boundary-layer separation; §5.6, printed p.42 / PDF p.52, treats lateral restriction as shallow-water/channel confinement.",
+            "III": "Lewis PNA II, Chapter V §5.5, printed pp.41–42 / PDF pp.51–52: trim changes with speed and influences form/separation and wave-making resistance.",
+            "IV": "Lewis PNA II, Chapter V §5.2, printed pp.29–31 / PDF pp.39–41: air resistance depends on ship speed, exposed area/shape, and relative wind speed/direction."
+          },
+          "catalog_check": {
+            "status": "matched",
+            "bibliography_id": "pna-v2",
+            "chapter_id": "pna-v2::ch5-s5",
+            "catalog_entry": "Chapter V — Section 5: Other Components of Resistance, catalog page range 37–62; detailed subsection locators recorded in source audit."
+          },
+          "source_identity_note": "Library inventory identifies the 1988 Second Revision as the third edition; question's existing edition label is retained to avoid changing historical bibliographic identity."
+        }
+      }
+    }
+  ]
+}
