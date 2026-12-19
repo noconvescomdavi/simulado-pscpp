@@ -1,0 +1,102 @@
+{
+  "audit": {
+    "audit_id": "PSCPP-MAN-192",
+    "batch": "Manobrabilidade — revisão individual MAN-3914: forças, interação casco-leme, escoamento propulsor e estol",
+    "reviewed_on": "2026-12-19",
+    "baseline_main_sha": "b3db0c3ddda46c7deb87ae239a0ef33f848c8341",
+    "canonical_bank_path": "data/questions/manobrabilidade.json",
+    "canonical_bank_blob_sha": "7d91a960b5901e1595e723d0382ddd3693616a62",
+    "canonical_record_count": 4089,
+    "runtime_source_path": "lib/question-banks-source.js",
+    "restoration_loader_path": "lib/question-restorations.js",
+    "catalog_path": "data/study/bibliography.js",
+    "separate_pscpp_bank": "not modified",
+    "reviewed_ids": [
+      "MAN-3914"
+    ],
+    "pending_ids": [],
+    "answer_keys_preserved": true,
+    "primary_sources": [
+      {
+        "authority": "Edward V. Lewis, editor",
+        "title": "Principles of Naval Architecture, Volume III — Controllability",
+        "edition": "Third edition, Second Revision; first printing November 1989",
+        "locator": "Chapter IX §14.1 (Geometry, Forces, and Moments), §14.2 (Flow Around a Ship's Rudder); §§14.5–14.7 consulted for rudder characteristics, hull influence and fixed/flapped surfaces",
+        "printed_pages": "291–316",
+        "pdf_pages": "300–325",
+        "library_file_id": "libfile_a1e618858e888191ad2c56aa36d4ad01"
+      }
+    ],
+    "scope_note": "Correção editorial individual do stem com preâmbulos repetidos, alternativas e justificativa genérica. Gabarito E, ID, módulo, topic_code, taxonomia, tracking e estado canônico preservados."
+  },
+  "questions": [
+    {
+      "id": "MAN-3914",
+      "question": "Com base em Lewis, Principles of Naval Architecture, Volume III, Chapter IX, Section 14, sobre a hidrodinâmica dos lemes, assinale a alternativa INCORRETA.",
+      "options": [
+        {
+          "key": "A",
+          "text": "À medida que aumenta o ângulo de ataque, a força de sustentação do leme cresce até que a separação do escoamento provoque o estol e limite esse crescimento."
+        },
+        {
+          "key": "B",
+          "text": "A interação entre casco e leme pode alterar a força lateral resultante do conjunto e deslocar o centro de ação em relação ao centro de pressão do leme isolado."
+        },
+        {
+          "key": "C",
+          "text": "O momento de controle produzido pelo leme depende da componente lateral da força e da distância longitudinal entre o centro de pressão e a origem de referência do navio."
+        },
+        {
+          "key": "D",
+          "text": "Quando instalado a ré de um propulsor e aproximadamente alinhado com ele, o leme pode receber escoamento acelerado pela esteira do propulsor."
+        },
+        {
+          "key": "E",
+          "text": "O estol corresponde ao ponto de máxima eficiência garantida do leme, após o qual o aumento do ângulo de ataque continua elevando a sustentação sem redução."
+        }
+      ],
+      "correct_answer": "E",
+      "explanation": "A alternativa E é incorreta. Lewis define estol como uma descontinuidade na curva de sustentação em função do ângulo de ataque: após o ângulo crítico, a sustentação deixa de crescer e começa a diminuir (§14.2, página impressa 293/PDF 302). A afirmação A descreve esse limite. B é compatível com §14.1 (página impressa 292/PDF 301), que explica que a interação casco-leme pode aumentar a força lateral do sistema e deslocar seu centro de ação para vante do centro de pressão do leme isolado. C decorre das equações de força lateral e momento de controle em §14.1 (página impressa 292/PDF 301). D é confirmada em §14.2 (página impressa 295/PDF 304): quando o leme fica a ré e alinhado com o propulsor, a velocidade local do escoamento é aumentada pela esteira propulsora. Assim, E é a única alternativa incompatível com a fonte.",
+      "source": {
+        "author": "LEWIS, Edward V. (ed.)",
+        "title": "Principles of Naval Architecture, Volume III",
+        "edition": "Third edition, Second Revision, 1989",
+        "locator": "Chapter IX §14.1, printed p.292 (PDF p.301); §14.2, printed pp.293 and 295 (PDF pp.302 and 304)."
+      },
+      "provenance": {
+        "method": "individual-source-audit",
+        "audit_method": "individual-source-audit",
+        "source_audit": {
+          "result": "stem-rewritten; all-five-options-source-checked; unique-incorrect-option-E",
+          "answer_key_changed": false,
+          "original_answer": "E",
+          "revised_answer": "E",
+          "evidence_by_option": {
+            "A": "§14.2, printed p.293/PDF p.302: as angle of attack rises, separation expands; at critical stall angle lift growth is discontinuous and lift begins to decrease.",
+            "B": "§14.1, printed p.292/PDF p.301: practical hull-rudder interaction increases total lateral force and moves its center of action forward of the rudder-alone center of pressure.",
+            "C": "§14.1, printed p.292/PDF p.301: equations (121a–b) relate rudder lateral force and control moment to the longitudinal distance from ship origin to rudder center of pressure.",
+            "D": "§14.2, printed p.295/PDF p.304: flow velocity at the rudder is increased by propeller race when the rudder is abaft and nearly in line with a propeller.",
+            "E": "§14.2, printed p.293/PDF p.302: stall is not maximum guaranteed efficiency; lift begins to decrease after the critical stall angle."
+          },
+          "catalog_check": {
+            "status": "matched",
+            "bibliography_id": "pna-v3",
+            "chapter_id": "pna-v3::ch9-s14",
+            "catalog_entry": "Chapter IX — Section 14: Hydrodynamics of Control Surfaces"
+          },
+          "duplicate_check": {
+            "status": "targeted",
+            "compared_with_derived_from": [
+              "MAN-1942",
+              "MAN-1945",
+              "MAN-1994",
+              "MAN-1997",
+              "MAN-2000"
+            ],
+            "note": "The stem was reduced to one direct bibliographic prompt. Full semantic comparison against all 4,089 canonical records remains a separate bank-wide gate."
+          }
+        }
+      }
+    }
+  ]
+}
