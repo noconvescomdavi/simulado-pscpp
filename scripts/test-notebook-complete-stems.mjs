@@ -113,7 +113,7 @@ for (const edit of completeNotebookStemEdits) {
   // Quarantine must be evaluated after the same explicit stem restoration used by the runtime.
   // Raw quoted stems may be flagged as answer leaks even when the reviewed replacement is safe.
   const effectiveRawQuestion = rawQuestion ? restoreCompleteNotebookStem(edit.bank, rawQuestion) : null;
-  const preserveQuarantinedReviewedRestorations = new Set(["manobrabilidade/MAN-3900", "manobrabilidade/MAN-3903", "manobrabilidade/MAN-3906", "manobrabilidade/MAN-3909"]);
+  const preserveQuarantinedReviewedRestorations = new Set(["manobrabilidade/MAN-3900", "manobrabilidade/MAN-3903", "manobrabilidade/MAN-3906", "manobrabilidade/MAN-3909", "manobrabilidade/MAN-3912"]);
   if (preserveQuarantinedReviewedRestorations.has(`${edit.bank}/${edit.id}`)) {
     assert.equal(questionQualityState(rawQuestion).active, false, `Canonical quality quarantine must remain preserved: ${edit.id}`);
     if (edit.id === "MAN-3900") {
@@ -136,6 +136,12 @@ for (const edit of completeNotebookStemEdits) {
       assert.equal(effectiveRawQuestion.correct_answer, "E", "Preserve MAN-3909 answer key");
       assert.match(effectiveRawQuestion.question || "", /prova de toda força a ré/i);
       assert.ok(!question, "MAN-3909 must remain excluded while its canonical quarantine is preserved");
+    }
+    else if (edit.id === "MAN-3912") {
+      assert.equal(questionQualityState(effectiveRawQuestion).active, true, "Reviewed stem repair removes the automatic quoted-stem flag");
+      assert.equal(effectiveRawQuestion.correct_answer, "C", "Preserve MAN-3912 answer key");
+      assert.match(effectiveRawQuestion.question || "", /esteira nominal/i);
+      assert.ok(!question, "MAN-3912 must remain excluded while its canonical quarantine is preserved");
     }
     assert.ok(!question, `Question in preserved canonical quarantine must remain excluded: ${edit.bank}/${edit.id}`);
     quarantinedByBank[edit.bank] = (quarantinedByBank[edit.bank] || 0) + 1;
