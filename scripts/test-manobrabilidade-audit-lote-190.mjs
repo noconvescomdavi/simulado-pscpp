@@ -14,7 +14,7 @@ assert.equal(original.correct_answer, "C");
 assert.equal(authored.correct_answer, original.correct_answer, "gabarito histórico preservado");
 assert.deepEqual(authored.options.map(o => o.key).sort(), ["A","B","C","D","E"]);
 assert.equal(new Set(authored.options.map(o => o.text.trim())).size, 5);
-assert.equal(new Set(authored.question.match(/\b[IV]\)/g) || []).size, 2);
+assert.deepEqual([...authored.question.matchAll(/(?:^|\n)(I|II|III|IV)\)/g)].map(match => match[1]), ["I", "II", "III", "IV"], "as quatro assertivas devem estar presentes uma vez cada");
 for (const phrase of ["I é falsa","II é verdadeira","III é falsa","IV é verdadeira"]) assert.ok(authored.explanation.includes(phrase), phrase);
 assert.match(authored.source.locator, /3\.1/);
 assert.match(authored.source.locator, /3\.3\.1–3\.3\.2/);
