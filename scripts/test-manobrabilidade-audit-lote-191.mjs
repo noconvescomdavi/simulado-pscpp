@@ -20,12 +20,12 @@ assert.deepEqual(authored.options.map(o => o.key), ["A","B","C","D","E"]);
 assert.equal(new Set(authored.options.map(o => o.text.trim())).size, 5);
 assert.match(authored.question, /resistência ao avanço do navio/);
 assert.doesNotMatch(authored.question, /Sobre “efeito do trim”, considere|Sobre “restrição lateral”, considere/);
-assert.match(authored.explanation, /§5\\.5/);
-assert.match(authored.explanation, /§5\\.2/);
+assert.match(authored.explanation, /§5\.5/);
+assert.match(authored.explanation, /§5\.2/);
 assert.equal(authored.provenance.source_audit.answer_key_changed, false);
 assert.deepEqual(authored.provenance.source_audit.assertions, ["I=false","II=false","III=true","IV=true"]);
 assert.match(prior.explanation, /I é falsa/);
-assert.match(prior.source.locator, /§5\\.6/);
+assert.match(prior.source.locator, /§5\.6/);
 
 const book = BIBLIOGRAPHY.manobrabilidade.find(x => x.key === "pna-v2");
 assert.ok(book?.sections.some(x => x.key === "ch5-s5"), "PNA II Chapter V Section 5 ausente do catálogo");
