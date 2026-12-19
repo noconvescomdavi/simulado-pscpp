@@ -20,7 +20,7 @@ assert.match(authored.explanation, /III é verdadeira/);
 assert.match(authored.explanation, /IV é verdadeira/);
 assert.match(authored.source.locator, /§§5\.1 \(separation resistance\), 5\.2 \(air and wind resistance\), 5\.5 \(trim effects\)/);
 assert.match(authored.source.locator, /§5\.6/);
-assert.match(authored.source.locator, /printed pp\.29–31 and 41–42/);
+assert.match(authored.source.locator, /Printed pp\.29–31 and 41–42/i);
 assert.equal(authored.provenance.source_audit.answer_key_changed, false);
 assert.deepEqual(authored.provenance.source_audit.assertions, ["I=false","II=false","III=true","IV=true"]);
 
