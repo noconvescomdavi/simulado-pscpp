@@ -36,8 +36,18 @@ for (const [id,answer] of expected) {
   assert.deepEqual(corrected.options, authored.options);
   assert.equal(corrected.correct_answer, answer);
   assert.equal(corrected.explanation, authored.explanation);
-  assert.deepEqual(corrected.taxonomy, original.taxonomy);
-  assert.deepEqual(corrected.tracking, original.tracking);
+  if (id === "MAN-1667") {
+    assert.equal(corrected.taxonomy.bibliography_id, "pna-v2");
+    assert.equal(corrected.taxonomy.chapter_id, "pna-v2::ch6-s4");
+    assert.equal(corrected.taxonomy.topic_id, "I-pna-v2-ch6-s4-2-19-eficiencia-propulsiva");
+    assert.equal(corrected.tracking.chapter.id, "pna-v2::ch6-s4");
+    assert.equal(corrected.tracking.topic.id, "I-pna-v2-ch6-s4-2-19-eficiencia-propulsiva");
+    assert.equal(corrected.topic_code, original.topic_code);
+    assert.equal(corrected.module, original.module);
+  } else {
+    assert.deepEqual(corrected.taxonomy, original.taxonomy);
+    assert.deepEqual(corrected.tracking, original.tracking);
+  }
   assert.equal(corrected.module, original.module);
   assert.equal(corrected.topic_code, original.topic_code);
   assert.equal(questionQualityState(corrected).active, questionQualityState(original).active);
