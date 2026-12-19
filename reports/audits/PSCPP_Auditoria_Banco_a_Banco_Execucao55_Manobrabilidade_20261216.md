@@ -1,0 +1,57 @@
+# PSCPP_Auditoria_Banco_a_Banco — Execução 55 — Manobrabilidade
+Data: 16/12/2026
+
+## Escopo e reconciliação
+- Repositório: noconvescomdavi/simulado-pscpp.
+- Main observada nas últimas reconciliações do PR #422: b3db0c3ddda46c7deb87ae239a0ef33f848c8341.
+- Banco canônico: data/questions/manobrabilidade.json.
+- Blob SHA confirmado nesta leitura: 7d91a960b5901e1595e723d0382ddd3693616a62.
+- Registros: 4.089 (validation.total = 4.089).
+- Serving/loader/filtros/catálogo: lib/question-banks-source.js; lib/question-restorations.js; lib/question-filters.js; data/study/bibliography.js.
+- Banco separado do Simulado PSCPP não foi lido nem alterado.
+- PR de auditoria ativo: #422, branch audit/manobrabilidade-1634-1643, aberto e sem merge. Head atual do branch após os dois commits documentais desta execução: 2360d8080885ad3b288eb2d62c7c3476c1c52141.
+- PRs concorrentes identificados na busca: #404, #411, #417, #419; requerem reconciliação de sobreposição antes de merge.
+- A busca na Biblioteca pelo prefixo PSCPP_Auditoria_Banco_a_Banco não retornou arquivo. A pasta /PSCPP_Auditoria/Checkpoints contém checkpoints antigos até 02/11/2026, sem nome com o prefixo pedido. Não foi criado nem substituído arquivo na Biblioteca nesta execução.
+
+## Evidência individual nova: comparação do banco canônico
+Foram lidos do JSON canônico os objetos completos disponíveis para os seguintes IDs e comparados enunciado, alternativas, justificativa, gabarito e tracking:
+
+### Grupo de propulsor de passo controlável
+- MAN-1664: gabarito D; tracking PNA Volume II, Chapter VI, Section 10; tópico 2.16. Enunciado: “nota técnica para uma prova de aceitação”. A alternativa D afirma passo variável e controle de empuxo sem necessariamente inverter o sentido de rotação. As cinco alternativas repetem o mesmo cenário. Justificativa repete a proposição correta e usa explicação genérica para os distratores.
+- MAN-1880: gabarito E; mesma proposição correta, mesmo conjunto de distratores essenciais e mesma estrutura de justificativa de MAN-1664; muda apenas o cenário para análise de sensibilidade.
+- MAN-2420: gabarito E; mesma proposição correta e mesmos distratores essenciais; muda apenas o cenário para análise de risco antes de aproximação de cais.
+- MAN-3284: gabarito D; mesma proposição correta e mesmos distratores essenciais; muda apenas o cenário para avaliação de alteração do escoamento relativo ao casco.
+
+Conclusão: redundância pedagógica muito forte entre os quatro registros. Não é duplicidade textual literal, mas a competência avaliada, a resposta substantiva e os distratores são essencialmente os mesmos. Não se propôs exclusão, inativação ou mudança de gabarito. Requer decisão editorial e cotejo da fonte antes de reescrever os itens para objetivos distintos.
+
+### Grupo de interação casco-propulsor
+- MAN-1665: gabarito E; tracking PNA Volume II, Chapter VI, Section 4; tópico 2.17. Enunciado usa “nota técnica para uma prova de aceitação”. A alternativa E descreve o escoamento alterado pelo casco e a ação do propulsor modificando forças no casco. Todas as alternativas repetem o mesmo cenário. Justificativa repete a resposta e é genérica.
+- MAN-1017: gabarito B; mesmo núcleo de resposta e distratores essenciais de MAN-1665, cenário “prova de mar em água livre”.
+- MAN-2205: gabarito E; mesmo núcleo de resposta e distratores essenciais, cenário “procedimento operacional para águas confinadas”.
+- MAN-3285: gabarito E; leitura integral do objeto canônico nesta execução confirmou o mesmo núcleo de resposta e os mesmos distratores essenciais de MAN-1665, com cenário “avaliação de uma alteração no escoamento relativo ao casco”.
+
+Conclusão: redundância pedagógica muito forte entre os quatro registros. Não é duplicidade textual literal. Não se propôs exclusão, inativação ou mudança de gabarito.
+
+## Fonte primária e correção de localizador
+A evidência anterior no PR #422 identifica o PDF da Biblioteca:
+- Lewis, Principles of Naval Architecture, Volume II, Second Revision (terceira edição), primeira impressão novembro de 1988; library_file_id libfile_016a134222c08191acaaf65643ed7673.
+- Chapter VI §10.6, CPP: páginas impressas 230–231; PDF pp.239–240. A paginação impressa não deve ser confundida com o número de página do PDF.
+- Chapter VI §4, Interaction Between Hull and Propeller: páginas impressas 154–161; PDF pp.163–170.
+- A ficha de catálogo usada pelo plano de estudos indica §10 pp.234–248, intervalo que não inclui as páginas impressas 230–231. A faixa do catálogo precisa ser revista com base na bibliografia oficial vigente antes de se afirmar cobertura correta. O checkpoint anterior no PR menciona ajuste proposto no branch; a main permanece sem comprovação dessa atualização.
+- A leitura primária anterior foi textual; não há declaração de inspeção visual completa de figuras/tabelas.
+
+## Situação técnica
+- Nenhum conteúdo de questão foi alterado nesta execução.
+- Nenhum gabarito, ID, topic_id, estado de atividade ou quarentena foi alterado.
+- Nenhum teste local foi executado nesta execução. Os resultados recuperados para SHA e5d54ea indicavam 12 workflows SUCCESS e 2 FAILURE: CI e PSCPP Integral Bank Audit, com falhas globais reportadas em Arte Naval. Após o commit documental 00d3e885ba0bdcf5dd4f77490b082e0eb773e884, 14 workflows foram disparados e estavam IN_PROGRESS na última consulta. 
+- Vercel: o Preview do commit documental 00d3e885 foi solicitado/aberto; não houve confirmação textual final READY nesta execução. Produção continua documentada como READY para a main b3db0c3, sem as alterações do PR.
+- Sem merge, sem deploy de produção das correções, sem acesso de escrita ao Neon.
+- Upload do checkpoint na Biblioteca falhou por library_storage_limit_exceeded; o arquivo está versionado no branch do PR.
+
+## Próximo lote
+1. Comparar os quatro itens de cada família no serving efetivo, inclusive precedência de restaurações e filtros.
+2. Delimitar objetivos de aprendizagem distintos e só então reconstruir enunciados, alternativas e justificativas com localizadores específicos.
+3. Resolver a discrepância do catálogo §10 e validar a referência de MAN-1664.
+4. Executar testes de runtime/filtros e cumulativos; comparar com baseline main.
+5. Recolher checks e Preview do SHA exato mais recente; não fazer merge enquanto os gates obrigatórios estiverem falhando.
+6. Permanecer em Manobrabilidade; NAR e os demais bancos ainda não iniciados.

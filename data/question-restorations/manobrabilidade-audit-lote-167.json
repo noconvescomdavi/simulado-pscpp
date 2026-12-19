@@ -1,0 +1,447 @@
+{
+  "audit": {
+    "audit_id": "PSCPP-MAN-167",
+    "reviewed_on": "2026-12-13",
+    "baseline_main_sha": "b3db0c3ddda46c7deb87ae239a0ef33f848c8341",
+    "canonical_bank_path": "data/questions/manobrabilidade.json",
+    "canonical_bank_blob_sha": "7d91a960b5901e1595e723d0382ddd3693616a62",
+    "canonical_record_count": 4089,
+    "runtime_source_path": "lib/question-banks-source.js",
+    "restoration_loader_path": "lib/question-restorations.js",
+    "separate_pscpp_bank": "not modified",
+    "reviewed_ids": [
+      "MAN-1703",
+      "MAN-1704",
+      "MAN-1705",
+      "MAN-1706"
+    ],
+    "answer_keys_preserved": true,
+    "primary_source": [
+      {
+        "title": "Ship Resistance and Flow",
+        "edition": "1st ed., 2010",
+        "drive_file_id": "13HdSKrNRXnV7T2tuKRleVVt7VTYmY7iZ",
+        "drive_url": "https://drive.google.com/file/d/13HdSKrNRXnV7T2tuKRleVVt7VTYmY7iZ/view",
+        "checked": "Chapter 3 §3.2 p.11; Chapter 4 §4.1.2 pp.13–15; Chapter 5 §5.5 pp.31–34; Chapter 6 §§6.2.1 and 6.3.4 pp.51–57."
+      }
+    ]
+  },
+  "questions": [
+    {
+      "id": "MAN-1703",
+      "question": "Em avanço retilíneo, em água calma e sem restrições, qual descrição corresponde à resistência total do navio na decomposição apresentada por Larsson e Raven?",
+      "options": [
+        {
+          "key": "A",
+          "text": "É somente a parcela de força associada à formação e à propagação das ondas livres."
+        },
+        {
+          "key": "B",
+          "text": "É apenas o atrito tangencial sobre a superfície molhada, sem qualquer contribuição de pressão."
+        },
+        {
+          "key": "C",
+          "text": "É a força longitudinal resultante que se opõe ao avanço; na decomposição adotada, reúne resistência viscosa e resistência de ondas, cada qual subdividida em componentes físicas."
+        },
+        {
+          "key": "D",
+          "text": "É exclusivamente a força aerodinâmica do vento sobre as obras mortas, independentemente do escoamento submerso."
+        },
+        {
+          "key": "E",
+          "text": "É somente a resistência residual de Froude, sem a parcela de atrito da placa equivalente."
+        }
+      ],
+      "correct_answer": "C",
+      "explanation": "Na condição delimitada pelo item, a resistência total é representada pelo coeficiente de força longitudinal resultante. A decomposição moderna separa resistência viscosa — atrito de placa, rugosidade e efeitos de forma — e resistência de ondas — padrão e quebra. O texto também distingue componentes adicionais, como vento, apêndices, águas restritas e mar, que não devem ser confundidas com a decomposição básica em água calma e irrestrita.",
+      "source": {
+        "author": "LARSSON, Lars; RAVEN, Hoyte C.",
+        "title": "Ship Resistance and Flow",
+        "edition": "1st ed., 2010",
+        "locator": "Chapter 4, §4.1.2, printed pp. 13–15",
+        "drive_file_name": "LARSSON C. Ship resistance and flow..pdf",
+        "drive_file_id": "13HdSKrNRXnV7T2tuKRleVVt7VTYmY7iZ",
+        "drive_url": "https://drive.google.com/file/d/13HdSKrNRXnV7T2tuKRleVVt7VTYmY7iZ/view",
+        "printed_page": "13–15"
+      },
+      "tracking": {
+        "subject_slug": "manobrabilidade",
+        "work": {
+          "id": "larsson-resistance",
+          "title": "LARSSON & RAVEN — Ship Resistance and Flow",
+          "author": "LARSSON, Lars; RAVEN, Hoyte C."
+        },
+        "chapter": {
+          "id": "larsson-resistance::ch4",
+          "number": "ch4",
+          "title": "Chapter 4",
+          "label": "Chapter 4"
+        },
+        "section": "Chapter 4, §4.1.2, printed pp. 13–15",
+        "module": "1. Resistência do navio e métodos de obtenção",
+        "topic": {
+          "id": "I-larsson-resistance-ch4-1-1-resistencia-total",
+          "title": "Resistência total"
+        }
+      },
+      "provenance": {
+        "method": "individual-source-audit",
+        "source_audit": {
+          "audit_id": "PSCPP-MAN-167",
+          "reviewed_on": "2026-12-13",
+          "baseline_main_sha": "b3db0c3ddda46c7deb87ae239a0ef33f848c8341",
+          "canonical_bank_path": "data/questions/manobrabilidade.json",
+          "canonical_bank_blob_sha": "7d91a960b5901e1595e723d0382ddd3693616a62",
+          "primary_source": {
+            "title": "Ship Resistance and Flow",
+            "author": "Lars Larsson; Hoyte C. Raven",
+            "edition": "1st ed., 2010",
+            "locator": "Chapter 4, §4.1.2, printed pp. 13–15",
+            "drive_file_id": "13HdSKrNRXnV7T2tuKRleVVt7VTYmY7iZ",
+            "url": "https://drive.google.com/file/d/13HdSKrNRXnV7T2tuKRleVVt7VTYmY7iZ/view"
+          },
+          "fields_reviewed": [
+            "enunciado",
+            "alternativas A–E",
+            "gabarito",
+            "justificativa",
+            "obra",
+            "edição",
+            "capítulo",
+            "seção",
+            "página impressa",
+            "taxonomia",
+            "tracking.section",
+            "camada servida",
+            "resposta única",
+            "duplicidade exata"
+          ],
+          "source_evidence": "PDF primário Chapter 4 §4.1.2, pp.13–15: total resistance coefficient and decomposition into flat-plate friction, roughness, form effects, wave-pattern and wave-breaking resistance.",
+          "answer_key_before": "C",
+          "answer_key_after": "C",
+          "answer_key_changed": false,
+          "result": "reviewed-and-editorially-corrected",
+          "review_note": "Enunciado e cinco alternativas reconstruídos; chave, identidade canônica, módulo, topic_code, tópico e estado de atividade preservados."
+        }
+      },
+      "editorial_review": {
+        "complete_stem_restored": true,
+        "complete_stem_version": "notebook-complete-stems-v1",
+        "reviewed_on": "2026-12-13",
+        "note": "Reescrita individual com cotejo direto da fonte primária Larsson & Raven, 1st ed., 2010."
+      }
+    },
+    {
+      "id": "MAN-1704",
+      "question": "Na decomposição da resistência viscosa do casco, qual mecanismo caracteriza a parcela friccional?",
+      "options": [
+        {
+          "key": "A",
+          "text": "A energia transportada pelo sistema de ondas livres gerado pelo navio."
+        },
+        {
+          "key": "B",
+          "text": "O desequilíbrio de pressão entre as regiões de proa e popa causado pelo efeito de forma viscoso."
+        },
+        {
+          "key": "C",
+          "text": "A força de arrasto do ar sobre a área frontal das obras mortas."
+        },
+        {
+          "key": "D",
+          "text": "As tensões de cisalhamento viscosas tangenciais que atuam ao longo da superfície molhada do casco."
+        },
+        {
+          "key": "E",
+          "text": "A resultante da pressão hidrostática que equilibra o peso do fluido em repouso."
+        }
+      ],
+      "correct_answer": "D",
+      "explanation": "A resistência friccional decorre das tensões tangenciais na interface casco–água. Larsson e Raven relacionam o cisalhamento à viscosidade e ao gradiente normal de velocidade na camada limite; a resistência de placa plana equivalente é a referência histórica para estimar a parcela de atrito. O efeito de forma sobre a pressão é outra componente viscosa e não deve ser confundido com atrito.",
+      "source": {
+        "author": "LARSSON, Lars; RAVEN, Hoyte C.",
+        "title": "Ship Resistance and Flow",
+        "edition": "1st ed., 2010",
+        "locator": "Chapter 6, §§6.2.1 and 6.3.4, printed pp. 51–57",
+        "drive_file_name": "LARSSON C. Ship resistance and flow..pdf",
+        "drive_file_id": "13HdSKrNRXnV7T2tuKRleVVt7VTYmY7iZ",
+        "drive_url": "https://drive.google.com/file/d/13HdSKrNRXnV7T2tuKRleVVt7VTYmY7iZ/view",
+        "printed_page": "51–57"
+      },
+      "tracking": {
+        "subject_slug": "manobrabilidade",
+        "work": {
+          "id": "larsson-resistance",
+          "title": "LARSSON & RAVEN — Ship Resistance and Flow",
+          "author": "LARSSON, Lars; RAVEN, Hoyte C."
+        },
+        "chapter": {
+          "id": "larsson-resistance::ch6",
+          "number": "ch6",
+          "title": "Chapter 6",
+          "label": "Chapter 6"
+        },
+        "section": "Chapter 6, §§6.2.1 and 6.3.4, printed pp. 51–57",
+        "module": "1. Resistência do navio e métodos de obtenção",
+        "topic": {
+          "id": "I-larsson-resistance-ch6-1-2-resistencia-friccional",
+          "title": "Resistência friccional"
+        }
+      },
+      "provenance": {
+        "method": "individual-source-audit",
+        "source_audit": {
+          "audit_id": "PSCPP-MAN-167",
+          "reviewed_on": "2026-12-13",
+          "baseline_main_sha": "b3db0c3ddda46c7deb87ae239a0ef33f848c8341",
+          "canonical_bank_path": "data/questions/manobrabilidade.json",
+          "canonical_bank_blob_sha": "7d91a960b5901e1595e723d0382ddd3693616a62",
+          "primary_source": {
+            "title": "Ship Resistance and Flow",
+            "author": "Lars Larsson; Hoyte C. Raven",
+            "edition": "1st ed., 2010",
+            "locator": "Chapter 6, §§6.2.1 and 6.3.4, printed pp. 51–57",
+            "drive_file_id": "13HdSKrNRXnV7T2tuKRleVVt7VTYmY7iZ",
+            "url": "https://drive.google.com/file/d/13HdSKrNRXnV7T2tuKRleVVt7VTYmY7iZ/view"
+          },
+          "fields_reviewed": [
+            "enunciado",
+            "alternativas A–E",
+            "gabarito",
+            "justificativa",
+            "obra",
+            "edição",
+            "capítulo",
+            "seção",
+            "página impressa",
+            "taxonomia",
+            "tracking.section",
+            "camada servida",
+            "resposta única",
+            "duplicidade exata"
+          ],
+          "source_evidence": "PDF primário Chapter 6 §6.2.1, pp.51–52, and §6.3.4, pp.56–57: no-slip boundary layer, viscous shear, flat-plate friction and friction-resistance relations.",
+          "answer_key_before": "D",
+          "answer_key_after": "D",
+          "answer_key_changed": false,
+          "result": "reviewed-and-editorially-corrected",
+          "review_note": "Enunciado e cinco alternativas reconstruídos; chave, identidade canônica, módulo, topic_code, tópico e estado de atividade preservados."
+        }
+      },
+      "editorial_review": {
+        "complete_stem_restored": true,
+        "complete_stem_version": "notebook-complete-stems-v1",
+        "reviewed_on": "2026-12-13",
+        "note": "Reescrita individual com cotejo direto da fonte primária Larsson & Raven, 1st ed., 2010."
+      }
+    },
+    {
+      "id": "MAN-1705",
+      "question": "Para um navio que se desloca próximo à superfície livre, qual fenômeno físico está associado à resistência de ondas?",
+      "options": [
+        {
+          "key": "A",
+          "text": "O cisalhamento viscoso tangencial distribuído sobre a superfície molhada."
+        },
+        {
+          "key": "B",
+          "text": "O desequilíbrio de pressão no casco causado pela camada limite, mesmo sem superfície livre."
+        },
+        {
+          "key": "C",
+          "text": "A força aerodinâmica produzida pelo vento relativo sobre a superestrutura."
+        },
+        {
+          "key": "D",
+          "text": "A dissipação por quebra de ondas exclusivamente, excluindo a energia das ondas que se propagam para longe do casco."
+        },
+        {
+          "key": "E",
+          "text": "A força longitudinal ligada à geração do sistema de ondas; o trabalho realizado contra ela fornece a energia transportada pelas ondas radiadas."
+        }
+      ],
+      "correct_answer": "E",
+      "explanation": "A resistência de ondas é a força longitudinal resultante da distribuição de pressão no casco quando há geração de um padrão de ondas na superfície livre. Em regime permanente, a potência associada a essa força corresponde ao fluxo de energia transportado pelo sistema de ondas. A parcela de quebra é distinguida da resistência de padrão de ondas; não se deve reduzir toda a resistência de ondas apenas à quebra.",
+      "source": {
+        "author": "LARSSON, Lars; RAVEN, Hoyte C.",
+        "title": "Ship Resistance and Flow",
+        "edition": "1st ed., 2010",
+        "locator": "Chapter 5, §5.5, printed pp. 31–34",
+        "drive_file_name": "LARSSON C. Ship resistance and flow..pdf",
+        "drive_file_id": "13HdSKrNRXnV7T2tuKRleVVt7VTYmY7iZ",
+        "drive_url": "https://drive.google.com/file/d/13HdSKrNRXnV7T2tuKRleVVt7VTYmY7iZ/view",
+        "printed_page": "31–34"
+      },
+      "tracking": {
+        "subject_slug": "manobrabilidade",
+        "work": {
+          "id": "larsson-resistance",
+          "title": "LARSSON & RAVEN — Ship Resistance and Flow",
+          "author": "LARSSON, Lars; RAVEN, Hoyte C."
+        },
+        "chapter": {
+          "id": "larsson-resistance::ch5",
+          "number": "ch5",
+          "title": "Chapter 5",
+          "label": "Chapter 5"
+        },
+        "section": "Chapter 5, §5.5, printed pp. 31–34",
+        "module": "1. Resistência do navio e métodos de obtenção",
+        "topic": {
+          "id": "I-larsson-resistance-ch5-1-3-resistencia-de-ondas",
+          "title": "Resistência de ondas"
+        }
+      },
+      "provenance": {
+        "method": "individual-source-audit",
+        "source_audit": {
+          "audit_id": "PSCPP-MAN-167",
+          "reviewed_on": "2026-12-13",
+          "baseline_main_sha": "b3db0c3ddda46c7deb87ae239a0ef33f848c8341",
+          "canonical_bank_path": "data/questions/manobrabilidade.json",
+          "canonical_bank_blob_sha": "7d91a960b5901e1595e723d0382ddd3693616a62",
+          "primary_source": {
+            "title": "Ship Resistance and Flow",
+            "author": "Lars Larsson; Hoyte C. Raven",
+            "edition": "1st ed., 2010",
+            "locator": "Chapter 5, §5.5, printed pp. 31–34",
+            "drive_file_id": "13HdSKrNRXnV7T2tuKRleVVt7VTYmY7iZ",
+            "url": "https://drive.google.com/file/d/13HdSKrNRXnV7T2tuKRleVVt7VTYmY7iZ/view"
+          },
+          "fields_reviewed": [
+            "enunciado",
+            "alternativas A–E",
+            "gabarito",
+            "justificativa",
+            "obra",
+            "edição",
+            "capítulo",
+            "seção",
+            "página impressa",
+            "taxonomia",
+            "tracking.section",
+            "camada servida",
+            "resposta única",
+            "duplicidade exata"
+          ],
+          "source_evidence": "PDF primário Chapter 5 §5.5, pp.31–34: wave-making resistance as resultant longitudinal pressure force; work against it supplies energy flux in the radiated wave system.",
+          "answer_key_before": "E",
+          "answer_key_after": "E",
+          "answer_key_changed": false,
+          "result": "reviewed-and-editorially-corrected",
+          "review_note": "Enunciado e cinco alternativas reconstruídos; chave, identidade canônica, módulo, topic_code, tópico e estado de atividade preservados."
+        }
+      },
+      "editorial_review": {
+        "complete_stem_restored": true,
+        "complete_stem_version": "notebook-complete-stems-v1",
+        "reviewed_on": "2026-12-13",
+        "note": "Reescrita individual com cotejo direto da fonte primária Larsson & Raven, 1st ed., 2010."
+      }
+    },
+    {
+      "id": "MAN-1706",
+      "question": "Na análise de semelhança entre modelo e navio, o que representa o número de Reynolds?",
+      "options": [
+        {
+          "key": "A",
+          "text": "O parâmetro adimensional Rn = UL/ν, que relaciona efeitos de inércia e viscosidade e governa a semelhança dos efeitos viscosos."
+        },
+        {
+          "key": "B",
+          "text": "Uma razão independente do comprimento característico, usada apenas para comparar calado e profundidade."
+        },
+        {
+          "key": "C",
+          "text": "O parâmetro que substitui o número de Froude na reprodução dos efeitos gravitacionais e do padrão de ondas."
+        },
+        {
+          "key": "D",
+          "text": "A medida direta da potência transmitida pelo eixo propulsor ao hélice."
+        },
+        {
+          "key": "E",
+          "text": "A razão entre o deslocamento volumétrico do modelo e o deslocamento do navio em escala real."
+        }
+      ],
+      "correct_answer": "A",
+      "explanation": "Larsson e Raven definem Rn = UL/ν, com U como velocidade de referência, L como comprimento característico e ν como viscosidade cinemática. O número compara efeitos inerciais e viscosos nas equações adimensionais; não substitui Froude, que caracteriza a importância relativa da gravidade na condição de superfície livre.",
+      "source": {
+        "author": "LARSSON, Lars; RAVEN, Hoyte C.",
+        "title": "Ship Resistance and Flow",
+        "edition": "1st ed., 2010",
+        "locator": "Chapter 3, §3.2, printed p. 11, eq. (3.11)",
+        "drive_file_name": "LARSSON C. Ship resistance and flow..pdf",
+        "drive_file_id": "13HdSKrNRXnV7T2tuKRleVVt7VTYmY7iZ",
+        "drive_url": "https://drive.google.com/file/d/13HdSKrNRXnV7T2tuKRleVVt7VTYmY7iZ/view",
+        "printed_page": "11"
+      },
+      "tracking": {
+        "subject_slug": "manobrabilidade",
+        "work": {
+          "id": "larsson-resistance",
+          "title": "LARSSON & RAVEN — Ship Resistance and Flow",
+          "author": "LARSSON, Lars; RAVEN, Hoyte C."
+        },
+        "chapter": {
+          "id": "larsson-resistance::ch3",
+          "number": "ch3",
+          "title": "Chapter 3",
+          "label": "Chapter 3"
+        },
+        "section": "Chapter 3, §3.2, printed p. 11, eq. (3.11)",
+        "module": "1. Resistência do navio e métodos de obtenção",
+        "topic": {
+          "id": "I-larsson-resistance-ch3-1-4-numero-de-reynolds",
+          "title": "Número de Reynolds"
+        }
+      },
+      "provenance": {
+        "method": "individual-source-audit",
+        "source_audit": {
+          "audit_id": "PSCPP-MAN-167",
+          "reviewed_on": "2026-12-13",
+          "baseline_main_sha": "b3db0c3ddda46c7deb87ae239a0ef33f848c8341",
+          "canonical_bank_path": "data/questions/manobrabilidade.json",
+          "canonical_bank_blob_sha": "7d91a960b5901e1595e723d0382ddd3693616a62",
+          "primary_source": {
+            "title": "Ship Resistance and Flow",
+            "author": "Lars Larsson; Hoyte C. Raven",
+            "edition": "1st ed., 2010",
+            "locator": "Chapter 3, §3.2, printed p. 11, eq. (3.11)",
+            "drive_file_id": "13HdSKrNRXnV7T2tuKRleVVt7VTYmY7iZ",
+            "url": "https://drive.google.com/file/d/13HdSKrNRXnV7T2tuKRleVVt7VTYmY7iZ/view"
+          },
+          "fields_reviewed": [
+            "enunciado",
+            "alternativas A–E",
+            "gabarito",
+            "justificativa",
+            "obra",
+            "edição",
+            "capítulo",
+            "seção",
+            "página impressa",
+            "taxonomia",
+            "tracking.section",
+            "camada servida",
+            "resposta única",
+            "duplicidade exata"
+          ],
+          "source_evidence": "PDF primário Chapter 3 §3.2, p.11, eq. (3.11): Rn=UL/ν appears as the inertial/viscous similarity parameter.",
+          "answer_key_before": "A",
+          "answer_key_after": "A",
+          "answer_key_changed": false,
+          "result": "reviewed-and-editorially-corrected",
+          "review_note": "Enunciado e cinco alternativas reconstruídos; chave, identidade canônica, módulo, topic_code, tópico e estado de atividade preservados."
+        }
+      },
+      "editorial_review": {
+        "complete_stem_restored": true,
+        "complete_stem_version": "notebook-complete-stems-v1",
+        "reviewed_on": "2026-12-13",
+        "note": "Reescrita individual com cotejo direto da fonte primária Larsson & Raven, 1st ed., 2010."
+      }
+    }
+  ]
+}

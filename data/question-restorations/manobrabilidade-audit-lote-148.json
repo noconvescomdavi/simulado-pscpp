@@ -1,0 +1,1182 @@
+{
+  "audit": {
+    "audit_id": "PSCPP-MAN-148",
+    "reviewed_on": "2026-12-11",
+    "baseline_main_sha": "b3db0c3ddda46c7deb87ae239a0ef33f848c8341",
+    "canonical_bank_path": "data/questions/manobrabilidade.json",
+    "canonical_bank_blob_sha": "7d91a960b5901e1595e723d0382ddd3693616a62",
+    "canonical_record_count": 4089,
+    "runtime_source_path": "lib/question-banks-source.js",
+    "restoration_loader_path": "lib/question-restorations.js",
+    "separate_pscpp_bank": "not modified",
+    "reviewed_ids": [
+      "MAN-1717",
+      "MAN-1718",
+      "MAN-1719",
+      "MAN-1720",
+      "MAN-1721",
+      "MAN-1722",
+      "MAN-1723",
+      "MAN-1724",
+      "MAN-1725",
+      "MAN-1726"
+    ],
+    "answer_keys_preserved": true,
+    "primary_sources": [
+      {
+        "title": "Principles of Naval Architecture, Volume II",
+        "edition": "Second Revision, 1988",
+        "library_file_id": "libfile_016a134222c08191acaaf65643ed7673",
+        "checked": "Chapter VI §§2.3–2.4, 4.1, 4.5, 7.1, 10.6–10.7; printed pp. 133–134, 154–161, 172–173, 230–233."
+      },
+      {
+        "title": "Principles of Naval Architecture, Volume III",
+        "edition": "Second Revision, first printing November 1989",
+        "library_file_id": "libfile_a1e618858e888191ad2c56aa36d4ad01",
+        "checked": "Chapter IX §§14.1–14.2; printed pp. 291–294."
+      }
+    ]
+  },
+  "questions": [
+    {
+      "id": "MAN-1717",
+      "subject": "Manobrabilidade do Navio",
+      "module": "2. Propulsão do navio e propulsores",
+      "topic_code": "2.15",
+      "topic": "Cavitação",
+      "difficulty": "Fácil",
+      "style": "Conceitual",
+      "question": "Qual condição física caracteriza o início da cavitação em uma seção de pá de propulsor?",
+      "options": [
+        {
+          "key": "A",
+          "text": "A pressão local aumenta acima da pressão ambiente e elimina a formação de bolhas."
+        },
+        {
+          "key": "B",
+          "text": "A pressão local cai até a faixa da pressão de vapor do líquido, permitindo a formação de cavidades."
+        },
+        {
+          "key": "C",
+          "text": "O propulsor reduz a rotação a zero e a água deixa de escoar."
+        },
+        {
+          "key": "D",
+          "text": "A velocidade do navio passa a ser igual ao passo geométrico da hélice."
+        },
+        {
+          "key": "E",
+          "text": "A esteira viscosa se torna uniforme e passa a produzir empuxo adicional."
+        }
+      ],
+      "correct_answer": "B",
+      "explanation": "Lewis descreve cavitação como a formação de cavidades quando a pressão local cai suficientemente em relação à pressão de vapor. Em propulsores, o fenômeno pode provocar ruído, vibração, erosão das pás e perda de empuxo/desempenho. A cavitação não é uma consequência normal da esteira viscosa.",
+      "source": {
+        "author": "LEWIS, Edward V.",
+        "title": "Principles of Naval Architecture, Volume II",
+        "edition": "Second Revision, 1988",
+        "locator": "Chapter VI, §7.1 — The Nature of Cavitation, printed pp. 172–173 (PDF pp. 181–182)",
+        "library_file_id": "libfile_016a134222c08191acaaf65643ed7673"
+      },
+      "tags": [
+        "2. Propulsão do navio e propulsores",
+        "Cavitação",
+        "manobrabilidade",
+        "pna-v2",
+        "pna-v2::ch6-s7",
+        "cavitacao"
+      ],
+      "taxonomy": {
+        "subject_id": "I",
+        "subject_slug": "manobrabilidade",
+        "bibliography_id": "pna-v2",
+        "chapter_id": "pna-v2::ch6-s7",
+        "topic_id": "I-pna-v2-ch6-s7-2-15-cavitacao",
+        "subtopic_id": null
+      },
+      "tracking": {
+        "subject_slug": "manobrabilidade",
+        "work": {
+          "id": "pna-v2",
+          "title": "LEWIS — Principles of Naval Architecture, Volume II",
+          "author": "LEWIS, Edward V."
+        },
+        "chapter": {
+          "id": "pna-v2::ch6-s7",
+          "number": "s7",
+          "title": "Chapter VI – Propulsion — Section 7: Cavitation",
+          "label": "Chapter VI – Propulsion — Section 7: Cavitation"
+        },
+        "section": "Chapter VI, §7.1 — The Nature of Cavitation, printed pp. 172–173 (PDF pp. 181–182)",
+        "module": "2. Propulsão do navio e propulsores",
+        "topic": {
+          "id": "I-pna-v2-ch6-s7-2-15-cavitacao",
+          "title": "Cavitação"
+        }
+      },
+      "provenance": {
+        "method": "individual-source-audit",
+        "source_audit": {
+          "audit_id": "PSCPP-MAN-148",
+          "reviewed_on": "2026-12-11",
+          "baseline_main_sha": "b3db0c3ddda46c7deb87ae239a0ef33f848c8341",
+          "canonical_bank_path": "data/questions/manobrabilidade.json",
+          "canonical_bank_blob_sha": "7d91a960b5901e1595e723d0382ddd3693616a62",
+          "primary_source": {
+            "title": "Principles of Naval Architecture, Volume II",
+            "author": "LEWIS, Edward V.",
+            "edition": "Second Revision, 1988",
+            "locator": "Chapter VI, §7.1 — The Nature of Cavitation, printed pp. 172–173 (PDF pp. 181–182)",
+            "library_file_id": "libfile_016a134222c08191acaaf65643ed7673"
+          },
+          "fields_reviewed": [
+            "enunciado",
+            "alternativas A–E",
+            "gabarito",
+            "justificativa",
+            "obra",
+            "edição",
+            "capítulo",
+            "seção",
+            "taxonomia",
+            "tracking.section",
+            "resposta única",
+            "conteúdo servido"
+          ],
+          "source_evidence": "§7.1 descreve a queda de pressão local até a pressão de vapor e os efeitos observáveis de ruído, vibração, erosão e perda de empuxo.",
+          "answer_key_before": "B",
+          "answer_key_after": "B",
+          "answer_key_changed": false,
+          "result": "editorially-reconstructed-source-reviewed",
+          "review_note": "Revisão individual cotejada no PDF primário da Biblioteca. ID, gabarito, módulo, topic_code e estado de atividade preservados; homologação final depende dos testes runtime/filtros."
+        }
+      }
+    },
+    {
+      "id": "MAN-1718",
+      "subject": "Manobrabilidade do Navio",
+      "module": "2. Propulsão do navio e propulsores",
+      "topic_code": "2.16",
+      "topic": "Propulsor de passo controlável",
+      "difficulty": "Médio",
+      "style": "Conceitual",
+      "question": "Qual característica define um propulsor de passo controlável (CPP) conforme Lewis?",
+      "options": [
+        {
+          "key": "A",
+          "text": "As pás são solidárias ao cubo e não podem mudar de orientação durante a operação."
+        },
+        {
+          "key": "B",
+          "text": "O passo é alterado somente pela inversão do sentido de rotação do eixo."
+        },
+        {
+          "key": "C",
+          "text": "As pás são montadas individualmente no cubo e seu passo pode ser alterado, inclusive invertido, enquanto o propulsor está girando."
+        },
+        {
+          "key": "D",
+          "text": "O passo varia automaticamente apenas com a profundidade de imersão, sem mecanismo no cubo."
+        },
+        {
+          "key": "E",
+          "text": "O sistema impede a produção de empuxo a ré."
+        }
+      ],
+      "correct_answer": "C",
+      "explanation": "Lewis define o CPP como um propulsor cujas pás são montadas separadamente no cubo, cada uma em seu eixo, permitindo alterar e até inverter o passo durante o funcionamento por um mecanismo interno. Assim, o empuxo pode ser controlado sem necessariamente inverter a rotação do eixo.",
+      "source": {
+        "author": "LEWIS, Edward V.",
+        "title": "Principles of Naval Architecture, Volume II",
+        "edition": "Second Revision, 1988",
+        "locator": "Chapter VI, §10.6 — Controllable-Pitch Propellers, printed pp. 230–231 (PDF pp. 239–240)",
+        "library_file_id": "libfile_016a134222c08191acaaf65643ed7673"
+      },
+      "tags": [
+        "2. Propulsão do navio e propulsores",
+        "Propulsor de passo controlável",
+        "manobrabilidade",
+        "pna-v2",
+        "pna-v2::ch6-s10",
+        "propulsor-de-passo-controlavel"
+      ],
+      "taxonomy": {
+        "subject_id": "I",
+        "subject_slug": "manobrabilidade",
+        "bibliography_id": "pna-v2",
+        "chapter_id": "pna-v2::ch6-s10",
+        "topic_id": "I-pna-v2-ch6-s10-2-16-propulsor-de-passo-controlavel",
+        "subtopic_id": null
+      },
+      "tracking": {
+        "subject_slug": "manobrabilidade",
+        "work": {
+          "id": "pna-v2",
+          "title": "LEWIS — Principles of Naval Architecture, Volume II",
+          "author": "LEWIS, Edward V."
+        },
+        "chapter": {
+          "id": "pna-v2::ch6-s10",
+          "number": "s10",
+          "title": "Chapter VI – Propulsion — Section 10: Other propulsion devices",
+          "label": "Chapter VI – Propulsion — Section 10: Other propulsion devices"
+        },
+        "section": "Chapter VI, §10.6 — Controllable-Pitch Propellers, printed pp. 230–231 (PDF pp. 239–240)",
+        "module": "2. Propulsão do navio e propulsores",
+        "topic": {
+          "id": "I-pna-v2-ch6-s10-2-16-propulsor-de-passo-controlavel",
+          "title": "Propulsor de passo controlável"
+        }
+      },
+      "provenance": {
+        "method": "individual-source-audit",
+        "source_audit": {
+          "audit_id": "PSCPP-MAN-148",
+          "reviewed_on": "2026-12-11",
+          "baseline_main_sha": "b3db0c3ddda46c7deb87ae239a0ef33f848c8341",
+          "canonical_bank_path": "data/questions/manobrabilidade.json",
+          "canonical_bank_blob_sha": "7d91a960b5901e1595e723d0382ddd3693616a62",
+          "primary_source": {
+            "title": "Principles of Naval Architecture, Volume II",
+            "author": "LEWIS, Edward V.",
+            "edition": "Second Revision, 1988",
+            "locator": "Chapter VI, §10.6 — Controllable-Pitch Propellers, printed pp. 230–231 (PDF pp. 239–240)",
+            "library_file_id": "libfile_016a134222c08191acaaf65643ed7673"
+          },
+          "fields_reviewed": [
+            "enunciado",
+            "alternativas A–E",
+            "gabarito",
+            "justificativa",
+            "obra",
+            "edição",
+            "capítulo",
+            "seção",
+            "taxonomia",
+            "tracking.section",
+            "resposta única",
+            "conteúdo servido"
+          ],
+          "source_evidence": "§10.6 define pás montadas separadamente no cubo e passo alterável/invertível durante a rotação por mecanismo interno.",
+          "answer_key_before": "C",
+          "answer_key_after": "C",
+          "answer_key_changed": false,
+          "result": "editorially-reconstructed-source-reviewed",
+          "review_note": "Revisão individual cotejada no PDF primário da Biblioteca. ID, gabarito, módulo, topic_code e estado de atividade preservados; homologação final depende dos testes runtime/filtros."
+        }
+      }
+    },
+    {
+      "id": "MAN-1719",
+      "subject": "Manobrabilidade do Navio",
+      "module": "2. Propulsão do navio e propulsores",
+      "topic_code": "2.17",
+      "topic": "Interação casco-propulsor",
+      "difficulty": "Médio",
+      "style": "Conceitual",
+      "question": "O que caracteriza a interação entre casco e propulsor quando a hélice está instalada atrás do navio?",
+      "options": [
+        {
+          "key": "A",
+          "text": "O propulsor trabalha sempre em água não perturbada, sem influência do casco."
+        },
+        {
+          "key": "B",
+          "text": "A interação ocorre apenas em navios de dois eixos e não altera a potência requerida."
+        },
+        {
+          "key": "C",
+          "text": "O casco altera somente a pressão atmosférica ao redor da hélice, sem modificar o escoamento de entrada."
+        },
+        {
+          "key": "D",
+          "text": "O propulsor recebe um escoamento modificado pela esteira do casco e sua ação também altera o campo de pressão/velocidade na região de popa, influenciando a resistência e o desempenho."
+        },
+        {
+          "key": "E",
+          "text": "A interação é exclusivamente aerodinâmica e pode ser desprezada em água."
+        }
+      ],
+      "correct_answer": "D",
+      "explanation": "Lewis contrasta o propulsor em água aberta com o propulsor instalado atrás do casco. Nesse caso, a hélice recebe água já perturbada pela passagem do navio, com velocidade de avanço diferente da velocidade do navio; a aceleração e a redução de pressão associadas ao empuxo também modificam as forças na região de popa e podem aumentar a resistência efetiva.",
+      "source": {
+        "author": "LEWIS, Edward V.",
+        "title": "Principles of Naval Architecture, Volume II",
+        "edition": "Second Revision, 1988",
+        "locator": "Chapter VI, §4.1 — General, printed pp. 154–155 (PDF pp. 163–164)",
+        "library_file_id": "libfile_016a134222c08191acaaf65643ed7673"
+      },
+      "tags": [
+        "2. Propulsão do navio e propulsores",
+        "Interação casco-propulsor",
+        "manobrabilidade",
+        "pna-v2",
+        "pna-v2::ch6-s4",
+        "interacao-casco-propulsor"
+      ],
+      "taxonomy": {
+        "subject_id": "I",
+        "subject_slug": "manobrabilidade",
+        "bibliography_id": "pna-v2",
+        "chapter_id": "pna-v2::ch6-s4",
+        "topic_id": "I-pna-v2-ch6-s4-2-17-interacao-casco-propulsor",
+        "subtopic_id": null
+      },
+      "tracking": {
+        "subject_slug": "manobrabilidade",
+        "work": {
+          "id": "pna-v2",
+          "title": "LEWIS — Principles of Naval Architecture, Volume II",
+          "author": "LEWIS, Edward V."
+        },
+        "chapter": {
+          "id": "pna-v2::ch6-s4",
+          "number": "s4",
+          "title": "Chapter VI – Propulsion — Section 4: Interaction between Hull and Propeller",
+          "label": "Chapter VI – Propulsion — Section 4: Interaction between Hull and Propeller"
+        },
+        "section": "Chapter VI, §4.1 — General, printed pp. 154–155 (PDF pp. 163–164)",
+        "module": "2. Propulsão do navio e propulsores",
+        "topic": {
+          "id": "I-pna-v2-ch6-s4-2-17-interacao-casco-propulsor",
+          "title": "Interação casco-propulsor"
+        }
+      },
+      "provenance": {
+        "method": "individual-source-audit",
+        "source_audit": {
+          "audit_id": "PSCPP-MAN-148",
+          "reviewed_on": "2026-12-11",
+          "baseline_main_sha": "b3db0c3ddda46c7deb87ae239a0ef33f848c8341",
+          "canonical_bank_path": "data/questions/manobrabilidade.json",
+          "canonical_bank_blob_sha": "7d91a960b5901e1595e723d0382ddd3693616a62",
+          "primary_source": {
+            "title": "Principles of Naval Architecture, Volume II",
+            "author": "LEWIS, Edward V.",
+            "edition": "Second Revision, 1988",
+            "locator": "Chapter VI, §4.1 — General, printed pp. 154–155 (PDF pp. 163–164)",
+            "library_file_id": "libfile_016a134222c08191acaaf65643ed7673"
+          },
+          "fields_reviewed": [
+            "enunciado",
+            "alternativas A–E",
+            "gabarito",
+            "justificativa",
+            "obra",
+            "edição",
+            "capítulo",
+            "seção",
+            "taxonomia",
+            "tracking.section",
+            "resposta única",
+            "conteúdo servido"
+          ],
+          "source_evidence": "§4.1 afirma que o propulsor instalado trabalha em água perturbada pelo casco (esteira), com velocidade de avanço inferior à velocidade do navio, e que a ação da hélice altera pressão/velocidade junto à popa, aumentando a resistência.",
+          "answer_key_before": "D",
+          "answer_key_after": "D",
+          "answer_key_changed": false,
+          "result": "editorially-reconstructed-source-reviewed",
+          "review_note": "Revisão individual cotejada no PDF primário da Biblioteca. ID, gabarito, módulo, topic_code e estado de atividade preservados; homologação final depende dos testes runtime/filtros."
+        }
+      }
+    },
+    {
+      "id": "MAN-1720",
+      "subject": "Manobrabilidade do Navio",
+      "module": "2. Propulsão do navio e propulsores",
+      "topic_code": "2.18",
+      "topic": "Dedução de empuxo",
+      "difficulty": "Difícil",
+      "style": "Conceitual",
+      "question": "Na análise de autopropulsão, o que expressa a fração de dedução de empuxo?",
+      "options": [
+        {
+          "key": "A",
+          "text": "A relação entre o passo geométrico e o diâmetro da hélice."
+        },
+        {
+          "key": "B",
+          "text": "A parcela da potência do motor perdida exclusivamente na transmissão mecânica."
+        },
+        {
+          "key": "C",
+          "text": "A diferença entre rotação nominal e rotação de serviço do propulsor."
+        },
+        {
+          "key": "D",
+          "text": "A fração da resistência de ondas em relação à resistência friccional do casco."
+        },
+        {
+          "key": "E",
+          "text": "A diferença relativa entre o empuxo requerido na condição de autopropulsão e a resistência medida com o casco rebocado, associada à interação casco-propulsor."
+        }
+      ],
+      "correct_answer": "E",
+      "explanation": "A dedução de empuxo quantifica a diferença entre o empuxo necessário para autopropulsar o modelo/navio e a resistência do casco rebocado na mesma condição. Ela representa a influência da ação do propulsor sobre a resistência efetiva do conjunto, não sendo sinônimo de torque, passo ou perda mecânica de transmissão.",
+      "source": {
+        "author": "LEWIS, Edward V.",
+        "title": "Principles of Naval Architecture, Volume II",
+        "edition": "Second Revision, 1988",
+        "locator": "Chapter VI, §4.5 — Thrust deduction, printed p. 161 (PDF p. 170)",
+        "library_file_id": "libfile_016a134222c08191acaaf65643ed7673"
+      },
+      "tags": [
+        "2. Propulsão do navio e propulsores",
+        "Dedução de empuxo",
+        "manobrabilidade",
+        "pna-v2",
+        "pna-v2::ch6-s4",
+        "deducao-de-empuxo"
+      ],
+      "taxonomy": {
+        "subject_id": "I",
+        "subject_slug": "manobrabilidade",
+        "bibliography_id": "pna-v2",
+        "chapter_id": "pna-v2::ch6-s4",
+        "topic_id": "I-pna-v2-ch6-s4-2-18-deducao-de-empuxo",
+        "subtopic_id": null
+      },
+      "tracking": {
+        "subject_slug": "manobrabilidade",
+        "work": {
+          "id": "pna-v2",
+          "title": "LEWIS — Principles of Naval Architecture, Volume II",
+          "author": "LEWIS, Edward V."
+        },
+        "chapter": {
+          "id": "pna-v2::ch6-s4",
+          "number": "s4",
+          "title": "Chapter VI – Propulsion — Section 4: Interaction between Hull and Propeller",
+          "label": "Chapter VI – Propulsion — Section 4: Interaction between Hull and Propeller"
+        },
+        "section": "Chapter VI, §4.5 — Thrust deduction, printed p. 161 (PDF p. 170)",
+        "module": "2. Propulsão do navio e propulsores",
+        "topic": {
+          "id": "I-pna-v2-ch6-s4-2-18-deducao-de-empuxo",
+          "title": "Dedução de empuxo"
+        }
+      },
+      "provenance": {
+        "method": "individual-source-audit",
+        "source_audit": {
+          "audit_id": "PSCPP-MAN-148",
+          "reviewed_on": "2026-12-11",
+          "baseline_main_sha": "b3db0c3ddda46c7deb87ae239a0ef33f848c8341",
+          "canonical_bank_path": "data/questions/manobrabilidade.json",
+          "canonical_bank_blob_sha": "7d91a960b5901e1595e723d0382ddd3693616a62",
+          "primary_source": {
+            "title": "Principles of Naval Architecture, Volume II",
+            "author": "LEWIS, Edward V.",
+            "edition": "Second Revision, 1988",
+            "locator": "Chapter VI, §4.5 — Thrust deduction, printed p. 161 (PDF p. 170)",
+            "library_file_id": "libfile_016a134222c08191acaaf65643ed7673"
+          },
+          "fields_reviewed": [
+            "enunciado",
+            "alternativas A–E",
+            "gabarito",
+            "justificativa",
+            "obra",
+            "edição",
+            "capítulo",
+            "seção",
+            "taxonomia",
+            "tracking.section",
+            "resposta única",
+            "conteúdo servido"
+          ],
+          "source_evidence": "§4.5 define a dedução de empuxo a partir da resistência rebocada e do empuxo necessário no ponto de autopropulsão, com o coeficiente t relacionado a essas grandezas.",
+          "answer_key_before": "E",
+          "answer_key_after": "E",
+          "answer_key_changed": false,
+          "result": "editorially-reconstructed-source-reviewed",
+          "review_note": "Revisão individual cotejada no PDF primário da Biblioteca. ID, gabarito, módulo, topic_code e estado de atividade preservados; homologação final depende dos testes runtime/filtros."
+        }
+      }
+    },
+    {
+      "id": "MAN-1721",
+      "subject": "Manobrabilidade do Navio",
+      "module": "2. Propulsão do navio e propulsores",
+      "topic_code": "2.19",
+      "topic": "Eficiência propulsiva",
+      "difficulty": "Fácil",
+      "style": "Conceitual",
+      "question": "Na teoria ideal de propulsor que considera também a rotação transmitida à esteira, qual é o efeito dessa componente rotacional sobre a eficiência?",
+      "options": [
+        {
+          "key": "A",
+          "text": "A energia associada à rotação da esteira reduz a eficiência ideal em comparação com o disco atuador que transmite apenas aceleração axial."
+        },
+        {
+          "key": "B",
+          "text": "A rotação da esteira aumenta a eficiência ideal para 100% em qualquer condição de carregamento."
+        },
+        {
+          "key": "C",
+          "text": "A eficiência permanece igual porque a energia rotacional não integra o balanço de energia do propulsor."
+        },
+        {
+          "key": "D",
+          "text": "A componente rotacional elimina a necessidade de empuxo axial."
+        },
+        {
+          "key": "E",
+          "text": "A eficiência depende somente do diâmetro e independe do carregamento do disco."
+        }
+      ],
+      "correct_answer": "A",
+      "explanation": "Lewis mostra que, quando o propulsor imprime também movimento angular ao fluido, parte da energia permanece na rotação da esteira. Essa parcela reduz a eficiência ideal em relação ao disco atuador sem rotação; a expressão inclui um fator rotacional inferior à unidade.",
+      "source": {
+        "author": "LEWIS, Edward V.",
+        "title": "Principles of Naval Architecture, Volume II",
+        "edition": "Second Revision, 1988",
+        "locator": "Chapter VI, §§2.3–2.4 — Momentum theory including angular motion, printed pp. 133–134 (PDF pp. 142–143)",
+        "library_file_id": "libfile_016a134222c08191acaaf65643ed7673"
+      },
+      "tags": [
+        "2. Propulsão do navio e propulsores",
+        "Eficiência propulsiva",
+        "manobrabilidade",
+        "pna-v2",
+        "pna-v2::ch6-s2",
+        "eficiencia-propulsiva"
+      ],
+      "taxonomy": {
+        "subject_id": "I",
+        "subject_slug": "manobrabilidade",
+        "bibliography_id": "pna-v2",
+        "chapter_id": "pna-v2::ch6-s2",
+        "topic_id": "I-pna-v2-ch6-s2-2-19-eficiencia-propulsiva",
+        "subtopic_id": null
+      },
+      "tracking": {
+        "subject_slug": "manobrabilidade",
+        "work": {
+          "id": "pna-v2",
+          "title": "LEWIS — Principles of Naval Architecture, Volume II",
+          "author": "LEWIS, Edward V."
+        },
+        "chapter": {
+          "id": "pna-v2::ch6-s2",
+          "number": "s2",
+          "title": "Chapter VI – Propulsion — Section 2: Theory of Propeller Action",
+          "label": "Chapter VI – Propulsion — Section 2: Theory of Propeller Action"
+        },
+        "section": "Chapter VI, §§2.3–2.4 — Momentum theory including angular motion, printed pp. 133–134 (PDF pp. 142–143)",
+        "module": "2. Propulsão do navio e propulsores",
+        "topic": {
+          "id": "I-pna-v2-ch6-s2-2-19-eficiencia-propulsiva",
+          "title": "Eficiência propulsiva"
+        }
+      },
+      "provenance": {
+        "method": "individual-source-audit",
+        "source_audit": {
+          "audit_id": "PSCPP-MAN-148",
+          "reviewed_on": "2026-12-11",
+          "baseline_main_sha": "b3db0c3ddda46c7deb87ae239a0ef33f848c8341",
+          "canonical_bank_path": "data/questions/manobrabilidade.json",
+          "canonical_bank_blob_sha": "7d91a960b5901e1595e723d0382ddd3693616a62",
+          "primary_source": {
+            "title": "Principles of Naval Architecture, Volume II",
+            "author": "LEWIS, Edward V.",
+            "edition": "Second Revision, 1988",
+            "locator": "Chapter VI, §§2.3–2.4 — Momentum theory including angular motion, printed pp. 133–134 (PDF pp. 142–143)",
+            "library_file_id": "libfile_016a134222c08191acaaf65643ed7673"
+          },
+          "fields_reviewed": [
+            "enunciado",
+            "alternativas A–E",
+            "gabarito",
+            "justificativa",
+            "obra",
+            "edição",
+            "capítulo",
+            "seção",
+            "taxonomia",
+            "tracking.section",
+            "resposta única",
+            "conteúdo servido"
+          ],
+          "source_evidence": "§2.4 inclui o momento angular na teoria e conclui que a rotação da esteira reduz a eficiência ideal pelo fator (1 − a'), sempre inferior a 1.",
+          "answer_key_before": "A",
+          "answer_key_after": "A",
+          "answer_key_changed": false,
+          "result": "editorially-reconstructed-source-reviewed",
+          "review_note": "Revisão individual cotejada no PDF primário da Biblioteca. ID, gabarito, módulo, topic_code e estado de atividade preservados; homologação final depende dos testes runtime/filtros."
+        }
+      }
+    },
+    {
+      "id": "MAN-1722",
+      "subject": "Manobrabilidade do Navio",
+      "module": "2. Propulsão do navio e propulsores",
+      "topic_code": "2.20",
+      "topic": "Propulsores contra-rotativos",
+      "difficulty": "Médio",
+      "style": "Conceitual",
+      "question": "Qual é a finalidade hidrodinâmica principal de um arranjo de hélices contra-rotativas em eixos coaxiais?",
+      "options": [
+        {
+          "key": "A",
+          "text": "Eliminar completamente o empuxo e reduzir a rotação do eixo a zero."
+        },
+        {
+          "key": "B",
+          "text": "Recuperar parte da energia rotacional deixada na esteira da hélice anterior por meio de uma segunda hélice que gira em sentido contrário."
+        },
+        {
+          "key": "C",
+          "text": "Fazer as duas hélices girarem no mesmo sentido para somar a rotação da esteira."
+        },
+        {
+          "key": "D",
+          "text": "Eliminar a necessidade de dimensionar a hélice para o carregamento e a cavitação."
+        },
+        {
+          "key": "E",
+          "text": "Substituir a interação casco-propulsor por uma transmissão puramente mecânica."
+        }
+      ],
+      "correct_answer": "B",
+      "explanation": "Lewis descreve hélices contra-rotativas em eixos coaxiais que giram em sentidos opostos para recuperar parte da energia rotacional da esteira produzida pela hélice dianteira. A hélice de ré trabalha no escoamento contra-rotativo e deve ser dimensionada para o diâmetro e a absorção de potência adequados.",
+      "source": {
+        "author": "LEWIS, Edward V.",
+        "title": "Principles of Naval Architecture, Volume II",
+        "edition": "Second Revision, 1988",
+        "locator": "Chapter VI, §10.7 — Tandem and Contrarotating Propellers, printed pp. 231–233 (PDF pp. 240–242)",
+        "library_file_id": "libfile_016a134222c08191acaaf65643ed7673"
+      },
+      "tags": [
+        "2. Propulsão do navio e propulsores",
+        "Propulsores contra-rotativos",
+        "manobrabilidade",
+        "pna-v2",
+        "pna-v2::ch6-s10",
+        "propulsores-contra-rotativos"
+      ],
+      "taxonomy": {
+        "subject_id": "I",
+        "subject_slug": "manobrabilidade",
+        "bibliography_id": "pna-v2",
+        "chapter_id": "pna-v2::ch6-s10",
+        "topic_id": "I-pna-v2-ch6-s10-2-20-propulsores-contra-rotativos",
+        "subtopic_id": null
+      },
+      "tracking": {
+        "subject_slug": "manobrabilidade",
+        "work": {
+          "id": "pna-v2",
+          "title": "LEWIS — Principles of Naval Architecture, Volume II",
+          "author": "LEWIS, Edward V."
+        },
+        "chapter": {
+          "id": "pna-v2::ch6-s10",
+          "number": "s10",
+          "title": "Chapter VI – Propulsion — Section 10: Other propulsion devices",
+          "label": "Chapter VI – Propulsion — Section 10: Other propulsion devices"
+        },
+        "section": "Chapter VI, §10.7 — Tandem and Contrarotating Propellers, printed pp. 231–233 (PDF pp. 240–242)",
+        "module": "2. Propulsão do navio e propulsores",
+        "topic": {
+          "id": "I-pna-v2-ch6-s10-2-20-propulsores-contra-rotativos",
+          "title": "Propulsores contra-rotativos"
+        }
+      },
+      "provenance": {
+        "method": "individual-source-audit",
+        "source_audit": {
+          "audit_id": "PSCPP-MAN-148",
+          "reviewed_on": "2026-12-11",
+          "baseline_main_sha": "b3db0c3ddda46c7deb87ae239a0ef33f848c8341",
+          "canonical_bank_path": "data/questions/manobrabilidade.json",
+          "canonical_bank_blob_sha": "7d91a960b5901e1595e723d0382ddd3693616a62",
+          "primary_source": {
+            "title": "Principles of Naval Architecture, Volume II",
+            "author": "LEWIS, Edward V.",
+            "edition": "Second Revision, 1988",
+            "locator": "Chapter VI, §10.7 — Tandem and Contrarotating Propellers, printed pp. 231–233 (PDF pp. 240–242)",
+            "library_file_id": "libfile_016a134222c08191acaaf65643ed7673"
+          },
+          "fields_reviewed": [
+            "enunciado",
+            "alternativas A–E",
+            "gabarito",
+            "justificativa",
+            "obra",
+            "edição",
+            "capítulo",
+            "seção",
+            "taxonomia",
+            "tracking.section",
+            "resposta única",
+            "conteúdo servido"
+          ],
+          "source_evidence": "§10.7 afirma que a ideia é recuperar a energia rotacional da esteira da hélice dianteira, usando eixos coaxiais em sentidos opostos; apresenta resultados de maior eficiência em ensaios.",
+          "answer_key_before": "B",
+          "answer_key_after": "B",
+          "answer_key_changed": false,
+          "result": "editorially-reconstructed-source-reviewed",
+          "review_note": "Revisão individual cotejada no PDF primário da Biblioteca. ID, gabarito, módulo, topic_code e estado de atividade preservados; homologação final depende dos testes runtime/filtros."
+        }
+      }
+    },
+    {
+      "id": "MAN-1723",
+      "subject": "Manobrabilidade do Navio",
+      "module": "3. Superfícies de controle - lemes",
+      "topic_code": "3.21",
+      "topic": "Força no leme",
+      "difficulty": "Médio",
+      "style": "Conceitual",
+      "question": "Em escoamento ideal bidimensional, qual mecanismo explica a força de sustentação gerada por um leme defletido?",
+      "options": [
+        {
+          "key": "A",
+          "text": "A diferença de pressão hidrostática entre as faces, independente da velocidade."
+        },
+        {
+          "key": "B",
+          "text": "A variação de empuxo do propulsor transmitida mecanicamente ao leme."
+        },
+        {
+          "key": "C",
+          "text": "A circulação induzida pelo ângulo de ataque, que produz distribuição assimétrica de velocidades e pressões e, consequentemente, sustentação."
+        },
+        {
+          "key": "D",
+          "text": "O peso próprio do leme atuando perpendicularmente ao casco."
+        },
+        {
+          "key": "E",
+          "text": "A força de atrito do leme com a água, sem contribuição de pressão."
+        }
+      ],
+      "correct_answer": "C",
+      "explanation": "Lewis explica que o ângulo de ataque do leme induz circulação ao redor do perfil, produzindo uma diferença de pressão e uma força de sustentação. Em um fluido real, a força resultante também inclui arrasto e efeitos viscosos; a interação com casco e apêndices altera a força de controle efetiva.",
+      "source": {
+        "author": "LEWIS, Edward V.",
+        "title": "Principles of Naval Architecture, Volume III",
+        "edition": "Second Revision, first printing November 1989",
+        "locator": "Chapter IX, §14.1 — Geometry, Forces, and Moments, printed pp. 291–292 (PDF pp. 300–301)",
+        "library_file_id": "libfile_a1e618858e888191ad2c56aa36d4ad01"
+      },
+      "tags": [
+        "3. Superfícies de controle - lemes",
+        "Força no leme",
+        "manobrabilidade",
+        "pna-v3",
+        "pna-v3::ch9-s14",
+        "forca-no-leme"
+      ],
+      "taxonomy": {
+        "subject_id": "I",
+        "subject_slug": "manobrabilidade",
+        "bibliography_id": "pna-v3",
+        "chapter_id": "pna-v3::ch9-s14",
+        "topic_id": "I-pna-v3-ch9-s14-3-21-forca-no-leme",
+        "subtopic_id": null
+      },
+      "tracking": {
+        "subject_slug": "manobrabilidade",
+        "work": {
+          "id": "pna-v3",
+          "title": "LEWIS — Principles of Naval Architecture, Volume III",
+          "author": "LEWIS, Edward V."
+        },
+        "chapter": {
+          "id": "pna-v3::ch9-s14",
+          "number": "s14",
+          "title": "Chapter IX — Section 14: Hydrodynamics of Control Surfaces",
+          "label": "Chapter IX — Section 14: Hydrodynamics of Control Surfaces"
+        },
+        "section": "Chapter IX, §14.1 — Geometry, Forces, and Moments, printed pp. 291–292 (PDF pp. 300–301)",
+        "module": "3. Superfícies de controle - lemes",
+        "topic": {
+          "id": "I-pna-v3-ch9-s14-3-21-forca-no-leme",
+          "title": "Força no leme"
+        }
+      },
+      "provenance": {
+        "method": "individual-source-audit",
+        "source_audit": {
+          "audit_id": "PSCPP-MAN-148",
+          "reviewed_on": "2026-12-11",
+          "baseline_main_sha": "b3db0c3ddda46c7deb87ae239a0ef33f848c8341",
+          "canonical_bank_path": "data/questions/manobrabilidade.json",
+          "canonical_bank_blob_sha": "7d91a960b5901e1595e723d0382ddd3693616a62",
+          "primary_source": {
+            "title": "Principles of Naval Architecture, Volume III",
+            "author": "LEWIS, Edward V.",
+            "edition": "Second Revision, first printing November 1989",
+            "locator": "Chapter IX, §14.1 — Geometry, Forces, and Moments, printed pp. 291–292 (PDF pp. 300–301)",
+            "library_file_id": "libfile_a1e618858e888191ad2c56aa36d4ad01"
+          },
+          "fields_reviewed": [
+            "enunciado",
+            "alternativas A–E",
+            "gabarito",
+            "justificativa",
+            "obra",
+            "edição",
+            "capítulo",
+            "seção",
+            "taxonomia",
+            "tracking.section",
+            "resposta única",
+            "conteúdo servido"
+          ],
+          "source_evidence": "§14.1 relaciona o ângulo de ataque à circulação em torno do leme e à força de sustentação; depois distingue a força resultante real e seus componentes.",
+          "answer_key_before": "C",
+          "answer_key_after": "C",
+          "answer_key_changed": false,
+          "result": "editorially-reconstructed-source-reviewed",
+          "review_note": "Revisão individual cotejada no PDF primário da Biblioteca. ID, gabarito, módulo, topic_code e estado de atividade preservados; homologação final depende dos testes runtime/filtros."
+        }
+      }
+    },
+    {
+      "id": "MAN-1724",
+      "subject": "Manobrabilidade do Navio",
+      "module": "3. Superfícies de controle - lemes",
+      "topic_code": "3.22",
+      "topic": "Momento de guinada do leme",
+      "difficulty": "Difícil",
+      "style": "Conceitual",
+      "question": "Como se determina o momento de guinada produzido pela força lateral do leme no modelo de forças do navio?",
+      "options": [
+        {
+          "key": "A",
+          "text": "Pelo produto da rotação do eixo propulsor pela potência entregue."
+        },
+        {
+          "key": "B",
+          "text": "Pela soma da força de sustentação e do peso do leme, sem considerar a posição longitudinal."
+        },
+        {
+          "key": "C",
+          "text": "Pela pressão hidrostática multiplicada pela área molhada do leme."
+        },
+        {
+          "key": "D",
+          "text": "Pelo momento da componente transversal da força do leme em relação ao eixo vertical do navio, considerando o braço longitudinal até o centro de pressão."
+        },
+        {
+          "key": "E",
+          "text": "Pela diferença entre o calado de proa e o de popa."
+        }
+      ],
+      "correct_answer": "D",
+      "explanation": "Lewis resolve a força do leme em componentes e identifica a componente transversal como força de controle. O momento de guinada resulta dessa componente aplicada no centro de pressão, multiplicada pelo braço longitudinal em relação à origem/eixo de referência do navio. A posição do centro de pressão é, portanto, essencial.",
+      "source": {
+        "author": "LEWIS, Edward V.",
+        "title": "Principles of Naval Architecture, Volume III",
+        "edition": "Second Revision, first printing November 1989",
+        "locator": "Chapter IX, §14.1 — Geometry, Forces, and Moments, printed pp. 292–293 (PDF pp. 301–302)",
+        "library_file_id": "libfile_a1e618858e888191ad2c56aa36d4ad01"
+      },
+      "tags": [
+        "3. Superfícies de controle - lemes",
+        "Momento de guinada do leme",
+        "manobrabilidade",
+        "pna-v3",
+        "pna-v3::ch9-s14",
+        "momento-de-guinada-do-leme"
+      ],
+      "taxonomy": {
+        "subject_id": "I",
+        "subject_slug": "manobrabilidade",
+        "bibliography_id": "pna-v3",
+        "chapter_id": "pna-v3::ch9-s14",
+        "topic_id": "I-pna-v3-ch9-s14-3-22-momento-de-guinada-do-leme",
+        "subtopic_id": null
+      },
+      "tracking": {
+        "subject_slug": "manobrabilidade",
+        "work": {
+          "id": "pna-v3",
+          "title": "LEWIS — Principles of Naval Architecture, Volume III",
+          "author": "LEWIS, Edward V."
+        },
+        "chapter": {
+          "id": "pna-v3::ch9-s14",
+          "number": "s14",
+          "title": "Chapter IX — Section 14: Hydrodynamics of Control Surfaces",
+          "label": "Chapter IX — Section 14: Hydrodynamics of Control Surfaces"
+        },
+        "section": "Chapter IX, §14.1 — Geometry, Forces, and Moments, printed pp. 292–293 (PDF pp. 301–302)",
+        "module": "3. Superfícies de controle - lemes",
+        "topic": {
+          "id": "I-pna-v3-ch9-s14-3-22-momento-de-guinada-do-leme",
+          "title": "Momento de guinada do leme"
+        }
+      },
+      "provenance": {
+        "method": "individual-source-audit",
+        "source_audit": {
+          "audit_id": "PSCPP-MAN-148",
+          "reviewed_on": "2026-12-11",
+          "baseline_main_sha": "b3db0c3ddda46c7deb87ae239a0ef33f848c8341",
+          "canonical_bank_path": "data/questions/manobrabilidade.json",
+          "canonical_bank_blob_sha": "7d91a960b5901e1595e723d0382ddd3693616a62",
+          "primary_source": {
+            "title": "Principles of Naval Architecture, Volume III",
+            "author": "LEWIS, Edward V.",
+            "edition": "Second Revision, first printing November 1989",
+            "locator": "Chapter IX, §14.1 — Geometry, Forces, and Moments, printed pp. 292–293 (PDF pp. 301–302)",
+            "library_file_id": "libfile_a1e618858e888191ad2c56aa36d4ad01"
+          },
+          "fields_reviewed": [
+            "enunciado",
+            "alternativas A–E",
+            "gabarito",
+            "justificativa",
+            "obra",
+            "edição",
+            "capítulo",
+            "seção",
+            "taxonomia",
+            "tracking.section",
+            "resposta única",
+            "conteúdo servido"
+          ],
+          "source_evidence": "§14.1 define a componente y da força do leme e seu momento em torno do eixo z do navio, usando a distância longitudinal entre a origem e o centro de pressão.",
+          "answer_key_before": "D",
+          "answer_key_after": "D",
+          "answer_key_changed": false,
+          "result": "editorially-reconstructed-source-reviewed",
+          "review_note": "Revisão individual cotejada no PDF primário da Biblioteca. ID, gabarito, módulo, topic_code e estado de atividade preservados; homologação final depende dos testes runtime/filtros."
+        }
+      }
+    },
+    {
+      "id": "MAN-1725",
+      "subject": "Manobrabilidade do Navio",
+      "module": "3. Superfícies de controle - lemes",
+      "topic_code": "3.23",
+      "topic": "Razão de aspecto do leme",
+      "difficulty": "Fácil",
+      "style": "Conceitual",
+      "question": "Na geometria de uma superfície de controle, o que representa a razão de aspecto?",
+      "options": [
+        {
+          "key": "A",
+          "text": "A relação entre a espessura máxima e a pressão dinâmica do escoamento."
+        },
+        {
+          "key": "B",
+          "text": "A razão entre o diâmetro do propulsor e o calado do navio."
+        },
+        {
+          "key": "C",
+          "text": "A diferença entre a corda da raiz e a corda da ponta."
+        },
+        {
+          "key": "D",
+          "text": "A relação entre a área do leme e a potência nominal do sistema de governo."
+        },
+        {
+          "key": "E",
+          "text": "A razão geométrica entre o quadrado do vão médio e a área de perfil (AR = b²/S)."
+        }
+      ],
+      "correct_answer": "E",
+      "explanation": "Lewis define o vão médio b e a área de perfil S da superfície de controle; a razão de aspecto geométrica é AR = b²/S. Essa proporção influencia o escoamento tridimensional, a formação de vórtices nas extremidades e as características de sustentação e arrasto do leme.",
+      "source": {
+        "author": "LEWIS, Edward V.",
+        "title": "Principles of Naval Architecture, Volume III",
+        "edition": "Second Revision, first printing November 1989",
+        "locator": "Chapter IX, §14.1 — Geometry, Forces, and Moments, printed p. 291 (PDF p. 300)",
+        "library_file_id": "libfile_a1e618858e888191ad2c56aa36d4ad01"
+      },
+      "tags": [
+        "3. Superfícies de controle - lemes",
+        "Razão de aspecto do leme",
+        "manobrabilidade",
+        "pna-v3",
+        "pna-v3::ch9-s14",
+        "razao-de-aspecto-do-leme"
+      ],
+      "taxonomy": {
+        "subject_id": "I",
+        "subject_slug": "manobrabilidade",
+        "bibliography_id": "pna-v3",
+        "chapter_id": "pna-v3::ch9-s14",
+        "topic_id": "I-pna-v3-ch9-s14-3-23-razao-de-aspecto-do-leme",
+        "subtopic_id": null
+      },
+      "tracking": {
+        "subject_slug": "manobrabilidade",
+        "work": {
+          "id": "pna-v3",
+          "title": "LEWIS — Principles of Naval Architecture, Volume III",
+          "author": "LEWIS, Edward V."
+        },
+        "chapter": {
+          "id": "pna-v3::ch9-s14",
+          "number": "s14",
+          "title": "Chapter IX — Section 14: Hydrodynamics of Control Surfaces",
+          "label": "Chapter IX — Section 14: Hydrodynamics of Control Surfaces"
+        },
+        "section": "Chapter IX, §14.1 — Geometry, Forces, and Moments, printed p. 291 (PDF p. 300)",
+        "module": "3. Superfícies de controle - lemes",
+        "topic": {
+          "id": "I-pna-v3-ch9-s14-3-23-razao-de-aspecto-do-leme",
+          "title": "Razão de aspecto do leme"
+        }
+      },
+      "provenance": {
+        "method": "individual-source-audit",
+        "source_audit": {
+          "audit_id": "PSCPP-MAN-148",
+          "reviewed_on": "2026-12-11",
+          "baseline_main_sha": "b3db0c3ddda46c7deb87ae239a0ef33f848c8341",
+          "canonical_bank_path": "data/questions/manobrabilidade.json",
+          "canonical_bank_blob_sha": "7d91a960b5901e1595e723d0382ddd3693616a62",
+          "primary_source": {
+            "title": "Principles of Naval Architecture, Volume III",
+            "author": "LEWIS, Edward V.",
+            "edition": "Second Revision, first printing November 1989",
+            "locator": "Chapter IX, §14.1 — Geometry, Forces, and Moments, printed p. 291 (PDF p. 300)",
+            "library_file_id": "libfile_a1e618858e888191ad2c56aa36d4ad01"
+          },
+          "fields_reviewed": [
+            "enunciado",
+            "alternativas A–E",
+            "gabarito",
+            "justificativa",
+            "obra",
+            "edição",
+            "capítulo",
+            "seção",
+            "taxonomia",
+            "tracking.section",
+            "resposta única",
+            "conteúdo servido"
+          ],
+          "source_evidence": "§14.1 define as dimensões de corda e vão médio e identifica a razão de aspecto geométrica da superfície de controle.",
+          "answer_key_before": "E",
+          "answer_key_after": "E",
+          "answer_key_changed": false,
+          "result": "editorially-reconstructed-source-reviewed",
+          "review_note": "Revisão individual cotejada no PDF primário da Biblioteca. ID, gabarito, módulo, topic_code e estado de atividade preservados; homologação final depende dos testes runtime/filtros."
+        }
+      }
+    },
+    {
+      "id": "MAN-1726",
+      "subject": "Manobrabilidade do Navio",
+      "module": "3. Superfícies de controle - lemes",
+      "topic_code": "3.24",
+      "topic": "Ângulo de leme",
+      "difficulty": "Médio",
+      "style": "Conceitual",
+      "question": "O que ocorre com a força de sustentação do leme quando o ângulo de ataque ultrapassa o ângulo crítico de estol?",
+      "options": [
+        {
+          "key": "A",
+          "text": "A separação do escoamento aumenta e a sustentação deixa de crescer, podendo diminuir, enquanto o arrasto aumenta."
+        },
+        {
+          "key": "B",
+          "text": "A sustentação cresce indefinidamente em proporção direta ao ângulo."
+        },
+        {
+          "key": "C",
+          "text": "O leme deixa de produzir qualquer força porque a água passa a atuar apenas hidrostáticamente."
+        },
+        {
+          "key": "D",
+          "text": "A força lateral se torna independente da velocidade do escoamento."
+        },
+        {
+          "key": "E",
+          "text": "O momento de guinada passa a depender apenas do torque do propulsor."
+        }
+      ],
+      "correct_answer": "A",
+      "explanation": "Lewis define estol como uma descontinuidade na curva de sustentação em função do ângulo de ataque. Com o aumento do ângulo, a separação no lado de sucção avança; após o ângulo crítico, a sustentação pode diminuir em vez de continuar crescendo. O arrasto aumenta com a separação.",
+      "source": {
+        "author": "LEWIS, Edward V.",
+        "title": "Principles of Naval Architecture, Volume III",
+        "edition": "Second Revision, first printing November 1989",
+        "locator": "Chapter IX, §14.2 — Flow Around a Ship's Rudder, printed pp. 293–294 (PDF pp. 302–303)",
+        "library_file_id": "libfile_a1e618858e888191ad2c56aa36d4ad01"
+      },
+      "tags": [
+        "3. Superfícies de controle - lemes",
+        "Ângulo de leme",
+        "manobrabilidade",
+        "pna-v3",
+        "pna-v3::ch9-s14",
+        "angulo-de-leme"
+      ],
+      "taxonomy": {
+        "subject_id": "I",
+        "subject_slug": "manobrabilidade",
+        "bibliography_id": "pna-v3",
+        "chapter_id": "pna-v3::ch9-s14",
+        "topic_id": "I-pna-v3-ch9-s14-3-24-angulo-de-leme",
+        "subtopic_id": null
+      },
+      "tracking": {
+        "subject_slug": "manobrabilidade",
+        "work": {
+          "id": "pna-v3",
+          "title": "LEWIS — Principles of Naval Architecture, Volume III",
+          "author": "LEWIS, Edward V."
+        },
+        "chapter": {
+          "id": "pna-v3::ch9-s14",
+          "number": "s14",
+          "title": "Chapter IX — Section 14: Hydrodynamics of Control Surfaces",
+          "label": "Chapter IX — Section 14: Hydrodynamics of Control Surfaces"
+        },
+        "section": "Chapter IX, §14.2 — Flow Around a Ship's Rudder, printed pp. 293–294 (PDF pp. 302–303)",
+        "module": "3. Superfícies de controle - lemes",
+        "topic": {
+          "id": "I-pna-v3-ch9-s14-3-24-angulo-de-leme",
+          "title": "Ângulo de leme"
+        }
+      },
+      "provenance": {
+        "method": "individual-source-audit",
+        "source_audit": {
+          "audit_id": "PSCPP-MAN-148",
+          "reviewed_on": "2026-12-11",
+          "baseline_main_sha": "b3db0c3ddda46c7deb87ae239a0ef33f848c8341",
+          "canonical_bank_path": "data/questions/manobrabilidade.json",
+          "canonical_bank_blob_sha": "7d91a960b5901e1595e723d0382ddd3693616a62",
+          "primary_source": {
+            "title": "Principles of Naval Architecture, Volume III",
+            "author": "LEWIS, Edward V.",
+            "edition": "Second Revision, first printing November 1989",
+            "locator": "Chapter IX, §14.2 — Flow Around a Ship's Rudder, printed pp. 293–294 (PDF pp. 302–303)",
+            "library_file_id": "libfile_a1e618858e888191ad2c56aa36d4ad01"
+          },
+          "fields_reviewed": [
+            "enunciado",
+            "alternativas A–E",
+            "gabarito",
+            "justificativa",
+            "obra",
+            "edição",
+            "capítulo",
+            "seção",
+            "taxonomia",
+            "tracking.section",
+            "resposta única",
+            "conteúdo servido"
+          ],
+          "source_evidence": "§14.2 descreve o avanço da separação e a queda da sustentação após o ângulo crítico de estol.",
+          "answer_key_before": "A",
+          "answer_key_after": "A",
+          "answer_key_changed": false,
+          "result": "editorially-reconstructed-source-reviewed",
+          "review_note": "Revisão individual cotejada no PDF primário da Biblioteca. ID, gabarito, módulo, topic_code e estado de atividade preservados; homologação final depende dos testes runtime/filtros."
+        }
+      }
+    }
+  ]
+}

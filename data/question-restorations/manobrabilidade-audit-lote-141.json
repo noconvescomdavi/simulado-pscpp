@@ -1,0 +1,234 @@
+{
+  "audit": {
+    "audit_id": "PSCPP-MAN-141",
+    "reviewed_on": "2026-12-10",
+    "baseline_main_sha": "b3db0c3ddda46c7deb87ae239a0ef33f848c8341",
+    "canonical_bank_path": "data/questions/manobrabilidade.json",
+    "canonical_bank_blob_sha": "7d91a960b5901e1595e723d0382ddd3693616a62",
+    "canonical_record_count": 4089,
+    "runtime_source_path": "lib/question-banks-source.js",
+    "restoration_loader_path": "lib/question-restorations.js",
+    "separate_pscpp_bank": "not modified",
+    "reviewed_ids": [
+      "MAN-1644",
+      "MAN-1645"
+    ],
+    "answer_keys_preserved": true,
+    "primary_source": [
+      {
+        "title": "IMO MSC.1/Circ.1228",
+        "edition": "11 January 2007",
+        "url": "https://wwwcdn.imo.org/localresources/en/OurWork/Safety/Documents/Stability/MSC.1-CIRC.1228.pdf",
+        "checked": "Annex §3.3.1, printed p.4; Annex §§4.2.3.2–4.2.3.3, printed p.6"
+      }
+    ],
+    "decisions": [
+      "MAN-1644: reconstruído para avaliar as duas razões de período 1:1 e 1:0,5 e a variação de estabilidade crista/cavado.",
+      "MAN-1645: reconstruído para exigir ação operacional baseada no período de encontro e seus fatores de cálculo; localizador específico §§4.2.3.2–4.2.3.3."
+    ]
+  },
+  "questions": [
+    {
+      "id": "MAN-1644",
+      "question": "Em ondas de proa, a estabilidade transversal do navio varia entre a passagem pela crista e pelo cavado. Qual combinação de períodos pode produzir rolamento paramétrico com grandes amplitudes?",
+      "options": [
+        {
+          "key": "A",
+          "text": "Quando o período de encontro é muito maior que o período natural de jogo, sem variação da estabilidade entre crista e cavado."
+        },
+        {
+          "key": "B",
+          "text": "Somente quando o período de encontro coincide com o período de arfagem, independentemente do período de jogo."
+        },
+        {
+          "key": "C",
+          "text": "Apenas quando o navio está parado e a excitação é produzida pelo vento, sem influência das ondas."
+        },
+        {
+          "key": "D",
+          "text": "Quando o período de encontro é aproximadamente igual ao período natural de jogo ou à sua metade; a estabilidade atinge mínimos uma ou duas vezes por ciclo de jogo, conforme a razão."
+        },
+        {
+          "key": "E",
+          "text": "Exclusivamente quando o período de encontro é o dobro do período natural de jogo, sem alteração da estabilidade."
+        }
+      ],
+      "correct_answer": "D",
+      "explanation": "A IMO MSC.1/Circ.1228, Anexo §3.3.1, atribui o rolamento paramétrico à variação da estabilidade entre crista e cavado. Descreve dois regimes: período de encontro aproximadamente igual ao período de jogo (razão 1:1, mínimo de estabilidade uma vez por período de jogo) e aproximadamente metade dele (razão 1:0,5, mínimo duas vezes por período). Ambos podem gerar grandes amplitudes; o texto não restringe o fenômeno a uma única direção de onda.",
+      "source": {
+        "author": "INTERNATIONAL MARITIME ORGANIZATION (IMO)",
+        "title": "Revised guidance to the master for avoiding dangerous situations in adverse weather and sea conditions",
+        "edition": "MSC.1/Circ.1228, 11 January 2007",
+        "locator": "MSC.1/Circ.1228, Annex §3.3.1 — Parametric roll motions, printed p. 4."
+      },
+      "taxonomy": {
+        "subject_id": "I",
+        "subject_slug": "manobrabilidade",
+        "bibliography_id": "msc1228",
+        "chapter_id": "msc1228::s3",
+        "topic_id": "I-msc1228-s3-6-50-rolamento-parametrico",
+        "subtopic_id": null
+      },
+      "tracking": {
+        "subject_slug": "manobrabilidade",
+        "work": {
+          "id": "msc1228",
+          "title": "IMO MSC.1/Circ.1228 — Revised Guidance in Adverse Weather",
+          "author": "INTERNATIONAL MARITIME ORGANIZATION (IMO)"
+        },
+        "chapter": {
+          "id": "msc1228::s3",
+          "number": "s3",
+          "title": "3. Dangerous phenomena",
+          "label": "3. Dangerous phenomena"
+        },
+        "section": "MSC.1/Circ.1228, Annex §3.3.1 — Parametric roll motions, printed p. 4.",
+        "module": "6. Mar adverso e informações de manobra a bordo",
+        "topic": {
+          "id": "I-msc1228-s3-6-50-rolamento-parametrico",
+          "title": "Rolamento paramétrico"
+        }
+      },
+      "provenance": {
+        "method": "individual-source-audit",
+        "source_audit": {
+          "audit_id": "PSCPP-MAN-141",
+          "reviewed_on": "2026-12-10",
+          "baseline_main_sha": "b3db0c3ddda46c7deb87ae239a0ef33f848c8341",
+          "canonical_bank_path": "data/questions/manobrabilidade.json",
+          "canonical_bank_blob_sha": "7d91a960b5901e1595e723d0382ddd3693616a62",
+          "primary_source": {
+            "title": "Revised Guidance to the Master for Avoiding Dangerous Situations in Adverse Weather and Sea Conditions",
+            "author": "International Maritime Organization (IMO)",
+            "edition": "MSC.1/Circ.1228, 11 January 2007",
+            "locator": "MSC.1/Circ.1228, Annex §3.3.1 — Parametric roll motions, printed p. 4.",
+            "drive_file_id": null,
+            "url": "https://wwwcdn.imo.org/localresources/en/OurWork/Safety/Documents/Stability/MSC.1-CIRC.1228.pdf"
+          },
+          "fields_reviewed": [
+            "enunciado",
+            "alternativas A–E",
+            "gabarito",
+            "justificativa",
+            "obra",
+            "edição",
+            "capítulo",
+            "seção",
+            "página impressa",
+            "taxonomia",
+            "tracking.section",
+            "camada servida",
+            "resposta única"
+          ],
+          "source_evidence": "Anexo §3.3.1: a variação de estabilidade entre crista e cavado pode produzir rolamento paramétrico; descreve relações de período de encontro 1:1 e 1:0,5.",
+          "answer_key_before": "D",
+          "answer_key_after": "D",
+          "answer_key_changed": false,
+          "result": "reviewed-and-corrected",
+          "review_note": "Enunciado e distratores reconstruídos com condições verificáveis na fonte oficial; ID, gabarito, módulo, topic_code, topic_id, obra, capítulo e estado de atividade preservados."
+        }
+      }
+    },
+    {
+      "id": "MAN-1645",
+      "question": "Ao avaliar a previsão de períodos de encontro em mar adverso, que medida operacional reduz o risco de rolamento síncrono ou paramétrico segundo a orientação da IMO?",
+      "options": [
+        {
+          "key": "A",
+          "text": "Manter rumo e velocidade fixos, pois a relação entre período de encontro e período natural de jogo não influencia o risco."
+        },
+        {
+          "key": "B",
+          "text": "Alterar apenas o rumo para reduzir o vento aparente, sem recalcular o período de encontro."
+        },
+        {
+          "key": "C",
+          "text": "Escolher a velocidade somente pela altura significativa das ondas, desconsiderando direção e período."
+        },
+        {
+          "key": "D",
+          "text": "Evitar apenas o período de encontro igual ao dobro do período natural de jogo; a razão de metade não é relevante."
+        },
+        {
+          "key": "E",
+          "text": "Selecionar rumo e velocidade para evitar período de encontro próximo ao período natural de jogo ou à sua metade; estimar o período de encontro usando velocidade, ângulo de encontro e período das ondas."
+        }
+      ],
+      "correct_answer": "E",
+      "explanation": "A IMO MSC.1/Circ.1228, Anexo §4.2.3.2, recomenda selecionar rumo e velocidade para evitar condições em que o período de encontro se aproxime do período natural de jogo ou de sua metade, em diferentes direções de mar. O §4.2.3.3 indica que o período de encontro pode ser obtido pela figura da circular a partir da velocidade do navio, do ângulo de encontro e do período das ondas. A decisão deve considerar também as características particulares do navio e as observações do mar.",
+      "source": {
+        "author": "INTERNATIONAL MARITIME ORGANIZATION (IMO)",
+        "title": "Revised guidance to the master for avoiding dangerous situations in adverse weather and sea conditions",
+        "edition": "MSC.1/Circ.1228, 11 January 2007",
+        "locator": "MSC.1/Circ.1228, Annex §§4.2.3.2–4.2.3.3 — Avoiding synchronous and parametric rolling, printed p. 6."
+      },
+      "taxonomy": {
+        "subject_id": "I",
+        "subject_slug": "manobrabilidade",
+        "bibliography_id": "msc1228",
+        "chapter_id": "msc1228::s4",
+        "topic_id": "I-msc1228-s4-6-51-orientacao-operacional-em-mau-tempo",
+        "subtopic_id": null
+      },
+      "tracking": {
+        "subject_slug": "manobrabilidade",
+        "work": {
+          "id": "msc1228",
+          "title": "IMO MSC.1/Circ.1228 — Revised Guidance in Adverse Weather",
+          "author": "INTERNATIONAL MARITIME ORGANIZATION (IMO)"
+        },
+        "chapter": {
+          "id": "msc1228::s4",
+          "number": "s4",
+          "title": "4. Operational guidance",
+          "label": "4. Operational guidance"
+        },
+        "section": "MSC.1/Circ.1228, Annex §§4.2.3.2–4.2.3.3 — Avoiding synchronous and parametric rolling, printed p. 6.",
+        "module": "6. Mar adverso e informações de manobra a bordo",
+        "topic": {
+          "id": "I-msc1228-s4-6-51-orientacao-operacional-em-mau-tempo",
+          "title": "Orientação operacional em mau tempo"
+        }
+      },
+      "provenance": {
+        "method": "individual-source-audit",
+        "source_audit": {
+          "audit_id": "PSCPP-MAN-141",
+          "reviewed_on": "2026-12-10",
+          "baseline_main_sha": "b3db0c3ddda46c7deb87ae239a0ef33f848c8341",
+          "canonical_bank_path": "data/questions/manobrabilidade.json",
+          "canonical_bank_blob_sha": "7d91a960b5901e1595e723d0382ddd3693616a62",
+          "primary_source": {
+            "title": "Revised Guidance to the Master for Avoiding Dangerous Situations in Adverse Weather and Sea Conditions",
+            "author": "International Maritime Organization (IMO)",
+            "edition": "MSC.1/Circ.1228, 11 January 2007",
+            "locator": "MSC.1/Circ.1228, Annex §§4.2.3.2–4.2.3.3 — Avoiding synchronous and parametric rolling, printed p. 6.",
+            "drive_file_id": null,
+            "url": "https://wwwcdn.imo.org/localresources/en/OurWork/Safety/Documents/Stability/MSC.1-CIRC.1228.pdf"
+          },
+          "fields_reviewed": [
+            "enunciado",
+            "alternativas A–E",
+            "gabarito",
+            "justificativa",
+            "obra",
+            "edição",
+            "capítulo",
+            "seção",
+            "página impressa",
+            "taxonomia",
+            "tracking.section",
+            "camada servida",
+            "resposta única"
+          ],
+          "source_evidence": "Anexo §§4.2.3.2–4.2.3.3: ajustar rumo/velocidade para evitar TE próximo de TR ou 0,5 TR; estimar TE a partir de velocidade, ângulo de encontro e período de onda.",
+          "answer_key_before": "E",
+          "answer_key_after": "E",
+          "answer_key_changed": false,
+          "result": "reviewed-and-corrected",
+          "review_note": "Enunciado e distratores reconstruídos com condições verificáveis na fonte oficial; ID, gabarito, módulo, topic_code, topic_id, obra, capítulo e estado de atividade preservados."
+        }
+      }
+    }
+  ]
+}

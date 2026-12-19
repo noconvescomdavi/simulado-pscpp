@@ -1,0 +1,491 @@
+{
+  "audit": {
+    "audit_id": "PSCPP-MAN-145",
+    "reviewed_on": "2026-12-11",
+    "baseline_main_sha": "b3db0c3ddda46c7deb87ae239a0ef33f848c8341",
+    "canonical_bank_path": "data/questions/manobrabilidade.json",
+    "canonical_bank_blob_sha": "7d91a960b5901e1595e723d0382ddd3693616a62",
+    "canonical_record_count": 4089,
+    "runtime_source_path": "lib/question-banks-source.js",
+    "restoration_loader_path": "lib/question-restorations.js",
+    "separate_pscpp_bank": "not modified",
+    "reviewed_ids": [
+      "MAN-1659",
+      "MAN-1660",
+      "MAN-1661",
+      "MAN-1663"
+    ],
+    "answer_keys_preserved": true,
+    "primary_source": [
+      {
+        "title": "Principles of Naval Architecture, Volume II",
+        "author": "LEWIS, Edward V.",
+        "edition": "Second Revision, 1988",
+        "drive_file_id": "file_00000000ef94820e8f9ae0718efd9071",
+        "checked": "Chapter VI §2 printed pp.139–141; §6.1–6.3 printed pp.164–166; §7.1 printed pp.172–173; §§7.6–7.7 printed pp.180–181."
+      }
+    ]
+  },
+  "questions": [
+    {
+      "id": "MAN-1659",
+      "subject": "Manobrabilidade do Navio",
+      "module": "2. Propulsão do navio e propulsores",
+      "topic_code": "2.11",
+      "topic": "Empuxo do propulsor",
+      "difficulty": "Médio",
+      "style": "Situacional",
+      "question": "Na teoria de elemento de pá, como se denomina a resultante axial produzida pelo conjunto das pás?",
+      "options": [
+        {
+          "key": "A",
+          "text": "Torque total do eixo."
+        },
+        {
+          "key": "B",
+          "text": "Potência absorvida pelo propulsor."
+        },
+        {
+          "key": "C",
+          "text": "Velocidade de avanço no disco."
+        },
+        {
+          "key": "D",
+          "text": "Empuxo total do propulsor."
+        },
+        {
+          "key": "E",
+          "text": "Momento de flexão do leme."
+        }
+      ],
+      "correct_answer": "D",
+      "explanation": "A teoria de elemento de pá decompõe as forças em componentes que contribuem para empuxo e torque. A resultante axial integrada ao longo da pá corresponde ao empuxo total; o torque decorre dos momentos das componentes tangenciais.",
+      "source": {
+        "author": "LEWIS, Edward V.",
+        "title": "Principles of Naval Architecture, Volume II",
+        "edition": "Second Revision, 1988",
+        "locator": "Chapter VI, Section 2, printed pp. 139–141",
+        "drive_file_id": "file_00000000ef94820e8f9ae0718efd9071"
+      },
+      "tags": [
+        "2. Propulsão do navio e propulsores",
+        "Empuxo do propulsor",
+        "empuxo do propulsor",
+        "manobrabilidade",
+        "pna-v2",
+        "pna-v2::ch6-s2",
+        "empuxo-do-propulsor"
+      ],
+      "taxonomy": {
+        "subject_id": "I",
+        "subject_slug": "manobrabilidade",
+        "bibliography_id": "pna-v2",
+        "chapter_id": "pna-v2::ch6-s2",
+        "topic_id": "I-pna-v2-ch6-s2-2-11-empuxo-do-propulsor",
+        "subtopic_id": null
+      },
+      "tracking": {
+        "subject_slug": "manobrabilidade",
+        "work": {
+          "id": "pna-v2",
+          "title": "LEWIS — Principles of Naval Architecture, Volume II",
+          "author": "LEWIS, Edward V."
+        },
+        "chapter": {
+          "id": "pna-v2::ch6-s2",
+          "number": "ch6 s2",
+          "title": "Chapter VI – Propulsion — Section 2: Theory of Propeller Action",
+          "label": "Chapter VI – Propulsion — Section 2: Theory of Propeller Action"
+        },
+        "section": "Chapter VI, Section 2, printed pp. 139–141",
+        "module": "2. Propulsão do navio e propulsores",
+        "topic": {
+          "id": "I-pna-v2-ch6-s2-2-11-empuxo-do-propulsor",
+          "title": "Empuxo do propulsor"
+        }
+      },
+      "provenance": {
+        "method": "individual-source-audit",
+        "source_audit": {
+          "audit_id": "PSCPP-MAN-145",
+          "reviewed_on": "2026-12-11",
+          "baseline_main_sha": "b3db0c3ddda46c7deb87ae239a0ef33f848c8341",
+          "canonical_bank_path": "data/questions/manobrabilidade.json",
+          "canonical_bank_blob_sha": "7d91a960b5901e1595e723d0382ddd3693616a62",
+          "primary_source": {
+            "title": "Principles of Naval Architecture, Volume II",
+            "author": "Lewis, Edward V.",
+            "edition": "Second Revision, 1988",
+            "locator": "Chapter VI, Section 2, printed pp. 139–141",
+            "drive_file_id": "file_00000000ef94820e8f9ae0718efd9071"
+          },
+          "fields_reviewed": [
+            "enunciado",
+            "alternativas A–E",
+            "gabarito",
+            "justificativa",
+            "obra",
+            "edição",
+            "capítulo",
+            "seção",
+            "página impressa",
+            "taxonomia",
+            "tracking.section",
+            "resposta única"
+          ],
+          "source_evidence": "Cotejo direto do PDF primário da Biblioteca. Chapter VI, Section 2, printed pp. 139–141. O texto foi reconstruído para retirar o molde artificial repetitivo. As alternativas A–E foram reescritas para discriminar o conceito e os principais erros de interpretação; a chave histórica foi preservada após conferência conceitual. Após a primeira execução automatizada, o detector apontou sobreposição lexical entre o enunciado e a alternativa D. O enunciado e a alternativa correta foram encurtados para retirar a repetição da definição no próprio comando, sem mudar o conceito ou o gabarito.",
+          "answer_key_before": "D",
+          "answer_key_after": "D",
+          "answer_key_changed": false,
+          "result": "editorially-reconstructed-source-reviewed",
+          "review_note": "Revisão individual documental e editorial parcial; a execução automatizada deverá confirmar serving, filtros e unicidade estrutural. Não equivale a homologação integral do banco."
+        }
+      }
+    },
+    {
+      "id": "MAN-1660",
+      "subject": "Manobrabilidade do Navio",
+      "module": "2. Propulsão do navio e propulsores",
+      "topic_code": "2.12",
+      "topic": "Torque do propulsor",
+      "difficulty": "Médio",
+      "style": "Situacional",
+      "question": "Em um cálculo por elementos de pá, qual procedimento representa corretamente a obtenção do torque total transmitido pelo propulsor ao eixo?",
+      "options": [
+        {
+          "key": "A",
+          "text": "Somar apenas as componentes axiais das forças, sem considerar o braço radial."
+        },
+        {
+          "key": "B",
+          "text": "Integrar a pressão hidrostática sobre toda a superfície do casco."
+        },
+        {
+          "key": "C",
+          "text": "Multiplicar o empuxo total pela velocidade do navio, independentemente da rotação."
+        },
+        {
+          "key": "D",
+          "text": "Determinar o avanço geométrico por revolução e tratá-lo como momento no eixo."
+        },
+        {
+          "key": "E",
+          "text": "Integrar ao longo do raio os momentos elementares produzidos pelas componentes tangenciais das forças na pá."
+        }
+      ],
+      "correct_answer": "E",
+      "explanation": "O torque elementar decorre do momento das forças tangenciais em relação ao eixo. A teoria apresenta dQ/dr e sua integração para obter Q. Não se confunde com empuxo axial, potência ou passo geométrico.",
+      "source": {
+        "author": "LEWIS, Edward V.",
+        "title": "Principles of Naval Architecture, Volume II",
+        "edition": "Second Revision, 1988",
+        "locator": "Chapter VI, Section 2, printed pp. 139–141",
+        "drive_file_id": "file_00000000ef94820e8f9ae0718efd9071"
+      },
+      "tags": [
+        "2. Propulsão do navio e propulsores",
+        "Torque do propulsor",
+        "torque do propulsor",
+        "manobrabilidade",
+        "pna-v2",
+        "pna-v2::ch6-s2",
+        "torque-do-propulsor"
+      ],
+      "taxonomy": {
+        "subject_id": "I",
+        "subject_slug": "manobrabilidade",
+        "bibliography_id": "pna-v2",
+        "chapter_id": "pna-v2::ch6-s2",
+        "topic_id": "I-pna-v2-ch6-s2-2-12-torque-do-propulsor",
+        "subtopic_id": null
+      },
+      "tracking": {
+        "subject_slug": "manobrabilidade",
+        "work": {
+          "id": "pna-v2",
+          "title": "LEWIS — Principles of Naval Architecture, Volume II",
+          "author": "LEWIS, Edward V."
+        },
+        "chapter": {
+          "id": "pna-v2::ch6-s2",
+          "number": "ch6 s2",
+          "title": "Chapter VI – Propulsion — Section 2: Theory of Propeller Action",
+          "label": "Chapter VI – Propulsion — Section 2: Theory of Propeller Action"
+        },
+        "section": "Chapter VI, Section 2, printed pp. 139–141",
+        "module": "2. Propulsão do navio e propulsores",
+        "topic": {
+          "id": "I-pna-v2-ch6-s2-2-12-torque-do-propulsor",
+          "title": "Torque do propulsor"
+        }
+      },
+      "provenance": {
+        "method": "individual-source-audit",
+        "source_audit": {
+          "audit_id": "PSCPP-MAN-145",
+          "reviewed_on": "2026-12-11",
+          "baseline_main_sha": "b3db0c3ddda46c7deb87ae239a0ef33f848c8341",
+          "canonical_bank_path": "data/questions/manobrabilidade.json",
+          "canonical_bank_blob_sha": "7d91a960b5901e1595e723d0382ddd3693616a62",
+          "primary_source": {
+            "title": "Principles of Naval Architecture, Volume II",
+            "author": "Lewis, Edward V.",
+            "edition": "Second Revision, 1988",
+            "locator": "Chapter VI, Section 2, printed pp. 139–141",
+            "drive_file_id": "file_00000000ef94820e8f9ae0718efd9071"
+          },
+          "fields_reviewed": [
+            "enunciado",
+            "alternativas A–E",
+            "gabarito",
+            "justificativa",
+            "obra",
+            "edição",
+            "capítulo",
+            "seção",
+            "página impressa",
+            "taxonomia",
+            "tracking.section",
+            "resposta única"
+          ],
+          "source_evidence": "Cotejo direto do PDF primário da Biblioteca. Chapter VI, Section 2, printed pp. 139–141. O texto foi reconstruído para retirar o molde artificial repetitivo. As alternativas A–E foram reescritas para discriminar o conceito e os principais erros de interpretação; a chave histórica foi preservada após conferência conceitual.",
+          "answer_key_before": "E",
+          "answer_key_after": "E",
+          "answer_key_changed": false,
+          "result": "editorially-reconstructed-source-reviewed",
+          "review_note": "Revisão individual documental e editorial parcial; a execução automatizada deverá confirmar serving, filtros e unicidade estrutural. Não equivale a homologação integral do banco."
+        }
+      }
+    },
+    {
+      "id": "MAN-1661",
+      "subject": "Manobrabilidade do Navio",
+      "module": "2. Propulsão do navio e propulsores",
+      "topic_code": "2.13",
+      "topic": "Passo geométrico",
+      "difficulty": "Médio",
+      "style": "Situacional",
+      "question": "Ao desenvolver a superfície cilíndrica de referência de uma hélice, como se define o passo P de uma linha helicoidal de passo constante?",
+      "options": [
+        {
+          "key": "A",
+          "text": "A distância axial avançada pela hélice em uma revolução completa, segundo a geometria helicoidal ideal."
+        },
+        {
+          "key": "B",
+          "text": "A distância radial entre o cubo e a ponta da pá."
+        },
+        {
+          "key": "C",
+          "text": "O deslocamento real do navio em uma volta do eixo, já descontado todo o escorregamento."
+        },
+        {
+          "key": "D",
+          "text": "A distância circunferencial percorrida pela ponta da pá em uma revolução."
+        },
+        {
+          "key": "E",
+          "text": "O ângulo entre o plano do disco e a linha de eixo, expresso em graus."
+        }
+      ],
+      "correct_answer": "A",
+      "explanation": "A geometria helicoidal define o passo como o avanço axial por revolução. A Section 6 descreve a superfície helicoidal, as hélices de passo constante e o desenvolvimento da superfície cilíndrica. O avanço real do navio não é idêntico ao passo geométrico.",
+      "source": {
+        "author": "LEWIS, Edward V.",
+        "title": "Principles of Naval Architecture, Volume II",
+        "edition": "Second Revision, 1988",
+        "locator": "Chapter VI, Section 6, §§6.1–6.3, printed pp. 164–166",
+        "drive_file_id": "file_00000000ef94820e8f9ae0718efd9071"
+      },
+      "tags": [
+        "2. Propulsão do navio e propulsores",
+        "Passo geométrico",
+        "passo geométrico",
+        "manobrabilidade",
+        "pna-v2",
+        "pna-v2::ch6-s6",
+        "passo-geometrico"
+      ],
+      "taxonomy": {
+        "subject_id": "I",
+        "subject_slug": "manobrabilidade",
+        "bibliography_id": "pna-v2",
+        "chapter_id": "pna-v2::ch6-s6",
+        "topic_id": "I-pna-v2-ch6-s6-2-13-passo-geometrico",
+        "subtopic_id": null
+      },
+      "tracking": {
+        "subject_slug": "manobrabilidade",
+        "work": {
+          "id": "pna-v2",
+          "title": "LEWIS — Principles of Naval Architecture, Volume II",
+          "author": "LEWIS, Edward V."
+        },
+        "chapter": {
+          "id": "pna-v2::ch6-s6",
+          "number": "ch6 s6",
+          "title": "Chapter VI – Propulsion — Section 6: Geometry of the Screw Propeller",
+          "label": "Chapter VI – Propulsion — Section 6: Geometry of the Screw Propeller"
+        },
+        "section": "Chapter VI, Section 6, §§6.1–6.3, printed pp. 164–166",
+        "module": "2. Propulsão do navio e propulsores",
+        "topic": {
+          "id": "I-pna-v2-ch6-s6-2-13-passo-geometrico",
+          "title": "Passo geométrico"
+        }
+      },
+      "provenance": {
+        "method": "individual-source-audit",
+        "source_audit": {
+          "audit_id": "PSCPP-MAN-145",
+          "reviewed_on": "2026-12-11",
+          "baseline_main_sha": "b3db0c3ddda46c7deb87ae239a0ef33f848c8341",
+          "canonical_bank_path": "data/questions/manobrabilidade.json",
+          "canonical_bank_blob_sha": "7d91a960b5901e1595e723d0382ddd3693616a62",
+          "primary_source": {
+            "title": "Principles of Naval Architecture, Volume II",
+            "author": "Lewis, Edward V.",
+            "edition": "Second Revision, 1988",
+            "locator": "Chapter VI, Section 6, §§6.1–6.3, printed pp. 164–166",
+            "drive_file_id": "file_00000000ef94820e8f9ae0718efd9071"
+          },
+          "fields_reviewed": [
+            "enunciado",
+            "alternativas A–E",
+            "gabarito",
+            "justificativa",
+            "obra",
+            "edição",
+            "capítulo",
+            "seção",
+            "página impressa",
+            "taxonomia",
+            "tracking.section",
+            "resposta única"
+          ],
+          "source_evidence": "Cotejo direto do PDF primário da Biblioteca. Chapter VI, Section 6, §§6.1–6.3, printed pp. 164–166. O texto foi reconstruído para retirar o molde artificial repetitivo. As alternativas A–E foram reescritas para discriminar o conceito e os principais erros de interpretação; a chave histórica foi preservada após conferência conceitual.",
+          "answer_key_before": "A",
+          "answer_key_after": "A",
+          "answer_key_changed": false,
+          "result": "editorially-reconstructed-source-reviewed",
+          "review_note": "Revisão individual documental e editorial parcial; a execução automatizada deverá confirmar serving, filtros e unicidade estrutural. Não equivale a homologação integral do banco."
+        }
+      }
+    },
+    {
+      "id": "MAN-1663",
+      "subject": "Manobrabilidade do Navio",
+      "module": "2. Propulsão do navio e propulsores",
+      "topic_code": "2.15",
+      "topic": "Cavitação",
+      "difficulty": "Médio",
+      "style": "Situacional",
+      "question": "Em uma pá de hélice, qual condição física inicia a cavitação e explica a formação de cavidades na região de baixa pressão?",
+      "options": [
+        {
+          "key": "A",
+          "text": "A pressão local aumenta acima da pressão atmosférica e comprime o líquido até formar bolhas de ar."
+        },
+        {
+          "key": "B",
+          "text": "A velocidade angular do eixo chega a zero, interrompendo a circulação em torno da pá."
+        },
+        {
+          "key": "C",
+          "text": "A pressão local cai até a pressão de vapor da água, permitindo a formação de cavidades de vapor; seu colapso posterior pode provocar erosão e vibração."
+        },
+        {
+          "key": "D",
+          "text": "A pressão hidrostática se iguala uniformemente em ambas as faces da pá, eliminando a diferença de pressão."
+        },
+        {
+          "key": "E",
+          "text": "A camada limite se torna turbulenta, condição suficiente por si só para produzir cavidades de vapor."
+        }
+      ],
+      "correct_answer": "C",
+      "explanation": "A fonte descreve a redução de pressão sobre o dorso da seção e estabelece que a cavitação ocorre quando a pressão local alcança a pressão de vapor. As seções sobre danos e prevenção relacionam o colapso das cavidades à erosão e tratam também dos efeitos vibratórios e acústicos. Turbulência, isoladamente, não é critério suficiente.",
+      "source": {
+        "author": "LEWIS, Edward V.",
+        "title": "Principles of Naval Architecture, Volume II",
+        "edition": "Second Revision, 1988",
+        "locator": "Chapter VI, Section 7, §7.1, printed pp. 172–173; §§7.6–7.7, printed pp. 180–181",
+        "drive_file_id": "file_00000000ef94820e8f9ae0718efd9071"
+      },
+      "tags": [
+        "2. Propulsão do navio e propulsores",
+        "Cavitação",
+        "cavitação",
+        "manobrabilidade",
+        "pna-v2",
+        "pna-v2::ch6-s7",
+        "cavitacao"
+      ],
+      "taxonomy": {
+        "subject_id": "I",
+        "subject_slug": "manobrabilidade",
+        "bibliography_id": "pna-v2",
+        "chapter_id": "pna-v2::ch6-s7",
+        "topic_id": "I-pna-v2-ch6-s7-2-15-cavitacao",
+        "subtopic_id": null
+      },
+      "tracking": {
+        "subject_slug": "manobrabilidade",
+        "work": {
+          "id": "pna-v2",
+          "title": "LEWIS — Principles of Naval Architecture, Volume II",
+          "author": "LEWIS, Edward V."
+        },
+        "chapter": {
+          "id": "pna-v2::ch6-s7",
+          "number": "ch6 s7",
+          "title": "Chapter VI – Propulsion — Section 7: Cavitation",
+          "label": "Chapter VI – Propulsion — Section 7: Cavitation"
+        },
+        "section": "Chapter VI, Section 7, §7.1, printed pp. 172–173; §§7.6–7.7, printed pp. 180–181",
+        "module": "2. Propulsão do navio e propulsores",
+        "topic": {
+          "id": "I-pna-v2-ch6-s7-2-15-cavitacao",
+          "title": "Cavitação"
+        }
+      },
+      "provenance": {
+        "method": "individual-source-audit",
+        "source_audit": {
+          "audit_id": "PSCPP-MAN-145",
+          "reviewed_on": "2026-12-11",
+          "baseline_main_sha": "b3db0c3ddda46c7deb87ae239a0ef33f848c8341",
+          "canonical_bank_path": "data/questions/manobrabilidade.json",
+          "canonical_bank_blob_sha": "7d91a960b5901e1595e723d0382ddd3693616a62",
+          "primary_source": {
+            "title": "Principles of Naval Architecture, Volume II",
+            "author": "Lewis, Edward V.",
+            "edition": "Second Revision, 1988",
+            "locator": "Chapter VI, Section 7, §7.1, printed pp. 172–173; §§7.6–7.7, printed pp. 180–181",
+            "drive_file_id": "file_00000000ef94820e8f9ae0718efd9071"
+          },
+          "fields_reviewed": [
+            "enunciado",
+            "alternativas A–E",
+            "gabarito",
+            "justificativa",
+            "obra",
+            "edição",
+            "capítulo",
+            "seção",
+            "página impressa",
+            "taxonomia",
+            "tracking.section",
+            "resposta única"
+          ],
+          "source_evidence": "Cotejo direto do PDF primário da Biblioteca. Chapter VI, Section 7, §7.1, printed pp. 172–173; §§7.6–7.7, printed pp. 180–181. O texto foi reconstruído para retirar o molde artificial repetitivo. As alternativas A–E foram reescritas para discriminar o conceito e os principais erros de interpretação; a chave histórica foi preservada após conferência conceitual.",
+          "answer_key_before": "C",
+          "answer_key_after": "C",
+          "answer_key_changed": false,
+          "result": "editorially-reconstructed-source-reviewed",
+          "review_note": "Revisão individual documental e editorial parcial; a execução automatizada deverá confirmar serving, filtros e unicidade estrutural. Não equivale a homologação integral do banco."
+        }
+      }
+    }
+  ]
+}

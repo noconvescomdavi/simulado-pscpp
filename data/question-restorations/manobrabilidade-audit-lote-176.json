@@ -1,0 +1,267 @@
+{
+  "audit": {
+    "audit_id": "PSCPP-MAN-176",
+    "batch": "Manobrabilidade lote 176",
+    "reviewed_on": "2026-12-15",
+    "baseline_main_sha": "b3db0c3ddda46c7deb87ae239a0ef33f848c8341",
+    "canonical_bank_path": "data/questions/manobrabilidade.json",
+    "canonical_bank_blob_sha": "7d91a960b5901e1595e723d0382ddd3693616a62",
+    "canonical_record_count": 4089,
+    "reviewed_ids": [
+      "MAN-1664",
+      "MAN-1665"
+    ],
+    "answer_keys_preserved": true,
+    "pending_ids": [
+      "MAN-1667",
+      "MAN-1668",
+      "MAN-1674",
+      "MAN-1679",
+      "MAN-1681"
+    ],
+    "sources": [
+      {
+        "title": "Lewis, Principles of Naval Architecture, Volume II",
+        "edition": "Second Revision / third edition, first printing November 1988",
+        "drive_file_id": "12usJCuBo5b7MKuUdFjHE6OPx-Xq_WzVA",
+        "locators": [
+          "Chapter VI, §10.6 — Controllable-Pitch Propellers, printed pp.230–231 (PDF pp.239–240).",
+          "Chapter VI, §4.2 — Wake, printed pp.154–155 (PDF pp.163–164); §5.3 — Values of Wake, Thrust Deduction Fractions and Relative Rotative Efficiency, printed pp.158–161 (PDF pp.167–170)."
+        ]
+      }
+    ],
+    "preserved": [
+      "IDs",
+      "gabaritos",
+      "módulos",
+      "topic_code",
+      "dificuldade",
+      "estilo",
+      "topic_id histórico",
+      "estado de atividade/quarentena",
+      "banco separado do Simulado PSCPP"
+    ],
+    "notes": [
+      "MAN-1664 e MAN-1665 corrigidas por override editorial; canônico preservado.",
+      "MAN-1667 e MAN-1668 aguardam cotejo individual neste mesmo banco."
+    ]
+  },
+  "questions": [
+    {
+      "id": "MAN-1664",
+      "subject": "Manobrabilidade do Navio",
+      "module": "2. Propulsão do navio e propulsores",
+      "topic_code": "2.16",
+      "topic": "Propulsor de passo controlável",
+      "difficulty": "Difícil",
+      "style": "Situacional",
+      "question": "Em um navio cujo motor principal opera em um único sentido de rotação, como o propulsor de passo controlável permite produzir empuxo a ré?",
+      "options": [
+        {
+          "key": "A",
+          "text": "Por meio de uma caixa reversora que necessariamente inverte o sentido de rotação do eixo, mantendo o passo das pás fixo."
+        },
+        {
+          "key": "B",
+          "text": "Pela redução automática do diâmetro do hélice, sem alteração do ângulo das pás."
+        },
+        {
+          "key": "C",
+          "text": "Pela interrupção do fluxo no cubo, que transforma o empuxo avante em empuxo a ré sem modificar o passo."
+        },
+        {
+          "key": "D",
+          "text": "Pela rotação das pás em torno de seus próprios eixos para passar a um passo negativo, invertendo o empuxo enquanto o eixo pode continuar girando no mesmo sentido."
+        },
+        {
+          "key": "E",
+          "text": "Pelo deslocamento axial de todo o hélice para ré, sem alterar a geometria das pás."
+        }
+      ],
+      "correct_answer": "D",
+      "explanation": "No propulsor de passo controlável, cada pá é montada no cubo sobre um eixo próprio e o mecanismo interno permite alterar — inclusive inverter — o passo durante o funcionamento. Lewis destaca que, em navios com máquinas propulsoras que não revertem a rotação, a inversão do passo fornece potência a ré sem inverter o sentido de rotação do eixo. A mudança de passo também permite ajustar o funcionamento a condições operacionais distintas. Portanto, D descreve o mecanismo e o efeito propulsivo; as demais alternativas confundem o sistema com reversão mecânica, mudança de diâmetro ou deslocamento do hélice.",
+      "source": {
+        "author": "Edward V. Lewis (editor)",
+        "title": "Principles of Naval Architecture, Volume II",
+        "edition": "Second Revision / third edition, first printing November 1988",
+        "locator": "Chapter VI, §10.6 — Controllable-Pitch Propellers, printed pp.230–231 (PDF pp.239–240).",
+        "printed_page": "230–231",
+        "pdf_page": "239–240"
+      },
+      "tags": [
+        "Propulsão do navio e propulsores",
+        "Propulsor de passo controlável",
+        "propulsor de passo controlável",
+        "manobrabilidade",
+        "pna-v2",
+        "pna-v2::ch6-s10",
+        "propulsor-de-passo-controlavel"
+      ],
+      "taxonomy": {
+        "subject_id": "I",
+        "subject_slug": "manobrabilidade",
+        "bibliography_id": "pna-v2",
+        "chapter_id": "pna-v2::ch6-s10",
+        "topic_id": "I-pna-v2-ch6-s10-2-16-propulsor-de-passo-controlavel",
+        "subtopic_id": null
+      },
+      "tracking": {
+        "subject_slug": "manobrabilidade",
+        "work": {
+          "id": "pna-v2",
+          "title": "LEWIS — Principles of Naval Architecture, Volume II",
+          "author": "LEWIS, Edward V."
+        },
+        "chapter": {
+          "id": "pna-v2::ch6-s10",
+          "number": "ch6-s10",
+          "title": "Chapter VI – Propulsion — Section 10: Other propulsion devices",
+          "label": "Chapter VI – Propulsion — Section 10: Other propulsion devices"
+        },
+        "section": "Chapter VI, §10.6 — Controllable-Pitch Propellers, printed pp.230–231 (PDF pp.239–240).",
+        "module": "2. Propulsão do navio e propulsores",
+        "topic": {
+          "id": "I-pna-v2-ch6-s10-2-16-propulsor-de-passo-controlavel",
+          "title": "Propulsor de passo controlável"
+        }
+      },
+      "provenance": {
+        "method": "individual-source-audit",
+        "audit_method": "individual-source-audit",
+        "source_audit": {
+          "audit_id": "PSCPP-MAN-176",
+          "reviewed_on": "2026-12-15",
+          "baseline_main_sha": "b3db0c3ddda46c7deb87ae239a0ef33f848c8341",
+          "canonical_blob_sha": "7d91a960b5901e1595e723d0382ddd3693616a62",
+          "primary_source": "Principles of Naval Architecture, Volume II",
+          "edition": "Second Revision / third edition, first printing November 1988",
+          "locator": "Chapter VI, §10.6 — Controllable-Pitch Propellers, printed pp.230–231 (PDF pp.239–240).",
+          "fields_reviewed": [
+            "enunciado",
+            "alternativas A-E",
+            "gabarito",
+            "justificativa",
+            "obra",
+            "edição",
+            "capítulo",
+            "seção",
+            "página impressa",
+            "taxonomia",
+            "tracking",
+            "conteúdo servido",
+            "resposta única"
+          ],
+          "result": "reviewed-and-corrected"
+        }
+      }
+    },
+    {
+      "id": "MAN-1665",
+      "subject": "Manobrabilidade do Navio",
+      "module": "2. Propulsão do navio e propulsores",
+      "topic_code": "2.17",
+      "topic": "Interação casco-propulsor",
+      "difficulty": "Fácil",
+      "style": "Situacional",
+      "question": "Na análise de autopropulsão, que significado físico deve ser atribuído, respectivamente, aos fatores w e t?",
+      "options": [
+        {
+          "key": "A",
+          "text": "A esteira efetiva é a razão entre torque e empuxo; a dedução de empuxo é a razão entre diâmetro e passo do hélice."
+        },
+        {
+          "key": "B",
+          "text": "A esteira efetiva é determinada apenas em ensaio de hélice isolada, sem considerar o campo de velocidades produzido pelo casco."
+        },
+        {
+          "key": "C",
+          "text": "A dedução de empuxo representa somente a perda mecânica no redutor e não depende da resistência do casco."
+        },
+        {
+          "key": "D",
+          "text": "A interação casco–propulsor existe apenas em navios de dois eixos e desaparece em configurações de eixo único."
+        },
+        {
+          "key": "E",
+          "text": "A esteira efetiva representa a redução da velocidade de entrada no propulsor em relação à velocidade do navio; a dedução de empuxo relaciona a resistência de reboque ao empuxo requerido no ponto de autopropulsão, por (1 − t) = R/T."
+        }
+      ],
+      "correct_answer": "E",
+      "explanation": "Lewis descreve a esteira efetiva a partir dos resultados de autopropulsão e das características em água aberta do hélice: o campo de velocidades atrás do casco reduz a velocidade de entrada efetiva em relação à velocidade do navio. Na mesma análise, a dedução de empuxo é obtida quando resistência e empuxo são conhecidos no ponto de autopropulsão; a relação apresentada é (1 − t) = R/T, com R como resistência do modelo rebocado na condição pertinente. Assim, E diferencia os dois fatores e os vincula à interação hidrodinâmica entre casco e propulsor.",
+      "source": {
+        "author": "Edward V. Lewis (editor)",
+        "title": "Principles of Naval Architecture, Volume II",
+        "edition": "Second Revision / third edition, first printing November 1988",
+        "locator": "Chapter VI, §4.2 — Wake, printed pp.154–155 (PDF pp.163–164); §5.3 — Values of Wake, Thrust Deduction Fractions and Relative Rotative Efficiency, printed pp.158–161 (PDF pp.167–170).",
+        "printed_page": "154–155; 158–161",
+        "pdf_page": "163–164; 167–170"
+      },
+      "tags": [
+        "Propulsão do navio e propulsores",
+        "Interação casco-propulsor",
+        "interação casco-propulsor",
+        "manobrabilidade",
+        "pna-v2",
+        "pna-v2::ch6-s4",
+        "interacao-casco-propulsor"
+      ],
+      "taxonomy": {
+        "subject_id": "I",
+        "subject_slug": "manobrabilidade",
+        "bibliography_id": "pna-v2",
+        "chapter_id": "pna-v2::ch6-s4",
+        "topic_id": "I-pna-v2-ch6-s4-2-17-interacao-casco-propulsor",
+        "subtopic_id": null
+      },
+      "tracking": {
+        "subject_slug": "manobrabilidade",
+        "work": {
+          "id": "pna-v2",
+          "title": "LEWIS — Principles of Naval Architecture, Volume II",
+          "author": "LEWIS, Edward V."
+        },
+        "chapter": {
+          "id": "pna-v2::ch6-s4",
+          "number": "ch6-s4",
+          "title": "Chapter VI – Propulsion — Section 4: Interaction between Hull and Propeller",
+          "label": "Chapter VI – Propulsion — Section 4: Interaction between Hull and Propeller"
+        },
+        "section": "Chapter VI, §4.2 — Wake, printed pp.154–155 (PDF pp.163–164); §5.3 — Values of Wake, Thrust Deduction Fractions and Relative Rotative Efficiency, printed pp.158–161 (PDF pp.167–170).",
+        "module": "2. Propulsão do navio e propulsores",
+        "topic": {
+          "id": "I-pna-v2-ch6-s4-2-17-interacao-casco-propulsor",
+          "title": "Interação casco-propulsor"
+        }
+      },
+      "provenance": {
+        "method": "individual-source-audit",
+        "audit_method": "individual-source-audit",
+        "source_audit": {
+          "audit_id": "PSCPP-MAN-176",
+          "reviewed_on": "2026-12-15",
+          "baseline_main_sha": "b3db0c3ddda46c7deb87ae239a0ef33f848c8341",
+          "canonical_blob_sha": "7d91a960b5901e1595e723d0382ddd3693616a62",
+          "primary_source": "Principles of Naval Architecture, Volume II",
+          "edition": "Second Revision / third edition, first printing November 1988",
+          "locator": "Chapter VI, §4.2 — Wake, printed pp.154–155 (PDF pp.163–164); §5.3 — Values of Wake, Thrust Deduction Fractions and Relative Rotative Efficiency, printed pp.158–161 (PDF pp.167–170).",
+          "fields_reviewed": [
+            "enunciado",
+            "alternativas A-E",
+            "gabarito",
+            "justificativa",
+            "obra",
+            "edição",
+            "capítulo",
+            "seção",
+            "página impressa",
+            "taxonomia",
+            "tracking",
+            "conteúdo servido",
+            "resposta única"
+          ],
+          "result": "reviewed-and-corrected"
+        }
+      }
+    }
+  ]
+}

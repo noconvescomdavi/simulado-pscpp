@@ -1,0 +1,382 @@
+{
+  "audit": {
+    "audit_id": "PSCPP-MAN-175",
+    "reviewed_on": "2026-12-14",
+    "baseline_main_sha": "b3db0c3ddda46c7deb87ae239a0ef33f848c8341",
+    "canonical_bank_path": "data/questions/manobrabilidade.json",
+    "canonical_bank_blob_sha": "7d91a960b5901e1595e723d0382ddd3693616a62",
+    "canonical_record_count": 4089,
+    "reviewed_ids": [
+      "MAN-1683",
+      "MAN-1684",
+      "MAN-1685",
+      "MAN-1686"
+    ],
+    "answer_keys_preserved": true,
+    "pending_ids": [
+      "MAN-1679",
+      "MAN-1681",
+      "MAN-1684"
+    ],
+    "sources": [
+      {
+        "title": "Lewis, Principles of Naval Architecture, Volume III",
+        "edition": "Second Revision, first printing November 1989",
+        "drive_file_id": "1Za6N1Cbbo6v_ZZ-g1UxFWQ82SLsMrOjp",
+        "locators": [
+          "Chapter IX §4.3, printed pp.202–204 / PDF pp.211–213",
+          "Chapter IX §10.9, printed p.263 / PDF p.272"
+        ]
+      },
+      {
+        "title": "IMO Resolution MSC.137(76)",
+        "edition": "Adopted 4 December 2002",
+        "url": "https://navcen.uscg.gov/sites/default/files/pdf/marcomms/imo/msc_resolutions/Resolution%20MSC.137%2876%29.pdf",
+        "locators": [
+          "Annex 6 §4.2.3, p.3",
+          "Annex 6 §§5.2–5.3, p.5"
+        ]
+      }
+    ],
+    "preserved": [
+      "IDs",
+      "gabaritos",
+      "módulos",
+      "topic_code",
+      "dificuldade",
+      "estilo",
+      "topic_id histórico",
+      "estado de atividade/quarentena",
+      "banco separado do Simulado PSCPP"
+    ],
+    "notes": [
+      "MAN-1684 foi cotejada documentalmente, mas permanece fora do override/serving por quarentena canônica; nenhuma restauração de atividade autorizada."
+    ]
+  },
+  "questions": [
+    {
+      "id": "MAN-1683",
+      "subject": "Manobrabilidade do Navio",
+      "module": "4. Controlabilidade e padrões de manobrabilidade",
+      "topic_code": "4.35",
+      "topic": "Curva espiral",
+      "difficulty": "Médio",
+      "style": "Situacional",
+      "question": "Durante uma prova de mar destinada a avaliar a estabilidade direcional, qual procedimento caracteriza o ensaio espiral direto (Dieudonné)?",
+      "options": [
+        {
+          "key": "A",
+          "text": "Aplicar leme alternadamente a 10° para cada bordo sempre que o aproamento variar 10°."
+        },
+        {
+          "key": "B",
+          "text": "Manter o leme a meio e medir somente o avanço e o diâmetro tático de uma curva de giro."
+        },
+        {
+          "key": "C",
+          "text": "Estabilizar o navio em velocidade e rumo; aplicar ângulos sucessivos de leme, mantendo cada um até a taxa de guinada atingir regime aproximadamente constante, e relacionar as taxas aos ângulos de leme."
+        },
+        {
+          "key": "D",
+          "text": "Executar uma parada total, medir o track reach e repetir com diferentes rotações de máquina a ré."
+        },
+        {
+          "key": "E",
+          "text": "Impor uma taxa de guinada constante e medir o ângulo médio de leme necessário, procedimento próprio do ensaio espiral reverso."
+        }
+      ],
+      "correct_answer": "C",
+      "explanation": "Lewis descreve o ensaio espiral direto como uma prova em que o navio é estabilizado em rumo e velocidade; o leme é colocado em um ângulo e mantido até a taxa de guinada se tornar aproximadamente constante. O procedimento é repetido em pequenos incrementos de leme de um bordo ao outro e de volta. O gráfico da taxa de guinada em função do ângulo de leme caracteriza a estabilidade direcional e pode revelar histerese em navios instáveis. No ensaio espiral reverso (§4.4), em contraste, impõe-se uma taxa de guinada e mede-se o ângulo médio de leme necessário.",
+      "source": {
+        "author": "Edward V. Lewis (editor)",
+        "title": "Principles of Naval Architecture, Volume III",
+        "edition": "Second Revision, first printing November 1989",
+        "locator": "Chapter IX, §4.3 — The Dieudonné Spiral Maneuver, printed pp.202–204 (PDF pp.211–213).",
+        "printed_page": "202–204",
+        "pdf_page": "211–213"
+      },
+      "tags": [
+        "Controlabilidade e padrões de manobrabilidade",
+        "Curva espiral",
+        "curva espiral",
+        "manobrabilidade",
+        "msc137",
+        "msc137::annex6",
+        "curva-espiral"
+      ],
+      "taxonomy": {
+        "subject_id": "I",
+        "subject_slug": "manobrabilidade",
+        "bibliography_id": "pna-v3",
+        "chapter_id": "pna-v3::ch9-s4",
+        "topic_id": "I-msc137-annex6-4-35-curva-espiral",
+        "subtopic_id": null
+      },
+      "tracking": {
+        "subject_slug": "manobrabilidade",
+        "work": {
+          "id": "pna-v3",
+          "title": "Principles of Naval Architecture, Volume III",
+          "author": "Edward V. Lewis (editor)"
+        },
+        "chapter": {
+          "id": "pna-v3::ch9-s4",
+          "number": "ch9-s4",
+          "title": "Chapter IX — Section 4: Analysis of Course Keeping and Controls-fixed Stability",
+          "label": "Chapter IX — Section 4: Analysis of Course Keeping and Controls-fixed Stability"
+        },
+        "section": "Chapter IX, §4.3 — The Dieudonné Spiral Maneuver, printed pp.202–204 (PDF pp.211–213).",
+        "module": "4. Controlabilidade e padrões de manobrabilidade",
+        "topic": {
+          "id": "I-msc137-annex6-4-35-curva-espiral",
+          "title": "Curva espiral"
+        }
+      },
+      "provenance": {
+        "method": "individual-source-audit",
+        "audit_method": "individual-source-audit",
+        "source_audit": {
+          "audit_id": "PSCPP-MAN-175",
+          "reviewed_on": "2026-12-14",
+          "baseline_main_sha": "b3db0c3ddda46c7deb87ae239a0ef33f848c8341",
+          "canonical_blob_sha": "7d91a960b5901e1595e723d0382ddd3693616a62",
+          "primary_source": "Principles of Naval Architecture, Volume III",
+          "edition": "Second Revision, first printing November 1989",
+          "locator": "Chapter IX, §4.3 — The Dieudonné Spiral Maneuver, printed pp.202–204 (PDF pp.211–213).",
+          "fields_reviewed": [
+            "enunciado",
+            "alternativas A-E",
+            "gabarito",
+            "justificativa",
+            "obra",
+            "edição",
+            "capítulo",
+            "seção",
+            "página impressa",
+            "taxonomia",
+            "tracking",
+            "conteúdo servido",
+            "resposta única"
+          ],
+          "result": "reviewed-and-corrected"
+        }
+      }
+    },
+    {
+      "id": "MAN-1685",
+      "subject": "Manobrabilidade do Navio",
+      "module": "4. Controlabilidade e padrões de manobrabilidade",
+      "topic_code": "4.37",
+      "topic": "Movimento a ré",
+      "difficulty": "Fácil",
+      "style": "Situacional",
+      "question": "Durante uma aproximação ao cais, após o comando de propulsão no sentido oposto ao deslocamento inicial, qual relação física permite avaliar a resposta longitudinal do navio?",
+      "options": [
+        {
+          "key": "A",
+          "text": "Considerar que a velocidade a ré é sempre igual à velocidade avante para a mesma rotação do eixo."
+        },
+        {
+          "key": "B",
+          "text": "Desprezar a distância percorrida e calcular a velocidade somente pela potência nominal do motor."
+        },
+        {
+          "key": "C",
+          "text": "Assumir que a velocidade a ré independe da força propulsiva e das condições hidrodinâmicas."
+        },
+        {
+          "key": "D",
+          "text": "Usar exclusivamente o diâmetro tático da curva de giro como medida da aceleração longitudinal."
+        },
+        {
+          "key": "E",
+          "text": "Relacionar o trabalho da força aceleradora instantânea ao aumento da energia cinética do navio; a velocidade a ré alcançada depende da força e da distância percorrida."
+        }
+      ],
+      "correct_answer": "E",
+      "explanation": "Na §10.9, Lewis apresenta a velocidade a ré alcançada após determinado tempo a partir do repouso por meio do balanço entre o trabalho da força aceleradora instantânea ao longo da distância e a energia cinética adquirida pelo navio. O texto também observa que, em manobras junto a cais, a velocidade a ré após percorrer um comprimento de navio pode ser usada como referência operacional, mas não fixa um valor universal: experiência e condições hidrográficas orientam o valor desejável. A alternativa E resume a relação física sem inventar um limite normativo.",
+      "source": {
+        "author": "Edward V. Lewis (editor)",
+        "title": "Principles of Naval Architecture, Volume III",
+        "edition": "Second Revision, first printing November 1989",
+        "locator": "Chapter IX, §10.9 — Backing Times, Distances, and Velocities, printed p.263 (PDF p.272).",
+        "printed_page": "263",
+        "pdf_page": "272"
+      },
+      "tags": [
+        "Controlabilidade e padrões de manobrabilidade",
+        "Movimento a ré",
+        "movimento a ré",
+        "manobrabilidade",
+        "msc137",
+        "msc137::annex6",
+        "movimento-a-re"
+      ],
+      "taxonomy": {
+        "subject_id": "I",
+        "subject_slug": "manobrabilidade",
+        "bibliography_id": "pna-v3",
+        "chapter_id": "pna-v3::ch9-s10",
+        "topic_id": "I-msc137-annex6-4-37-movimento-a-re",
+        "subtopic_id": null
+      },
+      "tracking": {
+        "subject_slug": "manobrabilidade",
+        "work": {
+          "id": "pna-v3",
+          "title": "Principles of Naval Architecture, Volume III",
+          "author": "Edward V. Lewis (editor)"
+        },
+        "chapter": {
+          "id": "pna-v3::ch9-s10",
+          "number": "ch9-s10",
+          "title": "Chapter IX — Section 10: Accelerating, Stopping and Backing",
+          "label": "Chapter IX — Section 10: Accelerating, Stopping and Backing"
+        },
+        "section": "Chapter IX, §10.9 — Backing Times, Distances, and Velocities, printed p.263 (PDF p.272).",
+        "module": "4. Controlabilidade e padrões de manobrabilidade",
+        "topic": {
+          "id": "I-msc137-annex6-4-37-movimento-a-re",
+          "title": "Movimento a ré"
+        }
+      },
+      "provenance": {
+        "method": "individual-source-audit",
+        "audit_method": "individual-source-audit",
+        "source_audit": {
+          "audit_id": "PSCPP-MAN-175",
+          "reviewed_on": "2026-12-14",
+          "baseline_main_sha": "b3db0c3ddda46c7deb87ae239a0ef33f848c8341",
+          "canonical_blob_sha": "7d91a960b5901e1595e723d0382ddd3693616a62",
+          "primary_source": "Principles of Naval Architecture, Volume III",
+          "edition": "Second Revision, first printing November 1989",
+          "locator": "Chapter IX, §10.9 — Backing Times, Distances, and Velocities, printed p.263 (PDF p.272).",
+          "fields_reviewed": [
+            "enunciado",
+            "alternativas A-E",
+            "gabarito",
+            "justificativa",
+            "obra",
+            "edição",
+            "capítulo",
+            "seção",
+            "página impressa",
+            "taxonomia",
+            "tracking",
+            "conteúdo servido",
+            "resposta única"
+          ],
+          "result": "reviewed-and-corrected"
+        }
+      }
+    },
+    {
+      "id": "MAN-1686",
+      "subject": "Manobrabilidade do Navio",
+      "module": "4. Controlabilidade e padrões de manobrabilidade",
+      "topic_code": "4.38",
+      "topic": "Critérios IMO",
+      "difficulty": "Médio",
+      "style": "Situacional",
+      "question": "Ao verificar a conformidade de um navio com os critérios de manobrabilidade da IMO MSC.137(76), qual procedimento respeita as condições e os critérios estabelecidos pela resolução?",
+      "options": [
+        {
+          "key": "A",
+          "text": "Conduzir as provas para ambos os bordos nas condições prescritas — água profunda e irrestrita, ambiente calmo, condição de carga e aproximação estabilizada — e comparar os resultados com os limites específicos de giro, guinada e parada da seção 5.3."
+        },
+        {
+          "key": "B",
+          "text": "Aplicar os limites sem considerar calado, carregamento, ambiente ou condição de aproximação."
+        },
+        {
+          "key": "C",
+          "text": "Substituir os ensaios padronizados por comparação informal com navios de dimensões semelhantes."
+        },
+        {
+          "key": "D",
+          "text": "Verificar exclusivamente a estabilidade intacta, pois os critérios não abrangem manobras de parada."
+        },
+        {
+          "key": "E",
+          "text": "Considerar apenas a velocidade máxima e dispensar as provas de giro e zigue-zague."
+        }
+      ],
+      "correct_answer": "A",
+      "explanation": "A §5.2 especifica as condições de avaliação: provas para ambos os bordos, água profunda e irrestrita, ambiente calmo, navio em condição de carga prescrita e aproximação estabilizada na velocidade de teste. A §5.3 estabelece critérios quantitativos distintos para capacidade de giro, capacidade inicial de guinada, controle de guinada/rumo nos testes zig-zag e capacidade de parada. A alternativa A reúne as condições e a natureza dos critérios sem substituir os limites numéricos por comparação informal.",
+      "source": {
+        "author": "International Maritime Organization",
+        "title": "IMO Resolution MSC.137(76) — Standards for Ship Manoeuvrability",
+        "edition": "Resolution MSC.137(76), adopted 4 December 2002",
+        "locator": "Annex 6, §§5.2–5.3 — Conditions of application and manoeuvrability criteria, printed Annex 6 p.5 (PDF p.5).",
+        "printed_page": "Annex 6, p.5",
+        "pdf_page": "5"
+      },
+      "tags": [
+        "Controlabilidade e padrões de manobrabilidade",
+        "Critérios IMO",
+        "critérios imo",
+        "manobrabilidade",
+        "msc137",
+        "msc137::annex6",
+        "criterios-imo"
+      ],
+      "taxonomy": {
+        "subject_id": "I",
+        "subject_slug": "manobrabilidade",
+        "bibliography_id": "msc137",
+        "chapter_id": "msc137::annex6",
+        "topic_id": "I-msc137-annex6-4-38-criterios-imo",
+        "subtopic_id": null
+      },
+      "tracking": {
+        "subject_slug": "manobrabilidade",
+        "work": {
+          "id": "msc137",
+          "title": "IMO Resolution MSC.137(76) — Standards for Ship Manoeuvrability",
+          "author": "International Maritime Organization"
+        },
+        "chapter": {
+          "id": "msc137::annex6",
+          "number": "annex6",
+          "title": "Annex 6 — Standards for Ship Manoeuvrability",
+          "label": "Annex 6 — Standards for Ship Manoeuvrability"
+        },
+        "section": "Annex 6, §§5.2–5.3 — Conditions of application and manoeuvrability criteria, printed Annex 6 p.5 (PDF p.5).",
+        "module": "4. Controlabilidade e padrões de manobrabilidade",
+        "topic": {
+          "id": "I-msc137-annex6-4-38-criterios-imo",
+          "title": "Critérios IMO"
+        }
+      },
+      "provenance": {
+        "method": "individual-source-audit",
+        "audit_method": "individual-source-audit",
+        "source_audit": {
+          "audit_id": "PSCPP-MAN-175",
+          "reviewed_on": "2026-12-14",
+          "baseline_main_sha": "b3db0c3ddda46c7deb87ae239a0ef33f848c8341",
+          "canonical_blob_sha": "7d91a960b5901e1595e723d0382ddd3693616a62",
+          "primary_source": "IMO Resolution MSC.137(76) — Standards for Ship Manoeuvrability",
+          "edition": "Resolution MSC.137(76), adopted 4 December 2002",
+          "locator": "Annex 6, §§5.2–5.3 — Conditions of application and manoeuvrability criteria, printed Annex 6 p.5 (PDF p.5).",
+          "fields_reviewed": [
+            "enunciado",
+            "alternativas A-E",
+            "gabarito",
+            "justificativa",
+            "obra",
+            "edição",
+            "capítulo",
+            "seção",
+            "página impressa",
+            "taxonomia",
+            "tracking",
+            "conteúdo servido",
+            "resposta única"
+          ],
+          "result": "reviewed-and-corrected"
+        }
+      }
+    }
+  ]
+}

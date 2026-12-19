@@ -1,0 +1,98 @@
+{
+  "audit": {
+    "audit_id": "PSCPP-MAN-190",
+    "batch": "Manobrabilidade — revisão individual MAN-3912: ensaio de resistência e esteira nominal",
+    "reviewed_on": "2026-12-18",
+    "baseline_main_sha": "b3db0c3ddda46c7deb87ae239a0ef33f848c8341",
+    "canonical_bank_path": "data/questions/manobrabilidade.json",
+    "canonical_bank_blob_sha": "7d91a960b5901e1595e723d0382ddd3693616a62",
+    "canonical_record_count": 4089,
+    "runtime_source_path": "lib/question-banks-source.js",
+    "restoration_loader_path": "lib/question-restorations.js",
+    "catalog_path": "data/study/bibliography.js",
+    "separate_pscpp_bank": "not modified",
+    "reviewed_ids": [
+      "MAN-3912"
+    ],
+    "pending_ids": [],
+    "answer_keys_preserved": true,
+    "primary_sources": [
+      {
+        "authority": "Lars Larsson; Hoyte C. Raven",
+        "title": "Ship Resistance and Flow",
+        "edition": "2010",
+        "locator": "Chapter 3 §§3.1, 3.3.1–3.3.2; Chapter 8 §8.4.2",
+        "printed_pages": "10–12, 105",
+        "pdf_pages": "27–29, 125",
+        "drive_file_id": "13HdSKrNRXnV7T2tuKRleVVt7VTYmY7iZ",
+        "url": "https://drive.google.com/file/d/13HdSKrNRXnV7T2tuKRleVVt7VTYmY7iZ/view"
+      }
+    ],
+    "scope_note": "Correção editorial e bibliográfica por restauração de conteúdo. ID, gabarito C, módulo, topic_code, taxonomy, tracking e estado canônico de qualidade/quarentena preservados. A assertiva IV foi substituída por fato independente e verificável de medição da esteira nominal; não houve alteração do banco canônico."
+  },
+  "questions": [
+    {
+      "id": "MAN-3912",
+      "question": "De acordo com Larsson e Raven, em Ship Resistance and Flow, analise as afirmativas sobre ensaios de resistência e medição da esteira nominal e assinale a opção correta:\nI) O ensaio convencional de resistência em tanque de provas é realizado exclusivamente com o modelo autopropelido.\nII) A esteira nominal corresponde ao campo de velocidades no local do propulsor, medido no modelo sem propulsor, distinguindo-se do campo com o propulsor em operação.\nIII) Para reproduzir corretamente os efeitos da gravidade sobre a superfície livre e as ondas, o ensaio de modelo deve dispensar a igualdade do número de Froude entre modelo e navio.\nIV) Na medição convencional da esteira nominal, uma haste/régua de tubos de Pitot pode ser posicionada em diferentes ângulos e raios em torno do centro do eixo para percorrer o plano do propulsor e medir as componentes axial, radial e tangencial da velocidade.",
+      "options": [
+        {
+          "key": "A",
+          "text": "Apenas as afirmativas I e II são verdadeiras."
+        },
+        {
+          "key": "B",
+          "text": "Apenas as afirmativas I e III são verdadeiras."
+        },
+        {
+          "key": "C",
+          "text": "Apenas as afirmativas II e IV são verdadeiras."
+        },
+        {
+          "key": "D",
+          "text": "Apenas as afirmativas III e IV são verdadeiras."
+        },
+        {
+          "key": "E",
+          "text": "As afirmativas I, II, III e IV são verdadeiras."
+        }
+      ],
+      "correct_answer": "C",
+      "explanation": "A alternativa C é a única correta. I é falsa: em §3.1, o ensaio convencional de resistência é descrito como teste de modelo rebocado por carro de provas, com medição da força de reboque; não é exclusivamente autopropelido. II é verdadeira: §8.4.2 define a medição convencional da esteira como determinação do campo de velocidades na posição do propulsor em modelo sem propulsor, denominado esteira nominal. III é falsa: §§3.3.1–3.3.2 explicam que a igualdade do número de Froude é necessária para reproduzir o efeito da gravidade na superfície livre e que a solução prática é ensaiar à mesma condição de Froude, sacrificando a igualdade de Reynolds. IV é verdadeira: §8.4.2 descreve a varredura do plano do propulsor por rake de tubos de Pitot em diferentes ângulos e raios, medindo as componentes axial, radial e tangencial. Assim, somente II e IV são verdadeiras; a chave C é preservada.",
+      "source": {
+        "author": "LARSSON, Lars; RAVEN, Hoyte C.",
+        "title": "Ship Resistance and Flow",
+        "edition": "2010",
+        "locator": "Chapter 3 §§3.1, 3.3.1–3.3.2; Chapter 8 §8.4.2",
+        "printed_page": "10–12, 105",
+        "pdf_page": "27–29, 125",
+        "drive_file_name": "LARSSON C. Ship resistance and flow..pdf",
+        "drive_file_id": "13HdSKrNRXnV7T2tuKRleVVt7VTYmY7iZ",
+        "drive_url": "https://drive.google.com/file/d/13HdSKrNRXnV7T2tuKRleVVt7VTYmY7iZ/view"
+      },
+      "provenance": {
+        "method": "individual-source-audit",
+        "audit_method": "individual-source-audit",
+        "source_audit": {
+          "result": "stem-and-duplicate-repaired; all-four-assertions-source-verified",
+          "answer_key_changed": false,
+          "original_answer": "C",
+          "revised_answer": "C",
+          "assertions": [
+            "I=false",
+            "II=true",
+            "III=false",
+            "IV=true"
+          ],
+          "duplicate_assertions_removed": [
+            "II",
+            "IV"
+          ],
+          "source_pages_verified": [
+            "Chapter 3 pp.10–12",
+            "Chapter 8 §8.4.2 p.105"
+          ]
+        }
+      }
+    }
+  ]
+}

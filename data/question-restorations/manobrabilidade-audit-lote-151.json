@@ -1,0 +1,148 @@
+{
+  "audit": {
+    "audit_id": "PSCPP-MAN-151",
+    "reviewed_on": "2026-12-12",
+    "baseline_main_sha": "b3db0c3ddda46c7deb87ae239a0ef33f848c8341",
+    "canonical_bank_path": "data/questions/manobrabilidade.json",
+    "canonical_bank_blob_sha": "7d91a960b5901e1595e723d0382ddd3693616a62",
+    "canonical_record_count": 4089,
+    "runtime_source_path": "lib/question-banks-source.js",
+    "restoration_loader_path": "lib/question-restorations.js",
+    "catalog_path": "data/study/bibliography.js",
+    "separate_pscpp_bank": "not modified",
+    "reviewed_ids": [
+      "MAN-1679"
+    ],
+    "answer_keys_preserved": true,
+    "primary_sources": [
+      {
+        "title": "IMO Resolution MSC.137(76) — Standards for Ship Manoeuvrability",
+        "edition": "Resolution MSC.137(76), adopted 4 December 2002",
+        "url": "https://navcen.uscg.gov/sites/default/files/pdf/marcomms/imo/msc_resolutions/Resolution%20MSC.137%2876%29.pdf",
+        "checked": "Annex 6 §§4.2.2–4.2.7 and 5.3"
+      }
+    ],
+    "decisions": [
+      "MAN-1679: stem refeito para remover fragmentos concatenados; cinco alternativas passam a testar definições distintas do próprio Annex 6.",
+      "Gabarito D preservado: a afirmação de que o leme permanece fixo durante todo o zig-zag contradiz a alternância de leme definida em Annex 6 §4.2.5 e o procedimento §4.2.6.",
+      "Localizador restringido a Annex 6 §§4.2.2–4.2.7 e 5.3; explicação demonstra a evidência de cada alternativa.",
+      "ID, topic_code, topic_id, capítulo, módulo, estilo e estado de atividade preservados; banco canônico e banco separado do Simulado PSCPP não editados."
+    ]
+  },
+  "questions": [
+    {
+      "id": "MAN-1679",
+      "subject": "Manobrabilidade do Navio",
+      "module": "4. Controlabilidade e padrões de manobrabilidade",
+      "topic": "Avanço",
+      "difficulty": "Difícil",
+      "style": "Assinale a incorreta",
+      "question_type": "Assinale a incorreta",
+      "taxonomy": {
+        "subject_id": "I",
+        "subject_slug": "manobrabilidade",
+        "bibliography_id": "msc137",
+        "chapter_id": "msc137::annex6",
+        "topic_id": "I-msc137-annex6-4-2-avanco",
+        "subtopic_id": null
+      },
+      "tracking": {
+        "subject_slug": "manobrabilidade",
+        "work": {
+          "id": "msc137",
+          "title": "IMO Resolution MSC.137(76) — Standards for Ship Manoeuvrability",
+          "author": "INTERNATIONAL MARITIME ORGANIZATION (IMO)"
+        },
+        "chapter": {
+          "id": "msc137::annex6",
+          "number": "annex6",
+          "title": "Annex 6 – Standards for Ship Manoeuvrability",
+          "label": "Annex 6 – Standards for Ship Manoeuvrability"
+        },
+        "section": "Annex 6 §§4.2.2–4.2.7 and 5.3",
+        "module": "4. Controlabilidade e padrões de manobrabilidade",
+        "topic": {
+          "id": "I-msc137-annex6-4-2-avanco",
+          "title": "Avanço"
+        }
+      },
+      "source": {
+        "author": "INTERNATIONAL MARITIME ORGANIZATION (IMO)",
+        "title": "Standards for Ship Manoeuvrability",
+        "edition": "Resolution MSC.137(76), adopted 4 December 2002",
+        "locator": "Annex 6 §§4.2.2–4.2.7 and 5.3",
+        "url": "https://navcen.uscg.gov/sites/default/files/pdf/marcomms/imo/msc_resolutions/Resolution%20MSC.137%2876%29.pdf"
+      },
+      "tags": [
+        "avanço",
+        "curva de giro",
+        "zigue-zague",
+        "manobrabilidade",
+        "msc137",
+        "msc137::annex6",
+        "avanco",
+        "pscpp-style-v4",
+        "formato-pscpp-incorreta-v4"
+      ],
+      "provenance": {
+        "method": "individual-source-audit",
+        "source_audit": {
+          "audit_id": "PSCPP-MAN-151",
+          "reviewed_on": "2026-12-12",
+          "baseline_main_sha": "b3db0c3ddda46c7deb87ae239a0ef33f848c8341",
+          "canonical_bank_path": "data/questions/manobrabilidade.json",
+          "canonical_bank_blob_sha": "7d91a960b5901e1595e723d0382ddd3693616a62",
+          "primary_source": {
+            "title": "IMO Resolution MSC.137(76) — Standards for Ship Manoeuvrability",
+            "author": "INTERNATIONAL MARITIME ORGANIZATION (IMO)",
+            "edition": "Resolution MSC.137(76), adopted 4 December 2002",
+            "locator": "Annex 6 §§4.2.2–4.2.7 and 5.3",
+            "url": "https://navcen.uscg.gov/sites/default/files/pdf/marcomms/imo/msc_resolutions/Resolution%20MSC.137%2876%29.pdf"
+          },
+          "fields_reviewed": [
+            "enunciado",
+            "alternativas A–E",
+            "gabarito",
+            "justificativa",
+            "obra",
+            "edição",
+            "capítulo",
+            "seção",
+            "taxonomia",
+            "tracking.section",
+            "camada de restauração servida",
+            "resposta única"
+          ],
+          "source_evidence": "Annex 6 §4.2.2 define turning circle; §4.2.3 advance; §4.2.4 tactical diameter; §4.2.5 zig-zag as alternate helm application; §4.2.6 describes the 10°/10° and 20°/20° execution sequence; §4.2.7 defines first overshoot after the second execute. §5.3 groups turning, initial turning, yaw-checking/course-keeping and stopping criteria.",
+          "limitations": "O cotejo é normativo e conceitual. Não foi alegada consulta às provas históricas PSCPP nem à versão em papel de outra bibliografia."
+        }
+      },
+      "topic_code": "PSCPP.V4.INC.00012",
+      "question": "À luz da Resolução IMO MSC.137(76), Anexo 6, que padroniza os ensaios e critérios de manobrabilidade, assinale a alternativa INCORRETA:",
+      "options": [
+        {
+          "key": "A",
+          "text": "No ensaio de curva de giro, o leme é aplicado a 35° para bombordo ou boreste, ou ao máximo ângulo admissível à velocidade de teste, após aproximação estável com taxa de guinada nula."
+        },
+        {
+          "key": "B",
+          "text": "Avanço é a distância percorrida pelo ponto médio do navio na direção do rumo original, desde a ordem de leme até o aproamento mudar 90°."
+        },
+        {
+          "key": "C",
+          "text": "Diâmetro tático é a distância percorrida pelo ponto médio do navio até o aproamento mudar 180°, medida perpendicularmente ao rumo original."
+        },
+        {
+          "key": "D",
+          "text": "No ensaio de zigue-zague, o leme permanece no primeiro ângulo aplicado durante todo o teste, sem ser invertido quando o navio alcança o desvio de aproamento especificado."
+        },
+        {
+          "key": "E",
+          "text": "Os critérios de aceitação da IMO abrangem capacidade de giro, capacidade inicial de guinada, verificação da guinada/manutenção de rumo e capacidade de parada."
+        }
+      ],
+      "correct_answer": "D",
+      "explanation": "A alternativa D é a incorreta. O Anexo 6 §4.2.5 define o zigue-zague pela aplicação alternada de uma quantidade conhecida de leme para cada bordo quando se atinge o desvio de aproamento especificado. O §4.2.6 descreve as execuções sucessivas e as reversões do leme. A alternativa A corresponde ao §4.2.2; B reproduz a definição de avanço do §4.2.3; C reproduz a definição de diâmetro tático do §4.2.4; e E resume os quatro grupos de critérios do §5.3. Portanto, somente D contradiz o procedimento normativo."
+    }
+  ]
+}

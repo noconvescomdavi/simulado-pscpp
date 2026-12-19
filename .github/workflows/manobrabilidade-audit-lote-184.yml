@@ -1,0 +1,32 @@
+name: Manobrabilidade Audit Lote 184
+
+on:
+  pull_request:
+    types: [opened, synchronize, reopened]
+    paths:
+      - "data/question-restorations/manobrabilidade-audit-lote-184.json"
+      - "lib/question-restorations.js"
+      - "lib/question-banks-source.js"
+      - "lib/question-quality-policy.js"
+      - "data/study/bibliography.js"
+      - "scripts/test-manobrabilidade-audit-lote-184.mjs"
+      - ".github/workflows/manobrabilidade-audit-lote-184.yml"
+  workflow_dispatch:
+
+permissions:
+  contents: read
+
+jobs:
+  validate:
+    runs-on: ubuntu-latest
+    steps:
+      - uses: actions/checkout@v4
+      - uses: actions/setup-node@v4
+        with:
+          node-version: 20
+          cache: npm
+      - run: npm ci
+      - name: Manobrabilidade MAN-1693 — serving, quality-state, taxonomy and filters
+        run: node --no-warnings --experimental-loader ./scripts/pscpp-json-loader.mjs scripts/test-manobrabilidade-audit-lote-184.mjs
+      - name: Production build
+        run: npm run build

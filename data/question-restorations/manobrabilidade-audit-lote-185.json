@@ -1,0 +1,166 @@
+{
+  "audit": {
+    "audit_id": "PSCPP-MAN-185",
+    "batch": "Manobrabilidade — reconstrução individual de MAN-1691 (efeito de banco)",
+    "reviewed_on": "2026-12-17",
+    "baseline_main_sha": "b3db0c3ddda46c7deb87ae239a0ef33f848c8341",
+    "canonical_bank_path": "data/questions/manobrabilidade.json",
+    "canonical_bank_blob_sha": "7d91a960b5901e1595e723d0382ddd3693616a62",
+    "canonical_record_count": 4089,
+    "runtime_source_path": "lib/question-banks-source.js",
+    "restoration_loader_path": "lib/question-restorations.js",
+    "catalog_path": "data/study/bibliography.js",
+    "separate_pscpp_bank": "not modified",
+    "reviewed_ids": [
+      "MAN-1691"
+    ],
+    "answer_keys_preserved": true,
+    "pending_ids": [],
+    "primary_sources": [
+      {
+        "author": "LEWIS, Edward V. (ed.)",
+        "title": "Principles of Naval Architecture, Volume III",
+        "edition": "Second Revision (third edition); copyright 1989",
+        "library_file_id": "libfile_a1e618858e888191ad2c56aa36d4ad01",
+        "filename": "Lewis E.V. Principles of Naval Architecture Second Revision. Volume III, 1988.pdf",
+        "url": "https://drive.google.com/file/d/1Za6N1Cbbo6v_ZZ-g1UxFWQ82SLsMrOjp/view",
+        "locator": "Chapter IX, §13.3 — Effects of Narrow Channels",
+        "printed_page": "282–283",
+        "pdf_page": "291–292"
+      }
+    ],
+    "decisions": [
+      "MAN-1691: mantido o gabarito A; reconstruídos enunciado, cinco alternativas e justificativa para testar a estabilidade posicional com controles fixos no eixo do canal e o requisito de realimentação de distância às margens em controle automático, conforme §13.3. ID, módulo, tópico, topic_id, chapter_id e estado de atividade/quarentena preservados."
+    ],
+    "answer_key_changes": [],
+    "preserved_invariants": [
+      "ID e gabarito A preservados",
+      "Módulo, topic_code, topic_id e chapter_id preservados",
+      "Estado canônico de atividade/quarentena preservado; nenhuma reativação",
+      "Banco canônico não alterado",
+      "Banco separado do Simulado PSCPP não alterado",
+      "Histórico dos alunos não alterado",
+      "Neon não utilizado"
+    ]
+  },
+  "questions": [
+    {
+      "id": "MAN-1691",
+      "subject": "Manobrabilidade do Navio",
+      "module": "5. Efeitos ambientais, águas rasas e interações",
+      "topic_code": "5.43",
+      "topic": "Efeito de banco",
+      "difficulty": "Médio",
+      "style": "Situacional",
+      "question": "Segundo a §13.3, o que deve ser considerado para manter o navio no rumo ao longo do canal?",
+      "options": [
+        {
+          "key": "A",
+          "text": "Sem atuação do controle, o navio não possui estabilidade posicional em relação ao eixo; a condição no centro do canal é um equilíbrio instável, e manter a trajetória exige controle manual ou automático."
+        },
+        {
+          "key": "B",
+          "text": "O navio possui estabilidade posicional natural no eixo, pois a simetria do escoamento gera uma força lateral restauradora."
+        },
+        {
+          "key": "C",
+          "text": "A estabilidade posicional independe da posição transversal e da distância entre o casco e as margens."
+        },
+        {
+          "key": "D",
+          "text": "O controle automático pode manter a trajetória no eixo sem receber sinal contínuo da distância às margens."
+        },
+        {
+          "key": "E",
+          "text": "A condição de equilíbrio instável ocorre somente quando o navio navega fora do eixo do canal."
+        }
+      ],
+      "correct_answer": "A",
+      "explanation": "Lewis afirma que nenhum navio possui estabilidade posicional com controles fixos em relação ao eixo do canal; o navio que opera sobre esse eixo está em equilíbrio instável. A trajetória só pode ser mantida com atuação de controles manuais ou automáticos. Quando o controle é automático, deve receber sinal contínuo da distância a cada margem e incorporar a sensibilidade à posição transversal. Portanto, A é a única alternativa compatível com a §13.3.",
+      "source": {
+        "author": "LEWIS, Edward V. (ed.)",
+        "title": "Principles of Naval Architecture, Volume III",
+        "edition": "Second Revision (third edition); copyright 1989",
+        "locator": "Chapter IX, §13.3 — Effects of Narrow Channels",
+        "printed_page": "282–283",
+        "pdf_page": "291–292"
+      },
+      "tags": [
+        "Efeitos ambientais, águas rasas e interações",
+        "Efeito de banco",
+        "efeito de banco",
+        "manobrabilidade",
+        "pna-v3",
+        "pna-v3::ch9-s13",
+        "efeito-de-banco"
+      ],
+      "taxonomy": {
+        "subject_id": "I",
+        "subject_slug": "manobrabilidade",
+        "bibliography_id": "pna-v3",
+        "chapter_id": "pna-v3::ch9-s13",
+        "topic_id": "I-pna-v3-ch9-s13-5-43-efeito-de-banco",
+        "subtopic_id": null
+      },
+      "tracking": {
+        "subject_slug": "manobrabilidade",
+        "work": {
+          "id": "pna-v3",
+          "title": "LEWIS — Principles of Naval Architecture, Volume III",
+          "author": "LEWIS, Edward V."
+        },
+        "chapter": {
+          "id": "pna-v3::ch9-s13",
+          "number": "ch9-s13",
+          "title": "Chapter IX — Section 13: Vessel Waterway Interactions",
+          "label": "Chapter IX — Section 13: Vessel Waterway Interactions"
+        },
+        "section": "Chapter IX, §13.3 — Effects of Narrow Channels",
+        "module": "5. Efeitos ambientais, águas rasas e interações",
+        "topic": {
+          "id": "I-pna-v3-ch9-s13-5-43-efeito-de-banco",
+          "title": "Efeito de banco"
+        }
+      },
+      "provenance": {
+        "method": "individual-source-audit",
+        "audit_method": "individual-source-audit",
+        "source_audit": {
+          "audit_id": "PSCPP-MAN-185",
+          "reviewed_on": "2026-12-17",
+          "baseline_main_sha": "b3db0c3ddda46c7deb87ae239a0ef33f848c8341",
+          "canonical_blob_sha": "7d91a960b5901e1595e723d0382ddd3693616a62",
+          "primary_source": {
+            "author": "LEWIS, Edward V. (ed.)",
+            "title": "Principles of Naval Architecture, Volume III",
+            "edition": "Second Revision (third edition); copyright 1989",
+            "library_file_id": "libfile_a1e618858e888191ad2c56aa36d4ad01",
+            "filename": "Lewis E.V. Principles of Naval Architecture Second Revision. Volume III, 1988.pdf",
+            "drive_url": "https://drive.google.com/file/d/1Za6N1Cbbo6v_ZZ-g1UxFWQ82SLsMrOjp/view",
+            "locator": "Chapter IX, §13.3 — Effects of Narrow Channels",
+            "printed_page": "282–283",
+            "pdf_page": "291–292"
+          },
+          "fields_reviewed": [
+            "enunciado",
+            "alternativas A–E",
+            "gabarito",
+            "justificativa",
+            "edição",
+            "capítulo",
+            "seção",
+            "página impressa",
+            "página PDF",
+            "taxonomia",
+            "catálogo",
+            "resposta única"
+          ],
+          "source_evidence": "PDF p.292, página impressa 283, §13.3: nenhum navio possui controls-fixed positional stability em relação ao eixo do canal; o navio no eixo está em equilíbrio instável; manter a trajetória exige controles manuais/automáticos e, no automático, sinal contínuo da distância a cada margem.",
+          "visual_limit": "A reconstrução usa a explicação textual da §13.3; as figuras 105–106 e a convenção gráfica de sinais não foram usadas nem inspecionadas.",
+          "duplicate_review": "Comparação direcionada com MAN-B003-08 e itens da família de efeito de banco MAN-500/502/552/554/556/767/820/870/978/1045/1099/1153/1207/1261. A reconstrução foca estabilidade posicional com controles fixos e requisito de realimentação da distância às margens, objetivo distinto das questões sobre sucção, força lateral e direção do momento. Não é busca exaustiva de duplicidades semânticas.",
+          "result": "reconciled-and-editorially-corrected"
+        }
+      }
+    }
+  ]
+}
