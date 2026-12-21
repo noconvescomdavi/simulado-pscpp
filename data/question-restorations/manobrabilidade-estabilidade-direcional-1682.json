@@ -1,0 +1,111 @@
+{
+  "audit": {
+    "batch": "Manobrabilidade — revisão individual MAN-1682",
+    "audit_id": "PSCPP-MAN-DIRECTIONAL-STABILITY-1682",
+    "reviewed_on": "2026-12-21",
+    "baseline_main_sha": "b3db0c3ddda46c7deb87ae239a0ef33f848c8341",
+    "canonical_bank_path": "data/questions/manobrabilidade.json",
+    "canonical_bank_blob_sha": "7d91a960b5901e1595e723d0382ddd3693616a62",
+    "canonical_record_count": 4089,
+    "source": "Lewis, Edward V. (ed.), Principles of Naval Architecture, Volume III, Second Revision, first printing November 1989.",
+    "source_url": "https://drive.google.com/file/d/1Za6N1Cbbo6v_ZZ-g1UxFWQ82SLsMrOjp/view",
+    "locator": "Chapter IX, §3.1, Definitions of Motion Stability, printed pp. 195–196 (PDF pp. 204–205); §3.2 for controls-fixed/controls-working distinctions.",
+    "catalog": "pna-v3::ch9-s3 — Chapter IX, Section 3: Motion Stability and Linear Equations; catalogue pageStart/pageEnd 204–207 correspond to PDF pagination in the indexed source.",
+    "finding": "The canonical record incorrectly attributes directional stability to IMO MSC.137(76), whose Standards for Ship Manoeuvrability do not provide the cited motion-stability classification. The primary Lewis source defines Case II directional stability as retaining both the straight-line attribute and the original direction after disturbance; Case IV positional motion stability additionally retains the original transverse position.",
+    "answer_key": "B retained. The source distinction supports one unique answer when the stem explicitly excludes retention of the original transverse position.",
+    "invariants": [
+      "ID MAN-1682 preserved",
+      "Original answer B preserved",
+      "Canonical bank unchanged",
+      "Taxonomy corrected to pna-v3::ch9-s3",
+      "Only source attribution, locator, stem, options and explanation editorially corrected",
+      "No learner data, history, activity state or quarantine state changed",
+      "Separate Simulado PSCPP bank untouched"
+    ]
+  },
+  "questions": [
+    {
+      "id": "MAN-1682",
+      "topic": "Estabilidade direcional",
+      "topic_code": "4.34",
+      "question_type": "Conceitual",
+      "style": "Conceitual",
+      "question": "Após uma perturbação momentânea em movimento retilíneo, a trajetória final do navio conserva tanto a característica retilínea quanto a direção da trajetória inicial, embora não necessariamente a mesma posição transversal. Como se denomina essa condição de estabilidade?",
+      "options": [
+        {
+          "key": "A",
+          "text": "Estabilidade em linha reta ou dinâmica: a trajetória final conserva a característica retilínea, mas não necessariamente a direção inicial."
+        },
+        {
+          "key": "B",
+          "text": "Estabilidade direcional: a trajetória final conserva a característica retilínea e a direção inicial, sem exigir que o navio retorne à mesma posição transversal."
+        },
+        {
+          "key": "C",
+          "text": "Estabilidade posicional: o navio retorna à trajetória original, conservando também a mesma posição transversal em relação à superfície da Terra."
+        },
+        {
+          "key": "D",
+          "text": "Estabilidade transversal: o navio retorna à condição de equilíbrio de banda após a remoção de um momento inclinante."
+        },
+        {
+          "key": "E",
+          "text": "Controle direcional: capacidade do leme e do sistema de governo de alterar ativamente o rumo, independentemente da resposta do navio após a perturbação."
+        }
+      ],
+      "correct_answer": "B",
+      "explanation": "Lewis et al. classificam os estados de movimento após uma perturbação. No Case I, estabilidade em linha reta ou dinâmica conserva a característica retilínea da trajetória, mas não sua direção. No Case II, estabilidade direcional conserva a característica retilínea e também a direção da trajetória inicial. No Case IV, estabilidade posicional conserva ainda a mesma posição transversal da trajetória original. Como o enunciado exclui a exigência de retorno à posição transversal original, a condição descrita é exclusivamente a estabilidade direcional (B).",
+      "source": {
+        "author": "LEWIS, Edward V. (editor); CRANE, C. L.; EDA, H.; LANDSBURG, A.",
+        "title": "Principles of Naval Architecture, Volume III — Motions in Waves and Controllability",
+        "edition": "Second Revision, first printing, November 1989",
+        "locator": "Chapter IX, §3.1, Definitions of Motion Stability, printed pp. 195–196 (PDF pp. 204–205); §3.2."
+      },
+      "taxonomy": {
+        "subject_id": "I",
+        "subject_slug": "manobrabilidade",
+        "bibliography_id": "pna-v3",
+        "chapter_id": "pna-v3::ch9-s3",
+        "topic_id": "I-pna-v3-ch9-s3-4-34-estabilidade-direcional",
+        "subtopic_id": null
+      },
+      "tracking": {
+        "subject_slug": "manobrabilidade",
+        "work": {
+          "id": "pna-v3",
+          "title": "LEWIS — Principles of Naval Architecture, Volume III",
+          "author": "LEWIS, Edward V. (editor)"
+        },
+        "chapter": {
+          "id": "pna-v3::ch9-s3",
+          "number": "ch9-s3",
+          "title": "Chapter IX — Section 3: Motion Stability and Linear Equations",
+          "label": "Chapter IX — Section 3: Motion Stability and Linear Equations"
+        },
+        "section": "§3.1 Definitions of Motion Stability; §3.2 Course Stability With Controls Fixed and Controls Working",
+        "module": "4. Controlabilidade e padrões de manobrabilidade",
+        "topic": {
+          "id": "I-pna-v3-ch9-s3-4-34-estabilidade-direcional",
+          "title": "Estabilidade direcional"
+        }
+      },
+      "provenance": {
+        "method": "individual-primary-source-audit",
+        "audit_id": "PSCPP-MAN-DIRECTIONAL-STABILITY-1682",
+        "reviewed_on": "2026-12-21",
+        "baseline_main_sha": "b3db0c3ddda46c7deb87ae239a0ef33f848c8341",
+        "canonical_blob_sha": "7d91a960b5901e1595e723d0382ddd3693616a62",
+        "fields_reviewed": [
+          "stem",
+          "options A-E",
+          "correct_answer",
+          "explanation",
+          "source author/title/edition/chapter/section/page",
+          "taxonomy/catalog compatibility"
+        ],
+        "serving_layer": "auditedContentEdits.manobrabilidade",
+        "evidence": "Primary Library PDF, Chapter IX §3.1–§3.2, printed pp.195–196; page images/text read from PDF pages 204–205."
+      }
+    }
+  ]
+}
