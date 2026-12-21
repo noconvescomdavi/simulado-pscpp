@@ -65,3 +65,9 @@ A §10.1 (p. impressa aprox. 251) diferencia aceleração, parada e marcha a ré
 
 ## Limitações
 A Biblioteca foi consultada em /PSCPP_Auditoria/Checkpoints; a listagem não apresentou checkpoint com o prefixo PSCPP_Auditoria_Banco_a_Banco. O relatório do bloco 081 foi localizado e lido, mas é um registro histórico e não substitui releitura do PDF original nesta execução. Nenhuma escrita foi feita na main, nenhum dado Neon foi alterado e não há novo deploy de produção comprovado.
+
+
+## Addendum de estado de CI e Vercel — verificado após o commit do checkpoint
+- Vercel Preview do checkpoint SHA `ab03cfc694a188d96981980fdf0554f1b1ce5068`: deployment `dpl_ArBpwZwVkvVVDLt1KBjSgX33w3a2`, estado `BUILDING` (não READY). URL: https://vercel.com/estibordo/estibordo-pscpp/ArBpwZwVkvVVDLt1KBjSgX33w3a2
+- Workflows para o SHA do checkpoint: CI `in_progress`; PSCPP Integral Bank Audit `in_progress`; Audit Main Question Banks `success`; Full Question Bank Audit `success`.
+- Produção mais recente consultada no projeto estibordo/estibordo-pscpp: deployment `dpl_HkzNv6SxobosrpxCDTcK6Y57fgfX`, `READY`, target production, SHA `b3db0c3ddda46c7deb87ae239a0ef33f848c8341`. Portanto, nenhuma correção da branch está publicada em produção.
