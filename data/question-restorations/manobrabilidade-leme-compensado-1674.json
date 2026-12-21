@@ -1,0 +1,77 @@
+{
+  "audit": {
+    "batch": "Manobrabilidade — revisão individual MAN-1674",
+    "audit_id": "PSCPP-MAN-COMPENSATED-RUDDER-1674",
+    "reviewed_on": "2026-12-20",
+    "baseline_main_sha": "b3db0c3ddda46c7deb87ae239a0ef33f848c8341",
+    "canonical_bank_path": "data/questions/manobrabilidade.json",
+    "canonical_bank_blob_sha": "7d91a960b5901e1595e723d0382ddd3693616a62",
+    "canonical_record_count": 4089,
+    "source": "Lewis (ed.), Principles of Naval Architecture, Volume III, Second Revision, First Printing, November 1989.",
+    "source_url": "https://drive.google.com/file/d/1Za6N1Cbbo6v_ZZ-g1UxFWQ82SLsMrOjp/view",
+    "locator": "Chapter IX §14.7, printed p.310 (PDF p.319): practical rudder balance area forward of the stock centerline reduces rudder torque.",
+    "catalog": "pna-v3::ch9-s14; §14.7 is within the currently authorized/catalogued Chapter IX §14 range.",
+    "finding": "The earlier blocker incorrectly relied on §17.1. The original claim is directly supported by §14.7 and does not require adding an unauthorized §17 catalogue entry.",
+    "invariants": [
+      "ID MAN-1674 preserved",
+      "Original answer D preserved",
+      "Taxonomy/tracking/activity fields inherited unchanged from canonical record by restoration merge",
+      "Canonical bank unchanged",
+      "Separate Simulado PSCPP bank unchanged",
+      "No learner data or quarantine state changed"
+    ]
+  },
+  "questions": [
+    {
+      "id": "MAN-1674",
+      "style": "Conceitual",
+      "question": "Em um leme compensado, qual característica geométrica reduz o torque que precisa ser vencido pela máquina do leme?",
+      "options": [
+        {
+          "key": "A",
+          "text": "Toda a área do leme fica a ré da madre, aumentando o braço da força hidrodinâmica em relação ao eixo."
+        },
+        {
+          "key": "B",
+          "text": "A área à vante da madre elimina a força lateral produzida pelo perfil, tornando desnecessário o acionamento."
+        },
+        {
+          "key": "C",
+          "text": "A área de compensação é instalada no propulsor, de modo que o torque do eixo absorva o momento do leme."
+        },
+        {
+          "key": "D",
+          "text": "Uma parcela da área do leme fica à vante da linha de centro da madre, de modo que sua distribuição de forças reduz o momento resultante em torno do eixo."
+        },
+        {
+          "key": "E",
+          "text": "A compensação depende apenas de aumentar a área total do leme, sem relação com a posição dessa área em relação à madre."
+        }
+      ],
+      "correct_answer": "D",
+      "explanation": "Lewis descreve que, na configuração prática, a parte móvel do leme incorpora área de compensação à vante da linha de centro da madre para reduzir o torque no leme. A alternativa D expressa essa relação geométrica e mecânica. A alternativa A coloca toda a área a ré e não descreve compensação; B confunde redução de torque com eliminação da força lateral; C transfere indevidamente o mecanismo ao eixo propulsor; E ignora a posição da área em relação à madre. O trecho fundamenta a redução de torque, não uma eliminação do esforço nem a dispensa da máquina do leme.",
+      "source": {
+        "author": "LEWIS, Edward V. (editor)",
+        "title": "Principles of Naval Architecture, Volume III",
+        "edition": "Second Revision, First Printing, November 1989",
+        "locator": "Chapter IX §14.7, printed p.310 (PDF p.319)."
+      },
+      "provenance": {
+        "method": "individual-primary-source-audit",
+        "audit_id": "PSCPP-MAN-COMPENSATED-RUDDER-1674",
+        "reviewed_on": "2026-12-20",
+        "baseline_main_sha": "b3db0c3ddda46c7deb87ae239a0ef33f848c8341",
+        "canonical_blob_sha": "7d91a960b5901e1595e723d0382ddd3693616a62",
+        "fields_reviewed": [
+          "stem",
+          "options A-E",
+          "correct_answer",
+          "explanation",
+          "source author/edition/chapter/section/page",
+          "taxonomy/catalog compatibility"
+        ],
+        "serving_layer": "auditedContentEdits.manobrabilidade"
+      }
+    }
+  ]
+}
