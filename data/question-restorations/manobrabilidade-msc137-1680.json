@@ -1,0 +1,87 @@
+{
+  "audit": {
+    "batch": "Manobrabilidade — revisão individual MAN-1680",
+    "audit_id": "PSCPP-MAN-MSC137-1680",
+    "reviewed_on": "2026-12-21",
+    "baseline_main_sha": "b3db0c3ddda46c7deb87ae239a0ef33f848c8341",
+    "canonical_bank_path": "data/questions/manobrabilidade.json",
+    "canonical_bank_blob_sha": "7d91a960b5901e1595e723d0382ddd3693616a62",
+    "canonical_record_count": 4089,
+    "restoration_loader_path": "lib/question-restorations.js",
+    "loader_main_blob_sha": "a337a1ae264aec158c7e7926e7f331070b40e4a4",
+    "catalog_path": "data/study/bibliography.js",
+    "catalog_blob_sha": "e5ab2901f77987859aa4148b8b08189a508e7472",
+    "source": "IMO Resolution MSC.137(76), adopted 4 December 2002, Annex 6.",
+    "source_url": "https://navcen.uscg.gov/sites/default/files/pdf/marcomms/imo/msc_resolutions/Resolution%20MSC.137%2876%29.pdf",
+    "locator": "Annex 6 §§4.2.5–4.2.7, PDF pp.3–4: zig-zag definition, 10°/10° sequence, and first/second overshoot definitions.",
+    "catalog": "msc137::annex6; exact existing catalogue entry covers Annex 6.",
+    "finding": "Canonical stem used repetitive meta-context and options A–D were implausibly false. The original E answer is supported by §4.2.5; the detailed sequence and overshoot definitions are in §§4.2.6–4.2.7.",
+    "evidence": [
+      "§4.2.5 defines zig-zag as known helm applied alternately to either side when a known heading deviation from the original heading is reached.",
+      "§4.2.6 specifies the 10°/10° procedure: steady approach with zero yaw rate; 10° rudder; reverse when heading deviates 10°; reverse again after reaching 10° on the opposite side.",
+      "§4.2.7 defines first overshoot as additional heading deviation following the second execute; §4.2.8 defines second overshoot following the third execute."
+    ],
+    "invariants": [
+      "ID MAN-1680 preserved",
+      "Original answer E preserved",
+      "Canonical bank unchanged",
+      "Taxonomy, tracking, module, topic and activity state inherited from canonical record",
+      "Separate Simulado PSCPP bank unchanged",
+      "No learner data, history or quarantine status changed"
+    ]
+  },
+  "questions": [
+    {
+      "id": "MAN-1680",
+      "style": "Conceitual",
+      "question": "De acordo com a Resolução IMO MSC.137(76), qual descrição corresponde ao ensaio de zigue-zague 10°/10°?",
+      "options": [
+        {
+          "key": "A",
+          "text": "Após a aproximação estabilizada, o leme é carregado a 10°; a primeira inversão ocorre quando o leme atinge 10° de deslocamento, independentemente da alteração de rumo."
+        },
+        {
+          "key": "B",
+          "text": "O leme é mantido a 10° para o bordo inicial até que o navio retorne ao rumo original; somente então se inicia a manobra para o bordo oposto."
+        },
+        {
+          "key": "C",
+          "text": "A primeira inversão do leme é comandada quando a guinada se inicia, antes que o rumo do navio se afaste 10° do rumo original."
+        },
+        {
+          "key": "D",
+          "text": "O segundo comando de inversão é dado quando o navio retorna ao rumo original, e não quando alcança 10° de desvio para o bordo oposto."
+        },
+        {
+          "key": "E",
+          "text": "Após aproximação estabilizada com taxa de guinada zero, aplica-se 10° de leme; ao atingir 10° de desvio de rumo, o leme é invertido para 10° ao bordo oposto, repetindo-se a inversão quando o navio alcança 10° de desvio para esse bordo."
+        }
+      ],
+      "correct_answer": "E",
+      "explanation": "A alternativa E reproduz a sequência do procedimento 10°/10° da §4.2.6. A aproximação deve ser estabilizada, com taxa de guinada zero; aplica-se 10° de leme e, quando o rumo se desvia 10° do rumo original, o leme é invertido para 10° ao bordo oposto. Após a resposta do navio, ocorre nova inversão quando o rumo alcança 10° para o outro bordo. A §4.2.5 define o ensaio pela aplicação alternada de leme após desvios de rumo predeterminados. A, B, C e D alteram, respectivamente, o gatilho da primeira inversão, a alternância prescrita, o momento da primeira inversão e o momento da segunda inversão. A §4.2.7 define o primeiro ângulo de sobressinal como o desvio adicional após a segunda execução.",
+      "source": {
+        "author": "INTERNATIONAL MARITIME ORGANIZATION (IMO)",
+        "title": "Standards for Ship Manoeuvrability",
+        "edition": "Resolution MSC.137(76), adopted 4 December 2002",
+        "locator": "Annex 6 §§4.2.5–4.2.7 (PDF pp.3–4)."
+      },
+      "provenance": {
+        "method": "individual-primary-source-audit",
+        "audit_id": "PSCPP-MAN-MSC137-1680",
+        "reviewed_on": "2026-12-21",
+        "baseline_main_sha": "b3db0c3ddda46c7deb87ae239a0ef33f848c8341",
+        "canonical_blob_sha": "7d91a960b5901e1595e723d0382ddd3693616a62",
+        "fields_reviewed": [
+          "stem",
+          "options A-E",
+          "correct_answer",
+          "explanation",
+          "source author/edition/annex/sections/pages",
+          "taxonomy/catalog compatibility",
+          "single-answer check"
+        ],
+        "serving_layer": "auditedContentEdits.manobrabilidade"
+      }
+    }
+  ]
+}
