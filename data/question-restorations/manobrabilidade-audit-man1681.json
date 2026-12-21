@@ -1,0 +1,75 @@
+{
+  "questions": [
+    {
+      "id": "MAN-1681",
+      "question": "No ensaio zig-zag 10°/10° da IMO MSC.137(76), o que define o primeiro ângulo de sobressinal (first overshoot angle)?",
+      "options": [
+        {
+          "key": "A",
+          "text": "O desvio adicional de aproamento experimentado pelo navio após o segundo comando de execução (second execute), quando o leme é invertido pela primeira vez no ensaio."
+        },
+        {
+          "key": "B",
+          "text": "O desvio adicional de aproamento experimentado após o terceiro comando de execução (third execute), correspondente ao segundo ângulo de sobressinal."
+        },
+        {
+          "key": "C",
+          "text": "A distância percorrida na direção do rumo original entre a ordem inicial de leme e a alteração de aproamento de 90°."
+        },
+        {
+          "key": "D",
+          "text": "A distância perpendicular ao rumo original entre a ordem de leme e a alteração de aproamento de 180°."
+        },
+        {
+          "key": "E",
+          "text": "O ângulo de leme aplicado no primeiro comando, independentemente da resposta de aproamento do navio."
+        }
+      ],
+      "correct_answer": "A",
+      "explanation": "No procedimento 10°/10°, o primeiro comando (first execute) aplica 10° de leme. Quando o aproamento se desvia 10° do rumo original, ocorre o segundo comando (second execute), com reversão do leme. O primeiro ângulo de sobressinal é o desvio adicional de aproamento experimentado após esse segundo comando. O segundo ângulo de sobressinal é medido após o terceiro comando. Assim, A corresponde à definição de §4.2.7; B descreve o segundo sobressinal (§4.2.8), enquanto C e D confundem avanço e diâmetro tático (§§4.2.3–4.2.4), e E confunde ângulo de leme com desvio de aproamento.",
+      "source": {
+        "author": "INTERNATIONAL MARITIME ORGANIZATION (IMO)",
+        "title": "Standards for Ship Manoeuvrability — Resolution MSC.137(76)",
+        "edition": "Adopted 4 December 2002",
+        "locator": "Annex 6, §§4.2.5–4.2.8, pp. 3–4 (annex pagination); official PDF pp. 3–4"
+      },
+      "taxonomy": {
+        "subject_id": "I",
+        "subject_slug": "manobrabilidade",
+        "bibliography_id": "msc137",
+        "chapter_id": "msc137::annex6",
+        "topic_id": "I-msc137-annex6-4-33-primeiro-sobressinal",
+        "subtopic_id": null
+      },
+      "tracking": {
+        "subject_slug": "manobrabilidade",
+        "work": {
+          "id": "msc137",
+          "title": "IMO Resolution MSC.137(76) — Standards for Ship Manoeuvrability",
+          "author": "INTERNATIONAL MARITIME ORGANIZATION (IMO)"
+        },
+        "chapter": {
+          "id": "msc137::annex6",
+          "number": "annex6",
+          "title": "Annex 6 — Standards for Ship Manoeuvrability",
+          "label": "Annex 6 — Standards for Ship Manoeuvrability"
+        },
+        "section": "Annex 6, §§4.2.5–4.2.8 — Zig-zag test and overshoot angles",
+        "module": "4. Controlabilidade e padrões de manobrabilidade",
+        "topic": {
+          "id": "I-msc137-annex6-4-33-primeiro-sobressinal",
+          "title": "Primeiro sobressinal"
+        }
+      },
+      "provenance": {
+        "technical_audit": {
+          "baseline_commit": "b3db0c3ddda46c7deb87ae239a0ef33f848c8341",
+          "reason": "individual-source-audit-MAN-1681",
+          "reviewed_on": "2026-12-21",
+          "source_url": "https://navcen.uscg.gov/sites/default/files/pdf/marcomms/imo/msc_resolutions/Resolution%20MSC.137%2876%29.pdf",
+          "verified_sections": ["4.2.5", "4.2.6", "4.2.7", "4.2.8"]
+        }
+      }
+    }
+  ]
+}
