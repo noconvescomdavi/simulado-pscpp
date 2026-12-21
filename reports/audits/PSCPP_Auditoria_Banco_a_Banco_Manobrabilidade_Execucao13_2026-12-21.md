@@ -46,3 +46,12 @@ Data: 21/12/2026
 3. Conferir o registro canônico de MAN-1681 contra a restauração servida, filtros e estado ativo.
 4. Reconciliar PR #419/#422/#427 e a ordem efetiva do loader antes de qualquer merge.
 5. Prosseguir ao próximo ID individual pendente somente após concluir essa reconciliação.
+
+
+## Aditamento de reconciliação — após checkpoint versionado
+- O checkpoint foi commitado na mesma branch: `7aec738ba4e514ca1bbca91e7fc5e57b5d4db810`. Esse commit altera somente o relatório; não altera o banco, loader ou conteúdo servido.
+- Nova execução GitHub Actions associada ao SHA do checkpoint: Full Question Bank Audit e CI ficaram QUEUED; Audit Main Question Banks e PSCPP Integral Bank Audit ficaram IN PROGRESS no último poll. Ainda sem conclusão.
+- Novo Preview Vercel: deployment `dpl_ETW5ZFYCRPMpnvauZJH1ZbmeL4Nn`, BUILDING para o SHA exato `7aec738ba4e514ca1bbca91e7fc5e57b5d4db810`. Não declarar READY.
+- Conferência direta do registro canônico MAN-1681 confirmou gabarito A, texto original com formulação ambígua (“após a primeira inversão do leme”), e localizador genérico “Annex — Sections 1–6”. Precisão importante: a expressão “primeira inversão” é compatível em sentido geral com o second execute do ensaio 10°/10°; não há evidência suficiente para classificar a letra A como erro conceitual inequívoco. O defeito demonstrado é a falta de marco operacional explícito e localizador amplo; a restauração explicita second execute/§4.2.7 e distingue o second overshoot após third execute/§4.2.8. Gabarito A preservado.
+- Comparação de baseline: main SHA `b3db0c3ddda46c7deb87ae239a0ef33f848c8341` tem execução CI push `47036549408` FAILURE, e a falha ANV-0006 é conhecida como preexistente. Não foi localizado nesta consulta um run baseline equivalente para o workflow Integral; portanto, a falha de taxonomia Arte Naval não pode ser classificada como preexistente nem como regressão a partir desta evidência.
+- Produção segue sem alteração comprovada: nenhuma integração à main foi executada.
