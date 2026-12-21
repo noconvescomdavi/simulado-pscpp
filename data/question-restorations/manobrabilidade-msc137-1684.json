@@ -1,0 +1,91 @@
+{
+  "audit": {
+    "batch": "Manobrabilidade — revisão individual MAN-1684",
+    "audit_id": "PSCPP-MAN-MSC137-1684",
+    "reviewed_on": "2026-12-21",
+    "baseline_main_sha": "b3db0c3ddda46c7deb87ae239a0ef33f848c8341",
+    "canonical_bank_path": "data/questions/manobrabilidade.json",
+    "canonical_bank_blob_sha": "7d91a960b5901e1595e723d0382ddd3693616a62",
+    "canonical_record_count": 4089,
+    "source": "IMO Resolution MSC.137(76), adopted 4 December 2002, Annex 6.",
+    "source_url": "https://navcen.uscg.gov/sites/default/files/pdf/marcomms/imo/msc_resolutions/Resolution%20MSC.137%2876%29.pdf",
+    "locator": "Annex 6 §§4.2.2–4.2.6, PDF pp.3–4.",
+    "finding": "The canonical stem contains generic filler and the source locator spans sections 4–6 without identifying the definitions used. The original key D is supported: statements III and IV describe the turning-circle and zig-zag manoeuvres; I and II misstate advance and overshoot.",
+    "preserved_invariants": [
+      "ID MAN-1684 preserved",
+      "Original answer D preserved",
+      "Canonical bank unchanged",
+      "Taxonomy and tracking inherited unchanged",
+      "No learner data, history, activity state or quarantine state changed",
+      "Separate Simulado PSCPP bank untouched"
+    ]
+  },
+  "questions": [
+    {
+      "id": "MAN-1684",
+      "question": "Na avaliação padronizada da manobrabilidade, quais afirmativas descrevem corretamente a manobra de curva de giro e o ensaio de zigue-zague definidos pela IMO?",
+      "options": [
+        {
+          "key": "A",
+          "text": "Apenas as afirmativas I e II são verdadeiras."
+        },
+        {
+          "key": "B",
+          "text": "Apenas as afirmativas I e III são verdadeiras."
+        },
+        {
+          "key": "C",
+          "text": "Apenas as afirmativas II e IV são verdadeiras."
+        },
+        {
+          "key": "D",
+          "text": "Apenas as afirmativas III e IV são verdadeiras."
+        },
+        {
+          "key": "E",
+          "text": "As afirmativas I, II, III e IV são verdadeiras."
+        }
+      ],
+      "correct_answer": "D",
+      "explanation": "I é falsa: avanço não é o diâmetro do hélice; é a distância percorrida pelo ponto médio do navio na direção do rumo original, desde a ordem de leme até a alteração de rumo de 90° (§4.2.3). II é falsa: overshoot é o desvio adicional do aproamento no ensaio de zigue-zague, não uma medida de calado (§§4.2.7–4.2.8). III é verdadeira: a curva de giro é executada para ambos os bordos, com 35° de leme ou o máximo permitido na velocidade de ensaio, após aproximação estabilizada e taxa de guinada zero (§4.2.2). IV é verdadeira: no zigue-zague, aplica-se quantidade conhecida de leme alternadamente quando se alcança desvio conhecido do aproamento original; o procedimento 10°/10° está detalhado em §4.2.6. Portanto, somente III e IV são verdadeiras (D).",
+      "source": {
+        "author": "INTERNATIONAL MARITIME ORGANIZATION (IMO)",
+        "title": "Standards for Ship Manoeuvrability",
+        "edition": "Resolution MSC.137(76), adopted 4 December 2002",
+        "locator": "Annex 6, §§4.2.2–4.2.6; definições de turning circle, advance e zig-zag test. PDF pp.3–4."
+      },
+      "taxonomy": {
+        "subject_id": "I",
+        "subject_slug": "manobrabilidade",
+        "bibliography_id": "msc137",
+        "chapter_id": "msc137::annex6",
+        "topic_id": "I-msc137-annex6-4-2-avanco",
+        "subtopic_id": null
+      },
+      "provenance": {
+        "method": "individual-primary-source-audit",
+        "audit_id": "PSCPP-MAN-MSC137-1684",
+        "reviewed_on": "2026-12-21",
+        "baseline_main_sha": "b3db0c3ddda46c7deb87ae239a0ef33f848c8341",
+        "canonical_blob_sha": "7d91a960b5901e1595e723d0382ddd3693616a62",
+        "fields_reviewed": [
+          "stem",
+          "options A-E",
+          "correct_answer",
+          "explanation",
+          "source author/edition/annex/sections/PDF pages",
+          "taxonomy/catalog compatibility",
+          "single-answer check"
+        ],
+        "serving_layer": "auditedContentEdits.manobrabilidade",
+        "source_evidence": "IMO MSC.137(76), Annex 6 §§4.2.2–4.2.6. Official PDF page 3 defines turning circle, advance and zig-zag; PDF page 4 describes the 10°/10° execution sequence.",
+        "related_sections": [
+          "§4.2.2",
+          "§4.2.3",
+          "§4.2.5",
+          "§4.2.6"
+        ]
+      }
+    }
+  ]
+}
