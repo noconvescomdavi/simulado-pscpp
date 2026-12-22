@@ -35,3 +35,17 @@ assert.equal(q1686.provenance.source_audit_id, "PSCPP-MAN-1686-MSC137-20261221")
 assert.ok(!/ao preparar uma nota técnica para uma prova de aceitação/i.test(q1686.question));
 
 console.log("MAN-1685 e MAN-1686: serving único, cinco alternativas e gabaritos preservados; fontes/localizadores conferidos.");
+
+const matches1687 = bank.questions.filter((q) => q.id === "MAN-1687");
+assert.equal(matches1687.length, 1, "MAN-1687 deve chegar ao aluno exatamente uma vez");
+const q1687 = matches1687[0];
+assert.equal(q1687.correct_answer, "B");
+assert.deepEqual(q1687.options.map((o) => o.key), ["A", "B", "C", "D", "E"]);
+assert.match(q1687.question, /vento relativo/i);
+assert.match(q1687.explanation, /§12\.2/);
+assert.match(q1687.explanation, /momento de guinada/i);
+assert.equal(q1687.source.locator, "Chapter IX, §12.2 — Dynamic Behavior in Wind, printed pp.277–280");
+assert.equal(q1687.taxonomy.bibliography_id, "pna-v3");
+assert.equal(q1687.taxonomy.chapter_id, "pna-v3::ch9-s12");
+assert.equal(q1687.provenance.source_audit_id, "PSCPP-MAN-1687-PNAIII-20261222");
+assert.ok(!/ao preparar uma nota técnica para uma prova de aceitação/i.test(q1687.question));
