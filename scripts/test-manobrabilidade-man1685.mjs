@@ -80,3 +80,19 @@ assert.equal(q1689.provenance.source_audit_id, "PSCPP-MAN-1689-PNA3-CH9S13-20261
 assert.ok(!/ao preparar uma nota técnica para uma prova de aceitação/i.test(q1689.question));
 
 console.log("MAN-1689: serving único, cinco alternativas, gabarito D e localizador §13.1–13.2.");
+
+const matches1690 = bank.questions.filter((q) => q.id === "MAN-1690");
+assert.equal(matches1690.length, 1, "MAN-1690 deve chegar ao aluno exatamente uma vez");
+const q1690 = matches1690[0];
+assert.equal(q1690.correct_answer, "E");
+assert.deepEqual(q1690.options.map((o) => o.key), ["A", "B", "C", "D", "E"]);
+assert.match(q1690.question, /squat/i);
+assert.match(q1690.explanation, /sinkage/i);
+assert.match(q1690.explanation, /§13\.5/);
+assert.match(q1690.explanation, /trim/i);
+assert.equal(q1690.source.locator, "Chapter IX, §13.5 — Sinkage and Trim, printed p.290 (PDF p.299)");
+assert.equal(q1690.taxonomy.bibliography_id, "pna-v3");
+assert.equal(q1690.taxonomy.chapter_id, "pna-v3::ch9-s13");
+assert.equal(q1690.provenance.source_audit_id, "PSCPP-MAN-1690-PNAIII-CH9S13-5-20261222");
+assert.ok(!/ao preparar uma nota técnica para uma prova de aceitação/i.test(q1690.question));
+console.log("MAN-1690: serving único, cinco alternativas, gabarito E e localizador §13.5.");
