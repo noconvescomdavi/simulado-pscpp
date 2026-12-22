@@ -5,6 +5,7 @@ on:
       - "data/question-restorations/manobrabilidade-fontes-lote-140.json"
       - "lib/question-restorations.js"
       - "scripts/test-manobrabilidade-msc1228-1695-1696.mjs"
+      - "scripts/test-manobrabilidade-msc1228-1697-1698.mjs"
       - ".github/workflows/manobrabilidade-msc1228-1695-1696.yml"
   push:
     branches:
@@ -20,4 +21,5 @@ jobs:
           cache: npm
       - run: npm ci
       - run: node --no-warnings --experimental-loader ./scripts/pscpp-json-loader.mjs scripts/test-manobrabilidade-msc1228-1695-1696.mjs
+      - run: node --no-warnings --experimental-loader ./scripts/pscpp-json-loader.mjs scripts/test-manobrabilidade-msc1228-1697-1698.mjs
       - run: npm run build
