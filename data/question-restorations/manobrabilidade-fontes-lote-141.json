@@ -1,0 +1,127 @@
+{
+  "audit": {
+    "batch": "Manobrabilidade — revisão individual MAN-1697–1698",
+    "audit_id": "PSCPP-MAN-141",
+    "reviewed_on": "2026-12-22",
+    "baseline_main_sha": "b3db0c3ddda46c7deb87ae239a0ef33f848c8341",
+    "canonical_bank_path": "data/questions/manobrabilidade.json",
+    "canonical_bank_blob_sha": "7d91a960b5901e1595e723d0382ddd3693616a62",
+    "source_files": [
+      {
+        "title": "IMO MSC.1/Circ.1228 — Revised Guidance to the Master for Avoiding Dangerous Situations in Adverse Weather and Sea Conditions",
+        "edition": "11 January 2007",
+        "url": "https://wwwcdn.imo.org/localresources/en/OurWork/Safety/Documents/Stability/MSC.1-CIRC.1228.pdf",
+        "checked_locators": [
+          "Annex §3.2, printed p.3 (PDF p.5)",
+          "Annex §3.3.1, printed pp.3–4 (PDF pp.5–6)"
+        ]
+      }
+    ],
+    "records": [
+      {
+        "id": "MAN-1697",
+        "answer_before": "B",
+        "answer_after": "B",
+        "primary_locator": "Annex §3.2 — Synchronous rolling motion, printed p.3 (PDF p.5).",
+        "result": "content-and-source-corrected",
+        "source_evidence": "§3.2 states that large rolling motions may be excited when the ship's natural rolling period coincides with the encounter wave period."
+      },
+      {
+        "id": "MAN-1698",
+        "answer_before": "C",
+        "answer_after": "C",
+        "primary_locator": "Annex §3.3.1 — Parametric roll motions, printed pp.3–4 (PDF pp.5–6).",
+        "result": "content-and-source-corrected",
+        "source_evidence": "§3.3.1 attributes parametric roll to stability variation between wave crest and trough and describes encounter ratios 1:1 and 1:0.5."
+      }
+    ],
+    "preserved_invariants": [
+      "IDs and correct answers preserved",
+      "canonical bank unchanged",
+      "taxonomy and tracking fields preserved",
+      "activity/quarantine state preserved",
+      "separate Simulado PSCPP bank unchanged",
+      "no user data or Neon changes"
+    ]
+  },
+  "questions": [
+    {
+      "id": "MAN-1697",
+      "question": "Em mar de popa ou través de popa, um navio apresenta grandes amplitudes de balanço. Qual condição caracteriza o rolamento sincrônico descrito pela IMO?",
+      "options": [
+        {
+          "key": "A",
+          "text": "O período de encontro das ondas é muito menor que o período natural de balanço, sem relação de fase persistente."
+        },
+        {
+          "key": "B",
+          "text": "O período de encontro das ondas coincide aproximadamente com o período natural de balanço do navio."
+        },
+        {
+          "key": "C",
+          "text": "A estabilidade transversal permanece constante entre crista e cavado, mas o navio adquire velocidade de avanço."
+        },
+        {
+          "key": "D",
+          "text": "O navio é acelerado pela face de uma onda e passa a acompanhar sua propagação."
+        },
+        {
+          "key": "E",
+          "text": "A amplitude de arfagem coincide com o período de rotação do propulsor."
+        }
+      ],
+      "correct_answer": "B",
+      "explanation": "O rolamento sincrônico pode excitar grandes movimentos de balanço quando o período natural de balanço do navio coincide com o período de encontro das ondas. A IMO observa que, em mar de popa ou través de popa, isso pode ocorrer quando a estabilidade transversal é marginal e o período natural de balanço se torna mais longo. A condição decisiva é a coincidência aproximada dos períodos, não a variação de estabilidade entre crista e cavado, que caracteriza o rolamento paramétrico.",
+      "source": {
+        "author": "INTERNATIONAL MARITIME ORGANIZATION (IMO)",
+        "title": "Revised guidance to the master for avoiding dangerous situations in adverse weather and sea conditions",
+        "edition": "MSC.1/Circ.1228, 11 January 2007",
+        "locator": "Annex §3.2 — Synchronous rolling motion, printed p.3 (PDF p.5)."
+      },
+      "provenance": {
+        "method": "individual-source-audit",
+        "source_url": "https://wwwcdn.imo.org/localresources/en/OurWork/Safety/Documents/Stability/MSC.1-CIRC.1228.pdf",
+        "source_locator": "Annex §3.2, printed p.3 (PDF p.5)"
+      }
+    },
+    {
+      "id": "MAN-1698",
+      "question": "Durante a navegação em ondas, a estabilidade transversal do navio varia entre a posição na crista e a posição no cavado. Qual mecanismo pode produzir rolamento paramétrico com grandes amplitudes?",
+      "options": [
+        {
+          "key": "A",
+          "text": "A ação exclusiva do leme gera um momento constante, independente do perfil das ondas."
+        },
+        {
+          "key": "B",
+          "text": "A coincidência entre a frequência do motor principal e a frequência de arfagem elimina a estabilidade transversal."
+        },
+        {
+          "key": "C",
+          "text": "A variação periódica da estabilidade entre crista e cavado pode excitar o balanço quando o período de encontro se aproxima do período natural de balanço ou de sua metade."
+        },
+        {
+          "key": "D",
+          "text": "O aumento da resistência friccional do casco provoca rotação longitudinal do navio."
+        },
+        {
+          "key": "E",
+          "text": "O fenômeno ocorre somente com o navio parado e sem ondas incidentes."
+        }
+      ],
+      "correct_answer": "C",
+      "explanation": "A IMO relaciona o rolamento paramétrico à variação da estabilidade entre a posição na crista e a posição no cavado. O documento descreve duas condições de período de encontro: aproximadamente igual ao período de balanço do navio (razão 1:1) ou aproximadamente igual à metade desse período (razão 1:0,5). A resposta não deve ser confundida com rolamento sincrônico, cuja condição descrita é a coincidência entre período de encontro e período natural de balanço.",
+      "source": {
+        "author": "INTERNATIONAL MARITIME ORGANIZATION (IMO)",
+        "title": "Revised guidance to the master for avoiding dangerous situations in adverse weather and sea conditions",
+        "edition": "MSC.1/Circ.1228, 11 January 2007",
+        "locator": "Annex §3.3.1 — Parametric roll motions, printed pp.3–4 (PDF pp.5–6)."
+      },
+      "provenance": {
+        "method": "individual-source-audit",
+        "source_url": "https://wwwcdn.imo.org/localresources/en/OurWork/Safety/Documents/Stability/MSC.1-CIRC.1228.pdf",
+        "source_locator": "Annex §3.3.1, printed pp.3–4 (PDF pp.5–6)"
+      }
+    }
+  ]
+}
