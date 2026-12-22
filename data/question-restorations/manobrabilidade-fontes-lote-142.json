@@ -106,13 +106,12 @@
           }
         },
         "activity_preservation": {
-          "decision": "keep inactive pending independent review; no automatic reactivation by editorial restoration",
-          "baseline_quality_state": "inactive",
-          "reviewed_on": "2026-12-22"
+          "decision": "preserve the original computed quality state; do not add an explicit activity override",
+          "baseline_quality_state": "active",
+          "reviewed_on": "2026-12-22",
+          "evidence": "main canonical record has no explicit inactive/quarantined flag and questionQualityState(original).active evaluated true in the PR #430 workflow; the explicit false/quarantined override made the restored state false and caused the regression assertion"
         }
-      },
-      "active": false,
-      "status": "quarantined"
+      }
     },
     {
       "id": "MAN-1704",
