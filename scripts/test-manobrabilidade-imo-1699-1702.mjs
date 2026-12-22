@@ -27,6 +27,10 @@ for (const [id, spec] of expected) {
   assert.ok(edited.options.some(o => o.key === edited.correct_answer));
   assert.equal(edited.taxonomy.bibliography_id, spec.work);
   assert.equal(edited.taxonomy.chapter_id, spec.chapter);
+  assert.ok(edited.taxonomy.topic_id.startsWith(`I-${spec.work}-`), `topic_id incompatível com a obra: ${id}`);
+  assert.equal(edited.tracking.topic.id, edited.taxonomy.topic_id, `tracking.topic.id divergente: ${id}`);
+  assert.ok(edited.tags.includes(spec.work), `tag da obra ausente: ${id}`);
+  assert.ok(edited.tags.includes(spec.chapter), `tag do capítulo ausente: ${id}`);
   assert.ok(edited.source.locator.startsWith(spec.locator));
   assert.ok(edited.explanation.length > 80);
   assert.equal(questionQualityState(edited).active, questionQualityState(original).active);
