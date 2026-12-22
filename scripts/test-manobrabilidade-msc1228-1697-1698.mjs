@@ -23,7 +23,7 @@ const served=collectActiveQuestionBanks().manobrabilidade.questions;
 for (const [id,spec] of expected) {
  const q=originals.get(id), active=questionQualityState(q).active;
  const hits=served.filter(x=>x.id===id);
- if(active){assert.equal(hits.length,1);assert.equal(hits[0].source.locator,spec.locator);assert.ok(questionMatchesFilters(hits[0],{work_id:"msc1228",chapter_id:"msc1228::s3",query:id},"manobrabilidade"));}
+ if(active){assert.equal(hits.length,1);assert.equal(hits[0].source.locator,spec.locator);assert.ok(questionMatchesFilters(hits[0],{work_id:"msc1228",chapter_id:"msc1228::s3",query:id==="MAN-1697"?"synchronous rolling":"parametric rolling"},"manobrabilidade"));}
  else assert.equal(hits.length,0);
 }
 assert.ok(buildQuestionFilterFacets(served,"manobrabilidade").works.some(x=>x.id==="msc1228"));
