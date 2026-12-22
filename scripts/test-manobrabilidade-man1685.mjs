@@ -63,3 +63,20 @@ assert.equal(q1688.taxonomy.bibliography_id, "pna-v3");
 assert.equal(q1688.taxonomy.chapter_id, "pna-v3::ch9-s12");
 assert.equal(q1688.provenance.source_audit_id, "PSCPP-MAN-1688-PNAIII-20261222");
 assert.ok(!/ao preparar uma nota técnica para uma prova de aceitação/i.test(q1688.question));
+
+const matches1689 = bank.questions.filter((q) => q.id === "MAN-1689");
+assert.equal(matches1689.length, 1, "MAN-1689 deve chegar ao aluno exatamente uma vez");
+const q1689 = matches1689[0];
+assert.equal(q1689.correct_answer, "D");
+assert.deepEqual(q1689.options.map((o) => o.key), ["A", "B", "C", "D", "E"]);
+assert.match(q1689.question, /profundidade.*calado/i);
+assert.match(q1689.explanation, /§13\.1/);
+assert.match(q1689.explanation, /§13\.2/);
+assert.match(q1689.explanation, /momento de guinada/i);
+assert.equal(q1689.source.locator, "Chapter IX, §13.1, printed p.288; §13.2, printed p.289");
+assert.equal(q1689.taxonomy.bibliography_id, "pna-v3");
+assert.equal(q1689.taxonomy.chapter_id, "pna-v3::ch9-s13");
+assert.equal(q1689.provenance.source_audit_id, "PSCPP-MAN-1689-PNA3-CH9S13-20261222");
+assert.ok(!/ao preparar uma nota técnica para uma prova de aceitação/i.test(q1689.question));
+
+console.log("MAN-1689: serving único, cinco alternativas, gabarito D e localizador §13.1–13.2.");
