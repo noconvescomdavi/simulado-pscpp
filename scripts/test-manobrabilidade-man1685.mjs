@@ -49,3 +49,17 @@ assert.equal(q1687.taxonomy.bibliography_id, "pna-v3");
 assert.equal(q1687.taxonomy.chapter_id, "pna-v3::ch9-s12");
 assert.equal(q1687.provenance.source_audit_id, "PSCPP-MAN-1687-PNAIII-20261222");
 assert.ok(!/ao preparar uma nota técnica para uma prova de aceitação/i.test(q1687.question));
+
+const matches1688 = bank.questions.filter((q) => q.id === "MAN-1688");
+assert.equal(matches1688.length, 1, "MAN-1688 deve chegar ao aluno exatamente uma vez");
+const q1688 = matches1688[0];
+assert.equal(q1688.correct_answer, "C");
+assert.deepEqual(q1688.options.map((o) => o.key), ["A", "B", "C", "D", "E"]);
+assert.match(q1688.question, /corrente significativa e não uniforme/i);
+assert.match(q1688.explanation, /§12\.3/);
+assert.match(q1688.explanation, /u − vc/);
+assert.equal(q1688.source.locator, "Chapter IX, §12.3 — Current Effects, printed p.272 (PDF p.281)");
+assert.equal(q1688.taxonomy.bibliography_id, "pna-v3");
+assert.equal(q1688.taxonomy.chapter_id, "pna-v3::ch9-s12");
+assert.equal(q1688.provenance.source_audit_id, "PSCPP-MAN-1688-PNAIII-20261222");
+assert.ok(!/ao preparar uma nota técnica para uma prova de aceitação/i.test(q1688.question));
