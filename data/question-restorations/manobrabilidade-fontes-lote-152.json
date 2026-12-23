@@ -12,12 +12,12 @@
         "edition": "adopted 4 December 2002",
         "url": "https://navcen.uscg.gov/sites/default/files/pdf/marcomms/imo/msc_resolutions/Resolution%20MSC.137%2876%29.pdf",
         "checked_locators": [
+          "Annex 6 §4.2.2 (Turning circle manoeuvre), p.3",
           "Annex 6 §4.2.3 (Advance), p.3",
-          "Annex 6 §4.2.7–4.2.8 (first and second overshoot), p.4",
-          "Annex 6 §4.2.10–4.2.11 (full astern stopping test and track reach), p.4",
-          "Annex 6 §5.3, p.5"
+          "Annex 6 §4.2.7 (First overshoot angle), p.4",
+          "Annex 6 §4.2.10–4.2.11 (Full astern stopping test and track reach), p.4"
         ],
-        "evidence": "§4.2.3 defines advance along the original course to 90° heading change; §4.2.7 defines first overshoot as additional heading deviation following the second execute; §4.2.10 defines the full astern stopping test; §4.2.11 defines track reach. §5.3.4 sets the stopping criterion."
+        "evidence": "§4.2.2 specifies turning-circle trials to both port and starboard; §4.2.3 defines advance along the original course to 90°; §4.2.7 defines first overshoot as additional heading deviation following the second execute; §§4.2.10–4.2.11 define the full-astern stopping test and track reach."
       }
     ],
     "records": [
@@ -25,7 +25,7 @@
         "id": "MAN-1733",
         "answer_before": "C",
         "answer_after": "C",
-        "locator": "Annex 6 §§4.2.3, 4.2.7, 4.2.10–4.2.11, pp.3–4",
+        "locator": "Annex 6 §§4.2.2–4.2.3, 4.2.7, 4.2.10–4.2.11, pp.3–4",
         "result": "source-verified-editorial-correction-pending-runtime-validation"
       }
     ],
@@ -83,7 +83,7 @@
         "author": "INTERNATIONAL MARITIME ORGANIZATION (IMO)",
         "title": "Resolution MSC.137(76) — Standards for Ship Manoeuvrability",
         "edition": "Adopted 4 December 2002",
-        "locator": "Annex 6, §§4.2.3, 4.2.7, 4.2.10–4.2.11, pp.3–4."
+        "locator": "Annex 6 §§4.2.2–4.2.3, 4.2.7, 4.2.10–4.2.11, pp.3–4."
       },
       "tags": [
         "Controlabilidade e padrões de manobrabilidade",
@@ -102,7 +102,7 @@
           "audit_id": "PSCPP-MAN-152",
           "reviewed_on": "2026-12-23",
           "primary_source": "IMO Resolution MSC.137(76), Annex 6.",
-          "evidence": "Advance é longitudinal até 90°; first overshoot é desvio adicional após second execute; full astern stopping test determina track reach até o navio parar; turning circle é executada a ambos os bordos e fornece advance, tactical diameter e transfer.",
+          "evidence": "Advance é longitudinal até 90°; first overshoot é o desvio adicional após second execute; full astern stopping test começa com ordem de máquina a ré toda e mede track reach até parar; turning-circle trial é executado a bombordo e boreste sob as condições de §4.2.2.",
           "checks": [
             "enunciado",
             "quatro proposições",
@@ -119,7 +119,7 @@
           "result": "source-cited-editorial-correction-runtime-validation-pending"
         }
       },
-      "question": "Com base na Resolução IMO MSC.137(76), julgue as proposições sobre os ensaios de manobrabilidade e assinale a sequência correta:\n\nI. O avanço (advance) é medido perpendicularmente ao rumo original, até a alteração de rumo de 180°.\nII. O primeiro ângulo de sobressinal (first overshoot angle) corresponde ao desvio adicional de rumo observado após o segundo execute do ensaio zig-zag.\nIII. O ensaio de parada com máquina a ré toda (full astern stopping test) é um ensaio de leme isolado, sem ordem de máquina.\nIV. A manobra de curva de giro é realizada a bombordo e a boreste e permite obter, entre outras grandezas, avanço, diâmetro tático e transferência.",
+      "question": "Com base na Resolução IMO MSC.137(76), julgue as proposições sobre os ensaios de manobrabilidade e assinale a sequência correta:\n\nI. O avanço (advance) é medido perpendicularmente ao rumo original, até a alteração de rumo de 180°.\nII. O primeiro ângulo de sobressinal (first overshoot angle) corresponde ao desvio adicional de rumo observado após o segundo execute do ensaio zig-zag.\nIII. O ensaio de parada com máquina a ré toda (full astern stopping test) é um ensaio de leme isolado, sem ordem de máquina.\nIV. A manobra de curva de giro é realizada a bombordo e a boreste é executada a bombordo e a boreste, com 35° de leme ou o máximo permitido na velocidade de prova, após aproximação estável com taxa de guinada zero.",
       "options": [
         {
           "key": "A",
@@ -143,7 +143,7 @@
         }
       ],
       "correct_answer": "C",
-      "explanation": "A sequência correta é (F) (V) (F) (V), alternativa C. I é falsa: o avanço é medido na direção do rumo original até a mudança de rumo de 90° (§4.2.3); a medição perpendicular após 180° corresponde ao diâmetro tático (§4.2.4). II é verdadeira: o primeiro ângulo de sobressinal é o desvio adicional de rumo após o segundo execute (§4.2.7). III é falsa: o full astern stopping test começa com a ordem de máquina a ré toda e determina a distância de trajetória até o navio parar (§§4.2.10–4.2.11). IV é verdadeira: a manobra de curva de giro é executada a ambos os bordos e fornece diâmetro tático, avanço e transferência (§4.2.2; MSC/Circ.1053, Annex §1.3.1).",
+      "explanation": "A sequência correta é (F) (V) (F) (V), alternativa C. I é falsa: o avanço é medido na direção do rumo original até a mudança de rumo de 90° (§4.2.3); a medição perpendicular após 180° corresponde ao diâmetro tático (§4.2.4). II é verdadeira: o primeiro ângulo de sobressinal é o desvio adicional de rumo após o segundo execute (§4.2.7). III é falsa: o full astern stopping test começa com a ordem de máquina a ré toda e determina a distância de trajetória até o navio parar (§§4.2.10–4.2.11). IV é verdadeira: a manobra de curva de giro é executada a bombordo e a boreste, com 35° de leme ou o máximo permitido na velocidade de prova, após aproximação estável com taxa de guinada zero (§4.2.2).",
       "topic_code": "PSCPP.V4.VF.00014"
     }
   ]
