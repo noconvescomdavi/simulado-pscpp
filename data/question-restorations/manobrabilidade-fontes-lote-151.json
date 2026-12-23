@@ -1,0 +1,145 @@
+{
+  "audit": {
+    "batch": "Manobrabilidade MAN-1732",
+    "audit_id": "PSCPP-MAN-151",
+    "reviewed_on": "2026-12-23",
+    "baseline_main_sha": "b3db0c3ddda46c7deb87ae239a0ef33f848c8341",
+    "canonical_bank_path": "data/questions/manobrabilidade.json",
+    "canonical_bank_blob_sha": "7d91a960b5901e1595e723d0382ddd3693616a62",
+    "source_files": [
+      {
+        "title": "IMO Resolution MSC.137(76) — Standards for Ship Manoeuvrability",
+        "edition": "adopted 4 December 2002",
+        "url": "https://navcen.uscg.gov/sites/default/files/pdf/marcomms/imo/msc_resolutions/Resolution%20MSC.137%2876%29.pdf",
+        "checked_locators": [
+          "Annex 6, §4.2.3 (Advance), p. 3"
+        ],
+        "evidence": "Advance é a distância na direção do rumo original desde a ordem de leme até a mudança de rumo de 90°."
+      }
+    ],
+    "records": [
+      {
+        "id": "MAN-1732",
+        "answer_before": "B",
+        "answer_after": "B",
+        "locator": "Annex 6, §4.2.3, p. 3",
+        "result": "editorially-corrected-source-cited-pending-runtime-validation"
+      }
+    ],
+    "preservation": [
+      "ID e gabarito preservados",
+      "módulo, topic_code, taxonomia e tracking preservados",
+      "nenhum override explícito de atividade/quarentena",
+      "banco canônico não alterado",
+      "banco separado Simulado PSCPP não alterado",
+      "dados de usuários e Neon não alterados"
+    ],
+    "semantic_duplicate_review": {
+      "status": "literal-and-semantic-review-pending",
+      "note": "O teste compara duplicidade literal do enunciado contra o banco canônico; deduplicação semântica global permanece pendente."
+    }
+  },
+  "questions": [
+    {
+      "id": "MAN-1732",
+      "subject": "Manobrabilidade do Navio",
+      "module": "4. Controlabilidade e padrões de manobrabilidade",
+      "topic_code": "4.30",
+      "topic": "Avanço na curva de giro",
+      "difficulty": "Médio",
+      "style": "Conceitual",
+      "question": "Na prova de curva de giro, como a IMO define o avanço (advance) do navio?",
+      "options": [
+        {
+          "key": "A",
+          "text": "A distância perpendicular ao rumo original até a mudança de rumo de 180°."
+        },
+        {
+          "key": "B",
+          "text": "A distância percorrida na direção do rumo original, desde a ordem de leme até a mudança de rumo de 90°."
+        },
+        {
+          "key": "C",
+          "text": "A distância total percorrida ao longo da trajetória até o navio parar."
+        },
+        {
+          "key": "D",
+          "text": "O ângulo entre o rumo original e a direção instantânea do movimento."
+        },
+        {
+          "key": "E",
+          "text": "A distância longitudinal entre o navio e o ponto de início da curva, medida somente após 180° de mudança de rumo."
+        }
+      ],
+      "correct_answer": "B",
+      "explanation": "A Resolução IMO MSC.137(76), Anexo 6, §4.2.3, define advance como a distância percorrida pelo ponto médio do navio na direção do rumo original, desde a ordem de leme até a alteração de rumo de 90°. Não é a distância perpendicular associada ao diâmetro tático (§4.2.4), nem o comprimento total da trajetória.",
+      "source": {
+        "author": "INTERNATIONAL MARITIME ORGANIZATION",
+        "title": "Resolution MSC.137(76) — Standards for Ship Manoeuvrability",
+        "edition": "Adopted 4 December 2002",
+        "locator": "Annex 6, §4.2.3 (Advance), MSC 76/23/Add.1, p. 3."
+      },
+      "tags": [
+        "Controlabilidade e padrões de manobrabilidade",
+        "Avanço na curva de giro",
+        "avanço na curva de giro",
+        "manobrabilidade",
+        "msc137",
+        "msc137::annex6",
+        "avanco-na-curva-de-giro"
+      ],
+      "taxonomy": {
+        "subject_id": "I",
+        "subject_slug": "manobrabilidade",
+        "bibliography_id": "msc137",
+        "chapter_id": "msc137::annex6",
+        "topic_id": "I-msc137-annex6-4-30-avanco-na-curva-de-giro",
+        "subtopic_id": null
+      },
+      "tracking": {
+        "subject_slug": "manobrabilidade",
+        "work": {
+          "id": "msc137",
+          "title": "IMO Resolution MSC.137(76) — Standards for Ship Manoeuvrability",
+          "author": "INTERNATIONAL MARITIME ORGANIZATION"
+        },
+        "chapter": {
+          "id": "msc137::annex6",
+          "number": "annex6",
+          "title": "Annex 6 – Standards for Ship Manoeuvrability",
+          "label": "Annex 6 – Standards for Ship Manoeuvrability"
+        },
+        "section": "Annex 6, §4.2.3 — Advance",
+        "module": "4. Controlabilidade e padrões de manobrabilidade",
+        "topic": {
+          "id": "I-msc137-annex6-4-30-avanco-na-curva-de-giro",
+          "title": "Avanço na curva de giro"
+        }
+      },
+      "provenance": {
+        "method": "individual-source-audit",
+        "rewrite_reason": "remover contexto artificial de esforço propulsivo e restringir a pergunta à definição normativa de advance",
+        "source_audit": {
+          "audit_id": "PSCPP-MAN-151",
+          "reviewed_on": "2026-12-23",
+          "primary_source": "IMO Resolution MSC.137(76), Annex 6, §4.2.3.",
+          "evidence": "A norma define advance como a distância percorrida na direção do rumo original até a mudança de rumo de 90°, a partir da ordem de leme.",
+          "checks": [
+            "enunciado",
+            "cinco alternativas",
+            "unicidade do gabarito",
+            "justificativa",
+            "edição",
+            "anexo",
+            "item normativo",
+            "taxonomia",
+            "tracking",
+            "duplicidade literal",
+            "preservação do estado de atividade"
+          ],
+          "result": "source-cited-editorial-correction-runtime-validation-pending"
+        }
+      }
+    }
+  ]
+}
