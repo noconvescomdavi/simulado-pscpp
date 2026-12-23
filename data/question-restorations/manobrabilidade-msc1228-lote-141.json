@@ -1,0 +1,96 @@
+{
+  "schema_version": "1.0",
+  "bank_id": "pscpp-manobrabilidade-3500-v3",
+  "batch": "141",
+  "audit_scope": "Revisão individual de MAN-1697–MAN-1698 contra IMO MSC.1/Circ.1228; correção editorial e de localizadores, preservando IDs, gabaritos, taxonomia, tracking e atividade.",
+  "source": {
+    "author": "INTERNATIONAL MARITIME ORGANIZATION (IMO)",
+    "title": "Revised Guidance to the Master for Avoiding Dangerous Situations in Adverse Weather and Sea Conditions",
+    "edition": "MSC.1/Circ.1228, 11 January 2007",
+    "locator": "Annex §§3.2, 3.3.1, 4.2.3.1–4.2.3.2"
+  },
+  "questions": [
+    {
+      "id": "MAN-1697",
+      "question": "Segundo a IMO MSC.1/Circ.1228, em que condição se caracteriza o rolamento síncrono do navio?",
+      "options": [
+        {
+          "key": "A",
+          "text": "Quando o período natural de jogo do navio é independente do período de encontro das ondas."
+        },
+        {
+          "key": "B",
+          "text": "Quando o período natural de jogo do navio coincide ou se aproxima do período de encontro das ondas."
+        },
+        {
+          "key": "C",
+          "text": "Somente quando o navio está em água parada, sem ondas incidentes."
+        },
+        {
+          "key": "D",
+          "text": "Quando a ressonância aumenta o amortecimento e elimina o movimento de jogo."
+        },
+        {
+          "key": "E",
+          "text": "Quando ocorre exclusivamente movimento longitudinal, sem rotação em torno do eixo longitudinal."
+        }
+      ],
+      "correct_answer": "B",
+      "explanation": "A IMO define o rolamento síncrono como movimento de jogo que pode ser excitado quando o período natural de rolamento do navio coincide com o período de encontro das ondas (Annex §3.2). A orientação operacional recomenda evitar a condição em que TE seja aproximadamente igual a TR (§4.2.3.1). Portanto, B é a única alternativa compatível com a definição e com a recomendação normativa.",
+      "source": {
+        "locator": "Annex §3.2 — Synchronous rolling motion; §4.2.3.1 — avoidance when TE is nearly equal to TR."
+      },
+      "provenance": {
+        "method": "individual-source-audit",
+        "source_audit_id": "PSCPP-MAN-1697-MSC1228-20261223",
+        "source_file": "https://wwwcdn.imo.org/localresources/en/OurWork/Safety/Documents/Stability/MSC.1-CIRC.1228.pdf",
+        "source_sections": [
+          "Annex §3.2",
+          "Annex §4.2.3.1"
+        ],
+        "audited_at": "2026-12-23"
+      }
+    },
+    {
+      "id": "MAN-1698",
+      "question": "Segundo a IMO MSC.1/Circ.1228, qual mecanismo pode produzir amplitudes perigosas de rolamento paramétrico?",
+      "options": [
+        {
+          "key": "A",
+          "text": "A ação exclusiva do leme, independentemente das condições de ondas e estabilidade."
+        },
+        {
+          "key": "B",
+          "text": "Um fenômeno que não depende da variação das ondas nem da estabilidade do navio."
+        },
+        {
+          "key": "C",
+          "text": "A variação da estabilidade do navio entre a crista e o cavado das ondas, que pode excitar grandes amplitudes de jogo."
+        },
+        {
+          "key": "D",
+          "text": "Uma forma de resistência friccional do casco, sem relação com os movimentos em ondas."
+        },
+        {
+          "key": "E",
+          "text": "Um movimento que ocorre apenas quando o navio está parado e sem seguimento."
+        }
+      ],
+      "correct_answer": "C",
+      "explanation": "A IMO atribui o rolamento paramétrico perigoso à variação da estabilidade entre a posição do navio na crista e no cavado da onda (Annex §3.3.1). O fenômeno pode ocorrer quando o período de encontro TE se aproxima do período natural de jogo TR ou de metade desse período; a orientação operacional recomenda evitar ambas as relações (§4.2.3.2). Assim, C descreve o mecanismo físico, enquanto as demais alternativas o desvinculam indevidamente das ondas ou da estabilidade.",
+      "source": {
+        "locator": "Annex §3.3.1 — Parametric roll motions; §4.2.3.2 — avoidance for TE ≈ TR or TE ≈ 0.5 TR."
+      },
+      "provenance": {
+        "method": "individual-source-audit",
+        "source_audit_id": "PSCPP-MAN-1698-MSC1228-20261223",
+        "source_file": "https://wwwcdn.imo.org/localresources/en/OurWork/Safety/Documents/Stability/MSC.1-CIRC.1228.pdf",
+        "source_sections": [
+          "Annex §3.3.1",
+          "Annex §4.2.3.2"
+        ],
+        "audited_at": "2026-12-23"
+      }
+    }
+  ]
+}
