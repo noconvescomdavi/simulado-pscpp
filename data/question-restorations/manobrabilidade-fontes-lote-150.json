@@ -1,0 +1,144 @@
+{
+  "audit": {
+    "batch": "Manobrabilidade MAN-1731",
+    "audit_id": "PSCPP-MAN-150",
+    "reviewed_on": "2026-12-23",
+    "baseline_main_sha": "b3db0c3ddda46c7deb87ae239a0ef33f848c8341",
+    "canonical_bank_path": "data/questions/manobrabilidade.json",
+    "canonical_bank_blob_sha": "7d91a960b5901e1595e723d0382ddd3693616a62",
+    "source_files": [
+      {
+        "title": "IMO Resolution MSC.137(76) — Standards for Ship Manoeuvrability",
+        "edition": "adopted 4 December 2002",
+        "url": "https://navcen.uscg.gov/sites/default/files/pdf/marcomms/imo/msc_resolutions/Resolution%20MSC.137%2876%29.pdf",
+        "checked_locators": [
+          "Annex 6, §4.2.3–4.2.4, MSC 76/23/Add.1, pp. 3–4"
+        ],
+        "evidence": "§4.2.3 define advance na direção do rumo original até a mudança de rumo de 90°; §4.2.4 define tactical diameter como distância perpendicular ao rumo original até 180°."
+      }
+    ],
+    "records": [
+      {
+        "id": "MAN-1731",
+        "answer_before": "A",
+        "answer_after": "A",
+        "locator": "Annex 6, §§4.2.3–4.2.4",
+        "result": "editorially-corrected-source-cited-pending-runtime-validation"
+      }
+    ],
+    "preservation": [
+      "ID e gabarito preservados",
+      "módulo/topic_code/taxonomia/tracking preservados",
+      "nenhum override explícito de atividade/quarentena",
+      "banco canônico não alterado",
+      "banco separado Simulado PSCPP não alterado",
+      "dados de usuários e Neon não alterados"
+    ],
+    "semantic_duplicate_review": {
+      "status": "literal-scan-pending-workflow",
+      "note": "A comparação semântica global permanece pendente; o teste dedicado verificará duplicidade literal do enunciado."
+    }
+  },
+  "questions": [
+    {
+      "id": "MAN-1731",
+      "subject": "Manobrabilidade do Navio",
+      "module": "4. Controlabilidade e padrões de manobrabilidade",
+      "topic_code": "4.29",
+      "topic": "Curva de giro",
+      "difficulty": "Médio",
+      "style": "Conceitual",
+      "question": "Na prova de curva de giro prevista pela IMO, quais grandezas são definidas para descrever o deslocamento do navio durante a mudança de rumo?",
+      "options": [
+        {
+          "key": "A",
+          "text": "O avanço é a distância na direção do rumo original até a mudança de rumo de 90°; o diâmetro tático é a distância perpendicular ao rumo original até a mudança de rumo de 180°."
+        },
+        {
+          "key": "B",
+          "text": "O avanço é medido perpendicularmente ao rumo original após 180°; o diâmetro tático é a distância longitudinal após 90°."
+        },
+        {
+          "key": "C",
+          "text": "O avanço é uma medida angular da taxa de guinada, enquanto o diâmetro tático corresponde ao tempo para completar a curva."
+        },
+        {
+          "key": "D",
+          "text": "O avanço corresponde ao percurso total ao longo da trajetória até a parada, e o diâmetro tático é a distância de parada em ré."
+        },
+        {
+          "key": "E",
+          "text": "As duas grandezas são medidas na direção do rumo original e diferem apenas pelo ângulo de leme aplicado."
+        }
+      ],
+      "correct_answer": "A",
+      "explanation": "A Resolução MSC.137(76), Anexo 6, §4.2.3, define advance como a distância percorrida pelo ponto médio do navio na direção do rumo original, desde a ordem de leme até a alteração de rumo de 90°. O §4.2.4 define tactical diameter como a distância até a alteração de rumo de 180°, medida perpendicularmente ao rumo original. São grandezas geométricas distintas da distância percorrida ao longo da trajetória (track reach).",
+      "source": {
+        "author": "INTERNATIONAL MARITIME ORGANIZATION",
+        "title": "Resolution MSC.137(76) — Standards for Ship Manoeuvrability",
+        "edition": "Adopted 4 December 2002",
+        "locator": "Annex 6, §4.2.3 (Advance) e §4.2.4 (Tactical diameter), MSC 76/23/Add.1, Annex 6, pp. 3–4."
+      },
+      "tags": [
+        "Controlabilidade e padrões de manobrabilidade",
+        "Curva de giro",
+        "curva de giro",
+        "manobrabilidade",
+        "msc137",
+        "msc137::annex6",
+        "curva-de-giro"
+      ],
+      "taxonomy": {
+        "subject_id": "I",
+        "subject_slug": "manobrabilidade",
+        "bibliography_id": "msc137",
+        "chapter_id": "msc137::annex6",
+        "topic_id": "I-msc137-annex6-4-29-curva-de-giro",
+        "subtopic_id": null
+      },
+      "tracking": {
+        "subject_slug": "manobrabilidade",
+        "work": {
+          "id": "msc137",
+          "title": "IMO Resolution MSC.137(76) — Standards for Ship Manoeuvrability",
+          "author": "INTERNATIONAL MARITIME ORGANIZATION"
+        },
+        "chapter": {
+          "id": "msc137::annex6",
+          "number": "annex6",
+          "title": "Annex 6 – Standards for Ship Manoeuvrability",
+          "label": "Annex 6 – Standards for Ship Manoeuvrability"
+        },
+        "section": "Annex 6, §§4.2.3–4.2.4",
+        "module": "4. Controlabilidade e padrões de manobrabilidade",
+        "topic": {
+          "id": "I-msc137-annex6-4-29-curva-de-giro",
+          "title": "Curva de giro"
+        }
+      },
+      "provenance": {
+        "method": "individual-source-audit",
+        "rewrite_reason": "remover contexto artificial de esforço propulsivo e reconstruir as definições normativas de avanço e diâmetro tático",
+        "source_audit": {
+          "audit_id": "PSCPP-MAN-150",
+          "reviewed_on": "2026-12-23",
+          "primary_source": "IMO Resolution MSC.137(76), Annex 6, §§4.2.3–4.2.4.",
+          "evidence": "A norma define avanço na direção do rumo original até 90° e diâmetro tático perpendicular ao rumo original até 180°.",
+          "checks": [
+            "enunciado",
+            "cinco alternativas",
+            "unicidade do gabarito",
+            "justificativa",
+            "edição",
+            "anexo",
+            "itens normativos",
+            "taxonomia",
+            "tracking",
+            "preservação do estado de atividade"
+          ],
+          "result": "source-cited-editorial-correction-pending-runtime-validation"
+        }
+      }
+    }
+  ]
+}
