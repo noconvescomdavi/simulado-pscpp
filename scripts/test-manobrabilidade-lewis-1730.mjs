@@ -21,7 +21,7 @@ assert.ok(edited.source.locator.includes("printed p. 293"));
 assert.ok(edited.explanation.includes("pressão de vapor"));
 assert.ok(edited.explanation.includes("ar atmosférico"));
 assert.deepEqual(questionQualityState(edited), questionQualityState(original), "estado de atividade alterado");
-const normalize = s => String(s||"").normalize("NFD").replace(/[\\u0300-\\u036f]/g,"").toLowerCase().replace(/[^a-z0-9]+/g," ").trim();
+const normalize = s => String(s||"").normalize("NFD").replace(/[\u0300-\u036f]/g,"").toLowerCase().replace(/[^a-z0-9]+/g," ").trim();
 const stem = normalize(edited.question);
 assert.equal(canonical.questions.filter(q => String(q.id)!=="MAN-1730" && normalize(q.question)===stem).length, 0, "enunciado literalmente duplicado no banco canônico");
 const served = collectActiveQuestionBanks().manobrabilidade.questions;
