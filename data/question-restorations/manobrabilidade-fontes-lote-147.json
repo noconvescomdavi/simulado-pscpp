@@ -737,36 +737,36 @@
       "topic": "Eficiência propulsiva",
       "difficulty": "Fácil",
       "style": "Aplicada",
-      "question": "Na definição de eficiência propulsiva global, qual relação compara a potência efetivamente útil para vencer a resistência do navio com a potência entregue ao propulsor?",
+      "question": "Segundo a definição apresentada por Lewis em Chapter VI, §1.4, qual relação expressa a eficiência propulsiva adotada no texto?",
       "options": [
         {
           "key": "A",
-          "text": "η_D = P_E/P_D, sendo P_E = R_T V_S a potência efetiva e P_D a potência entregue ao propulsor."
+          "text": "O produto do coeficiente quase propulsivo pela eficiência de transmissão do eixo."
         },
         {
           "key": "B",
-          "text": "η_D = P_D/P_E, sendo sempre maior que um em operação normal."
+          "text": "A razão entre a potência efetiva e a potência indicada, sem considerar a transmissão mecânica."
         },
         {
           "key": "C",
-          "text": "η_D = R_T/T, que corresponde à fração de dedução de empuxo."
+          "text": "A eficiência do propulsor em água aberta, tomada isoladamente."
         },
         {
           "key": "D",
-          "text": "η_D = nD/V_A, que corresponde à razão de avanço."
+          "text": "A razão entre a potência de empuxo e a potência efetiva, independentemente do eixo."
         },
         {
           "key": "E",
-          "text": "η_D = 1 por definição, independentemente das perdas e da condição de operação."
+          "text": "O próprio coeficiente quase propulsivo, sem incorporar a eficiência de transmissão do eixo."
         }
       ],
       "correct_answer": "A",
-      "explanation": "A eficiência propulsiva global relaciona a potência efetiva necessária para vencer a resistência do navio, P_E = R_T V_S, à potência entregue ao propulsor, P_D. As perdas no sistema e as interações entre casco e propulsor fazem com que a eficiência dependa do ponto de operação e não seja, por definição, igual a 100%.",
+      "explanation": "Lewis distingue a eficiência global de propulsão, que depende também das perdas mecânicas e de transmissão, do coeficiente quase propulsivo usado para caracterizar o conjunto hidrodinâmico casco–propulsor. Na definição adotada no texto, a eficiência propulsiva resulta do produto do coeficiente quase propulsivo pela eficiência de transmissão do eixo. Portanto, a alternativa A reproduz a relação expressamente indicada em Chapter VI, §1.4. As demais alternativas omitem ou substituem um dos fatores, ou confundem a eficiência global com uma eficiência parcial.",
       "source": {
         "author": "LEWIS, Edward V.",
         "title": "Principles of Naval Architecture, Volume II",
         "edition": "Second Revision, 1988",
-        "locator": "Chapter VI — Propulsion, §1 — Powering of Ships, printed pp. 136–139; effective power, delivered power and propulsive efficiency."
+        "locator": "Chapter VI — Propulsion, §1.4 — Propulsive Efficiency, printed p. 139."
       },
       "tags": [
         "Propulsão do navio e propulsores",
@@ -798,7 +798,7 @@
           "title": "Chapter VI – Propulsion — Section 1: Powering of Ships",
           "label": "Chapter VI – Propulsion — Section 1: Powering of Ships"
         },
-        "section": "Chapter VI — Propulsion, §1 — Powering of Ships, printed pp. 136–139; effective power, delivered power and propulsive efficiency.",
+        "section": "Chapter VI — Propulsion, §1.4 — Propulsive Efficiency, printed p. 139.",
         "module": "2. Propulsão do navio e propulsores",
         "topic": {
           "id": "I-pna-v2-ch6-s1-2-19-eficiencia-propulsiva",
@@ -831,7 +831,8 @@
             "taxonomia",
             "tracking"
           ],
-          "result": "editorially-corrected-source-cited-pending-runtime-validation"
+          "result": "editorially-corrected-after-runtime-leakage-test-pending-revalidation",
+          "locator": "Chapter VI — Propulsion, §1.4 — Propulsive Efficiency, printed p. 139."
         }
       }
     },
