@@ -1,11 +1,11 @@
-name: Manobrabilidade Lewis PNA audit MAN-1731
+name: Manobrabilidade IMO MSC.137(76) audit MAN-1731
 on:
   pull_request:
     paths:
       - "data/question-restorations/manobrabilidade-fontes-lote-150.json"
       - "lib/question-restorations.js"
       - "scripts/test-manobrabilidade-msc137-1731.mjs"
-      - ".github/workflows/manobrabilidade-lewis-1731.yml"
+      - ".github/workflows/manobrabilidade-msc137-1731.yml"
   push:
     branches:
       - "audit/manobrabilidade-preservar-atividade-1703-20261222"
