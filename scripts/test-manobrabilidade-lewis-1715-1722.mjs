@@ -25,7 +25,7 @@ for (const [id,item] of expected) {
  assert.equal(edited.tracking.chapter.id,item.chapter,id+" tracking");
  assert.equal(edited.source.title,"Principles of Naval Architecture, Volume II");
  assert.equal(edited.source.edition,"Second Revision, 1988");
- assert.ok(edited.source.locator.includes("printed pp."));
+ assert.match(edited.source.locator,/printed pp?\./,id+" localizador com página impressa");
  assert.ok(edited.explanation.length>100);
  assert.deepEqual(questionQualityState(edited),questionQualityState(original),id+" estado de atividade");
 }
