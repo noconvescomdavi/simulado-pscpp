@@ -1,5 +1,5 @@
 import assert from "node:assert/strict";
-import canonical from "../data/questions/manobrabilidade.json";
+import canonical from "../data/questions/manobrabilidade.json" with { type: "json" };
 import { applyContentEditorialRestoration } from "../lib/question-restorations.js";
 import { collectActiveQuestionBanks } from "../lib/question-banks-source.js";
 import { questionQualityState } from "../lib/question-quality-policy.js";
