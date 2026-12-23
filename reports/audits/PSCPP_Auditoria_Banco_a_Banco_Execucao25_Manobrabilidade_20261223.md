@@ -33,3 +33,11 @@
 
 ## Integridade
 Banco canônico não alterado. Banco separado do Simulado PSCPP, dados/histórico de usuários, Neon, estados de atividade e quarentena não alterados. Nenhuma questão reativada. Nenhum merge ou promoção para produção.
+
+
+## Atualização de validação — 23/12/2026
+- Run `51333749379` repetiu a falha após corrigir apenas o import do banco canônico: o import transitivo de `data/question-restorations/arte-naval.json` em `lib/question-restorations.js` também não tinha atributo JSON.
+- Evidência: job `158587272576`, Node v22.24.0, `ERR_IMPORT_ATTRIBUTE_MISSING` em `arte-naval.json`; as asserções do teste não foram executadas.
+- Correção aplicada em `lib/question-restorations.js`: 167 imports estáticos de arquivos JSON receberam `with { type: "json" }`, preservando destinos/objetos importados. Commit `072dcb5606e3781c2dd378d092c9582ed76e1653`.
+- Consulta de workflows para esse SHA ainda retornou zero runs no instante da consulta. Vercel Preview para o SHA exato está QUEUED, deployment `dpl_83P69DjAzw6ZMKwBjgGgQLEJnQcX`.
+- A correção é de compatibilidade de carregamento do módulo compartilhado, não altera conteúdo de questões nem banco canônico. Ainda não validada por teste/build; não homologar.
