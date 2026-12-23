@@ -1,0 +1,274 @@
+{
+  "audit": {
+    "batch": "Manobrabilidade MAN-1711–1712",
+    "audit_id": "PSCPP-MAN-144",
+    "reviewed_on": "2026-12-23",
+    "baseline_main_sha": "b3db0c3ddda46c7deb87ae239a0ef33f848c8341",
+    "canonical_bank_path": "data/questions/manobrabilidade.json",
+    "canonical_bank_blob_sha": "7d91a960b5901e1595e723d0382ddd3693616a62",
+    "source_files": [
+      {
+        "title": "Larsson & Raven — Ship Resistance and Flow",
+        "edition": "SNAME, 2010",
+        "google_drive_file_id": "13HdSKrNRXnV7T2tuKRleVVt7VTYmY7iZ",
+        "library_file_id": "file_00000000511c820ea31acd96d6b1771c",
+        "checked_locators": [
+          "Chapter 8 §8.2.1, printed pp.99–100 (PDF pp.119–120)",
+          "Chapter 8 §8.4.2, printed p.105 (PDF p.125)"
+        ]
+      }
+    ],
+    "records": [
+      {
+        "id": "MAN-1711",
+        "answer_before": "A",
+        "answer_after": "A",
+        "locator": "Chapter 8, §8.4.2 — Wake Field/Flow Field Measurement, printed p. 105 (PDF p. 125).",
+        "result": "reviewed-and-corrected"
+      },
+      {
+        "id": "MAN-1712",
+        "answer_before": "B",
+        "answer_after": "B",
+        "locator": "Chapter 8, §8.2.1 — General, printed pp. 99–100 (PDF pp. 119–120).",
+        "result": "reviewed-and-corrected"
+      }
+    ],
+    "preserved": [
+      "IDs/gabaritos",
+      "módulo/topic_code",
+      "estado calculado de atividade",
+      "banco canônico",
+      "banco separado Simulado PSCPP",
+      "dados de usuário/Neon"
+    ],
+    "pending": [
+      "MAN-1713–1714: fonte primária Lewis Volume II, Chapter VI §2 não localizada nesta rodada"
+    ],
+    "next_lot": "MAN-1713–1714; recuperar fonte Lewis Volume II."
+  },
+  "questions": [
+    {
+      "id": "MAN-1711",
+      "subject": "Manobrabilidade do Navio",
+      "module": "1. Resistência do navio e métodos de obtenção",
+      "topic_code": "1.9",
+      "topic": "Esteira nominal",
+      "difficulty": "Médio",
+      "style": "Aplicada",
+      "question": "Em um ensaio de esteira realizado com o modelo sem o propulsor instalado, qual campo de velocidades é medido no plano em que o propulsor será posicionado?",
+      "options": [
+        {
+          "key": "A",
+          "text": "O campo de velocidades no plano do propulsor, medido com o modelo sem propulsor, denominado esteira nominal."
+        },
+        {
+          "key": "B",
+          "text": "O campo de velocidades produzido pela interação entre o propulsor em funcionamento e o casco, denominado esteira efetiva."
+        },
+        {
+          "key": "C",
+          "text": "A distribuição de pressão atmosférica ao longo da linha d’água, independentemente do movimento do modelo."
+        },
+        {
+          "key": "D",
+          "text": "A velocidade uniforme do escoamento em toda a seção do tanque, sem influência da geometria do casco."
+        },
+        {
+          "key": "E",
+          "text": "A velocidade tangencial do leme durante a manobra de guinada, medida com o navio em repouso."
+        }
+      ],
+      "correct_answer": "A",
+      "explanation": "A esteira nominal é o campo de velocidades na região do plano do propulsor determinado com o modelo sem propulsor. Larsson e Raven distinguem esse campo daquele medido com o propulsor em operação. A medição convencional percorre o plano do propulsor em diferentes posições radiais e angulares e considera as componentes axial, radial e tangencial; o resultado fornece indicações sobre o escoamento de entrada do propulsor e o risco de cavitação.",
+      "source": {
+        "author": "LARSSON, Lars; RAVEN, Hoyte C.",
+        "title": "Ship Resistance and Flow",
+        "edition": "The Principles of Naval Architecture Series, SNAME, 2010",
+        "locator": "Chapter 8, §8.4.2 — Wake Field/Flow Field Measurement, printed p. 105 (PDF p. 125)."
+      },
+      "tags": [
+        "Resistência do navio e métodos de obtenção",
+        "Esteira nominal",
+        "esteira nominal",
+        "manobrabilidade",
+        "larsson-resistance",
+        "larsson-resistance::ch8",
+        "esteira-nominal"
+      ],
+      "taxonomy": {
+        "subject_id": "I",
+        "subject_slug": "manobrabilidade",
+        "bibliography_id": "larsson-resistance",
+        "chapter_id": "larsson-resistance::ch8",
+        "topic_id": "I-larsson-resistance-ch8-1-9-esteira-nominal",
+        "subtopic_id": null
+      },
+      "tracking": {
+        "subject_slug": "manobrabilidade",
+        "work": {
+          "id": "larsson-resistance",
+          "title": "LARSSON & RAVEN — Ship Resistance and Flow",
+          "author": "LARSSON, Lars; RAVEN, Hoyte C."
+        },
+        "chapter": {
+          "id": "larsson-resistance::ch8",
+          "number": "ch8",
+          "title": "Chapter 8 — Experimental Resistance Prediction and Flow Measurement",
+          "label": "Chapter 8 — Experimental Resistance Prediction and Flow Measurement"
+        },
+        "section": "Chapter 8, §8.4.2 — Wake Field/Flow Field Measurement, printed p. 105 (PDF p. 125).",
+        "module": "1. Resistência do navio e métodos de obtenção",
+        "topic": {
+          "id": "I-larsson-resistance-ch8-1-9-esteira-nominal",
+          "title": "Esteira nominal"
+        }
+      },
+      "provenance": {
+        "method": "individual-source-audit",
+        "rewrite_reason": "substituted templated stem and distractors with source-specific assessment",
+        "source_audit": {
+          "audit_id": "PSCPP-MAN-144",
+          "reviewed_on": "2026-12-23",
+          "baseline_main_sha": "b3db0c3ddda46c7deb87ae239a0ef33f848c8341",
+          "canonical_bank_blob_sha": "7d91a960b5901e1595e723d0382ddd3693616a62",
+          "primary_source": {
+            "title": "Larsson & Raven, Ship Resistance and Flow",
+            "edition": "SNAME, 2010",
+            "google_drive_file_id": "13HdSKrNRXnV7T2tuKRleVVt7VTYmY7iZ",
+            "library_file_id": "file_00000000511c820ea31acd96d6b1771c",
+            "locator": "Chapter 8, §8.4.2 — Wake Field/Flow Field Measurement, printed p. 105 (PDF p. 125)."
+          },
+          "fields_reviewed": [
+            "enunciado",
+            "alternativas A–E",
+            "gabarito",
+            "justificativa",
+            "obra",
+            "edição",
+            "capítulo",
+            "seção",
+            "página impressa",
+            "página PDF",
+            "taxonomia",
+            "tracking",
+            "catálogo",
+            "estado de atividade"
+          ],
+          "result": "reviewed-and-corrected"
+        }
+      }
+    },
+    {
+      "id": "MAN-1712",
+      "subject": "Manobrabilidade do Navio",
+      "module": "1. Resistência do navio e métodos de obtenção",
+      "topic_code": "1.10",
+      "topic": "Ensaio de resistência",
+      "difficulty": "Difícil",
+      "style": "Aplicada",
+      "question": "Em um ensaio convencional de resistência em tanque de provas, como o modelo é preparado e como se obtém a curva de resistência em função da velocidade?",
+      "options": [
+        {
+          "key": "A",
+          "text": "O modelo é autopropelido em uma única rotação, e a resistência é inferida exclusivamente pela potência elétrica do motor."
+        },
+        {
+          "key": "B",
+          "text": "O modelo é lastrado e ajustado ao deslocamento e à linha d’água requeridos, preso ao dinamômetro do carro de reboque e ensaiado em velocidades constantes distintas, registrando-se a força de reboque."
+        },
+        {
+          "key": "C",
+          "text": "O modelo permanece sem movimento no tanque, e a resistência é calculada somente pela pressão atmosférica."
+        },
+        {
+          "key": "D",
+          "text": "O modelo é ensaiado sem controle de velocidade, pois a curva de resistência é independente da velocidade de avanço."
+        },
+        {
+          "key": "E",
+          "text": "O modelo é conectado diretamente ao eixo do propulsor, e o ensaio mede apenas torque e rotação, sem força de reboque."
+        }
+      ],
+      "correct_answer": "B",
+      "explanation": "No ensaio de resistência descrito por Larsson e Raven, o modelo é preparado para o deslocamento e a linha d’água requeridos, conectado ao dinamômetro de resistência do carro de reboque e conduzido a velocidades constantes. Em cada corrida são registrados velocidade e força de resistência; várias corridas em velocidades diferentes permitem construir a curva resistência–velocidade. O ensaio de resistência é distinto do ensaio de autopropulsão.",
+      "source": {
+        "author": "LARSSON, Lars; RAVEN, Hoyte C.",
+        "title": "Ship Resistance and Flow",
+        "edition": "The Principles of Naval Architecture Series, SNAME, 2010",
+        "locator": "Chapter 8, §8.2.1 — General, printed pp. 99–100 (PDF pp. 119–120)."
+      },
+      "tags": [
+        "Resistência do navio e métodos de obtenção",
+        "Ensaio de resistência",
+        "ensaio de resistência",
+        "manobrabilidade",
+        "larsson-resistance",
+        "larsson-resistance::ch8",
+        "ensaio-de-resistencia"
+      ],
+      "taxonomy": {
+        "subject_id": "I",
+        "subject_slug": "manobrabilidade",
+        "bibliography_id": "larsson-resistance",
+        "chapter_id": "larsson-resistance::ch8",
+        "topic_id": "I-larsson-resistance-ch8-1-10-ensaio-de-resistencia",
+        "subtopic_id": null
+      },
+      "tracking": {
+        "subject_slug": "manobrabilidade",
+        "work": {
+          "id": "larsson-resistance",
+          "title": "LARSSON & RAVEN — Ship Resistance and Flow",
+          "author": "LARSSON, Lars; RAVEN, Hoyte C."
+        },
+        "chapter": {
+          "id": "larsson-resistance::ch8",
+          "number": "ch8",
+          "title": "Chapter 8 — Experimental Resistance Prediction and Flow Measurement",
+          "label": "Chapter 8 — Experimental Resistance Prediction and Flow Measurement"
+        },
+        "section": "Chapter 8, §8.2.1 — General, printed pp. 99–100 (PDF pp. 119–120).",
+        "module": "1. Resistência do navio e métodos de obtenção",
+        "topic": {
+          "id": "I-larsson-resistance-ch8-1-10-ensaio-de-resistencia",
+          "title": "Ensaio de resistência"
+        }
+      },
+      "provenance": {
+        "method": "individual-source-audit",
+        "rewrite_reason": "substituted templated stem and distractors with source-specific assessment",
+        "source_audit": {
+          "audit_id": "PSCPP-MAN-144",
+          "reviewed_on": "2026-12-23",
+          "baseline_main_sha": "b3db0c3ddda46c7deb87ae239a0ef33f848c8341",
+          "canonical_bank_blob_sha": "7d91a960b5901e1595e723d0382ddd3693616a62",
+          "primary_source": {
+            "title": "Larsson & Raven, Ship Resistance and Flow",
+            "edition": "SNAME, 2010",
+            "google_drive_file_id": "13HdSKrNRXnV7T2tuKRleVVt7VTYmY7iZ",
+            "library_file_id": "file_00000000511c820ea31acd96d6b1771c",
+            "locator": "Chapter 8, §8.2.1 — General, printed pp. 99–100 (PDF pp. 119–120)."
+          },
+          "fields_reviewed": [
+            "enunciado",
+            "alternativas A–E",
+            "gabarito",
+            "justificativa",
+            "obra",
+            "edição",
+            "capítulo",
+            "seção",
+            "página impressa",
+            "página PDF",
+            "taxonomia",
+            "tracking",
+            "catálogo",
+            "estado de atividade"
+          ],
+          "result": "reviewed-and-corrected"
+        }
+      }
+    }
+  ]
+}
