@@ -1,4 +1,4 @@
-name: Manobrabilidade Lewis PNA III audit MAN-1723-1729
+name: Manobrabilidade Lewis PNA audit MAN-1723–1729
 on:
   pull_request:
     paths:
@@ -14,7 +14,7 @@ on:
 permissions:
   contents: read
 jobs:
-  audit-man-1723-1729:
+  audit:
     runs-on: ubuntu-latest
     steps:
       - uses: actions/checkout@v4
@@ -23,5 +23,5 @@ jobs:
           node-version: 22
           cache: npm
       - run: npm ci
-      - run: node scripts/test-manobrabilidade-lewis-1723-1729.mjs
+      - run: node --no-warnings --experimental-loader ./scripts/pscpp-json-loader.mjs scripts/test-manobrabilidade-lewis-1723-1729.mjs
       - run: npm run build
