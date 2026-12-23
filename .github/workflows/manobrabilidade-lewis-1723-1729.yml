@@ -1,0 +1,27 @@
+name: Manobrabilidade Lewis PNA III audit MAN-1723-1729
+on:
+  pull_request:
+    paths:
+      - "data/question-restorations/manobrabilidade-fontes-lote-148.json"
+      - "lib/question-restorations.js"
+      - "lib/question-banks-source.js"
+      - "scripts/test-manobrabilidade-lewis-1723-1729.mjs"
+      - ".github/workflows/manobrabilidade-lewis-1723-1729.yml"
+  push:
+    branches:
+      - "audit/manobrabilidade-preservar-atividade-1703-20261222"
+  workflow_dispatch:
+permissions:
+  contents: read
+jobs:
+  audit-man-1723-1729:
+    runs-on: ubuntu-latest
+    steps:
+      - uses: actions/checkout@v4
+      - uses: actions/setup-node@v4
+        with:
+          node-version: 22
+          cache: npm
+      - run: npm ci
+      - run: node scripts/test-manobrabilidade-lewis-1723-1729.mjs
+      - run: npm run build
