@@ -1,0 +1,34 @@
+import assert from "node:assert/strict";
+import canonical from "../data/questions/manobrabilidade.json" with { type: "json" };
+import { applyContentEditorialRestoration } from "../lib/question-restorations.js";
+import { collectActiveQuestionBanks } from "../lib/question-banks-source.js";
+import { questionQualityState } from "../lib/question-quality-policy.js";
+import { questionMatchesFilters, buildQuestionFilterFacets } from "../lib/question-filters.js";
+
+const original = canonical.questions.find(q => String(q.id) === "MAN-1732");
+assert.ok(original, "MAN-1732 ausente do banco canônico");
+const edited = applyContentEditorialRestoration("manobrabilidade", original);
+assert.equal(edited.id, "MAN-1732");
+assert.equal(edited.correct_answer, "B");
+assert.deepEqual(edited.options.map(o => o.key), ["A","B","C","D","E"]);
+assert.equal(new Set(edited.options.map(o => o.text.trim().toLocaleLowerCase("pt-BR"))).size, 5);
+assert.equal(edited.taxonomy.bibliography_id, "msc137");
+assert.equal(edited.taxonomy.chapter_id, "msc137::annex6");
+assert.equal(edited.tracking.chapter.id, "msc137::annex6");
+assert.ok(edited.source.locator.includes("§4.2.3"));
+assert.ok(edited.explanation.includes("90°"));
+assert.deepEqual(questionQualityState(edited), questionQualityState(original), "estado de atividade alterado");
+const normalize = s => String(s||"").normalize("NFD").replace(/[\\u0300-\\u036f]/g,"").toLowerCase().replace(/[^a-z0-9]+/g," ").trim();
+const stem = normalize(edited.question);
+assert.equal(canonical.questions.filter(q => String(q.id)!=="MAN-1732" && normalize(q.question)===stem).length,0,"enunciado literalmente duplicado no banco canônico");
+const served = collectActiveQuestionBanks().manobrabilidade.questions;
+const matches = served.filter(q => String(q.id)==="MAN-1732");
+if(questionQualityState(original).active){
+ assert.equal(matches.length,1,"MAN-1732 deve ser servido uma única vez");
+ assert.equal(matches[0].correct_answer,"B");
+ assert.ok(questionMatchesFilters(matches[0],{work_id:"msc137",chapter_id:"msc137::annex6",query:"avanço na curva de giro"},"manobrabilidade"));
+}else assert.equal(matches.length,0,"questão originalmente inativa não pode ser reativada");
+const facets=buildQuestionFilterFacets(served,"manobrabilidade");
+assert.ok(facets.works.some(x=>x.id==="msc137"));
+assert.ok(facets.chapters.some(x=>x.id==="msc137::annex6"));
+console.log("MAN-1732: MSC.137(76) §4.2.3, resposta, alternativas, serving, filtros e invariância de atividade verificados.");
