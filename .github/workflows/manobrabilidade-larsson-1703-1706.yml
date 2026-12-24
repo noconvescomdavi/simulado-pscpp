@@ -1,0 +1,23 @@
+name: Manobrabilidade Larsson source audit 1703-1706
+on:
+  pull_request:
+    paths:
+      - "data/question-restorations/manobrabilidade-fontes-lote-142.json"
+      - "lib/question-restorations.js"
+      - "scripts/test-manobrabilidade-larsson-1703-1706.mjs"
+      - ".github/workflows/manobrabilidade-larsson-1703-1706.yml"
+  push:
+    branches:
+      - "audit/manobrabilidade-1699-1702-20261222"
+jobs:
+  verify:
+    runs-on: ubuntu-latest
+    steps:
+      - uses: actions/checkout@v4
+      - uses: actions/setup-node@v4
+        with:
+          node-version: 22
+          cache: npm
+      - run: npm ci
+      - run: node --no-warnings --experimental-loader ./scripts/pscpp-json-loader.mjs scripts/test-manobrabilidade-larsson-1703-1706.mjs
+      - run: npm run build

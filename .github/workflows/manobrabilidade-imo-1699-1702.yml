@@ -1,0 +1,23 @@
+name: Manobrabilidade IMO source audit 1699-1702
+on:
+  pull_request:
+    paths:
+      - "data/question-restorations/manobrabilidade-fontes-lote-141.json"
+      - "lib/question-restorations.js"
+      - "scripts/test-manobrabilidade-imo-1699-1702.mjs"
+      - ".github/workflows/manobrabilidade-imo-1699-1702.yml"
+  push:
+    branches:
+      - "audit/manobrabilidade-1699-1702-20261222"
+jobs:
+  verify:
+    runs-on: ubuntu-latest
+    steps:
+      - uses: actions/checkout@v4
+      - uses: actions/setup-node@v4
+        with:
+          node-version: 22
+          cache: npm
+      - run: npm ci
+      - run: node --no-warnings --experimental-loader ./scripts/pscpp-json-loader.mjs scripts/test-manobrabilidade-imo-1699-1702.mjs
+      - run: npm run build
