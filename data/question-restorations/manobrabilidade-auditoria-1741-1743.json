@@ -262,6 +262,88 @@
           ]
         }
       }
+    },
+    {
+      "id": "MAN-1744",
+      "question": "Durante a navegação em canal com profundidade limitada, o que caracteriza o squat do navio?",
+      "options": [
+        {
+          "key": "A",
+          "text": "O aumento permanente do calado estático provocado pelo acréscimo de carga antes da partida."
+        },
+        {
+          "key": "B",
+          "text": "O movimento periódico de arfagem e caturro provocado por ondas, sem relação com o escoamento ao redor do casco."
+        },
+        {
+          "key": "C",
+          "text": "Uma alteração de trim sem variação do afundamento médio do casco."
+        },
+        {
+          "key": "D",
+          "text": "A combinação dinâmica de afundamento (sinkage) e alteração de trim que ocorre com o navio em movimento em água rasa ou restrita."
+        },
+        {
+          "key": "E",
+          "text": "A cavitação nas pás do hélice, sem alteração da imersão do casco."
+        }
+      ],
+      "correct_answer": "D",
+      "explanation": "Squat é a resposta dinâmica do casco ao escoamento modificado pela profundidade limitada e pelo confinamento da via navegável. No recorte consultado, Lewis descreve o movimento resultante como combinação de sinkage (afundamento) e variação de trim durante o avanço em águas rasas ou restritas; a folga sob a quilha é uma consequência operacional relevante. O valor e a distribuição do efeito dependem da velocidade e da geometria/profundidade do canal, não podendo ser inferidos apenas de uma razão profundidade/calado. A, B, C e E descrevem, respectivamente, aumento estático por carga, movimento induzido por ondas, trim sem sinkage e cavitação — fenômenos distintos da definição de squat.",
+      "source": {
+        "author": "LEWIS, Edward V. (ed.)",
+        "title": "Principles of Naval Architecture, Volume III",
+        "edition": "Second Revision (third edition), 1989",
+        "locator": "Chapter IX, §13.5, pp. impressas aprox. 289–291; texto extraído diretamente do PDF no Google Drive. Figuras/equações do recorte não foram inspecionadas visualmente.",
+        "url": "https://drive.google.com/file/d/1Za6N1Cbbo6v_ZZ-g1UxFWQ82SLsMrOjp/view"
+      },
+      "tags": [
+        "Efeitos ambientais, águas rasas e interações",
+        "Squat",
+        "sinkage",
+        "trim",
+        "folga sob a quilha",
+        "manobrabilidade",
+        "pna-v3",
+        "pna-v3::ch9-s13"
+      ],
+      "taxonomy": {
+        "subject_id": "I",
+        "subject_slug": "manobrabilidade",
+        "bibliography_id": "pna-v3",
+        "chapter_id": "pna-v3::ch9-s13",
+        "topic_id": "I-pna-v3-ch9-s13-5-42-squat",
+        "subtopic_id": null
+      },
+      "tracking": {
+        "subject_slug": "manobrabilidade",
+        "work": {
+          "id": "pna-v3",
+          "title": "LEWIS — Principles of Naval Architecture, Volume III",
+          "author": "LEWIS, Edward V."
+        },
+        "chapter": {
+          "id": "pna-v3::ch9-s13",
+          "number": "ch9-s13",
+          "title": "Chapter IX — Section 13: Vessel Waterway Interactions",
+          "label": "Chapter IX — Section 13: Vessel Waterway Interactions"
+        },
+        "section": "Chapter IX, §13.5 — Squat",
+        "module": "5. Efeitos ambientais, águas rasas e interações",
+        "topic": {
+          "id": "I-pna-v3-ch9-s13-5-42-squat",
+          "title": "Squat"
+        }
+      },
+      "provenance": {
+        "technical_audit": {
+          "baseline_commit": "ed166b3cab90597c527b286c8fe526d873f1260d",
+          "reason": "individual-source-audit-man1744",
+          "reviewed_on": "2026-12-24",
+          "method": "primary-source-extracted-text-review",
+          "supporting_sources": []
+        }
+      }
     }
   ]
 }
