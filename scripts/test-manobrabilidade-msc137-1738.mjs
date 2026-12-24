@@ -24,6 +24,7 @@ assert.equal(section.page_start,1);
 assert.equal(section.page_end,6);
 assert.ok(edited.explanation.includes("15"));
 assert.ok(edited.explanation.includes("20"));
+console.log("MAN-1738 quality states:", questionQualityState(original), questionQualityState(edited));
 assert.equal(questionQualityState(edited).active,questionQualityState(original).active,"estado de atividade alterado");
 const served=collectActiveQuestionBanks().manobrabilidade.questions;
 const matches=served.filter(q=>q.id===id);
