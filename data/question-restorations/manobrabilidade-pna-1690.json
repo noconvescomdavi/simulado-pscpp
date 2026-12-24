@@ -1,0 +1,89 @@
+{
+  "questions": [
+    {
+      "id": "MAN-1690",
+      "question": "Segundo Lewis, na análise do movimento de um navio em águas rasas ou restritas, qual definição descreve corretamente o squat?",
+      "options": [
+        {
+          "key": "A",
+          "text": "É somente o afundamento vertical do centro de gravidade, sem relação com a alteração de trim."
+        },
+        {
+          "key": "B",
+          "text": "É a elevação do navio causada pela redução da pressão dinâmica sob o casco, aumentando necessariamente a folga sob a quilha."
+        },
+        {
+          "key": "C",
+          "text": "É a oscilação de jogo induzida pelo vento quando o navio atravessa uma região de corrente transversal."
+        },
+        {
+          "key": "D",
+          "text": "É a cavitação que ocorre nas pás do hélice quando a velocidade do navio aumenta em águas profundas."
+        },
+        {
+          "key": "E",
+          "text": "É o movimento resultante do afundamento vertical do navio (*sinkage*) combinado com a rotação de trim; a direção e a magnitude dependem das condições de operação em águas rasas ou restritas."
+        }
+      ],
+      "correct_answer": "E",
+      "explanation": "Lewis define sinkage como o deslocamento vertical para baixo do centro de gravidade e trim positivo como a rotação com a proa para cima. Squat é o movimento resultante do sinkage e da rotação de trim para proa acima. O texto ressalva que, em muitos casos, o trim pode ser negativo (proa para baixo), inclusive em operação de baixa velocidade em águas rasas. Portanto, squat não é sinônimo de cavitação nem corresponde apenas ao afundamento isolado; sua avaliação exige considerar conjuntamente sinkage e trim.",
+      "source": {
+        "author": "LEWIS, Edward V. (ed.)",
+        "title": "Principles of Naval Architecture, Volume III",
+        "edition": "Second Revision (third edition), first printing, November 1989",
+        "locator": "Chapter IX, §13.5 — Sinkage and Trim, printed p.290 (PDF p.299)"
+      },
+      "tags": [
+        "manobrabilidade",
+        "squat",
+        "sinkage",
+        "trim",
+        "águas rasas",
+        "águas restritas",
+        "pna-v3",
+        "pna-v3::ch9-s13"
+      ],
+      "taxonomy": {
+        "subject_id": "I",
+        "subject_slug": "manobrabilidade",
+        "bibliography_id": "pna-v3",
+        "chapter_id": "pna-v3::ch9-s13",
+        "topic_id": "I-pna-v3-ch9-s13-5-42-squat",
+        "subtopic_id": null
+      },
+      "tracking": {
+        "subject_slug": "manobrabilidade",
+        "work": {
+          "id": "pna-v3",
+          "title": "LEWIS — Principles of Naval Architecture, Volume III",
+          "author": "LEWIS, Edward V. (ed.)"
+        },
+        "chapter": {
+          "id": "pna-v3::ch9-s13",
+          "number": "ch9-s13",
+          "title": "Chapter IX — Section 13: Vessel Waterway Interactions",
+          "label": "Chapter IX — Section 13: Vessel Waterway Interactions"
+        },
+        "section": "Chapter IX — Section 13.5: Sinkage and Trim",
+        "module": "5. Efeitos ambientais, águas rasas e interações",
+        "topic": {
+          "id": "I-pna-v3-ch9-s13-5-42-squat",
+          "title": "Squat"
+        }
+      },
+      "provenance": {
+        "method": "individual-source-audit",
+        "source_audit_id": "PSCPP-MAN-1690-PNAIII-CH9S13-5-20261222",
+        "source_file": "Library: Lewis E.V. Principles of Naval Architecture Second Revision. Volume III, 1988.pdf",
+        "source_sections": [
+          "Chapter IX §13.5"
+        ],
+        "source_pages_printed": [
+          290
+        ],
+        "source_pdf_page": 299,
+        "audited_at": "2026-12-22"
+      }
+    }
+  ]
+}
