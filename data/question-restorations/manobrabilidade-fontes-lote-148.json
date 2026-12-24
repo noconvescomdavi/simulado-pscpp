@@ -1,0 +1,785 @@
+{
+  "audit": {
+    "batch": "Manobrabilidade MAN-1723–1729",
+    "audit_id": "PSCPP-MAN-148",
+    "reviewed_on": "2026-12-23",
+    "baseline_main_sha": "b3db0c3ddda46c7deb87ae239a0ef33f848c8341",
+    "canonical_bank_path": "data/questions/manobrabilidade.json",
+    "canonical_bank_blob_sha": "7d91a960b5901e1595e723d0382ddd3693616a62",
+    "source_files": [
+      {
+        "title": "LEWIS, Edward V. Principles of Naval Architecture, Volume III",
+        "edition": "Second Revision (third edition), 1989",
+        "library_file_id": "file_00000000cc94820e96e089a66666040b",
+        "drive_file_id": "1Za6N1Cbbo6v_ZZ-g1UxFWQ82SLsMrOjp",
+        "checked_locators": [
+          "Chapter IX — Controllability, §14.1, printed pp. 291–292",
+          "§14.2, printed pp. 293–295",
+          "§14.3, printed pp. 295–298",
+          "§14.4, printed pp. 298–299",
+          "§14.6, printed pp. 308–309",
+          "§14.7, printed pp. 310–315"
+        ],
+        "note": "PDF original consultado diretamente na Biblioteca; página de rosto identifica Volume III, Second Revision (third edition), copyright 1989. O nome do arquivo contém 1988, mas a edição foi normalizada para 1989 conforme o próprio PDF."
+      }
+    ],
+    "preservation": [
+      "IDs e gabaritos preservados",
+      "banco canônico não alterado",
+      "estado de atividade preservado",
+      "banco separado Simulado PSCPP não alterado",
+      "nenhum dado de usuário/Neon/quarentena alterado"
+    ]
+  },
+  "questions": [
+    {
+      "id": "MAN-1723",
+      "subject": "Manobrabilidade do Navio",
+      "module": "3. Superfícies de controle - lemes",
+      "topic_code": "3.21",
+      "topic": "Força no leme",
+      "difficulty": "Médio",
+      "style": "Aplicada",
+      "question": "Qual componente da força hidrodinâmica exercida pelo leme produz diretamente a força de controle lateral do navio?",
+      "options": [
+        {
+          "key": "A",
+          "text": "A) A componente longitudinal de arrasto, independentemente da orientação do leme."
+        },
+        {
+          "key": "B",
+          "text": "B) Uma força hidrostática que existe mesmo sem escoamento relativo."
+        },
+        {
+          "key": "C",
+          "text": "C) A componente da resultante do leme normal ao plano diametral do navio; sua atuação na popa produz o efeito de controle lateral."
+        },
+        {
+          "key": "D",
+          "text": "D) A força centrífuga do navio, transmitida ao leme pela madre."
+        },
+        {
+          "key": "E",
+          "text": "E) Uma força que independe do ângulo de ataque e da velocidade do escoamento."
+        }
+      ],
+      "correct_answer": "C",
+      "explanation": "Lewis descreve a resultante hidrodinâmica do leme e sua decomposição em componentes. A componente transversal ao eixo longitudinal do navio é a força de controle; aplicada na região de popa, contribui para o momento de guinada. O mecanismo depende do escoamento relativo e da orientação do leme, não de pressão hidrostática isolada.",
+      "source": {
+        "author": "LEWIS, Edward V. (editor)",
+        "title": "Principles of Naval Architecture, Volume III",
+        "edition": "Second Revision (third edition), 1989",
+        "locator": "Chapter IX — Controllability, §14.1 — Geometry, Forces, and Moments, printed pp. 291–292."
+      },
+      "tags": [
+        "Superfícies de controle - lemes",
+        "Força no leme",
+        "força no leme",
+        "manobrabilidade",
+        "pna-v3",
+        "pna-v3::ch9-s14",
+        "forca-no-leme"
+      ],
+      "taxonomy": {
+        "subject_id": "I",
+        "subject_slug": "manobrabilidade",
+        "bibliography_id": "pna-v3",
+        "chapter_id": "pna-v3::ch9-s14",
+        "topic_id": "I-pna-v3-ch9-s14-3-21-forca-no-leme",
+        "subtopic_id": null
+      },
+      "tracking": {
+        "subject_slug": "manobrabilidade",
+        "work": {
+          "id": "pna-v3",
+          "title": "LEWIS — Principles of Naval Architecture, Volume III",
+          "author": "LEWIS, Edward V."
+        },
+        "chapter": {
+          "id": "pna-v3::ch9-s14",
+          "number": "ch9-s14",
+          "title": "Chapter IX — Section 14: Hydrodynamics of Control Surfaces",
+          "label": "Chapter IX — Section 14: Hydrodynamics of Control Surfaces"
+        },
+        "section": "Chapter IX — Controllability, §14.1 — Geometry, Forces, and Moments, printed pp. 291–292.",
+        "module": "3. Superfícies de controle - lemes",
+        "topic": {
+          "id": "I-pna-v3-ch9-s14-3-21-forca-no-leme",
+          "title": "Força no leme"
+        }
+      },
+      "provenance": {
+        "method": "individual-source-audit",
+        "rewrite_reason": "enunciado, alternativas e justificativa reconstruídos a partir do recorte primário consultado de Chapter IX, Section 14",
+        "source_audit": {
+          "audit_id": "PSCPP-MAN-148",
+          "reviewed_on": "2026-12-23",
+          "baseline_main_sha": "b3db0c3ddda46c7deb87ae239a0ef33f848c8341",
+          "canonical_bank_blob_sha": "7d91a960b5901e1595e723d0382ddd3693616a62",
+          "primary_source": {
+            "title": "LEWIS, Edward V. (editor), Principles of Naval Architecture, Volume III",
+            "edition": "Second Revision (third edition), 1989",
+            "library_file_id": "file_00000000cc94820e96e089a66666040b",
+            "drive_file_id": "1Za6N1Cbbo6v_ZZ-g1UxFWQ82SLsMrOjp",
+            "locator": "Chapter IX — Controllability, §14.1 — Geometry, Forces, and Moments, printed pp. 291–292."
+          },
+          "fields_reviewed": [
+            "enunciado",
+            "alternativas A–E",
+            "gabarito",
+            "justificativa",
+            "obra",
+            "edição",
+            "capítulo",
+            "página impressa",
+            "taxonomia",
+            "tracking"
+          ],
+          "result": "editorially-corrected-source-cited-pending-runtime-validation"
+        }
+      }
+    },
+    {
+      "id": "MAN-1724",
+      "subject": "Manobrabilidade do Navio",
+      "module": "3. Superfícies de controle - lemes",
+      "topic_code": "3.22",
+      "topic": "Momento de guinada do leme",
+      "difficulty": "Difícil",
+      "style": "Aplicada",
+      "question": "Como se determina o momento de guinada produzido pela força lateral de um leme situado a ré do centro de referência do navio?",
+      "options": [
+        {
+          "key": "A",
+          "text": "A) Multiplicando a velocidade do navio pelo calado, sem considerar a posição do leme."
+        },
+        {
+          "key": "B",
+          "text": "B) Igualando o momento de guinada ao torque transmitido pelo eixo propulsor."
+        },
+        {
+          "key": "C",
+          "text": "C) Usando apenas a área do leme, independentemente da força desenvolvida."
+        },
+        {
+          "key": "D",
+          "text": "D) Pelo produto da força lateral do leme pelo seu braço longitudinal em relação à origem adotada para o navio, observando a convenção de sinais."
+        },
+        {
+          "key": "E",
+          "text": "E) Pela força lateral dividida pela rotação do propulsor."
+        }
+      ],
+      "correct_answer": "D",
+      "explanation": "Na formulação de Lewis para um leme isolado, a força lateral e a distância longitudinal do centro de pressão à origem do navio determinam o momento em torno do eixo vertical. O sinal depende da convenção adotada e da posição longitudinal do leme. O torque hidrodinâmico na madre do leme é uma grandeza diferente.",
+      "source": {
+        "author": "LEWIS, Edward V. (editor)",
+        "title": "Principles of Naval Architecture, Volume III",
+        "edition": "Second Revision (third edition), 1989",
+        "locator": "Chapter IX — Controllability, §14.1 — Geometry, Forces, and Moments, printed p. 292, Eqs. (121a–b)."
+      },
+      "tags": [
+        "Superfícies de controle - lemes",
+        "Momento de guinada do leme",
+        "momento de guinada do leme",
+        "manobrabilidade",
+        "pna-v3",
+        "pna-v3::ch9-s14",
+        "momento-de-guinada-do-leme"
+      ],
+      "taxonomy": {
+        "subject_id": "I",
+        "subject_slug": "manobrabilidade",
+        "bibliography_id": "pna-v3",
+        "chapter_id": "pna-v3::ch9-s14",
+        "topic_id": "I-pna-v3-ch9-s14-3-22-momento-de-guinada-do-leme",
+        "subtopic_id": null
+      },
+      "tracking": {
+        "subject_slug": "manobrabilidade",
+        "work": {
+          "id": "pna-v3",
+          "title": "LEWIS — Principles of Naval Architecture, Volume III",
+          "author": "LEWIS, Edward V."
+        },
+        "chapter": {
+          "id": "pna-v3::ch9-s14",
+          "number": "ch9-s14",
+          "title": "Chapter IX — Section 14: Hydrodynamics of Control Surfaces",
+          "label": "Chapter IX — Section 14: Hydrodynamics of Control Surfaces"
+        },
+        "section": "Chapter IX — Controllability, §14.1 — Geometry, Forces, and Moments, printed p. 292, Eqs. (121a–b).",
+        "module": "3. Superfícies de controle - lemes",
+        "topic": {
+          "id": "I-pna-v3-ch9-s14-3-22-momento-de-guinada-do-leme",
+          "title": "Momento de guinada do leme"
+        }
+      },
+      "provenance": {
+        "method": "individual-source-audit",
+        "rewrite_reason": "enunciado, alternativas e justificativa reconstruídos a partir do recorte primário consultado de Chapter IX, Section 14",
+        "source_audit": {
+          "audit_id": "PSCPP-MAN-148",
+          "reviewed_on": "2026-12-23",
+          "baseline_main_sha": "b3db0c3ddda46c7deb87ae239a0ef33f848c8341",
+          "canonical_bank_blob_sha": "7d91a960b5901e1595e723d0382ddd3693616a62",
+          "primary_source": {
+            "title": "LEWIS, Edward V. (editor), Principles of Naval Architecture, Volume III",
+            "edition": "Second Revision (third edition), 1989",
+            "library_file_id": "file_00000000cc94820e96e089a66666040b",
+            "drive_file_id": "1Za6N1Cbbo6v_ZZ-g1UxFWQ82SLsMrOjp",
+            "locator": "Chapter IX — Controllability, §14.1 — Geometry, Forces, and Moments, printed p. 292, Eqs. (121a–b)."
+          },
+          "fields_reviewed": [
+            "enunciado",
+            "alternativas A–E",
+            "gabarito",
+            "justificativa",
+            "obra",
+            "edição",
+            "capítulo",
+            "página impressa",
+            "taxonomia",
+            "tracking"
+          ],
+          "result": "editorially-corrected-source-cited-pending-runtime-validation"
+        }
+      }
+    },
+    {
+      "id": "MAN-1725",
+      "subject": "Manobrabilidade do Navio",
+      "module": "3. Superfícies de controle - lemes",
+      "topic_code": "3.23",
+      "topic": "Razão de aspecto do leme",
+      "difficulty": "Fácil",
+      "style": "Aplicada",
+      "question": "Qual é a definição geométrica usual da razão de aspecto de uma superfície de controle e qual é sua consequência hidrodinâmica geral?",
+      "options": [
+        {
+          "key": "A",
+          "text": "A) É a razão entre espessura e corda; determina apenas a rugosidade superficial."
+        },
+        {
+          "key": "B",
+          "text": "B) É a razão entre calado e comprimento do navio; não depende da geometria do leme."
+        },
+        {
+          "key": "C",
+          "text": "C) É a relação entre potência propulsiva e rotação do eixo."
+        },
+        {
+          "key": "D",
+          "text": "D) É a razão entre área molhada e volume deslocado; controla somente a resistência friccional."
+        },
+        {
+          "key": "E",
+          "text": "E) É a razão entre o quadrado do vão e a área em planta; em geral, maior razão de aspecto reduz os efeitos do escoamento transversal e aumenta a inclinação da curva de sustentação."
+        }
+      ],
+      "correct_answer": "E",
+      "explanation": "A razão de aspecto geométrica relaciona o vão da superfície à sua área em planta (equivalentemente, vão dividido pela corda média em uma superfície retangular). Lewis explica que superfícies de razão de aspecto finita apresentam escoamento transversal nas extremidades e menor sustentação para dado ângulo de ataque; a razão efetiva e a proximidade do casco também influenciam o resultado.",
+      "source": {
+        "author": "LEWIS, Edward V. (editor)",
+        "title": "Principles of Naval Architecture, Volume III",
+        "edition": "Second Revision (third edition), 1989",
+        "locator": "Chapter IX — Controllability, §14.1 and §14.4 — Effect of Aspect Ratio, printed pp. 291 and 298–299; complementary discussion §14.6, printed pp. 308–309."
+      },
+      "tags": [
+        "Superfícies de controle - lemes",
+        "Razão de aspecto do leme",
+        "razão de aspecto do leme",
+        "manobrabilidade",
+        "pna-v3",
+        "pna-v3::ch9-s14",
+        "razao-de-aspecto-do-leme"
+      ],
+      "taxonomy": {
+        "subject_id": "I",
+        "subject_slug": "manobrabilidade",
+        "bibliography_id": "pna-v3",
+        "chapter_id": "pna-v3::ch9-s14",
+        "topic_id": "I-pna-v3-ch9-s14-3-23-razao-de-aspecto-do-leme",
+        "subtopic_id": null
+      },
+      "tracking": {
+        "subject_slug": "manobrabilidade",
+        "work": {
+          "id": "pna-v3",
+          "title": "LEWIS — Principles of Naval Architecture, Volume III",
+          "author": "LEWIS, Edward V."
+        },
+        "chapter": {
+          "id": "pna-v3::ch9-s14",
+          "number": "ch9-s14",
+          "title": "Chapter IX — Section 14: Hydrodynamics of Control Surfaces",
+          "label": "Chapter IX — Section 14: Hydrodynamics of Control Surfaces"
+        },
+        "section": "Chapter IX — Controllability, §14.1 and §14.4 — Effect of Aspect Ratio, printed pp. 291 and 298–299; complementary discussion §14.6, printed pp. 308–309.",
+        "module": "3. Superfícies de controle - lemes",
+        "topic": {
+          "id": "I-pna-v3-ch9-s14-3-23-razao-de-aspecto-do-leme",
+          "title": "Razão de aspecto do leme"
+        }
+      },
+      "provenance": {
+        "method": "individual-source-audit",
+        "rewrite_reason": "enunciado, alternativas e justificativa reconstruídos a partir do recorte primário consultado de Chapter IX, Section 14",
+        "source_audit": {
+          "audit_id": "PSCPP-MAN-148",
+          "reviewed_on": "2026-12-23",
+          "baseline_main_sha": "b3db0c3ddda46c7deb87ae239a0ef33f848c8341",
+          "canonical_bank_blob_sha": "7d91a960b5901e1595e723d0382ddd3693616a62",
+          "primary_source": {
+            "title": "LEWIS, Edward V. (editor), Principles of Naval Architecture, Volume III",
+            "edition": "Second Revision (third edition), 1989",
+            "library_file_id": "file_00000000cc94820e96e089a66666040b",
+            "drive_file_id": "1Za6N1Cbbo6v_ZZ-g1UxFWQ82SLsMrOjp",
+            "locator": "Chapter IX — Controllability, §14.1 and §14.4 — Effect of Aspect Ratio, printed pp. 291 and 298–299; complementary discussion §14.6, printed pp. 308–309."
+          },
+          "fields_reviewed": [
+            "enunciado",
+            "alternativas A–E",
+            "gabarito",
+            "justificativa",
+            "obra",
+            "edição",
+            "capítulo",
+            "página impressa",
+            "taxonomia",
+            "tracking"
+          ],
+          "result": "editorially-corrected-source-cited-pending-runtime-validation"
+        }
+      }
+    },
+    {
+      "id": "MAN-1726",
+      "subject": "Manobrabilidade do Navio",
+      "module": "3. Superfícies de controle - lemes",
+      "topic_code": "3.24",
+      "topic": "Ângulo de leme",
+      "difficulty": "Médio",
+      "style": "Aplicada",
+      "question": "Ao aumentar a deflexão do leme, por que a força normal não cresce indefinidamente na mesma proporção do ângulo de ataque?",
+      "options": [
+        {
+          "key": "A",
+          "text": "A) Porque a separação do escoamento progride com o ângulo de ataque; próximo ao estol, a inclinação da curva de sustentação diminui e a força pode atingir um máximo e cair."
+        },
+        {
+          "key": "B",
+          "text": "B) Porque a força do leme é exclusivamente hidrostática e não depende do escoamento."
+        },
+        {
+          "key": "C",
+          "text": "C) Porque o aumento do ângulo elimina a circulação ao redor do perfil em qualquer condição."
+        },
+        {
+          "key": "D",
+          "text": "D) Porque o leme só desenvolve força quando o navio está parado."
+        },
+        {
+          "key": "E",
+          "text": "E) Porque o ângulo de leme altera apenas o arrasto, sem modificar a força normal."
+        }
+      ],
+      "correct_answer": "A",
+      "explanation": "Lewis define estol como uma descontinuidade mais ou menos abrupta na curva de sustentação em função do ângulo de ataque. O aumento do ângulo faz a separação avançar pela corda; a inclinação da curva diminui e, atingido o ângulo crítico, a sustentação deixa de crescer e pode diminuir. A resposta também depende do número de Reynolds, rugosidade e condição de escoamento.",
+      "source": {
+        "author": "LEWIS, Edward V. (editor)",
+        "title": "Principles of Naval Architecture, Volume III",
+        "edition": "Second Revision (third edition), 1989",
+        "locator": "Chapter IX — Controllability, §14.2 — Flow Around a Ship’s Rudder, printed pp. 293–295."
+      },
+      "tags": [
+        "Superfícies de controle - lemes",
+        "Ângulo de leme",
+        "ângulo de leme",
+        "manobrabilidade",
+        "pna-v3",
+        "pna-v3::ch9-s14",
+        "angulo-de-leme"
+      ],
+      "taxonomy": {
+        "subject_id": "I",
+        "subject_slug": "manobrabilidade",
+        "bibliography_id": "pna-v3",
+        "chapter_id": "pna-v3::ch9-s14",
+        "topic_id": "I-pna-v3-ch9-s14-3-24-angulo-de-leme",
+        "subtopic_id": null
+      },
+      "tracking": {
+        "subject_slug": "manobrabilidade",
+        "work": {
+          "id": "pna-v3",
+          "title": "LEWIS — Principles of Naval Architecture, Volume III",
+          "author": "LEWIS, Edward V."
+        },
+        "chapter": {
+          "id": "pna-v3::ch9-s14",
+          "number": "ch9-s14",
+          "title": "Chapter IX — Section 14: Hydrodynamics of Control Surfaces",
+          "label": "Chapter IX — Section 14: Hydrodynamics of Control Surfaces"
+        },
+        "section": "Chapter IX — Controllability, §14.2 — Flow Around a Ship’s Rudder, printed pp. 293–295.",
+        "module": "3. Superfícies de controle - lemes",
+        "topic": {
+          "id": "I-pna-v3-ch9-s14-3-24-angulo-de-leme",
+          "title": "Ângulo de leme"
+        }
+      },
+      "provenance": {
+        "method": "individual-source-audit",
+        "rewrite_reason": "enunciado, alternativas e justificativa reconstruídos a partir do recorte primário consultado de Chapter IX, Section 14",
+        "source_audit": {
+          "audit_id": "PSCPP-MAN-148",
+          "reviewed_on": "2026-12-23",
+          "baseline_main_sha": "b3db0c3ddda46c7deb87ae239a0ef33f848c8341",
+          "canonical_bank_blob_sha": "7d91a960b5901e1595e723d0382ddd3693616a62",
+          "primary_source": {
+            "title": "LEWIS, Edward V. (editor), Principles of Naval Architecture, Volume III",
+            "edition": "Second Revision (third edition), 1989",
+            "library_file_id": "file_00000000cc94820e96e089a66666040b",
+            "drive_file_id": "1Za6N1Cbbo6v_ZZ-g1UxFWQ82SLsMrOjp",
+            "locator": "Chapter IX — Controllability, §14.2 — Flow Around a Ship’s Rudder, printed pp. 293–295."
+          },
+          "fields_reviewed": [
+            "enunciado",
+            "alternativas A–E",
+            "gabarito",
+            "justificativa",
+            "obra",
+            "edição",
+            "capítulo",
+            "página impressa",
+            "taxonomia",
+            "tracking"
+          ],
+          "result": "editorially-corrected-source-cited-pending-runtime-validation"
+        }
+      }
+    },
+    {
+      "id": "MAN-1727",
+      "subject": "Manobrabilidade do Navio",
+      "module": "3. Superfícies de controle - lemes",
+      "topic_code": "3.25",
+      "topic": "Escoamento do propulsor sobre o leme",
+      "difficulty": "Médio",
+      "style": "Aplicada",
+      "question": "Em um navio cujo leme está instalado aproximadamente alinhado atrás do propulsor, qual efeito o jato do hélice pode produzir no escoamento que chega ao leme?",
+      "options": [
+        {
+          "key": "A",
+          "text": "A) Anula o escoamento relativo no leme sempre que o eixo está em rotação."
+        },
+        {
+          "key": "B",
+          "text": "B) Pode elevar a velocidade local de entrada no leme em relação à velocidade de avanço do navio, alterando as forças e a resposta de governo."
+        },
+        {
+          "key": "C",
+          "text": "C) Impede que o leme desenvolva força lateral, qualquer que seja sua deflexão."
+        },
+        {
+          "key": "D",
+          "text": "D) Atua somente acima da superfície livre e não alcança o leme submerso."
+        },
+        {
+          "key": "E",
+          "text": "E) Torna uniforme o campo de velocidades em toda a altura e largura do leme."
+        }
+      ],
+      "correct_answer": "B",
+      "explanation": "Lewis registra que o casco normalmente reduz a velocidade do escoamento que chega ao leme, mas, quando o leme está a ré e aproximadamente alinhado com o propulsor, a esteira acelerada do hélice pode elevar a velocidade local. O campo de esteira na popa é não uniforme, portanto o efeito varia ao longo do vão e não torna o escoamento uniforme.",
+      "source": {
+        "author": "LEWIS, Edward V. (editor)",
+        "title": "Principles of Naval Architecture, Volume III",
+        "edition": "Second Revision (third edition), 1989",
+        "locator": "Chapter IX — Controllability, §14.2 — Flow Around a Ship’s Rudder, printed pp. 294–295; scale-effect discussion §14.3, printed pp. 297–298."
+      },
+      "tags": [
+        "Superfícies de controle - lemes",
+        "Escoamento do propulsor sobre o leme",
+        "escoamento do propulsor sobre o leme",
+        "manobrabilidade",
+        "pna-v3",
+        "pna-v3::ch9-s14",
+        "escoamento-do-propulsor-sobre-o-leme"
+      ],
+      "taxonomy": {
+        "subject_id": "I",
+        "subject_slug": "manobrabilidade",
+        "bibliography_id": "pna-v3",
+        "chapter_id": "pna-v3::ch9-s14",
+        "topic_id": "I-pna-v3-ch9-s14-3-25-escoamento-do-propulsor-sobre-o-leme",
+        "subtopic_id": null
+      },
+      "tracking": {
+        "subject_slug": "manobrabilidade",
+        "work": {
+          "id": "pna-v3",
+          "title": "LEWIS — Principles of Naval Architecture, Volume III",
+          "author": "LEWIS, Edward V."
+        },
+        "chapter": {
+          "id": "pna-v3::ch9-s14",
+          "number": "ch9-s14",
+          "title": "Chapter IX — Section 14: Hydrodynamics of Control Surfaces",
+          "label": "Chapter IX — Section 14: Hydrodynamics of Control Surfaces"
+        },
+        "section": "Chapter IX — Controllability, §14.2 — Flow Around a Ship’s Rudder, printed pp. 294–295; scale-effect discussion §14.3, printed pp. 297–298.",
+        "module": "3. Superfícies de controle - lemes",
+        "topic": {
+          "id": "I-pna-v3-ch9-s14-3-25-escoamento-do-propulsor-sobre-o-leme",
+          "title": "Escoamento do propulsor sobre o leme"
+        }
+      },
+      "provenance": {
+        "method": "individual-source-audit",
+        "rewrite_reason": "enunciado, alternativas e justificativa reconstruídos a partir do recorte primário consultado de Chapter IX, Section 14",
+        "source_audit": {
+          "audit_id": "PSCPP-MAN-148",
+          "reviewed_on": "2026-12-23",
+          "baseline_main_sha": "b3db0c3ddda46c7deb87ae239a0ef33f848c8341",
+          "canonical_bank_blob_sha": "7d91a960b5901e1595e723d0382ddd3693616a62",
+          "primary_source": {
+            "title": "LEWIS, Edward V. (editor), Principles of Naval Architecture, Volume III",
+            "edition": "Second Revision (third edition), 1989",
+            "library_file_id": "file_00000000cc94820e96e089a66666040b",
+            "drive_file_id": "1Za6N1Cbbo6v_ZZ-g1UxFWQ82SLsMrOjp",
+            "locator": "Chapter IX — Controllability, §14.2 — Flow Around a Ship’s Rudder, printed pp. 294–295; scale-effect discussion §14.3, printed pp. 297–298."
+          },
+          "fields_reviewed": [
+            "enunciado",
+            "alternativas A–E",
+            "gabarito",
+            "justificativa",
+            "obra",
+            "edição",
+            "capítulo",
+            "página impressa",
+            "taxonomia",
+            "tracking"
+          ],
+          "result": "editorially-corrected-source-cited-pending-runtime-validation"
+        }
+      }
+    },
+    {
+      "id": "MAN-1728",
+      "subject": "Manobrabilidade do Navio",
+      "module": "3. Superfícies de controle - lemes",
+      "topic_code": "3.26",
+      "topic": "Leme compensado",
+      "difficulty": "Difícil",
+      "style": "Aplicada",
+      "question": "Qual é a finalidade da área de compensação situada a vante do eixo da madre em um leme compensado?",
+      "options": [
+        {
+          "key": "A",
+          "text": "A) Eliminar a necessidade de máquina do leme e dos mancais."
+        },
+        {
+          "key": "B",
+          "text": "B) Transformar o leme em um propulsor azimutal independente."
+        },
+        {
+          "key": "C",
+          "text": "C) Reduzir o momento hidrodinâmico na madre e, consequentemente, o esforço exigido do aparelho de governo."
+        },
+        {
+          "key": "D",
+          "text": "D) Impedir que o leme desenvolva sustentação em qualquer ângulo."
+        },
+        {
+          "key": "E",
+          "text": "E) Garantir que toda a área do leme fique necessariamente a ré do eixo de rotação."
+        }
+      ],
+      "correct_answer": "C",
+      "explanation": "A área de compensação coloca parte da superfície à vante do eixo da madre, de modo que sua contribuição de força reduz o momento hidrodinâmico que precisa ser vencido pelo aparelho de governo. A compensação não elimina a máquina do leme; a geometria prática pode introduzir folgas entre partes fixas e móveis em grandes deflexões.",
+      "source": {
+        "author": "LEWIS, Edward V. (editor)",
+        "title": "Principles of Naval Architecture, Volume III",
+        "edition": "Second Revision (third edition), 1989",
+        "locator": "Chapter IX — Controllability, §14.7 — Influence of Fixed Structure and Flapped Control Surfaces, printed pp. 310–315."
+      },
+      "tags": [
+        "Superfícies de controle - lemes",
+        "Leme compensado",
+        "leme compensado",
+        "manobrabilidade",
+        "pna-v3",
+        "pna-v3::ch9-s14",
+        "leme-compensado"
+      ],
+      "taxonomy": {
+        "subject_id": "I",
+        "subject_slug": "manobrabilidade",
+        "bibliography_id": "pna-v3",
+        "chapter_id": "pna-v3::ch9-s14",
+        "topic_id": "I-pna-v3-ch9-s14-3-26-leme-compensado",
+        "subtopic_id": null
+      },
+      "tracking": {
+        "subject_slug": "manobrabilidade",
+        "work": {
+          "id": "pna-v3",
+          "title": "LEWIS — Principles of Naval Architecture, Volume III",
+          "author": "LEWIS, Edward V."
+        },
+        "chapter": {
+          "id": "pna-v3::ch9-s14",
+          "number": "ch9-s14",
+          "title": "Chapter IX — Section 14: Hydrodynamics of Control Surfaces",
+          "label": "Chapter IX — Section 14: Hydrodynamics of Control Surfaces"
+        },
+        "section": "Chapter IX — Controllability, §14.7 — Influence of Fixed Structure and Flapped Control Surfaces, printed pp. 310–315.",
+        "module": "3. Superfícies de controle - lemes",
+        "topic": {
+          "id": "I-pna-v3-ch9-s14-3-26-leme-compensado",
+          "title": "Leme compensado"
+        }
+      },
+      "provenance": {
+        "method": "individual-source-audit",
+        "rewrite_reason": "enunciado, alternativas e justificativa reconstruídos a partir do recorte primário consultado de Chapter IX, Section 14",
+        "source_audit": {
+          "audit_id": "PSCPP-MAN-148",
+          "reviewed_on": "2026-12-23",
+          "baseline_main_sha": "b3db0c3ddda46c7deb87ae239a0ef33f848c8341",
+          "canonical_bank_blob_sha": "7d91a960b5901e1595e723d0382ddd3693616a62",
+          "primary_source": {
+            "title": "LEWIS, Edward V. (editor), Principles of Naval Architecture, Volume III",
+            "edition": "Second Revision (third edition), 1989",
+            "library_file_id": "file_00000000cc94820e96e089a66666040b",
+            "drive_file_id": "1Za6N1Cbbo6v_ZZ-g1UxFWQ82SLsMrOjp",
+            "locator": "Chapter IX — Controllability, §14.7 — Influence of Fixed Structure and Flapped Control Surfaces, printed pp. 310–315."
+          },
+          "fields_reviewed": [
+            "enunciado",
+            "alternativas A–E",
+            "gabarito",
+            "justificativa",
+            "obra",
+            "edição",
+            "capítulo",
+            "página impressa",
+            "taxonomia",
+            "tracking"
+          ],
+          "result": "editorially-corrected-source-cited-pending-runtime-validation"
+        }
+      }
+    },
+    {
+      "id": "MAN-1729",
+      "subject": "Manobrabilidade do Navio",
+      "module": "3. Superfícies de controle - lemes",
+      "topic_code": "3.27",
+      "topic": "Interação casco-leme",
+      "difficulty": "Fácil",
+      "style": "Aplicada",
+      "question": "Por que as forças calculadas para um leme isolado em escoamento uniforme podem diferir das forças efetivas do conjunto casco–leme?",
+      "options": [
+        {
+          "key": "A",
+          "text": "A) Porque o casco elimina necessariamente toda a força lateral produzida pelo leme."
+        },
+        {
+          "key": "B",
+          "text": "B) Porque a interação só existe quando o navio navega em águas rasas."
+        },
+        {
+          "key": "C",
+          "text": "C) Porque a geometria do casco e os apêndices não alteram a direção nem a velocidade do escoamento na popa."
+        },
+        {
+          "key": "D",
+          "text": "D) Porque o casco e seus apêndices modificam a velocidade e a direção do escoamento no leme; a força resultante do sistema combinado pode ser maior e seu centro de ação pode deslocar-se para vante."
+        },
+        {
+          "key": "E",
+          "text": "E) Porque a interação casco–leme é sempre desprezível em navios de um eixo."
+        }
+      ],
+      "correct_answer": "D",
+      "explanation": "Lewis ressalta que as equações para leme isolado são válidas apenas quando o leme está bem afastado do navio. Na instalação real, o casco e os apêndices alteram o escoamento e a pressão ao redor do leme. A força transversal total no sistema casco–leme pode superar a estimativa do leme isolado, e o centro de ação pode ficar adiante do centro de pressão do próprio leme.",
+      "source": {
+        "author": "LEWIS, Edward V. (editor)",
+        "title": "Principles of Naval Architecture, Volume III",
+        "edition": "Second Revision (third edition), 1989",
+        "locator": "Chapter IX — Controllability, §14.1 — Geometry, Forces, and Moments, printed pp. 292; supporting flow-interference discussion §14.2, printed pp. 294–295."
+      },
+      "tags": [
+        "Superfícies de controle - lemes",
+        "Interação casco-leme",
+        "interação casco-leme",
+        "manobrabilidade",
+        "pna-v3",
+        "pna-v3::ch9-s14",
+        "interacao-casco-leme"
+      ],
+      "taxonomy": {
+        "subject_id": "I",
+        "subject_slug": "manobrabilidade",
+        "bibliography_id": "pna-v3",
+        "chapter_id": "pna-v3::ch9-s14",
+        "topic_id": "I-pna-v3-ch9-s14-3-27-interacao-casco-leme",
+        "subtopic_id": null
+      },
+      "tracking": {
+        "subject_slug": "manobrabilidade",
+        "work": {
+          "id": "pna-v3",
+          "title": "LEWIS — Principles of Naval Architecture, Volume III",
+          "author": "LEWIS, Edward V."
+        },
+        "chapter": {
+          "id": "pna-v3::ch9-s14",
+          "number": "ch9-s14",
+          "title": "Chapter IX — Section 14: Hydrodynamics of Control Surfaces",
+          "label": "Chapter IX — Section 14: Hydrodynamics of Control Surfaces"
+        },
+        "section": "Chapter IX — Controllability, §14.1 — Geometry, Forces, and Moments, printed pp. 292; supporting flow-interference discussion §14.2, printed pp. 294–295.",
+        "module": "3. Superfícies de controle - lemes",
+        "topic": {
+          "id": "I-pna-v3-ch9-s14-3-27-interacao-casco-leme",
+          "title": "Interação casco-leme"
+        }
+      },
+      "provenance": {
+        "method": "individual-source-audit",
+        "rewrite_reason": "enunciado, alternativas e justificativa reconstruídos a partir do recorte primário consultado de Chapter IX, Section 14",
+        "source_audit": {
+          "audit_id": "PSCPP-MAN-148",
+          "reviewed_on": "2026-12-23",
+          "baseline_main_sha": "b3db0c3ddda46c7deb87ae239a0ef33f848c8341",
+          "canonical_bank_blob_sha": "7d91a960b5901e1595e723d0382ddd3693616a62",
+          "primary_source": {
+            "title": "LEWIS, Edward V. (editor), Principles of Naval Architecture, Volume III",
+            "edition": "Second Revision (third edition), 1989",
+            "library_file_id": "file_00000000cc94820e96e089a66666040b",
+            "drive_file_id": "1Za6N1Cbbo6v_ZZ-g1UxFWQ82SLsMrOjp",
+            "locator": "Chapter IX — Controllability, §14.1 — Geometry, Forces, and Moments, printed pp. 292; supporting flow-interference discussion §14.2, printed pp. 294–295."
+          },
+          "fields_reviewed": [
+            "enunciado",
+            "alternativas A–E",
+            "gabarito",
+            "justificativa",
+            "obra",
+            "edição",
+            "capítulo",
+            "página impressa",
+            "taxonomia",
+            "tracking"
+          ],
+          "result": "editorially-corrected-source-cited-pending-runtime-validation"
+        }
+      }
+    }
+  ]
+}

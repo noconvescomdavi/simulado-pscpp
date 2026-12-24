@@ -1,0 +1,145 @@
+{
+  "audit": {
+    "batch": "Manobrabilidade MAN-1730",
+    "audit_id": "PSCPP-MAN-149",
+    "reviewed_on": "2026-12-23",
+    "baseline_main_sha": "b3db0c3ddda46c7deb87ae239a0ef33f848c8341",
+    "canonical_bank_path": "data/questions/manobrabilidade.json",
+    "canonical_bank_blob_sha": "7d91a960b5901e1595e723d0382ddd3693616a62",
+    "source_files": [
+      {
+        "title": "LEWIS, Edward V. (ed.), Principles of Naval Architecture, Volume III",
+        "edition": "Second Revision (third edition), copyright 1989",
+        "library_file_id": "file_00000000cc94820e96e089a66666040b",
+        "drive_file_id": "1Za6N1Cbbo6v_ZZ-g1UxFWQ82SLsMrOjp",
+        "checked_locators": [
+          "Chapter IX — Controllability, §14.2 — Flow Around a Ship's Rudder, printed p. 293 (PDF p. 302)."
+        ],
+        "evidence": "Lewis define stall como descontinuidade mais ou menos abrupta na curva sustentação versus ângulo de ataque. O aumento do ângulo desloca o ponto de separação para montante; a região separada cresce, a inclinação da curva diminui e, ao atingir o ângulo crítico, a sustentação/força normal deixa de crescer abruptamente e começa a diminuir."
+      }
+    ],
+    "records": [
+      {
+        "id": "MAN-1730",
+        "answer_before": "E",
+        "answer_after": "E",
+        "locator": "Chapter IX, §14.2, printed p. 293 (PDF p. 302)",
+        "result": "editorially-corrected-source-cited-pending-runtime-validation"
+      }
+    ],
+    "preservation": [
+      "ID e gabarito preservados",
+      "módulo/topic_code/taxonomia/tracking preservados",
+      "nenhum override explícito de atividade/quarentena",
+      "banco canônico não alterado",
+      "banco separado Simulado PSCPP não alterado",
+      "dados de usuários e Neon não alterados"
+    ],
+    "semantic_duplicate_review": {
+      "status": "exact-stem-and-option-text-scan-pending-workflow",
+      "note": "A comparação semântica global não foi declarada concluída; o teste verifica duplicidade literal do novo enunciado no banco canônico."
+    }
+  },
+  "questions": [
+    {
+      "id": "MAN-1730",
+      "subject": "Manobrabilidade do Navio",
+      "module": "3. Superfícies de controle - lemes",
+      "topic_code": "3.28",
+      "topic": "Estol do leme",
+      "difficulty": "Médio",
+      "style": "Conceitual",
+      "question": "Ao aumentar progressivamente o ângulo de ataque de um leme, qual comportamento caracteriza o estol hidrodinâmico descrito por Lewis?",
+      "options": [
+        {
+          "key": "A",
+          "text": "A força de sustentação continua aumentando na mesma proporção, pois a separação do escoamento permanece junto ao bordo de fuga."
+        },
+        {
+          "key": "B",
+          "text": "O fenômeno ocorre apenas quando o leme está alinhado ao escoamento, com ângulo de ataque igual a zero."
+        },
+        {
+          "key": "C",
+          "text": "A sustentação desaparece exclusivamente porque a pressão local cai abaixo da pressão de vapor da água."
+        },
+        {
+          "key": "D",
+          "text": "O escoamento incorpora ar atmosférico pela superfície livre, fenômeno que define necessariamente o estol."
+        },
+        {
+          "key": "E",
+          "text": "A separação avança sobre a superfície do leme; ao atingir o ângulo crítico, a curva de sustentação sofre uma descontinuidade e a sustentação passa a diminuir."
+        }
+      ],
+      "correct_answer": "E",
+      "explanation": "Lewis define estol como uma descontinuidade mais ou menos abrupta na curva de sustentação em função do ângulo de ataque. Com o aumento desse ângulo, o ponto de separação no lado de sucção avança em direção ao bordo de ataque e a região separada se amplia; a inclinação da curva de sustentação diminui. Ao alcançar o ângulo crítico de estol, a sustentação deixa de crescer abruptamente e passa a diminuir. Isso distingue estol de cavitação, associada à formação de vapor quando a pressão cai abaixo da pressão de vapor, e de aeração/ventilação, que envolve entrada de ar atmosférico.",
+      "source": {
+        "author": "LEWIS, Edward V. (ed.)",
+        "title": "Principles of Naval Architecture, Volume III",
+        "edition": "Second Revision (third edition), 1989",
+        "locator": "Chapter IX — Controllability, §14.2 — Flow Around a Ship's Rudder, printed p. 293 (PDF p. 302)."
+      },
+      "tags": [
+        "Superfícies de controle - lemes",
+        "Estol do leme",
+        "estol do leme",
+        "manobrabilidade",
+        "pna-v3",
+        "pna-v3::ch9-s14",
+        "estol-do-leme"
+      ],
+      "taxonomy": {
+        "subject_id": "I",
+        "subject_slug": "manobrabilidade",
+        "bibliography_id": "pna-v3",
+        "chapter_id": "pna-v3::ch9-s14",
+        "topic_id": "I-pna-v3-ch9-s14-3-28-estol-do-leme",
+        "subtopic_id": null
+      },
+      "tracking": {
+        "subject_slug": "manobrabilidade",
+        "work": {
+          "id": "pna-v3",
+          "title": "LEWIS — Principles of Naval Architecture, Volume III",
+          "author": "LEWIS, Edward V."
+        },
+        "chapter": {
+          "id": "pna-v3::ch9-s14",
+          "number": "ch9-s14",
+          "title": "Chapter IX — Section 14: Hydrodynamics of Control Surfaces",
+          "label": "Chapter IX — Section 14: Hydrodynamics of Control Surfaces"
+        },
+        "section": "Chapter IX — Controllability, §14.2 — Flow Around a Ship's Rudder, printed p. 293.",
+        "module": "3. Superfícies de controle - lemes",
+        "topic": {
+          "id": "I-pna-v3-ch9-s14-3-28-estol-do-leme",
+          "title": "Estol do leme"
+        }
+      },
+      "provenance": {
+        "method": "individual-source-audit",
+        "rewrite_reason": "remover contexto artificial de aumento de esforço propulsivo e reconstruir enunciado, alternativas e justificativa a partir da definição e do mecanismo de estol no recorte primário.",
+        "source_audit": {
+          "audit_id": "PSCPP-MAN-149",
+          "reviewed_on": "2026-12-23",
+          "primary_source": "Lewis, Principles of Naval Architecture, Volume III, Chapter IX, §14.2, printed p. 293.",
+          "evidence": "Definição de stall e progressão da separação descritas diretamente na página impressa 293.",
+          "checks": [
+            "enunciado",
+            "cinco alternativas",
+            "unicidade do gabarito",
+            "justificativa",
+            "edição",
+            "capítulo",
+            "página impressa",
+            "taxonomia",
+            "tracking",
+            "preservação do estado de atividade"
+          ],
+          "result": "source-cited-editorial-correction-pending-runtime-validation"
+        }
+      }
+    }
+  ]
+}

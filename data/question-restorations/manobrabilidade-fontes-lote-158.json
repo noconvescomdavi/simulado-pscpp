@@ -1,0 +1,172 @@
+{
+  "audit": {
+    "batch": "Manobrabilidade MAN-1739",
+    "audit_id": "PSCPP-MAN-158",
+    "reviewed_on": "2026-12-24",
+    "baseline_main_sha": "b3db0c3ddda46c7deb87ae239a0ef33f848c8341",
+    "canonical_bank_path": "data/questions/manobrabilidade.json",
+    "canonical_bank_blob_sha": "7d91a960b5901e1595e723d0382ddd3693616a62",
+    "canonical_record_count": 4089,
+    "catalog_path": "data/study/bibliography.js",
+    "catalog_source_blob_sha": "6a7d34d8190d92d09e76256998648bd5e505ec27",
+    "source_files": [
+      {
+        "title": "Lewis (ed.), Principles of Naval Architecture, Volume III",
+        "edition": "Third edition, Second Revision, 1989",
+        "library_file_id": "libfile_a1e618858e888191ad2c56aa36d4ad01",
+        "drive_url": "https://drive.google.com/file/d/1Za6N1Cbbo6v_ZZ-g1UxFWQ82SLsMrOjp/view",
+        "catalog_key": "pna-v3",
+        "catalog_chapter_key": "ch9-s10",
+        "checked_locators": [
+          "Chapter IX, §10.1, printed p.251; PDF p.260"
+        ],
+        "evidence": "§10.1 defines backing a ship as accelerating from rest to a given astern speed or distance; a backing propeller is one whose blades turn with negative angle of attack, producing astern thrust. The section states hull-propeller interactions are complex and describes stern-swing tendencies for single-screw and unirotating multiscrew ships."
+      }
+    ],
+    "records": [
+      {
+        "id": "MAN-1739",
+        "answer_before": "D",
+        "answer_after": "D",
+        "result": "source-verified-editorial-correction",
+        "prior_served_layer": "canonical",
+        "served_layer_after": "data/question-restorations/manobrabilidade-fontes-lote-158.json",
+        "source_locator": "Chapter IX §10.1, printed p.251 (PDF p.260)",
+        "checks": [
+          "enunciado",
+          "alternativas A–E",
+          "gabarito",
+          "justificativa",
+          "obra/edição",
+          "capítulo/seção/página impressa e PDF",
+          "taxonomia",
+          "tracking",
+          "catálogo",
+          "serving e filtros",
+          "estado de atividade"
+        ]
+      }
+    ],
+    "preservation": [
+      "ID MAN-1739 e gabarito D preservados",
+      "Módulo 4 e topic_code 4.37 preservados",
+      "nenhuma alteração no banco canônico",
+      "nenhuma reativação de quarentena",
+      "histórico e dados dos alunos não modificados",
+      "banco separado do Simulado PSCPP não modificado"
+    ]
+  },
+  "questions": [
+    {
+      "id": "MAN-1739",
+      "subject": "Manobrabilidade do Navio",
+      "module": "4. Controlabilidade e padrões de manobrabilidade",
+      "topic_code": "4.37",
+      "topic": "Movimento a ré",
+      "difficulty": "Médio",
+      "style": "Aplicada",
+      "question": "Segundo Lewis (ed.), em Principles of Naval Architecture, Volume III, Chapter IX, §10.1, qual distinção define corretamente “backing a ship” e “backing propeller”?",
+      "options": [
+        {
+          "key": "A",
+          "text": "“Backing a ship” é a rotação das pás com ângulo de ataque negativo; “backing propeller” é acelerar o navio do repouso até uma velocidade a ré."
+        },
+        {
+          "key": "B",
+          "text": "“Backing a ship” é desacelerar o navio de uma velocidade avante até parar; “backing propeller” é reduzir a potência avante sem aplicar potência a ré."
+        },
+        {
+          "key": "C",
+          "text": "“Backing a ship” é manter o navio parado com o propulsor em rotação; “backing propeller” é qualquer hélice que produza empuxo avante."
+        },
+        {
+          "key": "D",
+          "text": "“Backing a ship” é acelerar o navio do repouso até uma velocidade ou distância a ré; “backing propeller” é a hélice cujas pás giram com ângulo de ataque negativo, produzindo empuxo a ré."
+        },
+        {
+          "key": "E",
+          "text": "“Backing a ship” é aumentar uma velocidade avante; “backing propeller” é uma hélice cujas pás operam com ângulo de ataque positivo, produzindo empuxo avante."
+        }
+      ],
+      "correct_answer": "D",
+      "explanation": "Lewis distingue os dois termos explicitamente na §10.1. “Backing a ship” é a manobra de acelerar o navio desde o repouso até uma velocidade ou distância a ré. “Backing propeller” designa a hélice cujas pás giram com ângulo de ataque negativo e produzem empuxo a ré. A seção também adverte que as interações entre casco e propulsor nessas manobras são complexas e que, em navios de um só propulsor ou de múltiplos propulsores girando no mesmo sentido, a rotação pode tender a fazer a popa guinar, conforme o sentido de rotação. Essa advertência não autoriza a afirmação genérica da versão original sobre redução da efetividade do leme; por isso o item foi delimitado às duas definições expressas na fonte.",
+      "source": {
+        "author": "LEWIS, Edward V. (ed.)",
+        "title": "Principles of Naval Architecture, Volume III",
+        "edition": "Third edition, Second Revision, 1989",
+        "locator": "Chapter IX, Section 10.1 — Introduction, p. impressa 251 (PDF p. 260)"
+      },
+      "tags": [
+        "Controlabilidade e padrões de manobrabilidade",
+        "Movimento a ré",
+        "movimento a ré",
+        "manobrabilidade",
+        "pna-v3",
+        "pna-v3::ch9-s10",
+        "backing a ship",
+        "backing propeller",
+        "pscpp-style-v4"
+      ],
+      "taxonomy": {
+        "subject_id": "I",
+        "subject_slug": "manobrabilidade",
+        "bibliography_id": "pna-v3",
+        "chapter_id": "pna-v3::ch9-s10",
+        "topic_id": "I-pna-v3-ch9-s10-4-37-movimento-a-re",
+        "subtopic_id": null
+      },
+      "tracking": {
+        "subject_slug": "manobrabilidade",
+        "work": {
+          "id": "pna-v3",
+          "title": "LEWIS — Principles of Naval Architecture, Volume III",
+          "author": "LEWIS, Edward V. (ed.)"
+        },
+        "chapter": {
+          "id": "pna-v3::ch9-s10",
+          "number": "ch9-s10",
+          "title": "Chapter IX — Section 10: Accelerating, Stopping and Backing",
+          "label": "Chapter IX — Section 10: Accelerating, Stopping and Backing"
+        },
+        "section": "Chapter IX, §10.1 — Introduction, p. impressa 251",
+        "module": "4. Controlabilidade e padrões de manobrabilidade",
+        "topic": {
+          "id": "I-pna-v3-ch9-s10-4-37-movimento-a-re",
+          "title": "Movimento a ré"
+        }
+      },
+      "provenance": {
+        "method": "individual-source-audit",
+        "rewrite_reason": "Substitui afirmação ampla não sustentada por distinção terminológica expressamente definida na fonte primária.",
+        "source_audit": {
+          "audit_id": "PSCPP-MAN-158",
+          "reviewed_on": "2026-12-24",
+          "baseline_main_sha": "b3db0c3ddda46c7deb87ae239a0ef33f848c8341",
+          "canonical_bank_blob_sha": "7d91a960b5901e1595e723d0382ddd3693616a62",
+          "primary_source": {
+            "title": "Lewis (ed.), Principles of Naval Architecture, Volume III",
+            "edition": "Third edition, Second Revision, 1989",
+            "library_file_id": "libfile_a1e618858e888191ad2c56aa36d4ad01",
+            "drive_url": "https://drive.google.com/file/d/1Za6N1Cbbo6v_ZZ-g1UxFWQ82SLsMrOjp/view",
+            "locator": "Chapter IX, Section 10.1 — Introduction, printed p.251; PDF p.260"
+          },
+          "evidence": "§10.1 defines backing a ship as accelerating from rest to a given astern speed or distance; a backing propeller is one whose blades turn with negative angle of attack, producing astern thrust. The section states hull-propeller interactions are complex and describes stern-swing tendencies for single-screw and unirotating multiscrew ships.",
+          "fields_reviewed": [
+            "enunciado",
+            "alternativas A–E",
+            "gabarito",
+            "justificativa",
+            "obra/edição",
+            "capítulo/seção/página impressa e PDF",
+            "taxonomia",
+            "tracking",
+            "catálogo",
+            "serving e filtros",
+            "estado de atividade"
+          ],
+          "result": "source-verified-editorial-correction; runtime-validation-pending"
+        }
+      }
+    }
+  ]
+}

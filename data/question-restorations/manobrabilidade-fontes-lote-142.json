@@ -104,6 +104,12 @@
             "edition": "SNAME, 2010",
             "locator": "Chapter 4, §§4.1.1–4.1.2, printed pp.13–15"
           }
+        },
+        "activity_preservation": {
+          "decision": "preserve the original computed quality state; do not add an explicit activity override",
+          "baseline_quality_state": "active",
+          "reviewed_on": "2026-12-22",
+          "evidence": "main canonical record has no explicit inactive/quarantined flag and questionQualityState(original).active evaluated true in the PR #430 workflow; the explicit false/quarantined override made the restored state false and caused the regression assertion"
         }
       }
     },
@@ -221,7 +227,7 @@
       "topic": "Resistência de ondas",
       "difficulty": "Fácil",
       "style": "Conceitual",
-      "question": "Segundo a decomposição de resistência de Larsson e Raven, qual descrição distingue corretamente a resistência de padrão de ondas (wave pattern resistance) da resistência de quebra de ondas?",
+      "question": "Na decomposição da parcela ondulatória da resistência de um navio, distinguem-se dois mecanismos de dissipação e transporte de energia. Qual alternativa descreve corretamente esses mecanismos?",
       "options": [
         {
           "key": "A",
@@ -290,7 +296,7 @@
       },
       "provenance": {
         "method": "individual-source-audit",
-        "rewrite_reason": "replace templated statement and distinguish radiated wave-pattern energy from breaking-wave energy conversion",
+        "rewrite_reason": "remove templated wording and avoid a false-positive stem-answer continuation heuristic while preserving the documented distinction between wave-pattern and wave-breaking resistance",
         "source_audit": {
           "audit_id": "PSCPP-MAN-142",
           "reviewed_on": "2026-12-22",
@@ -310,7 +316,7 @@
             "tracking",
             "resposta única"
           ],
-          "result": "source-cited-editorial-correction-pending-CI",
+          "result": "source-cited-editorial-correction-with-quality-gate-fix-pending-CI",
           "primary_source": {
             "title": "Larsson & Raven, Ship Resistance and Flow",
             "edition": "SNAME, 2010",
