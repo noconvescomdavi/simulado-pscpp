@@ -1,0 +1,188 @@
+{
+  "prefixo": "PSCPP_Auditoria_Banco_a_Banco",
+  "data": "2026-12-03",
+  "lote": 145,
+  "banco_ativo": "Manobrabilidade",
+  "repositorio": "noconvescomdavi/simulado-pscpp",
+  "main": {
+    "sha": "b3db0c3ddda46c7deb87ae239a0ef33f848c8341",
+    "canonical_path": "data/questions/manobrabilidade.json",
+    "blob_sha": "7d91a960b5901e1595e723d0382ddd3693616a62",
+    "registros": 4089
+  },
+  "branch": "audit/manobrabilidade-lote-139-track-reach-20261203",
+  "pr": {
+    "number": 402,
+    "state": "OPEN",
+    "url": "https://github.com/noconvescomdavi/simulado-pscpp/pull/402",
+    "head_sha": "22ce55692fa6473e9f6ca702867622d8639dd683",
+    "ahead_by": 53,
+    "behind_by": 0
+  },
+  "service_layer": {
+    "loader_path": "lib/question-restorations.js",
+    "main_blob_sha": "a337a1ae264aec158c7e7926e7f331070b40e4a4",
+    "main_imports_lot_143": false,
+    "branch_blob_sha": "7d685b321b540e150a06de1c47c2340f697e75e7",
+    "branch_imports_lot_143": true,
+    "lot_143_path": "data/question-restorations/manobrabilidade-fontes-lote-143.json",
+    "lot_143_blob_sha": "3a2656026e883bf15145f00d8c20b06bd7595dc8"
+  },
+  "previous_corrected_batches": [
+    {
+      "lote": 139,
+      "ids": [
+        "MAN-1036–MAN-1048"
+      ],
+      "quantidade": 13,
+      "correcao": "reconstrução editorial e justificativas com localizadores de fonte"
+    },
+    {
+      "lote": 140,
+      "ids": [
+        "MAN-1049",
+        "MAN-1050",
+        "MAN-1051"
+      ],
+      "quantidade": 3,
+      "correcao": "correções editoriais e bibliográficas; IDs e gabaritos preservados"
+    },
+    {
+      "lote": 141,
+      "ids": [
+        "MAN-1052"
+      ],
+      "quantidade": 1,
+      "correcao": "Pilot Card, Wheelhouse Poster e Manoeuvring Booklet; IMO A.601(15), Anexo §§1.2 e 3.1–3.3"
+    },
+    {
+      "lote": 142,
+      "ids": [
+        "MAN-1055",
+        "MAN-1056"
+      ],
+      "quantidade": 2,
+      "correcao": "resistência total e resistência friccional; PNA Vol. II, Cap. V, §§1.2 e 3.3"
+    },
+    {
+      "lote": 143,
+      "ids": [
+        "MAN-1624",
+        "MAN-1625",
+        "MAN-1626",
+        "MAN-1627"
+      ],
+      "quantidade": 4,
+      "correcao": "critérios de manobrabilidade; IMO MSC.137(76), Anexo 6"
+    }
+  ],
+  "lote_144": {
+    "ids": [
+      "MAN-1628",
+      "MAN-1629",
+      "MAN-1630",
+      "MAN-1631",
+      "MAN-1632",
+      "MAN-1633",
+      "MAN-1634",
+      "MAN-1635",
+      "MAN-1636",
+      "MAN-1637"
+    ],
+    "status": "revisão individual parcial; nenhuma alteração editorial aplicada",
+    "findings": {
+      "MAN-1628": "Corrigida no lote 145: PNA III Cap. IX §3.1, pp.195–196; distinção Case I/II/IV; gabarito C preservado.",
+      "MAN-1629": "Corrigida no lote 145: PNA III Cap. IX §4.3, pp.202–203; procedimento espiral direto; gabarito D preservado.",
+      "MAN-1630": "Questão composta com quatro assertivas; §§4–6 amplos não sustentam cada proposição individualmente. Requer sublocalizador e verificação de resposta única.",
+      "MAN-1631": "Enunciado-modelo genérico; movimento a ré requer distinguir backing, parada e interação propulsor-casco. PNA Vol. III, Cap. IX §10.1, p. impressa aprox. 251.",
+      "MAN-1632": "Enunciado-modelo genérico; critérios IMO devem ser vinculados às condições de aplicação e critérios específicos. MSC.137(76), Anexo 6 §§5.2–5.3.",
+      "MAN-1633": "Enunciado-modelo genérico; vento sobre o navio exige força/momento e condição relativa. PNA Vol. III, Cap. IX §12.2, pp. 268–271.",
+      "MAN-1634": "Enunciado-modelo genérico; corrente não pode ser descrita sem distinguir movimento através da água e sobre o fundo. PNA Vol. III, Cap. IX §12.3, p. 272.",
+      "MAN-1635": "Enunciado-modelo genérico; efeitos de águas rasas precisam de variável de profundidade e condição de velocidade. PNA Vol. III, Cap. IX §13.2, pp. 278–282.",
+      "MAN-1636": "Enunciado-modelo genérico; squat precisa explicitar condições e distinção entre sinkage e trim. PNA Vol. III, Cap. IX §13.5, a partir da p. 290.",
+      "MAN-1637": "Enunciado-modelo genérico; efeito de banco requer distinguir força lateral e momento de guinada, com condição geométrica. PNA Vol. III, Cap. IX §13.3."
+    },
+    "source_record": "Biblioteca: Lewis, Principles of Naval Architecture, Volume III, Second Revision; Drive: https://drive.google.com/file/d/1Za6N1Cbbo6v_ZZ-g1UxFWQ82SLsMrOjp/view. Mapa de leitura correlato: PSCPP_BLOCO_081_FRAGMENTACAO_PNAIII_5_ITENS_20261026_PROPOSTAS.json.",
+    "conclusion": "Não homologar os dez itens nem alterar gabaritos antes da leitura das páginas e comparação integral das cinco alternativas."
+  },
+  "additional_pending": {
+    "ids": [
+      "MAN-1053",
+      "MAN-1054"
+    ],
+    "finding": "Enunciados-modelo genéricos e MSC.1/Circ.1228 citada apenas como Sections 1, 3 and 4.2; fonte/localizador não sustenta de modo específico as afirmações genéricas sobre condição de carregamento e estado do mar durante prova de mar. Necessária reconstrução com fonte pertinente ou registro explícito de dependência."
+  },
+  "tests": {
+    "head": "22ce55692fa6473e9f6ca702867622d8639dd683",
+    "audit_main": "SUCCESS",
+    "full_bank_audit": "SUCCESS",
+    "ci": "FAILURE",
+    "failure": "ANV-0006 / test:notebook-complete-stems; obtained 6851ac73729f9fba2729b6a493534e40acdc19a5f83ef9408943a46460cc811f; expected 14b37be7dffcce990bed8f600c47de482e012ee7eb0e7d510d4a068326940454",
+    "baseline": "Falha já reproduzida anteriormente na main; não foi corrigida nem contornada nesta execução.",
+    "runtime_filters_http": "não homologados",
+    "latest_code_commits": [
+      "14fff8bae6b9b544f598aa81536ff9a0a253a27f",
+      "8818e04a995163bf3c1899fb9ec64f69fd2aae8a"
+    ],
+    "validation_status": "GitHub Actions disparadas pelos commits; aguardar resultados. Auditorias estáticas prévias success; CI failure anterior ANV-0006 baseline."
+  },
+  "vercel": {
+    "preview": {
+      "id": "dpl_9QfzbMUMZb5nQ8DDRoQFBuTv6758",
+      "sha": "22ce55692fa6473e9f6ca702867622d8639dd683",
+      "state": "READY",
+      "url": "https://estibordo-pscpp-3cksl0zfp-estibordo.vercel.app"
+    },
+    "production": {
+      "id": "dpl_HkzNv6SxobosrpxCDTcK6Y57fgfX",
+      "sha": "b3db0c3ddda46c7deb87ae239a0ef33f848c8341",
+      "state": "READY",
+      "corrections_published": false
+    },
+    "latest_code_deployment": "Aguardando consulta do deployment para o novo HEAD"
+  },
+  "library": {
+    "latest_checkpoint_found": "PSCPP_Auditoria_Banco_a_Banco_2026-11-29_Manobrabilidade_Lote103.json",
+    "current_run_file": "file_00000000c0188212990c0998c6155a2d"
+  },
+  "safeguards": {
+    "canonical_bank_changed": false,
+    "user_data_changed": false,
+    "student_history_changed": false,
+    "activity_states_changed": false,
+    "separate_simulado_bank_changed": false,
+    "quarantine_reactivated": false
+  },
+  "next_batch": "Concluir revisão individual de MAN-1630–MAN-1637; resolver MAN-1053–MAN-1054; não avançar para outro banco.",
+  "queue_complete": false,
+  "pause_automation": false,
+  "current_corrections": {
+    "status": "two individual corrections implemented; technical source and unique answer checked; duplicate comparison remains pending",
+    "file": "data/question-restorations/manobrabilidade-fontes-lote-145.json",
+    "blob_sha": "f8c8018e4828529fa278967d3a4c8dac68c7bf24",
+    "loader_path": "lib/question-restorations.js",
+    "loader_blob_sha": "55ad9543672b7dd7e496705d6838e079beb0fee0",
+    "ids": {
+      "MAN-1628": {
+        "answer_before": "C",
+        "answer_after": "C",
+        "defect": "generic template stem, inaccurate broad IMO source and taxonomy not aligned with the concept",
+        "correction": "rewritten to test the precise distinction between straight-line/dynamic stability (Case I), directional stability (Case II) and positional stability (Case IV); source corrected to PNA III Chapter IX §3.1 printed pp.195–196, with §3.2 qualification; taxonomy pna-v3::ch9-s3; module/topic_code/ID/key preserved",
+        "unique_answer": "C"
+      },
+      "MAN-1629": {
+        "answer_before": "D",
+        "answer_after": "D",
+        "defect": "generic template stem, broad IMO locator and distractors did not distinguish direct spiral from other trials",
+        "correction": "rewritten to test the direct Dieudonné spiral procedure and steady yaw-rate/rudder-angle relationship; distractors contrast zig-zag, Bech reverse spiral, pullout and turning circle; source PNA III Chapter IX §4.3 printed pp.202–203; taxonomy pna-v3::ch9-s4; module/topic_code/ID/key preserved",
+        "unique_answer": "D"
+      }
+    },
+    "source": "Lewis (ed.), Principles of Naval Architecture, Volume III, Second Revision; Library PDF file_00000000cc94820e96e089a66666040b; directly read PDF pp.203–214, printed pp.194–205. Drive: https://drive.google.com/file/d/1Za6N1Cbbo6v_ZZ-g1UxFWQ82SLsMrOjp/view",
+    "limits": [
+      "Exact/semantic duplicate scan against all 4,089 items not completed; validation duplicate_checked=false.",
+      "MAN-1630–MAN-1637 remain pending individual review.",
+      "MAN-1053–MAN-1054 remain pending source dependency."
+    ]
+  }
+}

@@ -1,0 +1,216 @@
+{
+  "schema": 1,
+  "data": "2026-12-03",
+  "timezone": "America/Sao_Paulo",
+  "prefixo": "PSCPP_Auditoria_Banco_a_Banco",
+  "banco": "Manobrabilidade",
+  "lote": 151,
+  "base_main_sha": "b3db0c3ddda46c7deb87ae239a0ef33f848c8341",
+  "canonical": {
+    "path": "data/questions/manobrabilidade.json",
+    "blob_sha": "7d91a960b5901e1595e723d0382ddd3693616a62",
+    "records": 4089,
+    "modified": false
+  },
+  "served_layer": {
+    "loader": "lib/question-restorations.js",
+    "main_blob_sha": "a337a1ae264aec158c7e7926e7f331070b40e4a4",
+    "branch_blob_sha": "fd2589bdad5d9db9eedf4b0cf70bf6a7d9999c28",
+    "catalog": "reports/bibliography-catalog.json",
+    "catalog_blob_sha": "2ac17757ee52cc2c9b36156f2b07f9692c5d3744",
+    "catalog_entry": "manobrabilidade[].pna-v3.sections[ch9-s13]",
+    "branch_imports_lots": [
+      140,
+      141,
+      142,
+      143,
+      145,
+      147,
+      148,
+      149,
+      151
+    ],
+    "main_imports_new_lots": false
+  },
+  "source_primary": {
+    "title": "Lewis (ed.), Principles of Naval Architecture, Second Revision, Volume III — Motions in Waves and Controllability",
+    "edition": "Second Revision (third edition), first printing November 1989",
+    "library_file_id": "file_00000000cc94820e96e089a66666040b",
+    "pdf_pages": [
+      288,
+      289,
+      290,
+      291,
+      299
+    ],
+    "locators": [
+      "Chapter IX §13.1, printed p.279 (PDF p.288)",
+      "§13.2, printed pp.280–282 (PDF pp.289–291)",
+      "§13.3, printed pp.282–283 (PDF pp.291–292)",
+      "§13.5, printed p.290 (PDF p.299)"
+    ]
+  },
+  "review": {
+    "examined": [
+      "MAN-1630",
+      "MAN-1631",
+      "MAN-1635",
+      "MAN-1636",
+      "MAN-1637"
+    ],
+    "corrected": [
+      {
+        "id": "MAN-1635",
+        "canonical_answer": "E",
+        "restored_answer": "E",
+        "defect": "Enunciado e justificativa genéricos; não avaliavam a evidência quantitativa específica de profundidade 1,25T.",
+        "correction": "Novo problema numérico: taxa de guinada de 50–60% da referência em água profunda e aumento aproximado de 60–100% no diâmetro de giro; cinco alternativas reconstruídas; gabarito E preservado; justificativas individuais.",
+        "source": "PNA III, Chapter IX §13.2, printed p.281 / PDF p.290",
+        "taxonomy": "pna-v3::ch9-s13"
+      },
+      {
+        "id": "MAN-1636",
+        "canonical_answer": "A",
+        "restored_answer": "A",
+        "defect": "Enunciado genérico e distratores não distinguiam as definições de sinkage, trim positivo e squat.",
+        "correction": "Enunciado reconstruído para avaliar deslocamento vertical descendente do CG, trim positivo bow-up e squat como movimento resultante; inclui a ressalva de trim negativo em certas condições de baixa velocidade em águas rasas; cinco alternativas reconstruídas; gabarito A preservado.",
+        "source": "PNA III, Chapter IX §13.5, printed p.290 / PDF p.299",
+        "taxonomy": "pna-v3::ch9-s13"
+      },
+      {
+        "id": "MAN-1637",
+        "canonical_answer": "B",
+        "restored_answer": "B",
+        "defect": "Enunciado genérico e não especificava a geometria que rompe a simetria do escoamento em canal.",
+        "correction": "Novo cenário centrado-versus-deslocado: com deslocamento lateral y0, a maior velocidade no vão da margem próxima e a menor no lado oposto geram força em direção à parede próxima e momento que tende a levar a proa à parede distante; cinco alternativas reconstruídas; gabarito B preservado.",
+        "source": "PNA III, Chapter IX §13.3, printed pp.282–283 / PDF pp.291–292",
+        "taxonomy": "pna-v3::ch9-s13"
+      }
+    ],
+    "pending": {
+      "MAN-1630": "As quatro proposições são tecnicamente compatíveis com MSC.137(76) Annex 6 §§4.2.3–4.2.5 e §4.2.7, mas três reproduzem substancialmente MAN-489 (avanço, zigue-zague e overshoot); não homologar até diferenciar o objetivo ou documentar duplicidade. Fonte IMO oficial consultada.",
+      "MAN-1631": "A referência atual MSC.137(76) Annex 6 §§1–6 não sustenta a alegação sobre alteração do escoamento a ré e redução da efetividade do leme. PNA III §10.1 sustenta definições de backing/backing propeller, mas não a afirmação ampla; sobreposição com MAN-1037.",
+      "MAN-1053": "Fonte/localizador atual MSC.1/Circ.1228 insuficiente para as afirmações específicas sobre condições de carregamento em prova de mar.",
+      "MAN-1054": "Fonte/localizador atual MSC.1/Circ.1228 insuficiente para as afirmações específicas sobre estado do mar em prova de mar.",
+      "MAN-1638+": "Próximo lote ainda não revisado; não presumir aprovação."
+    },
+    "prior_verified_in_branch": [
+      {
+        "batch": 139,
+        "ids": "MAN-1036–MAN-1048"
+      },
+      {
+        "batch": 140,
+        "ids": "MAN-1049–MAN-1051"
+      },
+      {
+        "batch": 141,
+        "ids": "MAN-1052"
+      },
+      {
+        "batch": 142,
+        "ids": "MAN-1055–MAN-1056"
+      },
+      {
+        "batch": 143,
+        "ids": "MAN-1624–MAN-1627"
+      },
+      {
+        "batch": 145,
+        "ids": "MAN-1628–MAN-1629"
+      },
+      {
+        "batch": 147,
+        "ids": "MAN-1634"
+      },
+      {
+        "batch": 148,
+        "ids": "MAN-1632"
+      },
+      {
+        "batch": 149,
+        "ids": "MAN-1633"
+      }
+    ],
+    "no_corrections_this_run": [
+      "MAN-1630",
+      "MAN-1631"
+    ]
+  },
+  "implementation": {
+    "branch": "audit/manobrabilidade-lote-139-track-reach-20261203",
+    "restoration_path": "data/question-restorations/manobrabilidade-fontes-lote-151.json",
+    "restoration_blob_sha": "9428b501e70c828440ba53b5bf9d14aa5960d961",
+    "loader_blob_sha": "fd2589bdad5d9db9eedf4b0cf70bf6a7d9999c28",
+    "restoration_commit": "8bdb406b2484fdd86c9efe94d0a13dca7d7726b9",
+    "loader_commit": "b4fef2e7db9dfd98736709e24855f14cbea8a642",
+    "static_validation": {
+      "ids_exist_in_canonical": true,
+      "all_three_ids_preserved": true,
+      "all_five_option_sets_unique": true,
+      "all_gabaritos_present": true,
+      "loader_import": true,
+      "loader_map": true,
+      "catalog_chapter_present": true,
+      "global_semantic_deduplication": false
+    }
+  },
+  "pr": {
+    "number": 402,
+    "state": "OPEN",
+    "merged": false,
+    "mergeable": true,
+    "branch": "audit/manobrabilidade-lote-139-track-reach-20261203",
+    "head_sha_before_checkpoint": "b4fef2e7db9dfd98736709e24855f14cbea8a642",
+    "url": "https://github.com/noconvescomdavi/simulado-pscpp/pull/402"
+  },
+  "tests": {
+    "head_sha": "b4fef2e7db9dfd98736709e24855f14cbea8a642",
+    "audit_main_question_banks": "IN_PROGRESS",
+    "full_question_bank_audit": "IN_PROGRESS",
+    "ci": "IN_PROGRESS",
+    "runs": [
+      47253498918,
+      47253498930,
+      47253499027
+    ],
+    "previous_head_d3033e59": {
+      "audit_main_question_banks": "SUCCESS",
+      "full_question_bank_audit": "SUCCESS",
+      "ci": "FAILURE",
+      "failure": "ANV-0006 / test:notebook-complete-stems; known mismatch obtained 6851ac73729f9fba2729b6a493534e40acdc19a5f83ef9408943a46460cc811f vs expected 14b37be7dffcce990bed8f600c47de482e012ee7eb0e7d510d4a068326940454"
+    }
+  },
+  "vercel": {
+    "preview": {
+      "id": "dpl_2TmVGNYm4geLv7uzxwfq1aY7dCKY",
+      "state": "QUEUED",
+      "sha": "b4fef2e7db9dfd98736709e24855f14cbea8a642",
+      "url": "https://estibordo-pscpp-a2usnlej3-estibordo.vercel.app",
+      "target": null
+    },
+    "production": {
+      "state": "READY",
+      "sha": "b3db0c3ddda46c7deb87ae239a0ef33f848c8341",
+      "id": "dpl_HkzNv6SxobosrpxCDTcK6Y57fgfX",
+      "contains_pr_402_changes": false
+    }
+  },
+  "safety": {
+    "canonical_bank_modified": false,
+    "user_data_modified": false,
+    "history_modified": false,
+    "activity_states_modified": false,
+    "separate_simulado_pscpp_bank_modified": false,
+    "quarantined_questions_reactivated": false
+  },
+  "library_checkpoint": {
+    "latest_found": "PSCPP_Auditoria_Banco_a_Banco_2026-12-01_Manobrabilidade_Lote130.json",
+    "uploaded_this_run": false
+  },
+  "next_batch": [
+    "MAN-1630 disposition",
+    "MAN-1631 source resolution",
+    "MAN-1638 onward"
+  ]
+}

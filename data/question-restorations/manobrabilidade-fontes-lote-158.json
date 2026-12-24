@@ -1,0 +1,75 @@
+{
+  "schema_version": "1.0",
+  "bank": "manobrabilidade",
+  "audit_batch": 158,
+  "source": {
+    "author": "INTERNATIONAL MARITIME ORGANIZATION (IMO)",
+    "title": "Revised Guidance to the Master for Avoiding Dangerous Situations in Adverse Weather and Sea Conditions",
+    "edition": "MSC.1/Circ.1228, 11 January 2007",
+    "locator": "Annex §4.2.1 — For surf-riding and broaching-to, printed Annex p.5 (official IMO PDF p.6)",
+    "url": "https://wwwcdn.imo.org/localresources/en/OurWork/Safety/Documents/Stability/MSC.1-CIRC.1228.pdf#page=6"
+  },
+  "questions": [
+    {
+      "id": "MAN-1642",
+      "question": "Segundo a IMO MSC.1/Circ.1228, Annex §4.2.1, quando a combinação de ângulo de encontro e velocidade coloca o navio na região perigosa de surf-riding e possível broaching-to, qual medida operacional é recomendada?",
+      "options": [
+        {
+          "key": "A",
+          "text": "Manter rumo e velocidade e aguardar que o navio ultrapasse naturalmente a região, pois o fenômeno depende apenas da altura da onda."
+        },
+        {
+          "key": "B",
+          "text": "Ajustar a velocidade, o rumo ou ambos para conduzir o navio para fora da região perigosa indicada na Figura 2."
+        },
+        {
+          "key": "C",
+          "text": "Aumentar a velocidade até acompanhar a onda, pois o surf-riding elimina o risco de guinada súbita."
+        },
+        {
+          "key": "D",
+          "text": "Alterar somente o ângulo de leme, mantendo obrigatoriamente inalterados o rumo e a velocidade do navio."
+        },
+        {
+          "key": "E",
+          "text": "Reduzir o período natural de jogo por lastreamento, sem modificar a velocidade ou o rumo."
+        }
+      ],
+      "correct_answer": "B",
+      "explanation": "A MSC.1/Circ.1228, Annex §4.2.1, informa que surf-riding e broaching-to podem ocorrer quando o ângulo de encontro está entre 135° e 225° e a velocidade supera o limite definido pela expressão 1.8√L/cos(180°−α), em nós. Para evitar surf-riding e possível broaching, a orientação é selecionar a velocidade, o rumo ou ambos de modo a permanecer fora da região perigosa representada na Figura 2. A) ignora a recomendação de saída da zona; C) propõe entrar ou permanecer na condição de risco; D) não corresponde às variáveis operacionais indicadas; E) confunde a orientação de broaching-to com medidas relativas a movimentos de roll.",
+      "source": {
+        "author": "INTERNATIONAL MARITIME ORGANIZATION (IMO)",
+        "title": "Revised Guidance to the Master for Avoiding Dangerous Situations in Adverse Weather and Sea Conditions",
+        "edition": "MSC.1/Circ.1228, 11 January 2007",
+        "locator": "Annex §4.2.1, printed Annex p.5 (official IMO PDF p.6)"
+      },
+      "taxonomy": {
+        "subject_id": "I",
+        "subject_slug": "manobrabilidade",
+        "bibliography_id": "msc1228",
+        "chapter_id": "msc1228::s4",
+        "topic_id": "I-msc1228-s3-6-48-broaching-to",
+        "subtopic_id": null
+      },
+      "tags": [
+        "Mar adverso e informações de manobra a bordo",
+        "Broaching-to",
+        "surf-riding",
+        "manobrabilidade",
+        "msc1228",
+        "msc1228::s4",
+        "operational-guidance",
+        "dangerous-region"
+      ],
+      "provenance": {
+        "method": "individual-source-audit",
+        "audit_batch": 158,
+        "reviewed_on": "2026-12-04",
+        "derived_from_question_ids": [
+          "MAN-1642"
+        ],
+        "rewrite_reason": "O item canônico repetia a definição de broaching-to já coberta por MAN-558/MAN-559 e usava enunciado malformado e justificativa tautológica. Reconstruído para avaliar a orientação operacional de §4.2.1 (velocidade, rumo ou ambos fora da região perigosa), mantendo ID, gabarito B, módulo e estado de atividade."
+      }
+    }
+  ]
+}

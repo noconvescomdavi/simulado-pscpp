@@ -1,0 +1,101 @@
+{
+  "checkpoint_prefix": "PSCPP_Auditoria_Banco_a_Banco",
+  "schema_version": 1,
+  "created_at": "2026-12-04T04:40:03-03:00",
+  "bank": "Manobrabilidade",
+  "batch": 156,
+  "base_main_sha": "b3db0c3ddda46c7deb87ae239a0ef33f848c8341",
+  "canonical": {
+    "path": "data/questions/manobrabilidade.json",
+    "blob_sha": "7d91a960b5901e1595e723d0382ddd3693616a62",
+    "records": 4089,
+    "modified": false
+  },
+  "reconciliation": {
+    "pr": 402,
+    "branch": "audit/manobrabilidade-lote-139-track-reach-20261203",
+    "previous_head": "9d6843196a1a580808a305f9cd092d9c06346a7a",
+    "new_head": "51df69ac80fb215cff8b9e4a2e34001c2eecc306",
+    "base": "main",
+    "open": true,
+    "merge_commit_sha": null,
+    "latest_confirmed_library_checkpoint": "PSCPP_Auditoria_Banco_a_Banco_2026-11-30_Manobrabilidade_Lote125.json"
+  },
+  "reviewed_ids": [
+    "MAN-1630"
+  ],
+  "corrected_ids": [
+    "MAN-1630"
+  ],
+  "pending_ids": [
+    "MAN-1631"
+  ],
+  "evidence_by_id": {
+    "MAN-1630": {
+      "original_answer": "E",
+      "preserved_answer": "E",
+      "defect": "Quatro assertivas reuniam definições de avanço, diâmetro tático, curva de giro e zigue-zague, sobrepondo-se materialmente a MAN-489, que já testa as mesmas definições e conceitos.",
+      "correction": "Enunciado e cinco alternativas substituídos para cobrar os limites normativos cumulativos do critério turning ability: advance ≤4,5 L e tactical diameter ≤5 L. As alternativas incorretas alteram ou trocam os limites.",
+      "source": "IMO Resolution MSC.137(76), Annex 6 §5.3.1, printed Annex p.5.",
+      "source_url": "https://navcen.uscg.gov/sites/default/files/pdf/marcomms/imo/msc_resolutions/Resolution%20MSC.137%2876%29.pdf#page=5",
+      "catalog_entry": "msc137 / msc137::annex6 — reports/bibliography-catalog.json",
+      "distinction": "MAN-489 permanece com definições geométricas de advance/tactical diameter e comportamento do zig-zag; MAN-1630 passa a avaliar os limites de aceitação numérica da turning ability."
+    },
+    "MAN-1631": {
+      "status": "pending",
+      "reason": "A MSC.137(76) não sustenta a afirmação ampla sobre escoamento de casco/propulsor/leme e efetividade do governo a ré. Necessário cotejo com fonte primária apropriada; não alterar sem evidência."
+    }
+  },
+  "files": {
+    "restoration": "data/question-restorations/manobrabilidade-fontes-lote-156.json",
+    "restoration_blob_sha": "1e3e54b3c94d27a47847a4269d3cb1499d1929b3",
+    "restoration_commit": "78669cb9c5babd2f51cc1ae29ea7cd9f925d04ae",
+    "loader": "lib/question-restorations.js",
+    "loader_blob_sha": "563cf041c339daded086cf2c20f4c97caadafb9a",
+    "loader_commit": "51df69ac80fb215cff8b9e4a2e34001c2eecc306"
+  },
+  "validation": {
+    "source_primary_official_us_gov_pdf_read": true,
+    "source_locator": "Annex 6 §5.3.1, printed p.5",
+    "canonical_bank_read_and_hash_reconciled": true,
+    "item_id_preserved": true,
+    "answer_preserved": "E",
+    "options": 5,
+    "unique_option_keys": 5,
+    "correct_answer_present": true,
+    "restoration_readback": true,
+    "loader_readback": true,
+    "runtime_build": "pending",
+    "filters": "pending",
+    "http_smoke": "pending",
+    "duplicate_review": "targeted differentiation from MAN-489 completed for learning objective; global semantic audit not complete"
+  },
+  "ci": {
+    "workflows_for_previous_head_9d684": "no runs returned for pull_request or push at query time",
+    "new_head": "pending workflow trigger/readback",
+    "baseline_known_failure": "prior PR description records ANV-0006 hash mismatch also reproduced on main run 47036549408; recheck current HEAD and current main before classification"
+  },
+  "deployment": {
+    "project": "estibordo-pscpp",
+    "previous_head_preview": {
+      "deployment_id": "dpl_6QNDNBas19G5VTVjmGmuRE5vyuKm",
+      "state": "READY",
+      "sha": "9d6843196a1a580808a305f9cd092d9c06346a7a"
+    },
+    "new_head_preview": "pending",
+    "production": {
+      "sha": "b3db0c3ddda46c7deb87ae239a0ef33f848c8341",
+      "state": "READY",
+      "contains_batch_156": false
+    }
+  },
+  "protections": {
+    "merge": "blocked pending required checks, runtime, filters, smoke and semantic duplicate review",
+    "canonical_bank_unchanged": true,
+    "student_data_unchanged": true,
+    "activity_states_unchanged": true,
+    "separate_simulado_pscpp_bank_unchanged": true,
+    "quarantine_reactivated": false
+  },
+  "next_batch": "Continuar exclusivamente Manobrabilidade: investigar fonte primária para MAN-1631; depois MAN-1642 e IDs elegíveis subsequentes. Reconciliar workflows e preview do lote 156."
+}

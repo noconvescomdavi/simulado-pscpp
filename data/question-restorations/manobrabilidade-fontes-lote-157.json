@@ -1,0 +1,75 @@
+{
+  "schema_version": "1.0",
+  "bank": "manobrabilidade",
+  "audit_batch": 157,
+  "source": {
+    "author": "R. S. Crenshaw, Jr.",
+    "title": "Naval Shiphandling",
+    "edition": "Fourth Edition, 1975",
+    "locator": "Chapter 2 — Forces Affecting the Ship, subsection Backing, printed p.25 / PDF p.36",
+    "drive_file": "Naval Shiphandling.pdf",
+    "drive_file_id": "1Zymbk_t99_IUAHNyoNrcCWCkBLwIX8Ok"
+  },
+  "questions": [
+    {
+      "id": "MAN-1631",
+      "question": "Em um navio de um único hélice, durante a marcha a ré, por que é necessário adquirir seguimento apreciável para que o leme consiga contrariar a tendência lateral da popa?",
+      "options": [
+        {
+          "key": "A",
+          "text": "Porque a corrente de sucção do hélice a ré é mais concentrada que a descarga e aplica diretamente ao leme a força principal de governo."
+        },
+        {
+          "key": "B",
+          "text": "Porque a corrente de sucção a ré é muito menos concentrada que a descarga e exerce pouco efeito sobre o leme; o navio depende principalmente da velocidade de deslocamento para ré para produzir escoamento eficaz no leme."
+        },
+        {
+          "key": "C",
+          "text": "Porque a esteira de seguimento, presente apenas na marcha a ré, impede que o leme receba qualquer corrente antes de atingir velocidade máxima."
+        },
+        {
+          "key": "D",
+          "text": "Porque o leme de um navio de hélice único não produz força lateral durante a marcha a ré, mesmo depois de adquirido seguimento."
+        },
+        {
+          "key": "E",
+          "text": "Porque as forças laterais do hélice e do leme se anulam necessariamente quando o navio está parado na água."
+        }
+      ],
+      "correct_answer": "B",
+      "explanation": "Crenshaw distingue a descarga e a sucção do hélice durante a marcha a ré. A sucção é muito menos concentrada que a descarga e, por isso, exerce pouco efeito sobre o leme de um navio de um único hélice. O governo depende quase inteiramente da velocidade do navio para ré, que estabelece escoamento relativo sobre o leme. A) inverte a concentração e o efeito da sucção; C) atribui à marcha a ré uma esteira de seguimento que o texto diz não estar presente; D) transforma a menor autoridade inicial em ausência permanente de força; E) confunde a força lateral do hélice com a ação do leme e afirma um cancelamento que a fonte não descreve.",
+      "source": {
+        "author": "R. S. Crenshaw, Jr.",
+        "title": "Naval Shiphandling",
+        "edition": "Fourth Edition, 1975",
+        "locator": "Chapter 2 — Forces Affecting the Ship, subsection “Backing”, printed p.25 (PDF p.36)"
+      },
+      "taxonomy": {
+        "subject_id": "I",
+        "subject_slug": "manobrabilidade",
+        "bibliography_id": "crenshaw-naval-shiphandling",
+        "chapter_id": "crenshaw-naval-shiphandling::ch2",
+        "topic_id": "I-crenshaw-naval-shiphandling-ch2-4-37-movimento-a-re",
+        "subtopic_id": null
+      },
+      "tags": [
+        "Manobrabilidade do Navio",
+        "Movimento a ré",
+        "single-screw ship",
+        "backing",
+        "rudder effectiveness",
+        "crenshaw-naval-shiphandling",
+        "crenshaw-naval-shiphandling::ch2"
+      ],
+      "provenance": {
+        "method": "individual-source-audit",
+        "audit_batch": 157,
+        "reviewed_on": "2026-12-04",
+        "derived_from_question_ids": [
+          "MAN-1631"
+        ],
+        "rewrite_reason": "A referência original à IMO MSC.137(76), Annex 6, não sustenta a afirmação genérica sobre alteração do escoamento em casco, propulsor e leme. O item foi delimitado ao mecanismo descrito por Crenshaw para navio de um único hélice durante backing: sucção difusa, pouco efeito direto no leme e dependência de sternway para autoridade do leme. ID preservado; gabarito alterado de A para B, pois o texto original de A não era sustentado pela fonte."
+      }
+    }
+  ]
+}

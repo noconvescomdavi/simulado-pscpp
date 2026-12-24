@@ -1,0 +1,71 @@
+{
+  "schema_version": "1.0",
+  "bank": "manobrabilidade",
+  "audit_batch": 153,
+  "source": "Lewis (ed.), Principles of Naval Architecture, Second Revision, Volume III, 1989, Chapter IX §13.3, printed p.283 (PDF p.292)",
+  "questions": [
+    {
+      "id": "MAN-1639",
+      "question": "Em um canal de seção transversal constante e simétrica, um navio simétrico navega exatamente sobre a linha central, com o eixo longitudinal e o vetor velocidade alinhados ao canal. Segundo Lewis, qual conclusão descreve corretamente essa condição quando os controles são mantidos fixos?",
+      "options": [
+        {
+          "key": "A",
+          "text": "A simetria elimina tanto a força lateral quanto o momento de guinada e garante estabilidade posicional sem atuação do leme."
+        },
+        {
+          "key": "B",
+          "text": "A posição central produz força lateral dirigida a uma das margens, mesmo sem deslocamento transversal ou ângulo de guinada."
+        },
+        {
+          "key": "C",
+          "text": "A estabilidade posicional é garantida porque a seção simétrica impede qualquer perturbação de rumo ou de posição."
+        },
+        {
+          "key": "D",
+          "text": "A simetria do escoamento implica força lateral e momento de guinada nulos nessa condição ideal, mas a posição central é um equilíbrio instável com controles fixos; manter a trajetória exige ação de controle."
+        },
+        {
+          "key": "E",
+          "text": "A posição central só pode ser mantida por aumento da velocidade, sem necessidade de medir a distância às margens ou atuar no leme."
+        }
+      ],
+      "correct_answer": "D",
+      "explanation": "A alternativa D é a única que reúne as duas conclusões distintas de Lewis. Para navio simétrico, movimento alinhado ao eixo de um canal de seção constante e simétrica, o escoamento é simétrico a bombordo e boreste; nessa condição ideal não há força lateral nem momento de guinada. Isso não significa estabilidade posicional: o texto afirma que nenhum navio possui estabilidade posicional com controles fixos em relação à linha central do canal, de modo que a posição é um equilíbrio instável. A trajetória central precisa ser mantida por controle manual ou automático; se automático, deve haver sinal contínuo da distância a cada margem. A, B e C confundem simetria instantânea com estabilidade; E substitui indevidamente o controle por velocidade.",
+      "source": {
+        "author": "LEWIS, Edward V. (ed.)",
+        "title": "Principles of Naval Architecture, Second Revision, Volume III",
+        "edition": "Second Revision (third edition), first printing November 1989",
+        "locator": "Chapter IX — Controllability, §13.3 Effects of Narrow Channels, printed p.283 (PDF p.292); continuation on printed p.284 (PDF p.293)"
+      },
+      "taxonomy": {
+        "subject_id": "I",
+        "subject_slug": "manobrabilidade",
+        "bibliography_id": "pna-v3",
+        "chapter_id": "pna-v3::ch9-s13",
+        "topic_id": "I-pna-v3-ch9-s13-5-45-canal-restrito",
+        "subtopic_id": null
+      },
+      "tags": [
+        "Efeitos ambientais, águas rasas e interações",
+        "Canal restrito",
+        "canal restrito",
+        "manobrabilidade",
+        "pna-v3",
+        "pna-v3::ch9-s13",
+        "canal-restrito",
+        "equilíbrio posicional"
+      ],
+      "provenance": {
+        "method": "individual-source-audit",
+        "audit_batch": 153,
+        "reviewed_on": "2026-12-04",
+        "derived_from_question_ids": [
+          "MAN-1639",
+          "MAN-1637",
+          "MAN-554"
+        ],
+        "rewrite_reason": "Substituiu generalidade não discriminativa por distinção textual específica entre simetria de forças no centro do canal e instabilidade posicional com controles fixos; diferencia-se de MAN-1637, que avalia a força/momento quando o navio está fora do centro."
+      }
+    }
+  ]
+}

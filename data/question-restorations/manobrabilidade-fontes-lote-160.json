@@ -1,0 +1,148 @@
+{
+  "schema_version": "1.0",
+  "bank": "manobrabilidade",
+  "audit_batch": 160,
+  "source": {
+    "author": "LEWIS, Edward V. (ed.)",
+    "title": "Principles of Naval Architecture, Volume III",
+    "edition": "Second Revision (third edition), first printing November 1989",
+    "locator": "Chapter IX — Controllability, §12.3 Current Effects, printed p.272 (PDF p.281), definitions following equations (114)–(115)",
+    "url": "https://drive.google.com/file/d/1Za6N1Cbbo6v_ZZ-g1UxFWQ82SLsMrOjp/view"
+  },
+  "questions": [
+    {
+      "id": "MAN-1634",
+      "question": "Segundo Lewis, em Principles of Naval Architecture, Volume III, Chapter IX, §12.3, como são definidos o vetor de corrente Uc e a direção da corrente?",
+      "options": [
+        {
+          "key": "A",
+          "text": "Uc representa a velocidade do navio sobre o fundo, e a direção da corrente corresponde ao rumo verdadeiro do navio."
+        },
+        {
+          "key": "B",
+          "text": "Uc representa a velocidade do navio através da água, e a direção da corrente é medida a partir do eixo longitudinal do navio."
+        },
+        {
+          "key": "C",
+          "text": "Uc representa a velocidade de deriva da corrente, mas sua direção é o set no mesmo sentido, referido aos eixos fixos ao navio."
+        },
+        {
+          "key": "D",
+          "text": "Uc representa a velocidade de corrente (deriva), e sua direção é recíproca ao set; ambas são referidas aos eixos de coordenadas fixos à Terra."
+        },
+        {
+          "key": "E",
+          "text": "Uc representa a velocidade relativa do vento, e sua direção é referida aos eixos do navio, independentemente do set."
+        }
+      ],
+      "correct_answer": "D",
+      "explanation": "Lewis define Uc e a direção da corrente em relação aos eixos de coordenadas fixos à Terra; a direção indicada é recíproca ao set. A alternativa D reproduz as duas convenções. A confunde corrente com velocidade do navio sobre o fundo e rumo; B confunde o vetor da corrente com a velocidade relativa navio–água e usa eixos do navio; C inverte a convenção da direção e troca o referencial terrestre pelo referencial solidário ao navio; E confunde corrente com vento. Esta questão foi delimitada à convenção de referência do vetor, distinta de MAN-1040, que avalia as consequências da corrente para a controlabilidade em mar aberto e águas restritas.",
+      "source": {
+        "author": "LEWIS, Edward V. (ed.)",
+        "title": "Principles of Naval Architecture, Volume III",
+        "edition": "Second Revision (third edition), first printing November 1989",
+        "locator": "Chapter IX — Controllability, §12.3 Current Effects, printed p.272 (PDF p.281), definitions following equations (114)–(115)",
+        "url": "https://drive.google.com/file/d/1Za6N1Cbbo6v_ZZ-g1UxFWQ82SLsMrOjp/view"
+      },
+      "taxonomy": {
+        "subject_id": "I",
+        "subject_slug": "manobrabilidade",
+        "bibliography_id": "pna-v3",
+        "chapter_id": "pna-v3::ch9-s12",
+        "topic_id": "I-pna-v3-ch9-s12-5-40-corrente",
+        "subtopic_id": null
+      },
+      "tags": [
+        "Efeitos ambientais, águas rasas e interações",
+        "Corrente",
+        "corrente",
+        "manobrabilidade",
+        "pna-v3",
+        "pna-v3::ch9-s12",
+        "current-vector",
+        "earth-fixed-axes",
+        "set"
+      ],
+      "tracking": {
+        "subject_slug": "manobrabilidade",
+        "work": {
+          "id": "pna-v3",
+          "title": "LEWIS — Principles of Naval Architecture, Volume III",
+          "author": "LEWIS, Edward V. (ed.)"
+        },
+        "chapter": {
+          "id": "pna-v3::ch9-s12",
+          "number": "ch9-s12",
+          "title": "Chapter IX — Section 12: Effects of the Environment",
+          "label": "Chapter IX — Section 12: Effects of the Environment"
+        },
+        "section": "§12.3 Current Effects, printed p.272",
+        "module": "5. Efeitos ambientais, águas rasas e interações",
+        "topic": {
+          "id": "I-pna-v3-ch9-s12-5-40-corrente",
+          "title": "Corrente"
+        }
+      },
+      "provenance": {
+        "method": "individual-source-audit",
+        "audit_batch": 160,
+        "reviewed_on": "2026-12-09",
+        "derived_from_question_ids": [
+          "MAN-1634"
+        ],
+        "related_ids_checked": [
+          "MAN-1040",
+          "MAN-339",
+          "MAN-391",
+          "MAN-444",
+          "MAN-445",
+          "MAN-497",
+          "MAN-551",
+          "MAN-604",
+          "MAN-710",
+          "MAN-763",
+          "MAN-815"
+        ],
+        "rewrite_reason": "O registro canônico repetia o conceito geral já coberto por MAN-1040 e tinha preâmbulo artificial. Refeito para testar a convenção precisa do vetor de corrente (deriva, direção recíproca ao set e eixos fixos à Terra), explicitamente definida após as equações (114)–(115).",
+        "source_audit": {
+          "audit_id": "PSCPP-MAN-160",
+          "reviewed_on": "2026-12-09",
+          "baseline_main_sha": "b3db0c3ddda46c7deb87ae239a0ef33f848c8341",
+          "canonical_blob_sha": "7d91a960b5901e1595e723d0382ddd3693616a62",
+          "prior_served_layer": "canonical",
+          "primary_source": {
+            "author": "LEWIS, Edward V. (ed.)",
+            "title": "Principles of Naval Architecture, Volume III",
+            "edition": "Second Revision (third edition), first printing November 1989",
+            "locator": "Chapter IX §12.3, printed p.272 (PDF p.281), text following equations (114)–(115)",
+            "library_file_id": "libfile_a1e618858e888191ad2c56aa36d4ad01",
+            "drive_file_id": "1Za6N1Cbbo6v_ZZ-g1UxFWQ82SLsMrOjp"
+          },
+          "fields_reviewed": [
+            "enunciado",
+            "alternativas A–E",
+            "gabarito",
+            "justificativa",
+            "obra",
+            "edição",
+            "capítulo",
+            "seção",
+            "página impressa",
+            "página PDF",
+            "taxonomia",
+            "módulo",
+            "topic_code",
+            "camada servida",
+            "catálogo",
+            "unicidade",
+            "duplicidade candidata"
+          ],
+          "result": "reviewed-and-corrected",
+          "source_evidence": "O PDF da Biblioteca, página física 281 / página impressa 272, §12.3, afirma que Uc e a direção da corrente (recíproca ao set) são referidos aos eixos de coordenadas fixos à Terra. O texto também explica que a análise usa velocidade relativa navio–água.",
+          "answer_uniqueness": "D é a única alternativa que preserva simultaneamente o vetor de deriva, a direção recíproca ao set e o referencial fixo à Terra.",
+          "semantic_differentiation": "MAN-1040 cobra a consequência operacional de corrente uniforme em mar aberto versus corrente não uniforme em águas restritas; MAN-1634 passa a cobrar a definição do referencial e da convenção direcional do vetor Uc."
+        }
+      }
+    }
+  ]
+}

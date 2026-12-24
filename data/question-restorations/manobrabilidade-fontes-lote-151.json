@@ -1,0 +1,170 @@
+{
+  "schema_version": "1.0",
+  "bank": "manobrabilidade",
+  "audit_batch": 151,
+  "source": "Lewis (ed.), Principles of Naval Architecture, Second Revision, Volume III, Chapter IX §13",
+  "questions": [
+    {
+      "id": "MAN-1635",
+      "question": "Em ensaio de manobra, a profundidade da água é 1,25 vez o calado médio do navio. Segundo os resultados apresentados por Lewis para essa relação profundidade/calado, qual variação foi observada para a taxa de guinada em relação à água profunda e qual consequência aproximada para o diâmetro de giro?",
+      "options": [
+        {
+          "key": "A",
+          "text": "A taxa de guinada permanece entre 90% e 95% da referência, com aumento aproximado de 5% a 10% no diâmetro de giro."
+        },
+        {
+          "key": "B",
+          "text": "A taxa de guinada permanece entre 70% e 80% da referência, com aumento aproximado de 20% a 30% no diâmetro de giro."
+        },
+        {
+          "key": "C",
+          "text": "A taxa de guinada permanece em 100% da referência, sem alteração relevante do diâmetro de giro."
+        },
+        {
+          "key": "D",
+          "text": "A taxa de guinada cai para 40% a 50% da referência, com aumento aproximado de 100% a 150% no diâmetro de giro."
+        },
+        {
+          "key": "E",
+          "text": "A taxa de guinada fica entre 50% e 60% da referência, correspondendo a aumento aproximado de 60% a 100% no diâmetro de giro."
+        }
+      ],
+      "correct_answer": "E",
+      "explanation": "A alternativa E reproduz a faixa indicada por Lewis para profundidade igual a 1,25 vez o calado: a taxa de guinada em água rasa fica entre 50% e 60% da taxa em água profunda, o que corresponde aproximadamente a aumento de 60% a 100% no diâmetro de giro. A alternativa A corresponde à condição de profundidade de 2,5 vezes o calado, não 1,25. B e D apresentam faixas não indicadas no trecho. C contradiz a redução observada da taxa de guinada e o aumento do diâmetro. O item passa a cobrar o dado quantitativo específico do §13.2, diferenciando-se das questões gerais sobre efeitos de águas rasas.",
+      "source": {
+        "author": "LEWIS, Edward V. (ed.)",
+        "title": "Principles of Naval Architecture, Second Revision, Volume III — Motions in Waves and Controllability",
+        "edition": "Second Revision (third edition), first printing November 1989",
+        "locator": "Chapter IX — Controllability, §13.2 Shallow-Water Effects, printed p.281 (PDF p.290)"
+      },
+      "taxonomy": {
+        "subject_id": "I",
+        "subject_slug": "manobrabilidade",
+        "bibliography_id": "pna-v3",
+        "chapter_id": "pna-v3::ch9-s13",
+        "topic_id": "I-pna-v3-ch9-s13-5-41-aguas-rasas",
+        "subtopic_id": null
+      },
+      "provenance": {
+        "method": "individual-source-audit",
+        "audit_batch": 151,
+        "reviewed_on": "2026-12-03",
+        "derived_from_question_ids": [
+          "MAN-251",
+          "MAN-256",
+          "MAN-340",
+          "MAN-661"
+        ],
+        "rewrite_reason": "Replaced generic shallow-water claim with the specific quantitative result in PNA III §13.2; distinct objective from general effects and turning-diameter trend items."
+      }
+    },
+    {
+      "id": "MAN-1636",
+      "question": "Segundo Lewis, em PNA III, Chapter IX, §13.5, qual afirmação distingue corretamente afundamento (sinkage), trim positivo e squat durante a navegação em águas rasas?",
+      "options": [
+        {
+          "key": "A",
+          "text": "Sinkage é o deslocamento vertical descendente do centro de gravidade; trim positivo é a rotação com a proa para cima; squat é o movimento resultante do sinkage e dessa rotação, embora em algumas condições o trim possa ser negativo, com a proa para baixo."
+        },
+        {
+          "key": "B",
+          "text": "Sinkage é o deslocamento vertical ascendente do centro de gravidade; trim positivo significa proa para baixo; squat é apenas o aumento estático de calado por carga."
+        },
+        {
+          "key": "C",
+          "text": "Squat é exclusivamente o deslocamento vertical do centro de gravidade, sem qualquer componente de trim."
+        },
+        {
+          "key": "D",
+          "text": "Trim negativo significa necessariamente que o navio está parado e, portanto, não pode ocorrer durante operação em água rasa."
+        },
+        {
+          "key": "E",
+          "text": "Trim positivo é a rotação do navio em torno do eixo longitudinal, enquanto squat é sinônimo de banda causada pelo vento."
+        }
+      ],
+      "correct_answer": "A",
+      "explanation": "A alternativa A reúne as três definições do §13.5: sinkage é o deslocamento vertical para baixo do centro de gravidade; trim positivo é rotação com a proa para cima; e squat é o movimento resultante de sinkage e rotação para cima da proa. O texto ressalta que, em alguns casos, o trim pode ser negativo (proa para baixo), inclusive em operação de baixa velocidade em águas rasas. B inverte as direções e confunde efeito dinâmico com carregamento estático. C elimina indevidamente a componente de rotação. D transforma uma observação condicional em impossibilidade. E confunde trim com banda e squat com efeito de vento.",
+      "source": {
+        "author": "LEWIS, Edward V. (ed.)",
+        "title": "Principles of Naval Architecture, Second Revision, Volume III — Motions in Waves and Controllability",
+        "edition": "Second Revision (third edition), first printing November 1989",
+        "locator": "Chapter IX — Controllability, §13.5 Sinkage and Trim, printed p.290 (PDF p.299)"
+      },
+      "taxonomy": {
+        "subject_id": "I",
+        "subject_slug": "manobrabilidade",
+        "bibliography_id": "pna-v3",
+        "chapter_id": "pna-v3::ch9-s13",
+        "topic_id": "I-pna-v3-ch9-s13-5-42-squat",
+        "subtopic_id": null
+      },
+      "provenance": {
+        "method": "individual-source-audit",
+        "audit_batch": 151,
+        "reviewed_on": "2026-12-03",
+        "derived_from_question_ids": [
+          "MAN-253",
+          "MAN-341",
+          "MAN-501",
+          "MAN-662"
+        ],
+        "rewrite_reason": "Replaced generic squat definition with the precise sign convention for sinkage/trim and the conditional negative-trim observation in PNA III §13.5."
+      }
+    },
+    {
+      "id": "MAN-1637",
+      "question": "Em um canal de seção transversal simétrica, um navio simétrico navega com o eixo longitudinal e o vetor velocidade alinhados ao centro do canal. Se mantiver o paralelismo, mas passar a uma posição lateral deslocada do centro, qual alteração hidrodinâmica é descrita por Lewis?",
+      "options": [
+        {
+          "key": "A",
+          "text": "A simetria do escoamento permanece inalterada; por isso, não surgem força lateral nem momento de guinada."
+        },
+        {
+          "key": "B",
+          "text": "A simetria do escoamento é rompida: a maior velocidade entre o casco e a margem próxima e a menor velocidade no lado oposto geram força que atrai o navio para a margem próxima e momento que tende a levar a proa para a margem oposta."
+        },
+        {
+          "key": "C",
+          "text": "A força lateral afasta sempre o navio da margem próxima e o momento tende a levar a proa para essa mesma margem."
+        },
+        {
+          "key": "D",
+          "text": "A alteração produz somente força vertical, sem modificar forças laterais ou momentos de guinada."
+        },
+        {
+          "key": "E",
+          "text": "O deslocamento lateral não altera o escoamento, pois o efeito só existe quando o navio cruza perpendicularmente o canal."
+        }
+      ],
+      "correct_answer": "B",
+      "explanation": "O §13.3 distingue o navio centrado e alinhado ao eixo de um navio que, embora permaneça paralelo ao canal, está deslocado lateralmente. Na condição centrada e simétrica, não há força lateral nem momento de guinada. Com deslocamento y0, a simetria do escoamento é rompida: a velocidade aumenta no vão entre casco e parede próxima e diminui no lado oposto; a força resultante atrai o navio para a parede próxima e o momento tende a girar a proa para a parede distante. A alternativa A descreve apenas a condição centrada. C inverte os sentidos. D ignora os efeitos laterais e de guinada. E contradiz a dependência da posição lateral demonstrada no texto. O foco é a sensibilidade à posição y0 no modelo de canal, não a descrição qualitativa geral de bow cushion e stern suction.",
+      "source": {
+        "author": "LEWIS, Edward V. (ed.)",
+        "title": "Principles of Naval Architecture, Second Revision, Volume III — Motions in Waves and Controllability",
+        "edition": "Second Revision (third edition), first printing November 1989",
+        "locator": "Chapter IX — Controllability, §13.3 Effects of Narrow Channels, printed pp.282–283 (PDF pp.291–292)"
+      },
+      "taxonomy": {
+        "subject_id": "I",
+        "subject_slug": "manobrabilidade",
+        "bibliography_id": "pna-v3",
+        "chapter_id": "pna-v3::ch9-s13",
+        "topic_id": "I-pna-v3-ch9-s13-5-43-efeito-de-banco",
+        "subtopic_id": null
+      },
+      "provenance": {
+        "method": "individual-source-audit",
+        "audit_batch": 151,
+        "reviewed_on": "2026-12-03",
+        "derived_from_question_ids": [
+          "MAN-259",
+          "MAN-342",
+          "MAN-448",
+          "MAN-711"
+        ],
+        "rewrite_reason": "Replaced generic bank-effect claim with the specific centered-versus-offset canal geometry and directional force/yaw-moment mechanism in PNA III §13.3."
+      }
+    }
+  ]
+}

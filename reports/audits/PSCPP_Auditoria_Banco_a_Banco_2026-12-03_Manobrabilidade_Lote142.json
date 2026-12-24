@@ -1,0 +1,143 @@
+{
+  "schema": 1,
+  "prefix": "PSCPP_Auditoria_Banco_a_Banco",
+  "date": "2026-12-03",
+  "bank": "Manobrabilidade",
+  "batch": 142,
+  "status": "in_progress",
+  "baseline": {
+    "main_sha": "b3db0c3ddda46c7deb87ae239a0ef33f848c8341",
+    "canonical_path": "data/questions/manobrabilidade.json",
+    "canonical_blob_sha": "7d91a960b5901e1595e723d0382ddd3693616a62",
+    "canonical_records": 4089,
+    "catalog_path": "reports/bibliography-catalog.json",
+    "catalog_blob_sha": "2ac17757ee52cc2c9b36156f2b07f9692c5d3744",
+    "loader_path": "lib/question-restorations.js"
+  },
+  "branch": "audit/manobrabilidade-lote-139-track-reach-20261203",
+  "previous_batches": {
+    "139": [
+      "MAN-1036",
+      "MAN-1037",
+      "MAN-1038",
+      "MAN-1039",
+      "MAN-1040",
+      "MAN-1041",
+      "MAN-1042",
+      "MAN-1043",
+      "MAN-1044",
+      "MAN-1045",
+      "MAN-1046",
+      "MAN-1047",
+      "MAN-1048"
+    ],
+    "140": [
+      "MAN-1049",
+      "MAN-1050",
+      "MAN-1051"
+    ],
+    "141": [
+      "MAN-1052"
+    ]
+  },
+  "current_batch": {
+    "corrected": [
+      "MAN-1055",
+      "MAN-1056"
+    ],
+    "pending_source": [
+      "MAN-1053",
+      "MAN-1054"
+    ],
+    "evidence": {
+      "MAN-1055": {
+        "answer_before": "E",
+        "answer_after": "E",
+        "source": "Lewis (ed.), Principles of Naval Architecture, Vol. II, Second Revision, 1988",
+        "locator": "Chapter V, Section 1, §1.2 Types of Resistance, printed p.2; PDF p.12",
+        "library_file_id": "file_00000000ef94820e8f9ae0718efd9071",
+        "correction": "Reconstructed the stem/options around the primary definition of RT as the force required to tow the ship at the given speed in smooth water, with no towing-ship interference; clarified RT components and distinction from effective power.",
+        "taxonomy_before": "larsson-resistance::ch4",
+        "taxonomy_after": "pna-v2::ch5-s1",
+        "catalog": "pna-v2 / ch5-s1 present in reports/bibliography-catalog.json",
+        "answer_uniqueness": "E is the only option matching §1.2."
+      },
+      "MAN-1056": {
+        "answer_before": "A",
+        "answer_after": "A",
+        "source": "Lewis (ed.), Principles of Naval Architecture, Vol. II, Second Revision, 1988",
+        "locator": "Chapter V, Section 3, §3.3 Two-dimensional Frictional Resistance Formulations, printed pp.9–10; PDF pp.19–20",
+        "library_file_id": "file_00000000ef94820e8f9ae0718efd9071",
+        "correction": "Rebuilt the item around Reynolds number VL/ν and the distinct laminar/turbulent frictional formulations; removed generic port-manoeuvre framing.",
+        "taxonomy_before": "larsson-resistance::ch6",
+        "taxonomy_after": "pna-v2::ch5-s3",
+        "catalog": "pna-v2 / ch5-s3 present in reports/bibliography-catalog.json",
+        "answer_uniqueness": "A is the only option matching §3.3."
+      }
+    },
+    "bibliographic_metadata_correction": {
+      "file": "data/study/bibliography.js",
+      "changes": {
+        "pna-v2::ch5-s1": "printed pages 1–3 (was 11–12)",
+        "pna-v2::ch5-s3": "printed pages 8–16 (was 17–24)"
+      },
+      "basis": "Direct PDF page reads: Chapter V Section 1 begins at printed p.1; Section 2 begins at printed p.3; Section 3 starts at printed p.8; Section 4 begins at printed p.17."
+    }
+  },
+  "unresolved": [
+    {
+      "id": "MAN-1053",
+      "reason": "MSC.1/Circ.1228 Annex §§1, 3 and 4.2 do not substantiate the generic claim about loading-condition effects during a sea trial; locate a specific primary source and correct chapter/section before editing."
+    },
+    {
+      "id": "MAN-1054",
+      "reason": "The cited MSC.1/Circ.1228 sections do not directly support the broad statement about sea-state effects during a sea trial; locate the relevant PNA/IMO source and exact locator."
+    }
+  ],
+  "served_layer": {
+    "restoration": "data/question-restorations/manobrabilidade-fontes-lote-142.json",
+    "loader": "lib/question-restorations.js",
+    "integration": "manFontesLote142 imported and appended to auditedContentEdits.manobrabilidade",
+    "canonical_bank_modified": false,
+    "separate_simulado_pscpp_bank_modified": false
+  },
+  "pr": {
+    "number": 402,
+    "url": "https://github.com/noconvescomdavi/simulado-pscpp/pull/402",
+    "state": "open",
+    "merged": false
+  },
+  "tests": {
+    "previous_head": "211ead8dd7bc7cbe05b88a26bcc0e1da7296b079",
+    "audit_main_question_banks": "SUCCESS",
+    "full_question_bank_audit": "SUCCESS",
+    "ci": "FAILURE",
+    "failure": "ANV-0006 / Complete assertion stems and shared component regression; obtained hash 6851ac73729f9fba2729b6a493534e40acdc19a5f83ef9408943a46460cc811f vs expected 14b37be7dffcce990bed8f600c47de482e012ee7eb0e7d510d4a068326940454; same mismatch reproduced on main run 47036549408.",
+    "current_batch_head_tests": "Audit Main Question Banks SUCCESS (47154367558); Full Question Bank Audit SUCCESS (47154367205); CI FAILURE (47154367399), ANV-0006 same mismatch as prior main baseline",
+    "runtime_filters_http_smoke": "not yet homologated"
+  },
+  "deployment": {
+    "last_verified_preview": {
+      "id": "dpl_HtgLmPzfMC6eqDEkGisn66tJRTuD",
+      "sha": "211ead8dd7bc7cbe05b88a26bcc0e1da7296b079",
+      "state": "READY",
+      "url": "https://estibordo-pscpp-6gd26cs99-estibordo.vercel.app"
+    },
+    "production": {
+      "id": "dpl_HkzNv6SxobosrpxCDTcK6Y57fgfX",
+      "sha": "b3db0c3ddda46c7deb87ae239a0ef33f848c8341",
+      "state": "READY",
+      "url": "https://estibordo-pscpp.vercel.app"
+    },
+    "current_batch_preview": "dpl_CEgqnVD7j1yq8wzcWxJwKLPYEi6o — BUILDING, SHA 0f34d40070d93754d4637e8e2864084df56f1d83",
+    "production_contains_batch": false
+  },
+  "next_batch": "Wait for preview READY; investigate ANV-0006 mismatch reproduced on main without changing its assertion; complete runtime/filter/HTTP smoke validation. Resolve MAN-1053–MAN-1054 primary-source dependencies before continuing MAN-1057 onward. Do not start Navegação em Águas Restritas until Manobrabilidade is complete.",
+  "library_checkpoint": "attempt upload after creating local JSON; latest located prior checkpoint in Library is Lote 127; older large Lote 86 remains a detailed cumulative report.",
+  "safety": [
+    "No user data or learner history modified",
+    "No active/quarantine status changed",
+    "No canonical bank file modified",
+    "No separate Simulado PSCPP bank modified"
+  ]
+}

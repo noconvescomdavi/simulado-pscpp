@@ -1,0 +1,88 @@
+{
+  "checkpoint_prefix": "PSCPP_Auditoria_Banco_a_Banco",
+  "saved_at": "2026-12-03T21:33:47-03:00",
+  "bank": "Manobrabilidade",
+  "batch": 149,
+  "version_reconciliation": {
+    "main_sha": "b3db0c3ddda46c7deb87ae239a0ef33f848c8341",
+    "canonical_path": "data/questions/manobrabilidade.json",
+    "canonical_blob_sha": "7d91a960b5901e1595e723d0382ddd3693616a62",
+    "canonical_records": 4089,
+    "branch": "audit/manobrabilidade-lote-139-track-reach-20261203",
+    "prior_head": "fbc5ae9cc510701a2c6ac6875f14b9cfdd65ba28",
+    "restoration_path": "data/question-restorations/manobrabilidade-fontes-lote-149.json",
+    "loader_path": "lib/question-restorations.js",
+    "catalogue_path": "reports/bibliography-catalog.json",
+    "catalogue_entry": "pna-v3 / ch9-s12",
+    "pr": 402
+  },
+  "reviewed_this_run": {
+    "corrected": [
+      "MAN-1633"
+    ],
+    "pending": {
+      "MAN-1630": "Sobreposição conceitual com MAN-489; ainda sem diferenciação suficiente.",
+      "MAN-1631": "Fonte MSC.137(76) não sustenta a alegação sobre escoamento/efetividade do leme a ré; precisa fonte específica ou reformulação.",
+      "MAN-1635": "Águas rasas; exige revisão individual em PNA III §13.2.",
+      "MAN-1636": "Squat; exige revisão individual em PNA III §13.5.",
+      "MAN-1637": "Efeito de banco; exige revisão individual em PNA III §13.3."
+    },
+    "prior_branch_corrections": [
+      "MAN-1624",
+      "MAN-1625",
+      "MAN-1626",
+      "MAN-1627",
+      "MAN-1628",
+      "MAN-1629",
+      "MAN-1632",
+      "MAN-1634"
+    ]
+  },
+  "evidence_by_id": {
+    "MAN-1633": {
+      "previous_answer": "C",
+      "new_answer": "B",
+      "source": "Lewis, Principles of Naval Architecture, Second Revision, Volume III (1989)",
+      "locator": "Chapter IX, §12.2 Dynamic Behavior in Wind, printed p.269; PDF p.278/445",
+      "verified_text": "Effects of a given wind increase in direct ratio to above-water area, distance from center of lateral area to LCG, and aerodynamic drag coefficients.",
+      "distinct_from": "MAN-815, which tests the qualitative dependence of aerodynamic forces/moments on relative wind velocity, direction and exposed areas.",
+      "status": "CORRECTED_SOURCE_VERIFIED",
+      "source_file_id": "file_00000000cc94820e96e089a66666040b",
+      "catalogue": "pna-v3::ch9-s12"
+    }
+  },
+  "implementation": {
+    "restoration_commit": "34737283fc0b611cd57c238e9344fce09d571505",
+    "loader_commit": "62a93507d3a64fb2ebcbc12706783f220356e7d9",
+    "canonical_bank_modified": false,
+    "student_data_modified": false,
+    "history_or_activity_state_modified": false,
+    "separate_simulado_pscpp_bank_modified": false,
+    "quarantined_items_reactivated": false
+  },
+  "tests": {
+    "source_review": "MAN-1633 cotejada diretamente com PNA III §12.2, PDF p.278, página impressa 269.",
+    "static_validation": "Aguardar GitHub Actions no novo HEAD após checkpoint.",
+    "previous_ci_failure": "ANV-0006 / test:notebook-complete-stems; nesta execução, job validate falhou na etapa 15 no SHA fbc5ae9; não atribuir ao lote 149 sem comparar novo run com main.",
+    "runtime_filters_http_smoke": "PENDENTES"
+  },
+  "deployment": {
+    "previous_head_fbc5ae9": "READY preview (dpl_3ZTwQiuEKfFzKNmKQS3RntCxXzXM)",
+    "production_sha": "b3db0c3ddda46c7deb87ae239a0ef33f848c8341",
+    "production_contains_pr402": false,
+    "new_head_deployment": "PENDING"
+  },
+  "library": {
+    "latest_matching_checkpoint_found": "PSCPP_Auditoria_Banco_a_Banco_2026-11-27_Manobrabilidade_Lote95.json",
+    "latest_general_consolidated_checkpoint": "PSCPP_160_checkpoint_consolidado_043_r104.json",
+    "note": "O checkpoint Lote148 existia na branch/PR, não foi encontrado na Biblioteca. O contexto de progresso mais recente recuperado fora da Biblioteca registrava 1.832/4.577 questões de Manobrabilidade revisadas no PR #392; essa fotografia não substitui reconciliação do estado atual."
+  },
+  "next_batch": [
+    "Reconciliar o novo HEAD e os checks do lote 149.",
+    "Revisar MAN-1630 para eliminar sobreposição com MAN-489.",
+    "Resolver MAN-1631 com fonte específica.",
+    "Revisar MAN-1635–MAN-1637 individualmente com PNA III §§13.2, 13.5 e 13.3.",
+    "Continuar Manobrabilidade; não iniciar Navegação em Águas Restritas."
+  ],
+  "completion": false
+}

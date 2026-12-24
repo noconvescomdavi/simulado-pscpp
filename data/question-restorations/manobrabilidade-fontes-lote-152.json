@@ -1,0 +1,69 @@
+{
+  "schema_version": "1.0",
+  "bank": "manobrabilidade",
+  "audit_batch": 152,
+  "source": "Lewis (ed.), Principles of Naval Architecture, Second Revision, Volume III, 1989, Chapter IX §13.4",
+  "questions": [
+    {
+      "id": "MAN-1638",
+      "question": "Durante o encontro ou a ultrapassagem próxima de dois navios, quais variáveis determinam as forças e os momentos hidrodinâmicos de interação descritos por Lewis?",
+      "options": [
+        {
+          "key": "A",
+          "text": "Somente a distância transversal entre os navios, independentemente da posição longitudinal e dos ângulos de guinada."
+        },
+        {
+          "key": "B",
+          "text": "Apenas a velocidade do navio maior, pois o navio menor não sofre forças de interação."
+        },
+        {
+          "key": "C",
+          "text": "A separação longitudinal e transversal, os ângulos de guinada e os tamanhos relativos dos navios."
+        },
+        {
+          "key": "D",
+          "text": "Exclusivamente a profundidade da água, sem influência da posição relativa dos navios."
+        },
+        {
+          "key": "E",
+          "text": "Somente a distância entre as proas, sem relação com as dimensões dos cascos."
+        }
+      ],
+      "correct_answer": "C",
+      "explanation": "Lewis distingue a interação com uma fronteira de canal da interação entre dois navios. Para a fronteira longa e de seção constante, as forças podem ser tratadas principalmente como função da distância transversal e do ângulo de guinada. Na interação navio-navio, acrescenta-se a separação longitudinal entre as embarcações, além da separação lateral, dos ângulos de guinada e dos tamanhos relativos. A alternativa A omite variáveis explicitamente incluídas; B e D restringem indevidamente a interação; E reduz a geometria relativa a uma única distância. O §13.4 aplica o fenômeno a encontros, ultrapassagens, manobras anticolisão e passagem junto a navio fundeado.",
+      "source": {
+        "author": "LEWIS, Edward V. (ed.)",
+        "title": "Principles of Naval Architecture, Second Revision, Volume III",
+        "edition": "Second Revision (third edition), first printing November 1989",
+        "locator": "Chapter IX — Controllability, §13.4 Interaction Between Two Vessels, printed pp. 287–289 (PDF pp. 296–298)"
+      },
+      "taxonomy": {
+        "subject_id": "I",
+        "subject_slug": "manobrabilidade",
+        "bibliography_id": "pna-v3",
+        "chapter_id": "pna-v3::ch9-s13",
+        "topic_id": "I-pna-v3-ch9-s13-5-44-interacao-navio-navio",
+        "subtopic_id": null
+      },
+      "tags": [
+        "Efeitos ambientais, águas rasas e interações",
+        "Interação navio-navio",
+        "interação navio-navio",
+        "manobrabilidade",
+        "pna-v3",
+        "pna-v3::ch9-s13",
+        "interacao-navio-navio"
+      ],
+      "provenance": {
+        "method": "individual-source-audit",
+        "audit_batch": 152,
+        "reviewed_on": "2026-12-04",
+        "derived_from_question_ids": [
+          "MAN-555",
+          "MAN-1638"
+        ],
+        "rewrite_reason": "Replaced artificial generic stem and vague distractors with the variables explicitly distinguished in PNA III §13.4; corrected source locator from the broad Section 13 reference to the specific two-vessel interaction subsection."
+      }
+    }
+  ]
+}

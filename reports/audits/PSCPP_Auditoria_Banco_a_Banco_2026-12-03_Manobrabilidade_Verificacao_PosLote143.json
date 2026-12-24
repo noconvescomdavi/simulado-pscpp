@@ -1,0 +1,33 @@
+{
+  "prefixo":"PSCPP_Auditoria_Banco_a_Banco",
+  "data":"2026-12-03",
+  "rodada":"continuidade apos lote 143; revisao individual MAN-1628 a MAN-1637",
+  "banco_ativo":"Manobrabilidade",
+  "repository":"noconvescomdavi/simulado-pscpp",
+  "main_sha":"b3db0c3ddda46c7deb87ae239a0ef33f848c8341",
+  "branch":"audit/manobrabilidade-lote-139-track-reach-20261203",
+  "audited_code_head":"7e7b0bdf082781eb385afec283fe3526241e1319",
+  "pr":{"number":402,"state":"open","merged":false,"mergeable":true},
+  "canonical_bank":{"path":"data/questions/manobrabilidade.json","blob_sha":"7d91a960b5901e1595e723d0382ddd3693616a62","records":4089,"unchanged":true},
+  "loader":{"path":"lib/question-restorations.js","blob_sha":"7d685b321b540e150a06de1c47c2340f697e75e7","imports_lot_143":true},
+  "lot_143":{"path":"data/question-restorations/manobrabilidade-fontes-lote-143.json","blob_sha":"3a2656026e883bf15145f00d8c20b06bd7595dc8","ids":["MAN-1624","MAN-1625","MAN-1626","MAN-1627"],"answers_preserved":["D","E","A","B"],"status":"reformulated; six local duplicate candidate pairs differentiated; global scan pending"},
+  "batch_144":{"ids":["MAN-1628","MAN-1629","MAN-1630","MAN-1631","MAN-1632","MAN-1633","MAN-1634","MAN-1635","MAN-1636","MAN-1637"],"status":"read individually; source mapping partial; not homologated; no edits","findings":{
+    "MAN-1628":"Malformed boilerplate; PNA III Ch IX §4.1, printed pp.199-201; reconstruct around controls-fixed/course stability indexes.",
+    "MAN-1629":"Malformed boilerplate; PNA III Ch IX §4.3, printed pp.202-203; spiral trial and steady yaw rate vs rudder angle.",
+    "MAN-1630":"Composite four assertions; broad Annex citation insufficient; each statement needs exact sublocator and duplicate review.",
+    "MAN-1631":"Astern motion; PNA III Ch IX §10.1, printed p.251; stem malformed and claim too broad.",
+    "MAN-1632":"IMO criteria; MSC.137(76) Annex 6 §§5.2-5.3; exact trial-condition context required.",
+    "MAN-1633":"Wind forces/moments; PNA III Ch IX §12.2, printed pp.268-271; stem and distractors need validation.",
+    "MAN-1634":"Current; PNA III Ch IX §12.3, printed p.272; answer D overstates uniform-current effect; distinguish through-water from over-ground motion.",
+    "MAN-1635":"Shallow water; PNA III Ch IX §13.2, printed pp.278-282; stem malformed and explanation broad.",
+    "MAN-1636":"Squat; PNA III Ch IX §13.5, printed pp.290 onward; answer A broadly correct but needs exact conditions.",
+    "MAN-1637":"Bank effect; PNA III Ch IX §13.3; stem/distractors need reconstruction and precise locator."
+  },"source":"Lewis (ed.), Principles of Naval Architecture, Volume III, Second Revision (1988/1989 printing), Library PDF; sections read directly. Related evidence map PSCPP_BLOCO_081_FRAGMENTACAO_PNAIII_5_ITENS_20261026_PROPOSTAS.json"},
+  "workflows":{"head":"7e7b0bdf082781eb385afec283fe3526241e1319","audit_main":{"run":47186979455,"result":"success"},"full_audit":{"run":47186979680,"result":"success"},"ci":{"run":47186979473,"result":"failure","cause":"ANV-0006 test:notebook-complete-stems; obtained 6851ac73729f9fba2729b6a493534e40acdc19a5f83ef9408943a46460cc811f vs expected 14b37be7dffcce990bed8f600c47de482e012ee7eb0e7d510d4a068326940454"},"build_runtime_filters_http_smoke":"not homologated"},
+  "vercel":{"preview_id":"dpl_G5D2qiRPeADpJT2o4AuJREayLnGL","preview_sha":"7e7b0bdf082781eb385afec283fe3526241e1319","preview_state":"READY","preview_url":"https://estibordo-pscpp-gi1hzc1ka-estibordo.vercel.app","production_id":"dpl_HkzNv6SxobosrpxCDTcK6Y57fgfX","production_sha":"b3db0c3ddda46c7deb87ae239a0ef33f848c8341","production_state":"READY; PR corrections not published"},
+  "library":{"latest_found":"PSCPP_Auditoria_Banco_a_Banco_2026-12-01_Manobrabilidade_Lote130.json","upload_attempt":"library_storage_limit_exceeded"},
+  "safeguards":{"canonical_bank_unchanged":true,"user_data_unchanged":true,"student_history_unchanged":true,"activity_states_unchanged":true,"separate_simulado_bank_unchanged":true,"quarantine_reactivated":false},
+  "next_batch":"Correct and verify MAN-1628–MAN-1637 individually against exact source passages and answer uniqueness; then MAN-1638 onward. Do not merge until CI and runtime/filter/HTTP validation gates pass.",
+  "queue_complete":false,
+  "pause_automation":false
+}

@@ -1,0 +1,35 @@
+{
+  "schema": 1,
+  "data": "2026-12-03",
+  "timezone": "America/Sao_Paulo",
+  "prefixo": "PSCPP_Auditoria_Banco_a_Banco",
+  "banco": "Manobrabilidade",
+  "lote": 150,
+  "base_main_sha": "b3db0c3ddda46c7deb87ae239a0ef33f848c8341",
+  "pr": {"number":402,"state":"open","head_sha":"9799502e808ad5f0a52ef3a1bd6f16b13919b8f0","mergeable":true,"merged":false,"url":"https://github.com/noconvescomdavi/simulado-pscpp/pull/402"},
+  "canonical": {"path":"data/questions/manobrabilidade.json","blob_sha":"7d91a960b5901e1595e723d0382ddd3693616a62","records":4089,"modified":false},
+  "served_layer": {"loader":"lib/question-restorations.js","branch_blob_sha":"1bc3eb0e4786249d4c8c72944147bb0ffe776b5a","catalog":"reports/bibliography-catalog.json","main_catalog_blob_sha":"2ac17757ee52cc2c9b36156f2b07f9692c5d3744","imports_lots":[145,147,148,149]},
+  "review": {
+    "MAN-1630":{"status":"pending_semantic_deduplication","canonical_answer":"E","finding":"Four propositions materially overlap MAN-489 (advance, tactical diameter, zig-zag, overshoot); MAN-489 likewise marks all four true. Uniqueness not certified. No activity or quarantine state changed.","next":"Full-bank semantic comparison and distinct learning objective or documented duplicate disposition."},
+    "MAN-1631":{"status":"pending_primary_source","canonical_answer":"A","finding":"Cited MSC.137(76) Annex 6 §§1–6 does not support the broad claim about altered astern flow and reduced rudder effectiveness. PNA III Chapter IX §10.1 supports backing/backing-propeller definitions but not the full claim; overlap with MAN-1037.","next":"Locate precise primary support or narrow the item to the sourced definition and differentiate MAN-1037."}
+  },
+  "verified_prior_items": {
+    "MAN-1628":"lot 145, answer C, PNA III IX §3.1 pp.195–196",
+    "MAN-1629":"lot 145, answer D, PNA III IX §4.3 pp.202–203",
+    "MAN-1632":"lot 148, answer C, IMO MSC.137(76) Annex 6 §5.2.1–5.2.4 p.4",
+    "MAN-1633":"lot 149, answer B, PNA III IX §12.2 p.269"
+  },
+  "new_corrections_this_run": [],
+  "tests": {
+    "head_sha":"9799502e808ad5f0a52ef3a1bd6f16b13919b8f0",
+    "audit_main_question_banks":{"run":47237711095,"result":"success"},
+    "full_question_bank_audit":{"run":47237711139,"result":"success"},
+    "ci":{"run":47237711146,"result":"failure","step":"Complete assertion stems and shared component regression","test":"ANV-0006 / test:notebook-complete-stems","actual":"6851ac73729f9fba2729b6a493534e40acdc19a5f83ef9408943a46460cc811f","expected":"14b37be7dffcce990bed8f600c47de482e012ee7eb0e7d510d4a068326940454","downstream":"build/runtime/filters/http smoke skipped"}
+  },
+  "vercel": {
+    "preview":{"id":"dpl_FXtqye1nC5pC1NKn7xMKk1gaGa6W","state":"READY","sha":"9799502e808ad5f0a52ef3a1bd6f16b13919b8f0","url":"https://estibordo-pscpp-8hbz7jnp1-estibordo.vercel.app"},
+    "production":{"id":"dpl_HkzNv6SxobosrpxCDTcK6Y57fgfX","state":"READY","sha":"b3db0c3ddda46c7deb87ae239a0ef33f848c8341","contains_pr_402_changes":false}
+  },
+  "safety":{"canonical_bank_modified":false,"user_data_modified":false,"history_modified":false,"activity_states_modified":false,"separate_simulado_pscpp_bank_modified":false,"quarantined_questions_reactivated":false},
+  "next_batch":["MAN-1635","MAN-1636","MAN-1637"]
+}

@@ -1,0 +1,72 @@
+{
+  "schema_version": "1.0",
+  "bank": "manobrabilidade",
+  "audit_batch": 154,
+  "source": "LEWIS, Edward V. (ed.), Principles of Naval Architecture, Second Revision, Volume III, Chapter IX §13.5, printed p.290, Fig.120 (PDF p.299); first printing November 1989.",
+  "questions": [
+    {
+      "id": "MAN-1640",
+      "question": "Segundo Lewis, qual é a relação entre a folga sob a quilha e os limites de velocidade apresentados para a navegação em canais?",
+      "options": [
+        {
+          "key": "A",
+          "text": "A folga sob a quilha é uma distância entre o convés e a superfície da água; por isso, os limites de velocidade dependem apenas da altura das ondas."
+        },
+        {
+          "key": "B",
+          "text": "A folga sob a quilha permanece constante durante a navegação, pois sinkage e trim se compensam em qualquer condição de velocidade."
+        },
+        {
+          "key": "C",
+          "text": "Os limites de velocidade em canais são definidos exclusivamente pela estabilidade direcional, sem relação com o afastamento do casco em relação ao fundo."
+        },
+        {
+          "key": "D",
+          "text": "O squat corresponde somente à rotação de proa para cima e, por isso, pode ser avaliado sem considerar o deslocamento vertical do navio."
+        },
+        {
+          "key": "E",
+          "text": "É necessário manter folga suficiente para evitar contato com o fundo; as curvas de limite de velocidade em canais relacionam a velocidade permitida à condição de afastamento do fundo, considerando os efeitos de sinkage e trim que compõem o squat."
+        }
+      ],
+      "correct_answer": "E",
+      "explanation": "A alternativa E é a única compatível com o trecho. Lewis identifica a folga suficiente em relação ao fundo como requisito crucial para a operação em canal e apresenta, na Fig. 120, contornos de velocidade limitada para permitir que o navio mantenha afastamento do fundo. O §13.5 distingue sinkage (deslocamento vertical descendente do centro de gravidade), trim positivo (rotação de proa para cima) e squat (movimento resultante de sinkage e rotação). Portanto, squat não é sinônimo de folga sob a quilha: é um dos fenômenos que afetam a posição vertical do navio e a folga disponível. A confunde referências geométricas; B presume compensação universal não afirmada; C elimina a relação expressa com o fundo; D reduz indevidamente squat a trim.",
+      "source": {
+        "author": "LEWIS, Edward V. (ed.)",
+        "title": "Principles of Naval Architecture, Second Revision, Volume III",
+        "edition": "Second Revision (third edition), first printing November 1989",
+        "locator": "Chapter IX — Controllability, §13.5 Sinkage and Trim, printed p.290, Fig.120 (PDF p.299)"
+      },
+      "taxonomy": {
+        "subject_id": "I",
+        "subject_slug": "manobrabilidade",
+        "bibliography_id": "pna-v3",
+        "chapter_id": "pna-v3::ch9-s13",
+        "topic_id": "I-pna-v3-ch9-s13-5-46-folga-sob-a-quilha",
+        "subtopic_id": null
+      },
+      "tags": [
+        "Efeitos ambientais, águas rasas e interações",
+        "Folga sob a quilha",
+        "folga sob a quilha",
+        "manobrabilidade",
+        "pna-v3",
+        "pna-v3::ch9-s13",
+        "squat",
+        "sinkage",
+        "trim"
+      ],
+      "provenance": {
+        "method": "individual-source-audit",
+        "audit_batch": 154,
+        "reviewed_on": "2026-12-04",
+        "derived_from_question_ids": [
+          "MAN-1640",
+          "MAN-1636",
+          "MAN-397"
+        ],
+        "rewrite_reason": "Substituiu enunciado artificial e alternativas vagas por relação operacional específica entre folga disponível, limites de velocidade em canais e movimentos verticais; distingue FAQ/clearance de squat, sinkage e trim, sem repetir a definição isolada já cobrada em MAN-1636."
+      }
+    }
+  ]
+}

@@ -1,0 +1,82 @@
+{
+  "schema": 1,
+  "prefix": "PSCPP_Auditoria_Banco_a_Banco",
+  "date": "2026-12-04",
+  "bank": "Manobrabilidade",
+  "batch": 153,
+  "status": "CORRECAO_INDIVIDUAL_IMPLEMENTADA_VALIDACAO_PENDENTE",
+  "reconciliation": {
+    "repository": "noconvescomdavi/simulado-pscpp",
+    "main_sha": "b3db0c3ddda46c7deb87ae239a0ef33f848c8341",
+    "canonical_path": "data/questions/manobrabilidade.json",
+    "canonical_blob_sha": "7d91a960b5901e1595e723d0382ddd3693616a62",
+    "canonical_records": 4089,
+    "branch": "audit/manobrabilidade-lote-139-track-reach-20261203",
+    "head_sha": "a0321c29b1a3f87e232875113d8480d10aea896b",
+    "loader_path": "lib/question-restorations.js",
+    "loader_blob_sha": "b89946a9ffba5b10c6ec26144cc5a2e32b2308db",
+    "restoration_path": "data/question-restorations/manobrabilidade-fontes-lote-153.json",
+    "restoration_blob_sha": "590c6be4cedab39a70b68b87608fc36985e97eb0"
+  },
+  "reviewed_this_batch": {
+    "MAN_1639": {
+      "status": "corrected_pending_runtime_and_ci",
+      "previous_answer": "D",
+      "new_answer": "D",
+      "id_preserved": true,
+      "module_topic_and_activity_state_preserved": true,
+      "defect": "Enunciado genérico; explicação sem distinção física verificável.",
+      "correction": "Navio simétrico no centro de canal simétrico: força lateral e momento nulos por simetria, mas equilíbrio posicional instável com controles fixos; trajetória exige controle.",
+      "source": {
+        "title": "Lewis, Principles of Naval Architecture, Volume III, Second Revision (1989)",
+        "locator": "Chapter IX §13.3, printed p.283 (PDF p.292), continuation p.284 (PDF p.293)",
+        "library_file_id": "file_00000000cc94820e96e089a66666040b"
+      },
+      "uniqueness": "D é a única alternativa que reúne simetria instantânea e instabilidade posicional.",
+      "duplicate_check": "Diferenciada de MAN-1637, que trata do navio fora do centro do canal."
+    }
+  },
+  "pending": {
+    "MAN_1630": "sobreposição com MAN-489",
+    "MAN_1631": "fonte não sustenta afirmação ampla sobre efetividade do leme a ré",
+    "MAN_1640": "próxima revisão individual",
+    "MAN_1641": "não revisada"
+  },
+  "implementation": {
+    "restoration_commit": "27ed51e5cdb057ac45480bde99cd1fc6b86ca759",
+    "loader_commit": "a0321c29b1a3f87e232875113d8480d10aea896b",
+    "loader_import_and_map": "confirmados por leitura de volta"
+  },
+  "tests": {
+    "static": "JSON, cinco alternativas, gabarito, localizador e loader conferidos por leitura de volta",
+    "github_actions": "nenhuma execução retornada para a alteração do loader no momento do checkpoint",
+    "runtime_filters_http": "pendentes",
+    "baseline": "ANV-0006 previamente reproduzido na main; reavaliar no SHA atual"
+  },
+  "pull_request": {
+    "number": 402,
+    "url": "https://github.com/noconvescomdavi/simulado-pscpp/pull/402",
+    "state": "open",
+    "merge": "não realizado"
+  },
+  "deployment": {
+    "project": "estibordo/estibordo-pscpp",
+    "restoration": {
+      "id": "dpl_GW1prTaiKEqozBAuzCPE2WPHNss8",
+      "state": "BUILDING",
+      "sha": "27ed51e5cdb057ac45480bde99cd1fc6b86ca759"
+    },
+    "loader": {
+      "id": "dpl_Hz6ZdCdzfFkm5vz9yoBuoXPHa4pE",
+      "state": "QUEUED",
+      "sha": "a0321c29b1a3f87e232875113d8480d10aea896b"
+    },
+    "production": "READY apenas para main b3db0c3d; sem PR #402"
+  },
+  "next_batch": [
+    "MAN-1640: revisar folga sob a quilha, confinamento vertical e squat com PNA §§13.3 e 13.5",
+    "resolver MAN-1630/MAN-489",
+    "resolver dependência de MAN-1631",
+    "continuar Manobrabilidade"
+  ]
+}

@@ -1,0 +1,2010 @@
+{
+  "audit": {
+    "batch": "Manobrabilidade lote 139",
+    "audit_id": "PSCPP-MAN-139",
+    "reviewed_on": "2026-12-03",
+    "baseline_main_sha": "b3db0c3ddda46c7deb87ae239a0ef33f848c8341",
+    "canonical_bank_path": "data/questions/manobrabilidade.json",
+    "canonical_bank_blob_sha": "7d91a960b5901e1595e723d0382ddd3693616a62",
+    "restoration_loader_path": "lib/question-restorations.js",
+    "source_files": [
+      {
+        "title": "Standards for Ship Manoeuvrability",
+        "edition": "IMO Resolution MSC.137(76), adopted 4 December 2002",
+        "url": "https://wwwcdn.imo.org/localresources/en/KnowledgeCentre/IndexofIMOResolutions/MSCResolutions/MSC.137%2876%29.pdf",
+        "checked_locators": [
+          "Annex 6, p. 4, §§4.2.10–4.2.11"
+        ]
+      },
+      {
+        "title": "Principles of Naval Architecture, Volume III",
+        "edition": "Second Revision (third edition), first printing November 1989",
+        "google_drive_id": "1Za6N1Cbbo6v_ZZ-g1UxFWQ82SLsMrOjp",
+        "library_file_id": "file_00000000cc94820e96e089a66666040b",
+        "checked_locators": [
+          "Chapter IX, Section 10, §10.1 Introduction, printed p.260"
+        ]
+      },
+      {
+        "title": "Principles of Naval Architecture, Volume III",
+        "edition": "Second Revision (third edition), first printing November 1989",
+        "google_drive_id": "1Za6N1Cbbo6v_ZZ-g1UxFWQ82SLsMrOjp",
+        "library_file_id": "file_00000000cc94820e96e089a66666040b",
+        "checked_locators": [
+          "Chapter IX, §12.3 Current Effects, printed p.272 (PDF p.281)",
+          "Title/copyright page: Second Revision (third edition), copyright 1989; first printing November 1989"
+        ]
+      }
+    ],
+    "records": [
+      {
+        "id": "MAN-1036",
+        "answer_before": "A",
+        "answer_after": "A",
+        "prior_served_layer": "canonical",
+        "served_layer_after": "data/question-restorations/manobrabilidade-fontes-lote-139.json",
+        "primary_locator": "Annex 6, p. 4, §§4.2.10–4.2.11",
+        "result": "reviewed-and-corrected",
+        "source_evidence": "§4.2.10 defines the test interval; §4.2.11 defines track reach along the path of the midship point."
+      },
+      {
+        "id": "MAN-1037",
+        "answer_before": "B",
+        "answer_after": "B",
+        "prior_served_layer": "canonical",
+        "served_layer_after": "data/question-restorations/manobrabilidade-fontes-lote-139.json",
+        "primary_locator": "PNA III, Chapter IX, Section 10, §10.1 Introduction, printed p.260",
+        "result": "reviewed-and-corrected",
+        "source_evidence": "§10.1 defines backing as accelerating from rest to a specified astern speed or distance, and backing propeller as blades at negative angle of attack producing astern thrust.",
+        "correction": "Reconstructed the stem and all five options around the exact definitions; replaced the unsupported broad flow/government assertion. Gabarito B preserved.",
+        "fields_reviewed": [
+          "enunciado",
+          "alternativas A–E",
+          "gabarito",
+          "justificativa",
+          "obra",
+          "edição",
+          "capítulo",
+          "seção",
+          "página",
+          "taxonomia",
+          "módulo",
+          "topic_code",
+          "camada servida",
+          "catálogo",
+          "resposta única",
+          "estado de atividade"
+        ]
+      },
+      {
+        "id": "MAN-1038",
+        "answer_before": "C",
+        "answer_after": "C",
+        "prior_served_layer": "canonical",
+        "served_layer_after": "data/question-restorations/manobrabilidade-fontes-lote-139.json",
+        "primary_locator": "Annex 6, §§5.1–5.2, printed p.4",
+        "result": "reviewed-and-corrected",
+        "source_evidence": "§5.2 specifies both trial directions, deep unrestricted water, calm environment, full load at summer load line draught, even keel and steady approach at test speed; §5.1 governs manoeuvring aids.",
+        "correction": "Replaced generic stem/options/explanation with an item testing the exact standard trial conditions; answer C preserved.",
+        "fields_reviewed": [
+          "enunciado",
+          "alternativas A–E",
+          "gabarito",
+          "justificativa",
+          "obra",
+          "edição",
+          "capítulo",
+          "seção",
+          "página",
+          "taxonomia",
+          "módulo",
+          "topic_code",
+          "camada servida",
+          "catálogo",
+          "resposta única",
+          "estado de atividade"
+        ]
+      },
+      {
+        "id": "MAN-1039",
+        "answer_before": "D",
+        "answer_after": "D",
+        "prior_served_layer": "canonical",
+        "served_layer_after": "data/question-restorations/manobrabilidade-fontes-lote-139.json",
+        "primary_locator": "PNA III, Chapter IX, §12.2 Dynamic Behavior in Wind, printed pp. 268–271",
+        "result": "reviewed-and-corrected",
+        "source_evidence": "Wind force/moment dependencies are stated in §12.2; equations (107)–(109) use relative wind velocity components and projected aerodynamic areas, while the text identifies above-water area, center-of-lateral-area arm to LCG and drag coefficients.",
+        "correction": "Rebuilt the item around the specific dependencies of aerodynamic surge/sway force and yawing moment; answer D preserved.",
+        "fields_reviewed": [
+          "enunciado",
+          "alternativas A–E",
+          "gabarito",
+          "justificativa",
+          "obra",
+          "edição",
+          "capítulo",
+          "seção",
+          "página",
+          "taxonomia",
+          "módulo",
+          "topic_code",
+          "camada servida",
+          "catálogo",
+          "resposta única",
+          "estado de atividade"
+        ]
+      },
+      {
+        "id": "MAN-1040",
+        "answer_before": "E",
+        "answer_after": "E",
+        "prior_served_layer": "canonical",
+        "served_layer_after": "data/question-restorations/manobrabilidade-fontes-lote-139.json",
+        "primary_locator": "Chapter IX — Controllability, §12.3 Current Effects, printed p.272 (PDF p.281)",
+        "result": "reviewed-and-corrected",
+        "source_evidence": "§12.3 specifies relative ship-water velocity; modest nearly constant local open-ocean currents generally pose no controllability problem, while significant nonuniform current in restricted waters can reduce through-water speed and available rudder/hull forces.",
+        "correction": "Rebuilt stem and all five alternatives around §12.3; replaced generic explanation with explicit treatment of relative velocity, open-ocean versus restricted-water current, and distractor analysis. Preserved answer E, ID, module, topic_code, taxonomy and activity state.",
+        "fields_reviewed": [
+          "enunciado",
+          "alternativas A–E",
+          "gabarito",
+          "justificativa",
+          "obra",
+          "edição",
+          "capítulo",
+          "seção",
+          "página impressa",
+          "página PDF",
+          "taxonomia",
+          "módulo",
+          "topic_code",
+          "camada servida",
+          "catálogo",
+          "resposta única",
+          "estado de atividade"
+        ]
+      },
+      {
+        "id": "MAN-1041",
+        "answer_before": "A",
+        "answer_after": "A",
+        "prior_served_layer": "canonical",
+        "served_layer_after": "data/question-restorations/manobrabilidade-fontes-lote-139.json",
+        "primary_locator": "A faixa de 90–95% e aumento de 5–10% corresponde a profundidade de 2,5 calados, não a 1,25. As demais opções contradizem os resultados ou universalizam um valor condicionado.",
+        "result": "reviewed-and-corrected",
+        "source_evidence": "PNA III §13.2: at depth 1.25 times draft, shallow-water turning rate is generally 50–60% of deep-water value, corresponding to roughly 60–100% increase in turning diameter.",
+        "fields_reviewed": [
+          "enunciado",
+          "alternativas A–E",
+          "gabarito",
+          "justificativa",
+          "obra",
+          "edição",
+          "capítulo",
+          "seção",
+          "página",
+          "taxonomia",
+          "módulo",
+          "topic_code",
+          "camada servida",
+          "catálogo",
+          "resposta única",
+          "estado de atividade"
+        ]
+      },
+      {
+        "id": "MAN-1042",
+        "answer_before": "B",
+        "answer_after": "B",
+        "prior_served_layer": "canonical",
+        "served_layer_after": "data/question-restorations/manobrabilidade-fontes-lote-139.json",
+        "primary_locator": "O texto define squat como resultante de sinkage e trim; ressalta que o trim pode ser negativo em certas condições. A, C, D e E confundem o mecanismo ou sua direção.",
+        "result": "reviewed-and-corrected",
+        "source_evidence": "PNA III §13.5: sinkage is downward vertical displacement of the ship's centre of gravity; positive trim is bow-up rotation; squat is the resultant movement due to sinkage and trim. Trim may be negative in some low-speed shallow-water conditions.",
+        "fields_reviewed": [
+          "enunciado",
+          "alternativas A–E",
+          "gabarito",
+          "justificativa",
+          "obra",
+          "edição",
+          "capítulo",
+          "seção",
+          "página",
+          "taxonomia",
+          "módulo",
+          "topic_code",
+          "camada servida",
+          "catálogo",
+          "resposta única",
+          "estado de atividade"
+        ]
+      },
+      {
+        "id": "MAN-1043",
+        "answer_before": "C",
+        "answer_after": "C",
+        "prior_served_layer": "canonical",
+        "served_layer_after": "data/question-restorations/manobrabilidade-fontes-lote-139.json",
+        "primary_locator": "A inverte os sentidos; B só descreve a condição ideal simétrica central; D e E omitem os efeitos laterais e a dependência da posição.",
+        "result": "reviewed-and-corrected",
+        "source_evidence": "PNA III §13.3: increased flow velocity in the gap between hull and near wall draws the ship toward that wall and produces a yawing moment tending to swing the bow toward the far wall.",
+        "fields_reviewed": [
+          "enunciado",
+          "alternativas A–E",
+          "gabarito",
+          "justificativa",
+          "obra",
+          "edição",
+          "capítulo",
+          "seção",
+          "página",
+          "taxonomia",
+          "módulo",
+          "topic_code",
+          "camada servida",
+          "catálogo",
+          "resposta única",
+          "estado de atividade"
+        ]
+      },
+      {
+        "id": "MAN-1044",
+        "answer_before": "D",
+        "answer_after": "D",
+        "prior_served_layer": "canonical",
+        "served_layer_after": "data/question-restorations/manobrabilidade-fontes-lote-139.json",
+        "primary_locator": "A e B omitem variáveis indicadas; C atribui a origem da interação aos propulsores; E ignora a geometria relativa.",
+        "result": "reviewed-and-corrected",
+        "source_evidence": "PNA III §13.4: ship-to-ship interaction forces depend on longitudinal separation x0, lateral separation y0, yaw angles and relative vessel sizes.",
+        "fields_reviewed": [
+          "enunciado",
+          "alternativas A–E",
+          "gabarito",
+          "justificativa",
+          "obra",
+          "edição",
+          "capítulo",
+          "seção",
+          "página",
+          "taxonomia",
+          "módulo",
+          "topic_code",
+          "camada servida",
+          "catálogo",
+          "resposta única",
+          "estado de atividade"
+        ]
+      },
+      {
+        "id": "MAN-1045",
+        "answer_before": "E",
+        "answer_after": "E",
+        "prior_served_layer": "canonical",
+        "served_layer_after": "data/question-restorations/manobrabilidade-fontes-lote-139.json",
+        "primary_locator": "A descreve incorretamente o caso central; B inverte o efeito do deslocamento; C e D negam a influência do confinamento.",
+        "result": "reviewed-and-corrected",
+        "source_evidence": "PNA III §13.3: centered motion in a symmetric canal produces symmetric flow and no side force/yaw moment; an off-center position breaks symmetry and creates position-sensitive forces and moments.",
+        "fields_reviewed": [
+          "enunciado",
+          "alternativas A–E",
+          "gabarito",
+          "justificativa",
+          "obra",
+          "edição",
+          "capítulo",
+          "seção",
+          "página",
+          "taxonomia",
+          "módulo",
+          "topic_code",
+          "camada servida",
+          "catálogo",
+          "resposta única",
+          "estado de atividade"
+        ]
+      },
+      {
+        "id": "MAN-1046",
+        "answer_before": "A",
+        "answer_after": "A",
+        "prior_served_layer": "canonical",
+        "served_layer_after": "data/question-restorations/manobrabilidade-fontes-lote-139.json",
+        "primary_locator": "C é incorreta porque o trim pode ser negativo; B e E negam o caráter dinâmico; D confunde folga sob a quilha com borda-livre.",
+        "result": "reviewed-and-corrected",
+        "source_evidence": "PNA III §13.5 defines squat as resultant sinkage and trim and states sufficient bottom clearance is crucial; it discusses limiting canal speed to enable bottom clearance.",
+        "fields_reviewed": [
+          "enunciado",
+          "alternativas A–E",
+          "gabarito",
+          "justificativa",
+          "obra",
+          "edição",
+          "capítulo",
+          "seção",
+          "página",
+          "taxonomia",
+          "módulo",
+          "topic_code",
+          "camada servida",
+          "catálogo",
+          "resposta única",
+          "estado de atividade"
+        ]
+      },
+      {
+        "id": "MAN-1047",
+        "answer_before": "B",
+        "answer_after": "B",
+        "prior_served_layer": "canonical",
+        "served_layer_after": "data/question-restorations/manobrabilidade-fontes-lote-139.json",
+        "primary_locator": "Broaching-to é fenômeno distinto, possível nessa situação; C e D descrevem movimentos de roll; E é interação com a via navegável.",
+        "result": "reviewed-and-corrected",
+        "source_evidence": "IMO MSC.1/Circ.1228 §3.1.1: in following or quartering seas, a ship on the steep forefront of a high wave can be accelerated to ride on the wave; this is surf-riding.",
+        "fields_reviewed": [
+          "enunciado",
+          "alternativas A–E",
+          "gabarito",
+          "justificativa",
+          "obra",
+          "edição",
+          "capítulo",
+          "seção",
+          "página",
+          "taxonomia",
+          "módulo",
+          "topic_code",
+          "camada servida",
+          "catálogo",
+          "resposta única",
+          "estado de atividade"
+        ]
+      },
+      {
+        "id": "MAN-1048",
+        "answer_before": "C",
+        "answer_after": "C",
+        "prior_served_layer": "canonical",
+        "served_layer_after": "data/question-restorations/manobrabilidade-fontes-lote-139.json",
+        "primary_locator": "Surf-riding é a aceleração na face íngreme da onda; broaching-to é a mudança súbita de aproamento com banda inesperada. B, D e E descrevem fenômenos diferentes.",
+        "result": "reviewed-and-corrected",
+        "source_evidence": "IMO MSC.1/Circ.1228 §3.1.1: broaching-to may occur in following/quartering seas and endangers the ship through sudden heading change and unexpected large heeling, with risk of capsizing.",
+        "fields_reviewed": [
+          "enunciado",
+          "alternativas A–E",
+          "gabarito",
+          "justificativa",
+          "obra",
+          "edição",
+          "capítulo",
+          "seção",
+          "página",
+          "taxonomia",
+          "módulo",
+          "topic_code",
+          "camada servida",
+          "catálogo",
+          "resposta única",
+          "estado de atividade"
+        ]
+      }
+    ],
+    "preserved_invariants": [
+      "ID MAN-1036 preservado",
+      "gabarito A preservado",
+      "module, topic_code e topic_id histórico preservados",
+      "banco canônico não alterado",
+      "banco separado do Simulado PSCPP não alterado",
+      "nenhum dado de usuário ou Neon alterado",
+      "nenhuma questão em quarentena reativada"
+    ],
+    "static_validation": {
+      "ids_exact_and_unique": true,
+      "options_a_to_e_unique_texts": true,
+      "answer_exists": true,
+      "answer_preserved": true,
+      "source_locator_present": true,
+      "man1037": {
+        "id_preserved": true,
+        "answer_preserved": true,
+        "options_a_to_e_distinct": true,
+        "answer_exists": true,
+        "exact_duplicate_stems": 0,
+        "source_locator_present": true,
+        "catalog_entry_present": true,
+        "bibliography_entry_present": true,
+        "canonical_bank_unchanged": true
+      },
+      "man1039": {
+        "id_preserved": true,
+        "answer_preserved": true,
+        "options_a_to_e_distinct": true,
+        "answer_exists": true,
+        "exact_duplicate_stems": 0,
+        "source_locator_present": true,
+        "catalog_entry_present": false,
+        "bibliography_entry_present": true,
+        "canonical_bank_unchanged": true
+      },
+      "man1040": {
+        "id_preserved": true,
+        "answer_preserved": true,
+        "options_a_to_e_distinct": true,
+        "answer_exists": true,
+        "source_locator_present": true,
+        "catalog_entry_present": true,
+        "bibliography_entry_present": true,
+        "exact_duplicate_stems": 0
+      }
+    },
+    "next_lot": "Validar MAN-1036–MAN-1048 no runtime e PR; depois continuar MAN-1049."
+  },
+  "questions": [
+    {
+      "id": "MAN-1036",
+      "subject": "Manobrabilidade do Navio",
+      "module": "4. Controlabilidade e padrões de manobrabilidade",
+      "topic_code": "4.36",
+      "topic": "Parada crash stop",
+      "difficulty": "Difícil",
+      "style": "Normativa",
+      "question": "No ensaio padronizado de parada com máquina toda força a ré (full astern stopping test), qual grandeza é denominada track reach?",
+      "options": [
+        {
+          "key": "A",
+          "text": "A distância ao longo da trajetória descrita pelo ponto de meia-nau, desde a posição em que foi dada a ordem de toda força a ré até a posição em que o navio para na água."
+        },
+        {
+          "key": "B",
+          "text": "A distância longitudinal, projetada sobre o rumo inicial, entre a posição da ordem de toda força a ré e a posição final de parada."
+        },
+        {
+          "key": "C",
+          "text": "A distância perpendicular ao rumo inicial entre a posição da ordem de leme e a posição atingida quando a proa completa uma mudança de 180°."
+        },
+        {
+          "key": "D",
+          "text": "A distância percorrida pelo ponto de meia-nau desde a ordem inicial de leme até o instante em que a máquina começa a desenvolver empuxo a ré."
+        },
+        {
+          "key": "E",
+          "text": "O intervalo de tempo entre a ordem de toda força a ré e a imobilização do navio, expresso em segundos."
+        }
+      ],
+      "correct_answer": "A",
+      "explanation": "A MSC.137(76), Annex 6, §4.2.10, define o full astern stopping test como o ensaio que determina o track reach desde a ordem de toda força a ré até o navio parar na água. O §4.2.11 define track reach como a distância medida ao longo da trajetória descrita pelo ponto de meia-nau entre a posição da ordem e a posição de parada. Portanto, não é a projeção longitudinal do deslocamento, o diâmetro tático de uma curva de giro, o tempo de reversão nem apenas a distância até o início do empuxo a ré.",
+      "source": {
+        "author": "INTERNATIONAL MARITIME ORGANIZATION (IMO)",
+        "title": "Standards for Ship Manoeuvrability",
+        "edition": "Resolution MSC.137(76), adopted 4 December 2002",
+        "locator": "Annex 6, p. 4, §§4.2.10–4.2.11.",
+        "url": "https://wwwcdn.imo.org/localresources/en/KnowledgeCentre/IndexofIMOResolutions/MSCResolutions/MSC.137%2876%29.pdf#page=5"
+      },
+      "tags": [
+        "Controlabilidade e padrões de manobrabilidade",
+        "Parada crash stop",
+        "parada crash stop",
+        "manobrabilidade",
+        "msc137",
+        "msc137::annex6",
+        "track reach"
+      ],
+      "taxonomy": {
+        "subject_id": "I",
+        "subject_slug": "manobrabilidade",
+        "bibliography_id": "msc137",
+        "chapter_id": "msc137::annex6",
+        "topic_id": "I-msc137-annex6-4-36-parada-crash-stop",
+        "subtopic_id": null
+      },
+      "tracking": {
+        "subject_slug": "manobrabilidade",
+        "work": {
+          "id": "msc137",
+          "title": "IMO Resolution MSC.137(76) — Standards for Ship Manoeuvrability",
+          "author": "INTERNATIONAL MARITIME ORGANIZATION (IMO)"
+        },
+        "chapter": {
+          "id": "msc137::annex6",
+          "number": "annex6",
+          "title": "Annex 6 – Standards for Ship Manoeuvrability",
+          "label": "Annex 6 – Standards for Ship Manoeuvrability"
+        },
+        "section": "Annex 6 — §§4.2.10–4.2.11",
+        "module": "4. Controlabilidade e padrões de manobrabilidade",
+        "topic": {
+          "id": "I-msc137-annex6-4-36-parada-crash-stop",
+          "title": "Parada crash stop"
+        }
+      },
+      "provenance": {
+        "method": "individual-source-audit",
+        "rewrite_reason": "reconstructed-stem-options-and-explanation-to-match-the-primary-definition-of-track-reach",
+        "source_audit": {
+          "audit_id": "PSCPP-MAN-139",
+          "reviewed_on": "2026-12-03",
+          "baseline_main_sha": "b3db0c3ddda46c7deb87ae239a0ef33f848c8341",
+          "canonical_blob_sha": "7d91a960b5901e1595e723d0382ddd3693616a62",
+          "prior_served_layer": "canonical",
+          "primary_source": {
+            "author": "INTERNATIONAL MARITIME ORGANIZATION (IMO)",
+            "title": "Standards for Ship Manoeuvrability",
+            "edition": "Resolution MSC.137(76), adopted 4 December 2002",
+            "url": "https://wwwcdn.imo.org/localresources/en/KnowledgeCentre/IndexofIMOResolutions/MSCResolutions/MSC.137%2876%29.pdf",
+            "domain": "imo.org",
+            "locator": "Annex 6, p. 4, §§4.2.10–4.2.11."
+          },
+          "supporting_sources": [],
+          "related_ids_checked": [
+            "MAN-1035",
+            "MAN-1023",
+            "MAN-1034"
+          ],
+          "fields_reviewed": [
+            "enunciado",
+            "alternativas A–E",
+            "gabarito",
+            "justificativa",
+            "obra",
+            "edição",
+            "capítulo",
+            "seção",
+            "página",
+            "taxonomia",
+            "módulo",
+            "topic_code",
+            "camada servida",
+            "catálogo",
+            "resposta única",
+            "estado de atividade"
+          ],
+          "result": "reviewed-and-corrected",
+          "source_evidence": "The IMO primary PDF states in Annex 6 §4.2.10 that the full astern stopping test determines track reach from the order for full astern until the ship stops in the water. §4.2.11 defines track reach as the distance along the path described by the ship's midship point between those positions.",
+          "answer_uniqueness": "Only option A states the full midship-point path length from the full-astern order to the stop; B is a longitudinal projection, C is tactical diameter, D ends at thrust reversal rather than stop, and E is elapsed time."
+        }
+      }
+    },
+    {
+      "id": "MAN-1037",
+      "subject": "Manobrabilidade do Navio",
+      "module": "4. Controlabilidade e padrões de manobrabilidade",
+      "topic_code": "4.37",
+      "topic": "Movimento a ré",
+      "difficulty": "Fácil",
+      "style": "Conceitual",
+      "question": "Segundo o Principles of Naval Architecture, Volume III, Chapter IX, §10.1, qual definição distingue corretamente a manobra de movimento a ré (backing) da parada (stopping) e da hélice em passo reverso (backing propeller)?",
+      "options": [
+        {
+          "key": "A",
+          "text": "Backing é a desaceleração do navio a partir de qualquer velocidade avante até o repouso, independentemente de haver potência a ré."
+        },
+        {
+          "key": "B",
+          "text": "Backing é a manobra de acelerar o navio, a partir do repouso, até uma velocidade ou distância especificada a ré; backing propeller designa a hélice cujas pás trabalham com ângulo de ataque negativo e produzem empuxo a ré."
+        },
+        {
+          "key": "C",
+          "text": "Backing é a desaceleração sem potência a ré, enquanto a hélice permanece livre para girar por ação do escoamento."
+        },
+        {
+          "key": "D",
+          "text": "Backing é qualquer condição em que a máquina gira em sentido contrário, mesmo que o navio ainda mantenha velocidade avante."
+        },
+        {
+          "key": "E",
+          "text": "Backing pressupõe que o navio mantenha trajetória retilínea durante toda a manobra, sem influência da rotação do propulsor."
+        }
+      ],
+      "correct_answer": "B",
+      "explanation": "O §10.1 distingue quatro conceitos. Accelerating é aumentar a velocidade avante a partir do repouso ou de outra velocidade avante; stopping é desacelerar de uma velocidade avante até o repouso; coasting é desacelerar sem usar potência de ré; backing é acelerar a partir do repouso até uma velocidade ou distância especificada a ré. O mesmo parágrafo define backing propeller como a hélice cujas pás giram com ângulo de ataque negativo, produzindo empuxo a ré. Assim, B reúne as duas definições corretas. A descreve stopping; C descreve coasting; D confunde rotação da máquina com a definição da manobra; E transforma em requisito uma trajetória retilínea que o texto expressamente trata como simplificação, não como condição geral.",
+      "source": {
+        "author": "LEWIS, Edward V. (ed.)",
+        "title": "Principles of Naval Architecture, Volume III",
+        "edition": "Second Revision (third edition), 1989",
+        "locator": "Chapter IX — Controllability, Section 10 — Accelerating, Stopping, and Backing, §10.1 Introduction, printed p. 260",
+        "url": "https://drive.google.com/file/d/1Za6N1Cbbo6v_ZZ-g1UxFWQ82SLsMrOjp/view"
+      },
+      "tags": [
+        "Controlabilidade e padrões de manobrabilidade",
+        "Movimento a ré",
+        "backing",
+        "manobrabilidade",
+        "pna-v3",
+        "pna-v3::ch9-s10",
+        "movimento-a-re"
+      ],
+      "taxonomy": {
+        "subject_id": "I",
+        "subject_slug": "manobrabilidade",
+        "bibliography_id": "pna-v3",
+        "chapter_id": "pna-v3::ch9-s10",
+        "topic_id": "I-pna-v3-ch9-s10-4-37-movimento-a-re",
+        "subtopic_id": null
+      },
+      "tracking": {
+        "subject_slug": "manobrabilidade",
+        "work": {
+          "id": "pna-v3",
+          "title": "LEWIS — Principles of Naval Architecture, Volume III",
+          "author": "LEWIS, Edward V. (ed.)"
+        },
+        "chapter": {
+          "id": "pna-v3::ch9-s10",
+          "number": "ch9-s10",
+          "title": "Chapter IX — Section 10: Accelerating, Stopping and Backing",
+          "label": "Chapter IX — Section 10: Accelerating, Stopping and Backing"
+        },
+        "section": "Chapter IX — Section 10 — Accelerating, Stopping, and Backing, §10.1 Introduction",
+        "module": "4. Controlabilidade e padrões de manobrabilidade",
+        "topic": {
+          "id": "I-pna-v3-ch9-s10-4-37-movimento-a-re",
+          "title": "Movimento a ré"
+        }
+      },
+      "provenance": {
+        "method": "individual-source-audit",
+        "rewrite_reason": "substitui afirmação ampla sem suporte em MSC.137(76) por definições diretamente demonstradas em PNA III §10.1",
+        "source_audit": {
+          "audit_id": "PSCPP-MAN-139",
+          "reviewed_on": "2026-12-03",
+          "baseline_main_sha": "b3db0c3ddda46c7deb87ae239a0ef33f848c8341",
+          "canonical_blob_sha": "7d91a960b5901e1595e723d0382ddd3693616a62",
+          "prior_served_layer": "canonical",
+          "primary_source": {
+            "author": "LEWIS, Edward V. (ed.)",
+            "title": "Principles of Naval Architecture, Volume III",
+            "edition": "Second Revision (third edition), 1989",
+            "locator": "Chapter IX, Section 10, §10.1 Introduction, printed p. 260",
+            "drive_file_id": "1Za6N1Cbbo6v_ZZ-g1UxFWQ82SLsMrOjp"
+          },
+          "supporting_sources": [],
+          "related_ids_checked": [
+            "MAN-1036"
+          ],
+          "fields_reviewed": [
+            "enunciado",
+            "alternativas A–E",
+            "gabarito",
+            "justificativa",
+            "obra",
+            "edição",
+            "capítulo",
+            "seção",
+            "página",
+            "taxonomia",
+            "módulo",
+            "topic_code",
+            "camada servida",
+            "catálogo",
+            "resposta única",
+            "estado de atividade"
+          ],
+          "result": "reviewed-and-corrected",
+          "source_evidence": "PNA III Chapter IX §10.1 printed p.260 defines backing as accelerating from rest to a specified astern speed or distance; defines a backing propeller as blades turning with negative angle of attack to produce astern thrust. It separately defines stopping and coasting.",
+          "answer_uniqueness": "B alone states both definitions. A restates stopping; C restates coasting; D confuses machinery rotation with the ship maneuver; E incorrectly treats straight-line motion as mandatory."
+        }
+      }
+    },
+    {
+      "id": "MAN-1038",
+      "subject": "Manobrabilidade do Navio",
+      "module": "4. Controlabilidade e padrões de manobrabilidade",
+      "topic_code": "4.38",
+      "topic": "Critérios IMO",
+      "difficulty": "Médio",
+      "style": "Normativa",
+      "question": "Segundo a IMO Resolution MSC.137(76), Annex 6, §5.2, em quais condições devem ser conduzidos os ensaios de manobrabilidade para avaliar o desempenho de um navio?",
+      "options": [
+        {
+          "key": "A",
+          "text": "Em águas rasas e confinadas, com vento e corrente representativos, em condição de lastro e com aproximação variável."
+        },
+        {
+          "key": "B",
+          "text": "Somente a boreste, em águas profundas, com o navio em qualquer calado, desde que a velocidade seja mantida constante."
+        },
+        {
+          "key": "C",
+          "text": "A ambos os bordos, em águas profundas e irrestritas, ambiente calmo, plena carga no calado de verão e quilha plana, com aproximação estabilizada à velocidade de ensaio."
+        },
+        {
+          "key": "D",
+          "text": "A ambos os bordos, em águas restritas, condição de lastro e aproximação após uma guinada, para reproduzir a operação portuária."
+        },
+        {
+          "key": "E",
+          "text": "Em águas profundas, mas apenas a um bordo, com auxílio de manobra não disponível continuamente na operação normal e sem requisito de aproximação estabilizada."
+        }
+      ],
+      "correct_answer": "C",
+      "explanation": "A MSC.137(76), Annex 6, §5.2, determina ensaios de manobra a boreste e a bombordo, em águas profundas e irrestritas, ambiente calmo, plena carga correspondente ao calado da linha de carga de verão, quilha plana e aproximação estabilizada à velocidade de ensaio. O §5.1 ainda determina que as manobras padronizadas não usem auxílios que não estejam contínua e prontamente disponíveis na operação normal. A alternativa C reúne as condições do §5.2. A e D substituem condições padronizadas por águas restritas e outros estados de carregamento; B e E omitem a realização em ambos os bordos e/ou a aproximação estabilizada.",
+      "source": {
+        "author": "INTERNATIONAL MARITIME ORGANIZATION (IMO)",
+        "title": "Standards for Ship Manoeuvrability",
+        "edition": "Resolution MSC.137(76), adopted 4 December 2002",
+        "locator": "Annex 6, §§5.1–5.2, printed p.4",
+        "url": "https://wwwcdn.imo.org/localresources/en/KnowledgeCentre/IndexofIMOResolutions/MSCResolutions/MSC.137%2876%29.pdf#page=5"
+      },
+      "tags": [
+        "Controlabilidade e padrões de manobrabilidade",
+        "Critérios IMO",
+        "critérios imo",
+        "manobrabilidade",
+        "msc137",
+        "msc137::annex6",
+        "criterios-imo",
+        "condicoes-de-ensaio"
+      ],
+      "taxonomy": {
+        "subject_id": "I",
+        "subject_slug": "manobrabilidade",
+        "bibliography_id": "msc137",
+        "chapter_id": "msc137::annex6",
+        "topic_id": "I-msc137-annex6-4-38-criterios-imo",
+        "subtopic_id": null
+      },
+      "tracking": {
+        "subject_slug": "manobrabilidade",
+        "work": {
+          "id": "msc137",
+          "title": "IMO Resolution MSC.137(76) — Standards for Ship Manoeuvrability",
+          "author": "INTERNATIONAL MARITIME ORGANIZATION (IMO)"
+        },
+        "chapter": {
+          "id": "msc137::annex6",
+          "number": "annex6",
+          "title": "Annex 6 — Standards for Ship Manoeuvrability",
+          "label": "Annex 6 — Standards for Ship Manoeuvrability"
+        },
+        "section": "Annex 6 — §§5.1–5.2",
+        "module": "4. Controlabilidade e padrões de manobrabilidade",
+        "topic": {
+          "id": "I-msc137-annex6-4-38-criterios-imo",
+          "title": "Critérios IMO"
+        }
+      },
+      "provenance": {
+        "method": "individual-source-audit",
+        "rewrite_reason": "enunciado genérico substituído por questão objetiva sobre condições padronizadas de ensaio diretamente especificadas pela IMO",
+        "source_audit": {
+          "audit_id": "PSCPP-MAN-139",
+          "reviewed_on": "2026-12-03",
+          "baseline_main_sha": "b3db0c3ddda46c7deb87ae239a0ef33f848c8341",
+          "canonical_blob_sha": "7d91a960b5901e1595e723d0382ddd3693616a62",
+          "prior_served_layer": "canonical",
+          "primary_source": {
+            "author": "INTERNATIONAL MARITIME ORGANIZATION (IMO)",
+            "title": "Standards for Ship Manoeuvrability",
+            "edition": "Resolution MSC.137(76), adopted 4 December 2002",
+            "url": "https://wwwcdn.imo.org/localresources/en/KnowledgeCentre/IndexofIMOResolutions/MSCResolutions/MSC.137%2876%29.pdf",
+            "domain": "imo.org",
+            "locator": "Annex 6, §§5.1–5.2, printed p.4"
+          },
+          "supporting_sources": [],
+          "related_ids_checked": [
+            "MAN-1036",
+            "MAN-1037",
+            "MAN-1039"
+          ],
+          "fields_reviewed": [
+            "enunciado",
+            "alternativas A–E",
+            "gabarito",
+            "justificativa",
+            "obra",
+            "edição",
+            "capítulo",
+            "seção",
+            "página",
+            "taxonomia",
+            "módulo",
+            "topic_code",
+            "camada servida",
+            "catálogo",
+            "resposta única",
+            "estado de atividade"
+          ],
+          "result": "reviewed-and-corrected",
+          "source_evidence": "§5.2 requires trials to both port and starboard, in deep unrestricted water, calm environment, full load at summer load line draught, even keel, and steady approach at test speed. §5.1 restricts use of manoeuvring aids to those continuously and readily available in normal operation.",
+          "answer_uniqueness": "C alone lists all §5.2 conditions and both trial directions; every distractor omits or contradicts at least one explicit condition."
+        }
+      }
+    },
+    {
+      "id": "MAN-1039",
+      "subject": "Manobrabilidade do Navio",
+      "module": "5. Efeitos ambientais, águas rasas e interações",
+      "topic_code": "5.39",
+      "topic": "Vento sobre o navio",
+      "difficulty": "Médio",
+      "style": "Conceitual",
+      "question": "Segundo Lewis, em Principles of Naval Architecture, Volume III, Chapter IX, §12.2, quais fatores determinam as forças e os momentos aerodinâmicos do vento sobre um navio?",
+      "options": [
+        {
+          "key": "A",
+          "text": "Apenas a componente longitudinal do vento, independentemente da velocidade relativa e da área exposta."
+        },
+        {
+          "key": "B",
+          "text": "Somente a área molhada do casco e o calado, sem influência da superestrutura ou da posição do centro de força."
+        },
+        {
+          "key": "C",
+          "text": "Exclusivamente a direção geográfica do vento; a velocidade relativa entre ar e navio não altera a intensidade das forças."
+        },
+        {
+          "key": "D",
+          "text": "A velocidade e a direção do vento relativo, as áreas aerodinâmicas expostas e seus coeficientes de arrasto; a posição do centro da força lateral também influencia o momento de guinada."
+        },
+        {
+          "key": "E",
+          "text": "O vento moderado é desprezível para o controle quando o navio avança lentamente, pois não produz momento de guinada relevante."
+        }
+      ],
+      "correct_answer": "D",
+      "explanation": "A seção 12.2 afirma que o vento pode dificultar o controle mesmo em velocidade baixa. A influência de um dado vento aumenta com a área acima d’água, a distância entre o centro da área lateral e o LCG e os coeficientes de arrasto aerodinâmico. As equações 107–109 incorporam forças aerodinâmicas de surge e sway e momento de guinada, usando componentes da velocidade do vento relativo e áreas aerodinâmicas projetadas. Portanto, D reúne os fatores físicos relevantes. A omite velocidade relativa e área; B ignora a área acima d’água e o braço da força; C elimina incorretamente a velocidade relativa; E contradiz a observação de que até vento moderado pode dificultar o controle de navio lento.",
+      "source": {
+        "author": "LEWIS, Edward V. (ed.)",
+        "title": "Principles of Naval Architecture, Volume III",
+        "edition": "Second Revision (third edition), 1989",
+        "locator": "Chapter IX — Controllability, Section 12 — Effects of the Environment, §12.2 Dynamic Behavior in Wind, printed pp. 268–271",
+        "url": "https://drive.google.com/file/d/1Za6N1Cbbo6v_ZZ-g1UxFWQ82SLsMrOjp/view"
+      },
+      "tags": [
+        "Efeitos ambientais, águas rasas e interações",
+        "Vento sobre o navio",
+        "vento sobre o navio",
+        "manobrabilidade",
+        "pna-v3",
+        "pna-v3::ch9-s12",
+        "vento-sobre-o-navio",
+        "vento relativo",
+        "forças aerodinâmicas",
+        "momento de guinada"
+      ],
+      "taxonomy": {
+        "subject_id": "I",
+        "subject_slug": "manobrabilidade",
+        "bibliography_id": "pna-v3",
+        "chapter_id": "pna-v3::ch9-s12",
+        "topic_id": "I-pna-v3-ch9-s12-5-39-vento-sobre-o-navio",
+        "subtopic_id": null
+      },
+      "tracking": {
+        "subject_slug": "manobrabilidade",
+        "work": {
+          "id": "pna-v3",
+          "title": "LEWIS — Principles of Naval Architecture, Volume III",
+          "author": "LEWIS, Edward V. (ed.)"
+        },
+        "chapter": {
+          "id": "pna-v3::ch9-s12",
+          "number": "ch9-s12",
+          "title": "Chapter IX — Section 12: Effects of the Environment",
+          "label": "Chapter IX — Section 12: Effects of the Environment"
+        },
+        "section": "§12.2 Dynamic Behavior in Wind, printed pp. 268–271",
+        "module": "5. Efeitos ambientais, águas rasas e interações",
+        "topic": {
+          "id": "I-pna-v3-ch9-s12-5-39-vento-sobre-o-navio",
+          "title": "Vento sobre o navio"
+        }
+      },
+      "provenance": {
+        "method": "individual-source-audit",
+        "rewrite_reason": "reconstructed-question-to-test-the-specific-wind-force-and-yaw-moment-dependencies-in-PNA-III-§12.2",
+        "source_audit": {
+          "audit_id": "PSCPP-MAN-139",
+          "reviewed_on": "2026-12-03",
+          "baseline_main_sha": "b3db0c3ddda46c7deb87ae239a0ef33f848c8341",
+          "canonical_blob_sha": "7d91a960b5901e1595e723d0382ddd3693616a62",
+          "prior_served_layer": "canonical",
+          "primary_source": {
+            "author": "LEWIS, Edward V. (ed.)",
+            "title": "Principles of Naval Architecture, Volume III",
+            "edition": "Second Revision (third edition), 1989",
+            "locator": "Chapter IX, §12.2 Dynamic Behavior in Wind, printed pp. 268–271",
+            "drive_file_id": "1Za6N1Cbbo6v_ZZ-g1UxFWQ82SLsMrOjp"
+          },
+          "supporting_sources": [],
+          "related_ids_checked": [
+            "MAN-1038",
+            "MAN-1040"
+          ],
+          "fields_reviewed": [
+            "enunciado",
+            "alternativas A–E",
+            "gabarito",
+            "justificativa",
+            "obra",
+            "edição",
+            "capítulo",
+            "seção",
+            "página",
+            "taxonomia",
+            "módulo",
+            "topic_code",
+            "camada servida",
+            "catálogo",
+            "resposta única",
+            "estado de atividade"
+          ],
+          "result": "reviewed-and-corrected",
+          "source_evidence": "§12.2 states that wind effects increase with above-water area, distance from the center of lateral area to the LCG, and aerodynamic drag coefficients. Equations (107)–(109) define aerodynamic surge and sway forces and yawing moment using relative wind velocity components and projected aerodynamic areas. The text also notes that even moderate wind can make a slow-moving ship difficult to control.",
+          "answer_uniqueness": "D alone includes relative wind velocity/direction, exposed aerodynamic areas and drag coefficients, plus the lateral-force moment arm. A, B and C omit governing variables; E contradicts the explicit low-speed warning."
+        }
+      }
+    },
+    {
+      "id": "MAN-1040",
+      "subject": "Manobrabilidade do Navio",
+      "module": "5. Efeitos ambientais, águas rasas e interações",
+      "topic_code": "5.40",
+      "topic": "Corrente",
+      "difficulty": "Difícil",
+      "style": "Conceitual",
+      "question": "Segundo Lewis, como a corrente deve ser incorporada à análise da controlabilidade de um navio?",
+      "options": [
+        {
+          "key": "A",
+          "text": "A velocidade sobre o fundo deve ser usada diretamente como velocidade do escoamento relativo ao casco, sem subtrair o vetor da corrente."
+        },
+        {
+          "key": "B",
+          "text": "A corrente superficial uniforme em mar aberto sempre provoca dificuldade importante de governo, mesmo quando sua intensidade é pequena e o navio mantém velocidade relativa à água adequada."
+        },
+        {
+          "key": "C",
+          "text": "A corrente deve ser tratada como força aerodinâmica, pois sua influência independe da densidade e da velocidade relativa entre navio e água."
+        },
+        {
+          "key": "D",
+          "text": "A corrente só precisa ser considerada quando o navio está parado; em movimento, seus efeitos desaparecem da análise de controlabilidade."
+        },
+        {
+          "key": "E",
+          "text": "A análise deve considerar a velocidade relativa entre navio e água; correntes superficiais quase uniformes em mar aberto geralmente não criam dificuldade relevante, enquanto correntes não uniformes em rios ou canais podem reduzir a velocidade através da água e a força disponível no leme e no casco."
+        }
+      ],
+      "correct_answer": "E",
+      "explanation": "Lewis distingue o efeito da corrente do efeito do vento. A análise de controlabilidade utiliza a velocidade relativa entre o navio e a água (§12.3). Correntes superficiais locais em mar aberto tendem a ser modestas e aproximadamente constantes no plano horizontal, não apresentando, em geral, dificuldade de controlabilidade. Em águas restritas, porém, correntes significativas e não uniformes — especialmente em curvas de rios ou canais — podem reduzir a velocidade relativa através da água; em baixa velocidade sobre o fundo, essa velocidade pode ser insuficiente para desenvolver força adequada no leme e no casco. A alternativa E reúne essas condições. A confunde velocidade sobre o fundo com velocidade relativa à água; B transforma um efeito geralmente pequeno em regra universal; C confunde corrente com vento; D contradiz a aplicação explícita da corrente a navios em movimento.",
+      "source": {
+        "author": "LEWIS, Edward V. (ed.)",
+        "title": "Principles of Naval Architecture, Volume III",
+        "edition": "Second Revision (third edition), first printing November 1989",
+        "locator": "Chapter IX — Controllability, §12.3 Current Effects, printed p.272 (PDF p.281)",
+        "url": "https://drive.google.com/file/d/1Za6N1Cbbo6v_ZZ-g1UxFWQ82SLsMrOjp/view"
+      },
+      "tags": [
+        "Efeitos ambientais, águas rasas e interações",
+        "Corrente",
+        "corrente",
+        "manobrabilidade",
+        "pna-v3",
+        "pna-v3::ch9-s12",
+        "current-effects",
+        "velocidade-relativa-navio-agua"
+      ],
+      "taxonomy": {
+        "subject_id": "I",
+        "subject_slug": "manobrabilidade",
+        "bibliography_id": "pna-v3",
+        "chapter_id": "pna-v3::ch9-s12",
+        "topic_id": "I-pna-v3-ch9-s12-5-40-corrente",
+        "subtopic_id": null
+      },
+      "tracking": {
+        "subject_slug": "manobrabilidade",
+        "work": {
+          "id": "pna-v3",
+          "title": "LEWIS — Principles of Naval Architecture, Volume III",
+          "author": "LEWIS, Edward V. (ed.)"
+        },
+        "chapter": {
+          "id": "pna-v3::ch9-s12",
+          "number": "ch9-s12",
+          "title": "Chapter IX — Section 12: Effects of the Environment",
+          "label": "Chapter IX — Section 12: Effects of the Environment"
+        },
+        "section": "§12.3 Current Effects, printed p.272",
+        "module": "5. Efeitos ambientais, águas rasas e interações",
+        "topic": {
+          "id": "I-pna-v3-ch9-s12-5-40-corrente",
+          "title": "Corrente"
+        }
+      },
+      "provenance": {
+        "method": "individual-source-audit",
+        "rewrite_reason": "removed templated stem and generic alternatives; corrected edition metadata and replaced broad selected-sections locator with exact current-effects section",
+        "source_audit": {
+          "audit_id": "PSCPP-MAN-139",
+          "reviewed_on": "2026-12-03",
+          "baseline_main_sha": "b3db0c3ddda46c7deb87ae239a0ef33f848c8341",
+          "canonical_blob_sha": "7d91a960b5901e1595e723d0382ddd3693616a62",
+          "prior_served_layer": "canonical",
+          "primary_source": {
+            "author": "LEWIS, Edward V. (ed.)",
+            "title": "Principles of Naval Architecture, Volume III",
+            "edition": "Second Revision (third edition), first printing November 1989",
+            "locator": "Chapter IX — Controllability, §12.3 Current Effects, printed p.272 (PDF p.281)",
+            "drive_file_id": "1Za6N1Cbbo6v_ZZ-g1UxFWQ82SLsMrOjp",
+            "library_file_id": "libfile_a1e618858e888191ad2c56aa36d4ad01"
+          },
+          "related_ids_checked": [
+            "MAN-1039",
+            "MAN-1041"
+          ],
+          "fields_reviewed": [
+            "enunciado",
+            "alternativas A–E",
+            "gabarito",
+            "justificativa",
+            "obra",
+            "edição",
+            "capítulo",
+            "seção",
+            "página impressa",
+            "página PDF",
+            "taxonomia",
+            "módulo",
+            "topic_code",
+            "camada servida",
+            "catálogo",
+            "resposta única",
+            "estado de atividade"
+          ],
+          "result": "reviewed-and-corrected",
+          "source_evidence": "PNA III §12.3 states that controllability analysis treats current through ship-water relative velocity. Local open-ocean surface currents are generally modest and nearly constant; nonuniform currents in restricted waters, particularly bends in rivers/canals, can reduce through-water speed so that rudder and hull forces are inadequate.",
+          "answer_uniqueness": "E alone combines the correct relative-velocity treatment with the distinction between modest near-uniform open-ocean current and nonuniform restricted-water current. A confuses speed over ground and speed through water; B overstates the open-ocean effect; C confuses current with wind; D contradicts §12.3."
+        }
+      }
+    },
+    {
+      "id": "MAN-1041",
+      "subject": "Manobrabilidade do Navio",
+      "module": "5. Efeitos ambientais, águas rasas e interações",
+      "topic_code": "5.41",
+      "topic": "Águas rasas",
+      "difficulty": "Fácil",
+      "style": "Conceitual",
+      "question": "Em ensaios de giro, o PNA compara resultados em água profunda com resultados em profundidade igual a 2,5 vezes o calado. Qual tendência geral é indicada para essa relação profundidade/calado?",
+      "options": [
+        {
+          "key": "A",
+          "text": "A velocidade angular de giro fica geralmente em 90–95% do valor em água profunda, com aumento aproximado de 5–10% no diâmetro de giro."
+        },
+        {
+          "key": "B",
+          "text": "A velocidade angular cai para 50–60%, com aumento de 60–100% no diâmetro; esses valores correspondem a 2,5 calados."
+        },
+        {
+          "key": "C",
+          "text": "A velocidade angular dobra e o diâmetro de giro cai pela metade."
+        },
+        {
+          "key": "D",
+          "text": "A trajetória de giro permanece invariável para qualquer profundidade acima do calado."
+        },
+        {
+          "key": "E",
+          "text": "O diâmetro de giro aumenta exatamente 30%, independentemente da profundidade."
+        }
+      ],
+      "correct_answer": "A",
+      "explanation": "PNA III §13.2: at depth 2.5 times draft, shallow-water turning rates are generally 90–95% of deep-water values, roughly 5–10% increase in turning diameter; the 50–60% and 60–100% figures belong to 1.25 times draft. PNA III §13.2 toma a velocidade angular em água profunda como 100% e informa que, em profundidade de 2,5 vezes o calado, os valores gerais ficam em 90–95%, equivalentes a aumento de aproximadamente 5–10% no diâmetro de giro. A faixa de 50–60% e aumento de 60–100% corresponde à profundidade de 1,25 calado, não à condição perguntada. C–E não são sustentadas pela fonte.",
+      "source": {
+        "author": "LEWIS, Edward V. (ed.)",
+        "title": "Principles of Naval Architecture, Volume III",
+        "edition": "Second Revision (third edition), first printing November 1989",
+        "locator": "Chapter IX — Controllability, §13.2 Shallow-Water Effects, printed pp. 280–281",
+        "url": "https://drive.google.com/file/d/1Za6N1Cbbo6v_ZZ-g1UxFWQ82SLsMrOjp/view"
+      },
+      "tags": [
+        "Efeitos ambientais, águas rasas e interações",
+        "Águas rasas",
+        "águas rasas",
+        "manobrabilidade",
+        "pna-v3",
+        "pna-v3::ch9-s13",
+        "aguas-rasas",
+        "msc1228::s3"
+      ],
+      "taxonomy": {
+        "subject_id": "I",
+        "subject_slug": "manobrabilidade",
+        "bibliography_id": "pna-v3",
+        "chapter_id": "pna-v3::ch9-s13",
+        "topic_id": "I-pna-v3-ch9-s13-5-41-aguas-rasas",
+        "subtopic_id": null
+      },
+      "tracking": {
+        "subject_slug": "manobrabilidade",
+        "work": {
+          "id": "pna-v3",
+          "title": "LEWIS — Principles of Naval Architecture, Volume III",
+          "author": "LEWIS, Edward V. (ed.)"
+        },
+        "chapter": {
+          "id": "pna-v3::ch9-s13",
+          "number": "ch9-s13",
+          "title": "Chapter IX — Section 13: Vessel Waterway Interactions",
+          "label": "Chapter IX — Section 13: Vessel Waterway Interactions"
+        },
+        "section": "§13.2 Shallow-Water Effects, printed pp. 280–281",
+        "module": "5. Efeitos ambientais, águas rasas e interações",
+        "topic": {
+          "id": "I-pna-v3-ch9-s13-5-41-aguas-rasas",
+          "title": "Águas rasas"
+        }
+      },
+      "provenance": {
+        "method": "individual-source-audit",
+        "rewrite_reason": "removido enunciado-modelo e alternativas genéricas; reconstruída a questão a partir da seção primária diretamente inspecionada",
+        "source_audit": {
+          "audit_id": "PSCPP-MAN-139",
+          "reviewed_on": "2026-12-03",
+          "baseline_main_sha": "b3db0c3ddda46c7deb87ae239a0ef33f848c8341",
+          "canonical_blob_sha": "7d91a960b5901e1595e723d0382ddd3693616a62",
+          "prior_served_layer": "canonical",
+          "primary_source": {
+            "author": "LEWIS, Edward V. (ed.)",
+            "title": "Principles of Naval Architecture, Volume III",
+            "edition": "Second Revision (third edition), first printing November 1989",
+            "locator": "Chapter IX — Controllability, §13.2 Shallow-Water Effects, printed pp. 280–281",
+            "url": "https://drive.google.com/file/d/1Za6N1Cbbo6v_ZZ-g1UxFWQ82SLsMrOjp/view",
+            "drive_file_id": "1Za6N1Cbbo6v_ZZ-g1UxFWQ82SLsMrOjp"
+          },
+          "fields_reviewed": [
+            "enunciado",
+            "alternativas A–E",
+            "gabarito",
+            "justificativa",
+            "obra",
+            "edição",
+            "capítulo",
+            "seção",
+            "página",
+            "taxonomia",
+            "módulo",
+            "topic_code",
+            "camada servida",
+            "catálogo",
+            "resposta única",
+            "estado de atividade"
+          ],
+          "result": "reviewed-and-corrected",
+          "source_evidence": "PNA III §13.2: at depth 2.5 times draft, shallow-water turning rates are generally 90–95% of deep-water values, roughly 5–10% increase in turning diameter; the 50–60% and 60–100% figures belong to 1.25 times draft.",
+          "answer_uniqueness": "A alternativa A é a única que reproduz o dado ou distinção específica do localizador; os distratores restantes invertem a relação, confundem fenômenos ou excedem o alcance da fonte."
+        }
+      }
+    },
+    {
+      "id": "MAN-1042",
+      "subject": "Manobrabilidade do Navio",
+      "module": "5. Efeitos ambientais, águas rasas e interações",
+      "topic_code": "5.42",
+      "topic": "Squat",
+      "difficulty": "Médio",
+      "style": "Conceitual",
+      "question": "No tratamento de águas rasas, qual ressalva o PNA faz sobre o sinal do trim durante operação em baixa velocidade?",
+      "options": [
+        {
+          "key": "A",
+          "text": "O trim é necessariamente positivo, com a proa para cima, sempre que o navio entra em água rasa."
+        },
+        {
+          "key": "B",
+          "text": "Embora trim positivo seja definido como rotação de proa para cima, em algumas condições de baixa velocidade em água rasa o trim pode ser negativo, com a proa para baixo."
+        },
+        {
+          "key": "C",
+          "text": "Trim negativo significa que o centro de gravidade se desloca verticalmente para cima."
+        },
+        {
+          "key": "D",
+          "text": "O sinal do trim depende apenas do bordo para o qual o leme é carregado."
+        },
+        {
+          "key": "E",
+          "text": "A rotação de trim não participa do squat, que é apenas afundamento vertical."
+        }
+      ],
+      "correct_answer": "B",
+      "explanation": "PNA III §13.5: positive trim is bow-up rotation; trim may be negative (bow down) owing to low-speed operation in shallow water. PNA III §13.5 define trim positivo como rotação de proa para cima em torno do centro de gravidade, mas ressalta expressamente que, em muitos casos, o trim pode ser negativo (proa para baixo) devido à operação em baixa velocidade em água rasa. A e E contradizem o texto; C confunde trim com sinkage; D não tem suporte na seção.",
+      "source": {
+        "author": "LEWIS, Edward V. (ed.)",
+        "title": "Principles of Naval Architecture, Volume III",
+        "edition": "Second Revision (third edition), first printing November 1989",
+        "locator": "Chapter IX — Controllability, §13.5 Sinkage and Trim, printed p. 289",
+        "url": "https://drive.google.com/file/d/1Za6N1Cbbo6v_ZZ-g1UxFWQ82SLsMrOjp/view"
+      },
+      "tags": [
+        "Efeitos ambientais, águas rasas e interações",
+        "Squat",
+        "squat",
+        "manobrabilidade",
+        "pna-v3",
+        "pna-v3::ch9-s13",
+        "msc1228::s3"
+      ],
+      "taxonomy": {
+        "subject_id": "I",
+        "subject_slug": "manobrabilidade",
+        "bibliography_id": "pna-v3",
+        "chapter_id": "pna-v3::ch9-s13",
+        "topic_id": "I-pna-v3-ch9-s13-5-42-squat",
+        "subtopic_id": null
+      },
+      "tracking": {
+        "subject_slug": "manobrabilidade",
+        "work": {
+          "id": "pna-v3",
+          "title": "LEWIS — Principles of Naval Architecture, Volume III",
+          "author": "LEWIS, Edward V. (ed.)"
+        },
+        "chapter": {
+          "id": "pna-v3::ch9-s13",
+          "number": "ch9-s13",
+          "title": "Chapter IX — Section 13: Vessel Waterway Interactions",
+          "label": "Chapter IX — Section 13: Vessel Waterway Interactions"
+        },
+        "section": "§13.5 Sinkage and Trim, printed p. 289",
+        "module": "5. Efeitos ambientais, águas rasas e interações",
+        "topic": {
+          "id": "I-pna-v3-ch9-s13-5-42-squat",
+          "title": "Squat"
+        }
+      },
+      "provenance": {
+        "method": "individual-source-audit",
+        "rewrite_reason": "removido enunciado-modelo e alternativas genéricas; reconstruída a questão a partir da seção primária diretamente inspecionada",
+        "source_audit": {
+          "audit_id": "PSCPP-MAN-139",
+          "reviewed_on": "2026-12-03",
+          "baseline_main_sha": "b3db0c3ddda46c7deb87ae239a0ef33f848c8341",
+          "canonical_blob_sha": "7d91a960b5901e1595e723d0382ddd3693616a62",
+          "prior_served_layer": "canonical",
+          "primary_source": {
+            "author": "LEWIS, Edward V. (ed.)",
+            "title": "Principles of Naval Architecture, Volume III",
+            "edition": "Second Revision (third edition), first printing November 1989",
+            "locator": "Chapter IX — Controllability, §13.5 Sinkage and Trim, printed p. 289",
+            "url": "https://drive.google.com/file/d/1Za6N1Cbbo6v_ZZ-g1UxFWQ82SLsMrOjp/view",
+            "drive_file_id": "1Za6N1Cbbo6v_ZZ-g1UxFWQ82SLsMrOjp"
+          },
+          "fields_reviewed": [
+            "enunciado",
+            "alternativas A–E",
+            "gabarito",
+            "justificativa",
+            "obra",
+            "edição",
+            "capítulo",
+            "seção",
+            "página",
+            "taxonomia",
+            "módulo",
+            "topic_code",
+            "camada servida",
+            "catálogo",
+            "resposta única",
+            "estado de atividade"
+          ],
+          "result": "reviewed-and-corrected",
+          "source_evidence": "PNA III §13.5: positive trim is bow-up rotation; trim may be negative (bow down) owing to low-speed operation in shallow water.",
+          "answer_uniqueness": "A alternativa B é a única que reproduz o dado ou distinção específica do localizador; os distratores restantes invertem a relação, confundem fenômenos ou excedem o alcance da fonte."
+        }
+      }
+    },
+    {
+      "id": "MAN-1043",
+      "subject": "Manobrabilidade do Navio",
+      "module": "5. Efeitos ambientais, águas rasas e interações",
+      "topic_code": "5.43",
+      "topic": "Efeito de banco",
+      "difficulty": "Médio",
+      "style": "Conceitual",
+      "question": "Considere um navio simétrico navegando exatamente sobre o eixo de um canal de seção transversal constante e simétrica, com eixo longitudinal e vetor velocidade alinhados ao centro do canal. Qual resultado idealizado o PNA descreve?",
+      "options": [
+        {
+          "key": "A",
+          "text": "Surge necessariamente uma força lateral em direção a bombordo e um momento de guinada para boreste."
+        },
+        {
+          "key": "B",
+          "text": "O navio é atraído para uma margem porque o escoamento é mais rápido dos dois lados ao mesmo tempo."
+        },
+        {
+          "key": "C",
+          "text": "A simetria do escoamento a bombordo e boreste implica ausência de força lateral e de momento de guinada nesse caso idealizado."
+        },
+        {
+          "key": "D",
+          "text": "O momento de guinada é nulo, mas permanece uma força lateral constante em direção à margem mais próxima."
+        },
+        {
+          "key": "E",
+          "text": "A condição central produz a mesma assimetria de escoamento de um navio deslocado para uma das margens."
+        }
+      ],
+      "correct_answer": "C",
+      "explanation": "PNA III §13.3: a symmetric ship moving on the centerline of a symmetric constant-section canal has port/starboard flow symmetry and is subjected to no yaw moment or side force. PNA III §13.3 afirma que, para navio simétrico em canal de seção constante e simétrica, com movimento exatamente alinhado ao centro, o escoamento é simétrico a bombordo e boreste e não há força lateral nem momento de guinada. Os efeitos de atração e guinada descritos na seção surgem quando essa simetria é rompida, por exemplo, pelo deslocamento lateral.",
+      "source": {
+        "author": "LEWIS, Edward V. (ed.)",
+        "title": "Principles of Naval Architecture, Volume III",
+        "edition": "Second Revision (third edition), first printing November 1989",
+        "locator": "Chapter IX — Controllability, §13.3 Effects of Narrow Channels, printed pp. 282–283",
+        "url": "https://drive.google.com/file/d/1Za6N1Cbbo6v_ZZ-g1UxFWQ82SLsMrOjp/view"
+      },
+      "tags": [
+        "Efeitos ambientais, águas rasas e interações",
+        "Efeito de banco",
+        "efeito de banco",
+        "manobrabilidade",
+        "pna-v3",
+        "pna-v3::ch9-s13",
+        "efeito-de-banco",
+        "msc1228::s3"
+      ],
+      "taxonomy": {
+        "subject_id": "I",
+        "subject_slug": "manobrabilidade",
+        "bibliography_id": "pna-v3",
+        "chapter_id": "pna-v3::ch9-s13",
+        "topic_id": "I-pna-v3-ch9-s13-5-43-efeito-de-banco",
+        "subtopic_id": null
+      },
+      "tracking": {
+        "subject_slug": "manobrabilidade",
+        "work": {
+          "id": "pna-v3",
+          "title": "LEWIS — Principles of Naval Architecture, Volume III",
+          "author": "LEWIS, Edward V. (ed.)"
+        },
+        "chapter": {
+          "id": "pna-v3::ch9-s13",
+          "number": "ch9-s13",
+          "title": "Chapter IX — Section 13: Vessel Waterway Interactions",
+          "label": "Chapter IX — Section 13: Vessel Waterway Interactions"
+        },
+        "section": "§13.3 Effects of Narrow Channels, printed pp. 282–283",
+        "module": "5. Efeitos ambientais, águas rasas e interações",
+        "topic": {
+          "id": "I-pna-v3-ch9-s13-5-43-efeito-de-banco",
+          "title": "Efeito de banco"
+        }
+      },
+      "provenance": {
+        "method": "individual-source-audit",
+        "rewrite_reason": "removido enunciado-modelo e alternativas genéricas; reconstruída a questão a partir da seção primária diretamente inspecionada",
+        "source_audit": {
+          "audit_id": "PSCPP-MAN-139",
+          "reviewed_on": "2026-12-03",
+          "baseline_main_sha": "b3db0c3ddda46c7deb87ae239a0ef33f848c8341",
+          "canonical_blob_sha": "7d91a960b5901e1595e723d0382ddd3693616a62",
+          "prior_served_layer": "canonical",
+          "primary_source": {
+            "author": "LEWIS, Edward V. (ed.)",
+            "title": "Principles of Naval Architecture, Volume III",
+            "edition": "Second Revision (third edition), first printing November 1989",
+            "locator": "Chapter IX — Controllability, §13.3 Effects of Narrow Channels, printed pp. 282–283",
+            "url": "https://drive.google.com/file/d/1Za6N1Cbbo6v_ZZ-g1UxFWQ82SLsMrOjp/view",
+            "drive_file_id": "1Za6N1Cbbo6v_ZZ-g1UxFWQ82SLsMrOjp"
+          },
+          "fields_reviewed": [
+            "enunciado",
+            "alternativas A–E",
+            "gabarito",
+            "justificativa",
+            "obra",
+            "edição",
+            "capítulo",
+            "seção",
+            "página",
+            "taxonomia",
+            "módulo",
+            "topic_code",
+            "camada servida",
+            "catálogo",
+            "resposta única",
+            "estado de atividade"
+          ],
+          "result": "reviewed-and-corrected",
+          "source_evidence": "PNA III §13.3: a symmetric ship moving on the centerline of a symmetric constant-section canal has port/starboard flow symmetry and is subjected to no yaw moment or side force.",
+          "answer_uniqueness": "A alternativa C é a única que reproduz o dado ou distinção específica do localizador; os distratores restantes invertem a relação, confundem fenômenos ou excedem o alcance da fonte."
+        }
+      }
+    },
+    {
+      "id": "MAN-1044",
+      "subject": "Manobrabilidade do Navio",
+      "module": "5. Efeitos ambientais, águas rasas e interações",
+      "topic_code": "5.44",
+      "topic": "Interação navio-navio",
+      "difficulty": "Difícil",
+      "style": "Conceitual",
+      "question": "Em ensaios e análises de passagem próxima entre dois navios, em quais posições relativas o PNA identifica o maior risco de colisão durante a ultrapassagem?",
+      "options": [
+        {
+          "key": "A",
+          "text": "Quando os navios estão muito afastados longitudinalmente, antes de qualquer interação hidrodinâmica."
+        },
+        {
+          "key": "B",
+          "text": "Somente quando as proas estão exatamente alinhadas, porque nesse instante os momentos se anulam."
+        },
+        {
+          "key": "C",
+          "text": "Apenas depois que o navio ultrapassado já ficou totalmente à ré do outro."
+        },
+        {
+          "key": "D",
+          "text": "Nas posições imediatamente antes e depois de ficarem diretamente pelo través, quando as forças e os momentos exigem rápida reversão do leme para manter cursos paralelos."
+        },
+        {
+          "key": "E",
+          "text": "O risco máximo ocorre apenas quando os navios estão parados e amarrados."
+        }
+      ],
+      "correct_answer": "D",
+      "explanation": "PNA III §13.4: the greatest collision risk in overtaking occurs at positions 3 and 5, just before and after the directly abeam position, because rudder must swing rapidly between large opposite deflections. PNA III §13.4 descreve as posições 3 e 5, imediatamente antes e depois da posição diretamente pelo través, como as de maior risco de colisão. Nesses intervalos curtos, o leme precisa mudar de uma grande deflexão para o bordo oposto para contrapor os momentos de interação e as forças de atração. A–C e E não correspondem à sequência descrita.",
+      "source": {
+        "author": "LEWIS, Edward V. (ed.)",
+        "title": "Principles of Naval Architecture, Volume III",
+        "edition": "Second Revision (third edition), first printing November 1989",
+        "locator": "Chapter IX — Controllability, §13.4 Interaction Between Two Vessels, printed pp. 287–289",
+        "url": "https://drive.google.com/file/d/1Za6N1Cbbo6v_ZZ-g1UxFWQ82SLsMrOjp/view"
+      },
+      "tags": [
+        "Efeitos ambientais, águas rasas e interações",
+        "Interação navio-navio",
+        "interação navio-navio",
+        "manobrabilidade",
+        "pna-v3",
+        "pna-v3::ch9-s13",
+        "interacao-navio-navio",
+        "msc1228::s3"
+      ],
+      "taxonomy": {
+        "subject_id": "I",
+        "subject_slug": "manobrabilidade",
+        "bibliography_id": "pna-v3",
+        "chapter_id": "pna-v3::ch9-s13",
+        "topic_id": "I-pna-v3-ch9-s13-5-44-interacao-navio-navio",
+        "subtopic_id": null
+      },
+      "tracking": {
+        "subject_slug": "manobrabilidade",
+        "work": {
+          "id": "pna-v3",
+          "title": "LEWIS — Principles of Naval Architecture, Volume III",
+          "author": "LEWIS, Edward V. (ed.)"
+        },
+        "chapter": {
+          "id": "pna-v3::ch9-s13",
+          "number": "ch9-s13",
+          "title": "Chapter IX — Section 13: Vessel Waterway Interactions",
+          "label": "Chapter IX — Section 13: Vessel Waterway Interactions"
+        },
+        "section": "§13.4 Interaction Between Two Vessels, printed pp. 287–289",
+        "module": "5. Efeitos ambientais, águas rasas e interações",
+        "topic": {
+          "id": "I-pna-v3-ch9-s13-5-44-interacao-navio-navio",
+          "title": "Interação navio-navio"
+        }
+      },
+      "provenance": {
+        "method": "individual-source-audit",
+        "rewrite_reason": "removido enunciado-modelo e alternativas genéricas; reconstruída a questão a partir da seção primária diretamente inspecionada",
+        "source_audit": {
+          "audit_id": "PSCPP-MAN-139",
+          "reviewed_on": "2026-12-03",
+          "baseline_main_sha": "b3db0c3ddda46c7deb87ae239a0ef33f848c8341",
+          "canonical_blob_sha": "7d91a960b5901e1595e723d0382ddd3693616a62",
+          "prior_served_layer": "canonical",
+          "primary_source": {
+            "author": "LEWIS, Edward V. (ed.)",
+            "title": "Principles of Naval Architecture, Volume III",
+            "edition": "Second Revision (third edition), first printing November 1989",
+            "locator": "Chapter IX — Controllability, §13.4 Interaction Between Two Vessels, printed pp. 287–289",
+            "url": "https://drive.google.com/file/d/1Za6N1Cbbo6v_ZZ-g1UxFWQ82SLsMrOjp/view",
+            "drive_file_id": "1Za6N1Cbbo6v_ZZ-g1UxFWQ82SLsMrOjp"
+          },
+          "fields_reviewed": [
+            "enunciado",
+            "alternativas A–E",
+            "gabarito",
+            "justificativa",
+            "obra",
+            "edição",
+            "capítulo",
+            "seção",
+            "página",
+            "taxonomia",
+            "módulo",
+            "topic_code",
+            "camada servida",
+            "catálogo",
+            "resposta única",
+            "estado de atividade"
+          ],
+          "result": "reviewed-and-corrected",
+          "source_evidence": "PNA III §13.4: the greatest collision risk in overtaking occurs at positions 3 and 5, just before and after the directly abeam position, because rudder must swing rapidly between large opposite deflections.",
+          "answer_uniqueness": "A alternativa D é a única que reproduz o dado ou distinção específica do localizador; os distratores restantes invertem a relação, confundem fenômenos ou excedem o alcance da fonte."
+        }
+      }
+    },
+    {
+      "id": "MAN-1045",
+      "subject": "Manobrabilidade do Navio",
+      "module": "5. Efeitos ambientais, águas rasas e interações",
+      "topic_code": "5.45",
+      "topic": "Canal restrito",
+      "difficulty": "Fácil",
+      "style": "Conceitual",
+      "question": "No modelo de navio deslocado lateralmente em um canal, como o PNA descreve a variação dos derivados hidrodinâmicos associados à posição em relação à margem quando a largura do canal diminui?",
+      "options": [
+        {
+          "key": "A",
+          "text": "Os derivados tornam-se nulos, pois a menor largura restaura a simetria do escoamento."
+        },
+        {
+          "key": "B",
+          "text": "Apenas o derivado de arfagem aumenta; os efeitos laterais e de guinada permanecem constantes."
+        },
+        {
+          "key": "C",
+          "text": "A magnitude dos derivados associados à posição lateral diminui sempre que o canal fica mais estreito."
+        },
+        {
+          "key": "D",
+          "text": "A largura do canal não interfere nos derivados, desde que a velocidade permaneça constante."
+        },
+        {
+          "key": "E",
+          "text": "A magnitude dos derivados de força lateral e de momento de guinada associados ao deslocamento lateral aumenta à medida que a largura do canal diminui."
+        }
+      ],
+      "correct_answer": "E",
+      "explanation": "PNA III §13.3: the magnitudes of derivatives Yy0 and Ny0 increase as canal width decreases. PNA III §13.3 afirma que as magnitudes dos derivados Yy0 e Ny0 aumentam à medida que a largura do canal diminui. Isso expressa o agravamento da sensibilidade posicional em canais mais estreitos. A–D contradizem ou não representam a relação descrita.",
+      "source": {
+        "author": "LEWIS, Edward V. (ed.)",
+        "title": "Principles of Naval Architecture, Volume III",
+        "edition": "Second Revision (third edition), first printing November 1989",
+        "locator": "Chapter IX — Controllability, §13.3 Effects of Narrow Channels, printed pp. 282–284",
+        "url": "https://drive.google.com/file/d/1Za6N1Cbbo6v_ZZ-g1UxFWQ82SLsMrOjp/view"
+      },
+      "tags": [
+        "Efeitos ambientais, águas rasas e interações",
+        "Canal restrito",
+        "canal restrito",
+        "manobrabilidade",
+        "pna-v3",
+        "pna-v3::ch9-s13",
+        "canal-restrito",
+        "msc1228::s3"
+      ],
+      "taxonomy": {
+        "subject_id": "I",
+        "subject_slug": "manobrabilidade",
+        "bibliography_id": "pna-v3",
+        "chapter_id": "pna-v3::ch9-s13",
+        "topic_id": "I-pna-v3-ch9-s13-5-45-canal-restrito",
+        "subtopic_id": null
+      },
+      "tracking": {
+        "subject_slug": "manobrabilidade",
+        "work": {
+          "id": "pna-v3",
+          "title": "LEWIS — Principles of Naval Architecture, Volume III",
+          "author": "LEWIS, Edward V. (ed.)"
+        },
+        "chapter": {
+          "id": "pna-v3::ch9-s13",
+          "number": "ch9-s13",
+          "title": "Chapter IX — Section 13: Vessel Waterway Interactions",
+          "label": "Chapter IX — Section 13: Vessel Waterway Interactions"
+        },
+        "section": "§13.3 Effects of Narrow Channels, printed pp. 282–284",
+        "module": "5. Efeitos ambientais, águas rasas e interações",
+        "topic": {
+          "id": "I-pna-v3-ch9-s13-5-45-canal-restrito",
+          "title": "Canal restrito"
+        }
+      },
+      "provenance": {
+        "method": "individual-source-audit",
+        "rewrite_reason": "removido enunciado-modelo e alternativas genéricas; reconstruída a questão a partir da seção primária diretamente inspecionada",
+        "source_audit": {
+          "audit_id": "PSCPP-MAN-139",
+          "reviewed_on": "2026-12-03",
+          "baseline_main_sha": "b3db0c3ddda46c7deb87ae239a0ef33f848c8341",
+          "canonical_blob_sha": "7d91a960b5901e1595e723d0382ddd3693616a62",
+          "prior_served_layer": "canonical",
+          "primary_source": {
+            "author": "LEWIS, Edward V. (ed.)",
+            "title": "Principles of Naval Architecture, Volume III",
+            "edition": "Second Revision (third edition), first printing November 1989",
+            "locator": "Chapter IX — Controllability, §13.3 Effects of Narrow Channels, printed pp. 282–284",
+            "url": "https://drive.google.com/file/d/1Za6N1Cbbo6v_ZZ-g1UxFWQ82SLsMrOjp/view",
+            "drive_file_id": "1Za6N1Cbbo6v_ZZ-g1UxFWQ82SLsMrOjp"
+          },
+          "fields_reviewed": [
+            "enunciado",
+            "alternativas A–E",
+            "gabarito",
+            "justificativa",
+            "obra",
+            "edição",
+            "capítulo",
+            "seção",
+            "página",
+            "taxonomia",
+            "módulo",
+            "topic_code",
+            "camada servida",
+            "catálogo",
+            "resposta única",
+            "estado de atividade"
+          ],
+          "result": "reviewed-and-corrected",
+          "source_evidence": "PNA III §13.3: the magnitudes of derivatives Yy0 and Ny0 increase as canal width decreases.",
+          "answer_uniqueness": "A alternativa E é a única que reproduz o dado ou distinção específica do localizador; os distratores restantes invertem a relação, confundem fenômenos ou excedem o alcance da fonte."
+        }
+      }
+    },
+    {
+      "id": "MAN-1046",
+      "subject": "Manobrabilidade do Navio",
+      "module": "5. Efeitos ambientais, águas rasas e interações",
+      "topic_code": "5.46",
+      "topic": "Folga sob a quilha",
+      "difficulty": "Médio",
+      "style": "Conceitual",
+      "question": "Segundo a análise de sinkage e trim em canais, qual fenômeno tende a predominar em velocidades subcríticas e qual em velocidades supercríticas?",
+      "options": [
+        {
+          "key": "A",
+          "text": "Em velocidades subcríticas (Fn < 1), predomina o sinkage; em velocidades supercríticas (Fn > 1), o trim tende a predominar."
+        },
+        {
+          "key": "B",
+          "text": "Em velocidades subcríticas predomina o trim e, em supercríticas, o sinkage desaparece completamente."
+        },
+        {
+          "key": "C",
+          "text": "Sinkage e trim têm sempre a mesma contribuição, independentemente do número de Froude."
+        },
+        {
+          "key": "D",
+          "text": "Em velocidades supercríticas não há deslocamento vertical nem rotação longitudinal do navio."
+        },
+        {
+          "key": "E",
+          "text": "O trim só predomina quando o navio está parado, e o sinkage somente durante a aceleração a ré."
+        }
+      ],
+      "correct_answer": "A",
+      "explanation": "PNA III §13.5: sinkage is dominant at subcritical speeds (Fn < 1), while trim is dominant at supercritical speeds (Fn > 1). PNA III §13.5 relata que, em velocidades subcríticas (Fn < 1), o grande sinkage é o fenômeno dominante; em velocidades supercríticas (Fn > 1), o trim torna-se dominante. A alternativa A reproduz a distinção. As demais invertem a relação ou introduzem afirmações absolutas ausentes da fonte.",
+      "source": {
+        "author": "LEWIS, Edward V. (ed.)",
+        "title": "Principles of Naval Architecture, Volume III",
+        "edition": "Second Revision (third edition), first printing November 1989",
+        "locator": "Chapter IX — Controllability, §13.5 Sinkage and Trim, printed pp. 290–291",
+        "url": "https://drive.google.com/file/d/1Za6N1Cbbo6v_ZZ-g1UxFWQ82SLsMrOjp/view"
+      },
+      "tags": [
+        "Efeitos ambientais, águas rasas e interações",
+        "Folga sob a quilha",
+        "folga sob a quilha",
+        "manobrabilidade",
+        "pna-v3",
+        "pna-v3::ch9-s13",
+        "folga-sob-a-quilha",
+        "msc1228::s3"
+      ],
+      "taxonomy": {
+        "subject_id": "I",
+        "subject_slug": "manobrabilidade",
+        "bibliography_id": "pna-v3",
+        "chapter_id": "pna-v3::ch9-s13",
+        "topic_id": "I-pna-v3-ch9-s13-5-46-folga-sob-a-quilha",
+        "subtopic_id": null
+      },
+      "tracking": {
+        "subject_slug": "manobrabilidade",
+        "work": {
+          "id": "pna-v3",
+          "title": "LEWIS — Principles of Naval Architecture, Volume III",
+          "author": "LEWIS, Edward V. (ed.)"
+        },
+        "chapter": {
+          "id": "pna-v3::ch9-s13",
+          "number": "ch9-s13",
+          "title": "Chapter IX — Section 13: Vessel Waterway Interactions",
+          "label": "Chapter IX — Section 13: Vessel Waterway Interactions"
+        },
+        "section": "§13.5 Sinkage and Trim, printed pp. 290–291",
+        "module": "5. Efeitos ambientais, águas rasas e interações",
+        "topic": {
+          "id": "I-pna-v3-ch9-s13-5-46-folga-sob-a-quilha",
+          "title": "Folga sob a quilha"
+        }
+      },
+      "provenance": {
+        "method": "individual-source-audit",
+        "rewrite_reason": "removido enunciado-modelo e alternativas genéricas; reconstruída a questão a partir da seção primária diretamente inspecionada",
+        "source_audit": {
+          "audit_id": "PSCPP-MAN-139",
+          "reviewed_on": "2026-12-03",
+          "baseline_main_sha": "b3db0c3ddda46c7deb87ae239a0ef33f848c8341",
+          "canonical_blob_sha": "7d91a960b5901e1595e723d0382ddd3693616a62",
+          "prior_served_layer": "canonical",
+          "primary_source": {
+            "author": "LEWIS, Edward V. (ed.)",
+            "title": "Principles of Naval Architecture, Volume III",
+            "edition": "Second Revision (third edition), first printing November 1989",
+            "locator": "Chapter IX — Controllability, §13.5 Sinkage and Trim, printed pp. 290–291",
+            "url": "https://drive.google.com/file/d/1Za6N1Cbbo6v_ZZ-g1UxFWQ82SLsMrOjp/view",
+            "drive_file_id": "1Za6N1Cbbo6v_ZZ-g1UxFWQ82SLsMrOjp"
+          },
+          "fields_reviewed": [
+            "enunciado",
+            "alternativas A–E",
+            "gabarito",
+            "justificativa",
+            "obra",
+            "edição",
+            "capítulo",
+            "seção",
+            "página",
+            "taxonomia",
+            "módulo",
+            "topic_code",
+            "camada servida",
+            "catálogo",
+            "resposta única",
+            "estado de atividade"
+          ],
+          "result": "reviewed-and-corrected",
+          "source_evidence": "PNA III §13.5: sinkage is dominant at subcritical speeds (Fn < 1), while trim is dominant at supercritical speeds (Fn > 1).",
+          "answer_uniqueness": "A alternativa A é a única que reproduz o dado ou distinção específica do localizador; os distratores restantes invertem a relação, confundem fenômenos ou excedem o alcance da fonte."
+        }
+      }
+    },
+    {
+      "id": "MAN-1047",
+      "subject": "Manobrabilidade do Navio",
+      "module": "6. Mar adverso e informações de manobra a bordo",
+      "topic_code": "6.47",
+      "topic": "Surf-riding",
+      "difficulty": "Médio",
+      "style": "Normativa",
+      "question": "Na MSC.1/Circ.1228, qual combinação caracteriza a região em que pode ocorrer surf-riding e broaching-to?",
+      "options": [
+        {
+          "key": "A",
+          "text": "Qualquer ângulo de encontro, desde que o navio esteja em água rasa, independentemente da velocidade."
+        },
+        {
+          "key": "B",
+          "text": "Ângulo de encontro entre 135° e 225° e velocidade do navio acima do limiar indicado pela orientação para aquela combinação de comprimento e ângulo."
+        },
+        {
+          "key": "C",
+          "text": "Somente mar de proa, com velocidade inferior à velocidade de propagação da onda."
+        },
+        {
+          "key": "D",
+          "text": "Ângulo de encontro de 90° exatos, sem relação com a velocidade do navio."
+        },
+        {
+          "key": "E",
+          "text": "Apenas mar de través, quando o período de encontro é igual ao período natural de jogo."
+        }
+      ],
+      "correct_answer": "B",
+      "explanation": "IMO MSC.1/Circ.1228 §4.2.1: surf-riding/broaching-to may occur when 135°<α<225° and ship speed is higher than the stated threshold; course, speed or both should be taken outside the dangerous region. A IMO MSC.1/Circ.1228, Anexo §4.2.1, situa o risco quando 135° < α < 225° e a velocidade do navio supera o limiar indicado na orientação. O critério combina setor de encontro e velocidade; não se reduz ao ângulo isolado nem a mar de proa ou través. A fórmula gráfica não foi transcrita para esta questão, evitando depender de OCR de equação.",
+      "source": {
+        "author": "INTERNATIONAL MARITIME ORGANIZATION (IMO)",
+        "title": "Revised Guidance to the Master for Avoiding Dangerous Situations in Adverse Weather and Sea Conditions",
+        "edition": "MSC.1/Circ.1228, 11 January 2007",
+        "locator": "IMO MSC.1/Circ.1228 (11 January 2007), Annex §4.2.1, p.4",
+        "url": "https://drive.google.com/file/d/17AT9hwKHkq0LHbL1hhncqk8ONPArtsLT/view"
+      },
+      "tags": [
+        "Mar adverso e informações de manobra a bordo",
+        "Surf-riding",
+        "surf-riding",
+        "manobrabilidade",
+        "msc1228",
+        "msc1228::s3"
+      ],
+      "taxonomy": {
+        "subject_id": "I",
+        "subject_slug": "manobrabilidade",
+        "bibliography_id": "msc1228",
+        "chapter_id": "msc1228::s3",
+        "topic_id": "I-msc1228-s3-6-47-surf-riding",
+        "subtopic_id": null
+      },
+      "tracking": {
+        "subject_slug": "manobrabilidade",
+        "work": {
+          "id": "msc1228",
+          "title": "IMO MSC.1/Circ.1228 — Revised Guidance in Adverse Weather",
+          "author": "INTERNATIONAL MARITIME ORGANIZATION (IMO)"
+        },
+        "chapter": {
+          "id": "msc1228::s3",
+          "number": "s3",
+          "title": "3. Dangerous phenomena",
+          "label": "3. Dangerous phenomena"
+        },
+        "section": "Annex §4.2.1 For surf-riding and broaching-to, p.4",
+        "module": "6. Mar adverso e informações de manobra a bordo",
+        "topic": {
+          "id": "I-msc1228-s3-6-47-surf-riding",
+          "title": "Surf-riding"
+        }
+      },
+      "provenance": {
+        "method": "individual-source-audit",
+        "rewrite_reason": "removido enunciado-modelo e alternativas genéricas; reconstruída a questão a partir da seção primária diretamente inspecionada",
+        "source_audit": {
+          "audit_id": "PSCPP-MAN-139",
+          "reviewed_on": "2026-12-03",
+          "baseline_main_sha": "b3db0c3ddda46c7deb87ae239a0ef33f848c8341",
+          "canonical_blob_sha": "7d91a960b5901e1595e723d0382ddd3693616a62",
+          "prior_served_layer": "canonical",
+          "primary_source": {
+            "author": "INTERNATIONAL MARITIME ORGANIZATION (IMO)",
+            "title": "Revised Guidance to the Master for Avoiding Dangerous Situations in Adverse Weather and Sea Conditions",
+            "edition": "MSC.1/Circ.1228, 11 January 2007",
+            "locator": "IMO MSC.1/Circ.1228 (11 January 2007), Annex §4.2.1, p.4",
+            "url": "https://drive.google.com/file/d/17AT9hwKHkq0LHbL1hhncqk8ONPArtsLT/view",
+            "drive_file_id": "17AT9hwKHkq0LHbL1hhncqk8ONPArtsLT"
+          },
+          "fields_reviewed": [
+            "enunciado",
+            "alternativas A–E",
+            "gabarito",
+            "justificativa",
+            "obra",
+            "edição",
+            "capítulo",
+            "seção",
+            "página",
+            "taxonomia",
+            "módulo",
+            "topic_code",
+            "camada servida",
+            "catálogo",
+            "resposta única",
+            "estado de atividade"
+          ],
+          "result": "reviewed-and-corrected",
+          "source_evidence": "IMO MSC.1/Circ.1228 §4.2.1: surf-riding/broaching-to may occur when 135°<α<225° and ship speed is higher than the stated threshold; course, speed or both should be taken outside the dangerous region.",
+          "answer_uniqueness": "A alternativa B é a única que reproduz o dado ou distinção específica do localizador; os distratores restantes invertem a relação, confundem fenômenos ou excedem o alcance da fonte."
+        }
+      }
+    },
+    {
+      "id": "MAN-1048",
+      "subject": "Manobrabilidade do Navio",
+      "module": "6. Mar adverso e informações de manobra a bordo",
+      "topic_code": "6.48",
+      "topic": "Broaching-to",
+      "difficulty": "Difícil",
+      "style": "Normativa",
+      "question": "A MSC.1/Circ.1228 afirma que, na condição de surf-riding, broaching-to “may occur”. Qual interpretação preserva corretamente o alcance dessa expressão?",
+      "options": [
+        {
+          "key": "A",
+          "text": "Todo episódio de surf-riding produz necessariamente broaching-to e emborcamento."
+        },
+        {
+          "key": "B",
+          "text": "Surf-riding e broaching-to são nomes diferentes para o mesmo movimento, sem distinção operacional."
+        },
+        {
+          "key": "C",
+          "text": "Broaching-to é uma possibilidade, não uma consequência inevitável: pode envolver mudança súbita de aproamento e banda inesperadamente grande, com risco de emborcamento."
+        },
+        {
+          "key": "D",
+          "text": "Broaching-to ocorre apenas quando o navio está parado em mar calmo."
+        },
+        {
+          "key": "E",
+          "text": "A expressão indica que broaching-to só ocorre em mar de proa e nunca em mar de popa ou alheta."
+        }
+      ],
+      "correct_answer": "C",
+      "explanation": "IMO MSC.1/Circ.1228 §3.1.1 uses 'may occur' for broaching-to during surf-riding conditions; it describes sudden heading change and unexpected large heeling with capsize danger, not an inevitable outcome. O §3.1.1 descreve primeiro surf-riding e, em seguida, diz que broaching-to may occur nessa situação. A formulação indica possibilidade, não inevitabilidade. O fenômeno adicional é caracterizado por mudança súbita do aproamento e banda inesperadamente grande, que pode levar ao emborcamento. A e B transformam possibilidade em necessidade ou confundem fenômenos distintos.",
+      "source": {
+        "author": "INTERNATIONAL MARITIME ORGANIZATION (IMO)",
+        "title": "Revised Guidance to the Master for Avoiding Dangerous Situations in Adverse Weather and Sea Conditions",
+        "edition": "MSC.1/Circ.1228, 11 January 2007",
+        "locator": "IMO MSC.1/Circ.1228 (11 January 2007), Annex §3.1.1, p.3",
+        "url": "https://drive.google.com/file/d/17AT9hwKHkq0LHbL1hhncqk8ONPArtsLT/view"
+      },
+      "tags": [
+        "Mar adverso e informações de manobra a bordo",
+        "Broaching-to",
+        "broaching-to",
+        "manobrabilidade",
+        "msc1228",
+        "msc1228::s3"
+      ],
+      "taxonomy": {
+        "subject_id": "I",
+        "subject_slug": "manobrabilidade",
+        "bibliography_id": "msc1228",
+        "chapter_id": "msc1228::s3",
+        "topic_id": "I-msc1228-s3-6-48-broaching-to",
+        "subtopic_id": null
+      },
+      "tracking": {
+        "subject_slug": "manobrabilidade",
+        "work": {
+          "id": "msc1228",
+          "title": "IMO MSC.1/Circ.1228 — Revised Guidance in Adverse Weather",
+          "author": "INTERNATIONAL MARITIME ORGANIZATION (IMO)"
+        },
+        "chapter": {
+          "id": "msc1228::s3",
+          "number": "s3",
+          "title": "3. Dangerous phenomena",
+          "label": "3. Dangerous phenomena"
+        },
+        "section": "Annex §3.1.1 Surf-riding and broaching-to, p.3",
+        "module": "6. Mar adverso e informações de manobra a bordo",
+        "topic": {
+          "id": "I-msc1228-s3-6-48-broaching-to",
+          "title": "Broaching-to"
+        }
+      },
+      "provenance": {
+        "method": "individual-source-audit",
+        "rewrite_reason": "removido enunciado-modelo e alternativas genéricas; reconstruída a questão a partir da seção primária diretamente inspecionada",
+        "source_audit": {
+          "audit_id": "PSCPP-MAN-139",
+          "reviewed_on": "2026-12-03",
+          "baseline_main_sha": "b3db0c3ddda46c7deb87ae239a0ef33f848c8341",
+          "canonical_blob_sha": "7d91a960b5901e1595e723d0382ddd3693616a62",
+          "prior_served_layer": "canonical",
+          "primary_source": {
+            "author": "INTERNATIONAL MARITIME ORGANIZATION (IMO)",
+            "title": "Revised Guidance to the Master for Avoiding Dangerous Situations in Adverse Weather and Sea Conditions",
+            "edition": "MSC.1/Circ.1228, 11 January 2007",
+            "locator": "IMO MSC.1/Circ.1228 (11 January 2007), Annex §3.1.1, p.3",
+            "url": "https://drive.google.com/file/d/17AT9hwKHkq0LHbL1hhncqk8ONPArtsLT/view",
+            "drive_file_id": "17AT9hwKHkq0LHbL1hhncqk8ONPArtsLT"
+          },
+          "fields_reviewed": [
+            "enunciado",
+            "alternativas A–E",
+            "gabarito",
+            "justificativa",
+            "obra",
+            "edição",
+            "capítulo",
+            "seção",
+            "página",
+            "taxonomia",
+            "módulo",
+            "topic_code",
+            "camada servida",
+            "catálogo",
+            "resposta única",
+            "estado de atividade"
+          ],
+          "result": "reviewed-and-corrected",
+          "source_evidence": "IMO MSC.1/Circ.1228 §3.1.1 uses 'may occur' for broaching-to during surf-riding conditions; it describes sudden heading change and unexpected large heeling with capsize danger, not an inevitable outcome.",
+          "answer_uniqueness": "A alternativa C é a única que reproduz o dado ou distinção específica do localizador; os distratores restantes invertem a relação, confundem fenômenos ou excedem o alcance da fonte."
+        }
+      }
+    }
+  ]
+}

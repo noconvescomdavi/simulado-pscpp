@@ -1,0 +1,138 @@
+{
+  "audit": {
+    "batch": "Manobrabilidade lote 145",
+    "audit_id": "PSCPP-MAN-145",
+    "reviewed_on": "2026-12-03",
+    "baseline_main_sha": "b3db0c3ddda46c7deb87ae239a0ef33f848c8341",
+    "canonical_bank_path": "data/questions/manobrabilidade.json",
+    "canonical_bank_blob_sha": "7d91a960b5901e1595e723d0382ddd3693616a62",
+    "restoration_loader_path": "lib/question-restorations.js",
+    "source_files": [
+      {
+        "title": "Lewis (ed.), Principles of Naval Architecture, Volume III, Second Revision",
+        "url": "https://drive.google.com/file/d/1Za6N1Cbbo6v_ZZ-g1UxFWQ82SLsMrOjp/view",
+        "checked_locators": [
+          "Chapter IX §3.1, printed pp.195–196",
+          "Chapter IX §3.2, printed p.196",
+          "Chapter IX §4.3, printed pp.202–203"
+        ]
+      }
+    ]
+  },
+  "schema_version": "1.0",
+  "subject": "manobrabilidade",
+  "questions": [
+    {
+      "id": "MAN-1628",
+      "question": "Após uma perturbação momentânea, um navio inicialmente em trajetória retilínea volta a seguir uma linha reta e conserva também a direção da trajetória inicial. Na classificação de estabilidade de movimento apresentada por Lewis, essa condição é denominada:",
+      "options": [
+        {
+          "key": "A",
+          "text": "estabilidade em linha reta ou dinâmica, que conserva a trajetória retilínea, mas não necessariamente sua direção."
+        },
+        {
+          "key": "B",
+          "text": "estabilidade posicional, que exige apenas conservar a direção, sem recuperar a posição transversal original."
+        },
+        {
+          "key": "C",
+          "text": "estabilidade direcional, que conserva tanto o caráter retilíneo quanto a direção da trajetória inicial."
+        },
+        {
+          "key": "D",
+          "text": "instabilidade direcional, caracterizada pela divergência contínua da trajetória após cessar a perturbação."
+        },
+        {
+          "key": "E",
+          "text": "estabilidade transversal intacta, definida exclusivamente pela posição vertical do centro de gravidade."
+        }
+      ],
+      "correct_answer": "C",
+      "explanation": "Lewis distingue os atributos conservados pela trajetória final. Na estabilidade em linha reta ou dinâmica (Case I), o navio retoma uma trajetória retilínea, mas pode seguir em direção diferente da inicial. Na estabilidade direcional (Case II), conserva a trajetória retilínea e sua direção original. A estabilidade posicional (Case IV) é mais exigente: recupera também a posição transversal original. A questão cobra a definição classificatória, não afirma que um navio autopropulsado de popa possua estabilidade direcional com controles fixos; §3.2 esclarece que, no plano horizontal, essa condição exige controles trabalhando.",
+      "source": {
+        "author": "LEWIS, Edward V. (ed.)",
+        "title": "Principles of Naval Architecture, Volume III",
+        "edition": "Second Revision, 1988/1989 printing",
+        "locator": "Chapter IX, §3.1 — Definitions of Motion Stability, printed pp.195–196; §3.2 for controls-fixed/controls-working qualification, printed p.196"
+      },
+      "provenance": {
+        "method": "individual-source-audit",
+        "audit_batch": "Manobrabilidade lote 145",
+        "source_url": "https://drive.google.com/file/d/1Za6N1Cbbo6v_ZZ-g1UxFWQ82SLsMrOjp/view"
+      },
+      "validation": {
+        "source_verified": true,
+        "key_verified": true,
+        "unique_answer_checked": true,
+        "duplicate_checked": false,
+        "verified_locator": true,
+        "verified_on": "2026-12-03",
+        "review": "Definição cotejada diretamente nas páginas impressas 195–196 do PDF da Biblioteca. A resposta C corresponde a Case II; distratores A e B representam, respectivamente, Case I e Case IV."
+      },
+      "taxonomy": {
+        "subject_id": "I",
+        "subject_slug": "manobrabilidade",
+        "bibliography_id": "pna-v3",
+        "chapter_id": "pna-v3::ch9-s3",
+        "topic_id": "I-pna-v3-ch9-s3-4-34-estabilidade-direcional",
+        "subtopic_id": null
+      }
+    },
+    {
+      "id": "MAN-1629",
+      "question": "No ensaio espiral direto de Dieudonné, utilizado para investigar as características de estabilidade direcional do navio, qual procedimento permite construir a relação entre ângulo de leme e taxa de guinada em regime permanente?",
+      "options": [
+        {
+          "key": "A",
+          "text": "Alternar o leme para bombordo e boreste quando o rumo atinge ângulos de execução predefinidos, registrando os primeiros e segundos sobressinais."
+        },
+        {
+          "key": "B",
+          "text": "Manter uma taxa de guinada constante e medir o ângulo médio de leme necessário, repetindo o procedimento para várias taxas de guinada."
+        },
+        {
+          "key": "C",
+          "text": "Aplicar uma guinada inicial e colocar o leme a meio, observando se a taxa de guinada decai até zero ou permanece residual."
+        },
+        {
+          "key": "D",
+          "text": "Estabilizar o navio em rumo e velocidade, aplicar um ângulo de leme e mantê-lo até a taxa de guinada se estabilizar; repetir em pequenos incrementos de leme para ambos os bordos, aguardando o regime em cada ajuste."
+        },
+        {
+          "key": "E",
+          "text": "Aplicar leme máximo a um bordo e registrar avanço, afastamento e diâmetro tático durante uma única curva de giro."
+        }
+      ],
+      "correct_answer": "D",
+      "explanation": "No ensaio espiral direto, o navio é estabilizado em rumo e velocidade; o leme é aplicado e mantido até que a taxa de guinada atinja valor estacionário. Em seguida, o ângulo é alterado em pequenos incrementos, aguardando-se novo regime em cada posição, do leme a boreste para bombordo e de volta. Os pares ângulo de leme/taxa de guinada formam a curva usada para avaliar estabilidade. A alternativa B descreve o ensaio espiral reverso de Bech; A descreve o zigue-zague; C descreve o pullout; E descreve a curva de giro.",
+      "source": {
+        "author": "LEWIS, Edward V. (ed.)",
+        "title": "Principles of Naval Architecture, Volume III",
+        "edition": "Second Revision, 1988/1989 printing",
+        "locator": "Chapter IX, §4.3 — The Dieudonné Spiral Maneuver, printed pp.202–203"
+      },
+      "provenance": {
+        "method": "individual-source-audit",
+        "audit_batch": "Manobrabilidade lote 145",
+        "source_url": "https://drive.google.com/file/d/1Za6N1Cbbo6v_ZZ-g1UxFWQ82SLsMrOjp/view"
+      },
+      "validation": {
+        "source_verified": true,
+        "key_verified": true,
+        "unique_answer_checked": true,
+        "duplicate_checked": false,
+        "verified_locator": true,
+        "verified_on": "2026-12-03",
+        "review": "Procedimento conferido diretamente nas páginas impressas 202–203. Distratores contrastados com §4.4 (reverse spiral), pullout, zigue-zague e turning circle."
+      },
+      "taxonomy": {
+        "subject_id": "I",
+        "subject_slug": "manobrabilidade",
+        "bibliography_id": "pna-v3",
+        "chapter_id": "pna-v3::ch9-s4",
+        "topic_id": "I-pna-v3-ch9-s4-4-35-curva-espiral",
+        "subtopic_id": null
+      }
+    }
+  ]
+}
