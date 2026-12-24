@@ -1,0 +1,87 @@
+{
+  "questions": [
+    {
+      "id": "MAN-1745",
+      "question": "Um navio de casco simétrico navega paralelo ao eixo de um canal retilíneo, de seção transversal constante e simétrica, mas mantém-se deslocado em direção à margem de boreste. Desprezando vento, corrente transversal e ações corretivas do leme, qual tendência hidrodinâmica é descrita por Lewis para essa condição idealizada?",
+      "options": [
+        {
+          "key": "A",
+          "text": "A força lateral tende a afastar o navio da margem próxima, enquanto o momento de guinada leva a proa para essa mesma margem; ambos diminuem quando o canal se estreita."
+        },
+        {
+          "key": "B",
+          "text": "Não surgem força lateral nem momento de guinada, pois o eixo do navio permanece paralelo ao eixo do canal, mesmo estando fora da linha central."
+        },
+        {
+          "key": "C",
+          "text": "A força lateral tende a levar o navio à margem próxima, mas o momento de guinada mantém a proa paralela à margem; a largura do canal não altera esses efeitos."
+        },
+        {
+          "key": "D",
+          "text": "A assimetria do escoamento produz somente força vertical e não modifica a tendência de guinada do navio."
+        },
+        {
+          "key": "E",
+          "text": "A força lateral tende a atrair o navio para a margem próxima, enquanto o momento de guinada tende a levar a proa para a margem oposta; as magnitudes desses efeitos aumentam à medida que a largura do canal diminui."
+        }
+      ],
+      "correct_answer": "E",
+      "explanation": "Na configuração idealizada descrita por Lewis, o navio está paralelo ao eixo do canal, mas deslocado da linha central. A menor folga entre o casco e a margem próxima acelera o escoamento nesse lado em relação ao lado oposto, quebrando a simetria de pressão. O resultado é uma força lateral que atrai o navio para a margem próxima e um momento que tende a girar a proa para a margem distante. Lewis registra que os coeficientes associados à posição lateral e ao momento aumentam em magnitude quando a largura do canal diminui. A ausência de força e momento aplica-se ao caso simétrico sobre a linha central, não ao navio deslocado. A descrição é restrita às hipóteses geométricas e cinemáticas do modelo; não deve ser generalizada sem ressalvas a margens assimétricas, canais variáveis ou outras condições ambientais.",
+      "source": {
+        "author": "LEWIS, Edward V. (ed.)",
+        "title": "Principles of Naval Architecture, Volume III",
+        "edition": "Second Revision (third edition), copyright 1989",
+        "locator": "Chapter IX, §13.3 — Effects of Narrow Channels, p. impressa 282 (PDF p.291); catálogo PSCPP: Chapter IX, Section 13, pp. impressas 288–299",
+        "url": "https://drive.google.com/file/d/1Za6N1Cbbo6v_ZZ-g1UxFWQ82SLsMrOjp/view"
+      },
+      "tags": [
+        "Efeitos ambientais, águas rasas e interações",
+        "Efeito de banco",
+        "interação navio-margem",
+        "força lateral",
+        "momento de guinada",
+        "manobrabilidade",
+        "pna-v3",
+        "pna-v3::ch9-s13",
+        "efeito-de-banco"
+      ],
+      "taxonomy": {
+        "subject_id": "I",
+        "subject_slug": "manobrabilidade",
+        "bibliography_id": "pna-v3",
+        "chapter_id": "pna-v3::ch9-s13",
+        "topic_id": "I-pna-v3-ch9-s13-5-43-efeito-de-banco",
+        "subtopic_id": null
+      },
+      "tracking": {
+        "subject_slug": "manobrabilidade",
+        "work": {
+          "id": "pna-v3",
+          "title": "LEWIS — Principles of Naval Architecture, Volume III",
+          "author": "LEWIS, Edward V."
+        },
+        "chapter": {
+          "id": "pna-v3::ch9-s13",
+          "number": "ch9-s13",
+          "title": "Chapter IX — Section 13: Vessel Waterway Interactions",
+          "label": "Chapter IX — Section 13: Vessel Waterway Interactions"
+        },
+        "section": "Chapter IX — Section 13: Vessel Waterway Interactions",
+        "module": "5. Efeitos ambientais, águas rasas e interações",
+        "topic": {
+          "id": "I-pna-v3-ch9-s13-5-43-efeito-de-banco",
+          "title": "Efeito de banco"
+        }
+      },
+      "provenance": {
+        "technical_audit": {
+          "baseline_commit": "ed166b3cab90597c527b286c8fe526d873f1260d",
+          "reason": "individual-source-audit-man1745",
+          "reviewed_on": "2026-12-24",
+          "method": "primary-source-extracted-text-review",
+          "supporting_sources": []
+        }
+      }
+    }
+  ]
+}
