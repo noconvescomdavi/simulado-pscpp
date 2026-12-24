@@ -1,0 +1,150 @@
+{
+  "audit": {
+    "batch": "Manobrabilidade MAN-1736",
+    "audit_id": "PSCPP-MAN-155",
+    "reviewed_on": "2026-12-24",
+    "baseline_main_sha": "b3db0c3ddda46c7deb87ae239a0ef33f848c8341",
+    "canonical_bank_path": "data/questions/manobrabilidade.json",
+    "canonical_bank_blob_sha": "7d91a960b5901e1595e723d0382ddd3693616a62",
+    "canonical_record_count": 4089,
+    "catalog_path": "data/study/bibliography.js",
+    "catalog_blob_sha": "e5ab2901f77987859aa4148b8b08189a508e7472",
+    "source_files": [
+      {
+        "title": "Lewis (ed.), Principles of Naval Architecture, Volume III",
+        "edition": "Second Revision (third edition), 1989",
+        "drive_url": "https://drive.google.com/file/d/1Za6N1Cbbo6v_ZZ-g1UxFWQ82SLsMrOjp/view",
+        "drive_file_id": "1Za6N1Cbbo6v_ZZ-g1UxFWQ82SLsMrOjp",
+        "catalog_key": "pna-v3",
+        "catalog_chapter_key": "ch9-s3",
+        "checked_locators": [
+          "Chapter IX §3.1, printed pp.195–196",
+          "Chapter IX §3.2, printed p.196"
+        ],
+        "evidence": "§3.1 defines Case II directional stability as retaining both straightness and the initial direction in the final path. Case I retains straightness but not direction; Case III reaches the Case II final path without oscillation; Case IV restores original transverse position as well. §3.2 states that a self-propelled surface ship with stern propulsion in the horizontal plane cannot have directional stability with controls fixed."
+      }
+    ],
+    "records": [
+      {
+        "id": "MAN-1736",
+        "answer_before": "A",
+        "answer_after": "A",
+        "prior_served_layer": "canonical",
+        "served_layer_after": "data/question-restorations/manobrabilidade-fontes-lote-155.json",
+        "result": "source-verified-editorial-and-taxonomy-correction",
+        "figure_3_visual_status": "not visually inspected; text description and caption available in source extraction"
+      }
+    ],
+    "preservation": [
+      "ID MAN-1736 and original gabarito A preserved",
+      "module 4, topic_code 4.34 and topic label preserved",
+      "no explicit activity or quarantine override",
+      "canonical bank and separate Simulado PSCPP bank not modified",
+      "user records and history not modified"
+    ]
+  },
+  "questions": [
+    {
+      "id": "MAN-1736",
+      "subject": "Manobrabilidade do Navio",
+      "module": "4. Controlabilidade e padrões de manobrabilidade",
+      "topic_code": "4.34",
+      "topic": "Estabilidade direcional",
+      "difficulty": "Médio",
+      "style": "Conceitual",
+      "question_type": "Múltipla escolha",
+      "taxonomy": {
+        "subject_id": "I",
+        "subject_slug": "manobrabilidade",
+        "bibliography_id": "pna-v3",
+        "chapter_id": "pna-v3::ch9-s3",
+        "topic_id": "I-pna-v3-ch9-s3-4-34-estabilidade-direcional",
+        "subtopic_id": null
+      },
+      "tracking": {
+        "subject_slug": "manobrabilidade",
+        "work": {
+          "id": "pna-v3",
+          "title": "LEWIS — Principles of Naval Architecture, Volume III",
+          "author": "LEWIS, Edward V. (ed.)"
+        },
+        "chapter": {
+          "id": "pna-v3::ch9-s3",
+          "number": "ch9-s3",
+          "title": "Chapter IX — Section 3: Motion Stability",
+          "label": "Chapter IX — Section 3: Motion Stability"
+        },
+        "section": "Chapter IX, §3.1 — Definitions of Motion Stability",
+        "module": "4. Controlabilidade e padrões de manobrabilidade",
+        "topic": {
+          "id": "I-pna-v3-ch9-s3-4-34-estabilidade-direcional",
+          "title": "Estabilidade direcional"
+        }
+      },
+      "source": {
+        "author": "LEWIS, Edward V. (ed.)",
+        "title": "Principles of Naval Architecture, Volume III",
+        "edition": "Second Revision (third edition), 1989",
+        "locator": "Chapter IX, §3.1, printed pp. 195–196"
+      },
+      "tags": [
+        "Controlabilidade e padrões de manobrabilidade",
+        "Estabilidade direcional",
+        "estabilidade direcional",
+        "manobrabilidade",
+        "pna-v3",
+        "pna-v3::ch9-s3",
+        "estabilidade-direcional",
+        "pscpp-style-v4"
+      ],
+      "provenance": {
+        "source_audit": {
+          "audit_id": "PSCPP-MAN-155",
+          "reviewed_on": "2026-12-24",
+          "primary_source": "Lewis (ed.), Principles of Naval Architecture, Volume III, Second Revision (third edition), 1989.",
+          "evidence": "Chapter IX §3.1, printed pp. 195–196, defines directional stability (Case II) as retention in the final path of both the straight-line attribute and the direction of the initial path after release from a disturbance. Case I retains straightness but not direction; Case III reaches the Case II final path without oscillation; Case IV returns to the original path and therefore also retains transverse position. Section 3.2 clarifies that a self-propelled surface ship in the horizontal plane with stern propulsion cannot possess directional stability with controls fixed, so the item explicitly frames the concept with controls working.",
+          "source_url": "https://drive.google.com/file/d/1Za6N1Cbbo6v_ZZ-g1UxFWQ82SLsMrOjp/view",
+          "checks": [
+            "enunciado",
+            "cinco alternativas",
+            "resposta única por contraste entre Cases I–IV",
+            "gabarito",
+            "justificativa",
+            "edição e ano conferidos na folha de copyright e prefácio",
+            "capítulo, seção e páginas impressas",
+            "taxonomia",
+            "tracking",
+            "preservação do estado de atividade"
+          ],
+          "result": "source-cited-editorial-correction; runtime-validation-pending",
+          "figure_3": "Legenda e referência da Figura 3 confirmadas no texto da página impressa 195; inspeção visual da imagem da figura não foi disponibilizada pela extração desta rodada."
+        }
+      },
+      "question": "No enquadramento de estabilidade de movimento de Lewis, considerando os controles em operação, qual descrição caracteriza a estabilidade direcional (Case II) após uma perturbação breve?",
+      "options": [
+        {
+          "key": "A",
+          "text": "Após a liberação da força perturbadora, a trajetória final permanece retilínea e conserva a direção da trajetória inicial, embora possa ficar lateralmente deslocada em relação à posição original."
+        },
+        {
+          "key": "B",
+          "text": "Após a perturbação, a trajetória final permanece retilínea, mas pode assumir direção diferente da trajetória inicial."
+        },
+        {
+          "key": "C",
+          "text": "Após a perturbação, o navio retorna exatamente à trajetória original, conservando tanto a direção quanto a posição transversal inicial."
+        },
+        {
+          "key": "D",
+          "text": "Após a perturbação, o navio passa suavemente à mesma trajetória final da estabilidade direcional, sem oscilar durante a resposta."
+        },
+        {
+          "key": "E",
+          "text": "A estabilidade direcional é determinada pela manutenção de potência propulsiva constante, independentemente da direção da trajetória final."
+        }
+      ],
+      "correct_answer": "A",
+      "explanation": "Lewis classifica como Case II a estabilidade direcional: após a força perturbadora ser removida, a trajetória final conserva tanto o caráter retilíneo quanto a direção da trajetória inicial. A trajetória pode, contudo, ficar transversalmente deslocada. A alternativa B descreve o Case I, que conserva a retidão mas não necessariamente a direção; D descreve o Case III, que chega à trajetória final do Case II sem oscilar; C descreve o Case IV, estabilidade posicional, que também recupera a posição transversal original. A seção 3.2 esclarece que, no plano horizontal de navios autopropulsados com propulsão a ré, a estabilidade direcional não existe com controles fixos e requer controles em operação."
+    }
+  ]
+}
