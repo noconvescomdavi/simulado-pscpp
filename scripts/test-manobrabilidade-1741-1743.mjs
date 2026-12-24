@@ -1,5 +1,6 @@
 import assert from "node:assert/strict";
 import { readFile } from "node:fs/promises";
+import { questionMatchesFilters, buildQuestionFilterFacets } from "../lib/question-filters.js";
 
 const read = async (path) => readFile(new URL(path, import.meta.url), "utf8");
 const canonical = JSON.parse(await read("../data/questions/manobrabilidade.json"));
@@ -30,6 +31,8 @@ const byId = new Map(canonical.questions.map((q) => [String(q.id), q]));
 assert.equal(byId.size, canonical.questions.length, "IDs duplicados no canônico");
 assert.equal(pack.questions.length, expected.length);
 
+const mergedQuestions = [];
+
 for (const item of expected) {
   const original = byId.get(item.id);
   const matches = pack.questions.filter((q) => q.id === item.id);
@@ -48,9 +51,16 @@ for (const item of expected) {
   assert.equal(merged.taxonomy.chapter_id, item.chapter);
   assert.ok(merged.question.toLowerCase().includes(item.query));
 
+  mergedQuestions.push(merged);
+  assert.ok(questionMatchesFilters(merged, { work_id: item.work, chapter_id: item.chapter, query: item.query }, "manobrabilidade"), `${item.id}: filtro runtime por obra/capítulo/termo falhou`);
+
   for (const key of ["active", "status", "validation_status", "quarantine_reason"]) {
     assert.deepEqual(merged[key], original[key], `${item.id}: estado ${key} alterado`);
     assert.equal(Object.hasOwn(edit, key), false, `${item.id}: override tenta alterar estado ${key}`);
   }
 }
-console.log("MAN-1741–1743: JSON, IDs, gabaritos, alternativas, fontes, taxonomia, preservação de estado, conexão ao serving e contratos dos filtros validados.");
+const facets = buildQuestionFilterFacets(mergedQuestions, "manobrabilidade");
+assert.ok(facets.works.some((x) => x.id === "pna-v3"));
+assert.ok(facets.chapters.some((x) => x.id === "pna-v3::ch9-s12"));
+assert.ok(facets.chapters.some((x) => x.id === "pna-v3::ch9-s13"));
+console.log("MAN-1741–1743: JSON, IDs, gabaritos, alternativas, fontes, taxonomia, preservação de estado, conexão ao serving e filtros runtime validados.");
