@@ -620,18 +620,28 @@
         }
       ],
       "correct_answer": "B",
-      "explanation": "A sequência é V, F, V, F. O PNA III apresenta curvas distintas para o leme em corrente livre e no jato do propulsor. O estol é hidrodinâmico e decorre da separação do escoamento. A razão de aspecto finita permite escoamento cruzado e reduz a sustentação para um dado ângulo. A interação casco-leme também ocorre em condições práticas de águas profundas, não apenas em águas rasas. Alternativa B.",
+      "explanation": "I — V: §14.2 apresenta curvas de coeficiente de força normal em função do ângulo de ataque para leme em corrente livre e no jato do propulsor (Fig. 248, PDF p. 302, página impressa 293). II — F: a mesma seção define estol como descontinuidade na curva de sustentação em função do ângulo de ataque, associada ao avanço da separação do escoamento no lado de jusante (PDF p. 302, página impressa 293). III — V: §14.4 explica que uma superfície de razão de aspecto finita desenvolve escoamento cruzado do lado de alta para o de baixa pressão, reduzindo a sustentação para um mesmo ângulo de ataque (PDF pp. 307–308, páginas impressas 298–299). IV — F: §14.6 demonstra que a proximidade e a geometria do casco alteram a razão de aspecto efetiva e a sustentação do leme conforme sua deflexão; essa interação casco-leme não se limita à navegação em águas rasas (PDF pp. 317–318, páginas impressas 308–309). Sequência V–F–V–F: alternativa B.",
       "source": {
         "author": "LEWIS, Edward V.",
         "title": "Principles of Naval Architecture, Volume III",
-        "edition": "Second Revision, 1989",
-        "locator": "Chapter IX — Controllability, §§14.1, 14.2 and 14.4, PDF pp.301–302 and 307–308 (printed pp.292–293 and 298–299)"
+        "edition": "Second Revision (third edition), 1989",
+        "locator": "Chapter IX — Section 14: §14.2, PDF pp. 301–302 (printed pp. 292–293); §14.4, PDF pp. 307–308 (printed pp. 298–299); §14.6, PDF pp. 317–318 (printed pp. 308–309)."
       },
       "provenance": {
         "technical_audit": {
           "baseline_commit": "816268d5c19ac17724d0162be272442d1c5f06c3",
           "reason": "individual-source-audit-lote-132",
           "reviewed_on": "2026-12-02"
+        },
+        "source_audit": {
+          "rechecked_on": "2026-12-09",
+          "primary_source": "Lewis, Principles of Naval Architecture, Second Revision (third edition), Volume III; copyright 1989; first printing November 1989.",
+          "verified_locators": [
+            "Section 14.2 — PDF pp. 301–302; printed pp. 292–293.",
+            "Section 14.4 — PDF pp. 307–308; printed pp. 298–299.",
+            "Section 14.6 — PDF pp. 317–318; printed pp. 308–309."
+          ],
+          "catalog_note": "taxonomy remains pna-v3::ch9-s14. The bibliography.js pageStart/pageEnd range (300–324) must be reconciled separately with the PDF's printed page labels before changing the catalog."
         }
       },
       "module": "3. Superfícies de controle - lemes",
