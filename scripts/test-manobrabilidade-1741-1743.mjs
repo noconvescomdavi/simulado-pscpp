@@ -23,7 +23,7 @@ assert.ok(catalog.includes('E("larsson-resistance"'));
 const expected = [
   { id: "MAN-1741", answer: "A", work: "pna-v3", chapter: "pna-v3::ch9-s12", query: "vento" },
   { id: "MAN-1742", answer: "B", work: "pna-v3", chapter: "pna-v3::ch9-s12", query: "corrente" },
-  { id: "MAN-1743", answer: "C", work: "larsson-resistance", chapter: "larsson-resistance::ch5", query: "águas rasas" },
+  { id: "MAN-1743", answer: "C", work: "larsson-resistance", chapter: "larsson-resistance::ch5", query: "água rasa" },
 ];
 
 const byId = new Map(canonical.questions.map((q) => [String(q.id), q]));
