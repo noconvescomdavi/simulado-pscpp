@@ -1,0 +1,96 @@
+{
+  "audit": "PSCPP_Auditoria_Banco_a_Banco",
+  "date": "2026-12-06",
+  "subject": "manobrabilidade",
+  "batch": 203,
+  "repository": "noconvescomdavi/simulado-pscpp",
+  "branch": "audit/manobrabilidade-condicoes-ensaios-lote160-20261204",
+  "latest_code_commit": "69c27494238e24edd011cfc6f939ce3a8026565e",
+  "baseline_main": {
+    "sha": "b3db0c3ddda46c7deb87ae239a0ef33f848c8341",
+    "canonical_bank_path": "data/questions/manobrabilidade.json",
+    "canonical_bank_blob_sha": "7d91a960b5901e1595e723d0382ddd3693616a62",
+    "question_count": 4089
+  },
+  "paths": {
+    "restoration": "data/question-restorations/manobrabilidade-fontes-lote-202.json",
+    "loader": "lib/question-restorations.js",
+    "bibliography": "data/study/bibliography.js",
+    "catalog": "reports/bibliography-catalog.json"
+  },
+  "reviewed": [
+    {
+      "id": "MAN-1088",
+      "status": "override lote 199 existente; não repetido; runtime pendente"
+    },
+    {
+      "id": "MAN-1089",
+      "status": "override lote 197 existente; não repetido; runtime pendente"
+    },
+    {
+      "id": "MAN-1090",
+      "status": "override lote 200 existente; não repetido; runtime pendente"
+    },
+    {
+      "id": "MAN-1091",
+      "status": "reconstruída no lote 202 com base em PNA III Chapter IX §10.9, página impressa 263 (PDF p.272); gabarito A preservado; runtime pendente"
+    }
+  ],
+  "pending": [
+    "MAN-1092",
+    "MAN-1093",
+    "MAN-1094",
+    "MAN-1095",
+    "MAN-1096",
+    "MAN-1097",
+    "homologação runtime/filtros/HTTP dos overrides 197,199,200,202",
+    "falha de CI baseline ANV-0006"
+  ],
+  "source_evidence": {
+    "work": "Lewis (ed.), Principles of Naval Architecture, Volume III, Second Revision (1988)",
+    "locator": "Chapter IX §10.9, printed p.263, PDF p.272",
+    "evidence": "Visual inspection of PDF page 272. For clearing a ship slip, astern speed after one ship length may be an adequate backing-speed criterion; desirable speed depends on operator experience and specific hydrographic conditions.",
+    "library_pdf": "turn22file0"
+  },
+  "correction": {
+    "id": "MAN-1091",
+    "before_answer": "A",
+    "after_answer": "A",
+    "reason": "The former broad claim about flow over hull, propeller and rudder and reduced steering effectiveness was not directly established by the cited text. The revised question tests the exact backing-performance criterion stated in §10.9.",
+    "canonical_bank_unchanged": true,
+    "student_history_unchanged": true,
+    "activity_states_unchanged": true,
+    "quarantine_unchanged": true,
+    "separate_simulado_bank_unchanged": true
+  },
+  "pr": {
+    "number": 406,
+    "state": "open",
+    "draft": true,
+    "head_sha": "69c27494238e24edd011cfc6f939ce3a8026565e"
+  },
+  "tests": {
+    "audit_main_question_banks": "SUCCESS on prior HEAD b78753a; new HEAD run pending",
+    "full_question_bank_audit": "SUCCESS on prior HEAD b78753a; new HEAD run pending",
+    "ci": "FAILURE on prior HEAD b78753a (run 47639963810); prior failure at ANV-0006 had identical baseline-main mismatch; new HEAD run pending",
+    "runtime_filters_http": "not yet verified"
+  },
+  "vercel": {
+    "preview_prior_head": {
+      "id": "dpl_Hk6ZzHtXiLyqHdf8EDHHEVeJXsm9",
+      "state": "READY",
+      "sha": "b78753a117c3ee028c9b09af4cbbad29be33115f"
+    },
+    "new_head": "deployment not yet confirmed",
+    "production": {
+      "state": "READY",
+      "sha": "b3db0c3ddda46c7deb87ae239a0ef33f848c8341",
+      "includes_corrections": false
+    }
+  },
+  "library": {
+    "search_for_checkpoint_prefix": "no matching checkpoint located",
+    "upload": "not attempted in this run; prior uploads failed library_storage_limit_exceeded"
+  },
+  "next": "Wait for Actions and Vercel for SHA 69c2749; validate served MAN-1091 and filters; investigate MAN-1092 individually. Do not leave Manobrabilidade until MAN-1088–MAN-1097 and gates are completed."
+}

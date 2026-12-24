@@ -1,0 +1,97 @@
+{
+  "checkpoint_prefix": "PSCPP_Auditoria_Banco_a_Banco",
+  "checkpoint": "Lote 197 — correção individual MAN-1089",
+  "date": "2026-12-06",
+  "bank": "Manobrabilidade",
+  "status": "ONE_ITEM_CORRECTED_IN_AUDIT_BRANCH; TECHNICAL_REVIEW_CONTINUES; NOT_MERGED; NOT_IN_PRODUCTION",
+  "main": {
+    "sha": "b3db0c3ddda46c7deb87ae239a0ef33f848c8341",
+    "bank_path": "data/questions/manobrabilidade.json",
+    "bank_blob": "7d91a960b5901e1595e723d0382ddd3693616a62",
+    "records": 4089,
+    "loader_path": "lib/question-restorations.js",
+    "loader_blob": "a337a1ae264aec158c7e7926e7f331070b40e4a4",
+    "catalog_path": "reports/bibliography-catalog.json",
+    "catalog_blob": "2ac17757ee52cc2c9b36156f2b07f9692c5d3744"
+  },
+  "branch": "audit/manobrabilidade-condicoes-ensaios-lote160-20261204",
+  "branch_head": "0446e584362426b6afaa7db8f7324b0bd94a6614",
+  "changes": [
+    {
+      "path": "data/question-restorations/manobrabilidade-fontes-lote-197.json",
+      "commit": "a97949ef9f2c250e43b8dfa2de719a99f6d41e1e",
+      "ids": [
+        "MAN-1089"
+      ],
+      "change": "Rewritten stem/options/explanation; answer D preserved; source locator narrowed to MSC/Circ.1053 Annex Chapter 2 §§2.1.1–2.1.3 and §2.2, printed Annex pp.30–31."
+    },
+    {
+      "path": "lib/question-restorations.js",
+      "commit": "0446e584362426b6afaa7db8f7324b0bd94a6614",
+      "change": "Imported batch 197 and added its question to auditedContentEdits.manobrabilidade."
+    }
+  ],
+  "reviewed": {
+    "MAN-1089": {
+      "old_answer": "D",
+      "new_answer": "D",
+      "status": "SOURCE_CORROBORATED_EDITORIAL_CORRECTION",
+      "evidence": "IMO MSC/Circ.1053 Annex §2.1.1: direct spiral is an orderly sequence of turning-circle tests to obtain steady turning rate versus rudder angle; §§2.1.2–2.1.3 explain use for suspected/marginal dynamic instability and limitations; §2.2 describes reverse spiral. Library primary PDF: Livro 06 - EXPLANATORY NOTES TO THE STANDARDS FOR SHIP MANOEUVRABILITY.pdf."
+    },
+    "MAN-1088": {
+      "answer": "C",
+      "status": "PENDING_SOURCE_LOCALIZATION",
+      "evidence": "MSC.137(76) Annex §§1–6 does not substantiate the current broad directional-stability definition. Lewis PNA Vol III relevant discussion found, but exact passage/page not yet reconciled."
+    }
+  },
+  "prior_items_unchanged": [
+    "MAN-1070",
+    "MAN-1071",
+    "MAN-1072",
+    "MAN-1073",
+    "MAN-1074",
+    "MAN-1075",
+    "MAN-1076",
+    "MAN-1077",
+    "MAN-1078",
+    "MAN-1079",
+    "MAN-1080",
+    "MAN-1081",
+    "MAN-1082",
+    "MAN-1083",
+    "MAN-1084",
+    "MAN-1085",
+    "MAN-1086",
+    "MAN-1087"
+  ],
+  "tests": {
+    "automated_bank_audit": "not_run_on_0446e584",
+    "runtime": "not_run",
+    "filters": "not_run",
+    "http_smoke": "not_run",
+    "baseline_main_CI": "prior_failure_in_Complete_assertion_stems_and_shared_component_regression",
+    "preview": "not_yet_created_for_0446e584",
+    "production": {
+      "status": "READY",
+      "sha": "b3db0c3ddda46c7deb87ae239a0ef33f848c8341"
+    }
+  },
+  "pr": {
+    "number": 406,
+    "state": "OPEN",
+    "draft": true,
+    "head_sha_before": "e9abb0b412a04f6174c270f6c3ba26555c265cbf",
+    "new_commits": [
+      "a97949ef9f2c250e43b8dfa2de719a99f6d41e1e",
+      "0446e584362426b6afaa7db8f7324b0bd94a6614"
+    ],
+    "merged": false
+  },
+  "invariants": [
+    "Canonical bank unchanged",
+    "Separate Simulado PSCPP bank untouched",
+    "User data, learner history and activity states untouched",
+    "No quarantined question reactivated"
+  ],
+  "next_batch": "Finish MAN-1088 with exact Lewis PNA Vol III passage/page or retain as dependency; run schema, taxonomy, loader, content-delivery and filter tests for batches 195 and 197; reconcile PRs #399/#402/#404/#406; then continue MAN-1090 onward. Do not advance to NAR until Manobrabilidade is fully audited and production verified."
+}

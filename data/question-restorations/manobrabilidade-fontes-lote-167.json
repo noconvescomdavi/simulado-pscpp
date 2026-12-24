@@ -1,0 +1,106 @@
+{
+  "audit": {
+    "batch": "Manobrabilidade lote 167",
+    "audit_id": "PSCPP-MAN-167",
+    "reviewed_on": "2026-12-04",
+    "baseline_main_sha": "b3db0c3ddda46c7deb87ae239a0ef33f848c8341",
+    "canonical_bank_path": "data/questions/manobrabilidade.json",
+    "canonical_bank_blob_sha": "7d91a960b5901e1595e723d0382ddd3693616a62",
+    "source_files": [
+      {
+        "title": "LARSSON, Lars; RAVEN, Hoyte C. — Ship Resistance and Flow",
+        "edition": "SNAME, 2010, first printing",
+        "library_file_id": "file_00000000511c820ea31acd96d6b1771c",
+        "filename": "LARSSON C. Ship resistance and flow..pdf",
+        "evidence": [
+          "Chapter 6 §6.4.4, printed p.60 (PDF p.79): a sufficiently rapid downstream pressure increase decelerates fluid elements close to the surface until their longitudinal motion stops; streamlines leave the surface, creating a reversed-flow zone called separation.",
+          "Chapter 6 §6.4.4, printed pp.60–61 (PDF pp.79–80): the separation zone has very small mean axial velocity and large velocity fluctuations; the pressure rise at the stern can produce separation, and separation itself reduces the pressure gradient."
+        ]
+      }
+    ]
+  },
+  "questions": [
+    {
+      "id": "MAN-1061",
+      "subject": "Manobrabilidade do Navio",
+      "module": "1. Resistência do navio e métodos de obtenção",
+      "topic_code": "1.7",
+      "topic": "Separação do escoamento",
+      "difficulty": "Médio",
+      "style": "Conceitual",
+      "question": "Segundo Larsson e Raven, qual mecanismo caracteriza a separação do escoamento na camada limite sobre um corpo?",
+      "options": [
+        {
+          "key": "A",
+          "text": "Um gradiente adverso de pressão suficientemente intenso desacelera o fluido próximo à superfície até interromper seu movimento longitudinal, fazendo as linhas de corrente deixarem a superfície e formando uma região de escoamento reverso."
+        },
+        {
+          "key": "B",
+          "text": "Um gradiente favorável de pressão acelera o fluido junto à superfície até que a camada limite desapareça e o escoamento se torne invíscido."
+        },
+        {
+          "key": "C",
+          "text": "A transição de regime laminar para turbulento faz necessariamente todas as linhas de corrente abandonarem a superfície e produz uma zona de cavitação."
+        },
+        {
+          "key": "D",
+          "text": "A separação ocorre quando a pressão diminui continuamente no sentido do escoamento, elevando a velocidade junto à parede até inverter o fluxo."
+        },
+        {
+          "key": "E",
+          "text": "A separação é a interrupção do escoamento externo em todo o campo, sem movimento reverso ou alteração da distribuição de pressão."
+        }
+      ],
+      "correct_answer": "A",
+      "explanation": "Larsson e Raven descrevem a separação como consequência de um aumento de pressão a jusante suficientemente rápido. O gradiente adverso exerce força desaceleradora sobre os elementos de fluido próximos à superfície; quando seu movimento longitudinal cessa, as linhas de corrente deixam a superfície e surge uma zona de escoamento reverso (§6.4.4, p.60). Na região separada, a velocidade axial média é muito pequena e as flutuações são grandes (§6.4.4, pp.60–61). A alternativa A reúne o mecanismo e a consequência definidos pela fonte; as demais confundem separação com gradiente favorável, transição, cavitação ou interrupção global do escoamento.",
+      "source": {
+        "author": "LARSSON, Lars; RAVEN, Hoyte C.",
+        "title": "Ship Resistance and Flow",
+        "edition": "SNAME, 2010, first printing",
+        "locator": "Chapter 6, §6.4.4, printed pp.60–61"
+      },
+      "tags": [
+        "separação do escoamento",
+        "gradiente adverso de pressão",
+        "camada limite",
+        "escoamento reverso",
+        "larsson-resistance",
+        "larsson-resistance::ch6"
+      ],
+      "taxonomy": {
+        "subject_id": "I",
+        "subject_slug": "manobrabilidade",
+        "bibliography_id": "larsson-resistance",
+        "chapter_id": "larsson-resistance::ch6",
+        "topic_id": "I-larsson-resistance-ch6-1-7-separacao-do-escoamento",
+        "subtopic_id": null
+      },
+      "tracking": {
+        "subject_slug": "manobrabilidade",
+        "work": {
+          "id": "larsson-resistance",
+          "title": "LARSSON & RAVEN — Ship Resistance and Flow",
+          "author": "LARSSON, Lars; RAVEN, Hoyte C."
+        },
+        "chapter": {
+          "id": "larsson-resistance::ch6",
+          "number": "ch6",
+          "title": "Chapter 6",
+          "label": "Chapter 6"
+        },
+        "section": "§6.4.4, printed pp.60–61",
+        "module": "1. Resistência do navio e métodos de obtenção",
+        "topic": {
+          "id": "I-larsson-resistance-ch6-1-7-separacao-do-escoamento",
+          "title": "Separação do escoamento"
+        }
+      },
+      "provenance": {
+        "audit_restore": {
+          "batch": 167,
+          "reason": "individual-primary-source-review; replaced-generic-stem-and-implausible-distractors; precise-Chapter-6-section-locator"
+        }
+      }
+    }
+  ]
+}

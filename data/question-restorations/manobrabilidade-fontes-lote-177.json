@@ -1,0 +1,161 @@
+{
+  "audit": {
+    "batch": "Manobrabilidade lote 177",
+    "audit_id": "PSCPP-MAN-177",
+    "reviewed_on": "2026-12-05",
+    "baseline_main_sha": "b3db0c3ddda46c7deb87ae239a0ef33f848c8341",
+    "baseline_branch_sha": "a2f9a67ee430dd8ef8bd0cbbea8e61bc0b282d08",
+    "canonical_bank_path": "data/questions/manobrabilidade.json",
+    "canonical_bank_blob_sha": "7d91a960b5901e1595e723d0382ddd3693616a62",
+    "catalog_path": "reports/bibliography-catalog.json",
+    "catalog_blob_sha": "2ac17757ee52cc2c9b36156f2f07f9692c5d3744",
+    "source_files": [
+      {
+        "title": "LEWIS, Edward V. (ed.) — Principles of Naval Architecture, Volume II",
+        "edition": "Second Revision (third edition), first printing November 1988; catalogue bibliography: 3. ed., 1988–1989",
+        "library_file_id": "libfile_016a134222c08191acaaf65643ed7673",
+        "filename": "Lewis E.V. Principles of Naval Architecture Second Revision. Volume II, 1988.pdf",
+        "checked_locators": [
+          "Preface, printed pp.3–4 (PDF pp.3–4): identifies Second Revision as the third edition; Volume II includes Chapter VI Propulsion; first printing November 1988.",
+          "Chapter VI §10.2 Jet Propulsion, printed p.226 (PDF p.235).",
+          "Chapter VI §10.6 Controllable-Pitch Propellers, printed p.230 (PDF p.239).",
+          "Chapter VI §10.7 Tandem and Contrarotating Propellers, printed pp.231–232 (PDF pp.240–241)."
+        ]
+      }
+    ]
+  },
+  "comparison": {
+    "original_question": "MAN-1070 in data/questions/manobrabilidade.json",
+    "original_answer": "E",
+    "answer_preserved": true,
+    "defects": [
+      "The four-assertion stem uses an incorrect statement about tandem propellers and a nonsensical ballast-tank explanation of waterjet propulsion.",
+      "The broad source locator lists multiple sections without mapping each assertion to its exact section and printed page.",
+      "The explanation does not justify each assertion independently.",
+      "The original alternatives did not test a coherent true/false combination once assertion IV was replaced with the source-supported definition."
+    ],
+    "duplicates_checked": [
+      "MAN-112 (passo controlável)",
+      "MAN-114 (propulsores contrarrotativos)",
+      "MAN-115 (propulsores tandem)",
+      "MAN-117 (mecanismo básico de empuxo da propulsão a jato)"
+    ],
+    "duplicate_finding": "A versão de quatro assertivas reproduzia diretamente quatro questões canônicas; foi descartada antes de homologação. A nova versão limita MAN-1070 ao efeito das perdas de admissão na propulsão a jato, enquanto MAN-117 permanece focada no mecanismo básico de empuxo.",
+    "historical_exam_provenance": "Not verified in this review; inherited benchmark metadata explicitly marked unverified.",
+    "style_taxonomy_alignment": "Updated to the existing waterjet topic and multiple-choice contextualized style; topic_code 2.6 matches MAN-117 and the canonical Chapter VI Section 10 topic mapping."
+  },
+  "correction": {
+    "stem_rewritten": true,
+    "five_options_rewritten": true,
+    "explanation_rewritten": true,
+    "answer": "E",
+    "taxonomy_changed": true,
+    "reason": "A four-assertion version duplicated MAN-112, MAN-114, MAN-115 and MAN-117. Rebuilt as a focused question on intake-loss consequences in waterjet propulsion, distinct from MAN-117's basic thrust mechanism; catalogue section and existing waterjet topic taxonomy reused.",
+    "taxonomy_changed_from": "I-pna-v2-ch6-s10-2-6-passo-controlavel",
+    "taxonomy_changed_to": "I-pna-v2-ch6-s10-2-6-propulsao-a-jato"
+  },
+  "questions": [
+    {
+      "id": "MAN-1070",
+      "subject": "Manobrabilidade do Navio",
+      "module": "2. Propulsão do navio e propulsores",
+      "topic": "Propulsão a jato",
+      "difficulty": "Médio",
+      "style": "Múltipla escolha contextualizada",
+      "question_type": "Múltipla escolha contextualizada",
+      "taxonomy": {
+        "subject_id": "I",
+        "subject_slug": "manobrabilidade",
+        "bibliography_id": "pna-v2",
+        "chapter_id": "pna-v2::ch6-s10",
+        "topic_id": "I-pna-v2-ch6-s10-2-6-propulsao-a-jato",
+        "subtopic_id": null
+      },
+      "tracking": {
+        "subject_slug": "manobrabilidade",
+        "work": {
+          "id": "pna-v2",
+          "title": "LEWIS — Principles of Naval Architecture, Volume II",
+          "author": "LEWIS, Edward V. (ed.)"
+        },
+        "chapter": {
+          "id": "pna-v2::ch6-s10",
+          "number": "ch6-s10",
+          "title": "Chapter VI – Propulsion — Section 10: Other propulsion devices",
+          "label": "Chapter VI – Propulsion — Section 10: Other propulsion devices"
+        },
+        "section": "Chapter VI – Propulsion — Section 10: Other propulsion devices",
+        "module": "2. Propulsão do navio e propulsores",
+        "topic": {
+          "id": "I-pna-v2-ch6-s10-2-6-propulsao-a-jato",
+          "title": "Propulsão a jato"
+        }
+      },
+      "source": {
+        "author": "LEWIS, Edward V. (ed.)",
+        "title": "Principles of Naval Architecture, Volume II",
+        "edition": "Second Revision (third edition), first printing November 1988; bibliography edition: 3. ed., 1988–1989",
+        "locator": "Chapter VI — Propulsion, Section 10.2 — Jet Propulsion, printed pp.226–228 (PDF pp.235–237)."
+      },
+      "tags": [
+        "propulsão",
+        "manobrabilidade",
+        "pna-v2",
+        "pna-v2::ch6-s10",
+        "propulsao-a-jato",
+        "waterjet",
+        "perdas-na-admissao",
+        "pscpp-style-v3",
+        "pscpp-refinement-v3"
+      ],
+      "provenance": {
+        "method": "individual-source-audit",
+        "derived_from_question_ids": [
+          "MAN-117"
+        ],
+        "benchmark": "UNVERIFIED — inherited historical-exam linkage not checked in this individual review",
+        "replaces_question_id": "MAN-1070",
+        "refinement_reason": "semantic-deduplication; focused assessment of waterjet intake-loss consequences, distinct from MAN-117's basic thrust mechanism",
+        "audit_restore": {
+          "batch": 177,
+          "reason": "individual-primary-source-review; intake-loss-mechanism; deduplicated against MAN-112/114/115/117"
+        }
+      },
+      "topic_code": "2.6",
+      "question": "Em um sistema de propulsão a jato cuja tomada de água fica no fundo ou no costado, sem uma entrada que preserve a velocidade de aproximação da água, as perdas podem fazer a água chegar quase em repouso relativo ao navio. Segundo Lewis, qual é a consequência para o trabalho do impelidor e para a eficiência?",
+      "options": [
+        {
+          "key": "A",
+          "text": "O impelidor passa a receber água com velocidade igual à do navio, dispensando aceleração adicional."
+        },
+        {
+          "key": "B",
+          "text": "A energia cinética adicional deixa de ser necessária, pois a pressão hidrostática fornece diretamente o empuxo."
+        },
+        {
+          "key": "C",
+          "text": "A eficiência ideal permanece inalterada, porque as perdas de admissão não afetam a velocidade da água no impelidor."
+        },
+        {
+          "key": "D",
+          "text": "O impelidor precisa acelerar menos água, de modo que as perdas de admissão elevam necessariamente a eficiência."
+        },
+        {
+          "key": "E",
+          "text": "O impelidor precisa fornecer a aceleração da água desde uma velocidade relativa quase nula, além da energia cinética adicional; as perdas de admissão e de bombeamento reduzem a eficiência global."
+        }
+      ],
+      "correct_answer": "E",
+      "explanation": "A análise ideal apresentada por Lewis pressupõe que a água chega ao impelidor com velocidade igual à do navio, como se fosse admitida pela proa sem perdas. Se perdas de admissão reduzem essa velocidade até quase zero em relação ao navio — por exemplo, numa tomada no fundo ou no costado sem scoop — o impelidor passa a fornecer a aceleração desde esse estado e a energia cinética adicional correspondente. Lewis ainda observa que a eficiência global cai quando se consideram a eficiência real da bomba e as perdas por atrito na admissão e nos dutos. A alternativa E é a única que descreve essa consequência."
+    }
+  ],
+  "invariants": [
+    "ID MAN-1070 preserved",
+    "gabarito E preserved",
+    "module preserved; topic_code intentionally changed from canonical PSCPP.REF.AST.0001 to override value 2.6; taxonomy and topic_id intentionally changed from passo-controlavel to propulsao-a-jato",
+    "canonical bank unchanged",
+    "separate Simulado PSCPP bank unchanged",
+    "user data, student history and activity states untouched",
+    "no quarantined question reactivated"
+  ]
+}

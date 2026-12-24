@@ -1,0 +1,188 @@
+{
+  "checkpoint_prefix": "PSCPP_Auditoria_Banco_a_Banco",
+  "created_at": "2026-12-05T03:32:07-03:00",
+  "bank": "Manobrabilidade",
+  "batch": 174,
+  "repository": "noconvescomdavi/simulado-pscpp",
+  "main": {
+    "sha": "b3db0c3ddda46c7deb87ae239a0ef33f848c8341",
+    "canonical_bank_path": "data/questions/manobrabilidade.json",
+    "canonical_bank_blob_sha": "7d91a960b5901e1595e723d0382ddd3693616a62",
+    "records": 4089,
+    "catalog_path": "reports/bibliography-catalog.json",
+    "catalog_blob_sha": "2ac17757ee52cc2c9b36156f2b07f9692c5d3744",
+    "main_loader_blob_sha": "a337a1ae264aec158c7e7926e7f331070b40e4a4"
+  },
+  "branch": {
+    "name": "audit/manobrabilidade-condicoes-ensaios-lote160-20261204",
+    "code_head_sha": "2b002d7f1ff91b144a66a89b696bb045a1eaec6d",
+    "pr": 406,
+    "commits": 56,
+    "behind_by": 0,
+    "restoration_174_commit": "b38f9c8d32edf7a780dd0348f9a0b0e7998193ff",
+    "loader_commit": "2b002d7f1ff91b144a66a89b696bb045a1eaec6d",
+    "loader_blob_sha": "4c1db34dec8df7626a73e2e58822fbe64c368c00",
+    "restoration_blob_sha": "5d3d30d68c1ba99e8acdad6f2ca572d59137886e",
+    "canonical_bank_changed": false,
+    "catalog_changed": false,
+    "checkpoint_head_sha": "c935110d11792b1c46698b82e1855e356c5c0d56",
+    "checkpoint_commit_pending": true
+  },
+  "reviewed_items": [
+    {
+      "id": "MAN-1063",
+      "batch": 169,
+      "status": "PREVIOUS_CHECKPOINT_CORRIGIDA_EM_BRANCH",
+      "answer": "C",
+      "source": "Larsson & Raven, Ship Resistance and Flow, SNAME 2010",
+      "locator": "Chapter 8 §8.4.2, printed p.105"
+    },
+    {
+      "id": "MAN-1064",
+      "batch": 170,
+      "status": "PREVIOUS_CHECKPOINT_CORRIGIDA_EM_BRANCH",
+      "answer": "D",
+      "source": "Larsson & Raven, Ship Resistance and Flow, SNAME 2010",
+      "locator": "Chapter 8 §8.2.1, printed pp.99–100"
+    },
+    {
+      "id": "MAN-1065",
+      "batch": 171,
+      "status": "PREVIOUS_CHECKPOINT_CORRIGIDA_EM_BRANCH_AGUARDANDO_GATES",
+      "answer": "E",
+      "source": "Lewis, Principles of Naval Architecture, Volume II, Second Revision 1988",
+      "locator": "Chapter VI §§2.1 and 2.3, printed pp.131–133"
+    },
+    {
+      "id": "MAN-1066",
+      "batch": 172,
+      "status": "PREVIOUS_CHECKPOINT_CORRIGIDA_EM_BRANCH_AGUARDANDO_GATES",
+      "answer": "A",
+      "source": "Lewis, Principles of Naval Architecture, Volume II, Second Revision 1988",
+      "locator": "Chapter VI §2.5, printed pp.135 and 140"
+    },
+    {
+      "id": "MAN-1067",
+      "batch": 173,
+      "status": "PREVIOUS_CHECKPOINT_CORRIGIDA_EM_BRANCH_AGUARDANDO_GATES",
+      "answer": "B",
+      "source": "Lewis, Principles of Naval Architecture, Volume II, Second Revision 1988",
+      "locator": "Chapter VI §2.5, printed pp.136–137"
+    },
+    {
+      "id": "MAN-1068",
+      "batch": 174,
+      "status": "CORRIGIDA_EM_BRANCH_AGUARDANDO_GATES",
+      "answer": "C",
+      "source": "Lewis, Principles of Naval Architecture, Volume II, Second Revision 1988",
+      "locator": "Chapter VI §3.1, printed p.145 (PDF p.154), Fig.16"
+    }
+  ],
+  "evidence_by_id": {
+    "MAN-1068": {
+      "original_answer": "C",
+      "answer_preserved": true,
+      "primary_source_file": "Lewis E.V. Principles of Naval Architecture Second Revision. Volume II, 1988.pdf",
+      "library_file_id": "file_00000000ef94820e8f9ae0718efd9071",
+      "pages_read": {
+        "printed": [
+          144,
+          145
+        ],
+        "pdf": [
+          153,
+          154
+        ]
+      },
+      "verified": "Printed p.145 defines advance ratio J = VA/(nD). Figure 16 presents typical open-water curves against the advance-ratio scale. VA is speed of advance, n is propeller revolutions per unit time, and D is propeller diameter; VA and nD both have dimensions length/time, so J is dimensionless.",
+      "correction": "Removed artificial port-manoeuvre context; rebuilt the stem and five alternatives; rewrote explanation; narrowed locator to Chapter VI Section 3 §3.1, printed p.145; corrected taxonomy from pna-v2::ch6-s2 to pna-v2::ch6-s3.",
+      "unique_answer": "C uniquely states J = VA/(nD); distractors A, B, D and E describe unrelated or dimensionally incorrect quantities."
+    }
+  },
+  "implementation": {
+    "restoration_path": "data/question-restorations/manobrabilidade-fontes-lote-174.json",
+    "restoration_commit": "b38f9c8d32edf7a780dd0348f9a0b0e7998193ff",
+    "loader_path": "lib/question-restorations.js",
+    "loader_commit": "2b002d7f1ff91b144a66a89b696bb045a1eaec6d",
+    "loader_import_and_map_verified": true
+  },
+  "tests": {
+    "code_commit": "2b002d7f1ff91b144a66a89b696bb045a1eaec6d",
+    "checkpoint_commit": "c935110d11792b1c46698b82e1855e356c5c0d56",
+    "ci": {
+      "run_id": 47489739011,
+      "status": "in_progress"
+    },
+    "full_audit": {
+      "run_id": 47489739019,
+      "status": "in_progress"
+    },
+    "audit_main": {
+      "run_id": 47489739045,
+      "status": "in_progress"
+    },
+    "runtime_filters_build_http_smoke": "not yet verified",
+    "baseline_main_comparison": "Earlier checkpoints record ANV-0006 with identical actual/expected hashes on main baseline; current batch 174 CI has not completed, so no fresh regression conclusion."
+  },
+  "pr": {
+    "number": 406,
+    "url": "https://github.com/noconvescomdavi/simulado-pscpp/pull/406",
+    "state": "open",
+    "draft": true,
+    "title": "Auditoria Manobrabilidade lotes 160–174 — MAN-1053–MAN-1068",
+    "competing_prs": [
+      402,
+      404
+    ],
+    "merge_permitted": false
+  },
+  "deployment": {
+    "project": "estibordo/estibordo-pscpp",
+    "latest_checkpoint_preview": {
+      "id": "dpl_DtmJW9RJk3a5DzGrvzuopVvuTzcA",
+      "state": "QUEUED",
+      "sha": "c935110d11792b1c46698b82e1855e356c5c0d56"
+    },
+    "loader_preview": {
+      "id": "dpl_GMZPtZiNG2tidczGcnveBWBX9UHV",
+      "state": "QUEUED",
+      "sha": "2b002d7f1ff91b144a66a89b696bb045a1eaec6d"
+    },
+    "restoration_preview": {
+      "id": "dpl_HV5LUbXyqnBDgmohfWM6vmrxuBhn",
+      "state": "BUILDING",
+      "sha": "b38f9c8d32edf7a780dd0348f9a0b0e7998193ff"
+    },
+    "previous_head_preview": {
+      "id": "dpl_C8k87Sxq9B6HdZq3LaBoBqf7whaX",
+      "state": "READY",
+      "sha": "280ab5540f191f3d14197b09fc9fcbc858ada1ad"
+    },
+    "production": {
+      "state": "READY",
+      "sha": "b3db0c3ddda46c7deb87ae239a0ef33f848c8341",
+      "includes_batch_174": false
+    }
+  },
+  "library": {
+    "latest_checkpoint": "Lote 173 found on GitHub branch; no matching PSCPP checkpoint document returned by Library list/search.",
+    "save_attempt": "Library list/search returned no matching checkpoint document. Prior attempts reported library_storage_limit_exceeded; GitHub branch checkpoint is the durable record for this run."
+  },
+  "pending": {
+    "next_item": "MAN-1069",
+    "semantic_duplicates": "68 nominal-wake candidates remain unresolved; not re-counted or individually resolved.",
+    "loader_overlap": "PRs #402 and #404 also alter shared loader; reconcile before merge.",
+    "technical_gates": "Current CI and two audit workflows pending; runtime, filters, build and HTTP smoke not yet verified.",
+    "production": "Current production remains on main SHA b3db0c3d; batch 174 not published."
+  },
+  "preservation": {
+    "separate_simulado_bank_changed": false,
+    "user_data_changed": false,
+    "history_changed": false,
+    "activity_states_changed": false,
+    "quarantine_reactivated": false
+  },
+  "queue_complete": false,
+  "automation_should_pause": false,
+  "next": "Check runs 47489644902, 47489644682, 47489644699 and Vercel preview for 2b002d7f; validate runtime/filter/HTTP smoke, reconcile PRs #402/#404, then review MAN-1069."
+}

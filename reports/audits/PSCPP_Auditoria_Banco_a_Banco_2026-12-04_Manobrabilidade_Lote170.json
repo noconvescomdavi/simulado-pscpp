@@ -1,0 +1,95 @@
+{
+  "checkpoint_prefix": "PSCPP_Auditoria_Banco_a_Banco",
+  "created_at": "2026-12-04T23:34:27-03:00",
+  "bank": "Manobrabilidade",
+  "batch": 170,
+  "repository": "noconvescomdavi/simulado-pscpp",
+  "main": {
+    "sha": "b3db0c3ddda46c7deb87ae239a0ef33f848c8341",
+    "canonical_bank_path": "data/questions/manobrabilidade.json",
+    "canonical_bank_blob_sha": "7d91a960b5901e1595e723d0382ddd3693616a62",
+    "records": 4089,
+    "catalog_path": "reports/bibliography-catalog.json",
+    "catalog_blob_sha": "2ac17757ee52cc2c9b36156f2b07f9692c5d3744"
+  },
+  "prior_checkpoint": {
+    "github": "reports/audits/PSCPP_Auditoria_Banco_a_Banco_2026-12-04_Manobrabilidade_Lote169.json",
+    "branch": "audit/manobrabilidade-condicoes-ensaios-lote160-20261204",
+    "note": "Lote169 foi localizado na branch; não foi encontrado como documento independente na busca atual da Biblioteca. A busca de Library retornou checkpoint prefixado Lote50 e documentos do Bloco195, divergência histórica ainda sem reconciliação completa."
+  },
+  "item": {
+    "id": "MAN-1064",
+    "canonical_sha256": "",
+    "status": "CORRIGIDA_EM_PR_AGUARDANDO_GATES",
+    "original_answer": "D",
+    "corrected_answer": "D",
+    "id_preserved": true,
+    "source_primary": {
+      "title": "Larsson & Raven, Ship Resistance and Flow",
+      "edition": "SNAME 2010, first printing",
+      "locator": "Chapter 8 §8.2.1, printed pp.99–100, PDF pp.119–120",
+      "library_file_id": "file_00000000511c820ea31acd96d6b1771c",
+      "evidence": "Modelo preso ao carro e ao dinamômetro; velocidade e resistência registradas em corrida a velocidade constante; corridas em velocidades distintas produzem curva resistência–velocidade."
+    },
+    "independent_cross_check": {
+      "title": "ITTC Recommended Procedures and Guidelines — Resistance Test",
+      "procedure": "7.5-02-02-01, Effective Date 2021, Revision 05",
+      "locator": "§3, printed p.4",
+      "url": "https://www.ittc.info/media/11780/75-02-02-01.pdf",
+      "evidence": "A resistência é a componente horizontal da força que se opõe ao movimento constante e é determinada medindo a força de reboque; velocidade e resistência são medidas simultaneamente."
+    },
+    "restoration_path": "data/question-restorations/manobrabilidade-fontes-lote-170.json",
+    "restoration_commit": "9e01a1850c681634ad525dc7c8e63d110ddab192",
+    "restoration_blob_sha": "",
+    "loader_path": "lib/question-restorations.js",
+    "loader_commit": "0b9c3da57559c3eec5e74eeb886c130a607551ec",
+    "loader_blob_sha": "e940077d9c6ee0aa81835d05233bcd04966ea6f8",
+    "second_pass": "Cruzamento independente com procedimento oficial ITTC 2021 Rev.05; resposta única D conferida contra as cinco alternativas."
+  },
+  "semantic_duplicate_status": {
+    "candidate_count_from_previous_checkpoint": 68,
+    "status": "PENDENTE; não recontado nem declarado resolvido"
+  },
+  "branch": "audit/manobrabilidade-condicoes-ensaios-lote160-20261204",
+  "pr": 406,
+  "pr_state": "Não confirmado pelo endpoint de busca nesta execução; não presumir que #406 está aberto/mergeado até leitura direta.",
+  "tests": {
+    "previous_head": "ff60b39fdf73a9d3e605f358a1c931e152bc3bbf",
+    "audit_main": "SUCCESS run 47463122987",
+    "full_audit": "SUCCESS run 47463122942",
+    "ci": "FAILURE run 47463123014",
+    "new_head": "0b9c3da57559c3eec5e74eeb886c130a607551ec",
+    "new_workflows": "Full Question Bank Audit e Audit Main Question Banks em andamento; CI ainda não apareceu no retorno"
+  },
+  "deployment": {
+    "project": "estibordo/estibordo-pscpp",
+    "preview": {
+      "id": "dpl_5wWRm4AydS1YKxGD45S6ie2sTF3u",
+      "state": "QUEUED",
+      "sha": "0b9c3da57559c3eec5e74eeb886c130a607551ec"
+    },
+    "previous_preview": {
+      "id": "dpl_7B927L6ha3YsNv5SmNP5XEumG44U",
+      "state": "READY",
+      "sha": "ff60b39fdf73a9d3e605f358a1c931e152bc3bbf"
+    },
+    "production": {
+      "state": "Não reconfirmado para a main vigente nesta execução; não há merge do lote170."
+    }
+  },
+  "preservation": {
+    "canonical_bank_changed": false,
+    "separate_simulado_bank_changed": false,
+    "user_data_changed": false,
+    "history_changed": false,
+    "activity_states_changed": false,
+    "quarantine_reactivated": false
+  },
+  "next": {
+    "bank": "Manobrabilidade",
+    "item": "MAN-1065",
+    "additional": "verificar CI/preview do SHA 0b9c3da; reconciliar PRs de auditoria ativos e continuar clusters de duplicidade; não avançar de banco."
+  },
+  "queue_complete": false,
+  "automation_should_pause": false
+}

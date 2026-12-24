@@ -1,0 +1,65 @@
+{
+  "prefix": "PSCPP_Auditoria_Banco_a_Banco",
+  "date": "2026-12-06",
+  "execution": "reconciliacao-lote-210",
+  "bank": "Manobrabilidade",
+  "main": {
+    "sha": "b3db0c3ddda46c7deb87ae239a0ef33f848c8341",
+    "canonical_path": "data/questions/manobrabilidade.json",
+    "canonical_blob_sha": "7d91a960b5901e1595e723d0382ddd3693616a62",
+    "count": 4089,
+    "loader_blob_sha": "a337a1ae264aec158c7e7926e7f331070b40e4a4"
+  },
+  "branch": {
+    "name": "audit/manobrabilidade-condicoes-ensaios-lote160-20261204",
+    "base": "main",
+    "ahead_by": 139,
+    "behind_by": 0,
+    "loader_blob_sha": "9cce4b03b9e5eb3ae73fe2408636bce3b3bab0a3",
+    "pr": 406
+  },
+  "reconciled": {
+    "lote209": {
+      "checkpoint_blob_sha": "8bc341456496bf435d423f8e6aee6e76ab57eddc",
+      "restoration_blob_sha": "fe871d9eff9ac57c867fb1611bce877e55edf551",
+      "id": "MAN-1096",
+      "status": "texto da fonte primária registrado; runtime pendente"
+    },
+    "loader": {
+      "finding": "branch atual inclui lotes 207, 208 e 209 em auditedContentEdits; main atual não inclui essas alterações. Correções ainda não integradas à main."
+    },
+    "MAN1097": {
+      "status": "pendente; questão canônica mantém enunciado templated, alternativas genéricas e localizador excessivamente amplo (Chapter IX Sections 1,3,4,5,6,10,12,13,14). Não corrigida nesta execução.",
+      "source_dependency": "Busca encontrou Hensen, Tug Use in Port, p.149, com descrição direta de bank suction/bow cushion, mas a questão está cadastrada em Lewis PNA III. É necessário confirmar fonte bibliográfica vigente e localizar a seção/página exata de Lewis antes de substituir ou atribuir o conteúdo."
+    }
+  },
+  "tests": {
+    "last_known": {
+      "full_question_bank_audit": "SUCCESS run 47699224059",
+      "audit_main_question_banks": "SUCCESS run 47699224020",
+      "ci": "FAILURE run 47699224098, ANV-0006 hash assertion"
+    },
+    "current_branch_head_tests": "não consultados nesta rodada; execução anterior não pode ser tratada como status do head atual",
+    "runtime_filters_http": "não homologados"
+  },
+  "production": {
+    "status": "sem merge confirmado; main permanece no SHA b3db0c3ddda46c7deb87ae239a0ef33f848c8341; deploy de produção para correções não confirmado"
+  },
+  "library": {
+    "status": "files.search na Biblioteca não encontrou checkpoint com prefixo solicitado; não foi criada cópia na Biblioteca"
+  },
+  "invariants": {
+    "canonical_bank_modified": false,
+    "separate_simulado_bank_modified": false,
+    "user_data_modified": false,
+    "learner_history_modified": false,
+    "activity_states_modified": false,
+    "quarantine_reactivated": false
+  },
+  "next_batch": [
+    "Obter fonte Lewis PNA III original e identificar localização exata de bank effect/bank suction antes de revisar MAN-1097.",
+    "Consultar estado atual do PR #406 e checks no head atual; reconciliar PRs #399, #402 e #404.",
+    "Executar baseline atual de main para ANV-0006 e distinguir falha preexistente de regressão.",
+    "Validar runtime e filtros antes de qualquer merge."
+  ]
+}

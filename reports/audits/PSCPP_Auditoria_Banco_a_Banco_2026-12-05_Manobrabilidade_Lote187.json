@@ -1,0 +1,103 @@
+{
+  "schema_version": "1.0",
+  "title": "PSCPP_Auditoria_Banco_a_Banco — Manobrabilidade — Lote 187",
+  "date": "2026-12-05",
+  "status": "OPEN_NOT_HOMOLOGATED",
+  "bank": "manobrabilidade",
+  "main": {
+    "sha": "b3db0c3ddda46c7deb87ae239a0ef33f848c8341",
+    "canonical_path": "data/questions/manobrabilidade.json",
+    "canonical_blob_sha": "7d91a960b5901e1595e723d0382ddd3693616a62",
+    "canonical_records": 4089,
+    "catalog_path": "reports/bibliography-catalog.json",
+    "catalog_blob_sha": "2ac17757ee52cc2c9b36156f2f07f9692c5d3744",
+    "main_loader_sha": "a337a1ae264aec158c7e7926e7f331070b40e4a4"
+  },
+  "active_pr": {
+    "number": 406,
+    "url": "https://github.com/noconvescomdavi/simulado-pscpp/pull/406",
+    "state": "open",
+    "draft": true,
+    "merged": false,
+    "base": "main",
+    "head": "audit/manobrabilidade-condicoes-ensaios-lote160-20261204",
+    "head_sha": "a5a6b3c2086f0dcddf3dadf459cecdb8bbdb523a"
+  },
+  "ids": {
+    "technically_rechecked": [
+      "MAN-1070"
+    ],
+    "corrected_this_run": [],
+    "technically_pending": [
+      "MAN-1070 runtime/filtros/HTTP; MAN-1071 em diante"
+    ],
+    "notes": {
+      "MAN-1070": "Na main canônica, permanece versão histórica: assertivas I-IV, resposta E, tópico Passo controlável, localizador amplo Sections 1,2,4,6,7,10. No HEAD do PR #406, lote 177 substitui por pergunta focal de perdas de admissão em propulsão a jato, resposta E, tópico Propulsão a jato, topic_code 2.6, capítulo VI §10.2, páginas impressas 226-228. A pergunta restaurada tem uma única alternativa compatível com Lewis."
+    }
+  },
+  "evidence": {
+    "restoration_path": "data/question-restorations/manobrabilidade-fontes-lote-177.json",
+    "restoration_blob_sha": "bed22cd3662ce350ecfa7d73b1ea36098972ec22",
+    "loader_path": "lib/question-restorations.js",
+    "loader_blob_sha": "52d0eba11f8ccfe61b1195132fef8bf2335c9733",
+    "loader_imports_and_maps_lote177": true,
+    "source": {
+      "library_file": "Lewis E.V. Principles of Naval Architecture Second Revision. Volume II, 1988.pdf",
+      "library_file_id": "libfile_016a134222c08191acaaf65643ed7673",
+      "locators": [
+        "Chapter VI §10.2, printed p.226 / PDF p.235",
+        "Chapter VI §10.2 continuation, printed pp.227-228 / PDF pp.236-237"
+      ],
+      "findings": [
+        "Jet impeller draws water, accelerates it and discharges astern as a higher-velocity jet.",
+        "Ideal analysis assumes intake velocity equal to ship velocity and no intake losses.",
+        "If intake losses bring water nearly to rest relative to ship, impeller supplies acceleration from zero and additional kinetic energy.",
+        "Pump efficiency and frictional/intake/duct losses reduce overall efficiency."
+      ],
+      "limitation": "Files page extraction returned parsed text only; rendered page images unavailable. Equation glyphs were not visually checked; no numerical formula claim is made."
+    },
+    "catalog": {
+      "bibliography_id": "pna-v2",
+      "chapter_id": "pna-v2::ch6-s10",
+      "section": "Chapter VI — Propulsion, Section 10 — Other propulsion devices"
+    },
+    "duplicate_check": [
+      "MAN-117 basic jet-thrust mechanism is distinct from MAN-1070 intake-loss consequences",
+      "MAN-112 controllable-pitch, MAN-114 contrarotating and MAN-115 tandem are separate concepts"
+    ]
+  },
+  "tests": {
+    "commit": "a5a6b3c2086f0dcddf3dadf459cecdb8bbdb523a",
+    "workflows": [
+      {
+        "name": "Full Question Bank Audit",
+        "conclusion": "success"
+      },
+      {
+        "name": "Audit Main Question Banks",
+        "conclusion": "success"
+      },
+      {
+        "name": "CI",
+        "conclusion": "failure",
+        "detail": "ANV-0006; known baseline mismatch also present in main reference run 47036549408"
+      }
+    ],
+    "combined_status": "pending",
+    "runtime_filters_http_smoke": "not verified"
+  },
+  "deployment": {
+    "preview_sha": "a5a6b3c2086f0dcddf3dadf459cecdb8bbdb523a",
+    "vercel_status": "pending",
+    "target_url": "https://vercel.com/estibordo/estibordo-pscpp/4scNVUfM1LMJLMJ4eNm1mrZeawQU",
+    "production_sha": "b3db0c3ddda46c7deb87ae239a0ef33f848c8341",
+    "production_contains_lote177": false
+  },
+  "merges": [],
+  "library_checkpoint": {
+    "attempted": true,
+    "result": "not found by title search; previous storage quota failures documented in earlier runs",
+    "github_copy_is_durable": true
+  },
+  "next": "Stay on Manobrabilidade. Inspect MAN-1070 in generated runtime and student-facing filters; complete HTTP smoke and build gates; resolve baseline CI ANV-0006 without weakening assertions; reconcile PRs #402, #404, #406. Then proceed MAN-1071."
+}

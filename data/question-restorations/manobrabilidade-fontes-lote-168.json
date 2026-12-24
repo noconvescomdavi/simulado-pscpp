@@ -1,0 +1,106 @@
+{
+  "audit": {
+    "batch": "Manobrabilidade lote 168",
+    "audit_id": "PSCPP-MAN-168",
+    "reviewed_on": "2026-12-04",
+    "baseline_main_sha": "b3db0c3ddda46c7deb87ae239a0ef33f848c8341",
+    "canonical_bank_path": "data/questions/manobrabilidade.json",
+    "canonical_bank_blob_sha": "7d91a960b5901e1595e723d0382ddd3693616a62",
+    "source_files": [
+      {
+        "title": "LARSSON, Lars; RAVEN, Hoyte C. — Ship Resistance and Flow",
+        "edition": "SNAME, 2010, first printing",
+        "library_file_id": "file_00000000511c820ea31acd96d6b1771c",
+        "filename": "LARSSON C. Ship resistance and flow..pdf",
+        "evidence": [
+          "Chapter 6 §6.2.1, printed p.51 (PDF p.70): no-slip boundary condition makes relative fluid velocity at the solid surface zero; moving away from the surface, time-averaged relative velocity increases within a region small compared with body dimensions; this is the boundary layer, covering the entire surface and generally growing downstream.",
+          "Chapter 6 §6.2.1, printed pp.51–52 (PDF pp.70–71): molecular momentum transfer between adjacent fluid layers produces the velocity profile; §6.2.2 explains viscosity dominates near the hull and wake where velocity gradients are significant, while it can be neglected in the outer flow where gradients are negligible."
+        ]
+      }
+    ]
+  },
+  "questions": [
+    {
+      "id": "MAN-1062",
+      "subject": "Manobrabilidade do Navio",
+      "module": "1. Resistência do navio e métodos de obtenção",
+      "topic_code": "1.8",
+      "topic": "Camada limite",
+      "difficulty": "Médio",
+      "style": "Conceitual",
+      "question": "Segundo Larsson e Raven, qual descrição caracteriza fisicamente a camada limite que se desenvolve sobre a superfície do casco?",
+      "options": [
+        {
+          "key": "A",
+          "text": "É a região externa ao escoamento em que a velocidade permanece nula e os efeitos viscosos são desprezíveis."
+        },
+        {
+          "key": "B",
+          "text": "É uma região de pequena espessura relativa às dimensões do corpo, na qual a velocidade relativa do fluido parte de zero na superfície e aumenta em direção à borda da camada."
+        },
+        {
+          "key": "C",
+          "text": "É uma camada de espessura constante em todo o casco, na qual o fluido possui desde a parede a mesma velocidade do escoamento externo."
+        },
+        {
+          "key": "D",
+          "text": "É a região localizada exclusivamente a jusante do propulsor, formada pela expansão do jato e independente da viscosidade do fluido."
+        },
+        {
+          "key": "E",
+          "text": "É uma região sem gradientes de velocidade, na qual a viscosidade não produz transferência de quantidade de movimento entre camadas adjacentes."
+        }
+      ],
+      "correct_answer": "B",
+      "explanation": "A condição de não deslizamento estabelece velocidade relativa nula do fluido na superfície sólida. Afastando-se da parede, a velocidade média aumenta até se aproximar da velocidade na borda da camada. Essa variação ocorre numa região fina em relação às dimensões do corpo, que cobre a superfície e geralmente cresce no sentido de jusante. Os gradientes de velocidade tornam relevantes os efeitos viscosos nessa região (Larsson & Raven, Chapter 6 §6.2.1, p.51; §6.2.2, p.52).",
+      "source": {
+        "author": "LARSSON, Lars; RAVEN, Hoyte C.",
+        "title": "Ship Resistance and Flow",
+        "edition": "SNAME, 2010, first printing",
+        "locator": "Chapter 6 §§6.2.1–6.2.2, printed pp.51–52"
+      },
+      "tags": [
+        "camada limite",
+        "condição de não deslizamento",
+        "gradiente de velocidade",
+        "viscosidade",
+        "larsson-resistance",
+        "larsson-resistance::ch6"
+      ],
+      "taxonomy": {
+        "subject_id": "I",
+        "subject_slug": "manobrabilidade",
+        "bibliography_id": "larsson-resistance",
+        "chapter_id": "larsson-resistance::ch6",
+        "topic_id": "I-larsson-resistance-ch6-1-8-camada-limite",
+        "subtopic_id": null
+      },
+      "tracking": {
+        "subject_slug": "manobrabilidade",
+        "work": {
+          "id": "larsson-resistance",
+          "title": "LARSSON & RAVEN — Ship Resistance and Flow",
+          "author": "LARSSON, Lars; RAVEN, Hoyte C."
+        },
+        "chapter": {
+          "id": "larsson-resistance::ch6",
+          "number": "ch6",
+          "title": "The Flow Around the Hull and the Viscous Resistance",
+          "label": "Chapter 6"
+        },
+        "section": "§§6.2.1–6.2.2, printed pp.51–52",
+        "module": "1. Resistência do navio e métodos de obtenção",
+        "topic": {
+          "id": "I-larsson-resistance-ch6-1-8-camada-limite",
+          "title": "Camada limite"
+        }
+      },
+      "provenance": {
+        "audit_restore": {
+          "batch": 168,
+          "reason": "individual-primary-source-review; generic-template-stem-and-distractors-replaced; exact-section-and-page-locator"
+        }
+      }
+    }
+  ]
+}

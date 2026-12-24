@@ -1,0 +1,102 @@
+{
+  "schema_version": "1.0",
+  "title": "PSCPP_Auditoria_Banco_a_Banco — Manobrabilidade — Lote 188",
+  "date": "2026-12-05",
+  "status": "OPEN_NOT_HOMOLOGATED",
+  "bank": "manobrabilidade",
+  "reconciliation": {
+    "main_sha": "b3db0c3ddda46c7deb87ae239a0ef33f848c8341",
+    "canonical_path": "data/questions/manobrabilidade.json",
+    "canonical_blob_sha": "7d91a960b5901e1595e723d0382ddd3693616a62",
+    "canonical_records": 4089,
+    "catalog_path": "reports/bibliography-catalog.json",
+    "catalog_blob_sha": "2ac17757ee52cc2c9b36156f2f07f9692c5d3744",
+    "main_loader_blob_sha": "a337a1ae264aec158c7e7926e7f331070b40e4a4",
+    "branch": "audit/manobrabilidade-condicoes-ensaios-lote160-20261204",
+    "branch_head": "7f23a533958e1aef4313b184d7c779732c13461d"
+  },
+  "reviewed_ids": [
+    "MAN-1070"
+  ],
+  "corrections_this_run": [],
+  "pending_ids": [
+    "MAN-1070 runtime/filtros/HTTP e verificação visual da página 227",
+    "MAN-1071 em diante"
+  ],
+  "evidence": {
+    "restoration_path": "data/question-restorations/manobrabilidade-fontes-lote-177.json",
+    "restoration_blob_sha": "bed22cd3662ce350ecfa7d73b1ea36098972ec22",
+    "source": "Lewis, Principles of Naval Architecture, Volume II, Second Revision (third edition), Chapter VI §10.2, printed pp.226-228 (PDF pp.235-237)",
+    "result": "A restauração no HEAD do PR focaliza perdas de admissão na propulsão a jato, mantém MAN-1070 e gabarito E, e distingue o tema do mecanismo básico de empuxo em MAN-117. Fonte textual sustenta a resposta; símbolos de equação não foram verificados visualmente.",
+    "main_vs_branch": "A restauração lote 177 não está na main; existe na branch do PR #406 e o loader dessa branch a importa. Não contabilizar como publicada.",
+    "library_checkpoint_search": "Busca por título exato na Biblioteca sem resultados; checkpoints anteriores registram limite de armazenamento."
+  },
+  "tests": {
+    "head_sha": "7f23a533958e1aef4313b184d7c779732c13461d",
+    "full_question_bank_audit": {
+      "run_id": 47566667910,
+      "conclusion": "success"
+    },
+    "audit_main_question_banks": {
+      "run_id": 47566667908,
+      "conclusion": "success"
+    },
+    "ci": {
+      "run_id": 47566667889,
+      "conclusion": "failure",
+      "failed_job": "validate",
+      "failed_step": "Complete assertion stems and shared component regression"
+    },
+    "baseline_ci": {
+      "run_id": 47036549408,
+      "conclusion": "failure",
+      "failed_job": "validate",
+      "failed_step": "Complete assertion stems and shared component regression"
+    },
+    "comparison": "Mesmo job e mesmo step falham no HEAD auditado e no baseline. A falha é preexistente; CI não aprovado. Não inferir que os gates posteriores passaram.",
+    "runtime_filters_http": "not verified; tentativa de acesso HTTP ao endpoint Vercel não acessível no navegador."
+  },
+  "pull_requests": [
+    {
+      "number": 406,
+      "state": "open",
+      "draft": true,
+      "merged": false,
+      "head_sha": "7f23a533958e1aef4313b184d7c779732c13461d"
+    },
+    {
+      "number": 402,
+      "state": "open",
+      "note": "sobreposição do loader compartilhado; revisar antes de merge"
+    },
+    {
+      "number": 404,
+      "state": "open",
+      "note": "sobreposição do loader compartilhado; revisar antes de merge"
+    }
+  ],
+  "deployment": {
+    "preview": {
+      "id": "dpl_DupPVD9i7PmABoYCKtQvQ9wZPHZG",
+      "sha": "7f23a533958e1aef4313b184d7c779732c13461d",
+      "state": "READY",
+      "url": "https://estibordo-pscpp-6co49kzpg-estibordo.vercel.app"
+    },
+    "production": {
+      "id": "dpl_HkzNv6SxobosrpxCDTcK6Y57fgfX",
+      "sha": "b3db0c3ddda46c7deb87ae239a0ef33f848c8341",
+      "state": "READY",
+      "contains_lote177": false
+    }
+  },
+  "merges": [],
+  "safety": {
+    "canonical_bank_unchanged": true,
+    "separate_simulado_pscpp_bank_unchanged": true,
+    "user_data_untouched": true,
+    "student_history_untouched": true,
+    "activity_states_untouched": true,
+    "quarantined_questions_reactivated": []
+  },
+  "next": "Continuar exclusivamente Manobrabilidade. Obter runtime/filtros/HTTP smoke de MAN-1070, conferir visualmente equações da p.227 e reconciliar PRs #402/#404/#406. Resolver a falha CI já reproduzida no baseline sem enfraquecer asserções. Só depois concluir MAN-1070 e iniciar MAN-1071."
+}

@@ -1,0 +1,162 @@
+{
+  "checkpoint_prefix": "PSCPP_Auditoria_Banco_a_Banco",
+  "bank": "Manobrabilidade",
+  "batch": 177,
+  "reviewed_item": "MAN-1070",
+  "status": "MAN-1070 editorial correction implemented in PR #406; bank audits SUCCESS; full CI FAILURE reproduced identically on main baseline at ANV-0006; Vercel preview READY for exact SHA 2b83abf; runtime/filter/HTTP smoke not independently verified; not production-integrated",
+  "baseline": {
+    "main_sha": "b3db0c3ddda46c7deb87ae239a0ef33f848c8341",
+    "canonical_path": "data/questions/manobrabilidade.json",
+    "canonical_blob_sha": "7d91a960b5901e1595e723d0382ddd3693616a62",
+    "canonical_records": 4089,
+    "catalog_path": "reports/bibliography-catalog.json",
+    "catalog_blob_sha": "2ac17757ee52cc2c9b36156f2f07f9692c5d3744",
+    "main_loader_blob_sha": "a337a1ae264aec158c7e7926e7f331070b40e4a4",
+    "audit_branch": "audit/manobrabilidade-condicoes-ensaios-lote160-20261204",
+    "branch_head_after_code": "3c79ec1d3cb4d0eb5abb46eb960e95e42e03df0f",
+    "branch_loader_blob_sha": "52d0eba11f8ccfe61b1195132fef8bf2335c9733",
+    "branch_head_after_checkpoint": "45e44bf18901891548e3e9da84d5a26be38d08ce"
+  },
+  "reconciliation": {
+    "library_latest_checkpoint_found": "PSCPP_Auditoria_Banco_a_Banco_2026-12-05_Manobrabilidade_Lote176.json",
+    "checkpoint_176_sha": "f3986c31d89781ab978b50a51200c86e8e5d7795",
+    "checkpoint_176_review": "MAN-1070 partial; statement IV and edition metadata pending",
+    "reconciliation": "MAN-1070 retained as next unresolved item; no MAN-1071 work started",
+    "prior_assistant_claims": "Lotes 174–176 and previous source statements were not treated as proof; GitHub branch files and current source PDF were checked directly.",
+    "latest_github_checkpoint": "reports/audits/PSCPP_Auditoria_Banco_a_Banco_2026-12-05_Manobrabilidade_Lote177.json",
+    "branch_head_when_gate_checked": "2b83abfed80dff22c4a09cda948292b9a366dd09"
+  },
+  "ids": {
+    "reviewed": [
+      "MAN-1070"
+    ],
+    "technically_verified": [
+      {
+        "claim": "Waterjet basic mechanism",
+        "source": "Lewis §10.2, printed p.226/PDF p.235",
+        "used_as_scope_context": true
+      },
+      {
+        "claim": "Intake loss can reduce inlet water velocity to near rest relative to ship; impeller must supply full acceleration from zero and additional kinetic energy",
+        "source": "Lewis §10.2, printed pp.226–227/PDF pp.235–236"
+      },
+      {
+        "claim": "Pump efficiency and frictional/intake/duct losses reduce overall efficiency",
+        "source": "Lewis §10.2, printed pp.227–228/PDF pp.236–237"
+      }
+    ],
+    "corrected": [
+      "MAN-1070"
+    ],
+    "pending": [
+      "MAN-1071 onward after MAN-1070 CI/runtime acceptance",
+      "historical exam linkage for MAN-1070 inherited provenance not verified",
+      "semantic duplication review of remaining Manobrabilidade families and PR #406 candidate list"
+    ]
+  },
+  "source_metadata": {
+    "bibliography_id": "pna-v2",
+    "edition_resolution": "Preface explicitly calls Second Revision the third edition; first printing November 1988. Inventory row LEW-II-1988 records Second Revision / 3rd edition, 1988. Thus the prior apparent conflict is resolved, not a source-version blocker.",
+    "source_library_file_id": "libfile_016a134222c08191acaaf65643ed7673",
+    "source_filename": "Lewis E.V. Principles of Naval Architecture Second Revision. Volume II, 1988.pdf",
+    "source_locators": [
+      "Preface, printed pp.3–4 / PDF pp.3–4",
+      "§10.2, printed p.226 / PDF p.235",
+      "§10.6, printed p.230 / PDF p.239",
+      "§10.7, printed pp.231–232 / PDF pp.240–241"
+    ],
+    "catalog_chapter": "pna-v2::ch6-s10"
+  },
+  "implementation": {
+    "restoration_path": "data/question-restorations/manobrabilidade-fontes-lote-177.json",
+    "restoration_commit": "3c79ec1d3cb4d0eb5abb46eb960e95e42e03df0f",
+    "loader_path": "lib/question-restorations.js",
+    "loader_commit": "734ca006ee09ac886926f75e79a0666247bd254f",
+    "integration": "manFontesLote177 imported and included in auditedContentEdits.manobrabilidade",
+    "answer_before": "E",
+    "answer_after": "E",
+    "taxonomy_preserved": false,
+    "canonical_bank_modified": false,
+    "separate_simulado_bank_modified": false,
+    "user_data_modified": false,
+    "student_history_modified": false,
+    "activity_states_modified": false,
+    "quarantined_questions_reactivated": false,
+    "restoration_blob_sha": "2a629c46ead9ed8016c7ef47a7eb570bb1c5711e",
+    "taxonomy_change": {
+      "from": "I-pna-v2-ch6-s10-2-6-passo-controlavel",
+      "to": "I-pna-v2-ch6-s10-2-6-propulsao-a-jato",
+      "topic_code": "2.6",
+      "reason": "MAN-1070 tests waterjet intake-loss consequences; waterjet topic mapping reused"
+    },
+    "content_revision": "The initially drafted four-assertion reconstruction was not retained because it duplicated MAN-112, MAN-114, MAN-115 and MAN-117. Final version tests the distinct effect of intake losses on impeller acceleration and overall efficiency, separate from MAN-117's basic thrust mechanism.",
+    "style": "Múltipla escolha contextualizada",
+    "question_type": "Múltipla escolha contextualizada",
+    "topic_code": "2.6 (matches existing MAN-117 topic grouping)",
+    "difficulty": "Médio"
+  },
+  "tests": {
+    "last_checked_head": "2b83abfed80dff22c4a09cda948292b9a366dd09",
+    "ci": {
+      "run": 47505938205,
+      "status": "FAILURE",
+      "failure": "Options changed: ANV-0006; actual 6851ac73729f9fba2729b6a493534e40acdc19a5f83ef9408943a46460cc811f; expected 14b37be7dffcce990bed8f600c47de482e012ee7eb0e7d510d4a068326940454",
+      "baseline_run": 47036549408,
+      "baseline_same_failure": true
+    },
+    "audit_main_question_banks": {
+      "run": 47505938171,
+      "status": "SUCCESS"
+    },
+    "full_question_bank_audit": {
+      "run": 47505938218,
+      "status": "SUCCESS"
+    },
+    "runtime_filters_build_http_smoke": "NOT_VERIFIED: CI stops at the same pre-existing ANV-0006 assertion reproduced on main; Vercel READY confirms deployment/build, not question-level runtime or filters",
+    "latest_code_commit": "3c79ec1d3cb4d0eb5abb46eb960e95e42e03df0f",
+    "latest_commit_checks": "awaiting new run status"
+  },
+  "pr": {
+    "number": 406,
+    "url": "https://github.com/noconvescomdavi/simulado-pscpp/pull/406",
+    "state": "open",
+    "draft": true,
+    "merged": false,
+    "concurrent_prs": [
+      402,
+      404
+    ],
+    "merge_block": "Keep PR #406 Draft/open. CI failure is byte-for-byte reproduced on main at ANV-0006, but runtime/filter/HTTP smoke and shared-loader reconciliation with PRs #402/#404 remain unverified. Do not merge yet.",
+    "current_head": "2b83abfed80dff22c4a09cda948292b9a366dd09"
+  },
+  "deployment": {
+    "last_checked_preview": {
+      "id": "dpl_uRvWUegRnpdhMtoXSyNYKjTYiqbK",
+      "sha": "2b83abfed80dff22c4a09cda948292b9a366dd09",
+      "status": "READY",
+      "url": "https://estibordo-pscpp-a6ia1a281-estibordo.vercel.app"
+    },
+    "production": {
+      "sha": "b3db0c3ddda46c7deb87ae239a0ef33f848c8341",
+      "status": "READY",
+      "includes_batch177": false
+    }
+  },
+  "next_batch": "Continue Manobrabilidade: independently validate MAN-1070 served content and filters on the READY preview, reconcile shared loader diffs in PRs #402/#404/#406, then resume with MAN-1071 only after MAN-1070 runtime acceptance.",
+  "comparison": {
+    "related_ids": [
+      "MAN-112",
+      "MAN-114",
+      "MAN-115",
+      "MAN-117"
+    ],
+    "finding": "The first four-assertion draft reproduced the core tested facts from these four canonical questions and was superseded before homologation. Final MAN-1070 is narrowed to the waterjet intake-loss mechanism, distinct from MAN-117's basic thrust mechanism.",
+    "provenance": "derived_from_question_ids updated to MAN-117 only; inherited historical-exam benchmark marked UNVERIFIED."
+  },
+  "known_inconsistencies": [
+    "Previous checkpoint invariants incorrectly stated taxonomy preserved; actual restoration changes topic_id from passo-controlável to propulsão-a-jato. Corrected here."
+  ],
+  "invariants": [
+    "MAN-1070 ID and answer E preserved; taxonomy topic_id intentionally changed from controllable-pitch to waterjet to match the final tested concept."
+  ]
+}

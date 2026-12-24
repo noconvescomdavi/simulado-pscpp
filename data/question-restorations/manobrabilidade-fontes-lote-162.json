@@ -1,0 +1,107 @@
+{
+  "audit": {
+    "batch": "Manobrabilidade lote 162",
+    "audit_id": "PSCPP-MAN-162",
+    "reviewed_on": "2026-12-04",
+    "baseline_main_sha": "b3db0c3ddda46c7deb87ae239a0ef33f848c8341",
+    "canonical_bank_path": "data/questions/manobrabilidade.json",
+    "canonical_bank_blob_sha": "7d91a960b5901e1595e723d0382ddd3693616a62",
+    "source_files": [
+      {
+        "title": "LARSSON, Lars; RAVEN, Hoyte C. — Ship Resistance and Flow",
+        "edition": "SNAME, 2010, first printing",
+        "library_file_id": "libfile_83c1469604488191bc3b4078df807934",
+        "filename": "LARSSON C. Ship resistance and flow..pdf",
+        "evidence": [
+          "Chapter 4 §4.1.2, printed p.15: flat-plate friction is exclusively due to tangential forces between the solid surface and water; pressure-form effect is due to normal forces."
+        ]
+      }
+    ]
+  },
+  "questions": [
+    {
+      "id": "MAN-1056",
+      "subject": "Manobrabilidade do Navio",
+      "module": "1. Resistência do navio e métodos de obtenção",
+      "topic_code": "1.2",
+      "topic": "Resistência friccional",
+      "difficulty": "Médio",
+      "style": "Conceitual",
+      "question": "Segundo Larsson e Raven, qual é a origem física da resistência de atrito da placa plana equivalente usada na análise da resistência do casco?",
+      "options": [
+        {
+          "key": "A",
+          "text": "É produzida exclusivamente por forças tangenciais entre a superfície sólida e a água, isto é, pelo atrito superficial (skin friction)."
+        },
+        {
+          "key": "B",
+          "text": "É produzida exclusivamente pela resultante das pressões normais sobre a proa e a popa, sem contribuição viscosa tangencial."
+        },
+        {
+          "key": "C",
+          "text": "É produzida pela energia transportada pelo sistema de ondas gerado pelo navio, independentemente do escoamento junto ao casco."
+        },
+        {
+          "key": "D",
+          "text": "É produzida apenas pela diferença de pressão hidrostática entre os extremos da placa, sem relação com a camada-limite."
+        },
+        {
+          "key": "E",
+          "text": "É produzida somente pela resistência de apêndices, que é incorporada integralmente ao atrito da placa plana equivalente."
+        }
+      ],
+      "correct_answer": "A",
+      "explanation": "Larsson e Raven distinguem as componentes de resistência pelos mecanismos físicos. A resistência de atrito da placa plana é exclusivamente devida às forças tangenciais entre a superfície sólida e a água. As forças normais associadas ao efeito de forma sobre a pressão constituem outra componente; a resistência de ondas decorre da geração e propagação de ondas. Portanto, apenas A corresponde ao texto da obra.",
+      "source": {
+        "author": "LARSSON, Lars; RAVEN, Hoyte C.",
+        "title": "Ship Resistance and Flow",
+        "edition": "SNAME, 2010, first printing",
+        "locator": "Chapter 4, §4.1.2, printed p.15; distinction between tangential friction forces and normal pressure forces"
+      },
+      "tags": [
+        "resistência friccional",
+        "atrito superficial",
+        "skin friction",
+        "placa plana equivalente",
+        "manobrabilidade",
+        "larsson-resistance",
+        "larsson-resistance::ch4"
+      ],
+      "taxonomy": {
+        "subject_id": "I",
+        "subject_slug": "manobrabilidade",
+        "bibliography_id": "larsson-resistance",
+        "chapter_id": "larsson-resistance::ch4",
+        "topic_id": "I-larsson-resistance-ch4-1-2-resistencia-friccional",
+        "subtopic_id": null
+      },
+      "tracking": {
+        "subject_slug": "manobrabilidade",
+        "work": {
+          "id": "larsson-resistance",
+          "title": "LARSSON & RAVEN — Ship Resistance and Flow",
+          "author": "LARSSON, Lars; RAVEN, Hoyte C."
+        },
+        "chapter": {
+          "id": "larsson-resistance::ch4",
+          "number": "ch4",
+          "title": "Chapter 4 — Decomposition of Resistance",
+          "label": "Chapter 4 — Decomposition of Resistance"
+        },
+        "section": "§4.1.2, printed p.15",
+        "module": "1. Resistência do navio e métodos de obtenção",
+        "topic": {
+          "id": "I-larsson-resistance-ch4-1-2-resistencia-friccional",
+          "title": "Resistência friccional"
+        }
+      },
+      "provenance": {
+        "audit_restore": {
+          "batch": 162,
+          "reason": "individual-primary-source-review; repaired-generic-stem-and-overbroad-locator",
+          "baseline_main_sha": "b3db0c3ddda46c7deb87ae239a0ef33f848c8341"
+        }
+      }
+    }
+  ]
+}

@@ -1,0 +1,99 @@
+{
+  "checkpoint_prefix": "PSCPP_Auditoria_Banco_a_Banco",
+  "checkpoint_version": 162,
+  "created_at": "2026-12-04T15:35:55-03:00",
+  "bank": "Manobrabilidade",
+  "lot": 162,
+  "repository": "noconvescomdavi/simulado-pscpp",
+  "main": {
+    "sha": "b3db0c3ddda46c7deb87ae239a0ef33f848c8341",
+    "canonical_path": "data/questions/manobrabilidade.json",
+    "canonical_blob_sha": "7d91a960b5901e1595e723d0382ddd3693616a62",
+    "records": 4089,
+    "loader_path": "lib/question-restorations.js",
+    "loader_blob_sha": "a337a1ae264aec158c7e7926e7f331070b40e4a4",
+    "catalog_path": "reports/bibliography-catalog.json",
+    "catalog_blob_sha": "2ac17757ee52cc2c9b36156f2b07f9692c5d3744"
+  },
+  "library_reconciliation": {
+    "latest_checkpoint_found": "PSCPP_Auditoria_Banco_a_Banco_2026-11-30_Manobrabilidade_Lote125.json",
+    "library_file_id": "libfile_006b21cf8dcc8191aea2a1c3d3ab9954",
+    "modified_at": "2026-12-01T02:52:23.737361+00:00",
+    "note": "Biblioteca não contém checkpoint posterior no resultado da listagem; checkpoint cumulativo Lote161 está no PR #406."
+  },
+  "reviewed": [
+    {
+      "id": "MAN-1056",
+      "answer_before": "A",
+      "answer_after": "A",
+      "status": "corrected_in_restoration",
+      "source": "Larsson & Raven, Ship Resistance and Flow, SNAME 2010, first printing",
+      "library_file_id": "libfile_83c1469604488191bc3b4078df807934",
+      "locator": "Chapter 4 §4.1.2, printed p.15",
+      "finding": "O enunciado genérico e o localizador Chapters 1–8 foram substituídos. A questão agora pergunta especificamente pela origem física do atrito da placa plana equivalente. A fonte diz que flat-plate friction é exclusivamente devida às forças tangenciais entre superfície sólida e água; distingue o efeito de forma sobre pressão como força normal. Cinco alternativas reconstruídas; gabarito A preservado.",
+      "taxonomy": "larsson-resistance::ch4 já existe no catálogo."
+    }
+  ],
+  "implementation": {
+    "branch": "audit/manobrabilidade-condicoes-ensaios-lote160-20261204",
+    "pr": 406,
+    "pr_url": "https://github.com/noconvescomdavi/simulado-pscpp/pull/406",
+    "base_sha": "b3db0c3ddda46c7deb87ae239a0ef33f848c8341",
+    "file": "data/question-restorations/manobrabilidade-fontes-lote-162.json",
+    "file_blob_sha": "db5f308f6d4e10f991f9772510daf80f039f0ff9",
+    "loader_blob_sha": "69badcea0d2bcff3ea512b539c6bc9c2870fd2f1",
+    "loader_import_and_map_verified": true,
+    "canonical_modified": false,
+    "catalog_modified": false,
+    "simulado_pscpp_modified": false,
+    "user_data_modified": false,
+    "history_or_activity_modified": false,
+    "quarantine_reactivated": false
+  },
+  "tests": {
+    "audit_main_question_banks": "QUEUED; run 47399704337 on commit affb148053467d33fc2a5c37d609a881ad2fce99",
+    "full_question_bank_audit": "not yet returned for latest commit",
+    "ci": "not yet returned for latest commit",
+    "runtime_filters_http_smoke": "not run for latest commit; pending checks",
+    "baseline": "previous CI failure ANV-0006 was recorded identical to main reference run 47036549408; this does not establish the status of current commit"
+  },
+  "deployment": {
+    "vercel": {
+      "prior_head_sha": "8ae459683b35f5adb8d933b88766379ec6fb3e60",
+      "deployment_id": "dpl_E7X75EUCQubq6eRd4iYaDf4DUMBq",
+      "state": "READY",
+      "target": "preview",
+      "note": "not the new HEAD affb148"
+    },
+    "vercel_latest_head": "pending confirmation",
+    "cloudflare_workers": {
+      "sha": "8ae45968",
+      "state": "FAILED",
+      "log_url": "https://dash.cloudflare.com/?to=/b65692229abc5b2f3fd73f2fc1ad2f14/workers/services/view/simulado-pscpp/production/builds/6585563c-4f13-4827-85d1-c6eedb19cf0b"
+    },
+    "production": {
+      "sha": "b3db0c3ddda46c7deb87ae239a0ef33f848c8341",
+      "state": "READY",
+      "corrections_published": false
+    }
+  },
+  "pending": {
+    "duplicate_candidates": [
+      "MAN-1001",
+      "MAN-1109",
+      "MAN-1163",
+      "MAN-1217",
+      "MAN-1271",
+      "MAN-1325",
+      "MAN-1379",
+      "MAN-1433",
+      "MAN-1487",
+      "MAN-1541",
+      "MAN-1595"
+    ],
+    "status": "lexical candidate list only; individual semantic review pending"
+  },
+  "next_batch": "Continue Manobrabilidade with MAN-1057 after reading its current main version and checking source; do not advance to Navegação until Manobrabilidade is complete, merged, and production verified.",
+  "queue_complete": false,
+  "automation_should_pause": false
+}

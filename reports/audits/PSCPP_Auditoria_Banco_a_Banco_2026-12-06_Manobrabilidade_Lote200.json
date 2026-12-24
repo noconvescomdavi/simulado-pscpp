@@ -1,0 +1,64 @@
+{
+  "audit": "PSCPP_Auditoria_Banco_a_Banco",
+  "date": "2026-12-06",
+  "batch": 200,
+  "bank": "Manobrabilidade",
+  "status": "MAN-1090 corrigida em override; validação de runtime e filtros pendente; banco não concluído",
+  "main": {
+    "sha": "b3db0c3ddda46c7deb87ae239a0ef33f848c8341",
+    "canonical_path": "data/questions/manobrabilidade.json",
+    "canonical_blob": "7d91a960b5901e1595e723d0382ddd3693616a62",
+    "question_count": 4089,
+    "loader_path": "lib/question-restorations.js",
+    "loader_blob": "a337a1ae264aec158c7e7926e7f331070b40e4a4",
+    "bibliography_path": "data/study/bibliography.js",
+    "bibliography_blob": "e5ab2901f77987859aa4148b8b08189a508e7472",
+    "catalog_path": "reports/bibliography-catalog.json",
+    "catalog_blob": "2ac17757ee52cc2c9b36156f2b07f9692c5d3744"
+  },
+  "branch": "audit/manobrabilidade-condicoes-ensaios-lote160-20261204",
+  "previous_branch_head": "8786e2a65ea68751fbb235c93bac73229f1a90ba",
+  "pr": 406,
+  "reviewed": {
+    "MAN-1088": "correção no lote 199, resposta C; runtime ainda não homologado",
+    "MAN-1089": "correção no lote 197, resposta D; não repetida",
+    "MAN-1090": {
+      "status": "corrigida em override no lote 200; resposta E mantida; runtime pendente",
+      "original_defect": "Fonte anterior MSC.137(76), Annex §§1–6, ampla e não específica para a definição de head reach; enunciado artificial e alternativas pouco discriminantes.",
+      "evidence": "Lewis (ed.), Principles of Naval Architecture, Volume III, Chapter IX §10.3, página impressa 254 (PDF p.263), Biblioteca file_00000000cc94820e96e089a66666040b. A fonte define head reach como a distância na direção original percorrida pelo navio ao parar; distingue a trajetória curva e as projeções head reach/side reach.",
+      "correction": "Enunciado reconstruído para perguntar a definição de head reach; alternativa E preservada como única resposta; alternativas A-D distinguem distância ao longo da trajetória, projeção lateral, tempo de parada e distância durante reversão.",
+      "source_locator": "pna-v3::ch9-s10, §10.3, printed p.254 / PDF p.263",
+      "restoration_path": "data/question-restorations/manobrabilidade-fontes-lote-200.json"
+    },
+    "MAN-1091": "pendente de cotejo individual",
+    "MAN-1092": "pendente de delimitação normativa",
+    "MAN-1093": "pendente de localizador específico",
+    "MAN-1094": "pendente de localizador específico",
+    "MAN-1095": "pendente de localizador específico",
+    "MAN-1096": "pendente de fonte/localizador específico",
+    "MAN-1097": "pendente de fonte/localizador específico"
+  },
+  "bibliography_change": {
+    "path": "data/study/bibliography.js",
+    "section": "pna-v3::ch9-s10",
+    "before": "printed pp.260–272",
+    "after": "printed pp.251–263",
+    "evidence": "PDF p.260 shows start of Section 10 and §10.1, printed p.251; PDF p.263 shows §10.3, printed p.254; PDF p.273 begins Section 11, printed p.264. Therefore Section 10 ends at printed p.263."
+  },
+  "tests": {
+    "audit_main_question_banks": "SUCCESS on previous HEAD 8786e2a; new commit must rerun",
+    "full_question_bank_audit": "SUCCESS on previous HEAD 8786e2a; new commit must rerun",
+    "ci": "FAILURE on HEAD 8786e2a; job validate, step Complete assertion stems and shared component regression. New HEAD comparison required.",
+    "runtime_filters_http_smoke": "pending"
+  },
+  "deployment": {
+    "preview_previous_head": "READY for 8786e2a, checksConclusion failed",
+    "production": "READY on main SHA b3db0c3; no audit correction published"
+  },
+  "next_batch": "Reconcile CI and preview for batch 200; independently review MAN-1091 against PNA III §10.1/§10.9 and avoid overlap with existing backing questions; continue one item at a time.",
+  "branch_commits": [
+    "45e8b336122d8cfd5413cdec78ee2d1b6c2557d1",
+    "649b7f34ef2f3d0d80f727cf618abbe525a8d965",
+    "814945c7140b9de4d1e6c0e1ad3fbba7a72a9e11"
+  ]
+}

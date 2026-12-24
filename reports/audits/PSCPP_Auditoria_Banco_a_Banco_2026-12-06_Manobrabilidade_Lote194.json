@@ -1,0 +1,37 @@
+{
+  "checkpoint_prefix": "PSCPP_Auditoria_Banco_a_Banco",
+  "checkpoint": "Lote 194",
+  "date": "2026-12-06",
+  "bank": "Manobrabilidade",
+  "status": "IN_PROGRESS_NOT_HOMOLOGATED",
+  "main_sha_last_recorded": "b3db0c3ddda46c7deb87ae239a0ef33f848c8341",
+  "canonical_bank": {"path":"data/questions/manobrabilidade.json","blob_sha":"7d91a960b5901e1595e723d0382ddd3693616a62","records":4089},
+  "catalog": {"path":"reports/bibliography-catalog.json","blob_sha":"2ac17757ee52cc2c9b36156f2b07f9692c5d3744"},
+  "bibliography_registry": {"path":"data/study/bibliography.js","blob_sha":"e5ab2901f77987859aa4148b8b08189a508e7472"},
+  "branch":"audit/manobrabilidade-condicoes-ensaios-lote160-20261204",
+  "branch_head_at_start":"3c76f3a8f1d87e2f178b41c9656558f1934512d2",
+  "loader":{"path":"lib/question-restorations.js","blob_sha":"52d0eba11f8ccfe61b1195132fef8bf2335c9733","lote177_imported":true,"lote177_applied_via_map":true},
+  "reviewed_ids":["MAN-1070","MAN-1071","MAN-1072","MAN-1073","MAN-1074","MAN-1075","MAN-1076","MAN-1077","MAN-1078","MAN-1079","MAN-1080","MAN-1081"],
+  "current_batch":{"ids":["MAN-1072","MAN-1073","MAN-1074","MAN-1075","MAN-1076","MAN-1077","MAN-1078","MAN-1079","MAN-1080","MAN-1081"],"status":"INDIVIDUAL_CONTENT_REVIEW_STARTED_NOT_HOMOLOGATED","findings":[
+   {"id":"MAN-1072","finding":"Alternative B oversimplifies thrust deduction as an increase in effective hull resistance. PNA Vol II printed pp.155-162 (PDF pp.164-171) distinguishes thrust deduction coefficient from wake and propulsion factors; rewrite and uniqueness review pending."},
+   {"id":"MAN-1073","finding":"Option C is broadly consistent with propulsion efficiency depending on propeller performance and hull-propeller interaction. Explanation is generic; exact section/page and factor-level justification pending."},
+   {"id":"MAN-1074","finding":"Option D describes recovery of rotational energy with coaxial counter-rotating propellers. PNA Vol II §10.7 printed pp.231-232 not inspected; pending."},
+   {"id":"MAN-1075","finding":"Option E broadly describes rudder lift from circulation/pressure difference; exact source locator pending."},
+   {"id":"MAN-1076","finding":"Option A gives the basic yaw-moment relation; exact source mapping and alternatives review pending."},
+   {"id":"MAN-1077","finding":"Option B broadly describes aspect ratio; current locator requires exact section/page mapping."},
+   {"id":"MAN-1078","finding":"Option C describes lift limited by separation/stall; PNA Vol III printed pp.302-315 supports control-surface stall/separation generally; item-level locator and uniqueness pending."},
+   {"id":"MAN-1079","finding":"Option D describes propeller race increasing local rudder inflow; specific source passage not isolated."},
+   {"id":"MAN-1080","finding":"Option E describes balance area reducing rudder-stock torque; exact passage/figure locator pending."},
+   {"id":"MAN-1081","finding":"Option A describes hull-rudder interaction; Volume III §14.6 printed pp.308-309 supports hull influence on effective aspect ratio; full item match pending."}
+  ]},
+  "source_evidence":[
+   {"work":"Lewis, Principles of Naval Architecture, Volume II, Second Revision (third edition), 1988","locator":"Chapter VI §4.2-4.6, printed pp.154-162 (PDF pp.163-171)","evidence":"Wake fraction, thrust deduction, self-propulsion tests, relative rotative efficiency and propulsion factors."},
+   {"work":"Lewis, Principles of Naval Architecture, Volume III, Second Revision, 1988","locator":"Chapter IX §14.5-14.7, printed pp.302-315 (PDF pp.311-324)","evidence":"Control-surface lift/drag, aspect ratio, stall, fixed structure/flapped rudders and balance-related discussion."}
+  ],
+  "limitations":["Volume II §10.7 printed pp.231-232 not inspected.","Volume III §14.1-14.4 and exact balance/rudder-inflow passages require targeted reading.","Historical exam provenance not verified.","Runtime/filter validation not performed.","No question correction applied."],
+  "tests":{"commit":"3c76f3a8f1d87e2f178b41c9656558f1934512d2","Audit Main Question Banks":"SUCCESS","Full Question Bank Audit":"SUCCESS","CI":"FAILURE","failed_step":"Complete assertion stems and shared component regression"},
+  "pull_request":{"number":406,"status":"not independently confirmed by current GitHub issue search in this run","branch":"audit/manobrabilidade-condicoes-ensaios-lote160-20261204"},
+  "deployment":{"project":"estibordo-pscpp","preview_id":"dpl_2fgR2BkNpc68qH6JQzCEYcS37hdg","preview_sha":"3c76f3a8f1d87e2f178b41c9656558f1934512d2","preview_status":"READY","checks_conclusion":"FAILED","production_sha_last_recorded":"b3db0c3ddda46c7deb87ae239a0ef33f848c8341"},
+  "next_batch":"Continue Manobrabilidade: inspect Volume II §10.7 pp.231-232; map exact source locators for MAN-1072–1074; inspect Volume III §14.1-14.4 and passages for MAN-1075–1081; rewrite only after source-level support and unique answer are established.",
+  "invariants":["Canonical bank unchanged","Separate Simulado PSCPP bank unchanged","User data and student history untouched","Activity states untouched","No quarantined questions reactivated"]
+}

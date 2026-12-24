@@ -1,0 +1,172 @@
+{
+  "checkpoint_prefix": "PSCPP_Auditoria_Banco_a_Banco",
+  "bank": "Manobrabilidade",
+  "batch": 182,
+  "execution_date": "2026-12-05",
+  "status": "Reconciliado o lote 181, confirmado o deploy READY da correção documental e confirmado novamente o CI bloqueado por ANV-0006. Nenhuma nova questão recebeu revisão técnica individual. MAN-1070 permanece corrigida na restauração, mas não homologada no runtime e não publicada em produção.",
+  "baseline": {
+    "main_sha": "b3db0c3ddda46c7deb87ae239a0ef33f848c8341",
+    "canonical_bank_path": "data/questions/manobrabilidade.json",
+    "canonical_bank_blob_sha": "7d91a960b5901e1595e723d0382ddd3693616a62",
+    "canonical_records": 4089,
+    "catalog_path": "reports/bibliography-catalog.json",
+    "catalog_blob_sha": "2ac17757ee52cc2c9b36156f2f07f9692c5d3744",
+    "branch": "audit/manobrabilidade-condicoes-ensaios-lote160-20261204",
+    "branch_ahead": 81,
+    "branch_behind": 0,
+    "latest_checkpoint_commit": "b57c0c0b91cb21230318c75ab382410695a17052"
+  },
+  "library": {
+    "search": "Busca exata/semântica pelo prefixo e listagem recursiva recente não localizaram cópia Lote 180/181 na Biblioteca. Resultados semânticos foram documentos de outros blocos e históricos.",
+    "latest_checkpoint_in_github": "reports/audits/PSCPP_Auditoria_Banco_a_Banco_2026-12-05_Manobrabilidade_Lote181.json",
+    "library_copy": "Não criada; limite de armazenamento anteriormente reportado."
+  },
+  "reviewed_ids": {
+    "current_execution": [],
+    "metadata_corrected": [
+      "MAN-1070 invariants in restoration JSON"
+    ],
+    "individually_corrected": [
+      "MAN-1070 — correção original no lote 177, não recontada como correção nova"
+    ],
+    "pending": [
+      "MAN-1070 runtime payload inspection",
+      "MAN-1070 filters/E2E",
+      "MAN-1071 onward"
+    ]
+  },
+  "man_1070": {
+    "canonical_main_payload": {
+      "id": "MAN-1070",
+      "answer": "E",
+      "taxonomy": "I-pna-v2-ch6-s10-2-6-passo-controlavel",
+      "style": "Assertivas I–IV"
+    },
+    "branch_override": {
+      "id": "MAN-1070",
+      "answer": "E",
+      "taxonomy": "I-pna-v2-ch6-s10-2-6-propulsao-a-jato",
+      "style": "Múltipla escolha contextualizada"
+    },
+    "module_preserved": true,
+    "topic_code": "2.6",
+    "source": "Lewis, Principles of Naval Architecture, Volume II, Second Revision (third edition), first printing November 1988.",
+    "locator": "Chapter VI §10.2, printed pp.226–228 / PDF pp.235–237.",
+    "restoration_path": "data/question-restorations/manobrabilidade-fontes-lote-177.json",
+    "restoration_blob_sha": "730fafe2c5bd882f4b485a5c740d018ef04318d8",
+    "metadata_fix_commit": "7f1ab84a8f98fb9016081120de4cf374dd0a0532",
+    "metadata_fix": "Invariante contraditória corrigida para declarar módulo/topic_code preservados e taxonomy/topic_id alterados intencionalmente. O payload e correction metadata já demonstravam a alteração.",
+    "duplicates_checked": [
+      "MAN-112",
+      "MAN-114",
+      "MAN-115",
+      "MAN-117"
+    ],
+    "historical_exam_provenance": "Não verificada.",
+    "status": "Correção editorial implementada e rastreada; runtime e filtros não homologados."
+  },
+  "implementation": {
+    "loader_path": "lib/question-restorations.js",
+    "loader_blob_sha": "52d0eba11f8ccfe61b1195132fef8bf2335c9733",
+    "import_and_registry_lote177_confirmed": true,
+    "assembly_path": "lib/question-banks-source.js",
+    "runtime_consumer_path": "lib/question-banks.js",
+    "runtime_generator": "scripts/generate-runtime-question-banks.mjs",
+    "generated_artifact": "data/questions/runtime-active-banks.json",
+    "generated_artifact_tracked": false,
+    "runtime_payload_and_filters_inspected": false,
+    "canonical_bank_changed": false,
+    "catalog_changed": false,
+    "separate_simulado_bank_changed": false,
+    "user_data_changed": false,
+    "student_history_changed": false,
+    "activity_states_changed": false,
+    "quarantined_questions_reactivated": false
+  },
+  "tests": {
+    "run_47531872689": {
+      "status": "FAILURE",
+      "step": "test:notebook-complete-stems",
+      "id": "ANV-0006",
+      "actual_hash": "6851ac73729f9fba2729b6a493534e40acdc19a5f83ef9408943a46460cc811f",
+      "expected_hash": "14b37be7dffcce990bed8f600c47de482e012ee7eb0e7d510d4a068326940454",
+      "line": "scripts/test-notebook-complete-stems.mjs:126"
+    },
+    "baseline_run_47036549408": {
+      "status": "FAILURE",
+      "same_step": true,
+      "same_id": true,
+      "same_actual_hash": true,
+      "same_expected_hash": true,
+      "logs_independently_fetched_this_execution": true
+    },
+    "other_run_checks": {
+      "audit_main_question_banks": {
+        "run": 47531872764,
+        "status": "SUCCESS"
+      },
+      "full_question_bank_audit": {
+        "run": 47531872708,
+        "status": "SUCCESS"
+      }
+    },
+    "generated_counts": {
+      "separate_simulado_pscpp": 1515,
+      "official_source_faithful": 254,
+      "question_banks": 12156,
+      "stems_audited": 13671,
+      "auto_corrected": 585,
+      "assertion_questions_verified": 621,
+      "remaining_incomplete": 0,
+      "source_questions_unchanged": true
+    },
+    "skipped_after_failure": [
+      "Editorial stage 2 quarantine",
+      "Question semantic audit",
+      "Enforce semantic audit",
+      "Full runtime source audit",
+      "Build",
+      "Legislation notebook regression",
+      "HTTP smoke E2E"
+    ]
+  },
+  "prs": {
+    "known_pr": "https://github.com/noconvescomdavi/simulado-pscpp/pull/406",
+    "status": "Not freshly confirmed in this run; prior state Open/Draft",
+    "concurrent_prs": [
+      "#402",
+      "#404"
+    ],
+    "merge_block": "CI required check fails; runtime, filters, full build and HTTP smoke remain unverified; loader overlap not reconciled."
+  },
+  "deployment": {
+    "preview_correction": {
+      "id": "dpl_nZXRD3VNmKarYQSEmPHvkzJeYC1j",
+      "sha": "7f1ab84a8f98fb9016081120de4cf374dd0a0532",
+      "status": "READY",
+      "url": "https://estibordo-pscpp-j72j27s9t-estibordo.vercel.app"
+    },
+    "preview_checkpoint": {
+      "id": "dpl_8BqUJrwvzmgM2Se7nmVC92sDm1Dq",
+      "sha": "b57c0c0b91cb21230318c75ab382410695a17052",
+      "status": "BUILDING",
+      "url": "https://estibordo-pscpp-5uy1pqfbr-estibordo.vercel.app"
+    },
+    "production": {
+      "status": "READY",
+      "sha": "b3db0c3ddda46c7deb87ae239a0ef33f848c8341",
+      "deployment_id": "dpl_HkzNv6SxobosrpxCDTcK6Y57fgfX",
+      "includes_MAN1070_override": false
+    },
+    "http_content_inspection": false
+  },
+  "next_batch": "Continuar em Manobrabilidade. Aguardar CI do commit b57c0c0b e preview Vercel; corrigir ANV-0006 somente com baseline/justificativa tecnicamente defensável, sem enfraquecer o teste; inspecionar payload gerado e filtros de MAN-1070; reconciliar PRs concorrentes. Iniciar MAN-1071 somente após homologação completa de MAN-1070.",
+  "invariants": [
+    "IDs preservados",
+    "Banco canônico inalterado",
+    "Catálogo inalterado",
+    "Banco separado do Simulado PSCPP inalterado",
+    "Dados, histórico e estados de atividade intocados",
+    "Nenhuma questão em quarentena reativada"
+  ]
+}

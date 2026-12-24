@@ -1,0 +1,75 @@
+{
+  "audit": "PSCPP_Auditoria_Banco_a_Banco",
+  "date": "2026-12-06",
+  "subject": "manobrabilidade",
+  "batch": 206,
+  "repository": "noconvescomdavi/simulado-pscpp",
+  "branch": "audit/manobrabilidade-condicoes-ensaios-lote160-20261204",
+  "baseline_main": {
+    "sha": "b3db0c3ddda46c7deb87ae239a0ef33f848c8341",
+    "canonical_bank_path": "data/questions/manobrabilidade.json",
+    "canonical_bank_blob_sha": "7d91a960b5901e1595e723d0382ddd3693616a62",
+    "question_count": 4089,
+    "bibliography_path": "data/study/bibliography.js",
+    "bibliography_blob_sha": "e5ab2901f77987859aa4148b8b08189a508e7472",
+    "catalog_path": "reports/bibliography-catalog.json",
+    "catalog_blob_sha": "2ac17757ee52cc2c9b36156f2b07f9692c5d3744"
+  },
+  "reviewed": [
+    {
+      "id": "MAN-1093",
+      "canonical_answer": "C",
+      "result": "primary-source-verified-and-editorially-corrected",
+      "answer_before": "C",
+      "answer_after": "C",
+      "source": {
+        "work": "Lewis (ed.), Principles of Naval Architecture, Second Revision, Volume III — Motions in Waves and Controllability",
+        "edition": "SNAME, copyright 1989; first printing November 1989",
+        "section": "Chapter IX §12.2 — Dynamic Behavior in Wind",
+        "printed_pages": "269–270",
+        "pdf_pages": "278–279",
+        "evidence": "Direct Library PDF text inspection: equations 107–109 define aerodynamic surge/sway forces and yaw moment Xa/Ya/Na using air density, relative wind velocity components Ua/Va, projected aerodynamic areas and longitudinal position of center of transverse aerodynamic force. Text states rudder counters aerodynamic/hydrodynamic forces and moments; beam wind requires greater rudder angle at same wind/ship velocity ratio.",
+        "edition_reconciliation": "PDF title page names Second Revision, Volume III; page 2 states copyright 1989 and First Printing November 1989. Filename 1988 and LOC catalog number 88-60829 are not publication year; bibliography.js 1989 is correct.",
+        "library_ref": "turn28file0"
+      },
+      "finding": "Canonical stem was malformed/template-like and explanation generic. Rewritten to ask specifically how wind effects are represented; five alternatives rebuilt; C remains uniquely correct. Locator narrowed to §12.2 and printed pages.",
+      "served_layer": "data/question-restorations/manobrabilidade-fontes-lote-206.json",
+      "taxonomy": "pna-v3::ch9-s12; topic I-pna-v3-ch9-s12-5-39-vento-sobre-o-navio"
+    }
+  ],
+  "pending": [
+    "MAN-1094 through MAN-1097 individual review",
+    "Runtime, filters and HTTP verification for all overrides 197,199,200,202,204,206",
+    "CI failure ANV-0006: compare with baseline main; do not claim pass",
+    "Resolve open competing audit PRs #399, #402, #404 and reconcile overlaps before merge"
+  ],
+  "branch_changes": {
+    "restoration": "data/question-restorations/manobrabilidade-fontes-lote-206.json",
+    "restoration_commit": "ec0afa55f3f0d3ae848d2fe602a6134381b2b886",
+    "loader": "lib/question-restorations.js",
+    "loader_commit": "870fe2bd492d82e999f725b69f25554445c47a83"
+  },
+  "tests": {
+    "status": "triggered-by-branch-commits; not yet fetched for new HEAD",
+    "runtime_filters_http": "not verified"
+  },
+  "pr": {
+    "number": 406,
+    "state": "open",
+    "draft": true,
+    "mergeable": true,
+    "head_sha": "870fe2bd492d82e999f725b69f25554445c47a83",
+    "merge": "not performed"
+  },
+  "vercel": {
+    "latest_known_preview": "READY",
+    "sha": "847ed1eb47cb4e06dc62514f591d9a11daac17a5",
+    "deployment": "dpl_6ijNxtNUMnNL554HKbU28DnZgSqY",
+    "note": "Preview only. Production remains READY on main SHA b3db0c3 and does not include this branch."
+  },
+  "library": {
+    "status": "not uploaded this run; previous attempts in PR comments failed with library_storage_limit_exceeded; latest matching prefix search did not locate a checkpoint"
+  },
+  "invariants": "Canonical question bank, separate Simulado PSCPP bank, student data/history/activity states and quarantine state untouched.",
+  "next": "Fetch CI and Vercel status for SHA 870fe2bd; validate served MAN-1093 and filters; review MAN-1094 from primary sources. Remain in Manobrabilidade."
+}

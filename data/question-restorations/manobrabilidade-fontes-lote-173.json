@@ -1,0 +1,127 @@
+{
+  "audit": {
+    "batch": "Manobrabilidade lote 173",
+    "audit_id": "PSCPP-MAN-173",
+    "reviewed_on": "2026-12-05",
+    "baseline_main_sha": "b3db0c3ddda46c7deb87ae239a0ef33f848c8341",
+    "canonical_bank_path": "data/questions/manobrabilidade.json",
+    "canonical_bank_blob_sha": "7d91a960b5901e1595e723d0382ddd3693616a62",
+    "source_files": [
+      {
+        "title": "LEWIS, Edward V. — Principles of Naval Architecture, Volume II",
+        "edition": "Second Revision, 1988",
+        "library_file_id": "file_00000000ef94820e8f9ae0718efd9071",
+        "filename": "Lewis E.V. Principles of Naval Architecture Second Revision. Volume II, 1988.pdf",
+        "evidence": [
+          "Chapter VI, §2.5, printed p.136 (PDF p.145): the face/geometrical pitch P is the axial distance AA′ advanced by the generating line after one complete revolution.",
+          "Chapter VI, §2.5, printed p.137 (PDF p.146), Figs. 7–10: in an unyielding medium the propeller advances distance P in one revolution; in a real fluid the advance is smaller because the fluid yields, and the difference is associated with slip."
+        ]
+      }
+    ],
+    "comparison": {
+      "original_question": "MAN-1067 in data/questions/manobrabilidade.json",
+      "original_answer": "B",
+      "answer_preserved": true,
+      "defects": [
+        "Artificial port-manoeuvre framing unrelated to the definition",
+        "Generic and non-discriminating alternatives",
+        "Source locator incorrectly listed multiple broad sections",
+        "Taxonomy chapter_id ch6-s6 did not match the precise source location §2.5 in ch6-s2"
+      ]
+    },
+    "correction": {
+      "stem_rewritten": true,
+      "five_options_rewritten": true,
+      "explanation_rewritten": true,
+      "answer": "B",
+      "taxonomy_changed_from": "pna-v2::ch6-s6",
+      "taxonomy_changed_to": "pna-v2::ch6-s2",
+      "reason": "The cited definition is printed in Chapter VI §2.5, which belongs to the catalogue's Chapter VI Section 2: Theory of Propeller Action."
+    }
+  },
+  "questions": [
+    {
+      "id": "MAN-1067",
+      "subject": "Manobrabilidade do Navio",
+      "module": "2. Propulsão do navio e propulsores",
+      "topic_code": "2.13",
+      "topic": "Passo geométrico",
+      "difficulty": "Médio",
+      "style": "Conceitual",
+      "question": "Segundo Lewis, na geometria de um hélice de passo constante, o que representa o passo geométrico P?",
+      "options": [
+        {
+          "key": "A",
+          "text": "A largura da pá medida em sua extremidade, na região de maior raio."
+        },
+        {
+          "key": "B",
+          "text": "A distância axial que o hélice avançaria em uma revolução se se deslocasse em um meio indeformável, sem escorregamento."
+        },
+        {
+          "key": "C",
+          "text": "A distância radial entre o eixo do hélice e o centro do leme."
+        },
+        {
+          "key": "D",
+          "text": "A distância axial efetivamente percorrida pelo navio em cada revolução do hélice, já considerando o escorregamento no fluido."
+        },
+        {
+          "key": "E",
+          "text": "O diâmetro externo do cubo do hélice, medido perpendicularmente ao eixo."
+        }
+      ],
+      "correct_answer": "B",
+      "explanation": "Lewis define o passo da face ou passo geométrico como o avanço axial AA′ da superfície helicoidal geradora após uma volta completa. Na construção geométrica da pá, se o hélice trabalhar em um meio indeformável, avançará uma distância P por revolução. Em água real, o fluido cede e o avanço efetivo é menor; a diferença é associada ao escorregamento. A alternativa B expressa a definição geométrica. D descreve incorretamente o avanço real e confunde passo geométrico com deslocamento efetivo.",
+      "source": {
+        "author": "LEWIS, Edward V.",
+        "title": "Principles of Naval Architecture, Volume II",
+        "edition": "Second Revision, 1988",
+        "locator": "Chapter VI — Propulsion, §2.5 Blade Element Theory of Screw Propeller, printed pp.136–137 (PDF pp.145–146), Figs. 7–10."
+      },
+      "tags": [
+        "Propulsão do navio e propulsores",
+        "Passo geométrico",
+        "passo geométrico",
+        "geometria do hélice",
+        "pna-v2",
+        "pna-v2::ch6-s2",
+        "passo-geometrico"
+      ],
+      "taxonomy": {
+        "subject_id": "I",
+        "subject_slug": "manobrabilidade",
+        "bibliography_id": "pna-v2",
+        "chapter_id": "pna-v2::ch6-s2",
+        "topic_id": "I-pna-v2-ch6-s2-2-13-passo-geometrico",
+        "subtopic_id": null
+      },
+      "tracking": {
+        "subject_slug": "manobrabilidade",
+        "work": {
+          "id": "pna-v2",
+          "title": "LEWIS — Principles of Naval Architecture, Volume II",
+          "author": "LEWIS, Edward V."
+        },
+        "chapter": {
+          "id": "pna-v2::ch6-s2",
+          "number": "ch6-s2",
+          "title": "Chapter VI – Propulsion — Section 2: Theory of Propeller Action",
+          "label": "Chapter VI — Propulsion, Section 2"
+        },
+        "section": "§2.5 Blade Element Theory of Screw Propeller",
+        "module": "2. Propulsão do navio e propulsores",
+        "topic": {
+          "id": "I-pna-v2-ch6-s2-2-13-passo-geometrico",
+          "title": "Passo geométrico"
+        }
+      },
+      "provenance": {
+        "audit_restore": {
+          "batch": 173,
+          "reason": "individual-primary-source-review; geometric-pitch-definition-and-slip-distinction; precise-printed-page-locator"
+        }
+      }
+    }
+  ]
+}

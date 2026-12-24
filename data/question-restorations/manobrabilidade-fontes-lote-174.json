@@ -1,0 +1,127 @@
+{
+  "audit": {
+    "batch": "Manobrabilidade lote 174",
+    "audit_id": "PSCPP-MAN-174",
+    "reviewed_on": "2026-12-05",
+    "baseline_main_sha": "b3db0c3ddda46c7deb87ae239a0ef33f848c8341",
+    "canonical_bank_path": "data/questions/manobrabilidade.json",
+    "canonical_bank_blob_sha": "7d91a960b5901e1595e723d0382ddd3693616a62",
+    "source_files": [
+      {
+        "title": "LEWIS, Edward V. — Principles of Naval Architecture, Volume II",
+        "edition": "Second Revision, 1988",
+        "library_file_id": "file_00000000ef94820e8f9ae0718efd9071",
+        "filename": "Lewis E.V. Principles of Naval Architecture Second Revision. Volume II, 1988.pdf",
+        "evidence": [
+          "Chapter VI, Section 3, §3.1, printed p.145 (PDF p.154), Fig.16: advance ratio J is defined as VA/(nD).",
+          "The displayed variables are speed of advance VA, propeller rotational speed n, and diameter D; numerator and denominator both have dimensions of length/time, so J is dimensionless.",
+          "Chapter VI, Section 3, §3.2 begins immediately after the Figure 16 definitions; the catalogue section assignment is ch6-s3."
+        ]
+      }
+    ],
+    "comparison": {
+      "original_question": "MAN-1068 in data/questions/manobrabilidade.json",
+      "original_answer": "C",
+      "answer_preserved": true,
+      "defects": [
+        "Artificial port-manoeuvre framing unrelated to the dimensionless advance ratio",
+        "Generic distractors and an overly broad source locator listing unrelated chapters/sections",
+        "Taxonomy pointed to ch6-s2 although the precise definition is in Chapter VI Section 3"
+      ]
+    },
+    "correction": {
+      "stem_rewritten": true,
+      "five_options_rewritten": true,
+      "explanation_rewritten": true,
+      "answer": "C",
+      "taxonomy_changed_from": "pna-v2::ch6-s2",
+      "taxonomy_changed_to": "pna-v2::ch6-s3",
+      "reason": "The definition J = VA/(nD) is presented in Chapter VI Section 3, with the Figure 16 definitions on printed p.145; the catalogue maps Section 3 to ch6-s3."
+    }
+  },
+  "questions": [
+    {
+      "id": "MAN-1068",
+      "subject": "Manobrabilidade do Navio",
+      "module": "2. Propulsão do navio e propulsores",
+      "topic_code": "2.14",
+      "topic": "Razão de avanço",
+      "difficulty": "Médio",
+      "style": "Conceitual",
+      "question": "Segundo Lewis, na análise dimensional e nos ensaios em água aberta de um hélice, como se define a razão de avanço J?",
+      "options": [
+        {
+          "key": "A",
+          "text": "A razão entre o empuxo do hélice e a pressão dinâmica do escoamento incidente."
+        },
+        {
+          "key": "B",
+          "text": "A razão entre a rotação do hélice e a velocidade de avanço, expressa em metros por segundo."
+        },
+        {
+          "key": "C",
+          "text": "A razão entre a velocidade de avanço VA e o produto da rotação n pelo diâmetro D do hélice: J = VA/(nD)."
+        },
+        {
+          "key": "D",
+          "text": "A distância axial, em metros, percorrida pelo navio durante uma revolução do hélice."
+        },
+        {
+          "key": "E",
+          "text": "A razão entre o calado do navio e o diâmetro do hélice."
+        }
+      ],
+      "correct_answer": "C",
+      "explanation": "Lewis define a razão de avanço J como a velocidade de avanço VA dividida pelo produto da rotação n pelo diâmetro D do hélice. Como VA tem dimensão de comprimento por tempo e nD também, J é adimensional. A Figura 16 apresenta a escala da razão de avanço e as curvas de empuxo, torque e eficiência em água aberta. A alternativa C reproduz a definição; D descreve uma distância, não uma razão adimensional, e as demais alternativas não correspondem à definição apresentada.",
+      "source": {
+        "author": "LEWIS, Edward V.",
+        "title": "Principles of Naval Architecture, Volume II",
+        "edition": "Second Revision, 1988",
+        "locator": "Chapter VI — Propulsion, Section 3 — Law of Similitude for Propellers, §3.1 Dimensional Analysis, printed p.145 (PDF p.154), Fig. 16."
+      },
+      "tags": [
+        "Propulsão do navio e propulsores",
+        "Razão de avanço",
+        "razão de avanço",
+        "coeficiente adimensional do hélice",
+        "pna-v2",
+        "pna-v2::ch6-s3",
+        "razao-de-avanco"
+      ],
+      "taxonomy": {
+        "subject_id": "I",
+        "subject_slug": "manobrabilidade",
+        "bibliography_id": "pna-v2",
+        "chapter_id": "pna-v2::ch6-s3",
+        "topic_id": "I-pna-v2-ch6-s3-2-14-razao-de-avanco",
+        "subtopic_id": null
+      },
+      "tracking": {
+        "subject_slug": "manobrabilidade",
+        "work": {
+          "id": "pna-v2",
+          "title": "LEWIS — Principles of Naval Architecture, Volume II",
+          "author": "LEWIS, Edward V."
+        },
+        "chapter": {
+          "id": "pna-v2::ch6-s3",
+          "number": "ch6-s3",
+          "title": "Chapter VI – Propulsion — Section 3: Law of Similitude for Propellers",
+          "label": "Chapter VI — Propulsion, Section 3"
+        },
+        "section": "§3.1 Dimensional Analysis",
+        "module": "2. Propulsão do navio e propulsores",
+        "topic": {
+          "id": "I-pna-v2-ch6-s3-2-14-razao-de-avanco",
+          "title": "Razão de avanço"
+        }
+      },
+      "provenance": {
+        "audit_restore": {
+          "batch": 174,
+          "reason": "individual-primary-source-review; advance-ratio-J-definition; dimensional-consistency; exact-catalog-section-and-page"
+        }
+      }
+    }
+  ]
+}

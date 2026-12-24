@@ -1,0 +1,103 @@
+{
+  "checkpoint_prefix": "PSCPP_Auditoria_Banco_a_Banco",
+  "checkpoint": "Lote 191",
+  "date": "2026-12-05",
+  "repository": "noconvescomdavi/simulado-pscpp",
+  "bank": "Manobrabilidade",
+  "main_sha": "b3db0c3ddda46c7deb87ae239a0ef33f848c8341",
+  "canonical_bank": {
+    "path": "data/questions/manobrabilidade.json",
+    "blob_sha": "7d91a960b5901e1595e723d0382ddd3693616a62",
+    "count": 4089
+  },
+  "catalog": {
+    "path": "reports/bibliography-catalog.json",
+    "blob_sha": "2ac17757ee52cc2c9b36156f2f07f9692c5d3744"
+  },
+  "loader_path": "lib/question-restorations.js",
+  "pr": {
+    "number": 406,
+    "state": "OPEN",
+    "draft": true,
+    "head_before": "ce8efbac3d013c0757d2fbc089b47ec14670bf35",
+    "base": "b3db0c3ddda46c7deb87ae239a0ef33f848c8341"
+  },
+  "reviewed_items": {
+    "MAN-1070": {
+      "status": "previous individual review retained",
+      "answer": "E",
+      "restoration": "data/question-restorations/manobrabilidade-fontes-lote-177.json",
+      "restoration_blob": "bed22cd3662ce350ecfa7d73b1ea36098972ec22",
+      "source": "Lewis PNA Vol II, Chapter VI §10.2, printed pp.226-228",
+      "runtime": "pending"
+    },
+    "MAN-1071": {
+      "status": "individual technical review; correction not applied",
+      "canonical_answer": "A",
+      "judgments": [
+        "I true",
+        "II true in physical meaning but wording is redundant/overloaded",
+        "III false",
+        "IV false"
+      ],
+      "evidence": "Lewis PNA Vol II, Chapter VI §4.1-4.2, printed p.154: hull passage produces forward-moving wake; propeller advance speed VA is lower than ship speed V. Chapter VI §4.5-4.6, printed pp.161-162, governs thrust deduction and hull efficiency; further definitions are supported by Section 5.1-5.3, printed pp.154-167.",
+      "source_file": "Library Lewis E.V. Principles of Naval Architecture Second Revision Volume II 1988, file_id file_00000000ef94820e8f9ae0718efd9071",
+      "source_review": "Files search/read: Chapter VI §4.1 General and §4.2 Wake; contents locators printed pp.154-161. Text on PDF page 163 begins printed p.154; PDF pages 163-169 inspected for downstream propulsion factors.",
+      "findings": [
+        "I is true: hull wake changes propeller inflow, so advance speed VA differs from ship speed V.",
+        "II is broadly true: hull-propeller interaction and thrust deduction mean required propeller thrust is not simply equal to bare-hull towing resistance.",
+        "III is false: wake is the disturbed forward-moving flow around the stern/propeller region, not a proposition adequately stated as existing only 'astern'; the wording is overabsolute.",
+        "IV is false: thrust deduction is a hull-propeller propulsion interaction concept, not a sail-only concept.",
+        "The original explanation cites a broad chapter range and does not justify each proposition.",
+        "Historical Library audit PSCPP_BLOCO_124 reports substantial literal overlap in propositions with MAN-314, MAN-315, MAN-685, MAN-950, MAN-951 and MAN-3917; it specifically flags repetition and weak discrimination. This prior report is evidence of a deduplication lead, not a substitute for current full semantic comparison."
+      ],
+      "duplicates_pending": [
+        "MAN-314",
+        "MAN-315",
+        "MAN-685",
+        "MAN-950",
+        "MAN-951",
+        "MAN-3917"
+      ],
+      "disposition": "ANSWER A IS DEFENSIBLE; ORIGINAL QUESTION NOT APPROVED FOR RELEASE because broad/ambiguous wording, generic rationale, and unresolved semantic duplication. Preserve ID and answer pending a redesigned item.",
+      "correction": "not applied; a replacement needs numeric, source-anchored treatment of wake fraction/thrust deduction/hull efficiency and a full uniqueness check against the listed IDs."
+    }
+  },
+  "tests": {
+    "head_sha": "ce8efbac3d013c0757d2fbc089b47ec14670bf35",
+    "audit_main_question_banks": "SUCCESS",
+    "full_question_bank_audit": "SUCCESS",
+    "ci": "FAILURE",
+    "ci_run_id": 47583966458,
+    "failed_job": "validate",
+    "failed_step": "Complete assertion stems and shared component regression",
+    "runtime_build_http_smoke": "not reached"
+  },
+  "vercel": {
+    "preview": {
+      "id": "dpl_348WHDoYD3Hc8QbfWEaUxh9Q5htD",
+      "state": "READY",
+      "sha": "ce8efbac3d013c0757d2fbc089b47ec14670bf35",
+      "url": "https://estibordo-pscpp-77vg1t6oa-estibordo.vercel.app"
+    },
+    "production": {
+      "state": "READY",
+      "sha": "b3db0c3ddda46c7deb87ae239a0ef33f848c8341",
+      "contains_branch_changes": false
+    }
+  },
+  "merge": "NOT MERGED; CI failure and runtime validation incomplete",
+  "next": [
+    "Run focused semantic comparison of MAN-1071 against MAN-314/315/685/950/951/3917 and redesign only after source-backed uniqueness is established.",
+    "Validate MAN-1070 and MAN-1071 in runtime and filters.",
+    "Investigate baseline CI failure without weakening assertions.",
+    "Reconcile PRs #399/#402/#404/#406; keep Manobrabilidade as the active bank.",
+    "Do not begin Navegação em Águas Restritas until Manobrabilidade is fully audited."
+  ],
+  "invariants": [
+    "Canonical bank unchanged",
+    "Separate Simulado PSCPP bank unchanged",
+    "No user data, history or activity states changed",
+    "No quarantined question reactivated"
+  ]
+}

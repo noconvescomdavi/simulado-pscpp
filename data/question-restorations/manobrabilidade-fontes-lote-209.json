@@ -1,0 +1,123 @@
+{
+  "audit": {
+    "batch": "Manobrabilidade lote 209",
+    "audit_id": "PSCPP-MAN-209",
+    "reviewed_on": "2026-12-06",
+    "baseline_main_sha": "b3db0c3ddda46c7deb87ae239a0ef33f848c8341",
+    "canonical_bank_path": "data/questions/manobrabilidade.json",
+    "canonical_bank_blob_sha": "7d91a960b5901e1595e723d0382ddd3693616a62",
+    "canonical_question_count": 4089,
+    "bibliography_path": "data/study/bibliography.js",
+    "bibliography_blob_sha": "e5ab2901f77987859aa4148b8b08189a508e7472",
+    "catalog_path": "reports/bibliography-catalog.json",
+    "catalog_blob_sha": "2ac17757ee52cc2c9b36156f2b07f9692c5d3744",
+    "loader_path": "lib/question-restorations.js",
+    "source_files": [
+      {
+        "title": "Lewis (ed.), Principles of Naval Architecture, Second Revision, Volume III",
+        "edition": "Copyright 1989; First Printing November 1989",
+        "library_file_id": "libfile_a1e618858e888191ad2c56aa36d4ad01",
+        "drive_url": "https://drive.google.com/file/d/1Za6N1Cbbo6v_ZZ-g1UxFWQ82SLsMrOjp/view",
+        "checked_locators": [
+          "Chapter IX §13.5 Sinkage and Trim, printed pp.290–291; PDF p.299",
+          "Page 290 defines sinkage and positive trim; squat is their resultant movement. Fig.118 discussion states finite narrow width has much greater effect on sinkage than trim.",
+          "Text extracted and PDF page 299 inspected; curves in Fig.118 not digitized or independently measured."
+        ]
+      }
+    ],
+    "records": [
+      {
+        "id": "MAN-1096",
+        "answer_before": "A",
+        "answer_after": "C",
+        "canonical_id_preserved": true,
+        "prior_served_layer": "canonical",
+        "served_layer_after": "data/question-restorations/manobrabilidade-fontes-lote-209.json",
+        "result": "editorial-reconstruction-primary-text-verified-runtime-pending",
+        "finding": "Canonical stem was templated and source locator cited nine broad sections. Rewritten to test Tuck's stated comparison of finite channel width effects on sinkage versus trim; one answer is supported directly by §13.5.",
+        "taxonomy_preserved": "pna-v3::ch9-s13",
+        "catalog_match": "PNA III, Chapter IX, Section 13 — Vessel Waterway Interactions"
+      }
+    ]
+  },
+  "questions": [
+    {
+      "id": "MAN-1096",
+      "subject": "Manobrabilidade do Navio",
+      "module": "5. Efeitos ambientais, águas rasas e interações",
+      "topic_code": "5.42",
+      "topic": "Squat",
+      "difficulty": "Médio",
+      "style": "Aplicada",
+      "question": "Em Principles of Naval Architecture, Volume III, §13.5, Lewis apresenta resultados de Tuck para navios em canais de diferentes larguras relativas W/L. Para o mesmo navio e condições comparáveis de velocidade e profundidade, qual efeito da largura finita do canal é destacado nos resultados?",
+      "options": [
+        {
+          "key": "A",
+          "text": "A largura finita modifica o trim, mas não altera o afundamento vertical quando a profundidade permanece constante."
+        },
+        {
+          "key": "B",
+          "text": "O efeito da largura é igualmente intenso sobre sinkage e trim em toda a faixa de números de Froude examinada."
+        },
+        {
+          "key": "C",
+          "text": "O efeito da largura finita é mais pronunciado sobre o sinkage do que sobre o trim; a magnitude depende das condições de velocidade e geometria do canal."
+        },
+        {
+          "key": "D",
+          "text": "A largura do canal só influencia o squat depois que o casco entra em contato físico com o fundo."
+        },
+        {
+          "key": "E",
+          "text": "A redução de W/L elimina o afundamento, pois o escoamento lateral passa a sustentar o navio."
+        }
+      ],
+      "correct_answer": "C",
+      "explanation": "Lewis define sinkage como o deslocamento vertical para baixo do centro de gravidade e trim como a rotação longitudinal do navio; squat é o movimento resultante dessas componentes. Ao discutir os cálculos de Tuck para navios no eixo de canais com paredes verticais, o texto afirma expressamente que o efeito da largura finita é muito maior sobre sinkage do que sobre trim. A conclusão é qualitativa para os casos e condições apresentados, não uma regra quantitativa universal. As alternativas A e B contradizem a comparação relatada; D confunde efeito hidrodinâmico com contato físico; E inverte o efeito do confinamento.",
+      "source": {
+        "author": "LEWIS, Edward V. (ed.)",
+        "title": "Principles of Naval Architecture, Second Revision, Volume III",
+        "edition": "Copyright 1989; First Printing November 1989",
+        "locator": "Chapter IX, §13.5 Sinkage and Trim, printed pp.290–291; PDF p.299, Fig.118 and accompanying discussion"
+      },
+      "tags": [
+        "Efeitos ambientais, águas rasas e interações",
+        "Squat",
+        "sinkage",
+        "trim",
+        "largura relativa do canal",
+        "manobrabilidade",
+        "pna-v3",
+        "pna-v3::ch9-s13"
+      ],
+      "taxonomy": {
+        "subject_id": "I",
+        "subject_slug": "manobrabilidade",
+        "bibliography_id": "pna-v3",
+        "chapter_id": "pna-v3::ch9-s13",
+        "topic_id": "I-pna-v3-ch9-s13-5-42-squat",
+        "subtopic_id": null
+      },
+      "tracking": {
+        "subject_slug": "manobrabilidade",
+        "work": {
+          "id": "pna-v3",
+          "title": "LEWIS — Principles of Naval Architecture, Volume III",
+          "author": "LEWIS, Edward V."
+        },
+        "chapter": {
+          "id": "pna-v3::ch9-s13",
+          "number": "ch9-s13",
+          "title": "Chapter IX — Section 13: Vessel Waterway Interactions",
+          "label": "Chapter IX — Section 13: Vessel Waterway Interactions"
+        },
+        "section": "Chapter IX §13.5 Sinkage and Trim, printed pp.290–291",
+        "module": "5. Efeitos ambientais, águas rasas e interações",
+        "topic": {
+          "id": "I-pna-v3-ch9-s13-5-42-squat",
+          "title": "Squat"
+        }
+      }
+    }
+  ]
+}

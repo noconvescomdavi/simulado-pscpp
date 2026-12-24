@@ -1,0 +1,75 @@
+{
+  "checkpoint_prefix": "PSCPP_Auditoria_Banco_a_Banco",
+  "bank": "Manobrabilidade",
+  "batch": 176,
+  "reviewed_item": "MAN-1070",
+  "review_status": "partial_source_cotejo_blocked_not_homologated",
+  "baseline": {
+    "main_sha": "b3db0c3ddda46c7deb87ae239a0ef33f848c8341",
+    "canonical_path": "data/questions/manobrabilidade.json",
+    "canonical_blob_sha": "7d91a960b5901e1595e723d0382ddd3693616a62",
+    "canonical_records": 4089,
+    "catalog_path": "reports/bibliography-catalog.json",
+    "catalog_blob_sha": "2ac17757ee52cc2c9b36156f2b07f9692c5d3744",
+    "main_loader_blob_sha": "a337a1ae264aec158c7e7926e7f331070b40e4a4"
+  },
+  "ids": {
+    "reviewed": [
+      "MAN-1070"
+    ],
+    "technically_confirmed_portions": [
+      {
+        "claim": "I — controllable-pitch blades can be changed and reversed while running",
+        "source": "Lewis, Principles of Naval Architecture, Vol II, Second Revision 1988, Chapter VI §10.6, printed p.230, PDF p.239",
+        "evidence": "Direct page text read."
+      },
+      {
+        "claim": "II — contrarotating propellers use coaxial contrary-turning shafts to recover rotational energy in the race",
+        "source": "Lewis, same work, Chapter VI §10.7, printed pp.231–232, PDF pp.240–241",
+        "evidence": "Direct page text read."
+      },
+      {
+        "claim": "III — tandem propellers are arranged on the same shaft, trailing in the same direction",
+        "source": "Lewis, same work, Chapter VI §10.7, printed p.231, PDF p.240",
+        "evidence": "Direct page text read; original statement 'one at bow and one out of water' is false."
+      }
+    ],
+    "pending": [
+      {
+        "id": "MAN-1070",
+        "dependency": "Primary-source passage supporting the definition of water-jet propulsion (statement IV) not yet located and inspected; cannot certify the four-assertion key or rewrite the item as a whole."
+      }
+    ],
+    "corrected": [],
+    "quarantined_or_reactivated": []
+  },
+  "observed_defects": [
+    "The current canonical MAN-1070 uses a broad multi-section citation instead of item-level locators.",
+    "Its explanation merely repeats a broad section list and does not justify each assertion.",
+    "The statement III is demonstrably false from Lewis §10.7.",
+    "The current composite provenance derives from MAN-112, MAN-114, MAN-115 and MAN-117; this provenance must be checked against the live content/serving catalog before any replacement."
+  ],
+  "source_metadata_conflict": "The source file is catalogued in the current bibliography as Lewis, 3rd ed. 1988–1989, while the Library PDF is titled Second Revision, 1988. The PSCPP bibliography excerpt labels the cited work 3rd ed. The discrepancy must be resolved against the exact bibliography/edition rule before changing source metadata.",
+  "ci": {
+    "run": 47495822458,
+    "result": "failure",
+    "failing_step": "Complete assertion stems and shared component regression",
+    "earlier_steps": "repository hygiene, study plan invariants, Drive invariants, learning algorithm, deletion safety, official source fidelity, CIS/COLREG, selection matrix, bank validation and formatting audit succeeded",
+    "runtime_build_http_smoke": "skipped after failure"
+  },
+  "previous_lot_175": {
+    "checkpoint_path": "reports/audits/PSCPP_Auditoria_Banco_a_Banco_2026-12-05_Manobrabilidade_Lote175.json",
+    "checkpoint_blob_sha": "1ef4d44ac033044dc29bd26f1d38809eef0f9f57",
+    "restoration_blob_sha": "0b0f7881e9a191364a5e8472a2b8a86fe4b83fa7",
+    "pr": 406,
+    "merge_status": "not merged",
+    "production_sha": "b3db0c3ddda46c7deb87ae239a0ef33f848c8341",
+    "next_item": "MAN-1070"
+  },
+  "pr_reconciliation": {
+    "pr402": "open; touches shared loader and older restoration batches",
+    "pr404": "open; touches shared loader",
+    "pr406": "open; includes batches 160–175 and shared loader; no merge until PR conflicts and gates are resolved"
+  },
+  "next_step": "Locate and inspect the primary Lewis passage for water-jet propulsion and reconcile the bibliography edition metadata. Then finish MAN-1070 (all assertions, key uniqueness, rationale, taxonomy and serving path). Do not advance to MAN-1071 until MAN-1070 is resolved or its source dependency is explicitly carried forward."
+}

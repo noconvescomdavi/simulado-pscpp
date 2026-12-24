@@ -1,0 +1,74 @@
+{
+  "checkpoint_prefix": "PSCPP_Auditoria_Banco_a_Banco",
+  "schema_version": 1,
+  "created_at": "2026-12-04T18:37:24-03:00",
+  "bank": "Manobrabilidade",
+  "lot": 165,
+  "main": {
+    "sha": "b3db0c3ddda46c7deb87ae239a0ef33f848c8341",
+    "canonical_bank_path": "data/questions/manobrabilidade.json",
+    "canonical_bank_blob_sha": "7d91a960b5901e1595e723d0382ddd3693616a62",
+    "canonical_records": 4089,
+    "catalog_path": "reports/bibliography-catalog.json",
+    "catalog_blob_sha": "2ac17757ee52cc2c9b36156f2b07f9692c5d3744",
+    "loader_main_blob_sha": "a337a1ae"
+  },
+  "branch": {
+    "name": "audit/manobrabilidade-condicoes-ensaios-lote160-20261204",
+    "base_commit": "9d7b82ef2e115b3282a30e003b10a89f7ed476c8",
+    "latest_commit": "28164f1ba4bb733db0d9cac4bfe09b27a18c90a0",
+    "pr": 406,
+    "url": "https://github.com/noconvescomdavi/simulado-pscpp/pull/406"
+  },
+  "reviewed": [
+    {
+      "id": "MAN-1059",
+      "canonical_version": "main:b3db0c3d; bank blob 7d91a960",
+      "status": "corrigida na branch; revisão individual concluída",
+      "answer_before": "D",
+      "answer_after": "D",
+      "source": "Larsson & Raven, Ship Resistance and Flow, SNAME 2010, Chapter 3 §3.2 Eq. (3.13), p.11; §3.3.1 p.11; §3.3.2 pp.11–12",
+      "evidence": "PDF da Biblioteca, páginas PDF 28–29; Fn=U/√(gL), igualdade entre escalas preserva efeito da gravidade na superfície livre; a prática escolhe Froude para escalar ondas quando Reynolds não pode ser simultaneamente satisfeito.",
+      "duplicate_check": "Conceito distinto da pergunta MAN-571 (Reynolds), embora ambas integrem semelhança; MAN-1059 aborda Froude e ondas."
+    }
+  ],
+  "files": {
+    "override": {
+      "path": "data/question-restorations/manobrabilidade-fontes-lote-165.json",
+      "commit": "c7fd573400d579c3d243a24c399183910afe5327"
+    },
+    "loader": {
+      "path": "lib/question-restorations.js",
+      "blob_sha": "81d169f0424c58e1eed826e99005aba645e2a4da",
+      "commit": "28164f1ba4bb733db0d9cac4bfe09b27a18c90a0"
+    }
+  },
+  "tests": {
+    "automated_audit": "not yet run for lot 165",
+    "ci": "not yet run for lot 165",
+    "runtime_filters_http_smoke": "pending"
+  },
+  "deployment": {
+    "vercel": "pending new commit deployment check",
+    "production_main_sha": "not changed; no merge"
+  },
+  "scope_preservation": {
+    "canonical_bank_modified": false,
+    "simulado_pscpp_separate_bank_modified": false,
+    "user_data_modified": false,
+    "history_modified": false,
+    "activity_states_modified": false,
+    "quarantine_reactivated": false
+  },
+  "library_checkpoint": {
+    "latest_found": "PSCPP_Auditoria_Banco_a_Banco_2026-11-30_Manobrabilidade_Lote125.json",
+    "path": "/",
+    "modified_at": "2026-12-01T02:52:23.737361+00:00",
+    "latest_lot160_checkpoint_not_found_in_library": true
+  },
+  "next": {
+    "bank": "Manobrabilidade",
+    "lot": 166,
+    "first_action": "reconcile PR #406 current head and CI/deployment, then review next canonical ID after MAN-1059"
+  }
+}

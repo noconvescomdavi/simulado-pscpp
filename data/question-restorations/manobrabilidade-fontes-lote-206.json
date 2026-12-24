@@ -1,0 +1,101 @@
+{
+  "batch": 206,
+  "subject": "manobrabilidade",
+  "status": "primary-source-verified-editorial-reconstruction-awaiting-runtime-tests",
+  "questions": [
+    {
+      "id": "MAN-1093",
+      "subject": "Manobrabilidade do Navio",
+      "module": "5. Efeitos ambientais, águas rasas e interações",
+      "topic_code": "5.39",
+      "topic": "Vento sobre o navio",
+      "difficulty": "Fácil",
+      "style": "Aplicada",
+      "question": "Segundo Lewis, Principles of Naval Architecture, Volume III, Chapter IX, §12.2, como devem ser representados os efeitos do vento sobre um navio em movimento?",
+      "options": [
+        {
+          "key": "A",
+          "text": "Somente como força longitudinal constante, independente da direção do vento e da velocidade relativa entre ar e navio."
+        },
+        {
+          "key": "B",
+          "text": "Como força lateral sem momento de guinada, pois o ponto de aplicação da resultante aerodinâmica coincide necessariamente com a meia-nau."
+        },
+        {
+          "key": "C",
+          "text": "Como forças aerodinâmicas longitudinais e transversais e momento de guinada, dependentes dos componentes da velocidade relativa do vento, das áreas projetadas e da posição do centro da força transversal."
+        },
+        {
+          "key": "D",
+          "text": "Como efeito desprezível em baixa velocidade do navio, porque a velocidade do vento não participa das equações de movimento."
+        },
+        {
+          "key": "E",
+          "text": "Como força determinada apenas pela velocidade do navio em relação à água, sem influência da direção do vento ou da área acima da linha d’água."
+        }
+      ],
+      "correct_answer": "C",
+      "explanation": "A seção 12.2 acrescenta às equações de movimento as forças aerodinâmicas de surge e sway e o momento de guinada (Xa, Ya e Na). As equações 107–109 usam a densidade do ar, os componentes longitudinal e transversal da velocidade relativa ar-navio, as projeções máximas das áreas aerodinâmicas e a coordenada longitudinal do centro da força transversal em relação à meia-nau. O texto também explica que, para manter o rumo, o leme deve contrabalançar forças e momentos aerodinâmicos e hidrodinâmicos; para uma mesma razão vento/navio, vento de través pode exigir maior ângulo de leme. Portanto, a alternativa C é a única que reúne as dependências físicas descritas.",
+      "source": {
+        "author": "LEWIS, Edward V. (ed.)",
+        "title": "Principles of Naval Architecture, Second Revision, Volume III — Motions in Waves and Controllability",
+        "edition": "SNAME, copyright 1989; first printing November 1989",
+        "locator": "Chapter IX — Controllability, §12.2 (Dynamic Behavior in Wind), pp. impressas 269–270; PDF pp. 278–279"
+      },
+      "tags": [
+        "Efeitos ambientais, águas rasas e interações",
+        "Vento sobre o navio",
+        "vento sobre o navio",
+        "manobrabilidade",
+        "pna-v3",
+        "pna-v3::ch9-s12",
+        "vento-sobre-o-navio"
+      ],
+      "taxonomy": {
+        "subject_id": "I",
+        "subject_slug": "manobrabilidade",
+        "bibliography_id": "pna-v3",
+        "chapter_id": "pna-v3::ch9-s12",
+        "topic_id": "I-pna-v3-ch9-s12-5-39-vento-sobre-o-navio",
+        "subtopic_id": null
+      },
+      "tracking": {
+        "subject_slug": "manobrabilidade",
+        "work": {
+          "id": "pna-v3",
+          "title": "LEWIS — Principles of Naval Architecture, Volume III",
+          "author": "LEWIS, Edward V. (ed.)"
+        },
+        "chapter": {
+          "id": "pna-v3::ch9-s12",
+          "number": "ch9-s12",
+          "title": "Chapter IX — Section 12: Effects of the Environment",
+          "label": "Chapter IX — Section 12: Effects of the Environment"
+        },
+        "section": "Chapter IX, §12.2 — Dynamic Behavior in Wind",
+        "module": "5. Efeitos ambientais, águas rasas e interações",
+        "topic": {
+          "id": "I-pna-v3-ch9-s12-5-39-vento-sobre-o-navio",
+          "title": "Vento sobre o navio"
+        }
+      },
+      "provenance": {
+        "method": "individual-source-audit",
+        "evidence": "Inspeção do PDF original na Biblioteca: páginas PDF 278–279, com rótulos impressos 269–270. Página 2 do PDF confirma copyright 1989 e First Printing, November 1989; o nome do arquivo com 1988 e o número de catálogo da Library of Congress 88-60829 não substituem o ano de copyright/primeira impressão. §12.2 apresenta as equações 107–109 para Xa, Ya e Na; identifica Ua/Va como componentes da velocidade relativa do vento, as áreas aerodinâmicas projetadas e a posição longitudinal do centro da força transversal; texto subsequente discute o ângulo de leme requerido e maior ângulo com vento de través.",
+        "catalog_mapping": "pna-v3::ch9-s12 — Chapter IX, Section 12: Effects of the Environment; subsection 12.2 Dynamic Behavior in Wind",
+        "primary_source_library_file": "Lewis E.V. Principles of Naval Architecture Second Revision. Volume III, 1988.pdf",
+        "primary_source_url": "https://drive.google.com/file/d/1Za6N1Cbbo6v_ZZ-g1UxFWQ82SLsMrOjp/view",
+        "checked_pdf_pages": [
+          2,
+          278,
+          279
+        ],
+        "printed_pages": [
+          269,
+          270
+        ],
+        "note": "Bibliography.js edition 1989 is consistent with copyright and first printing. The PDF filename's 1988 and LOC catalog number 88-60829 are not the publication year."
+      }
+    }
+  ]
+}

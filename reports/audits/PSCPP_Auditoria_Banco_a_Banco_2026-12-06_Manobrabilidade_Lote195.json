@@ -1,0 +1,100 @@
+{
+  "checkpoint_prefix": "PSCPP_Auditoria_Banco_a_Banco",
+  "checkpoint": "Lote 195",
+  "date": "2026-12-06",
+  "bank": "Manobrabilidade",
+  "status": "CORRECTIONS_IMPLEMENTED_IN_OPEN_DRAFT_PR; TESTS_AND_PREVIEW_PENDING",
+  "main": {
+    "sha": "b3db0c3ddda46c7deb87ae239a0ef33f848c8341",
+    "bank_path": "data/questions/manobrabilidade.json",
+    "bank_blob": "7d91a960b5901e1595e723d0382ddd3693616a62",
+    "records": 4089,
+    "catalog_path": "reports/bibliography-catalog.json",
+    "catalog_blob": "2ac17757ee52cc2c9b36156f2b07f9692c5d3744",
+    "main_loader_blob": "a337a1ae264aec158c7e7926e7f331070b40e4a4"
+  },
+  "branch": "audit/manobrabilidade-condicoes-ensaios-lote160-20261204",
+  "head_before_checkpoint": "890a38167c459ac17059f5a367a4c98b0fbcafb6",
+  "changes": [
+    {
+      "path": "data/question-restorations/manobrabilidade-fontes-lote-195.json",
+      "blob": "5ff25e23a4568e94cea04cb3cadcc528975bafed",
+      "ids": [
+        "MAN-1072",
+        "MAN-1073",
+        "MAN-1074",
+        "MAN-1075",
+        "MAN-1076",
+        "MAN-1077",
+        "MAN-1078",
+        "MAN-1079",
+        "MAN-1080",
+        "MAN-1081"
+      ],
+      "count": 10
+    },
+    {
+      "path": "lib/question-restorations.js",
+      "blob": "41126c7b3dbec964ccb0038e65ee94b41fe0f494",
+      "change": "lote195 imported and added to auditedContentEdits.manobrabilidade"
+    },
+    {
+      "path": "data/study/bibliography.js",
+      "blob": "894435f5468e31c6f428a6d917a5abc7020f5d83",
+      "change": "PNA II Ch VI §4 page range corrected from 154–162 to printed 145–153; PNA III Ch IX §14 from 300–324 to printed 291–315"
+    }
+  ],
+  "reviewed": {
+    "MAN-1072": "B retained; definition of thrust-deduction fraction distinguished from resistance augment; PNA II §4.5 pp.151–152",
+    "MAN-1073": "C retained; ηD = ηH × ηR × ηO; PNA II §§4.6–4.7 pp.152–153",
+    "MAN-1074": "D retained; tandem versus coaxial counter-rotating propellers; PNA II §10.7 pp.231–233",
+    "MAN-1075": "E retained; circulation, lift and lateral control-force component; PNA III §14.1 pp.291–292",
+    "MAN-1076": "A retained; lateral force and longitudinal arm produce yaw moment; PNA III §14.1 pp.291–292",
+    "MAN-1077": "B retained; aspect ratio b²/S and finite-span crossflow; PNA III §14.4 pp.298–299",
+    "MAN-1078": "C retained; separation and stall-angle behavior; PNA III §14.2 pp.293–294",
+    "MAN-1079": "D retained with conditional wording; propeller race may increase local inflow at aligned rudder; PNA III §14.2 pp.295–298",
+    "MAN-1080": "E retained; balance area ahead of stock reduces torque; PNA III §14.7 pp.310–311",
+    "MAN-1081": "A retained; hull modifies crossflow/effective aspect ratio; PNA III §14.6 pp.308–309"
+  },
+  "previous": {
+    "MAN_1070": "reviewed in lot 190; runtime/filter validation pending",
+    "MAN_1071": "A defensible for V,V,F,F but not homologated due overlaps with MAN-314/315/685/950/951/3917"
+  },
+  "sources": [
+    "Lewis PNA Vol II, Second Revision (third edition), 1988, Chapter VI §§4.5–4.7 pp.151–153 and §10.7 pp.231–233; Library PDF pages read directly.",
+    "Lewis PNA Vol III, Second Revision (third edition), 1988, Chapter IX §§14.1, 14.2, 14.4, 14.6, 14.7; printed pages 291–315 read directly."
+  ],
+  "tests": {
+    "sha": "890a38167c459ac17059f5a367a4c98b0fbcafb6",
+    "audit_main": "SUCCESS",
+    "full_bank_audit": "SUCCESS",
+    "ci": "IN_PROGRESS run 47609462421",
+    "runtime_filters_http": "NOT_RUN"
+  },
+  "pr": {
+    "number": 406,
+    "state": "OPEN",
+    "draft": true,
+    "other_open_audit_prs": [
+      399,
+      402,
+      404
+    ],
+    "merged": false
+  },
+  "deployment": {
+    "preview": "dpl_5ofCHKKqB7rtbj7s5Kt8kEWmVwHy",
+    "preview_sha": "890a38167c459ac17059f5a367a4c98b0fbcafb6",
+    "preview_status": "QUEUED",
+    "production": "dpl_HkzNv6SxobosrpxCDTcK6Y57fgfX",
+    "production_sha": "b3db0c3ddda46c7deb87ae239a0ef33f848c8341",
+    "production_status": "READY"
+  },
+  "invariants": [
+    "canonical bank unchanged",
+    "separate Simulado PSCPP bank unchanged",
+    "user data, history and activity states untouched",
+    "no quarantined questions reactivated"
+  ],
+  "next_batch": "Remain in Manobrabilidade; inspect CI and preview; run runtime/filter/HTTP smoke; continue with MAN-1082 onward only after this batch is validated; reconcile PRs 399/402/404/406 before merge."
+}

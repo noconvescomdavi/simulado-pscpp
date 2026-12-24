@@ -1,0 +1,108 @@
+{
+  "audit": {
+    "batch": "Manobrabilidade lote 165",
+    "audit_id": "PSCPP-MAN-165",
+    "reviewed_on": "2026-12-04",
+    "baseline_main_sha": "b3db0c3ddda46c7deb87ae239a0ef33f848c8341",
+    "canonical_bank_path": "data/questions/manobrabilidade.json",
+    "canonical_bank_blob_sha": "7d91a960b5901e1595e723d0382ddd3693616a62",
+    "source_files": [
+      {
+        "title": "LARSSON, Lars; RAVEN, Hoyte C. — Ship Resistance and Flow",
+        "edition": "SNAME, 2010, first printing",
+        "library_file_id": "file_00000000511c820ea31acd96d6b1771c",
+        "filename": "LARSSON C. Ship resistance and flow..pdf",
+        "evidence": [
+          "Chapter 3 §3.2, Eq. (3.13), printed p.11: Fn = U/√(gL).",
+          "Chapter 3 §3.3.1, printed p.11: Froude number must be the same at both scales for the effect of gravity on the free surface to be correct.",
+          "Chapter 3 §3.3.2, printed pp.11–12: ordinary model tests cannot simultaneously satisfy Reynolds, Froude and Weber requirements; practical scaling preserves Froude to scale gravity-driven waves."
+        ]
+      }
+    ]
+  },
+  "questions": [
+    {
+      "id": "MAN-1059",
+      "subject": "Manobrabilidade do Navio",
+      "module": "1. Resistência do navio e métodos de obtenção",
+      "topic_code": "1.5",
+      "topic": "Número de Froude",
+      "difficulty": "Médio",
+      "style": "Conceitual",
+      "question": "Segundo Larsson e Raven, qual condição de semelhança deve ser mantida entre o modelo e o navio para reproduzir corretamente o efeito da gravidade sobre a superfície livre e a formação de ondas?",
+      "options": [
+        {
+          "key": "A",
+          "text": "O número de Reynolds deve ser igual, pois representa a razão entre as forças inerciais e gravitacionais na superfície livre."
+        },
+        {
+          "key": "B",
+          "text": "O número de Weber deve ser igual, pois controla a escala da gravidade e da propagação das ondas de gravidade."
+        },
+        {
+          "key": "C",
+          "text": "O número de Euler deve ser igual, pois substitui o efeito da gravidade na condição dinâmica da superfície livre."
+        },
+        {
+          "key": "D",
+          "text": "O número de Froude deve ser igual, pois preserva a relação entre inércia e gravidade e permite escalar corretamente as ondas de superfície."
+        },
+        {
+          "key": "E",
+          "text": "O número de cavitação deve ser igual, pois determina a semelhança da formação de ondas gravitacionais."
+        }
+      ],
+      "correct_answer": "D",
+      "explanation": "Larsson e Raven definem o número de Froude como Fn = U/√(gL) (§3.2, Eq. 3.13, p. 11). Na síntese dos requisitos de semelhança, afirmam que Fn deve ser igual no modelo e no navio para reproduzir corretamente o efeito da gravidade sobre a superfície livre (§3.3.1, p. 11). A seção seguinte explica que a igualdade de Froude é a solução prática adotada em ensaios de resistência para escalar adequadamente o sistema de ondas, enquanto o requisito de Reynolds não pode ser simultaneamente satisfeito em modelos geometricamente menores (§3.3.2, pp. 11–12). Portanto, D é a única resposta correta.",
+      "source": {
+        "author": "LARSSON, Lars; RAVEN, Hoyte C.",
+        "title": "Ship Resistance and Flow",
+        "edition": "SNAME, 2010, first printing",
+        "locator": "Chapter 3, §3.2, Eq. (3.13), printed p.11; §3.3.1, printed p.11; practical model-test choice in §3.3.2, printed pp.11–12"
+      },
+      "tags": [
+        "número de Froude",
+        "semelhança de Froude",
+        "superfície livre",
+        "formação de ondas",
+        "manobrabilidade",
+        "larsson-resistance",
+        "larsson-resistance::ch3"
+      ],
+      "taxonomy": {
+        "subject_id": "I",
+        "subject_slug": "manobrabilidade",
+        "bibliography_id": "larsson-resistance",
+        "chapter_id": "larsson-resistance::ch3",
+        "topic_id": "I-larsson-resistance-ch3-1-5-numero-de-froude",
+        "subtopic_id": null
+      },
+      "tracking": {
+        "subject_slug": "manobrabilidade",
+        "work": {
+          "id": "larsson-resistance",
+          "title": "LARSSON & RAVEN — Ship Resistance and Flow",
+          "author": "LARSSON, Lars; RAVEN, Hoyte C."
+        },
+        "chapter": {
+          "id": "larsson-resistance::ch3",
+          "number": "ch3",
+          "title": "Chapter 3 — Similarity",
+          "label": "Chapter 3 — Similarity"
+        },
+        "section": "§3.2 Eq. (3.13) and §3.3.1, printed p.11; §3.3.2, printed pp.11–12",
+        "module": "1. Resistência do navio e métodos de obtenção",
+        "topic": {
+          "id": "I-larsson-resistance-ch3-1-5-numero-de-froude",
+          "title": "Número de Froude"
+        }
+      },
+      "provenance": {
+        "audit_restore": {
+          "batch": 165,
+          "reason": "individual-primary-source-review; replaced-generic-stem-and-chapter-only-locator"
+        }
+      }
+    }
+  ]
+}
