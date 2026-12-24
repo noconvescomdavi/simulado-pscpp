@@ -1,0 +1,189 @@
+{
+  "audit": {
+    "batch": "Manobrabilidade lote 139",
+    "audit_id": "PSCPP-MAN-139",
+    "reviewed_on": "2026-12-08",
+    "baseline_main_sha": "b3db0c3ddda46c7deb87ae239a0ef33f848c8341",
+    "canonical_bank_path": "data/questions/manobrabilidade.json",
+    "canonical_bank_blob_sha": "7d91a960b5901e1595e723d0382ddd3693616a62",
+    "restoration_loader_path": "lib/question-restorations.js",
+    "source_files": [
+      {
+        "title": "Ship Resistance and Flow",
+        "edition": "2010",
+        "library_file_id": "libfile_95cb7b83c88881918c6b19329b66c55d",
+        "filename": "LARSSON C. Ship resistance and flow..pdf",
+        "checked_locators": [
+          "§8.2.1, printed pp.99–100 (PDF pp.119–120)",
+          "§8.4.2, printed pp.105–106 (PDF pp.125–126)"
+        ]
+      }
+    ],
+    "records": [
+      {
+        "id": "MAN-1117",
+        "answer_before": "B",
+        "answer_after": "E",
+        "prior_served_layer": "canonical",
+        "served_layer_after": "data/question-restorations/manobrabilidade-fontes-lote-139.json",
+        "primary_locator": "Chapter 8, §§8.2.1 and 8.4.2, printed pp.99–100 and 105–106 (PDF pp.119–120 and 125–126).",
+        "related_ids_checked": [
+          "MAN-1114",
+          "MAN-1115",
+          "MAN-1116",
+          "MAN-1118"
+        ],
+        "result": "reviewed-and-corrected",
+        "source_evidence": "PDF original da Biblioteca: §8.2.1 descreve o modelo preso ao carro e ao dinamômetro, rebocado em velocidade constante, com registro de velocidade e resistência; para cada condição de deslocamento e trim, são executadas corridas em diferentes velocidades. §8.4.2 define a esteira nominal como o campo de velocidades no plano do propulsor medido com modelo sem propulsor. O texto da fonte contradiz diretamente a alternativa E. As alternativas C e E antigas repetiam essencialmente a afirmação verdadeira sobre força de reboque; a alternativa B antiga também era falsa. A reconstrução deixa apenas E como incorreta."
+      }
+    ],
+    "preserved_invariants": [
+      "ID MAN-1117 preservado",
+      "banco canônico e banco separado do Simulado PSCPP não alterados",
+      "nenhum dado de usuário, histórico ou estado de atividade alterado",
+      "nenhuma questão em quarentena reativada"
+    ],
+    "static_validation": {
+      "ids_exact_and_unique": true,
+      "options_a_to_e_unique_texts": true,
+      "answer_exists": true,
+      "single_incorrect_option": true,
+      "source_locator_present": true,
+      "chapter_taxonomy_preserved": true
+    },
+    "next_lot": "Conferir MAN-1114–1116 e 1118–1123 com fontes primárias; continuar em Manobrabilidade."
+  },
+  "questions": [
+    {
+      "id": "MAN-1117",
+      "subject": "Manobrabilidade do Navio",
+      "module": "1. Resistência do navio e métodos de obtenção",
+      "topic": "Ensaios de resistência",
+      "difficulty": "Difícil",
+      "style": "Assinale a incorreta",
+      "question_type": "Assinale a incorreta",
+      "question": "Sobre os ensaios de resistência de modelos de navios em tanque de provas, assinale a alternativa INCORRETA.",
+      "options": [
+        {
+          "key": "A",
+          "text": "O ensaio de resistência é usado para prever a resistência do navio em escala real e integra a estimativa da potência efetiva requerida."
+        },
+        {
+          "key": "B",
+          "text": "Para uma mesma condição de deslocamento e trim, são realizados ensaios em diferentes velocidades, permitindo construir uma curva de resistência em função da velocidade."
+        },
+        {
+          "key": "C",
+          "text": "Durante o ensaio, registram-se a velocidade do carro de reboque e a força de resistência; também podem ser medidas a imersão e o trim do modelo."
+        },
+        {
+          "key": "D",
+          "text": "A esteira nominal corresponde ao campo de velocidades no plano do propulsor medido com o modelo sem hélice instalada, distinguindo-se do campo com o propulsor em funcionamento."
+        },
+        {
+          "key": "E",
+          "text": "O ensaio convencional de resistência é realizado exclusivamente com o modelo autopropelido, sem reboque pelo carro do tanque."
+        }
+      ],
+      "correct_answer": "E",
+      "explanation": "A alternativa E é a incorreta. Em um ensaio convencional de resistência, o modelo é preso ao carro de reboque e conectado ao dinamômetro de resistência; o carro o conduz em velocidade constante enquanto se registram velocidade e força de resistência. Ensaios de resistência e ensaios de propulsão são etapas distintas. A alternativa D descreve a esteira nominal: o campo de velocidades no plano do propulsor é medido com o modelo sem hélice, distinguindo-se do campo com o propulsor operando.",
+      "source": {
+        "author": "LARSSON, Lars; RAVEN, Hoyte C.",
+        "title": "Ship Resistance and Flow",
+        "edition": "2010",
+        "locator": "Chapter 8, §8.2.1, Model Resistance Tests, printed pp.99–100 (PDF pp.119–120); §8.4.2, Wake Field/Flow Field Measurement, printed pp.105–106 (PDF pp.125–126)."
+      },
+      "tags": [
+        "Resistência do navio e métodos de obtenção",
+        "Ensaios de resistência",
+        "ensaios de resistência",
+        "manobrabilidade",
+        "larsson-resistance",
+        "larsson-resistance::ch8",
+        "ensaios-de-resistencia"
+      ],
+      "taxonomy": {
+        "subject_id": "I",
+        "subject_slug": "manobrabilidade",
+        "bibliography_id": "larsson-resistance",
+        "chapter_id": "larsson-resistance::ch8",
+        "topic_id": "I-larsson-resistance-ch8-1-7-ensaios-de-resistencia",
+        "subtopic_id": null
+      },
+      "tracking": {
+        "subject_slug": "manobrabilidade",
+        "work": {
+          "id": "larsson-resistance",
+          "title": "LARSSON & RAVEN — Ship Resistance and Flow",
+          "author": "LARSSON, Lars; RAVEN, Hoyte C."
+        },
+        "chapter": {
+          "id": "larsson-resistance::ch8",
+          "number": "ch8",
+          "title": "Chapter 8",
+          "label": "Chapter 8"
+        },
+        "section": "Chapter 8, §§8.2.1 and 8.4.2",
+        "module": "1. Resistência do navio e métodos de obtenção",
+        "topic": {
+          "id": "I-larsson-resistance-ch8-1-7-ensaios-de-resistencia",
+          "title": "Ensaios de resistência"
+        }
+      },
+      "provenance": {
+        "method": "individual-source-audit",
+        "rewrite_reason": "remove-duplicated-true-option-and-replace-second-false-option; remove-artificial-context-and-anchor-all-claims-to-primary-source",
+        "source_audit": {
+          "audit_id": "PSCPP-MAN-139",
+          "reviewed_on": "2026-12-08",
+          "baseline_main_sha": "b3db0c3ddda46c7deb87ae239a0ef33f848c8341",
+          "canonical_blob_sha": "7d91a960b5901e1595e723d0382ddd3693616a62",
+          "prior_served_layer": "canonical",
+          "primary_source": {
+            "author": "LARSSON, Lars; RAVEN, Hoyte C.",
+            "title": "Ship Resistance and Flow",
+            "edition": "2010",
+            "library_file_id": "libfile_95cb7b83c88881918c6b19329b66c55d",
+            "filename": "LARSSON C. Ship resistance and flow..pdf",
+            "locator": "§8.2.1, printed pp.99–100/PDF pp.119–120; §8.4.2, printed pp.105–106/PDF pp.125–126."
+          },
+          "fields_reviewed": [
+            "enunciado",
+            "alternativas A–E",
+            "gabarito",
+            "justificativa",
+            "obra",
+            "edição",
+            "capítulo",
+            "seção",
+            "página impressa",
+            "página PDF",
+            "taxonomia",
+            "módulo",
+            "topic_code",
+            "camada servida",
+            "resposta única",
+            "duplicidade semântica"
+          ],
+          "result": "reviewed-and-corrected",
+          "source_evidence": "PDF original da Biblioteca: §8.2.1 descreve o modelo preso ao carro e ao dinamômetro, rebocado em velocidade constante, com registro de velocidade e resistência; para cada condição de deslocamento e trim, são executadas corridas em diferentes velocidades. §8.4.2 define a esteira nominal como o campo de velocidades no plano do propulsor medido com modelo sem propulsor. O texto da fonte contradiz diretamente a alternativa E. As alternativas C e E antigas repetiam essencialmente a afirmação verdadeira sobre força de reboque; a alternativa B antiga também era falsa. A reconstrução deixa apenas E como incorreta."
+        }
+      },
+      "related_ids_checked": [
+        "MAN-1114",
+        "MAN-1115",
+        "MAN-1116",
+        "MAN-1118"
+      ],
+      "preserved_invariants": [
+        "ID MAN-1117 preservado",
+        "gabarito B alterado para E por reconstrução do comando INCORRETA",
+        "module, topic_code, taxonomy topic_id e estado de atividade preservados",
+        "banco canônico não alterado",
+        "banco separado do Simulado PSCPP não alterado",
+        "nenhum dado de usuário ou Neon alterado",
+        "nenhuma questão em quarentena reativada"
+      ]
+    }
+  ]
+}
