@@ -1,0 +1,172 @@
+{
+  "audit": {
+    "batch": "Manobrabilidade lote 140",
+    "audit_id": "PSCPP-MAN-140",
+    "reviewed_on": "2026-12-04",
+    "baseline_main_sha": "b3db0c3ddda46c7deb87ae239a0ef33f848c8341",
+    "canonical_bank_path": "data/questions/manobrabilidade.json",
+    "canonical_bank_blob_sha": "7d91a960b5901e1595e723d0382ddd3693616a62",
+    "catalogue_path": "reports/bibliography-catalog.json",
+    "catalogue_blob_sha": "2ac17757ee52cc2c9b36156f2b07f9692c5d3744",
+    "records": [
+      {
+        "id": "MAN-1644",
+        "answer_before": "D",
+        "answer_after": "D",
+        "result": "corrected-and-individually-source-checked",
+        "primary_locator": "IMO MSC.1/Circ.1228 Annex §3.3.1, printed Annex p.3 / PDF p.4",
+        "correction": "Stem and options rebuilt to test the defining stability variation between crest and trough; distinguished from synchronous rolling in §3.2; removed unrelated command-response framing.",
+        "fields_reviewed": [
+          "enunciado",
+          "alternativas A–E",
+          "gabarito",
+          "justificativa",
+          "fonte",
+          "edição",
+          "seção",
+          "página",
+          "taxonomia",
+          "resposta única",
+          "correspondência com catálogo",
+          "camada servida"
+        ]
+      }
+    ],
+    "source_files": [
+      {
+        "title": "IMO MSC.1/Circ.1228",
+        "edition": "11 January 2007",
+        "url": "https://wwwcdn.imo.org/localresources/en/OurWork/Safety/Documents/Stability/MSC.1-CIRC.1228.pdf",
+        "checked_locators": [
+          "Annex §3.3.1, printed Annex p.3 / PDF p.4",
+          "Annex §3.2, printed Annex p.3 / PDF p.4"
+        ]
+      }
+    ],
+    "preserved": {
+      "id": true,
+      "gabarito": "D",
+      "module": true,
+      "topic_code": true,
+      "canonical_bank": true,
+      "separate_simulado": true,
+      "student_data": true,
+      "activity_states": true,
+      "quarantine": false
+    }
+  },
+  "questions": [
+    {
+      "id": "MAN-1644",
+      "subject": "Manobrabilidade do Navio",
+      "module": "6. Mar adverso e informações de manobra a bordo",
+      "topic_code": "6.50",
+      "topic": "Rolamento paramétrico",
+      "difficulty": "Difícil",
+      "style": "Aplicada",
+      "question": "Segundo a IMO MSC.1/Circ.1228, Annex §3.3.1, qual mecanismo caracteriza o rolamento paramétrico em ondas?",
+      "options": [
+        {
+          "key": "A",
+          "text": "A coincidência entre o período natural de jogo e o período de encontro das ondas, sem variação da estabilidade do navio."
+        },
+        {
+          "key": "B",
+          "text": "A ação exclusiva do leme, que produz momentos alternados de guinada e jogo independentemente do perfil das ondas."
+        },
+        {
+          "key": "C",
+          "text": "A redução contínua da resistência friccional do casco durante a passagem de cada crista, sem alteração da estabilidade."
+        },
+        {
+          "key": "D",
+          "text": "A variação da estabilidade entre a posição do navio na crista e no cavado da onda, que pode excitar grandes amplitudes de jogo."
+        },
+        {
+          "key": "E",
+          "text": "A ocorrência apenas com o navio sem seguimento e em águas abrigadas, quando a frequência do propulsor coincide com a frequência do leme."
+        }
+      ],
+      "correct_answer": "D",
+      "explanation": "A MSC.1/Circ.1228, Annex §3.3.1, atribui o rolamento paramétrico à variação da estabilidade entre as posições na crista e no cavado da onda. A circular descreve duas relações possíveis entre período de encontro e período de jogo (1:1 e 1:0,5). Isso o distingue do rolamento síncrono, tratado separadamente no §3.2, que ocorre quando o período de encontro coincide com o período natural de jogo. As alternativas A, B, C e E confundem mecanismos distintos ou acrescentam condições que não constam da definição.",
+      "source": {
+        "author": "INTERNATIONAL MARITIME ORGANIZATION (IMO)",
+        "title": "MSC.1/Circ.1228 — Revised Guidance to the Master for Avoiding Dangerous Situations in Adverse Weather and Sea Conditions",
+        "edition": "11 January 2007",
+        "locator": "Annex §3.3.1, printed Annex p.3 (PDF p.4); distinctions in §3.2, printed Annex p.3."
+      },
+      "tags": [
+        "Mar adverso e informações de manobra a bordo",
+        "Rolamento paramétrico",
+        "rolamento paramétrico",
+        "manobrabilidade",
+        "msc1228",
+        "msc1228::s3",
+        "rolamento-parametrico"
+      ],
+      "taxonomy": {
+        "subject_id": "I",
+        "subject_slug": "manobrabilidade",
+        "bibliography_id": "msc1228",
+        "chapter_id": "msc1228::s3",
+        "topic_id": "I-msc1228-s3-6-50-rolamento-parametrico",
+        "subtopic_id": null
+      },
+      "tracking": {
+        "subject_slug": "manobrabilidade",
+        "work": {
+          "id": "msc1228",
+          "title": "IMO MSC.1/Circ.1228 — Revised Guidance in Adverse Weather",
+          "author": "INTERNATIONAL MARITIME ORGANIZATION (IMO)"
+        },
+        "chapter": {
+          "id": "msc1228::s3",
+          "number": "s3",
+          "title": "3. Dangerous phenomena",
+          "label": "3. Dangerous phenomena"
+        },
+        "section": "3.3 Parametric roll motions",
+        "module": "6. Mar adverso e informações de manobra a bordo",
+        "topic": {
+          "id": "I-msc1228-s3-6-50-rolamento-parametrico",
+          "title": "Rolamento paramétrico"
+        }
+      },
+      "provenance": {
+        "method": "individual-source-audit",
+        "rewrite_reason": "removed-leaking-context-and-distinguished-parametric-from-synchronous-roll",
+        "source_audit": {
+          "audit_id": "PSCPP-MAN-140",
+          "reviewed_on": "2026-12-04",
+          "baseline_main_sha": "b3db0c3ddda46c7deb87ae239a0ef33f848c8341",
+          "canonical_blob_sha": "7d91a960b5901e1595e723d0382ddd3693616a62",
+          "primary_source": {
+            "author": "INTERNATIONAL MARITIME ORGANIZATION (IMO)",
+            "title": "MSC.1/Circ.1228",
+            "edition": "11 January 2007",
+            "locator": "Annex §3.3.1, printed Annex p.3 / PDF p.4; §3.2 for contrast",
+            "url": "https://wwwcdn.imo.org/localresources/en/OurWork/Safety/Documents/Stability/MSC.1-CIRC.1228.pdf#page=4"
+          },
+          "fields_reviewed": [
+            "enunciado",
+            "alternativas A–E",
+            "gabarito",
+            "justificativa",
+            "obra",
+            "edição",
+            "seção",
+            "página impressa",
+            "página PDF",
+            "taxonomia",
+            "módulo",
+            "topic_code",
+            "catálogo",
+            "resposta única"
+          ],
+          "result": "corrected-and-individually-source-checked",
+          "source_evidence": "Official IMO PDF lines 90–103: §3.3.1 defines parametric roll as arising from stability variation between wave crest and trough and details encounter ratios 1:1 and 1:0.5; §3.2 separately defines synchronous rolling."
+        }
+      }
+    }
+  ]
+}
