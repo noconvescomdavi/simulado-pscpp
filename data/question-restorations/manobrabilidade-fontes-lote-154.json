@@ -1,0 +1,145 @@
+{
+  "audit": {
+    "batch": "Manobrabilidade MAN-1735",
+    "audit_id": "PSCPP-MAN-154",
+    "reviewed_on": "2026-12-24",
+    "baseline_main_sha": "b3db0c3ddda46c7deb87ae239a0ef33f848c8341",
+    "canonical_bank_path": "data/questions/manobrabilidade.json",
+    "canonical_bank_blob_sha": "7d91a960b5901e1595e723d0382ddd3693616a62",
+    "source_files": [
+      {
+        "title": "IMO Resolution MSC.137(76) — Standards for Ship Manoeuvrability",
+        "edition": "Adopted 4 December 2002",
+        "url": "https://navcen.uscg.gov/sites/default/files/pdf/marcomms/imo/msc_resolutions/Resolution%20MSC.137%2876%29.pdf",
+        "checked_locators": [
+          "Annex 6 §4.2.6.2–§4.2.6.3, p.4",
+          "Annex 6 §4.2.7–§4.2.8, p.4"
+        ],
+        "evidence": "§4.2.7 defines the first overshoot angle as the additional heading deviation experienced in the zig-zag test following the second execute. §4.2.8 defines the second overshoot angle as the additional heading deviation following the third execute. The second execute is the rudder reversal after the heading has changed 10° from the original heading under §4.2.6.2."
+      }
+    ],
+    "records": [
+      {
+        "id": "MAN-1735",
+        "answer_before": "E",
+        "answer_after": "E",
+        "locator": "Annex 6 §§4.2.6.2–4.2.8, p.4",
+        "result": "source-verified-editorial-correction"
+      }
+    ],
+    "preservation": [
+      "ID, original gabarito E, module, topic_code 4.33 and taxonomy preserved",
+      "five alternatives retained with one source-supported correct answer",
+      "no explicit activity or quarantine override",
+      "canonical bank and separate Simulado PSCPP bank not altered",
+      "user data and history not altered"
+    ],
+    "semantic_duplicate_review": {
+      "status": "individual-stem-rewrite; global-semantic-review-pending",
+      "note": "Exact duplicate assertion is not a substitute for global semantic duplicate review."
+    }
+  },
+  "questions": [
+    {
+      "id": "MAN-1735",
+      "subject": "Manobrabilidade do Navio",
+      "module": "4. Controlabilidade e padrões de manobrabilidade",
+      "topic_code": "4.33",
+      "topic": "Primeiro sobressinal",
+      "difficulty": "Médio",
+      "style": "Conceitual",
+      "question_type": "Múltipla escolha",
+      "taxonomy": {
+        "subject_id": "I",
+        "subject_slug": "manobrabilidade",
+        "bibliography_id": "msc137",
+        "chapter_id": "msc137::annex6",
+        "topic_id": "I-msc137-annex6-4-33-primeiro-sobressinal",
+        "subtopic_id": null
+      },
+      "tracking": {
+        "subject_slug": "manobrabilidade",
+        "work": {
+          "id": "msc137",
+          "title": "IMO Resolution MSC.137(76) — Standards for Ship Manoeuvrability",
+          "author": "INTERNATIONAL MARITIME ORGANIZATION (IMO)"
+        },
+        "chapter": {
+          "id": "msc137::annex6",
+          "number": "annex6",
+          "title": "Annex 6 – Standards for Ship Manoeuvrability",
+          "label": "Annex 6 – Standards for Ship Manoeuvrability"
+        },
+        "section": "Annex 6 §§4.2.6.2–4.2.8",
+        "module": "4. Controlabilidade e padrões de manobrabilidade",
+        "topic": {
+          "id": "I-msc137-annex6-4-33-primeiro-sobressinal",
+          "title": "Primeiro sobressinal"
+        }
+      },
+      "source": {
+        "author": "INTERNATIONAL MARITIME ORGANIZATION (IMO)",
+        "title": "Resolution MSC.137(76) — Standards for Ship Manoeuvrability",
+        "edition": "Adopted 4 December 2002",
+        "locator": "Annex 6 §§4.2.6.2–4.2.8, p. 4."
+      },
+      "tags": [
+        "Controlabilidade e padrões de manobrabilidade",
+        "Primeiro sobressinal",
+        "primeiro sobressinal",
+        "manobrabilidade",
+        "msc137",
+        "msc137::annex6",
+        "pscpp-style-v4"
+      ],
+      "provenance": {
+        "source_audit": {
+          "audit_id": "PSCPP-MAN-154",
+          "reviewed_on": "2026-12-24",
+          "primary_source": "IMO Resolution MSC.137(76), Annex 6.",
+          "evidence": "O primeiro ângulo de sobressinal é o desvio adicional de rumo experimentado no ensaio zig-zag após o segundo execute (§4.2.7). O segundo ângulo de sobressinal ocorre após o terceiro execute (§4.2.8). O segundo execute é a inversão do leme após o rumo se afastar 10° do rumo original (§4.2.6.2).",
+          "checks": [
+            "enunciado",
+            "cinco alternativas",
+            "resposta única",
+            "gabarito",
+            "justificativa",
+            "edição",
+            "anexo e itens normativos",
+            "taxonomia",
+            "tracking",
+            "duplicidade literal",
+            "preservação de atividade e quarentena"
+          ],
+          "result": "source-cited-editorial-correction; runtime-validation-pending"
+        }
+      },
+      "question": "No ensaio zig-zag 10°/10° previsto na Resolução IMO MSC.137(76), o que a norma denomina primeiro ângulo de sobressinal?",
+      "options": [
+        {
+          "key": "A",
+          "text": "O ângulo de leme aplicado no primeiro execute, medido em relação ao eixo longitudinal do navio."
+        },
+        {
+          "key": "B",
+          "text": "O desvio de rumo de 10° que determina a primeira inversão do leme, antes do segundo execute."
+        },
+        {
+          "key": "C",
+          "text": "O desvio adicional de rumo experimentado após o terceiro execute, correspondente ao segundo ângulo de sobressinal."
+        },
+        {
+          "key": "D",
+          "text": "A diferença entre o rumo inicial e o rumo no instante em que o navio recebe a ordem de máquina a ré."
+        },
+        {
+          "key": "E",
+          "text": "O desvio adicional de rumo experimentado no ensaio zig-zag após o segundo execute, isto é, após a primeira inversão do leme."
+        }
+      ],
+      "correct_answer": "E",
+      "explanation": "A alternativa E corresponde à definição expressa no Annex 6 §4.2.7: o primeiro ângulo de sobressinal é o desvio adicional de rumo experimentado no ensaio zig-zag após o segundo execute. No ensaio 10°/10°, o segundo execute é a inversão do leme quando o rumo se afastou 10° do rumo original (§4.2.6.2). O §4.2.8 distingue o segundo ângulo de sobressinal, medido após o terceiro execute. Portanto, B descreve o limiar que provoca a inversão, e C descreve o segundo ângulo de sobressinal, não o primeiro.",
+      "topic_code": "4.33"
+    }
+  ]
+}
