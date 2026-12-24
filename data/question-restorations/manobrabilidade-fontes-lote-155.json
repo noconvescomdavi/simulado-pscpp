@@ -8,7 +8,7 @@
     "canonical_bank_blob_sha": "7d91a960b5901e1595e723d0382ddd3693616a62",
     "canonical_record_count": 4089,
     "catalog_path": "data/study/bibliography.js",
-    "catalog_blob_sha": "e5ab2901f77987859aa4148b8b08189a508e7472",
+    "catalog_blob_sha": "2bf5434f04d305036d74af70fb38b3cae9f302c1",
     "source_files": [
       {
         "title": "Lewis (ed.), Principles of Naval Architecture, Volume III",
@@ -41,7 +41,104 @@
       "no explicit activity or quarantine override",
       "canonical bank and separate Simulado PSCPP bank not modified",
       "user records and history not modified"
-    ]
+    ],
+    "catalog_correction": {
+      "finding": "The PNA-III Chapter IX ranges in the catalog used PDF physical page indices although the catalog's own header says pageStart/pageEnd are printed page numbers.",
+      "method": "The source PDF identifies physical PDF page 204 as printed page 195, PDF page 205 as printed page 196, and PDF page 208 as printed page 199. The constant +9 offset was applied to all nine Chapter IX section ranges in the pna-v3 entry.",
+      "corrected_ranges": [
+        {
+          "pdf_index_range": [
+            200,
+            200
+          ],
+          "printed_range": [
+            191,
+            191
+          ]
+        },
+        {
+          "pdf_index_range": [
+            204,
+            207
+          ],
+          "printed_range": [
+            195,
+            198
+          ]
+        },
+        {
+          "pdf_index_range": [
+            208,
+            213
+          ],
+          "printed_range": [
+            199,
+            204
+          ]
+        },
+        {
+          "pdf_index_range": [
+            214,
+            217
+          ],
+          "printed_range": [
+            205,
+            208
+          ]
+        },
+        {
+          "pdf_index_range": [
+            218,
+            223
+          ],
+          "printed_range": [
+            209,
+            214
+          ]
+        },
+        {
+          "pdf_index_range": [
+            260,
+            272
+          ],
+          "printed_range": [
+            251,
+            263
+          ]
+        },
+        {
+          "pdf_index_range": [
+            277,
+            287
+          ],
+          "printed_range": [
+            268,
+            278
+          ]
+        },
+        {
+          "pdf_index_range": [
+            288,
+            299
+          ],
+          "printed_range": [
+            279,
+            290
+          ]
+        },
+        {
+          "pdf_index_range": [
+            300,
+            324
+          ],
+          "printed_range": [
+            291,
+            315
+          ]
+        }
+      ],
+      "verified_item_locator": "Chapter IX §3.1, printed pp.195–196; Section 3 range printed pp.195–198."
+    }
   },
   "questions": [
     {
