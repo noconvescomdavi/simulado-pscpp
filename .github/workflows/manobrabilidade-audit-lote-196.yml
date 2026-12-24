@@ -1,0 +1,25 @@
+name: Manobrabilidade Audit Lote 196
+on:
+  pull_request:
+    branches: [main]
+    paths:
+      - "data/questions/manobrabilidade.json"
+      - "data/question-restorations/manobrabilidade-fontes-lote-115.json"
+      - "lib/question-banks-source.js"
+      - "lib/question-restorations.js"
+      - "lib/question-filters.js"
+      - "scripts/test-manobrabilidade-audit-lote-196.mjs"
+      - ".github/workflows/manobrabilidade-audit-lote-196.yml"
+  push:
+    branches: [audit/manobrabilidade-man-726-pna-locator]
+jobs:
+  audit-manobrabilidade-man-726:
+    runs-on: ubuntu-latest
+    steps:
+      - uses: actions/checkout@v4
+      - uses: actions/setup-node@v4
+        with:
+          node-version: 22
+      - run: npm ci
+      - run: node --no-warnings --experimental-loader ./scripts/pscpp-json-loader.mjs scripts/test-manobrabilidade-audit-lote-196.mjs
+      - run: npm run build
