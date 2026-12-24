@@ -1,0 +1,23 @@
+name: Manobrabilidade PNA III locators 1691-1694
+on:
+  pull_request:
+    paths:
+      - "data/question-restorations/manobrabilidade-fontes-lote-139.json"
+      - "lib/question-restorations.js"
+      - "scripts/test-manobrabilidade-pna3-locators-1691-1694.mjs"
+      - ".github/workflows/manobrabilidade-pna3-locators-1691-1694.yml"
+  push:
+    branches:
+      - "audit/manobrabilidade-pna3-locators-1691-1694"
+jobs:
+  verify:
+    runs-on: ubuntu-latest
+    steps:
+      - uses: actions/checkout@v4
+      - uses: actions/setup-node@v4
+        with:
+          node-version: 22
+          cache: npm
+      - run: npm ci
+      - run: node --no-warnings --experimental-loader ./scripts/pscpp-json-loader.mjs scripts/test-manobrabilidade-pna3-locators-1691-1694.mjs
+      - run: npm run build
