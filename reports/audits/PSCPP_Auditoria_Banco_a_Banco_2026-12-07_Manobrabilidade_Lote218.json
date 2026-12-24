@@ -1,0 +1,86 @@
+{
+  "title": "PSCPP_Auditoria_Banco_a_Banco — Manobrabilidade — Lote 218",
+  "date": "2026-12-07",
+  "main_sha": "b3db0c3ddda46c7deb87ae239a0ef33f848c8341",
+  "branch": "audit/manobrabilidade-man1098-lote212-20261206",
+  "reviewed_id": "MAN-1103",
+  "source": {
+    "title": "IMO MSC.1/Circ.1228, 11 January 2007",
+    "official_url": "https://wwwcdn.imo.org/localresources/en/OurWork/Safety/Documents/Stability/MSC.1-CIRC.1228.pdf",
+    "locators": [
+      "Annex §3.2 — Synchronous rolling motion (Annex p.3)",
+      "Annex §3.3.1.2 — distinction from parametric roll (Annex p.4)",
+      "Annex §4.2.3.1 — operational guidance (Annex p.6)"
+    ],
+    "library_source": "Livro 10 - REVISED GUIDANCE TO THE MASTER FOR AVOIDING DANGEROUS.pdf"
+  },
+  "reconciliation": {
+    "canonical_path": "data/questions/manobrabilidade.json",
+    "canonical_blob_sha": "7d91a960b5901e1595e723d0382ddd3693616a62",
+    "canonical_records": 4089,
+    "canonical_modified": false,
+    "bibliography_path": "data/study/bibliography.js",
+    "bibliography_blob_sha": "e5ab2901f77987859aa4148b8b08189a508e7472",
+    "catalog_path": "reports/bibliography-catalog.json",
+    "catalog_blob_sha": "2ac17757ee52cc2c9b36156f2b07f9692c5d3744",
+    "catalog_mapping": "msc1228 → s3"
+  },
+  "review": {
+    "original_answer": "C",
+    "retained_answer": "C",
+    "defect": "Enunciado artificial e distratores não distinguiam com precisão rolamento síncrono de fenômenos vizinhos.",
+    "correction": "Enunciado e cinco alternativas reconstruídos. C descreve TE coincidente com TR; A e B descrevem condições de rolamento paramétrico, D descreve surf-riding/broaching-to e E redução de estabilidade sobre a crista.",
+    "technical_status": "fonte primária individualmente confrontada; reconstrução aplicada na restauração; runtime e filtros pendentes"
+  },
+  "implementation": [
+    {
+      "path": "data/question-restorations/manobrabilidade-fontes-lote-218.json",
+      "commit": "6cba4f67c699376fa90098172959b0deb826f91a"
+    },
+    {
+      "path": "lib/question-restorations.js",
+      "commit": "78e93d295b607f621e7c91a11c2c8f245739e05a"
+    }
+  ],
+  "tests": {
+    "structural": "JSON válido; um registro MAN-1103; cinco alternativas A–E distintas; gabarito C presente; fonte e localizadores específicos; loader import/map updated",
+    "runtime_filters": "não executados",
+    "build_http_smoke": "não executados",
+    "ci": "aguardando workflows para os commits do lote 218"
+  },
+  "pr": {
+    "number": 407,
+    "state": "open draft",
+    "head_commit": "78e93d295b607f621e7c91a11c2c8f245739e05a",
+    "merge": "não executado"
+  },
+  "deployment": {
+    "preview": "último deployment observado READY para SHA 94f7d3aa7693bc4987d8b3530bba8f002d3af2d4; checksConclusion=failed",
+    "new_head_preview": "ainda não consultado",
+    "production_sha": "b3db0c3ddda46c7deb87ae239a0ef33f848c8341",
+    "production_corrections": "não publicadas"
+  },
+  "corrected_ids_in_branch": [
+    "MAN-1098",
+    "MAN-1099",
+    "MAN-1100",
+    "MAN-1101",
+    "MAN-1102",
+    "MAN-1103"
+  ],
+  "previous_batch_status": "Lotes 212, 213, 215, 216 e 217 permanecem na branch; PR body histórico precisava reconciliação. MAN-1094–1097 seguem pendentes de reconciliação específica.",
+  "pending_ids": [
+    "MAN-1094",
+    "MAN-1095",
+    "MAN-1096",
+    "MAN-1097",
+    "MAN-1098 runtime",
+    "MAN-1099 runtime",
+    "MAN-1100 runtime",
+    "MAN-1101 runtime",
+    "MAN-1102 runtime",
+    "MAN-1103 runtime",
+    "MAN-1104 em diante"
+  ],
+  "next_batch": "Continuar Manobrabilidade. Primeiro executar workflows e homologar runtime/filtros para MAN-1098–1103; reconciliar MAN-1094–1097 com PRs/branches correspondentes; depois revisar MAN-1104."
+}

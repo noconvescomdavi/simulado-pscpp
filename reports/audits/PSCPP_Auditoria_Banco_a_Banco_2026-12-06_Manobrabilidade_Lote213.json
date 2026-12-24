@@ -1,0 +1,124 @@
+{
+  "title": "PSCPP_Auditoria_Banco_a_Banco — Manobrabilidade — Lote 213",
+  "date": "2026-12-06",
+  "bank": "Manobrabilidade",
+  "baseline": {
+    "main_sha": "b3db0c3ddda46c7deb87ae239a0ef33f848c8341",
+    "canonical_path": "data/questions/manobrabilidade.json",
+    "canonical_blob_sha": "7d91a960b5901e1595e723d0382ddd3693616a62",
+    "canonical_records": 4089,
+    "bibliography_path": "data/study/bibliography.js",
+    "bibliography_blob_sha": "e5ab2901f77987859aa4148b8b08189a508e7472",
+    "catalog_path": "reports/bibliography-catalog.json",
+    "catalog_blob_sha": "2ac17757ee52cc2c9b36156f2b07f9692c5d3744",
+    "loader_main_blob_sha": "a337a1ae264aec158c7e7926e7f331070b40e4a4"
+  },
+  "branch": {
+    "name": "audit/manobrabilidade-man1098-lote212-20261206",
+    "man1098_pack_commit": "48a1b1fd62b4611c4a55d2292e736061e0282645",
+    "loader_commit": "25d7791b2767b22f5fccb10226ae384c91c3f3d6"
+  },
+  "technically_reviewed": [
+    {
+      "id": "MAN-1098",
+      "status": "primary-source-verified-editorial-reconstruction; CI/runtime not passed",
+      "previous_answer": "C",
+      "revised_answer": "B",
+      "source": "Lewis PNA III, Second Revision, §13.4, printed pp.287–289 / PDF pp.296–298",
+      "evidence": "Interaction forces and moments between two vessels depend on longitudinal and lateral separation, yaw angles and relative sizes; source pages inspected."
+    },
+    {
+      "id": "MAN-1099",
+      "status": "primary-source-verified-editorial-reconstruction; runtime pending",
+      "previous_answer": "D",
+      "revised_answer": "D",
+      "source": "Lewis PNA III, Second Revision, §13.1 General, printed pp.279–280 / PDF pp.288–289",
+      "evidence": "§13.1 defines restricted waters and states limited navigable area and altered hydrodynamic forces/moments change ship dynamic behaviour compared with wide deep water. The reconstructed stem and distractors test this single claim."
+    }
+  ],
+  "corrected": [
+    "MAN-1098",
+    "MAN-1099"
+  ],
+  "pending": [
+    {
+      "id": "MAN-1094",
+      "reason": "historical correction recorded; runtime/filter verification and source-level evidence not revalidated in this run"
+    },
+    {
+      "id": "MAN-1095",
+      "reason": "historical correction recorded; runtime/filter verification and source-level evidence not revalidated in this run"
+    },
+    {
+      "id": "MAN-1096",
+      "reason": "historical correction recorded; runtime/filter verification and source-level evidence not revalidated in this run"
+    },
+    {
+      "id": "MAN-1097",
+      "reason": "historical Hensen restoration on separate audit branch; not reconciled into this PR or runtime"
+    },
+    {
+      "id": "MAN-1098",
+      "reason": "runtime, filters, CI, preview and production pending"
+    },
+    {
+      "id": "MAN-1099",
+      "reason": "runtime, filters, CI, preview and production pending"
+    },
+    {
+      "id": "MAN-1100",
+      "reason": "next individual review"
+    }
+  ],
+  "technical_evidence": {
+    "primary_library_file": "Lewis E.V. Principles of Naval Architecture Second Revision. Volume III, 1988.pdf",
+    "man1098_printed_pages": [
+      287,
+      288,
+      289
+    ],
+    "man1099_printed_pages": [
+      279,
+      280
+    ],
+    "man1099_pdf_pages": [
+      288,
+      289
+    ],
+    "bibliography_mapping": "pna-v3 → Chapter IX, Section 13 — Vessel Waterway Interactions; catalog key ch9-s13",
+    "catalog_blob_sha": "2ac17757ee52cc2c9b36156f2b07f9692c5d3744",
+    "edition_note": "The Library exemplar is titled Second Revision, 1988; edital metadata cites Vol. III, 3ª edição, 1988/1989. No global bibliography metadata change made."
+  },
+  "tests": {
+    "pack": "MAN-1099 JSON constructed with one record, five distinct options A–E and answer D; write succeeded",
+    "loader": "loader update adds manAuditLote213 import and includes its questions in auditedContentEdits.manobrabilidade",
+    "runtime": "not executed in this environment",
+    "filters": "not executed",
+    "ci": "previous PR head d1e6091 had Audit Main Question Banks SUCCESS, Full Question Bank Audit SUCCESS, CI FAILURE; new SHA runs pending",
+    "baseline": "fresh main baseline comparison for ANV-0006 not completed"
+  },
+  "pull_request": {
+    "number": 407,
+    "url": "https://github.com/noconvescomdavi/simulado-pscpp/pull/407",
+    "state": "open",
+    "draft": true,
+    "base": "main",
+    "head": "audit/manobrabilidade-man1098-lote212-20261206"
+  },
+  "deployment": {
+    "vercel_previous_comment": "preview deployment was CANCELED",
+    "cloudflare_previous_comment": "production build failed for d1e6091",
+    "main_production": "not verified READY for any corrected SHA; main SHA remains baseline"
+  },
+  "library_checkpoint": {
+    "status": "not saved in Library; previous attempts returned storage limit",
+    "github_path": "reports/audits/PSCPP_Auditoria_Banco_a_Banco_2026-12-06_Manobrabilidade_Lote213.json"
+  },
+  "next_batch": "Continue Manobrabilidade with MAN-1100; also reconcile MAN-1094–1097 restoration lineage and test serving/filter path before any merge. Do not advance to NAR until Manobrabilidade is complete.",
+  "protections": {
+    "canonical_bank_unchanged": true,
+    "user_data_untouched": true,
+    "simulado_pscpp_separate_bank_untouched": true,
+    "quarantined_questions_reactivated": false
+  }
+}

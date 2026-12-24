@@ -1,0 +1,102 @@
+{
+  "title": "PSCPP_Auditoria_Banco_a_Banco",
+  "date": "2026-12-08",
+  "turn": 30,
+  "bank": "Manobrabilidade",
+  "repository": "noconvescomdavi/simulado-pscpp",
+  "reconciliation": {
+    "main_sha": "b3db0c3ddda46c7deb87ae239a0ef33f848c8341",
+    "canonical_bank_path": "data/questions/manobrabilidade.json",
+    "canonical_bank_blob": "7d91a960b5901e1595e723d0382ddd3693616a62",
+    "canonical_records": 4089,
+    "bibliography_path": "data/study/bibliography.js",
+    "bibliography_blob": "e5ab2901f77987859aa4148b8b08189a508e7472",
+    "catalog_path": "reports/bibliography-catalog.json",
+    "catalog_blob": "2ac17757ee52cc2c9b36156f2b07f9692c5d3744",
+    "branch": "audit/manobrabilidade-man1098-lote212-20261206",
+    "branch_head": "9695ae1f516c526ab9bbd7353491e0c8bcfbcd71"
+  },
+  "reviewed_this_turn": {
+    "id": "MAN-1109",
+    "status": "existing primary-source review and restoration independently re-read; no new editorial change in turn 30",
+    "restoration_path": "data/question-restorations/manobrabilidade-fontes-lote-227.json",
+    "restoration_blob": "30691ab09508b0cba15246a496dbff16537bd36b",
+    "answer": "A",
+    "source": "Larsson & Raven, Ship Resistance and Flow (2010), Chapter 4 §4.1.2, Figure 4.1, printed pp.13–14, PDF pp.30–32",
+    "verified_fields": [
+      "ID",
+      "five options",
+      "answer key",
+      "explanation",
+      "source locator",
+      "taxonomy larsson-resistance::ch4",
+      "provenance"
+    ],
+    "limitation": "Runtime/filter/catalog/served authenticated payload not independently verified"
+  },
+  "prior_reviewed": {
+    "MAN_1110": "Source-reviewed and restored in batch 226; runtime/filter/served-content validation remains pending."
+  },
+  "pending": {
+    "MAN_1094": "Prior checkpoint conflict: source locator remains unresolved; do not change absent authorized source evidence.",
+    "MAN_1095_1108": "Prior individual restorations exist in earlier PR batches; runtime/filter/catalog/served-content homologation is not complete.",
+    "MAN_1110": "Primary review completed; runtime/filter/served-content homologation pending.",
+    "MAN_1109": "Restoration and loader integration exist on audit branch; authenticated delivery and filter validation pending."
+  },
+  "workflows": {
+    "head": "9695ae1f516c526ab9bbd7353491e0c8bcfbcd71",
+    "ci": {
+      "run": 47981136797,
+      "result": "failure",
+      "baseline": "same ANV-0006 complete-stems failure previously recorded on main; not sufficient alone to certify no other regression"
+    },
+    "audit_main": {
+      "run": 47981136786,
+      "result": "success"
+    },
+    "full_audit": {
+      "run": 47981136804,
+      "result": "success"
+    }
+  },
+  "vercel": {
+    "preview_checkpoint": {
+      "id": "dpl_9jwMp4Ki9prHzM34L5DA5NrXnsN3",
+      "sha": "8de486a6662717c61c94d479ade85afe430b58dd",
+      "state": "READY",
+      "target": "preview"
+    },
+    "latest_branch_deployment": {
+      "id": "dpl_58t2S6qeeVBeX7RDUFr5ejyfDVYs",
+      "sha": "9695ae1f516c526ab9bbd7353491e0c8bcfbcd71",
+      "state": "READY",
+      "target": "preview"
+    },
+    "production": {
+      "id": "dpl_HkzNv6SxobosrpxCDTcK6Y57fgfX",
+      "sha": "b3db0c3ddda46c7deb87ae239a0ef33f848c8341",
+      "state": "READY",
+      "target": "production",
+      "contains_batch_227": false
+    }
+  },
+  "pull_requests": {
+    "audit_pr": {
+      "number": 407,
+      "state": "open",
+      "draft": true,
+      "merged": false,
+      "head_sha": "9695ae1f516c526ab9bbd7353491e0c8bcfbcd71"
+    },
+    "competing": [
+      402,
+      406
+    ],
+    "merge_blocker": "CI failure plus incomplete authenticated runtime/filter/HTTP validation and concurrent loader changes"
+  },
+  "library_checkpoint": {
+    "status": "not_saved",
+    "reason": "No matching PSCPP_Auditoria_Banco_a_Banco checkpoint was present in /PSCPP_Auditoria/Checkpoints; prior library upload failures reported library_storage_limit_exceeded. GitHub remains durable copy."
+  },
+  "next": "Remain in Manobrabilidade. Resolve the loader PR overlap, complete authenticated runtime/filter/served-content tests for batches 226 and 227, investigate CI failure against baseline, then continue the next not-yet-reviewed individual item. Do not move to Navegação before Manobrabilidade is closed."
+}

@@ -1,0 +1,104 @@
+{
+  "schema_version": "1.0.0",
+  "batch": 227,
+  "subject": "manobrabilidade",
+  "status": "primary-source-verified-editorial-reconstruction-runtime-pending",
+  "questions": [
+    {
+      "id": "MAN-1109",
+      "subject": "Manobrabilidade do Navio",
+      "module": "1. Resistência do navio e métodos de obtenção",
+      "topic_code": "1.1",
+      "topic": "Resistência total",
+      "difficulty": "Médio",
+      "style": "Conceitual",
+      "question": "Segundo Larsson e Raven, na decomposição detalhada da resistência de um navio em água calma e irrestrita, qual conjunto corresponde às componentes viscosas e às componentes de ondas apresentadas na seção 4.1.2?",
+      "options": [
+        {
+          "key": "A",
+          "text": "Viscosa: atrito de placa plana, efeitos de rugosidade, efeito de forma sobre o atrito e efeito de forma sobre a pressão; ondas: resistência de padrão de ondas e resistência de quebra de ondas."
+        },
+        {
+          "key": "B",
+          "text": "Viscosa: resistência de ondas, resistência de quebra e resistência induzida; ondas: atrito de placa plana e rugosidade."
+        },
+        {
+          "key": "C",
+          "text": "Viscosa: somente atrito de placa plana e resistência de apêndices; ondas: pressão viscosa, rugosidade e efeito de forma."
+        },
+        {
+          "key": "D",
+          "text": "Viscosa: atrito de placa plana, resistência de ondas de padrão e resistência de quebra; ondas: efeitos de rugosidade e de forma."
+        },
+        {
+          "key": "E",
+          "text": "Viscosa: resistência de pressão hidrostática e resistência aerodinâmica; ondas: resistência de atrito e resistência de apêndices."
+        }
+      ],
+      "correct_answer": "A",
+      "explanation": "A seção 4.1.2 subdivide a resistência viscosa em quatro parcelas: atrito de placa plana, efeitos de rugosidade, efeito de forma sobre o atrito e efeito de forma sobre a pressão. A resistência de ondas é dividida em resistência de padrão de ondas e resistência de quebra de ondas. A alternativa A reproduz essas seis parcelas e suas duas famílias sem transferir componentes entre elas.",
+      "source": {
+        "author": "LARSSON, Lars; RAVEN, Hoyte C.",
+        "title": "Ship Resistance and Flow",
+        "edition": "2010",
+        "locator": "Chapter 4, §4.1.2, Figure 4.1, printed pp.13–14 (PDF pp.30–32)"
+      },
+      "tags": [
+        "Resistência do navio e métodos de obtenção",
+        "Resistência total",
+        "manobrabilidade",
+        "larsson-resistance",
+        "larsson-resistance::ch4",
+        "resistance-decomposition"
+      ],
+      "taxonomy": {
+        "subject_id": "I",
+        "subject_slug": "manobrabilidade",
+        "bibliography_id": "larsson-resistance",
+        "chapter_id": "larsson-resistance::ch4",
+        "topic_id": "I-larsson-resistance-ch4-1-1-resistencia-total",
+        "subtopic_id": null
+      },
+      "tracking": {
+        "subject_slug": "manobrabilidade",
+        "work": {
+          "id": "larsson-resistance",
+          "title": "LARSSON & RAVEN — Ship Resistance and Flow",
+          "author": "LARSSON, Lars; RAVEN, Hoyte C."
+        },
+        "chapter": {
+          "id": "larsson-resistance::ch4",
+          "number": "ch4",
+          "title": "Chapter 4",
+          "label": "Chapter 4"
+        },
+        "section": "§4.1.2 — Detailed Decomposition of the Resistance",
+        "module": "1. Resistência do navio e métodos de obtenção",
+        "topic": {
+          "id": "I-larsson-resistance-ch4-1-1-resistencia-total",
+          "title": "Resistência total"
+        }
+      },
+      "provenance": {
+        "method": "individual-primary-source-audit",
+        "evidence": "Inspeção visual do PDF primário LARSSON C. Ship resistance and flow..pdf, PDF pp.30–32: p.30 (página impressa 13) introduz §4.1.2 e enumera quatro componentes viscosas e duas componentes de ondas; p.32 (página impressa 14), Figure 4.1, representa a decomposição. O texto canônico de MAN-1109 era genérico e não testava uma distinção específica; a reconstrução passa a cobrar diretamente a classificação documentada.",
+        "primary_source_library": "LARSSON C. Ship resistance and flow..pdf",
+        "printed_pages": [
+          13,
+          14
+        ],
+        "pdf_pages": [
+          30,
+          32
+        ],
+        "checked_sections": [
+          "Chapter 4",
+          "§4.1.2",
+          "Figure 4.1"
+        ],
+        "catalog_mapping": "Bibliografia vigente larsson-resistance → ch4 (Chapter 4); catálogo contém larsson-resistance/ch4.",
+        "note": "ID preservado; gabarito reconstruído como A para a nova pergunta. A validação técnica do gabarito decorre da enumeração explícita na fonte. Runtime, filtros e entrega autenticada permanecem pendentes."
+      }
+    }
+  ]
+}

@@ -1,0 +1,102 @@
+{
+  "title": "PSCPP_Auditoria_Banco_a_Banco — Manobrabilidade — Lote 215",
+  "date": "2026-12-07",
+  "bank": "Manobrabilidade",
+  "main_sha": "b3db0c3ddda46c7deb87ae239a0ef33f848c8341",
+  "branch": "audit/manobrabilidade-man1098-lote212-20261206",
+  "branch_head_after_loader": "0cfd992cd79a966e591380a7e4b4548a6617f418",
+  "canonical": {
+    "path": "data/questions/manobrabilidade.json",
+    "blob_sha": "7d91a960b5901e1595e723d0382ddd3693616a62",
+    "records": 4089,
+    "modified": false
+  },
+  "serving": {
+    "loader_path": "lib/question-restorations.js",
+    "main_blob_sha": "a337a1ae264aec158c7e7926e7f331070b40e4a4",
+    "branch_blob_sha": "af2a113276bf58cde50615ef43f0378e2a89a632",
+    "catalog_path": "reports/bibliography-catalog.json",
+    "main_blob_sha_catalog": "2ac17757ee52cc2c9b36156f2b07f9692c5d3744",
+    "bibliography_path": "data/study/bibliography.js",
+    "main_blob_sha_bibliography": "e5ab2901f77987859aa4148b8b08189a508e7472"
+  },
+  "reviewed": [
+    {
+      "id": "MAN-1100",
+      "old_answer": "E",
+      "new_answer": "E",
+      "status": "primary-source-reviewed; editorial reconstruction implemented; runtime pending",
+      "source": "Lewis, PNA III, Second Revision, §13.5 Sinkage and Trim, printed pp.290–291, PDF pp.299–300",
+      "evidence": "§13.5 defines squat as resultant of sinkage and bow-up rotation; states sufficient bottom clearance is crucial; Fig.120 shows limiting canal speeds based on squat; subcritical sinkage is downward."
+    }
+  ],
+  "corrected_in_branch": [
+    "MAN-1098",
+    "MAN-1099",
+    "MAN-1100"
+  ],
+  "pending": [
+    "MAN-1094",
+    "MAN-1095",
+    "MAN-1096",
+    "MAN-1097",
+    "MAN-1098 runtime",
+    "MAN-1099 runtime",
+    "MAN-1100 runtime",
+    "MAN-1101 onward"
+  ],
+  "changes": [
+    {
+      "path": "data/question-restorations/manobrabilidade-fontes-lote-215.json",
+      "commit": "95f53f1568c5728ab9cf03e551f0dc7704c2ccd4"
+    },
+    {
+      "path": "lib/question-restorations.js",
+      "commit": "0cfd992cd79a966e591380a7e4b4548a6617f418"
+    }
+  ],
+  "tests": {
+    "structural": "JSON object has one MAN-1100, five distinct A–E options, answer E present; taxonomy and catalog key ch9-s13 preserved; source locator §13.5 added.",
+    "runtime_filters": "not executed",
+    "build_http_smoke": "not executed",
+    "CI": "pending for latest branch head",
+    "CI_baseline_comparison": {
+      "current_reference_run": 47736658407,
+      "main_baseline_run": 47036549408,
+      "current_failure_step": "Complete assertion stems and shared component regression",
+      "baseline_failure_step": "Complete assertion stems and shared component regression",
+      "result": "same failing step in both runs; ANV-0006 is reproduced on main baseline, so this is pre-existing rather than a regression introduced by MAN-1098/1099. MAN-1100 latest SHA has no workflow run returned yet."
+    }
+  },
+  "pr": {
+    "number": 407,
+    "state": "open",
+    "draft": true,
+    "base": "main",
+    "reviews": [],
+    "review_threads": [],
+    "note": "Existing PR covers this branch; no new PR created.",
+    "last_comment_id": 7470981730
+  },
+  "deployment": {
+    "production_state": "READY on main SHA b3db0c3ddda46c7deb87ae239a0ef33f848c8341",
+    "corrections_deployed": false,
+    "preview": {
+      "id": "dpl_a7EpEy5Gq9EFXvXtYKErhA65tgBM",
+      "state": "QUEUED",
+      "sha": "304c24f6c5d4eaa3fc654b3d68e2837603e1bad7",
+      "url": "https://estibordo-pscpp-bgxwol3to-estibordo.vercel.app"
+    }
+  },
+  "library": {
+    "status": "search returned no matching checkpoint; previous uploads blocked by storage quota"
+  },
+  "protections": {
+    "canonical_bank_unchanged": true,
+    "user_data_untouched": true,
+    "separate_simulado_bank_untouched": true,
+    "quarantine_reactivated": false
+  },
+  "next_batch": "Continue Manobrabilidade: reconcile MAN-1094–1097 and verify runtime source chain for MAN-1098–1100; obtain successful latest-HEAD build, runtime/filter/HTTP smoke, then merge only if all required gates pass. Do not advance to NAR before this bank is complete.",
+  "branch_head": "304c24f6c5d4eaa3fc654b3d68e2837603e1bad7"
+}

@@ -1,0 +1,63 @@
+{
+  "checkpoint": "PSCPP_Auditoria_Banco_a_Banco_2026-12-07_Manobrabilidade_Turno14",
+  "date": "2026-12-07",
+  "bank": "Manobrabilidade",
+  "main_sha": "b3db0c3ddda46c7deb87ae239a0ef33f848c8341",
+  "canonical_bank_blob_sha": "7d91a960b5901e1595e723d0382ddd3693616a62",
+  "canonical_records": 4089,
+  "bibliography_sha": "e5ab2901f77987859aa4148b8b08189a508e7472",
+  "catalog_sha": "2ac17757ee52cc2c9b36156f2b07f9692c5d3744",
+  "branch": "audit/manobrabilidade-man1098-lote212-20261206",
+  "head_before_checkpoint": "a9e7b6f78bcd458663826efc2cca42bf8d60a2c3",
+  "ahead": 33,
+  "behind": 0,
+  "batch221": {
+    "file": "data/question-restorations/manobrabilidade-fontes-lote-221.json",
+    "blob_sha": "ae4df133d48f3c2b9bbbbaf8e6ef6a3558567f4c",
+    "loader_blob_sha": "9ba46180891d3344e918ab119e2e1db28e5da6ec",
+    "reviewed": [
+      {
+        "id": "MAN-1095",
+        "answer": "E",
+        "source": "PNA III §§13.1–13.2 pp.279–281/PDF 288–290"
+      },
+      {
+        "id": "MAN-1096",
+        "answer": "A",
+        "source": "PNA III §13.5 p.290/PDF 299"
+      },
+      {
+        "id": "MAN-1097",
+        "answer": "B",
+        "source": "PNA III §13.3 p.283/PDF 292"
+      }
+    ]
+  },
+  "MAN1094": "Pending: current-water claim does not have an authorized precise source; current locator §12 did not substantiate it; related claim located at §2.4 outside authorized scope.",
+  "MAN1105": "IMO MSC.1/Circ.1228 §4.2.1 and Figure 2 visually inspected on PDF pages 6–7; confirms 135°<alpha<225° and course/speed adjustment outside dangerous region.",
+  "tests": {
+    "full_audit": "SUCCESS 47822686440",
+    "main_audit": "SUCCESS 47822686331",
+    "ci": "IN_PROGRESS 47822686211; selection matrix step running; validation/runtime/build/smoke pending"
+  },
+  "pr": {
+    "number": 407,
+    "state": "OPEN",
+    "draft": true,
+    "merged": false
+  },
+  "deployment": {
+    "preview": "QUEUED dpl_B7JUrPcTEPFa9QgsNb3TgJkcpPcs for a9e7b6f",
+    "production": "READY only for main b3db0c3; batch221 not published"
+  },
+  "library_copy": "Upload failed: library_storage_limit_exceeded",
+  "preservation": {
+    "canonical_bank": false,
+    "user_data": false,
+    "history": false,
+    "activity_states": false,
+    "separate_simulado": false,
+    "quarantine_reactivation": 0
+  },
+  "next": "Resolve MAN-1094 source mismatch; runtime/filter validate 1095–1105; finish CI/baseline, reconcile PRs, preview READY + smoke; then MAN-1106."
+}

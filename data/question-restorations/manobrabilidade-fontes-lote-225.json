@@ -1,0 +1,104 @@
+{
+  "schema_version": "1.0.0",
+  "batch": 225,
+  "subject": "manobrabilidade",
+  "status": "primary-source-verified-editorial-reconstruction-runtime-pending",
+  "questions": [
+    {
+      "id": "MAN-1109",
+      "subject": "Manobrabilidade do Navio",
+      "module": "1. Resistência do navio e métodos de obtenção",
+      "topic_code": "1.1",
+      "topic": "Resistência total",
+      "difficulty": "Fácil",
+      "style": "Aplicada",
+      "question": "Segundo Larsson e Raven, Chapter 4, §4.1, ao analisar a resistência de um navio em trajetória retilínea, águas calmas e sem restrição, qual descrição corresponde à decomposição apresentada pelos autores?",
+      "options": [
+        {
+          "key": "A",
+          "text": "A resistência total é nula quando o navio mantém velocidade constante, pois deixa de haver aceleração."
+        },
+        {
+          "key": "B",
+          "text": "A resistência total corresponde somente à parcela de atrito de uma placa plana equivalente, sem efeitos de forma ou ondas."
+        },
+        {
+          "key": "C",
+          "text": "A resistência total é exclusivamente a força devida à pressão do ar sobre as obras mortas."
+        },
+        {
+          "key": "D",
+          "text": "A resistência total é apresentada como uma grandeza global de oposição ao avanço, decomposta em componentes viscosas e de ondas; a parcela viscosa e a parcela de ondas são subdivididas em componentes físicos adicionais."
+        },
+        {
+          "key": "E",
+          "text": "A resistência total é identificada apenas com a resistência de ondas, pois os efeitos viscosos não integram a força longitudinal do casco."
+        }
+      ],
+      "correct_answer": "D",
+      "explanation": "No Chapter 4, §4.1, os autores tratam da resistência do navio em trajetória retilínea, águas calmas e sem restrição. O texto informa que as duas componentes principais introduzidas anteriormente são a resistência de ondas e a resistência viscosa, que são subdivididas para a análise física. Na §4.1.2, a resistência total é representada como 100% e decomposta em parcelas; a parcela viscosa inclui atrito de placa plana, efeitos de rugosidade e efeitos de forma sobre atrito e pressão, enquanto a parcela de ondas inclui resistência de padrão de ondas e de quebra de ondas.",
+      "source": {
+        "author": "LARSSON, Lars; RAVEN, Hoyte C.",
+        "title": "Ship Resistance and Flow",
+        "edition": "2010",
+        "locator": "Chapter 4, §§4.1–4.1.2, printed p.13 (PDF pp.30–31)"
+      },
+      "tags": [
+        "Resistência do navio e métodos de obtenção",
+        "Resistência total",
+        "resistência total",
+        "manobrabilidade",
+        "larsson-resistance",
+        "larsson-resistance::ch4",
+        "resistencia-total"
+      ],
+      "taxonomy": {
+        "subject_id": "I",
+        "subject_slug": "manobrabilidade",
+        "bibliography_id": "larsson-resistance",
+        "chapter_id": "larsson-resistance::ch4",
+        "topic_id": "I-larsson-resistance-ch4-1-1-resistencia-total",
+        "subtopic_id": null
+      },
+      "tracking": {
+        "subject_slug": "manobrabilidade",
+        "work": {
+          "id": "larsson-resistance",
+          "title": "LARSSON & RAVEN — Ship Resistance and Flow",
+          "author": "LARSSON, Lars; RAVEN, Hoyte C."
+        },
+        "chapter": {
+          "id": "larsson-resistance::ch4",
+          "number": "ch4",
+          "title": "Chapter 4",
+          "label": "Chapter 4"
+        },
+        "section": "Chapter 4, §§4.1–4.1.2",
+        "module": "1. Resistência do navio e métodos de obtenção",
+        "topic": {
+          "id": "I-larsson-resistance-ch4-1-1-resistencia-total",
+          "title": "Resistência total"
+        }
+      },
+      "provenance": {
+        "method": "individual-primary-source-audit",
+        "evidence": "Inspeção textual e visual do PDF primário LARSSON C. Ship resistance and flow..pdf, Chapter 4, página impressa 13 / PDF pp.30–31. §4.1 delimita resistência em trajetória retilínea, águas calmas e sem restrição; §4.1.2 descreve a resistência total como 100% e a decompõe em componentes. A fonte identifica as parcelas viscosas (atrito de placa plana, rugosidade, efeitos de forma sobre atrito e pressão) e as parcelas de ondas (padrão e quebra).",
+        "catalog_mapping": "Bibliografia vigente data/study/bibliography.js: larsson-resistance; reports/bibliography-catalog.json: larsson-resistance → ch4 (Chapter 4).",
+        "primary_source_library": "LARSSON C. Ship resistance and flow..pdf",
+        "printed_pages": [
+          13
+        ],
+        "pdf_pages": [
+          30,
+          31
+        ],
+        "checked_sections": [
+          "Chapter 4",
+          "§4.1",
+          "§4.1.2"
+        ],
+        "note": "A versão canônica apontava genericamente Chapters 1–8 e combinava a taxonomia Chapter 4 com enunciado genérico. A reconstrução limita a cobrança à decomposição efetivamente exposta no Chapter 4."
+      }
+    }
+  ]
+}

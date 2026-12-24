@@ -1,0 +1,92 @@
+{
+  "schema_version": "1.0.0",
+  "batch": 222,
+  "subject": "manobrabilidade",
+  "status": "primary-source-text-checked-catalog-mapped-runtime-pending",
+  "questions": [
+    {
+      "id": "MAN-1106",
+      "subject": "Manobrabilidade do Navio",
+      "module": "6. Mar adverso e informações de manobra a bordo",
+      "topic_code": "10.1",
+      "topic": "Formas de apresentação das informações de manobra",
+      "difficulty": "Médio",
+      "style": "Conceitual",
+      "question": "Segundo a Resolução IMO A.601(15), §1.2 do Anexo, de que formas a informação de manobra deve ser apresentada a bordo?",
+      "options": [
+        {
+          "key": "A",
+          "text": "Por meio de pilot card, wheelhouse poster e manoeuvring booklet."
+        },
+        {
+          "key": "B",
+          "text": "Exclusivamente por um certificado de estabilidade e pelo plano de carga."
+        },
+        {
+          "key": "C",
+          "text": "Somente por comunicação verbal do comandante ao prático, sem registro documental."
+        },
+        {
+          "key": "D",
+          "text": "Apenas por um relatório de prova de mar mantido no arquivo da companhia."
+        },
+        {
+          "key": "E",
+          "text": "Somente pelo manual de operação do fabricante do sistema propulsivo."
+        }
+      ],
+      "correct_answer": "A",
+      "explanation": "O §1.2 do Anexo da Resolução A.601(15) enumera três formas de apresentação: pilot card, wheelhouse poster e manoeuvring booklet. O §1.1 estabelece que a informação de manobra deve estar a bordo e disponível aos navegadores. As alternativas B–E substituem ou restringem indevidamente as formas expressamente enumeradas.",
+      "source": {
+        "author": "INTERNATIONAL MARITIME ORGANIZATION",
+        "title": "Provision and Display of Manoeuvring Information on Board Ships",
+        "edition": "Resolution A.601(15), adopted 19 November 1987; document A 15/Res.601, 4 January 1988",
+        "locator": "Annex §§1.1–1.2, printed Annex p. 3"
+      },
+      "tags": [
+        "Mar adverso e informações de manobra a bordo",
+        "Informações de manobra",
+        "a601",
+        "a601::s1"
+      ],
+      "taxonomy": {
+        "subject_id": "I",
+        "subject_slug": "manobrabilidade",
+        "bibliography_id": "a601",
+        "chapter_id": "a601::s1",
+        "topic_id": "I-a601-s1-10-1-formas-informacao-manobra",
+        "subtopic_id": null
+      },
+      "tracking": {
+        "subject_slug": "manobrabilidade",
+        "work": {
+          "id": "a601",
+          "title": "IMO Resolution A.601(15) — Provision and Display of Manoeuvring Information",
+          "author": "INTERNATIONAL MARITIME ORGANIZATION"
+        },
+        "chapter": {
+          "id": "a601::s1",
+          "number": "s1",
+          "title": "1. Manoeuvring information",
+          "label": "1. Manoeuvring information"
+        },
+        "section": "Annex §§1.1–1.2, printed Annex p. 3",
+        "module": "6. Mar adverso e informações de manobra a bordo",
+        "topic": {
+          "id": "I-a601-s1-10-1-formas-informacao-manobra",
+          "title": "Formas de apresentação das informações de manobra"
+        }
+      },
+      "provenance": {
+        "method": "individual-primary-source-audit",
+        "evidence": "O texto extraído do PDF primário da Resolução A.601(15) reproduz §1.1 (informação a bordo e disponível aos navegadores) e §1.2, que enumera pilot card, wheelhouse poster e manoeuvring booklet. A questão foi restringida à enumeração literal do §1.2.",
+        "catalog_mapping": "Bibliografia vigente data/study/bibliography.js: a601; reports/bibliography-catalog.json: a601 → s1 (1. Manoeuvring information).",
+        "primary_source_library": "Livro 11 - Provision and display of manoeuvring information on board ships.pdf; também A.601(15).pdf",
+        "checked_sections": [
+          "Annex §§1.1–1.2, printed Annex p. 3"
+        ],
+        "note": "ID e gabarito histórico A preservados. Corrige a fonte inadequada MSC.1/Circ.1228 para A.601(15). Texto extraído conferido; inspeção visual e homologação runtime/filtros ainda pendentes."
+      }
+    }
+  ]
+}

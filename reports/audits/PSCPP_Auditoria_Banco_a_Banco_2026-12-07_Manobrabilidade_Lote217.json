@@ -1,0 +1,73 @@
+{
+  "title": "PSCPP_Auditoria_Banco_a_Banco — Manobrabilidade — Lote 217",
+  "date": "2026-12-07",
+  "main_sha": "b3db0c3ddda46c7deb87ae239a0ef33f848c8341",
+  "branch": "audit/manobrabilidade-man1098-lote212-20261206",
+  "reviewed_id": "MAN-1102",
+  "source": {
+    "title": "IMO MSC.1/Circ.1228, 11 January 2007",
+    "official_url": "https://wwwcdn.imo.org/localresources/en/OurWork/Safety/Documents/Stability/MSC.1-CIRC.1228.pdf",
+    "locators": [
+      "Annex §3.1.1 (Annex p.3)",
+      "Annex §4.2.1 (Annex p.4)"
+    ]
+  },
+  "review": {
+    "original_answer": "B",
+    "retained_answer": "B",
+    "defect": "Enunciado artificial e distratores misturavam broaching-to com ensaio de resistência, squat, jogo fundeado e parada propulsiva.",
+    "correction": "Enunciado, cinco alternativas e justificativa reconstruídos. Broaching-to definido como mudança súbita de rumo acompanhada de banda inesperadamente elevada, com risco de emborcamento; distinção explícita de surf-riding e orientação operacional de alterar rumo/velocidade.",
+    "technical_status": "fonte primária confrontada; revisão individual concluída; runtime pendente"
+  },
+  "canonical": {
+    "path": "data/questions/manobrabilidade.json",
+    "blob_sha": "7d91a960b5901e1595e723d0382ddd3693616a62",
+    "records": 4089,
+    "modified": false
+  },
+  "implementation": [
+    {
+      "path": "data/question-restorations/manobrabilidade-fontes-lote-217.json",
+      "commit": "bca957465e9d9fbe42f57f807d8b45da6be4c4e4"
+    },
+    {
+      "path": "lib/question-restorations.js",
+      "commit": "6ef7ee5788fcc91636482cbbe26356807a92df6f"
+    }
+  ],
+  "tests": {
+    "structural": "registro único, cinco alternativas distintas, resposta B presente; import e auditedContentEdits incluídos",
+    "runtime_filters": "não executados",
+    "build_http_smoke": "não executados",
+    "ci": "aguardando workflows do novo HEAD"
+  },
+  "pr": {
+    "number": 407,
+    "state": "open draft no último fetch; atualizar HEAD e reconsultar checks"
+  },
+  "deployment": {
+    "previous_preview": "CANCELED para SHA 699da5d6",
+    "production_sha": "b3db0c3ddda46c7deb87ae239a0ef33f848c8341",
+    "production_corrections": "não publicadas"
+  },
+  "corrected_ids_in_branch": [
+    "MAN-1098",
+    "MAN-1099",
+    "MAN-1100",
+    "MAN-1101",
+    "MAN-1102"
+  ],
+  "pending_ids": [
+    "MAN-1094",
+    "MAN-1095",
+    "MAN-1096",
+    "MAN-1097",
+    "MAN-1098 runtime",
+    "MAN-1099 runtime",
+    "MAN-1100 runtime",
+    "MAN-1101 runtime",
+    "MAN-1102 runtime",
+    "MAN-1103 em diante"
+  ],
+  "next_batch": "Continuar Manobrabilidade; primeiro reconciliar MAN-1094–1097 e homologar MAN-1098–1102 no runtime; depois revisar MAN-1103."
+}

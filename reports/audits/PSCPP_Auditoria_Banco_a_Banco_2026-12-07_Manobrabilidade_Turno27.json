@@ -1,0 +1,93 @@
+{
+  "title": "PSCPP_Auditoria_Banco_a_Banco",
+  "date": "2026-12-07",
+  "turn": 27,
+  "bank": "Manobrabilidade",
+  "repository": "noconvescomdavi/simulado-pscpp",
+  "main": {
+    "sha": "b3db0c3ddda46c7deb87ae239a0ef33f848c8341",
+    "protected": true
+  },
+  "branch": "audit/manobrabilidade-man1098-lote212-20261206",
+  "head": {
+    "sha": "c705a56ad9e0fbbfd2cfac62249d6c31fbd85c7f",
+    "ahead_commits": 63,
+    "behind_commits": 0
+  },
+  "canonical_bank": {
+    "path": "data/questions/manobrabilidade.json",
+    "blob": "7d91a960b5901e1595e723d0382ddd3693616a62",
+    "records": 4089
+  },
+  "bibliography": {
+    "path": "data/study/bibliography.js",
+    "blob": "e5ab2901f77987859aa4148b8b08189a508e7472"
+  },
+  "catalog": {
+    "path": "reports/bibliography-catalog.json",
+    "blob": "2ac17757ee52cc2c9b36156f2b07f9692c5d3744"
+  },
+  "loader": {
+    "path": "lib/question-restorations.js",
+    "main_blob": "a337a1ae264aec158c7e7926e7f331070b40e4a4",
+    "branch_blob": "096321524005960d511cb0422226a6c5f43f9aa7",
+    "finding": "branch imports manAuditLote226 and includes its questions in auditedContentEdits.manobrabilidade; main does not"
+  },
+  "reviewed": {
+    "MAN-1110": {
+      "batch": 226,
+      "answer": "D",
+      "source": "Larsson & Raven, Ship Resistance and Flow (2010), Ch.6 §6.2.3, eqs.6.7–6.8, printed p.54/PDF p.73",
+      "status": "primary source reviewed; editorial restoration present; runtime/filter/content-delivery validation pending"
+    }
+  },
+  "pending": {
+    "MAN-1094": "authorized primary source/locator unresolved",
+    "MAN-1095–1109": "prior individual work exists; runtime, filters, catalogue and served-content homologation incomplete"
+  },
+  "workflows": {
+    "head": "c705a56ad9e0fbbfd2cfac62249d6c31fbd85c7f",
+    "audit_main": {
+      "run": 47955168667,
+      "result": "success"
+    },
+    "full_audit": {
+      "run": 47955168675,
+      "result": "success"
+    },
+    "ci": {
+      "run": 47955168709,
+      "result": "failure",
+      "failed_step": "Complete assertion stems and shared component regression",
+      "baseline_main_run": 47036549408,
+      "baseline_same_step": "failure",
+      "runtime_build_smoke": "skipped"
+    }
+  },
+  "vercel": {
+    "preview": {
+      "deployment": "dpl_6vUSTbFfMxb5FMv5HSWN8WWC1vqA",
+      "sha": "c705a56ad9e0fbbfd2cfac62249d6c31fbd85c7f",
+      "state": "READY"
+    },
+    "production": {
+      "deployment": "dpl_HkzNv6SxobosrpxCDTcK6Y57fgfX",
+      "sha": "b3db0c3ddda46c7deb87ae239a0ef33f848c8341",
+      "state": "READY"
+    },
+    "production_contains_batch_226": false
+  },
+  "pull_request": {
+    "number": 407,
+    "state": "open",
+    "draft": true,
+    "merged": false,
+    "head_sha": "c705a56ad9e0fbbfd2cfac62249d6c31fbd85c7f",
+    "concurrent_prs": [
+      402,
+      406
+    ]
+  },
+  "library_checkpoint": "not found by recursive list/search; previous storage limit reported; GitHub checkpoint remains authoritative",
+  "next": "Stay on Manobrabilidade. Resolve MAN-1094 source; complete runtime/filter/catalog/served-content checks for MAN-1095–1110; reconcile PRs #402/#406/#407; rerun required gates and only then consider merge."
+}

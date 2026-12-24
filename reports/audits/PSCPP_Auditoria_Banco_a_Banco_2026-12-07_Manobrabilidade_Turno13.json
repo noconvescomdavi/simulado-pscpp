@@ -1,0 +1,92 @@
+{
+  "schema_version": "1.0.0",
+  "checkpoint": "PSCPP_Auditoria_Banco_a_Banco_2026-12-07_Manobrabilidade_Turno13",
+  "date": "2026-12-07",
+  "bank": "Manobrabilidade",
+  "status": "reconciliation_complete_next_individual_item_blocked_by_primary_figure_access",
+  "repository": "noconvescomdavi/simulado-pscpp",
+  "main": {
+    "sha": "b3db0c3ddda46c7deb87ae239a0ef33f848c8341",
+    "canonical_bank_path": "data/questions/manobrabilidade.json",
+    "canonical_bank_blob_sha": "7d91a960b5901e1595e723d0382ddd3693616a62",
+    "canonical_record_count": 4089,
+    "bibliography_path": "data/study/bibliography.js",
+    "bibliography_sha": "e5ab2901f77987859aa4148b8b08189a508e7472",
+    "catalog_path": "reports/bibliography-catalog.json",
+    "catalog_sha": "2ac17757ee52cc2c9b36156f2b07f9692c5d3744"
+  },
+  "audit_branch": {
+    "name": "audit/manobrabilidade-man1098-lote212-20261206",
+    "head": "09625993dcd3940fb9d1537d810403f78745c51d",
+    "ahead_by": 29,
+    "behind_by": 0,
+    "comparison": "GitHub compare main...branch; merge base equals main"
+  },
+  "reviewed": {
+    "individually_recorded": "MAN-1098 through MAN-1105",
+    "latest": "MAN-1105",
+    "latest_restoration_path": "data/question-restorations/manobrabilidade-fontes-lote-220.json",
+    "latest_restoration_blob_sha": "eba6dc2fcbf314770500eda497465a661abbe797",
+    "latest_restoration_state": "present on audit branch; absent on main",
+    "source": "IMO MSC.1/Circ.1228 Annex §§3.1.1 and 4.2.1; Figure 2 PDF page 7",
+    "remaining_limitation": "Figure 2 could not be located as a standalone PDF in Library PDF listing; visual verification remains open. MAN-1105 not runtime-homologated."
+  },
+  "library_checkpoint": {
+    "latest_prefix_checkpoint": "No file with requested PSCPP_Auditoria_Banco_a_Banco prefix found in /PSCPP_Auditoria/Checkpoints",
+    "latest_relevant_library_material": "PSCPP_BLOCO_137_SEGUNDA_PASSAGEM_BROACHING_ROLAMENTO_IMO_20261028_RELATORIO.txt",
+    "upload_status": "not saved in Library during this run; prior storage-limit errors remain unverified for this attempt"
+  },
+  "pull_requests": {
+    "pr_407": {
+      "state": "open",
+      "draft": true,
+      "merged": false,
+      "head": "09625993dcd3940fb9d1537d810403f78745c51d",
+      "scope": "MAN-1098–MAN-1105",
+      "merge_blockers": [
+        "CI failure",
+        "runtime and filter verification pending",
+        "Vercel/Cloudflare check reconciliation pending"
+      ]
+    },
+    "pr_406": "open draft; overlaps lib/question-restorations.js; integration sequence must be reconciled",
+    "pr_402": "must be reconciled before final integration"
+  },
+  "tests": {
+    "ci_run": 47802736540,
+    "ci": "failure",
+    "full_question_bank_audit_run": 47802736141,
+    "full_question_bank_audit": "success",
+    "audit_main_question_banks_run": 47802735906,
+    "audit_main_question_banks": "success",
+    "ci_failure": "test:notebook-complete-stems; ANV-0006 options hash mismatch (found 6851ac73729f9fba2729b6a493534e40acdc19a5f83ef9408943a46460cc811f; expected 14b37be7dffcce990bed8f600c47de482e012ee7eb0e7d510d4a068326940454)",
+    "runtime_filters_build_http_smoke": "not completed because CI stopped before later gates",
+    "baseline_comparison": "not conclusively re-run in this turn"
+  },
+  "deployment": {
+    "vercel_preview": {
+      "deployment_id": "dpl_2WM65oF5jEjRm3R8Gk5PPjvtxXgB",
+      "sha": "09625993dcd3940fb9d1537d810403f78745c51d",
+      "state": "READY"
+    },
+    "github_combined_status": "pending",
+    "cloudflare_pr_comment": "deployment failed for SHA 09625993",
+    "production": "not verified for branch SHA; do not claim production integration"
+  },
+  "changes_this_run": {
+    "code_changes": 0,
+    "question_corrections": 0,
+    "merges": 0,
+    "user_data_changes": 0,
+    "quarantined_questions_reactivated": 0,
+    "reason": "Existing MAN-1105 source figure verification and CI/deployment blockers take priority; next independent item not started without its primary source."
+  },
+  "next_actions": [
+    "Obtain and visually inspect the IMO MSC.1/Circ.1228 PDF Figure 2 and finish MAN-1105 validation.",
+    "Investigate ANV-0006 CI failure and run equivalent baseline test on current main.",
+    "Resolve Cloudflare failed deployment and GitHub pending status for SHA 09625993.",
+    "Run caderno runtime, filters, build and HTTP smoke after CI gate is addressed.",
+    "Reconcile PRs #402, #406 and #407 before merge.",
+    "Continue Manobrabilidade with MAN-1106 only after source and serving path are available."
+  ]
+}

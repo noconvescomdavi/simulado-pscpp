@@ -1,0 +1,102 @@
+{
+  "schema_version": "1.0.0",
+  "batch": 224,
+  "subject": "manobrabilidade",
+  "status": "primary-source-verified-editorial-reconstruction-runtime-pending",
+  "questions": [
+    {
+      "id": "MAN-1108",
+      "subject": "Manobrabilidade do Navio",
+      "module": "6. Mar adverso e informações de manobra a bordo",
+      "topic_code": "6.54",
+      "topic": "Estado do mar",
+      "difficulty": "Difícil",
+      "style": "Aplicada",
+      "question": "Segundo a IMO MSC.1/Circ.1228, Anexo §§1.1–1.2, por que um mesmo estado do mar pode produzir respostas perigosas diferentes em dois navios?",
+      "options": [
+        {
+          "key": "A",
+          "text": "Porque a circular considera ondas geradas pelo vento perigosas somente para navios sem propulsão, independentemente das características de estabilidade."
+        },
+        {
+          "key": "B",
+          "text": "Porque a probabilidade de resposta perigosa depende exclusivamente da altura significativa da onda, sendo igual para navios de mesmo comprimento."
+        },
+        {
+          "key": "C",
+          "text": "Porque a sensibilidade depende dos parâmetros reais de estabilidade, da geometria do casco, do porte e da velocidade do navio; assim, a vulnerabilidade e a probabilidade de respostas perigosas podem variar entre navios no mesmo estado do mar."
+        },
+        {
+          "key": "D",
+          "text": "Porque a circular estabelece que qualquer navio que cumpra o IS Code fica imune a emborcamento e movimentos severos em ondas induzidas pelo vento."
+        },
+        {
+          "key": "E",
+          "text": "Porque o período de onda, isoladamente, determina a resposta do navio, sem influência da estabilidade, da geometria do casco ou da velocidade."
+        }
+      ],
+      "correct_answer": "C",
+      "explanation": "O Anexo §1.1 inclui ondas induzidas pelo vento e marulho intenso na definição de condições meteorológicas adversas e adverte que certas combinações de comprimento e altura de onda, sob determinadas condições operacionais, podem gerar situações perigosas mesmo para navios que cumprem o IS Code. O §1.2 informa que a sensibilidade aos fenômenos perigosos depende dos parâmetros reais de estabilidade, da geometria do casco, do porte e da velocidade. Por isso, a vulnerabilidade e a probabilidade de respostas perigosas em um mesmo estado do mar podem diferir de navio para navio. A alternativa C reúne esses fatores sem transformar o cumprimento do IS Code em garantia absoluta de segurança.",
+      "source": {
+        "author": "INTERNATIONAL MARITIME ORGANIZATION",
+        "title": "Revised Guidance to the Master for Avoiding Dangerous Situations in Adverse Weather and Sea Conditions",
+        "edition": "MSC.1/Circ.1228, 11 January 2007",
+        "locator": "Annex §§1.1–1.2, printed Annex p.1 (PDF p.3)"
+      },
+      "tags": [
+        "Mar adverso e informações de manobra a bordo",
+        "Estado do mar",
+        "estado do mar",
+        "manobrabilidade",
+        "msc1228",
+        "msc1228::s1",
+        "estado-do-mar"
+      ],
+      "taxonomy": {
+        "subject_id": "I",
+        "subject_slug": "manobrabilidade",
+        "bibliography_id": "msc1228",
+        "chapter_id": "msc1228::s1",
+        "topic_id": "I-msc1228-s1-6-54-estado-do-mar",
+        "subtopic_id": null
+      },
+      "tracking": {
+        "subject_slug": "manobrabilidade",
+        "work": {
+          "id": "msc1228",
+          "title": "IMO MSC.1/Circ.1228 — Revised Guidance in Adverse Weather",
+          "author": "INTERNATIONAL MARITIME ORGANIZATION"
+        },
+        "chapter": {
+          "id": "msc1228::s1",
+          "number": "s1",
+          "title": "1. General",
+          "label": "1. General"
+        },
+        "section": "Annex §§1.1–1.2",
+        "module": "6. Mar adverso e informações de manobra a bordo",
+        "topic": {
+          "id": "I-msc1228-s1-6-54-estado-do-mar",
+          "title": "Estado do mar"
+        }
+      },
+      "provenance": {
+        "method": "individual-primary-source-audit",
+        "evidence": "Leitura direta da circular IMO MSC.1/Circ.1228, Anexo §1.1–1.2, página impressa 1 do Anexo / PDF p.3. §1.1 inclui wind-induced waves e heavy swell e informa que combinações de comprimento e altura de onda podem produzir situações perigosas em certas condições operacionais, inclusive em navios conformes ao IS Code. §1.2 enumera parâmetros reais de estabilidade, geometria do casco, porte e velocidade como fatores da sensibilidade; a vulnerabilidade e a probabilidade de ocorrência em determinado estado do mar podem diferir entre navios.",
+        "catalog_mapping": "Bibliografia vigente data/study/bibliography.js: msc1228; reports/bibliography-catalog.json: msc1228 → s1 (1. General).",
+        "primary_source_library": "Livro 10 - REVISED GUIDANCE TO THE MASTER FOR AVOIDING DANGEROUS.pdf",
+        "printed_pages": [
+          1
+        ],
+        "pdf_pages": [
+          3
+        ],
+        "checked_sections": [
+          "Annex §1.1",
+          "Annex §1.2"
+        ],
+        "note": "O texto anterior usava uma paráfrase ampla sobre forças e resposta de rumo sem localizador preciso. A reconstrução limita a cobrança aos fatores explicitamente enumerados pela fonte."
+      }
+    }
+  ]
+}

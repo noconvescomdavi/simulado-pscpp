@@ -1,0 +1,106 @@
+{
+  "schema_version": "1.0.0",
+  "batch": 215,
+  "subject": "manobrabilidade",
+  "status": "primary-source-verified-editorial-reconstruction-runtime-pending",
+  "questions": [
+    {
+      "id": "MAN-1100",
+      "subject": "Manobrabilidade do Navio",
+      "module": "5. Efeitos ambientais, águas rasas e interações",
+      "topic_code": "5.46",
+      "topic": "Folga sob a quilha",
+      "difficulty": "Difícil",
+      "style": "Aplicada",
+      "question": "Segundo Lewis, §13.5, qual interpretação relaciona corretamente o squat à necessidade de folga sob a quilha durante a navegação em canal?",
+      "options": [
+        {
+          "key": "A",
+          "text": "O squat corresponde apenas ao aumento estático do calado causado pelo embarque de carga, sem relação com a velocidade ou a profundidade."
+        },
+        {
+          "key": "B",
+          "text": "O squat é somente o deslocamento lateral do navio provocado pela proximidade de uma margem."
+        },
+        {
+          "key": "C",
+          "text": "A folga sob a quilha deixa de ser relevante quando o navio opera em velocidade subcrítica, pois não ocorre afundamento dinâmico."
+        },
+        {
+          "key": "D",
+          "text": "A velocidade admissível em canal pode ser definida independentemente do afundamento e do trim produzidos pelo movimento do navio."
+        },
+        {
+          "key": "E",
+          "text": "O squat é o movimento resultante do afundamento e da rotação longitudinal do navio; por isso, deve haver folga suficiente sob a quilha, e a velocidade no canal pode precisar ser limitada para evitar contato com o fundo."
+        }
+      ],
+      "correct_answer": "E",
+      "explanation": "Lewis define sinkage como o deslocamento vertical descendente do centro de gravidade e trim positivo como a rotação longitudinal com a proa para cima. O squat é o movimento resultante da combinação entre sinkage e rotação de proa. A mesma seção identifica a folga suficiente em relação ao fundo como requisito crucial para a operação em canal e apresenta limites de velocidade calculados para manter o navio afastado do fundo. Portanto, a alternativa E reúne a definição física e sua consequência operacional. A alternativa C é incorreta: Lewis descreve sinkage descendente dominante em velocidades subcríticas (Fn < 1), de modo que não se pode presumir ausência de afundamento dinâmico.",
+      "source": {
+        "author": "LEWIS, Edward V.",
+        "title": "Principles of Naval Architecture, Volume III",
+        "edition": "Second Revision; exemplar PDF da Biblioteca identificado como 1988 (edital PSCPP: Volume III, 3ª edição, 1988/1989; metadado editorial ainda requer reconciliação)",
+        "locator": "Chapter IX — Section 13: Vessel Waterway Interactions, §13.5 Sinkage and Trim, pp. 290–291 impressas (PDF pp. 299–300)"
+      },
+      "tags": [
+        "Efeitos ambientais, águas rasas e interações",
+        "Folga sob a quilha",
+        "folga sob a quilha",
+        "squat",
+        "manobrabilidade",
+        "pna-v3",
+        "pna-v3::ch9-s13",
+        "folga-sob-a-quilha"
+      ],
+      "taxonomy": {
+        "subject_id": "I",
+        "subject_slug": "manobrabilidade",
+        "bibliography_id": "pna-v3",
+        "chapter_id": "pna-v3::ch9-s13",
+        "topic_id": "I-pna-v3-ch9-s13-5-46-folga-sob-a-quilha",
+        "subtopic_id": null
+      },
+      "tracking": {
+        "subject_slug": "manobrabilidade",
+        "work": {
+          "id": "pna-v3",
+          "title": "LEWIS — Principles of Naval Architecture, Volume III",
+          "author": "LEWIS, Edward V."
+        },
+        "chapter": {
+          "id": "pna-v3::ch9-s13",
+          "number": "ch9-s13",
+          "title": "Chapter IX — Section 13: Vessel Waterway Interactions",
+          "label": "Chapter IX — Section 13: Vessel Waterway Interactions"
+        },
+        "section": "Chapter IX — Section 13, §13.5 Sinkage and Trim, pp. 290–291",
+        "module": "5. Efeitos ambientais, águas rasas e interações",
+        "topic": {
+          "id": "I-pna-v3-ch9-s13-5-46-folga-sob-a-quilha",
+          "title": "Folga sob a quilha"
+        }
+      },
+      "provenance": {
+        "method": "individual-source-audit",
+        "evidence": "Leitura direta do PDF da Biblioteca: Lewis, Principles of Naval Architecture, Volume III, Second Revision, §13.5 Sinkage and Trim, página impressa 290 (PDF p.299) e continuação na página impressa 291 (PDF p.300). A §13.5 define sinkage como deslocamento vertical descendente do centro de gravidade e squat como movimento resultante do sinkage e da rotação de proa. O texto afirma que folga suficiente em relação ao fundo é requisito crucial para operar em canal e apresenta limites de velocidade em canais baseados em squat. Também informa que, em regime subcrítico (Fn < 1), o sinkage descendente é dominante.",
+        "catalog_mapping": "pna-v3 → Chapter IX, Section 13 — Vessel Waterway Interactions; catálogo ch9-s13. A seção 13.5 está dentro do intervalo bibliográfico catalogado.",
+        "primary_source_library_file": "Lewis E.V. Principles of Naval Architecture Second Revision. Volume III, 1988.pdf",
+        "printed_pages": [
+          290,
+          291
+        ],
+        "pdf_pages": [
+          299,
+          300
+        ],
+        "checked_sections": [
+          "Chapter IX",
+          "Section 13",
+          "§13.5 Sinkage and Trim"
+        ],
+        "note": "A referência anterior a nove seções foi substituída pelo localizador específico que sustenta a definição de squat e a necessidade operacional de bottom clearance. O metadado de edição permanece sinalizado para reconciliação com o edital."
+      }
+    }
+  ]
+}

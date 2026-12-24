@@ -1,0 +1,79 @@
+{
+  "title": "PSCPP_Auditoria_Banco_a_Banco — Manobrabilidade — Reconciliação turno 11",
+  "date": "2026-12-07",
+  "scope": "Somente Manobrabilidade; nenhum novo item foi revisado nesta rodada porque a reconciliação encontrou divergência documental e CI bloqueante.",
+  "main": {
+    "sha": "b3db0c3ddda46c7deb87ae239a0ef33f848c8341",
+    "canonical_path": "data/questions/manobrabilidade.json",
+    "canonical_blob_sha": "7d91a960b5901e1595e723d0382ddd3693616a62",
+    "canonical_records": 4089,
+    "canonical_unchanged": true
+  },
+  "branch": {
+    "name": "audit/manobrabilidade-man1098-lote212-20261206",
+    "head": "798e4324e1a0f955d118962040234ffdc404d598",
+    "ahead": 24,
+    "behind": 0,
+    "loader_blob_sha": "bad608e05368281790b455475910a3bd5c4af511"
+  },
+  "latest_checkpoint": {
+    "path": "reports/audits/PSCPP_Auditoria_Banco_a_Banco_2026-12-07_Manobrabilidade_Lote219.json",
+    "head_recorded": "1041acadc70d29c519e5a8bcfa354d21359a346a",
+    "reviewed_id": "MAN-1104",
+    "source": "IMO MSC.1/Circ.1228 Annex §3.3.1.2 p.4; cross-check §§3.2, 3.3.1.1, 3.3.2 and 4.2.3.2",
+    "status": "primary-source-verified; runtime pending"
+  },
+  "reconciliation": {
+    "branch_loader_imports_lots": [
+      212,
+      213,
+      215,
+      216,
+      217,
+      218,
+      219
+    ],
+    "branch_loader_applies_lot219": "auditedContentEdits.manobrabilidade Map",
+    "pr407": {
+      "state": "open",
+      "draft": true,
+      "head": "798e4324e1a0f955d118962040234ffdc404d598",
+      "ahead": 24,
+      "behind": 0,
+      "body_lists_through_lot": 218,
+      "review_submissions": 0,
+      "review_threads": 0
+    },
+    "discrepancy": "PR #407 description still documents only through lote 218 and says runtime pending; branch contains lote 219. Its metadata reports merge_commit_sha a879a5... while merged=false; do not interpret this field as a merge.",
+    "library": "files.list recursive and files.search for prefix returned no matching checkpoint in Library. GitHub checkpoint is available; Library copy not confirmed."
+  },
+  "tests": {
+    "run_47772974258": "Full Question Bank Audit SUCCESS",
+    "run_47772974268": "Audit Main Question Banks SUCCESS",
+    "run_47772974261": "CI FAILURE",
+    "failed_job": "validate",
+    "failed_step": "Complete assertion stems and shared component regression",
+    "later_steps": "skipped",
+    "baseline_comparison": "Not established in this run. fetch_commit_workflow_runs for main SHA returned no runs; previous assertion that ANV-0006 failure was reproduced on main is not independently confirmed by this run.",
+    "runtime_filters_build_http": "not executed due CI failure"
+  },
+  "deployments": {
+    "preview": {
+      "id": "dpl_tpkqgjidxDoRKQrKHy1sXcTZCzAb",
+      "sha": "798e4324e1a0f955d118962040234ffdc404d598",
+      "state": "READY",
+      "checksConclusion": "not available in deployment listing; commit combined status reports Vercel pending"
+    },
+    "production": {
+      "sha": "b3db0c3ddda46c7deb87ae239a0ef33f848c8341",
+      "state": "READY",
+      "corrections_published": false
+    }
+  },
+  "reviewed_ids": {
+    "MAN-1104": "individual source comparison and restoration recorded in lot 219; not runtime-homologated",
+    "MAN-1098–MAN-1103": "recorded in previous lots; runtime-homologation pending",
+    "MAN-1094–MAN-1097": "reconciliation pending"
+  },
+  "next": "Keep Manobrabilidade active. Inspect CI failure details and compare the exact failing test against a fresh main workflow run; update PR #407 description to include lot 219 only after verifying full test state; then runtime/filter/build/HTTP smoke. Reconcile MAN-1094–1097 before starting MAN-1105. Do not start Navegação until Manobrabilidade is complete."
+}

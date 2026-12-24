@@ -1,0 +1,94 @@
+{
+  "checkpoint": "PSCPP_Auditoria_Banco_a_Banco_2026-12-07_Manobrabilidade_Turno15",
+  "date": "2026-12-07",
+  "bank": "Manobrabilidade",
+  "main": {
+    "sha": "b3db0c3ddda46c7deb87ae239a0ef33f848c8341",
+    "canonical_path": "data/questions/manobrabilidade.json",
+    "canonical_blob_sha": "7d91a960b5901e1595e723d0382ddd3693616a62",
+    "records": 4089,
+    "restoration_loader_path": "lib/question-restorations.js",
+    "main_loader_blob_sha": "a337a1ae264aec158c7e7926e7f331070b40e4a4",
+    "bibliography_path": "data/study/bibliography.js",
+    "bibliography_blob_sha": "e5ab2901f77987859aa4148b8b08189a508e7472",
+    "catalog_path": "reports/bibliography-catalog.json",
+    "catalog_blob_sha": "2ac17757ee52cc2c9b36156f2b07f9692c5d3744"
+  },
+  "branch": {
+    "name": "audit/manobrabilidade-man1098-lote212-20261206",
+    "head": "92ab911d224009d63bdf5606b7404627194f924c",
+    "ahead": 37,
+    "behind": 0,
+    "merge_base": "b3db0c3ddda46c7deb87ae239a0ef33f848c8341",
+    "loader_blob_sha": "63df636c128e3cf4b3780ae6aff42f675b37afaf"
+  },
+  "reconciliation": {
+    "prior_checkpoint": "PSCPP_Auditoria_Banco_a_Banco_2026-12-07_Manobrabilidade_Turno14",
+    "prior_checkpoint_github_blob_sha": "b719c4dfedd5445a70ea3d4931869cd5c480e624",
+    "prior_claimed_branch_head": "b39667a02113946d25c75022f0556fd754475e15",
+    "verified_deployment_for_prior_head": "dpl_FJPEscrPJWpCLD7oXXeZtwiwZ1uD READY; preview only, not production",
+    "library_checkpoint_search": "No matching PSCPP_Auditoria_Banco_a_Banco checkpoint found in /PSCPP_Auditoria/Checkpoints; latest Library listing returned older PSCPP_BLOCO_195 artifacts"
+  },
+  "reviewed": {
+    "MAN_1095": "In batch221; Lewis PNA III §§13.1–13.2, printed pp.279–281; editorial correction in branch, runtime pending",
+    "MAN_1096": "In batch221; Lewis PNA III §13.5, printed p.290; editorial correction in branch, runtime pending",
+    "MAN_1097": "In batch221; Lewis PNA III §13.3, printed p.283; editorial correction in branch, runtime pending",
+    "MAN_1105": "IMO MSC.1/Circ.1228 §4.2.1 and Figure 2 claimed visually inspected in prior checkpoint; not re-inspected in this turn",
+    "MAN_1106": "Current canonical record cited MSC.1/Circ.1228 Sections 1,3,4.2, which does not match subject. Rebuilt in batch222 against IMO Resolution A.601(15), Annex §1.2; enumerates pilot card, wheelhouse poster, manoeuvring booklet. Gabarito A preserved. Primary PDF text extracted from Library; visual page inspection and runtime pending.",
+    "MAN_1094": "Pending source mismatch: claim about relative water/ship motion located at PNA III §2.4 outside current authorized bibliographic locator; no change."
+  },
+  "batch222": {
+    "path": "data/question-restorations/manobrabilidade-fontes-lote-222.json",
+    "commit": "8b89d444ef57468b01668f291071f81bb7ac3bbc",
+    "loader_commit": "3f9e9e22df91a0e93b432bc80cd8f8ab5618333b",
+    "id": "MAN-1106",
+    "answer": "A",
+    "catalog_mapping": "a601 → s1; catalogue label 1. Manoeuvring information"
+  },
+  "loader_validation": "Verified branch loader imports batch222 and includes its questions in auditedContentEdits.manobrabilidade; main loader does not include batches 221 or 222. Canonical source file untouched.",
+  "tests": {
+    "current_head_runs": {
+      "CI": "47833966899 IN_PROGRESS",
+      "Audit Main Question Banks": "47833966824 SUCCESS",
+      "Full Question Bank Audit": "47833966844 SUCCESS"
+    },
+    "previous_checkpoint_runs": "Full Question Bank Audit 47822686440 SUCCESS; Audit Main Question Banks 47822686331 SUCCESS; CI 47822686211 FAILURE",
+    "previous_ci_failure": "test:notebook-complete-stems / ANV-0006; no equivalent main baseline workflow confirmed",
+    "runtime_filters_build_smoke": "Not yet independently confirmed"
+  },
+  "pr": {
+    "number": 407,
+    "state": "OPEN",
+    "draft": true,
+    "merged": false,
+    "head_branch": "audit/manobrabilidade-man1098-lote212-20261206",
+    "other_related_prs": [
+      402,
+      406
+    ],
+    "reviews": 0,
+    "review_threads": 0,
+    "head_sha": "92ab911d224009d63bdf5606b7404627194f924c"
+  },
+  "deployment": {
+    "latest_commit": "92ab911d224009d63bdf5606b7404627194f924c",
+    "deployment_id": "dpl_6NVJ3vDeqUBsp344EKghXHUC27YA",
+    "state": "BUILDING",
+    "prior_checkpoint_preview": {
+      "sha": "b39667a02113946d25c75022f0556fd754475e15",
+      "deployment_id": "dpl_FJPEscrPJWpCLD7oXXeZtwiwZ1uD",
+      "state": "READY"
+    },
+    "production": "No new production deployment verified; main SHA b3db0c3 remains only confirmed published version"
+  },
+  "library_copy": "Not saved in Library; prior attempts reported library_storage_limit_exceeded; no matching prefix checkpoint in requested folder",
+  "preservation": {
+    "canonical_bank_changed": false,
+    "user_data_changed": false,
+    "history_changed": false,
+    "activity_states_changed": false,
+    "separate_simulado_changed": false,
+    "quarantine_reactivated": 0
+  },
+  "next": "Await CI 47833966899 and Vercel dpl_6NVJ3vDeqUBsp344EKghXHUC27YA; inspect A.601(15) Annex page visually; validate runtime/filter/catalog MAN-1095–1106; resolve MAN-1094; reconcile PRs #402/#406/#407; no merge before all gates. Next individual ID MAN-1107 after gates."
+}

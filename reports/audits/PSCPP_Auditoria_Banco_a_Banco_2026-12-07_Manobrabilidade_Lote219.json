@@ -1,0 +1,68 @@
+{
+  "title": "PSCPP_Auditoria_Banco_a_Banco — Manobrabilidade — Lote 219",
+  "date": "2026-12-07",
+  "main_sha": "b3db0c3ddda46c7deb87ae239a0ef33f848c8341",
+  "branch": "audit/manobrabilidade-man1098-lote212-20261206",
+  "branch_head_after_lote219": "1041acadc70d29c519e5a8bcfa354d21359a346a",
+  "canonical": {
+    "path": "data/questions/manobrabilidade.json",
+    "blob_sha": "7d91a960b5901e1595e723d0382ddd3693616a62",
+    "records": 4089,
+    "modified": false
+  },
+  "bibliography": {
+    "path": "data/study/bibliography.js",
+    "blob_sha": "e5ab2901f77987859aa4148b8b08189a508e7472"
+  },
+  "catalog": {
+    "path": "reports/bibliography-catalog.json",
+    "blob_sha": "2ac17757ee52cc2c9b36156f2b07f9692c5d3744",
+    "mapping": "msc1228 → s3"
+  },
+  "reviewed_id": "MAN-1104",
+  "evidence": {
+    "source": "IMO MSC.1/Circ.1228, 11 January 2007",
+    "url": "https://wwwcdn.imo.org/localresources/en/OurWork/Safety/Documents/Stability/MSC.1-CIRC.1228.pdf",
+    "locators": [
+      "Annex §3.3.1.2 p.4",
+      "Annex §3.3.1.1 p.4",
+      "Annex §3.2 p.3",
+      "Annex §3.3.2 p.4",
+      "Annex §4.2.3.2 p.6"
+    ]
+  },
+  "review": {
+    "original_answer": "D",
+    "retained_answer": "D",
+    "defect": "Enunciado artificial sobre planejamento de manobra portuária, inadequado a rolamento paramétrico em ondas; alternativas e justificativa genéricas não distinguiam razão 1:1 de 1:0.5.",
+    "correction": "Enunciado e cinco alternativas reconstruídos. D define TE aproximadamente igual a 0,5 TR, com dois mínimos de estabilidade por período de rolamento; distratores distinguem razão 1:1, rolamento síncrono e contribuição de arfagem/imersão.",
+    "technical_status": "fonte primária confrontada individualmente; restauração integrada ao loader; runtime/filtros/build/HTTP ainda não executados"
+  },
+  "implementation": [
+    {
+      "path": "data/question-restorations/manobrabilidade-fontes-lote-219.json",
+      "commit": "c74d0322a9f5d0370be2d34df1d0594294e25514"
+    },
+    {
+      "path": "lib/question-restorations.js",
+      "commit": "1041acadc70d29c519e5a8bcfa354d21359a346a"
+    }
+  ],
+  "tests": {
+    "structural": "objeto MAN-1104 único no lote; cinco opções A–E; gabarito D presente; fonte e localizadores específicos; import e mapa do loader atualizados",
+    "runtime_filters": "não executados",
+    "build_http_smoke": "não executados",
+    "ci": "não há execução confirmada para o SHA 1041acadc70d29c519e5a8bcfa354d21359a346a"
+  },
+  "pr": {
+    "previous_claimed_407": "não localizado; busca GitHub não encontrou PR #407. Os registros #203 e #204 são issues de triagem, não PRs.",
+    "new_pr": "a criar em draft para branch de auditoria"
+  },
+  "deployment": {
+    "preview": "não consultado para novo SHA",
+    "production_sha": "b3db0c3ddda46c7deb87ae239a0ef33f848c8341",
+    "corrections_published": false
+  },
+  "previous_batches": "212, 213, 215, 216, 217 e 218 permanecem na branch; MAN-1094–1097 seguem pendentes de reconciliação; MAN-1098–1103 runtime pendente.",
+  "next_batch": "Continuar Manobrabilidade; homologar MAN-1098–1104 no runtime e filtros, reconciliar MAN-1094–1097 com issues #203/#204 e PRs reais, depois avançar sequencialmente para MAN-1105."
+}
