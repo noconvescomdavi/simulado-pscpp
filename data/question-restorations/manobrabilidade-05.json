@@ -831,36 +831,36 @@
       "topic": "Diâmetro tático",
       "difficulty": "Difícil",
       "style": "Situacional",
-      "question": "Durante uma avaliação técnica relacionada a Diâmetro tático, qual observação é consistente com a teoria? Considere a situação sem efeitos extraordinários não mencionados.",
+      "question": "Segundo a Resolução IMO MSC.137(76), Annex 6, §4.2.4, qual grandeza corresponde ao diâmetro tático na manobra de giro?",
       "options": [
         {
           "key": "A",
-          "text": "É o diâmetro físico do leme."
+          "text": "A distância longitudinal percorrida pelo ponto médio do navio, na direção do rumo original, até a alteração de 90° do rumo (avanço)."
         },
         {
           "key": "B",
-          "text": "O diâmetro tático é uma medida transversal da curva de giro definida em relação à trajetória e ao rumo inicial."
+          "text": "A distância percorrida pelo ponto médio do navio, medida perpendicularmente ao rumo original, desde a ordem de leme até a alteração de 180° do rumo."
         },
         {
           "key": "C",
-          "text": "É uma medida vertical do navio."
+          "text": "A distância transversal percorrida pelo ponto médio do navio até a alteração de 90° do rumo (transfer)."
         },
         {
           "key": "D",
-          "text": "É a distância de parada em máquinas a ré."
+          "text": "A distância ao longo da trajetória do ponto médio do navio desde a ordem de máquina a ré total até a parada na água (track reach)."
         },
         {
           "key": "E",
-          "text": "Não se relaciona ao ensaio de giro."
+          "text": "A distância longitudinal percorrida pelo ponto médio do navio até a alteração de 180° do rumo, medida paralelamente ao rumo original."
         }
       ],
       "correct_answer": "B",
-      "explanation": "A alternativa correta expressa a relação técnica indicada pela fonte para Diâmetro tático. O diâmetro tático é uma medida transversal da curva de giro definida em relação à trajetória e ao rumo inicial.",
+      "explanation": "O diâmetro tático é a distância do ponto médio do navio, desde a posição da ordem de leme até a mudança de rumo de 180°, medida perpendicularmente ao rumo original. Não se confunde com o avanço (projeção longitudinal até 90°), com o transfer (projeção transversal até 90°) nem com o track reach do ensaio de parada a ré total. Assim, somente B reproduz a definição de §4.2.4.",
       "source": {
         "author": "INTERNATIONAL MARITIME ORGANIZATION (IMO)",
         "title": "Standards for Ship Manoeuvrability",
         "edition": "Resolution MSC.137(76), 2002",
-        "locator": "Annex 6 — Standards for Ship Manoeuvrability, sections 4-6"
+        "locator": "Annex 6, §4.2.4 — definição de tactical diameter (MSC 76/23/Add.1, Annex 6, p. 3)."
       },
       "tags": [
         "diâmetro tático",
@@ -903,6 +903,12 @@
           "baseline_commit": "0c35bf949bc40d0b00ecc8806b64d8d13f9824c3",
           "reason": "restored-before-legacy-generators"
         }
+      },
+      "technical_audit": {
+        "baseline_commit": "b3db0c3ddda46c7deb87ae239a0ef33f848c8341",
+        "reason": "individual-primary-source-review-MAN-964",
+        "reviewed_on": "2026-12-09",
+        "evidence": "IMO Resolution MSC.137(76), Annex 6, §4.2.4; USCG-hosted official PDF, Annex 6 page 3, lines 77-78."
       }
     },
     {
