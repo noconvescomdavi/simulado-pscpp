@@ -1,0 +1,760 @@
+{
+  "audit": {
+    "batch": "Manobrabilidade lote 197 — revisão independente MAN-1624–1627",
+    "audit_id": "PSCPP-MAN-197-R1",
+    "reviewed_on": "2026-12-08",
+    "baseline_main_sha": "b3db0c3ddda46c7deb87ae239a0ef33f848c8341",
+    "canonical_bank_path": "data/questions/manobrabilidade.json",
+    "canonical_bank_blob_sha": "7d91a960b5901e1595e723d0382ddd3693616a62",
+    "restoration_loader_path": "lib/question-restorations.js",
+    "records": [
+      {
+        "id": "MAN-1624",
+        "answer": "D",
+        "result": "reconstrução editorial e cotejo direto da definição normativa",
+        "source_locator": "Annex 6, §4.2.3 — Advance"
+      },
+      {
+        "id": "MAN-1625",
+        "answer": "E",
+        "result": "reconstrução editorial e cotejo direto da definição normativa",
+        "source_locator": "Annex 6, §4.2.4 — Tactical diameter"
+      },
+      {
+        "id": "MAN-1626",
+        "answer": "A",
+        "result": "reconstrução editorial e cotejo direto da definição normativa",
+        "source_locator": "Annex 6, §4.2.5 — Zig-zag test"
+      },
+      {
+        "id": "MAN-1627",
+        "answer": "B",
+        "result": "reconstrução editorial e cotejo direto da definição normativa",
+        "source_locator": "Annex 6, §4.2.7 — First overshoot angle"
+      }
+    ],
+    "pending": [
+      "MAN-1628: estabilidade direcional — MSC.137(76) remete ensaios alternativos às explanatory notes; cotejo com Lewis/MSC.1053 ainda necessário.",
+      "MAN-1629: curva espiral — MSC.137(76) §6.2 remete às explanatory notes; verificar MSC/Circ.1053 Appendix 4 antes de fixar resposta e localizador.",
+      "MAN-1630: questão combinada — revisar cada proposição e a unicidade da combinação, com locadores separados.",
+      "MAN-1631: movimento a ré — resolver a divergência entre edição/ano de Lewis e taxonomia do catálogo.",
+      "MAN-1632: revisão individual ainda não executada.",
+      "MAN-1633: reconciliar edição e paginação de Lewis Volume III antes de publicar.",
+      "Validação do loader, filtros e conteúdo servido; CI geral; falha Cloudflare Workers do PR #411; reconciliação de loader com PR #410."
+    ],
+    "next_lot": "MAN-1628–1633, sem avançar para outro banco."
+  },
+  "questions": [
+    {
+      "id": "MAN-1624",
+      "subject": "Manobrabilidade do Navio",
+      "module": "4. Controlabilidade e padrões de manobrabilidade",
+      "topic_code": "4.30",
+      "topic": "Avanço na curva de giro",
+      "difficulty": "Difícil",
+      "style": "Aplicada",
+      "question": "Durante uma prova de manobrabilidade, o navio inicia a curva de giro a partir de uma aproximação estabilizada. Segundo a definição de avanço da Resolução IMO MSC.137(76), qual deslocamento deve ser medido?",
+      "options": [
+        {
+          "key": "A",
+          "text": "A distância perpendicular ao rumo original entre a posição da ordem de leme e a posição em que o aproamento muda 180°."
+        },
+        {
+          "key": "B",
+          "text": "A distância percorrida ao longo da trajetória do ponto de meia-nau desde a ordem de toda a ré até a parada na água."
+        },
+        {
+          "key": "C",
+          "text": "O ângulo formado entre o eixo longitudinal do navio e a direção instantânea do leme."
+        },
+        {
+          "key": "D",
+          "text": "A distância percorrida pelo ponto de meia-nau na direção do rumo original, desde a ordem de leme até o aproamento mudar 90°."
+        },
+        {
+          "key": "E",
+          "text": "A distância percorrida pela proa, em qualquer direção, até o navio completar uma volta de 360°."
+        }
+      ],
+      "correct_answer": "D",
+      "explanation": "A alternativa D reproduz os elementos da definição de advance no Anexo 6, §4.2.3: ponto de meia-nau, direção do rumo original, início na ordem de leme e término quando o aproamento varia 90°. A não descreve o avanço: combina a direção perpendicular e a mudança de 180° próprias do diâmetro tático (§4.2.4). B descreve track reach no ensaio de parada com toda a ré (§4.2.10–4.2.11). C confunde deslocamento linear com ângulo de leme. E usa a proa como ponto de referência e uma volta completa, nenhum dos quais integra a definição.",
+      "source": {
+        "author": "INTERNATIONAL MARITIME ORGANIZATION (IMO)",
+        "title": "Resolution MSC.137(76) — Standards for Ship Manoeuvrability",
+        "edition": "Adopted 4 December 2002",
+        "locator": "Annex 6, §4.2.3 — Advance"
+      },
+      "tags": [
+        "Controlabilidade e padrões de manobrabilidade",
+        "Avanço na curva de giro",
+        "avanço na curva de giro",
+        "manobrabilidade",
+        "msc137",
+        "msc137::annex6",
+        "avanco-na-curva-de-giro"
+      ],
+      "taxonomy": {
+        "subject_id": "I",
+        "subject_slug": "manobrabilidade",
+        "bibliography_id": "msc137",
+        "chapter_id": "msc137::annex6",
+        "topic_id": "I-msc137-annex6-4-30-avanco-na-curva-de-giro",
+        "subtopic_id": null
+      },
+      "tracking": {
+        "subject_slug": "manobrabilidade",
+        "work": {
+          "id": "msc137",
+          "title": "IMO Resolution MSC.137(76) — Standards for Ship Manoeuvrability",
+          "author": "INTERNATIONAL MARITIME ORGANIZATION (IMO)"
+        },
+        "chapter": {
+          "id": "msc137::annex6",
+          "number": "annex6",
+          "title": "Annex 6 – Standards for Ship Manoeuvrability",
+          "label": "Annex 6 – Standards for Ship Manoeuvrability"
+        },
+        "section": "Annex 6 – Standards for Ship Manoeuvrability",
+        "module": "4. Controlabilidade e padrões de manobrabilidade",
+        "topic": {
+          "id": "I-msc137-annex6-4-30-avanco-na-curva-de-giro",
+          "title": "Avanço na curva de giro"
+        }
+      },
+      "provenance": {
+        "method": "individual-source-audit",
+        "audit_id": "PSCPP-MAN-197-R1",
+        "reviewed_on": "2026-12-08",
+        "source_audit": {
+          "result": "primary-definition-cotejo",
+          "fields_reviewed": [
+            "enunciado",
+            "alternativas",
+            "gabarito",
+            "justificativa",
+            "fonte",
+            "edição",
+            "seção",
+            "taxonomia",
+            "tracking"
+          ],
+          "primary_source_checked": true,
+          "primary_source_url": "https://navcen.uscg.gov/sites/default/files/pdf/marcomms/imo/msc_resolutions/Resolution%20MSC.137%2876%29.pdf",
+          "locator": "Annex 6, §4.2.3 — Advance"
+        }
+      },
+      "answer": "D"
+    },
+    {
+      "id": "MAN-1625",
+      "subject": "Manobrabilidade do Navio",
+      "module": "4. Controlabilidade e padrões de manobrabilidade",
+      "topic_code": "4.31",
+      "topic": "Diâmetro tático",
+      "difficulty": "Fácil",
+      "style": "Aplicada",
+      "question": "Em um ensaio de curva de giro, a equipe precisa distinguir o diâmetro tático do avanço. Conforme a Resolução IMO MSC.137(76), qual definição corresponde ao diâmetro tático?",
+      "options": [
+        {
+          "key": "A",
+          "text": "Deslocamento do ponto de meia-nau na direção do rumo original até o aproamento variar 90°."
+        },
+        {
+          "key": "B",
+          "text": "Distância ao longo da trajetória do ponto de meia-nau desde a ordem de toda a ré até a parada na água."
+        },
+        {
+          "key": "C",
+          "text": "Distância longitudinal entre a posição inicial e a posição de máxima taxa de guinada."
+        },
+        {
+          "key": "D",
+          "text": "Distância transversal percorrida pela proa até o aproamento variar 90°."
+        },
+        {
+          "key": "E",
+          "text": "Distância percorrida pelo ponto de meia-nau desde a ordem de leme até o aproamento variar 180°, medida perpendicularmente ao rumo original."
+        }
+      ],
+      "correct_answer": "E",
+      "explanation": "A alternativa E corresponde ao Anexo 6, §4.2.4: o ponto de referência é o de meia-nau, a medição começa na ordem de leme, termina com mudança de aproamento de 180° e é feita perpendicularmente ao rumo original. A descreve o avanço (§4.2.3). B é track reach (§4.2.11). C não é a definição normativa do diâmetro tático. D troca o ponto de referência e o ângulo final.",
+      "source": {
+        "author": "INTERNATIONAL MARITIME ORGANIZATION (IMO)",
+        "title": "Resolution MSC.137(76) — Standards for Ship Manoeuvrability",
+        "edition": "Adopted 4 December 2002",
+        "locator": "Annex 6, §4.2.4 — Tactical diameter"
+      },
+      "tags": [
+        "Controlabilidade e padrões de manobrabilidade",
+        "Diâmetro tático",
+        "diâmetro tático",
+        "manobrabilidade",
+        "msc137",
+        "msc137::annex6",
+        "diametro-tatico"
+      ],
+      "taxonomy": {
+        "subject_id": "I",
+        "subject_slug": "manobrabilidade",
+        "bibliography_id": "msc137",
+        "chapter_id": "msc137::annex6",
+        "topic_id": "I-msc137-annex6-4-31-diametro-tatico",
+        "subtopic_id": null
+      },
+      "tracking": {
+        "subject_slug": "manobrabilidade",
+        "work": {
+          "id": "msc137",
+          "title": "IMO Resolution MSC.137(76) — Standards for Ship Manoeuvrability",
+          "author": "INTERNATIONAL MARITIME ORGANIZATION (IMO)"
+        },
+        "chapter": {
+          "id": "msc137::annex6",
+          "number": "annex6",
+          "title": "Annex 6 – Standards for Ship Manoeuvrability",
+          "label": "Annex 6 – Standards for Ship Manoeuvrability"
+        },
+        "section": "Annex 6 – Standards for Ship Manoeuvrability",
+        "module": "4. Controlabilidade e padrões de manobrabilidade",
+        "topic": {
+          "id": "I-msc137-annex6-4-31-diametro-tatico",
+          "title": "Diâmetro tático"
+        }
+      },
+      "provenance": {
+        "method": "individual-source-audit",
+        "audit_id": "PSCPP-MAN-197-R1",
+        "reviewed_on": "2026-12-08",
+        "source_audit": {
+          "result": "primary-definition-cotejo",
+          "fields_reviewed": [
+            "enunciado",
+            "alternativas",
+            "gabarito",
+            "justificativa",
+            "fonte",
+            "edição",
+            "seção",
+            "taxonomia",
+            "tracking"
+          ],
+          "primary_source_checked": true,
+          "primary_source_url": "https://navcen.uscg.gov/sites/default/files/pdf/marcomms/imo/msc_resolutions/Resolution%20MSC.137%2876%29.pdf",
+          "locator": "Annex 6, §4.2.4 — Tactical diameter"
+        }
+      },
+      "answer": "E"
+    },
+    {
+      "id": "MAN-1626",
+      "subject": "Manobrabilidade do Navio",
+      "module": "4. Controlabilidade e padrões de manobrabilidade",
+      "topic_code": "4.32",
+      "topic": "Zigue-zague",
+      "difficulty": "Médio",
+      "style": "Aplicada",
+      "question": "Em um ensaio de zigue-zague, o leme é aplicado alternadamente para boreste e bombordo quando o navio alcança desvios de aproamento previamente definidos. Qual característica identifica o ensaio de zigue-zague na Resolução IMO MSC.137(76)?",
+      "options": [
+        {
+          "key": "A",
+          "text": "Aplicação alternada de uma quantidade conhecida de leme para cada bordo quando é atingido um desvio conhecido de aproamento em relação ao rumo original."
+        },
+        {
+          "key": "B",
+          "text": "Aplicação contínua de leme para um único bordo até o navio completar uma mudança de aproamento de 180°."
+        },
+        {
+          "key": "C",
+          "text": "Medição da distância percorrida depois da ordem de toda a ré até o navio parar na água."
+        },
+        {
+          "key": "D",
+          "text": "Manutenção do leme a zero durante toda a prova, com medição exclusiva da resistência ao avanço."
+        },
+        {
+          "key": "E",
+          "text": "Execução da prova com o navio fundeado, usando o giro do propulsor para produzir o desvio de aproamento."
+        }
+      ],
+      "correct_answer": "A",
+      "explanation": "A alternativa A corresponde à definição geral do zig-zag test no Anexo 6, §4.2.5: uma quantidade conhecida de leme é aplicada alternadamente para cada lado quando se alcança um desvio conhecido do aproamento em relação ao rumo original. B descreve uma guinada sustentada, não a alternância característica do zigue-zague. C é a finalidade do ensaio de parada e de track reach (§§4.2.10–4.2.11). D não descreve a aplicação alternada do leme. E não corresponde ao procedimento normativo, que é uma manobra de navio em movimento.",
+      "source": {
+        "author": "INTERNATIONAL MARITIME ORGANIZATION (IMO)",
+        "title": "Resolution MSC.137(76) — Standards for Ship Manoeuvrability",
+        "edition": "Adopted 4 December 2002",
+        "locator": "Annex 6, §4.2.5 — Zig-zag test"
+      },
+      "tags": [
+        "Controlabilidade e padrões de manobrabilidade",
+        "Zigue-zague",
+        "zigue-zague",
+        "manobrabilidade",
+        "msc137",
+        "msc137::annex6"
+      ],
+      "taxonomy": {
+        "subject_id": "I",
+        "subject_slug": "manobrabilidade",
+        "bibliography_id": "msc137",
+        "chapter_id": "msc137::annex6",
+        "topic_id": "I-msc137-annex6-4-32-zigue-zague",
+        "subtopic_id": null
+      },
+      "tracking": {
+        "subject_slug": "manobrabilidade",
+        "work": {
+          "id": "msc137",
+          "title": "IMO Resolution MSC.137(76) — Standards for Ship Manoeuvrability",
+          "author": "INTERNATIONAL MARITIME ORGANIZATION (IMO)"
+        },
+        "chapter": {
+          "id": "msc137::annex6",
+          "number": "annex6",
+          "title": "Annex 6 – Standards for Ship Manoeuvrability",
+          "label": "Annex 6 – Standards for Ship Manoeuvrability"
+        },
+        "section": "Annex 6 – Standards for Ship Manoeuvrability",
+        "module": "4. Controlabilidade e padrões de manobrabilidade",
+        "topic": {
+          "id": "I-msc137-annex6-4-32-zigue-zague",
+          "title": "Zigue-zague"
+        }
+      },
+      "provenance": {
+        "method": "individual-source-audit",
+        "audit_id": "PSCPP-MAN-197-R1",
+        "reviewed_on": "2026-12-08",
+        "source_audit": {
+          "result": "primary-definition-cotejo",
+          "fields_reviewed": [
+            "enunciado",
+            "alternativas",
+            "gabarito",
+            "justificativa",
+            "fonte",
+            "edição",
+            "seção",
+            "taxonomia",
+            "tracking"
+          ],
+          "primary_source_checked": true,
+          "primary_source_url": "https://navcen.uscg.gov/sites/default/files/pdf/marcomms/imo/msc_resolutions/Resolution%20MSC.137%2876%29.pdf",
+          "locator": "Annex 6, §4.2.5 — Zig-zag test"
+        }
+      },
+      "answer": "A"
+    },
+    {
+      "id": "MAN-1627",
+      "subject": "Manobrabilidade do Navio",
+      "module": "4. Controlabilidade e padrões de manobrabilidade",
+      "topic_code": "4.33",
+      "topic": "Primeiro sobressinal",
+      "difficulty": "Médio",
+      "style": "Aplicada",
+      "question": "No ensaio de zigue-zague 10°/10°, o primeiro ângulo de sobressinal é registrado após a segunda execução do leme. Qual grandeza a Resolução IMO MSC.137(76) define como primeiro ângulo de sobressinal?",
+      "options": [
+        {
+          "key": "A",
+          "text": "A diferença entre o ângulo de leme ordenado e o ângulo de banda máximo do navio."
+        },
+        {
+          "key": "B",
+          "text": "O desvio adicional de aproamento experimentado no ensaio de zigue-zague após a segunda execução do leme."
+        },
+        {
+          "key": "C",
+          "text": "O desvio adicional de aproamento experimentado após a terceira execução do leme, que corresponde ao segundo ângulo de sobressinal."
+        },
+        {
+          "key": "D",
+          "text": "A distância percorrida pelo ponto de meia-nau desde a ordem de leme até a mudança de aproamento de 90°."
+        },
+        {
+          "key": "E",
+          "text": "A distância ao longo da trajetória do ponto de meia-nau desde a ordem de toda a ré até a parada na água."
+        }
+      ],
+      "correct_answer": "B",
+      "explanation": "A alternativa B reproduz o Anexo 6, §4.2.7: o primeiro ângulo de sobressinal é o desvio adicional de aproamento experimentado no zigue-zague após a segunda execução. C descreve o segundo ângulo de sobressinal, definido no §4.2.8 após a terceira execução. A mistura ângulo de leme e banda, grandezas distintas. D é avanço (§4.2.3). E é track reach (§4.2.11).",
+      "source": {
+        "author": "INTERNATIONAL MARITIME ORGANIZATION (IMO)",
+        "title": "Resolution MSC.137(76) — Standards for Ship Manoeuvrability",
+        "edition": "Adopted 4 December 2002",
+        "locator": "Annex 6, §4.2.7 — First overshoot angle"
+      },
+      "tags": [
+        "Controlabilidade e padrões de manobrabilidade",
+        "Primeiro sobressinal",
+        "primeiro sobressinal",
+        "manobrabilidade",
+        "msc137",
+        "msc137::annex6",
+        "primeiro-sobressinal"
+      ],
+      "taxonomy": {
+        "subject_id": "I",
+        "subject_slug": "manobrabilidade",
+        "bibliography_id": "msc137",
+        "chapter_id": "msc137::annex6",
+        "topic_id": "I-msc137-annex6-4-33-primeiro-sobressinal",
+        "subtopic_id": null
+      },
+      "tracking": {
+        "subject_slug": "manobrabilidade",
+        "work": {
+          "id": "msc137",
+          "title": "IMO Resolution MSC.137(76) — Standards for Ship Manoeuvrability",
+          "author": "INTERNATIONAL MARITIME ORGANIZATION (IMO)"
+        },
+        "chapter": {
+          "id": "msc137::annex6",
+          "number": "annex6",
+          "title": "Annex 6 – Standards for Ship Manoeuvrability",
+          "label": "Annex 6 – Standards for Ship Manoeuvrability"
+        },
+        "section": "Annex 6 – Standards for Ship Manoeuvrability",
+        "module": "4. Controlabilidade e padrões de manobrabilidade",
+        "topic": {
+          "id": "I-msc137-annex6-4-33-primeiro-sobressinal",
+          "title": "Primeiro sobressinal"
+        }
+      },
+      "provenance": {
+        "method": "individual-source-audit",
+        "audit_id": "PSCPP-MAN-197-R1",
+        "reviewed_on": "2026-12-08",
+        "source_audit": {
+          "result": "primary-definition-cotejo",
+          "fields_reviewed": [
+            "enunciado",
+            "alternativas",
+            "gabarito",
+            "justificativa",
+            "fonte",
+            "edição",
+            "seção",
+            "taxonomia",
+            "tracking"
+          ],
+          "primary_source_checked": true,
+          "primary_source_url": "https://navcen.uscg.gov/sites/default/files/pdf/marcomms/imo/msc_resolutions/Resolution%20MSC.137%2876%29.pdf",
+          "locator": "Annex 6, §4.2.7 — First overshoot angle"
+        }
+      },
+      "answer": "B"
+    },
+    {
+      "id": "MAN-1629",
+      "subject": "Manobrabilidade do Navio",
+      "module": "4. Controlabilidade e padrões de manobrabilidade",
+      "topic_code": "4.35",
+      "topic": "Curva espiral",
+      "difficulty": "Fácil",
+      "style": "Aplicada",
+      "question": "No ensaio de espiral direta descrito pela IMO MSC/Circ.1053, qual relação é obtida por meio de uma sequência de ensaios de giro com alterações graduais do leme, aguardando-se uma taxa de guinada em regime permanente em cada ajuste?",
+      "options": [
+        {
+          "key": "A",
+          "text": "A relação entre diâmetro tático e avanço, ambos medidos após uma mudança de aproamento de 180°."
+        },
+        {
+          "key": "B",
+          "text": "A relação entre distância de parada e velocidade inicial durante a aplicação de toda a força a ré."
+        },
+        {
+          "key": "C",
+          "text": "A relação entre o ângulo de banda e a potência desenvolvida pelo motor em cada rotação."
+        },
+        {
+          "key": "D",
+          "text": "A relação entre a taxa de guinada em regime permanente e o ângulo de leme, obtida com alterações incrementais do leme durante a manobra de giro."
+        },
+        {
+          "key": "E",
+          "text": "A relação entre o primeiro ângulo de sobressinal e o segundo ângulo de sobressinal no ensaio de zigue-zague."
+        }
+      ],
+      "correct_answer": "D",
+      "explanation": "A alternativa D corresponde diretamente à MSC/Circ.1053, Annex, Appendix 4, §2.1.1: a espiral direta é uma sequência ordenada de ensaios de giro destinada a obter a relação entre taxa de guinada em regime permanente e ângulo de leme. O §2.1.4 esclarece que se medem valores de taxa de guinada em regime para alterações incrementais do leme, aguardando-se estabilização antes de cada leitura. A descreve grandezas da curva de giro, não o resultado da espiral. B trata de ensaio de parada. C combina banda e potência, que não definem a espiral. E trata dos ângulos do ensaio de zigue-zague.",
+      "source": {
+        "author": "INTERNATIONAL MARITIME ORGANIZATION (IMO)",
+        "title": "Explanatory Notes to the Standards for Ship Manoeuvrability",
+        "edition": "MSC/Circ.1053, 16 December 2002",
+        "locator": "Annex, Appendix 4, §§2.1.1 and 2.1.4, printed p.29 (PDF p.31)."
+      },
+      "tags": [
+        "Controlabilidade e padrões de manobrabilidade",
+        "Curva espiral",
+        "curva espiral",
+        "manobrabilidade",
+        "msc137",
+        "msc137::annex6",
+        "curva-espiral",
+        "msc1053",
+        "msc1053::app4"
+      ],
+      "taxonomy": {
+        "subject_id": "I",
+        "subject_slug": "manobrabilidade",
+        "bibliography_id": "msc1053",
+        "chapter_id": "msc1053::app4",
+        "topic_id": "I-msc137-annex6-4-35-curva-espiral",
+        "subtopic_id": null
+      },
+      "tracking": {
+        "subject_slug": "manobrabilidade",
+        "work": {
+          "id": "msc1053",
+          "title": "IMO MSC/Circ.1053 — Explanatory Notes to Standards for Ship Manoeuvrability",
+          "author": "INTERNATIONAL MARITIME ORGANIZATION (IMO)"
+        },
+        "chapter": {
+          "id": "msc1053::app4",
+          "number": "app4",
+          "title": "Appendix 4 – Additional manoeuvres",
+          "label": "Appendix 4 – Additional manoeuvres"
+        },
+        "section": "Annex, Appendix 4, §§2.1.1 and 2.1.4",
+        "module": "4. Controlabilidade e padrões de manobrabilidade",
+        "topic": {
+          "id": "I-msc137-annex6-4-35-curva-espiral",
+          "title": "Curva espiral"
+        }
+      },
+      "provenance": {
+        "method": "individual-source-audit",
+        "audit_id": "PSCPP-MAN-197-R2",
+        "reviewed_on": "2026-12-08",
+        "source_audit": {
+          "result": "primary-definition-cotejo",
+          "fields_reviewed": [
+            "enunciado",
+            "alternativas",
+            "gabarito",
+            "justificativa",
+            "fonte",
+            "edição",
+            "seção",
+            "taxonomia",
+            "tracking"
+          ],
+          "primary_source_checked": true,
+          "primary_source_library_file": "MSC.1-Circ.1053.pdf",
+          "locator": "Annex, Appendix 4, §§2.1.1 and 2.1.4, printed p.29 (PDF p.31)"
+        }
+      },
+      "answer": "D"
+    },
+    {
+      "id": "MAN-1630",
+      "subject": "Manobrabilidade do Navio",
+      "module": "4. Controlabilidade e padrões de manobrabilidade",
+      "topic": "Avanço",
+      "difficulty": "Difícil",
+      "style": "Assertivas I–IV",
+      "question_type": "Assertivas I–IV",
+      "taxonomy": {
+        "subject_id": "I",
+        "subject_slug": "manobrabilidade",
+        "bibliography_id": "msc137",
+        "chapter_id": "msc137::annex6",
+        "topic_id": "I-msc137-annex6-4-2-avanco",
+        "subtopic_id": null
+      },
+      "tracking": {
+        "subject_slug": "manobrabilidade",
+        "work": {
+          "id": "msc137",
+          "title": "IMO Resolution MSC.137(76) — Standards for Ship Manoeuvrability",
+          "author": "INTERNATIONAL MARITIME ORGANIZATION (IMO)"
+        },
+        "chapter": {
+          "id": "msc137::annex6",
+          "number": "annex6",
+          "title": "Annex 6 – Standards for Ship Manoeuvrability",
+          "label": "Annex 6 – Standards for Ship Manoeuvrability"
+        },
+        "section": "Annex 6 – Standards for Ship Manoeuvrability",
+        "module": "4. Controlabilidade e padrões de manobrabilidade",
+        "topic": {
+          "id": "I-msc137-annex6-4-2-avanco",
+          "title": "Avanço"
+        }
+      },
+      "source": {
+        "author": "INTERNATIONAL MARITIME ORGANIZATION (IMO)",
+        "title": "Standards for Ship Manoeuvrability",
+        "edition": "Resolution MSC.137(76), 2002",
+        "locator": "Annex 6, §§4.2.2–4.2.7 — Turning circle, advance, tactical diameter, zig-zag and overshoot; printed pp.3–4 (PDF pp.3–4)."
+      },
+      "tags": [
+        "avanço",
+        "curva de giro",
+        "manobrabilidade",
+        "msc137",
+        "msc137::annex6",
+        "avanco",
+        "pscpp-style-v4",
+        "formato-pscpp-assertivas-v4"
+      ],
+      "provenance": {
+        "method": "individual-source-audit",
+        "derived_from_question_ids": [
+          "MAN-804",
+          "MAN-807",
+          "MAN-856",
+          "MAN-859"
+        ],
+        "benchmark": "PSCPP/DPC 2006, 2008, 2011, 2012 e 2023",
+        "replaces_question_id": "MAN-1630",
+        "rewrite_reason": "residual-medium-quality-v4",
+        "audit_id": "PSCPP-MAN-197",
+        "reviewed_on": "2026-12-08",
+        "source_audit": {
+          "result": "source-locator-correction",
+          "fields_reviewed": [
+            "enunciado",
+            "alternativas",
+            "gabarito",
+            "justificativa",
+            "fonte",
+            "edição",
+            "seção",
+            "página",
+            "taxonomia",
+            "catalog entry"
+          ],
+          "primary_source_checked": true
+        }
+      },
+      "topic_code": "PSCPP.V4.AST.00010",
+      "question": "De acordo com a Resolução IMO MSC.137(76), analise as afirmativas sobre as definições e manobras padronizadas e assinale a opção correta:\nI) No ensaio de giro, avanço é a distância percorrida pelo ponto de meia-nau na direção do rumo original até a proa variar 90°.\nII) O primeiro ângulo de sobressinal é a mudança adicional de rumo experimentada no zigue-zague após a segunda execução do leme.\nIII) A manobra de curva de giro é executada para boreste e bombordo com 35° de leme, ou o máximo permitido na velocidade de teste, após aproximação estável com taxa de guinada zero.\nIV) No zigue-zague, aplica-se alternadamente uma quantidade conhecida de leme quando se alcança uma desvio de rumo previamente especificado.",
+      "options": [
+        {
+          "key": "A",
+          "text": "Apenas as afirmativas I e II são verdadeiras."
+        },
+        {
+          "key": "B",
+          "text": "Apenas as afirmativas I e III são verdadeiras."
+        },
+        {
+          "key": "C",
+          "text": "Apenas as afirmativas II e IV são verdadeiras."
+        },
+        {
+          "key": "D",
+          "text": "Apenas as afirmativas III e IV são verdadeiras."
+        },
+        {
+          "key": "E",
+          "text": "As afirmativas I, II, III e IV são verdadeiras."
+        }
+      ],
+      "correct_answer": "E",
+      "explanation": "As quatro afirmativas são verdadeiras. I: o avanço é a distância na direção do rumo original percorrida pelo ponto de meia-nau até a alteração de aproamento de 90° (§4.2.3). II: o primeiro ângulo de sobressinal é o desvio adicional de aproamento após a segunda execução (§4.2.7). III: a curva de giro é executada para ambos os bordos com 35° de leme ou o máximo permitido na velocidade de ensaio, após aproximação estável com taxa de guinada zero (§4.2.2). IV: o zigue-zague alterna uma quantidade conhecida de leme quando se alcança um desvio de aproamento conhecido (§4.2.5). A alternativa E é a única que inclui as quatro afirmativas; A–D omitem, respectivamente, pelo menos duas proposições que a resolução define expressamente como parte dessas manobras."
+    },
+    {
+      "id": "MAN-1631",
+      "subject": "Manobrabilidade do Navio",
+      "module": "4. Controlabilidade e padrões de manobrabilidade",
+      "topic_code": "4.37",
+      "topic": "Movimento a ré",
+      "difficulty": "Médio",
+      "style": "Aplicada",
+      "question": "Segundo Lewis, Principles of Naval Architecture, Volume III, Chapter IX, §10.1, o que caracteriza a manobra de backing de um navio?",
+      "options": [
+        {
+          "key": "A",
+          "text": "Acelerar a embarcação, partindo do repouso, até uma velocidade ou distância determinada em marcha a ré."
+        },
+        {
+          "key": "B",
+          "text": "Reduzir a velocidade avante sem utilizar potência de marcha a ré."
+        },
+        {
+          "key": "C",
+          "text": "Executar uma curva de giro com leme máximo até atingir 180° de mudança de rumo."
+        },
+        {
+          "key": "D",
+          "text": "Manter o navio parado em posição por meio de propulsores transversais."
+        },
+        {
+          "key": "E",
+          "text": "Aumentar a velocidade avante a partir de uma condição inicial de repouso."
+        }
+      ],
+      "correct_answer": "A",
+      "explanation": "A alternativa A é correta: Lewis define backing como acelerar o navio a partir do repouso até uma velocidade ou distância determinada em marcha a ré (Chapter IX, §10.1, p. 251). B descreve coasting, isto é, desaceleração sem potência de ré. C descreve uma curva de giro, não movimento a ré. D descreve manutenção de posição por propulsores transversais, que não é a definição de backing. E descreve aceleração avante a partir do repouso. O próprio texto distingue backing, stopping e coasting.",
+      "source": {
+        "author": "Edward V. Lewis",
+        "title": "Principles of Naval Architecture, Volume III",
+        "edition": "Second Revision (3rd edition), 1989",
+        "locator": "Chapter IX — Controllability, §10.1 — Introduction, printed p.251 (Table of Contents and section heading in the source copy)."
+      },
+      "tags": [
+        "Controlabilidade e padrões de manobrabilidade",
+        "Movimento a ré",
+        "movimento a ré",
+        "manobrabilidade",
+        "msc137",
+        "msc137::annex6",
+        "movimento-a-re",
+        "pna-v3",
+        "pna-v3::ch9-s10"
+      ],
+      "taxonomy": {
+        "subject_id": "I",
+        "subject_slug": "manobrabilidade",
+        "bibliography_id": "pna-v3",
+        "chapter_id": "pna-v3::ch9-s10",
+        "topic_id": "I-msc137-annex6-4-37-movimento-a-re",
+        "subtopic_id": null
+      },
+      "tracking": {
+        "subject_slug": "manobrabilidade",
+        "work": {
+          "id": "pna-v3",
+          "title": "LEWIS — Principles of Naval Architecture, Volume III",
+          "author": "Edward V. Lewis"
+        },
+        "chapter": {
+          "id": "pna-v3::ch9-s10",
+          "number": "IX",
+          "title": "Controllability — Accelerating, Stopping, and Backing",
+          "label": "Chapter IX — Section 10"
+        },
+        "section": "§10.1 — Introduction",
+        "module": "4. Controlabilidade e padrões de manobrabilidade",
+        "topic": {
+          "id": "I-msc137-annex6-4-37-movimento-a-re",
+          "title": "Movimento a ré"
+        }
+      },
+      "provenance": {
+        "method": "individual-source-audit",
+        "audit_id": "PSCPP-MAN-197",
+        "reviewed_on": "2026-12-08",
+        "source_audit": {
+          "result": "source-locator-correction",
+          "fields_reviewed": [
+            "enunciado",
+            "alternativas",
+            "gabarito",
+            "justificativa",
+            "fonte",
+            "edição",
+            "seção",
+            "página",
+            "taxonomia",
+            "catalog entry"
+          ],
+          "primary_source_checked": true,
+          "locator": "Chapter IX — Controllability, §10.1 — Introduction, printed p.251."
+        }
+      }
+    }
+  ]
+}
