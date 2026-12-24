@@ -1,0 +1,23 @@
+name: Manobrabilidade IMO MSC.1-Circ.1228 MAN-1697-1698
+on:
+  pull_request:
+    paths:
+      - "data/question-restorations/manobrabilidade-msc1228-lote-141.json"
+      - "lib/question-restorations.js"
+      - "scripts/test-manobrabilidade-msc1228-1697-1698.mjs"
+      - ".github/workflows/manobrabilidade-msc1228-1697-1698.yml"
+  push:
+    branches:
+      - "audit/manobrabilidade-1697-1698-imo-20261223"
+jobs:
+  verify:
+    runs-on: ubuntu-latest
+    steps:
+      - uses: actions/checkout@v4
+      - uses: actions/setup-node@v4
+        with:
+          node-version: 22
+          cache: npm
+      - run: npm ci
+      - run: node --no-warnings --experimental-loader ./scripts/pscpp-json-loader.mjs scripts/test-manobrabilidade-msc1228-1697-1698.mjs
+      - run: npm run build
