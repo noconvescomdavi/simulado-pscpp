@@ -35,7 +35,7 @@ if(questionQualityState(original).active){
 const facets=buildQuestionFilterFacets(served,"manobrabilidade");
 assert.ok(facets.works.some(x=>x.id==="msc137"));
 assert.ok(facets.chapters.some(x=>x.id==="msc137::annex6"));
-const normalize=s=>String(s||"").normalize("NFD").replace(/[\\u0300-\\u036f]/g,"").toLowerCase().replace(/[^a-z0-9]+/g," ").trim();
+const normalize=s=>String(s||"").normalize("NFD").replace(/[\u0300-\u036f]/g,"").toLowerCase().replace(/[^a-z0-9]+/g," ").trim();
 const stem=normalize(edited.question);
 assert.equal(canonical.questions.filter(q=>q.id!==id&&normalize(q.question)===stem).length,0,"enunciado duplicado literalmente no banco canônico");
 console.log("MAN-1738: MSC.137(76) §§4.2.10–4.2.11 e 5.3.4; resposta, catálogo, serving, filtros e estado verificados.");
