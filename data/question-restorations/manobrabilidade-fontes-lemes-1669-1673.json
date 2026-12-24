@@ -1,0 +1,495 @@
+{
+  "audit": {
+    "batch": "Manobrabilidade — revisão individual MAN-1669–MAN-1673",
+    "audit_id": "PSCPP-MAN-LEME-1669-1673",
+    "reviewed_on": "2026-12-10",
+    "baseline_main_sha": "b3db0c3ddda46c7deb87ae239a0ef33f848c8341",
+    "canonical_bank_path": "data/questions/manobrabilidade.json",
+    "canonical_bank_blob_sha": "7d91a960b5901e1595e723d0382ddd3693616a62",
+    "canonical_record_count": 4089,
+    "restoration_loader_path": "lib/question-restorations.js",
+    "restoration_loader_blob_sha": "a337a1ae264aec158c7e7926e7f331070b40e4a4",
+    "catalog_path": "data/study/bibliography.js",
+    "catalog_blob_sha": "e5ab2901f77987859aa4148b8b08189a508e7472",
+    "source_files": [
+      {
+        "title": "Principles of Naval Architecture, Volume III",
+        "edition": "Second Revision, First Printing, November 1989",
+        "filename": "Lewis E.V. Principles of Naval Architecture Second Revision. Volume III, 1988.pdf",
+        "checked_locators": [
+          "Chapter IX §14.1, printed pp.291–293 / PDF pp.300–302",
+          "Chapter IX §14.2, printed pp.293–295 / PDF pp.302–304",
+          "Chapter IX §14.4, printed pp.298–299 / PDF pp.307–308"
+        ]
+      }
+    ],
+    "records": [
+      {
+        "id": "MAN-1669",
+        "answer_before": "D",
+        "answer_after": "D",
+        "primary_locator": "Chapter IX §14.1, printed pp.291–293 (PDF pp.300–302)",
+        "related_ids_checked": [
+          "MAN-1129",
+          "MAN-3289",
+          "MAN-2209"
+        ],
+        "result": "reviewed-and-corrected",
+        "source_evidence": "§14.1 states that angle of attack induces circulation around the rudder and that circulation produces lift; the lateral y-component is the control force used for steering."
+      },
+      {
+        "id": "MAN-1670",
+        "answer_before": "E",
+        "answer_after": "E",
+        "primary_locator": "Chapter IX §14.1, printed pp.292–293 (PDF pp.301–302), Eqs. (121a)–(121b)",
+        "related_ids_checked": [
+          "MAN-2210",
+          "MAN-2750",
+          "MAN-3290"
+        ],
+        "result": "reviewed-and-corrected",
+        "source_evidence": "§14.1 defines the ship-axis y-force and its moment about the z-axis; x_R is the longitudinal distance from the ship origin to the rudder centre of pressure. The sign follows the stated coordinate convention."
+      },
+      {
+        "id": "MAN-1671",
+        "answer_before": "A",
+        "answer_after": "A",
+        "primary_locator": "Chapter IX §§14.1 and 14.4, printed pp.291–292 and 298–299 (PDF pp.300–301 and 307–308)",
+        "related_ids_checked": [
+          "MAN-1131",
+          "MAN-2211",
+          "MAN-3291"
+        ],
+        "result": "reviewed-and-corrected",
+        "source_evidence": "§14.4 explains that finite aspect ratio permits crossflow from high to low pressure over root and tip, reducing lift for a given angle of attack; the lift-curve slope decreases as aspect ratio decreases."
+      },
+      {
+        "id": "MAN-1672",
+        "answer_before": "B",
+        "answer_after": "B",
+        "primary_locator": "Chapter IX §14.2, printed pp.293–294 (PDF pp.302–303)",
+        "related_ids_checked": [
+          "MAN-1132",
+          "MAN-2212",
+          "MAN-2752"
+        ],
+        "result": "reviewed-and-corrected",
+        "source_evidence": "§14.2 defines stall as a discontinuity in lift versus angle of attack; separation advances along the rudder, the lift-curve slope decreases, and beyond the critical stall angle lift begins to decrease. The item explicitly fixes inflow direction so rudder deflection changes effective angle of attack."
+      },
+      {
+        "id": "MAN-1673",
+        "answer_before": "C",
+        "answer_after": "C",
+        "primary_locator": "Chapter IX §14.2, printed p.295 (PDF p.304)",
+        "related_ids_checked": [
+          "MAN-1133",
+          "MAN-2753",
+          "MAN-3293"
+        ],
+        "result": "reviewed-and-corrected",
+        "source_evidence": "§14.2 states that a rudder abaft a propeller and nearly in line with it experiences increased local flow velocity due to the propeller race; hull wake may act in the opposite direction."
+      }
+    ],
+    "duplicate_families": "Similarity comparison over the full canonical bank found repeated concept/option families for each target. The target versions were rebuilt to test distinct source-supported subclaims; related IDs are recorded per item. No other ID, including quarantined MAN-2750, was changed.",
+    "preserved_invariants": [
+      "All five IDs preserved.",
+      "Original answer keys D/E/A/B/C preserved.",
+      "Module, topic_code, topic_id, bibliography_id, chapter_id, and active/status fields preserved.",
+      "Canonical question bank unchanged.",
+      "Separate Simulado PSCPP bank unchanged.",
+      "No user data, learner history, activity states, or quarantine status changed."
+    ]
+  },
+  "questions": [
+    {
+      "id": "MAN-1669",
+      "style": "Conceitual",
+      "question": "Um leme isolado é defletido em relação a um escoamento uniforme ideal. Qual mecanismo explica a força que o leme passa a desenvolver?",
+      "options": [
+        {
+          "key": "A",
+          "text": "A deflexão elimina a circulação e faz a pressão hidrostática atuar transversalmente sobre o perfil."
+        },
+        {
+          "key": "B",
+          "text": "A força resulta exclusivamente do atrito viscoso tangencial, mesmo no modelo ideal não viscoso."
+        },
+        {
+          "key": "C",
+          "text": "A resultante associada ao ângulo de ataque permanece paralela ao escoamento livre."
+        },
+        {
+          "key": "D",
+          "text": "O ângulo de ataque induz circulação ao redor do perfil, que produz sustentação; sua componente transversal ao eixo do navio pode atuar como força de controle."
+        },
+        {
+          "key": "E",
+          "text": "A circulação produz apenas momento no eixo do propulsor, sem força hidrodinâmica sobre o leme."
+        }
+      ],
+      "correct_answer": "D",
+      "explanation": "Em §14.1, Lewis descreve que a combinação de velocidade de avanço e ângulo de ataque induz circulação ao redor do leme; essa circulação produz sustentação. Para o governo, interessa a componente transversal ao eixo do navio. A alternativa A confunde pressão hidrostática com força de circulação; B atribui a força apenas à viscosidade, embora o mecanismo ideal seja invíscido; C contradiz a direção normal da sustentação ideal; E confunde o efeito do leme com torque do propulsor.",
+      "source": {
+        "author": "LEWIS, Edward V. (editor)",
+        "title": "Principles of Naval Architecture, Volume III",
+        "edition": "Second Revision, First Printing, November 1989",
+        "locator": "Chapter IX §14.1 — Geometry, Forces, and Moments, printed pp.291–293 (PDF pp.300–302)."
+      },
+      "provenance": {
+        "method": "individual-source-audit",
+        "rewrite_reason": "removed-repeated-template-and-rebuilt-item-around-a-distinct-source-supported-claim",
+        "source_audit": {
+          "audit_id": "PSCPP-MAN-LEME-1669-1673",
+          "reviewed_on": "2026-12-10",
+          "baseline_main_sha": "b3db0c3ddda46c7deb87ae239a0ef33f848c8341",
+          "canonical_blob_sha": "7d91a960b5901e1595e723d0382ddd3693616a62",
+          "prior_served_layer": "canonical",
+          "primary_source": {
+            "author": "LEWIS, Edward V. (editor)",
+            "title": "Principles of Naval Architecture, Volume III",
+            "edition": "Second Revision, First Printing, November 1989",
+            "filename": "Lewis E.V. Principles of Naval Architecture Second Revision. Volume III, 1988.pdf",
+            "locator": "Chapter IX §14.1 — Geometry, Forces, and Moments, printed pp.291–293 (PDF pp.300–302)."
+          },
+          "related_ids_checked": [
+            "MAN-1129",
+            "MAN-3289",
+            "MAN-2209"
+          ],
+          "fields_reviewed": [
+            "stem",
+            "options A-E",
+            "correct_answer",
+            "explanation",
+            "author",
+            "edition",
+            "chapter",
+            "section",
+            "printed_page",
+            "PDF_page",
+            "style",
+            "taxonomy",
+            "catalog_entry",
+            "served_layer",
+            "duplicate_candidates",
+            "single_answer"
+          ],
+          "result": "reviewed-and-corrected",
+          "source_evidence": "§14.1 states that angle of attack induces circulation around the rudder and that circulation produces lift; the lateral y-component is the control force used for steering."
+        }
+      }
+    },
+    {
+      "id": "MAN-1670",
+      "style": "Conceitual",
+      "question": "No modelo de leme isolado, a componente lateral da força atua no centro de pressão, situado a uma distância longitudinal x_R da origem do navio. O que determina o momento dessa força em torno do eixo vertical do navio?",
+      "options": [
+        {
+          "key": "A",
+          "text": "Apenas o torque transmitido pelo eixo propulsor, independentemente da posição do centro de pressão."
+        },
+        {
+          "key": "B",
+          "text": "O produto da força de arrasto pela área molhada do leme, sem consideração de braço."
+        },
+        {
+          "key": "C",
+          "text": "A distância transversal entre o centro de pressão e a linha de centro do leme, que define o torque no estoque."
+        },
+        {
+          "key": "D",
+          "text": "A velocidade de avanço expressa em nós, pois o momento de guinada é uma grandeza cinemática."
+        },
+        {
+          "key": "E",
+          "text": "A componente lateral da força e seu braço longitudinal em relação à origem do navio, com o sinal definido pela convenção de coordenadas."
+        }
+      ],
+      "correct_answer": "E",
+      "explanation": "§14.1 distingue o momento de controle do navio, obtido pela componente lateral em relação ao eixo vertical, do torque hidrodinâmico no estoque do leme. Para o momento do navio, importam a força lateral e a posição longitudinal x_R do centro de pressão; o texto estabelece x_R negativo quando o leme está a ré da origem e positivo quando está a vante. A alternativa C descreve o braço do torque no estoque, não o momento de guinada do navio.",
+      "source": {
+        "author": "LEWIS, Edward V. (editor)",
+        "title": "Principles of Naval Architecture, Volume III",
+        "edition": "Second Revision, First Printing, November 1989",
+        "locator": "Chapter IX §14.1, Eqs. (121a)–(121b), printed pp.292–293 (PDF pp.301–302)."
+      },
+      "provenance": {
+        "method": "individual-source-audit",
+        "rewrite_reason": "removed-repeated-template-and-rebuilt-item-around-a-distinct-source-supported-claim",
+        "source_audit": {
+          "audit_id": "PSCPP-MAN-LEME-1669-1673",
+          "reviewed_on": "2026-12-10",
+          "baseline_main_sha": "b3db0c3ddda46c7deb87ae239a0ef33f848c8341",
+          "canonical_blob_sha": "7d91a960b5901e1595e723d0382ddd3693616a62",
+          "prior_served_layer": "canonical",
+          "primary_source": {
+            "author": "LEWIS, Edward V. (editor)",
+            "title": "Principles of Naval Architecture, Volume III",
+            "edition": "Second Revision, First Printing, November 1989",
+            "filename": "Lewis E.V. Principles of Naval Architecture Second Revision. Volume III, 1988.pdf",
+            "locator": "Chapter IX §14.1, Eqs. (121a)–(121b), printed pp.292–293 (PDF pp.301–302)."
+          },
+          "related_ids_checked": [
+            "MAN-2210",
+            "MAN-2750",
+            "MAN-3290"
+          ],
+          "fields_reviewed": [
+            "stem",
+            "options A-E",
+            "correct_answer",
+            "explanation",
+            "author",
+            "edition",
+            "chapter",
+            "section",
+            "printed_page",
+            "PDF_page",
+            "style",
+            "taxonomy",
+            "catalog_entry",
+            "served_layer",
+            "duplicate_candidates",
+            "single_answer"
+          ],
+          "result": "reviewed-and-corrected",
+          "source_evidence": "§14.1 defines the ship-axis y-force and its moment about the z-axis; x_R is the longitudinal distance from the ship origin to the rudder centre of pressure. The sign follows the stated coordinate convention."
+        }
+      }
+    },
+    {
+      "id": "MAN-1671",
+      "style": "Conceitual",
+      "question": "Compare dois lemes submetidos ao mesmo ângulo de ataque: um idealizado com aspecto infinito e outro com aspecto finito. Qual efeito do aspecto finito é descrito por Lewis?",
+      "options": [
+        {
+          "key": "A",
+          "text": "O escoamento transversal nas regiões de raiz e ponta, do lado de maior para o de menor pressão, reduz a sustentação para o mesmo ângulo de ataque."
+        },
+        {
+          "key": "B",
+          "text": "O escoamento transversal é impedido nas pontas, elevando a sustentação sem alterar a distribuição de pressão."
+        },
+        {
+          "key": "C",
+          "text": "A sustentação torna-se independente do ângulo de ataque porque a razão de aspecto controla somente o arrasto de atrito."
+        },
+        {
+          "key": "D",
+          "text": "A razão de aspecto finita transforma o escoamento em bidimensional e elimina os vórtices de ponta."
+        },
+        {
+          "key": "E",
+          "text": "A redução da razão de aspecto aumenta necessariamente a inclinação da curva de sustentação, pois concentra o fluxo no sentido do vão."
+        }
+      ],
+      "correct_answer": "A",
+      "explanation": "§14.4 explica que, com aspecto finito, há escoamento transversal sobre raiz e ponta, do lado de alta para o de baixa pressão. Esse escoamento reduz a sustentação para um dado ângulo de ataque; a inclinação da curva de sustentação também diminui quando o aspecto diminui. A alternativa B inverte o sentido do efeito, C e D negam a tridimensionalidade, e E inverte a tendência observada.",
+      "source": {
+        "author": "LEWIS, Edward V. (editor)",
+        "title": "Principles of Naval Architecture, Volume III",
+        "edition": "Second Revision, First Printing, November 1989",
+        "locator": "Chapter IX §§14.1 and 14.4, printed pp.291–292 and 298–299 (PDF pp.300–301 and 307–308)."
+      },
+      "provenance": {
+        "method": "individual-source-audit",
+        "rewrite_reason": "removed-repeated-template-and-rebuilt-item-around-a-distinct-source-supported-claim",
+        "source_audit": {
+          "audit_id": "PSCPP-MAN-LEME-1669-1673",
+          "reviewed_on": "2026-12-10",
+          "baseline_main_sha": "b3db0c3ddda46c7deb87ae239a0ef33f848c8341",
+          "canonical_blob_sha": "7d91a960b5901e1595e723d0382ddd3693616a62",
+          "prior_served_layer": "canonical",
+          "primary_source": {
+            "author": "LEWIS, Edward V. (editor)",
+            "title": "Principles of Naval Architecture, Volume III",
+            "edition": "Second Revision, First Printing, November 1989",
+            "filename": "Lewis E.V. Principles of Naval Architecture Second Revision. Volume III, 1988.pdf",
+            "locator": "Chapter IX §§14.1 and 14.4, printed pp.291–292 and 298–299 (PDF pp.300–301 and 307–308)."
+          },
+          "related_ids_checked": [
+            "MAN-1131",
+            "MAN-2211",
+            "MAN-3291"
+          ],
+          "fields_reviewed": [
+            "stem",
+            "options A-E",
+            "correct_answer",
+            "explanation",
+            "author",
+            "edition",
+            "chapter",
+            "section",
+            "printed_page",
+            "PDF_page",
+            "style",
+            "taxonomy",
+            "catalog_entry",
+            "served_layer",
+            "duplicate_candidates",
+            "single_answer"
+          ],
+          "result": "reviewed-and-corrected",
+          "source_evidence": "§14.4 explains that finite aspect ratio permits crossflow from high to low pressure over root and tip, reducing lift for a given angle of attack; the lift-curve slope decreases as aspect ratio decreases."
+        }
+      }
+    },
+    {
+      "id": "MAN-1672",
+      "style": "Conceitual",
+      "question": "Mantida a direção do escoamento de entrada, a deflexão do leme aumenta seu ângulo de ataque efetivo. Qual limite explica por que a força normal não cresce indefinidamente?",
+      "options": [
+        {
+          "key": "A",
+          "text": "A pressão hidrostática passa a equilibrar a circulação e faz a força normal cair antes de ocorrer separação."
+        },
+        {
+          "key": "B",
+          "text": "A separação avança pela superfície do leme; a inclinação da curva de sustentação diminui e, no ângulo crítico de estol, a sustentação deixa de crescer e pode diminuir."
+        },
+        {
+          "key": "C",
+          "text": "A força normal permanece proporcional ao ângulo de ataque em toda a faixa, pois o escoamento continua aderido."
+        },
+        {
+          "key": "D",
+          "text": "O estol ocorre quando a velocidade do navio se iguala à velocidade de avanço do propulsor, independentemente do perfil."
+        },
+        {
+          "key": "E",
+          "text": "O aumento do ângulo de ataque reduz a área projetada do leme a zero, sem alteração do escoamento junto à superfície."
+        }
+      ],
+      "correct_answer": "B",
+      "explanation": "§14.2 define estol pela descontinuidade na curva de sustentação versus ângulo de ataque. Com o aumento do ângulo, a separação se desloca para vante, reduz a inclinação da curva e, no ângulo crítico, a sustentação começa a diminuir. O item fixa a direção de entrada para não confundir deflexão do leme com mudanças independentes do ângulo de inflow.",
+      "source": {
+        "author": "LEWIS, Edward V. (editor)",
+        "title": "Principles of Naval Architecture, Volume III",
+        "edition": "Second Revision, First Printing, November 1989",
+        "locator": "Chapter IX §14.2 — Flow Around a Ship's Rudder, printed pp.293–294 (PDF pp.302–303)."
+      },
+      "provenance": {
+        "method": "individual-source-audit",
+        "rewrite_reason": "removed-repeated-template-and-rebuilt-item-around-a-distinct-source-supported-claim",
+        "source_audit": {
+          "audit_id": "PSCPP-MAN-LEME-1669-1673",
+          "reviewed_on": "2026-12-10",
+          "baseline_main_sha": "b3db0c3ddda46c7deb87ae239a0ef33f848c8341",
+          "canonical_blob_sha": "7d91a960b5901e1595e723d0382ddd3693616a62",
+          "prior_served_layer": "canonical",
+          "primary_source": {
+            "author": "LEWIS, Edward V. (editor)",
+            "title": "Principles of Naval Architecture, Volume III",
+            "edition": "Second Revision, First Printing, November 1989",
+            "filename": "Lewis E.V. Principles of Naval Architecture Second Revision. Volume III, 1988.pdf",
+            "locator": "Chapter IX §14.2 — Flow Around a Ship's Rudder, printed pp.293–294 (PDF pp.302–303)."
+          },
+          "related_ids_checked": [
+            "MAN-1132",
+            "MAN-2212",
+            "MAN-2752"
+          ],
+          "fields_reviewed": [
+            "stem",
+            "options A-E",
+            "correct_answer",
+            "explanation",
+            "author",
+            "edition",
+            "chapter",
+            "section",
+            "printed_page",
+            "PDF_page",
+            "style",
+            "taxonomy",
+            "catalog_entry",
+            "served_layer",
+            "duplicate_candidates",
+            "single_answer"
+          ],
+          "result": "reviewed-and-corrected",
+          "source_evidence": "§14.2 defines stall as a discontinuity in lift versus angle of attack; separation advances along the rudder, the lift-curve slope decreases, and beyond the critical stall angle lift begins to decrease. The item explicitly fixes inflow direction so rudder deflection changes effective angle of attack."
+        }
+      }
+    },
+    {
+      "id": "MAN-1673",
+      "style": "Conceitual",
+      "question": "Um leme está instalado imediatamente a ré de um propulsor e quase alinhado com seu eixo. Qual alteração local do escoamento é indicada por Lewis?",
+      "options": [
+        {
+          "key": "A",
+          "text": "O campo de esteira do casco é eliminado e a velocidade junto ao leme passa a ser uniforme em toda a envergadura."
+        },
+        {
+          "key": "B",
+          "text": "A rotação do propulsor reduz a velocidade local no leme a zero, independentemente da carga do hélice."
+        },
+        {
+          "key": "C",
+          "text": "A esteira do propulsor aumenta a velocidade local do escoamento que chega ao leme; esse efeito pode se opor à redução de velocidade causada pela esteira do casco."
+        },
+        {
+          "key": "D",
+          "text": "A presença do propulsor altera somente a pressão estática, sem modificar a velocidade do fluxo sobre o leme."
+        },
+        {
+          "key": "E",
+          "text": "O jato do propulsor atua apenas sobre a face de pressão e não modifica o campo de velocidades no leme."
+        }
+      ],
+      "correct_answer": "C",
+      "explanation": "§14.2 afirma que o casco e seus apêndices alteram a direção e a velocidade do fluxo que chega ao leme. O casco tende a reduzir a velocidade local, enquanto um leme situado a ré de um propulsor e quase alinhado com ele recebe velocidade aumentada pela esteira do propulsor. A alternativa A exagera o efeito e afirma uniformidade não sustentada; B, D e E negam a influência do jato sobre o campo de velocidades.",
+      "source": {
+        "author": "LEWIS, Edward V. (editor)",
+        "title": "Principles of Naval Architecture, Volume III",
+        "edition": "Second Revision, First Printing, November 1989",
+        "locator": "Chapter IX §14.2 — Flow Around a Ship's Rudder, printed p.295 (PDF p.304)."
+      },
+      "provenance": {
+        "method": "individual-source-audit",
+        "rewrite_reason": "removed-repeated-template-and-rebuilt-item-around-a-distinct-source-supported-claim",
+        "source_audit": {
+          "audit_id": "PSCPP-MAN-LEME-1669-1673",
+          "reviewed_on": "2026-12-10",
+          "baseline_main_sha": "b3db0c3ddda46c7deb87ae239a0ef33f848c8341",
+          "canonical_blob_sha": "7d91a960b5901e1595e723d0382ddd3693616a62",
+          "prior_served_layer": "canonical",
+          "primary_source": {
+            "author": "LEWIS, Edward V. (editor)",
+            "title": "Principles of Naval Architecture, Volume III",
+            "edition": "Second Revision, First Printing, November 1989",
+            "filename": "Lewis E.V. Principles of Naval Architecture Second Revision. Volume III, 1988.pdf",
+            "locator": "Chapter IX §14.2 — Flow Around a Ship's Rudder, printed p.295 (PDF p.304)."
+          },
+          "related_ids_checked": [
+            "MAN-1133",
+            "MAN-2753",
+            "MAN-3293"
+          ],
+          "fields_reviewed": [
+            "stem",
+            "options A-E",
+            "correct_answer",
+            "explanation",
+            "author",
+            "edition",
+            "chapter",
+            "section",
+            "printed_page",
+            "PDF_page",
+            "style",
+            "taxonomy",
+            "catalog_entry",
+            "served_layer",
+            "duplicate_candidates",
+            "single_answer"
+          ],
+          "result": "reviewed-and-corrected",
+          "source_evidence": "§14.2 states that a rudder abaft a propeller and nearly in line with it experiences increased local flow velocity due to the propeller race; hull wake may act in the opposite direction."
+        }
+      }
+    }
+  ]
+}

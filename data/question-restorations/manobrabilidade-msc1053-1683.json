@@ -1,0 +1,92 @@
+{
+  "audit": {
+    "batch": "Manobrabilidade — revisão individual MAN-1683",
+    "audit_id": "PSCPP-MAN-MSC1053-1683",
+    "reviewed_on": "2026-12-21",
+    "baseline_main_sha": "b3db0c3ddda46c7deb87ae239a0ef33f848c8341",
+    "canonical_bank_path": "data/questions/manobrabilidade.json",
+    "canonical_bank_blob_sha": "7d91a960b5901e1595e723d0382ddd3693616a62",
+    "canonical_record_count": 4089,
+    "source": "IMO MSC/Circ.1053 — Explanatory Notes to the Standards for Ship Manoeuvrability, adopted 16 December 2002.",
+    "source_url": "https://www.traficom.fi/files/media/regulation/22701-MSC_1-Circ_1053_-_tulkinta_ship_manoeuvrability.pdf",
+    "locator": "Annex, Appendix 4 §§1.2, 2.1.1–2.1.4; printed Appendix page 29 (PDF page 31).",
+    "finding": "The canonical question identifies the spiral manoeuvre correctly at a high level but uses repetitive contextual filler, a generic explanation and an incorrect MSC.137(76) Annex 6 source/chapter. MSC/Circ.1053 Appendix 4 identifies spiral trials as additional methods for investigating dynamic/course-keeping stability and defines the direct spiral as an ordered sequence of turning-circle tests producing steady yaw-rate versus rudder-angle data.",
+    "preserved_invariants": [
+      "ID MAN-1683 preserved",
+      "Original answer C preserved",
+      "Canonical bank unchanged",
+      "Taxonomy subject/module/topic classification retained; bibliography and chapter corrected to MSC/Circ.1053 Appendix 4",
+      "No learner data, history, activity state or quarantine state changed",
+      "Separate Simulado PSCPP bank untouched"
+    ]
+  },
+  "questions": [
+    {
+      "id": "MAN-1683",
+      "question": "Qual é a finalidade principal do ensaio de espiral direto descrito nas notas explicativas da IMO para a avaliação da manobrabilidade?",
+      "options": [
+        {
+          "key": "A",
+          "text": "Determinar a resistência friccional do casco por meio de reboque em tanque."
+        },
+        {
+          "key": "B",
+          "text": "Avaliar a ocorrência de cavitação no hélice durante variações de rotação."
+        },
+        {
+          "key": "C",
+          "text": "Obter a relação entre a taxa de guinada em regime permanente e o ângulo do leme, por meio de uma sequência ordenada de provas de giro."
+        },
+        {
+          "key": "D",
+          "text": "Determinar exclusivamente a distância percorrida pelo navio após a ordem de parada total."
+        },
+        {
+          "key": "E",
+          "text": "Medir a potência efetiva do motor em diferentes regimes de propulsão."
+        }
+      ],
+      "correct_answer": "C",
+      "explanation": "O ensaio de espiral direto consiste em uma sequência ordenada de provas de giro destinada a obter a relação entre taxa de guinada em regime permanente e ângulo do leme (§2.1.1). A IMO explica que o ensaio fornece informação adicional quando há suspeita ou identificação de instabilidade dinâmica e permite detalhar o grau dessa instabilidade (§§1.2 e 2.1.2–2.1.3). Durante a manobra, medem-se valores de taxa de guinada estabilizada para incrementos do ângulo do leme (§2.1.4). Portanto, C é a única resposta compatível; resistência friccional, cavitação, distância de parada e potência do motor não são a finalidade desse ensaio.",
+      "source": {
+        "author": "INTERNATIONAL MARITIME ORGANIZATION (IMO)",
+        "title": "Explanatory Notes to the Standards for Ship Manoeuvrability",
+        "edition": "MSC/Circ.1053, adopted 16 December 2002",
+        "locator": "Annex, Appendix 4 §§1.2, 2.1.1–2.1.4; printed Appendix page 29 / PDF page 31."
+      },
+      "taxonomy": {
+        "subject_id": "I",
+        "subject_slug": "manobrabilidade",
+        "bibliography_id": "msc1053",
+        "chapter_id": "msc1053::app4",
+        "topic_id": "I-msc1053-app4-2-1-spiral-direto",
+        "subtopic_id": null
+      },
+      "provenance": {
+        "method": "individual-primary-source-audit",
+        "audit_id": "PSCPP-MAN-MSC1053-1683",
+        "reviewed_on": "2026-12-21",
+        "baseline_main_sha": "b3db0c3ddda46c7deb87ae239a0ef33f848c8341",
+        "canonical_blob_sha": "7d91a960b5901e1595e723d0382ddd3693616a62",
+        "fields_reviewed": [
+          "stem",
+          "options A-E",
+          "correct_answer",
+          "explanation",
+          "source author/edition/appendix/sections/pages",
+          "taxonomy/catalog compatibility",
+          "single-answer check"
+        ],
+        "serving_layer": "auditedContentEdits.manobrabilidade",
+        "source_evidence": "IMO MSC/Circ.1053, Annex Appendix 4 §§1.2 and 2.1.1–2.1.4. The circular explains why spiral trials supplement the standard zig-zag assessment and defines the direct spiral as sequential turning-circle tests yielding steady yaw-rate/rudder-angle data.",
+        "related_sections": [
+          "Appendix 4 §1.2",
+          "Appendix 4 §2.1.1",
+          "Appendix 4 §2.1.2",
+          "Appendix 4 §2.1.3",
+          "Appendix 4 §2.1.4"
+        ]
+      }
+    }
+  ]
+}
