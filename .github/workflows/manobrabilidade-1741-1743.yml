@@ -1,0 +1,28 @@
+name: Manobrabilidade MAN-1741–1743
+on:
+  pull_request:
+    paths:
+      - "data/question-restorations/manobrabilidade-auditoria-1741-1743.json"
+      - "lib/question-restorations.js"
+      - "scripts/test-manobrabilidade-1741-1743.mjs"
+      - ".github/workflows/manobrabilidade-1741-1743.yml"
+  push:
+    branches:
+      - audit/manobrabilidade-1741-1743-fontes-20261224
+    paths:
+      - "data/question-restorations/manobrabilidade-auditoria-1741-1743.json"
+      - "lib/question-restorations.js"
+      - "scripts/test-manobrabilidade-1741-1743.mjs"
+      - ".github/workflows/manobrabilidade-1741-1743.yml"
+jobs:
+  verify:
+    runs-on: ubuntu-latest
+    steps:
+      - uses: actions/checkout@v4
+      - uses: actions/setup-node@v4
+        with:
+          node-version: 22
+          cache: npm
+      - run: npm ci
+      - run: node scripts/test-manobrabilidade-1741-1743.mjs
+      - run: npm run build
