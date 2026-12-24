@@ -1,4 +1,5 @@
 import assert from "node:assert/strict";
+import { bibliographyUnits } from "../data/study/bibliography.js";
 import canonical from "../data/questions/manobrabilidade.json";
 import { applyContentEditorialRestoration } from "../lib/question-restorations.js";
 import { collectActiveQuestionBanks } from "../lib/question-banks-source.js";
@@ -24,6 +25,10 @@ assert.ok(edited.tags.includes("pna-v3"));
 assert.ok(edited.tags.includes("pna-v3::ch9-s3"));
 assert.ok(edited.source.locator.includes("§3.1"));
 assert.ok(edited.source.locator.includes("195–196"));
+const catalogSection = bibliographyUnits().find(x => x.bibliography_key === "pna-v3" && x.section_key === "ch9-s3");
+assert.ok(catalogSection, "Seção PNA III ausente do catálogo servido");
+assert.equal(catalogSection.page_start, 195);
+assert.equal(catalogSection.page_end, 198);
 assert.ok(edited.explanation.includes("Case II"));
 assert.ok(edited.options[0].text.includes("oscilação"));
 assert.ok(edited.options[3].text.includes("sem oscilar"));
