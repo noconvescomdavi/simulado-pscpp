@@ -1,0 +1,32 @@
+import assert from "node:assert/strict";
+import canonical from "../data/questions/manobrabilidade.json";
+import fontesLote115 from "../data/question-restorations/manobrabilidade-fontes-lote-115.json";
+import { collectActiveQuestionBanks } from "../lib/question-banks-source.js";
+import { questionMatchesFilters } from "../lib/question-filters.js";
+
+const id = "MAN-725";
+const base = canonical.questions.find((q) => q.id === id);
+const override = fontesLote115.questions.find((q) => q.id === id);
+assert.ok(base, "MAN-725 deve existir no banco canônico");
+assert.ok(override, "MAN-725 deve existir no lote de restauração 115");
+assert.equal(base.id, override.id);
+assert.equal(override.correct_answer, "B");
+assert.equal(override.options.length, 5);
+assert.deepEqual(override.options.map((o) => o.key), ["A", "B", "C", "D", "E"]);
+assert.equal(new Set(override.options.map((o) => o.text.trim())).size, 5);
+assert.match(override.question, /regra do cubo/i);
+assert.match(override.explanation, /resistência total multiplicada pela velocidade/i);
+assert.equal(override.source.title, "Naval Shiphandling");
+assert.match(override.source.edition, /1975/);
+assert.match(override.source.locator, /pp\. 36–37 \(PDF pp\. 47–48\)/);
+
+const served = collectActiveQuestionBanks().manobrabilidade.questions.filter((q) => q.id === id);
+assert.equal(served.length, 1, "runtime deve servir exatamente uma ocorrência");
+assert.equal(served[0].question, override.question);
+assert.equal(served[0].correct_answer, "B");
+assert.equal(served[0].source.locator, override.source.locator);
+assert.equal(served[0].active, base.active, "estado de atividade deve ser preservado");
+assert.equal(served[0].taxonomy?.chapter_id, base.taxonomy?.chapter_id);
+assert.equal(served[0].tracking?.work?.id, "crenshaw-naval-shiphandling");
+assert.equal(questionMatchesFilters(served[0], { work_id: "crenshaw-naval-shiphandling", chapter_id: "crenshaw-naval-shiphandling::ch2", query: "regra do cubo" }, "manobrabilidade"), true);
+console.log("MAN-725: fonte/paginação, resposta, cinco alternativas distintas, override único, serving, atividade e filtros verificados.");
