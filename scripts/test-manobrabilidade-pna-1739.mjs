@@ -16,7 +16,7 @@ assert.equal(new Set(edited.options.map((o) => o.text.trim())).size, 5);
 assert.equal(edited.taxonomy.bibliography_id, "pna-v3");
 assert.equal(edited.taxonomy.chapter_id, "pna-v3::ch9-s10");
 assert.equal(edited.tracking.chapter.id, "pna-v3::ch9-s10");
-assert.ok(edited.source.locator.includes("§10.1"));
+assert.ok(edited.source.locator.includes("Section 10.1"));
 assert.ok(edited.source.locator.includes("251"));
 assert.ok(edited.explanation.includes("ângulo de ataque negativo"));
 assert.ok(edited.explanation.includes("velocidade ou distância a ré"));
@@ -43,7 +43,7 @@ if (questionQualityState(original).active) {
 const facets = buildQuestionFilterFacets(served, "manobrabilidade");
 assert.ok(facets.works.some((x) => x.id === "pna-v3"));
 assert.ok(facets.chapters.some((x) => x.id === "pna-v3::ch9-s10"));
-const normalize = (s) => String(s || "").normalize("NFD").replace(/[\\u0300-\\u036f]/g, "").toLowerCase().replace(/[^a-z0-9]+/g, " ").trim();
+const normalize = (s) => String(s || "").normalize("NFD").replace(/[\u0300-\u036f]/g, "").toLowerCase().replace(/[^a-z0-9]+/g, " ").trim();
 const stem = normalize(edited.question);
 assert.equal(canonical.questions.filter((q) => q.id !== id && normalize(q.question) === stem).length, 0, "enunciado duplicado literalmente no banco canônico");
 console.log("MAN-1739: Lewis PNA III §10.1; definições, gabarito, catálogo, serving, filtros e invariância de atividade aprovados.");
