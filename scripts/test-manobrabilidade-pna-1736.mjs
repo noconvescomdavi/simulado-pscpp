@@ -25,6 +25,8 @@ assert.ok(edited.tags.includes("pna-v3::ch9-s3"));
 assert.ok(edited.source.locator.includes("§3.1"));
 assert.ok(edited.source.locator.includes("195–196"));
 assert.ok(edited.explanation.includes("Case II"));
+assert.ok(edited.options[0].text.includes("oscilação"));
+assert.ok(edited.options[3].text.includes("sem oscilar"));
 assert.equal(questionQualityState(edited).active, questionQualityState(original).active);
 const served = collectActiveQuestionBanks().manobrabilidade.questions;
 const servedQuestion = served.find(q => q.id === id);
