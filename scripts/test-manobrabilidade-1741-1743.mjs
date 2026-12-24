@@ -25,6 +25,7 @@ const expected = [
   { id: "MAN-1741", answer: "A", work: "pna-v3", chapter: "pna-v3::ch9-s12", query: "vento" },
   { id: "MAN-1742", answer: "B", work: "pna-v3", chapter: "pna-v3::ch9-s12", query: "corrente" },
   { id: "MAN-1743", answer: "C", work: "pna-v3", chapter: "pna-v3::ch9-s13", query: "água rasa" },
+  { id: "MAN-1744", answer: "D", work: "pna-v3", chapter: "pna-v3::ch9-s13", query: "squat" },
 ];
 
 const byId = new Map(canonical.questions.map((q) => [String(q.id), q]));
@@ -63,4 +64,5 @@ const facets = buildQuestionFilterFacets(mergedQuestions, "manobrabilidade");
 assert.ok(facets.works.some((x) => x.id === "pna-v3"));
 assert.ok(facets.chapters.some((x) => x.id === "pna-v3::ch9-s12"));
 assert.ok(facets.chapters.some((x) => x.id === "pna-v3::ch9-s13"));
-console.log("MAN-1741–1743: JSON, IDs, gabaritos, alternativas, fontes, taxonomia, preservação de estado, conexão ao serving e filtros runtime validados.");
+assert.ok(mergedQuestions.some((q) => q.id === "MAN-1744" && q.source.locator.includes("§13.5")));
+console.log("MAN-1741–1744: JSON, IDs, gabaritos, alternativas, fontes, taxonomia, preservação de estado, conexão ao serving e filtros runtime validados.");
