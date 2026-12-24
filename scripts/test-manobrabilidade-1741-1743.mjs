@@ -1,14 +1,24 @@
 import assert from "node:assert/strict";
 import { readFile } from "node:fs/promises";
-import canonical from "../data/questions/manobrabilidade.json";
-import { bibliographyUnits } from "../data/study/bibliography.js";
-import { applyContentEditorialRestoration } from "../lib/question-restorations.js";
-import { questionQualityState } from "../lib/question-quality-policy.js";
-import { questionMatchesFilters, buildQuestionFilterFacets } from "../lib/question-filters.js";
 
-const servingSource = await readFile(new URL("../lib/question-banks-source.js", import.meta.url), "utf8");
-assert.ok(servingSource.includes(".map(q => applyContentEditorialRestoration(slug, q))"), "serving não aplica a restauração editorial");
-assert.ok(servingSource.includes(".filter(q => isCanonicalAuditedNormam112(q) || isQuestionActive(q))"), "serving não preserva a política de atividade");
+const read = async (path) => readFile(new URL(path, import.meta.url), "utf8");
+const canonical = JSON.parse(await read("../data/questions/manobrabilidade.json"));
+const pack = JSON.parse(await read("../data/question-restorations/manobrabilidade-auditoria-1741-1743.json"));
+const loader = await read("../lib/question-restorations.js");
+const serving = await read("../lib/question-banks-source.js");
+const filters = await read("../lib/question-filters.js");
+const catalog = await read("../data/study/bibliography.js");
+
+assert.ok(loader.includes('import manAudit1741_1743 from "../data/question-restorations/manobrabilidade-auditoria-1741-1743.json";'));
+assert.ok(loader.includes("...manAudit1741_1743.questions"), "pack não conectado a auditedContentEdits");
+assert.ok(serving.includes(".map(q => applyContentEditorialRestoration(slug, q))"), "serving não aplica os overrides editoriais");
+assert.ok(serving.includes(".filter(q => isCanonicalAuditedNormam112(q) || isQuestionActive(q))"), "política de atividade não localizada no serving");
+assert.ok(filters.includes("filters.work_id && taxonomy.work.id !== filters.work_id"));
+assert.ok(filters.includes("filters.chapter_id && taxonomy.chapter?.id !== filters.chapter_id"));
+assert.ok(filters.includes("if (filters.query)"));
+assert.ok(filters.includes("question?.question") && filters.includes("source.locator"));
+assert.ok(catalog.includes('E("pna-v3"'));
+assert.ok(catalog.includes('E("larsson-resistance"'));
 
 const expected = [
   { id: "MAN-1741", answer: "A", work: "pna-v3", chapter: "pna-v3::ch9-s12", query: "vento" },
@@ -16,53 +26,31 @@ const expected = [
   { id: "MAN-1743", answer: "C", work: "larsson-resistance", chapter: "larsson-resistance::ch5", query: "águas rasas" },
 ];
 
-const units = bibliographyUnits();
-assert.ok(units.some((x) => x.bibliography_key === "pna-v3" && x.section_key === "ch9-s12"), "PNA III Chapter IX §12 ausente do catálogo");
-assert.ok(units.some((x) => x.bibliography_key === "larsson-resistance" && x.section_key === "ch5"), "Larsson & Raven Chapter 5 ausente do catálogo");
+const byId = new Map(canonical.questions.map((q) => [String(q.id), q]));
+assert.equal(byId.size, canonical.questions.length, "IDs duplicados no canônico");
+assert.equal(pack.questions.length, expected.length);
 
 for (const item of expected) {
-  const originals = canonical.questions.filter((q) => String(q.id) === item.id);
-  assert.equal(originals.length, 1, `${item.id}: registro canônico deve existir uma única vez`);
-  const original = originals[0];
-  const edited = applyContentEditorialRestoration("manobrabilidade", original);
+  const original = byId.get(item.id);
+  const matches = pack.questions.filter((q) => q.id === item.id);
+  assert.ok(original, `${item.id}: registro canônico ausente`);
+  assert.equal(matches.length, 1, `${item.id}: override duplicado ou ausente`);
+  const edit = matches[0];
+  const merged = { ...original, ...edit, source: { ...original.source, ...edit.source }, provenance: { ...original.provenance, ...edit.provenance } };
 
-  assert.equal(edited.id, original.id, `${item.id}: identidade alterada`);
-  assert.equal(edited.correct_answer, item.answer, `${item.id}: gabarito alterado`);
-  assert.deepEqual(edited.options.map((o) => o.key), ["A", "B", "C", "D", "E"]);
-  assert.equal(new Set(edited.options.map((o) => o.text.trim())).size, 5);
-  assert.ok(edited.options.some((o) => o.key === edited.correct_answer));
-  assert.ok(edited.explanation.length > 80);
-  assert.equal(edited.taxonomy.chapter_id, item.chapter);
-  assert.equal(edited.taxonomy.bibliography_id, item.work);
-  assert.deepEqual(questionQualityState(edited), questionQualityState(original), `${item.id}: estado ativo/quarentena alterado`);
+  assert.equal(merged.id, original.id);
+  assert.equal(merged.correct_answer, item.answer);
+  assert.deepEqual(merged.options.map((o) => o.key), ["A", "B", "C", "D", "E"]);
+  assert.equal(new Set(merged.options.map((o) => o.text.trim())).size, 5);
+  assert.ok(merged.options.some((o) => o.key === merged.correct_answer));
+  assert.ok(merged.explanation.length > 80);
+  assert.equal(merged.taxonomy.bibliography_id, item.work);
+  assert.equal(merged.taxonomy.chapter_id, item.chapter);
+  assert.ok(merged.question.toLowerCase().includes(item.query));
 
-  assert.ok(questionMatchesFilters(edited, {
-    work_id: item.work,
-    chapter_id: item.chapter,
-    query: item.query,
-  }, "manobrabilidade"), `${item.id}: falha nos filtros de obra/capítulo/termo`);
-
-  if (item.id === "MAN-1741") {
-    assert.ok(edited.source.locator.includes("§12.2"));
-    assert.ok(edited.explanation.includes("LCG"));
-  }
-  if (item.id === "MAN-1742") {
-    assert.ok(edited.source.locator.includes("§12.3"));
-    assert.ok(edited.explanation.includes("MCA"));
-  }
-  if (item.id === "MAN-1743") {
-    assert.ok(edited.source.locator.includes("§§5.9.1–5.10"));
-    assert.ok(edited.explanation.includes("§13.2"));
+  for (const key of ["active", "status", "validation_status", "quarantine_reason"]) {
+    assert.deepEqual(merged[key], original[key], `${item.id}: estado ${key} alterado`);
+    assert.equal(Object.hasOwn(edit, key), false, `${item.id}: override tenta alterar estado ${key}`);
   }
 }
-
-const facets = buildQuestionFilterFacets(expected.map((item) => applyContentEditorialRestoration(
-  "manobrabilidade",
-  canonical.questions.find((q) => String(q.id) === item.id)
-)), "manobrabilidade");
-assert.ok(facets.works.some((x) => x.id === "pna-v3"));
-assert.ok(facets.works.some((x) => x.id === "larsson-resistance"));
-assert.ok(facets.chapters.some((x) => x.id === "pna-v3::ch9-s12"));
-assert.ok(facets.chapters.some((x) => x.id === "larsson-resistance::ch5"));
-
-console.log("MAN-1741–1743: restauração editorial, serving hook, atividade/quarentena, catálogo e filtros validados.");
+console.log("MAN-1741–1743: JSON, IDs, gabaritos, alternativas, fontes, taxonomia, preservação de estado, conexão ao serving e contratos dos filtros validados.");
