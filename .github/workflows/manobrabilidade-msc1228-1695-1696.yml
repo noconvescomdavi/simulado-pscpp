@@ -1,0 +1,25 @@
+name: Manobrabilidade MSC1228 locators 1695-1696
+on:
+  pull_request:
+    paths:
+      - "data/question-restorations/manobrabilidade-fontes-lote-140.json"
+      - "lib/question-restorations.js"
+      - "scripts/test-manobrabilidade-msc1228-1695-1696.mjs"
+      - "scripts/test-manobrabilidade-msc1228-1697-1698.mjs"
+      - ".github/workflows/manobrabilidade-msc1228-1695-1696.yml"
+  push:
+    branches:
+      - "audit/manobrabilidade-msc1228-locator-1695-1696"
+jobs:
+  verify:
+    runs-on: ubuntu-latest
+    steps:
+      - uses: actions/checkout@v4
+      - uses: actions/setup-node@v4
+        with:
+          node-version: 22
+          cache: npm
+      - run: npm ci
+      - run: node --no-warnings --experimental-loader ./scripts/pscpp-json-loader.mjs scripts/test-manobrabilidade-msc1228-1695-1696.mjs
+      - run: node --no-warnings --experimental-loader ./scripts/pscpp-json-loader.mjs scripts/test-manobrabilidade-msc1228-1697-1698.mjs
+      - run: npm run build

@@ -1,0 +1,60 @@
+{
+  "audit": {
+    "batch": "Manobrabilidade lote 140",
+    "audit_id": "PSCPP-MAN-140",
+    "reviewed_on": "2026-12-20",
+    "baseline_main_sha": "b3db0c3ddda46c7deb87ae239a0ef33f848c8341",
+    "canonical_bank_path": "data/questions/manobrabilidade.json",
+    "canonical_bank_blob_sha": "7d91a960b5901e1595e723d0382ddd3693616a62",
+    "source_files": [
+      {
+        "title": "IMO MSC.1/Circ.1228 — Revised Guidance to the Master for Avoiding Dangerous Situations in Adverse Weather and Sea Conditions",
+        "edition": "11 January 2007",
+        "url": "https://wwwcdn.imo.org/localresources/en/OurWork/Safety/Documents/Stability/MSC.1-CIRC.1228.pdf",
+        "checked_locators": [
+          "Annex §3.1.1, printed p.3 (PDF p.5)"
+        ]
+      }
+    ],
+    "records": [
+      {
+        "id": "MAN-1695",
+        "answer_before": "E",
+        "answer_after": "E",
+        "primary_locator": "Annex §3.1.1 — Surf-riding and broaching-to, printed p.3 (PDF p.5).",
+        "result": "source-locator-corrected",
+        "source_evidence": "IMO defines surf-riding as acceleration to ride on the steep forefront of a high wave in following or quartering seas."
+      },
+      {
+        "id": "MAN-1696",
+        "answer_before": "A",
+        "answer_after": "A",
+        "primary_locator": "Annex §3.1.1 — Surf-riding and broaching-to, printed p.3 (PDF p.5).",
+        "result": "source-locator-corrected",
+        "source_evidence": "IMO states broaching-to may occur in the surf-riding situation and endangers the ship through sudden heading change and unexpected large heeling."
+      }
+    ],
+    "preserved_invariants": [
+      "IDs and answers preserved",
+      "canonical bank unchanged",
+      "question, options, explanation, taxonomy and tracking unchanged",
+      "activity and quarantine state unchanged",
+      "separate Simulado PSCPP bank unchanged",
+      "no user data or Neon changes"
+    ]
+  },
+  "questions": [
+    {
+      "id": "MAN-1695",
+      "source": {
+        "locator": "Annex §3.1.1 — Surf-riding and broaching-to, printed p.3 (PDF p.5)."
+      }
+    },
+    {
+      "id": "MAN-1696",
+      "source": {
+        "locator": "Annex §3.1.1 — Surf-riding and broaching-to, printed p.3 (PDF p.5)."
+      }
+    }
+  ]
+}
