@@ -1,0 +1,504 @@
+{
+  "audit": {
+    "batch": "Manobrabilidade — revisão individual MAN-1082–MAN-1086",
+    "audit_id": "PSCPP-MAN-1082-1086-20261210",
+    "reviewed_on": "2026-12-10",
+    "baseline_main_sha": "b3db0c3ddda46c7deb87ae239a0ef33f848c8341",
+    "canonical_bank_path": "data/questions/manobrabilidade.json",
+    "canonical_bank_blob_sha": "7d91a960b5901e1595e723d0382ddd3693616a62",
+    "canonical_record_count": 4089,
+    "restoration_loader_path": "lib/question-restorations.js",
+    "catalog_path": "data/study/bibliography.js",
+    "catalog_blob_sha": "e5ab2901f77987859aa4148b8b08189a508e7472",
+    "source_files": [
+      {
+        "title": "Lewis, Principles of Naval Architecture, Volume III",
+        "edition": "Second Revision, First Printing, November 1989",
+        "library_file_id": "file_00000000cc94820e96e089a66666040b",
+        "checked_locators": [
+          "Chapter IX §14.2, printed p.293 / PDF p.302"
+        ],
+        "catalog_key": "pna-v3::ch9-s14"
+      },
+      {
+        "title": "IMO Resolution MSC.137(76) — Standards for Ship Manoeuvrability",
+        "edition": "adopted 4 December 2002",
+        "url": "https://navcen.uscg.gov/sites/default/files/pdf/marcomms/imo/msc_resolutions/Resolution%20MSC.137%2876%29.pdf",
+        "checked_locators": [
+          "Annex 6 §§4.2.2–4.2.6, pp.3–4"
+        ],
+        "catalog_key": "msc137::annex6"
+      }
+    ],
+    "records": [
+      {
+        "id": "MAN-1082",
+        "answer_before": "B",
+        "answer_after": "B",
+        "primary_locator": "Lewis III Chapter IX §14.2, printed p.293"
+      },
+      {
+        "id": "MAN-1083",
+        "answer_before": "C",
+        "answer_after": "C",
+        "primary_locator": "IMO MSC.137(76) Annex 6 §4.2.2"
+      },
+      {
+        "id": "MAN-1084",
+        "answer_before": "D",
+        "answer_after": "D",
+        "primary_locator": "IMO MSC.137(76) Annex 6 §4.2.3"
+      },
+      {
+        "id": "MAN-1085",
+        "answer_before": "E",
+        "answer_after": "E",
+        "primary_locator": "IMO MSC.137(76) Annex 6 §4.2.4"
+      },
+      {
+        "id": "MAN-1086",
+        "answer_before": "A",
+        "answer_after": "A",
+        "primary_locator": "IMO MSC.137(76) Annex 6 §4.2.6"
+      }
+    ]
+  },
+  "schema_version": "1.0",
+  "subject": "manobrabilidade",
+  "questions": [
+    {
+      "id": "MAN-1082",
+      "subject": "Manobrabilidade do Navio",
+      "module": "3. Superfícies de controle - lemes",
+      "topic_code": "3.28",
+      "topic": "Estol do leme",
+      "difficulty": "Médio",
+      "style": "Aplicada",
+      "question": "Segundo Lewis, Chapter IX, §14.2, qual sequência física caracteriza o estol de um leme à medida que aumenta seu ângulo de ataque?",
+      "options": [
+        {
+          "key": "A",
+          "text": "A cavitação surge primeiro e interrompe completamente o crescimento da sustentação, independentemente da pressão de vapor e da rugosidade."
+        },
+        {
+          "key": "B",
+          "text": "A separação no lado de sucção avança ao longo da corda, reduz progressivamente a inclinação da curva de sustentação e, no ângulo crítico, produz uma descontinuidade após a qual a sustentação diminui."
+        },
+        {
+          "key": "C",
+          "text": "A ventilação é definida pela queda abrupta da curva de sustentação e ocorre mesmo com o leme profundamente submerso."
+        },
+        {
+          "key": "D",
+          "text": "O estol ocorre quando a hélice aumenta a velocidade do escoamento, fazendo a sustentação crescer linearmente sem limite."
+        },
+        {
+          "key": "E",
+          "text": "O aumento do número de Reynolds antecipa necessariamente o estol e eleva o arrasto sem alterar a sustentação."
+        }
+      ],
+      "correct_answer": "B",
+      "explanation": "Lewis define estol como uma descontinuidade mais ou menos abrupta na curva sustentação–ângulo de ataque. O aumento do ângulo desloca a separação para vante ao longo da corda; a região separada cresce, a inclinação da curva diminui e, no ângulo crítico, a sustentação começa a cair. Cavitação e ventilação são fenômenos distintos.",
+      "source": {
+        "author": "LEWIS, Edward V.",
+        "title": "Principles of Naval Architecture, Volume III",
+        "edition": "Second Revision, First Printing, November 1989",
+        "catalog_key": "pna-v3::ch9-s14",
+        "locator": "Chapter IX §14.2 — Flow Around a Ship's Rudder, printed p.293 (PDF p.302)",
+        "library_file_id": "file_00000000cc94820e96e089a66666040b"
+      },
+      "tags": [
+        "Superfícies de controle - lemes",
+        "Estol do leme",
+        "estol do leme",
+        "manobrabilidade",
+        "pna-v3",
+        "pna-v3::ch9-s14",
+        "estol-do-leme"
+      ],
+      "taxonomy": {
+        "subject_id": "I",
+        "subject_slug": "manobrabilidade",
+        "bibliography_id": "pna-v3",
+        "chapter_id": "pna-v3::ch9-s14",
+        "topic_id": "I-pna-v3-ch9-s14-3-28-estol-do-leme",
+        "subtopic_id": null
+      },
+      "tracking": {
+        "subject_slug": "manobrabilidade",
+        "work": {
+          "id": "pna-v3",
+          "title": "LEWIS — Principles of Naval Architecture, Volume III",
+          "author": "LEWIS, Edward V."
+        },
+        "chapter": {
+          "id": "pna-v3::ch9-s14",
+          "number": "ch9-s14",
+          "title": "Chapter IX — Section 14: Hydrodynamics of Control Surfaces",
+          "label": "Chapter IX — Section 14: Hydrodynamics of Control Surfaces"
+        },
+        "section": "Chapter IX — Section 14: Hydrodynamics of Control Surfaces",
+        "module": "3. Superfícies de controle - lemes",
+        "topic": {
+          "id": "I-pna-v3-ch9-s14-3-28-estol-do-leme",
+          "title": "Estol do leme"
+        }
+      },
+      "provenance": {
+        "method": "individual-source-audit",
+        "audit_id": "PSCPP-MAN-1082-1086-20261210",
+        "reviewed_on": "2026-12-10",
+        "source_verified": true,
+        "answer_preserved": true,
+        "duplicate_review": "reconstructed-to-test-specific-definition-or-procedure; global semantic uniqueness not asserted"
+      }
+    },
+    {
+      "id": "MAN-1083",
+      "subject": "Manobrabilidade do Navio",
+      "module": "4. Controlabilidade e padrões de manobrabilidade",
+      "topic_code": "4.29",
+      "topic": "Curva de giro",
+      "difficulty": "Médio",
+      "style": "Aplicada",
+      "question": "Na definição da IMO MSC.137(76), como deve ser executada a manobra de curva de giro usada nos padrões de manobrabilidade?",
+      "options": [
+        {
+          "key": "A",
+          "text": "Somente para boreste, com 10° de leme, após aproximação com taxa de guinada constante."
+        },
+        {
+          "key": "B",
+          "text": "Para ambos os bordos, mas com leme a zero durante toda a trajetória, medindo apenas a aceleração longitudinal."
+        },
+        {
+          "key": "C",
+          "text": "Para boreste e bombordo, com 35° de leme ou o máximo ângulo permissível na velocidade de ensaio, após aproximação estabilizada com taxa de guinada zero."
+        },
+        {
+          "key": "D",
+          "text": "Apenas após ordem de máquina toda força a ré, até o navio parar na água."
+        },
+        {
+          "key": "E",
+          "text": "Com reversões alternadas de 10° de leme sempre que o aproamento variar 10°, como no ensaio zigue-zague."
+        }
+      ],
+      "correct_answer": "C",
+      "explanation": "A MSC.137(76), Annex 6 §4.2.2, define a curva de giro para ambos os bordos, com 35° de leme ou o máximo permitido na velocidade de ensaio, após aproximação estabilizada com taxa de guinada zero. O ensaio zigue-zague e o teste de parada são manobras distintas.",
+      "source": {
+        "author": "INTERNATIONAL MARITIME ORGANIZATION (IMO)",
+        "title": "Standards for Ship Manoeuvrability",
+        "edition": "Resolution MSC.137(76), adopted 4 December 2002",
+        "catalog_key": "msc137::annex6",
+        "locator": "Annex 6 §4.2.2, p.3",
+        "url": "https://navcen.uscg.gov/sites/default/files/pdf/marcomms/imo/msc_resolutions/Resolution%20MSC.137%2876%29.pdf"
+      },
+      "tags": [
+        "Controlabilidade e padrões de manobrabilidade",
+        "Curva de giro",
+        "curva de giro",
+        "manobrabilidade",
+        "msc137",
+        "msc137::annex6",
+        "curva-de-giro"
+      ],
+      "taxonomy": {
+        "subject_id": "I",
+        "subject_slug": "manobrabilidade",
+        "bibliography_id": "msc137",
+        "chapter_id": "msc137::annex6",
+        "topic_id": "I-msc137-annex6-4-29-curva-de-giro",
+        "subtopic_id": null
+      },
+      "tracking": {
+        "subject_slug": "manobrabilidade",
+        "work": {
+          "id": "msc137",
+          "title": "IMO Resolution MSC.137(76) — Standards for Ship Manoeuvrability",
+          "author": "INTERNATIONAL MARITIME ORGANIZATION (IMO)"
+        },
+        "chapter": {
+          "id": "msc137::annex6",
+          "number": "annex6",
+          "title": "Annex 6 – Standards for Ship Manoeuvrability",
+          "label": "Annex 6 – Standards for Ship Manoeuvrability"
+        },
+        "section": "Annex 6 – Standards for Ship Manoeuvrability",
+        "module": "4. Controlabilidade e padrões de manobrabilidade",
+        "topic": {
+          "id": "I-msc137-annex6-4-29-curva-de-giro",
+          "title": "Curva de giro"
+        }
+      },
+      "provenance": {
+        "method": "individual-source-audit",
+        "audit_id": "PSCPP-MAN-1082-1086-20261210",
+        "reviewed_on": "2026-12-10",
+        "source_verified": true,
+        "answer_preserved": true,
+        "duplicate_review": "reconstructed-to-test-specific-definition-or-procedure; global semantic uniqueness not asserted"
+      }
+    },
+    {
+      "id": "MAN-1084",
+      "subject": "Manobrabilidade do Navio",
+      "module": "4. Controlabilidade e padrões de manobrabilidade",
+      "topic_code": "4.30",
+      "topic": "Avanço na curva de giro",
+      "difficulty": "Difícil",
+      "style": "Aplicada",
+      "question": "Durante o ensaio de curva de giro, qual grandeza a MSC.137(76) denomina avanço (advance)?",
+      "options": [
+        {
+          "key": "A",
+          "text": "A distância transversal ao rumo original, medida quando o aproamento alcança 180° de alteração."
+        },
+        {
+          "key": "B",
+          "text": "O comprimento percorrido ao longo da trajetória curva entre a ordem de leme e a parada completa do navio."
+        },
+        {
+          "key": "C",
+          "text": "O ângulo entre o eixo longitudinal do navio e a direção instantânea da velocidade sobre o fundo."
+        },
+        {
+          "key": "D",
+          "text": "A distância percorrida pelo ponto médio do navio na direção do rumo original, desde a ordem de leme até o aproamento mudar 90°."
+        },
+        {
+          "key": "E",
+          "text": "A distância percorrida na direção perpendicular ao rumo original até o aproamento mudar 90°."
+        }
+      ],
+      "correct_answer": "D",
+      "explanation": "A MSC.137(76), Annex 6 §4.2.3, define avanço pela distância do ponto médio do navio na direção do rumo original, desde a posição da ordem de leme até a mudança de aproamento de 90°. A definição não é a distância ao longo da trajetória nem a medida transversal.",
+      "source": {
+        "author": "INTERNATIONAL MARITIME ORGANIZATION (IMO)",
+        "title": "Standards for Ship Manoeuvrability",
+        "edition": "Resolution MSC.137(76), adopted 4 December 2002",
+        "catalog_key": "msc137::annex6",
+        "locator": "Annex 6 §4.2.3, p.3",
+        "url": "https://navcen.uscg.gov/sites/default/files/pdf/marcomms/imo/msc_resolutions/Resolution%20MSC.137%2876%29.pdf"
+      },
+      "tags": [
+        "Controlabilidade e padrões de manobrabilidade",
+        "Avanço na curva de giro",
+        "avanço na curva de giro",
+        "manobrabilidade",
+        "msc137",
+        "msc137::annex6",
+        "avanco-na-curva-de-giro"
+      ],
+      "taxonomy": {
+        "subject_id": "I",
+        "subject_slug": "manobrabilidade",
+        "bibliography_id": "msc137",
+        "chapter_id": "msc137::annex6",
+        "topic_id": "I-msc137-annex6-4-30-avanco-na-curva-de-giro",
+        "subtopic_id": null
+      },
+      "tracking": {
+        "subject_slug": "manobrabilidade",
+        "work": {
+          "id": "msc137",
+          "title": "IMO Resolution MSC.137(76) — Standards for Ship Manoeuvrability",
+          "author": "INTERNATIONAL MARITIME ORGANIZATION (IMO)"
+        },
+        "chapter": {
+          "id": "msc137::annex6",
+          "number": "annex6",
+          "title": "Annex 6 – Standards for Ship Manoeuvrability",
+          "label": "Annex 6 – Standards for Ship Manoeuvrability"
+        },
+        "section": "Annex 6 – Standards for Ship Manoeuvrability",
+        "module": "4. Controlabilidade e padrões de manobrabilidade",
+        "topic": {
+          "id": "I-msc137-annex6-4-30-avanco-na-curva-de-giro",
+          "title": "Avanço na curva de giro"
+        }
+      },
+      "provenance": {
+        "method": "individual-source-audit",
+        "audit_id": "PSCPP-MAN-1082-1086-20261210",
+        "reviewed_on": "2026-12-10",
+        "source_verified": true,
+        "answer_preserved": true,
+        "duplicate_review": "reconstructed-to-test-specific-definition-or-procedure; global semantic uniqueness not asserted"
+      }
+    },
+    {
+      "id": "MAN-1085",
+      "subject": "Manobrabilidade do Navio",
+      "module": "4. Controlabilidade e padrões de manobrabilidade",
+      "topic_code": "4.31",
+      "topic": "Diâmetro tático",
+      "difficulty": "Fácil",
+      "style": "Aplicada",
+      "question": "Qual definição corresponde ao diâmetro tático no ensaio de curva de giro, segundo a MSC.137(76)?",
+      "options": [
+        {
+          "key": "A",
+          "text": "A distância longitudinal na direção do rumo original até a mudança de aproamento de 90°."
+        },
+        {
+          "key": "B",
+          "text": "A distância ao longo da trajetória entre o início da manobra e o instante de velocidade nula."
+        },
+        {
+          "key": "C",
+          "text": "A distância entre as posições inicial e final do centro de gravidade, sem referência à mudança de aproamento."
+        },
+        {
+          "key": "D",
+          "text": "A distância transversal medida quando o navio alcança 90° de alteração de aproamento."
+        },
+        {
+          "key": "E",
+          "text": "A distância percorrida pelo ponto médio do navio desde a ordem de leme até a mudança de aproamento de 180°, medida perpendicularmente ao rumo original."
+        }
+      ],
+      "correct_answer": "E",
+      "explanation": "A MSC.137(76), Annex 6 §4.2.4, define diâmetro tático pela distância percorrida pelo ponto médio desde a ordem de leme até a mudança de aproamento de 180°, medida perpendicularmente ao rumo original. O avanço é a grandeza longitudinal associada à mudança de 90°.",
+      "source": {
+        "author": "INTERNATIONAL MARITIME ORGANIZATION (IMO)",
+        "title": "Standards for Ship Manoeuvrability",
+        "edition": "Resolution MSC.137(76), adopted 4 December 2002",
+        "catalog_key": "msc137::annex6",
+        "locator": "Annex 6 §4.2.4, p.3",
+        "url": "https://navcen.uscg.gov/sites/default/files/pdf/marcomms/imo/msc_resolutions/Resolution%20MSC.137%2876%29.pdf"
+      },
+      "tags": [
+        "Controlabilidade e padrões de manobrabilidade",
+        "Diâmetro tático",
+        "diâmetro tático",
+        "manobrabilidade",
+        "msc137",
+        "msc137::annex6",
+        "diametro-tatico"
+      ],
+      "taxonomy": {
+        "subject_id": "I",
+        "subject_slug": "manobrabilidade",
+        "bibliography_id": "msc137",
+        "chapter_id": "msc137::annex6",
+        "topic_id": "I-msc137-annex6-4-31-diametro-tatico",
+        "subtopic_id": null
+      },
+      "tracking": {
+        "subject_slug": "manobrabilidade",
+        "work": {
+          "id": "msc137",
+          "title": "IMO Resolution MSC.137(76) — Standards for Ship Manoeuvrability",
+          "author": "INTERNATIONAL MARITIME ORGANIZATION (IMO)"
+        },
+        "chapter": {
+          "id": "msc137::annex6",
+          "number": "annex6",
+          "title": "Annex 6 – Standards for Ship Manoeuvrability",
+          "label": "Annex 6 – Standards for Ship Manoeuvrability"
+        },
+        "section": "Annex 6 – Standards for Ship Manoeuvrability",
+        "module": "4. Controlabilidade e padrões de manobrabilidade",
+        "topic": {
+          "id": "I-msc137-annex6-4-31-diametro-tatico",
+          "title": "Diâmetro tático"
+        }
+      },
+      "provenance": {
+        "method": "individual-source-audit",
+        "audit_id": "PSCPP-MAN-1082-1086-20261210",
+        "reviewed_on": "2026-12-10",
+        "source_verified": true,
+        "answer_preserved": true,
+        "duplicate_review": "reconstructed-to-test-specific-definition-or-procedure; global semantic uniqueness not asserted"
+      }
+    },
+    {
+      "id": "MAN-1086",
+      "subject": "Manobrabilidade do Navio",
+      "module": "4. Controlabilidade e padrões de manobrabilidade",
+      "topic_code": "4.32",
+      "topic": "Zigue-zague",
+      "difficulty": "Médio",
+      "style": "Aplicada",
+      "question": "No ensaio zigue-zague 10°/10° da MSC.137(76), qual sequência descreve corretamente as duas primeiras execuções do leme?",
+      "options": [
+        {
+          "key": "A",
+          "text": "Após aproximação estabilizada com taxa de guinada zero, aplicar 10° para um bordo; quando o aproamento se desviar 10° do rumo original, inverter o leme para 10° no bordo oposto."
+        },
+        {
+          "key": "B",
+          "text": "Aplicar 20° de leme após desvio de 10° e manter o leme até completar 180° de alteração de aproamento."
+        },
+        {
+          "key": "C",
+          "text": "Aplicar 10° de leme apenas depois de o navio atingir 10°/s de taxa de guinada, sem inverter o leme."
+        },
+        {
+          "key": "D",
+          "text": "Inverter o leme somente quando o navio retornar ao rumo original, independentemente do desvio alcançado."
+        },
+        {
+          "key": "E",
+          "text": "Executar a manobra com o navio parado e alternar o leme a cada 10 segundos."
+        }
+      ],
+      "correct_answer": "A",
+      "explanation": "A MSC.137(76), Annex 6 §4.2.6, estabelece aproximação estabilizada com taxa de guinada zero, primeira aplicação de 10° para um bordo e segunda execução com inversão para 10° no bordo oposto quando o aproamento se desviar 10° do rumo original. A terceira execução ocorre após alcançar 10° para o bordo oposto.",
+      "source": {
+        "author": "INTERNATIONAL MARITIME ORGANIZATION (IMO)",
+        "title": "Standards for Ship Manoeuvrability",
+        "edition": "Resolution MSC.137(76), adopted 4 December 2002",
+        "catalog_key": "msc137::annex6",
+        "locator": "Annex 6 §4.2.6, pp.3–4",
+        "url": "https://navcen.uscg.gov/sites/default/files/pdf/marcomms/imo/msc_resolutions/Resolution%20MSC.137%2876%29.pdf"
+      },
+      "tags": [
+        "Controlabilidade e padrões de manobrabilidade",
+        "Zigue-zague",
+        "zigue-zague",
+        "manobrabilidade",
+        "msc137",
+        "msc137::annex6"
+      ],
+      "taxonomy": {
+        "subject_id": "I",
+        "subject_slug": "manobrabilidade",
+        "bibliography_id": "msc137",
+        "chapter_id": "msc137::annex6",
+        "topic_id": "I-msc137-annex6-4-32-zigue-zague",
+        "subtopic_id": null
+      },
+      "tracking": {
+        "subject_slug": "manobrabilidade",
+        "work": {
+          "id": "msc137",
+          "title": "IMO Resolution MSC.137(76) — Standards for Ship Manoeuvrability",
+          "author": "INTERNATIONAL MARITIME ORGANIZATION (IMO)"
+        },
+        "chapter": {
+          "id": "msc137::annex6",
+          "number": "annex6",
+          "title": "Annex 6 – Standards for Ship Manoeuvrability",
+          "label": "Annex 6 – Standards for Ship Manoeuvrability"
+        },
+        "section": "Annex 6 – Standards for Ship Manoeuvrability",
+        "module": "4. Controlabilidade e padrões de manobrabilidade",
+        "topic": {
+          "id": "I-msc137-annex6-4-32-zigue-zague",
+          "title": "Zigue-zague"
+        }
+      },
+      "provenance": {
+        "method": "individual-source-audit",
+        "audit_id": "PSCPP-MAN-1082-1086-20261210",
+        "reviewed_on": "2026-12-10",
+        "source_verified": true,
+        "answer_preserved": true,
+        "duplicate_review": "reconstructed-to-test-specific-definition-or-procedure; global semantic uniqueness not asserted"
+      }
+    }
+  ]
+}
