@@ -17,6 +17,8 @@ assert.equal(edited.taxonomy.bibliography_id, "msc137");
 assert.equal(edited.taxonomy.chapter_id, "msc137::annex6");
 assert.equal(edited.tracking.chapter.id, "msc137::annex6");
 assert.ok(edited.source.locator.includes("§4.2.7"));
+assert.ok(edited.question.includes("para bombordo e para boreste"), "ensaio de curva de giro deve identificar os dois bordos sem duplicação");
+assert.ok(!edited.question.includes("é realizada a bombordo e a boreste é executada"), "redação duplicada da proposição IV");
 assert.ok(edited.source.locator.includes("§4.2.10"));
 assert.ok(edited.explanation.includes("§4.2.3"));
 assert.ok(edited.explanation.includes("§4.2.7"));
