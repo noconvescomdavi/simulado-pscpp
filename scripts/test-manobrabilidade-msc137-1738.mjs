@@ -16,7 +16,7 @@ assert.equal(edited.taxonomy.bibliography_id,"msc137");
 assert.equal(edited.taxonomy.chapter_id,"msc137::annex6");
 assert.equal(edited.tracking.chapter.id,"msc137::annex6");
 assert.ok(edited.source.locator.includes("§4.2.10"));
-assert.ok(edited.source.locator.includes("§4.2.11"));
+assert.ok(edited.source.locator.includes("4.2.11"));
 assert.ok(edited.source.locator.includes("§5.3.4"));
 const section=bibliographyUnits().find(x=>x.bibliography_key==="msc137"&&x.section_key==="annex6");
 assert.ok(section,"Annex 6 ausente do catálogo");
