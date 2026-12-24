@@ -29,7 +29,7 @@ const expected = [
   { id: "MAN-1742", answer: "B", work: "pna-v3", chapter: "pna-v3::ch9-s12", query: "corrente" },
   { id: "MAN-1743", answer: "C", work: "pna-v3", chapter: "pna-v3::ch9-s13", query: "água rasa" },
   { id: "MAN-1744", answer: "D", work: "pna-v3", chapter: "pna-v3::ch9-s13", query: "squat" },
-  { id: "MAN-1745", answer: "E", work: "pna-v3", chapter: "pna-v3::ch9-s13", query: "efeito de banco" },
+  { id: "MAN-1745", answer: "E", work: "pna-v3", chapter: "pna-v3::ch9-s13", query: "canal" },
 ];
 
 const byId = new Map(canonical.questions.map((q) => [String(q.id), q]));
