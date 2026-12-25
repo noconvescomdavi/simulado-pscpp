@@ -6,6 +6,7 @@ const read = async (path) => readFile(new URL(path, import.meta.url), "utf8");
 const canonical = JSON.parse(await read("../data/questions/manobrabilidade.json"));
 const pack = JSON.parse(await read("../data/question-restorations/manobrabilidade-auditoria-1741-1743.json"));
 const pack1745 = JSON.parse(await read("../data/question-restorations/manobrabilidade-auditoria-man1745.json"));
+const pack1746 = JSON.parse(await read("../data/question-restorations/manobrabilidade-auditoria-man1746.json"));
 const loader = await read("../lib/question-restorations.js");
 const serving = await read("../lib/question-banks-source.js");
 const filters = await read("../lib/question-filters.js");
@@ -15,6 +16,8 @@ assert.ok(loader.includes('import manAudit1741_1743 from "../data/question-resto
 assert.ok(loader.includes("...manAudit1741_1743.questions"), "pack anterior não conectado a auditedContentEdits");
 assert.ok(loader.includes('import manAudit1745 from "../data/question-restorations/manobrabilidade-auditoria-man1745.json";'));
 assert.ok(loader.includes("...manAudit1745.questions"), "MAN-1745 não conectado a auditedContentEdits");
+assert.ok(loader.includes('import manAudit1746 from "../data/question-restorations/manobrabilidade-auditoria-man1746.json";'));
+assert.ok(loader.includes("...manAudit1746.questions"), "MAN-1746 não conectado a auditedContentEdits");
 assert.ok(serving.includes(".map(q => applyContentEditorialRestoration(slug, q))"), "serving não aplica os overrides editoriais");
 assert.ok(serving.includes(".filter(q => isCanonicalAuditedNormam112(q) || isQuestionActive(q))"), "política de atividade não localizada no serving");
 assert.ok(filters.includes("filters.work_id && taxonomy.work.id !== filters.work_id"));
@@ -30,11 +33,12 @@ const expected = [
   { id: "MAN-1743", answer: "C", work: "pna-v3", chapter: "pna-v3::ch9-s13", query: "água rasa" },
   { id: "MAN-1744", answer: "D", work: "pna-v3", chapter: "pna-v3::ch9-s13", query: "squat" },
   { id: "MAN-1745", answer: "E", work: "pna-v3", chapter: "pna-v3::ch9-s13", query: "canal" },
+  { id: "MAN-1746", answer: "A", work: "pna-v3", chapter: "pna-v3::ch9-s13", query: "navio" },
 ];
 
 const byId = new Map(canonical.questions.map((q) => [String(q.id), q]));
 assert.equal(byId.size, canonical.questions.length, "IDs duplicados no canônico");
-const allPackQuestions = [...pack.questions, ...pack1745.questions];
+const allPackQuestions = [...pack.questions, ...pack1745.questions, ...pack1746.questions];
 assert.equal(allPackQuestions.length, expected.length);
 
 const mergedQuestions = [];
@@ -71,5 +75,7 @@ assert.ok(facets.chapters.some((x) => x.id === "pna-v3::ch9-s12"));
 assert.ok(facets.chapters.some((x) => x.id === "pna-v3::ch9-s13"));
 assert.ok(mergedQuestions.some((q) => q.id === "MAN-1744" && q.source.locator.includes("§13.5")));
 assert.ok(mergedQuestions.some((q) => q.id === "MAN-1745" && q.source.locator.includes("§13.3")));
+assert.ok(mergedQuestions.some((q) => q.id === "MAN-1746" && q.source.locator.includes("§13.4")));
+assert.equal(pack1746.questions.length, 1);
 assert.equal(pack1745.questions.length, 1);
-console.log("MAN-1741–1745: JSON, IDs, gabaritos, alternativas, fontes, taxonomia, preservação de estado, conexão ao serving e filtros runtime validados.");
+console.log("MAN-1741–1746: JSON, IDs, gabaritos, alternativas, fontes, taxonomia, preservação de estado, conexão ao serving e filtros runtime validados.");
