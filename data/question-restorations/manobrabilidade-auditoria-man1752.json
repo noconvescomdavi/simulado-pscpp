@@ -1,0 +1,93 @@
+{
+  "questions": [
+    {
+      "id": "MAN-1752",
+      "question": "Segundo a IMO MSC.1/Circ.1228, qual descrição distingue corretamente as duas condições de encontro associadas ao rolamento paramétrico?",
+      "options": [
+        {
+          "key": "A",
+          "text": "O rolamento paramétrico depende exclusivamente do período próprio da onda, sem relação com o período de encontro ou com o período natural de rolamento."
+        },
+        {
+          "key": "B",
+          "text": "Pode ocorrer quando o período de encontro é aproximadamente igual ao período natural de rolamento (razão 1:1), ou quando é aproximadamente metade desse período (razão 1:0,5); a variação de estabilidade entre crista e cava pode produzir grandes amplitudes."
+        },
+        {
+          "key": "C",
+          "text": "A razão 1:1 significa que a estabilidade atinge seu mínimo duas vezes por ciclo de rolamento, enquanto a razão 1:0,5 significa uma única vez."
+        },
+        {
+          "key": "D",
+          "text": "O fenômeno ocorre apenas em mares de popa e alheta, porque arfagem e movimento vertical em mares de proa não influenciam a variação de estabilidade."
+        },
+        {
+          "key": "E",
+          "text": "A razão 1:0,5 significa que o período de encontro é o dobro do período natural de rolamento, produzindo necessariamente movimento simétrico em qualquer condição."
+        }
+      ],
+      "correct_answer": "B",
+      "explanation": "A IMO atribui o rolamento paramétrico à variação da estabilidade entre as posições do navio na crista e na cava. Na condição de razão de encontro 1:1, a estabilidade atinge um mínimo uma vez por período de rolamento e a resposta tende a ser assimétrica. Na condição 1:0,5, o mínimo ocorre duas vezes por período e a resposta tende a ser simétrica, com grandes amplitudes. A circular também esclarece que arfagem e movimento vertical em mares de proa ou amura podem ampliar a variação de estabilidade. A alternativa B reúne corretamente as duas relações; as demais trocam as razões, a frequência dos mínimos ou restringem indevidamente o fenômeno.",
+      "source": {
+        "author": "INTERNATIONAL MARITIME ORGANIZATION (IMO)",
+        "title": "Revised Guidance to the Master for Avoiding Dangerous Situations in Adverse Weather and Sea Conditions",
+        "edition": "MSC.1/Circ.1228, 11 January 2007",
+        "locator": "Annex, §3.3.1(.1)–(.2), printed pp.3–4 (official PDF pp.5–6); supporting context §3.3.2, printed p.4 (PDF p.6)",
+        "url": "https://wwwcdn.imo.org/localresources/en/OurWork/Safety/Documents/Stability/MSC.1-CIRC.1228.pdf"
+      },
+      "tags": [
+        "Mar adverso e informações de manobra a bordo",
+        "Rolamento paramétrico",
+        "período de encontro",
+        "período natural de rolamento",
+        "variação de estabilidade",
+        "msc1228",
+        "msc1228::s3",
+        "rolamento-parametrico"
+      ],
+      "taxonomy": {
+        "subject_id": "I",
+        "subject_slug": "manobrabilidade",
+        "bibliography_id": "msc1228",
+        "chapter_id": "msc1228::s3",
+        "topic_id": "I-msc1228-s3-6-50-rolamento-parametrico",
+        "subtopic_id": null
+      },
+      "tracking": {
+        "subject_slug": "manobrabilidade",
+        "work": {
+          "id": "msc1228",
+          "title": "IMO MSC.1/Circ.1228 — Revised Guidance in Adverse Weather",
+          "author": "INTERNATIONAL MARITIME ORGANIZATION (IMO)"
+        },
+        "chapter": {
+          "id": "msc1228::s3",
+          "number": "s3",
+          "title": "3. Dangerous phenomena",
+          "label": "3. Dangerous phenomena"
+        },
+        "section": "§3.3.1(.1)–(.2) — Parametric roll motions",
+        "module": "6. Mar adverso e informações de manobra a bordo",
+        "topic": {
+          "id": "I-msc1228-s3-6-50-rolamento-parametrico",
+          "title": "Rolamento paramétrico"
+        }
+      },
+      "provenance": {
+        "technical_audit": {
+          "baseline_commit": "ed166b3cab90597c527b286c8fe526d873f1260d",
+          "reason": "individual-source-audit-man1752",
+          "reviewed_on": "2026-12-25",
+          "method": "official-imo-primary-circular-direct-review",
+          "supporting_sources": [
+            {
+              "author": "International Maritime Organization",
+              "title": "MSC.1/Circ.1228",
+              "locator": "Annex §3.3.1(.1)–(.2), printed pp.3–4, official PDF pp.5–6",
+              "url": "https://wwwcdn.imo.org/localresources/en/OurWork/Safety/Documents/Stability/MSC.1-CIRC.1228.pdf"
+            }
+          ]
+        }
+      }
+    }
+  ]
+}
