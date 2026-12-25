@@ -1,6 +1,7 @@
 import assert from "node:assert/strict";
 import { readFile } from "node:fs/promises";
 import { questionMatchesFilters, buildQuestionFilterFacets } from "../lib/question-filters.js";
+import { applyContentEditorialRestoration } from "../lib/question-restorations.js";
 
 const read = async (path) => readFile(new URL(path, import.meta.url), "utf8");
 const canonical = JSON.parse(await read("../data/questions/manobrabilidade.json"));
@@ -50,6 +51,11 @@ for (const item of expected) {
   assert.equal(matches.length, 1, `${item.id}: override duplicado ou ausente`);
   const edit = matches[0];
   const merged = { ...original, ...edit, source: { ...original.source, ...edit.source }, provenance: { ...original.provenance, ...edit.provenance } };
+  const served = applyContentEditorialRestoration("manobrabilidade", original);
+  assert.equal(served.id, original.id, `${item.id}: serving alterou ID`);
+  assert.equal(served.question, edit.question, `${item.id}: serving não aplicou enunciado override`);
+  assert.equal(served.correct_answer, item.answer, `${item.id}: serving não aplicou gabarito override`);
+  assert.equal(served.source.locator, edit.source.locator, `${item.id}: serving não aplicou localizador override`);
 
   assert.equal(merged.id, original.id);
   assert.equal(merged.correct_answer, item.answer);
