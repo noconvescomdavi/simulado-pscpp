@@ -21,6 +21,7 @@ const pack1756 = JSON.parse(await read("../data/question-restorations/manobrabil
 const pack1757 = JSON.parse(await read("../data/question-restorations/manobrabilidade-auditoria-man1757.json"));
 const pack1758 = JSON.parse(await read("../data/question-restorations/manobrabilidade-auditoria-man1758.json"));
 const pack1759 = JSON.parse(await read("../data/question-restorations/manobrabilidade-auditoria-man1759.json"));
+const pack1760 = JSON.parse(await read("../data/question-restorations/manobrabilidade-auditoria-man1760.json"));
 const loader = await read("../lib/question-restorations.js");
 const serving = await read("../lib/question-banks-source.js");
 const filters = await read("../lib/question-filters.js");
@@ -147,6 +148,12 @@ assert.ok(mergedQuestions.some((q) => q.id === "MAN-1756" && q.source.locator.in
 assert.ok(mergedQuestions.some((q) => q.id === "MAN-1757" && q.source.locator.includes("§4.1.2") && q.explanation.includes("quebra de ondas")), "MAN-1757 deve refletir a decomposição do §4.1.2");
 assert.ok(mergedQuestions.some((q) => q.id === "MAN-1758" && q.source.locator.includes("§§6.2.1–6.2.3") && q.explanation.includes("Eq. 6.7")), "MAN-1758 deve refletir as relações de tensão de cisalhamento e atrito local do Capítulo 6");
 assert.ok(mergedQuestions.some((q) => q.id === "MAN-1759" && q.source.locator.includes("§5.5") && q.source.locator.includes("Eq. (5.31)") && q.explanation.includes("resultante longitudinal")), "MAN-1759 deve refletir a definição de resistência de formação de ondas do §5.5");
+assert.ok(mergedQuestions.some((q) => q.id === "MAN-1760" && q.correct_answer === "E" && q.source.locator.includes("§2.1") && q.explanation.includes("Lpp")), "MAN-1760 deve refletir a definição oficial de Reynolds da ITTC 2024");
+assert.equal(pack1760.questions.length, 1);
+assert.equal(new Set(pack1760.questions[0].options.map((o) => o.text)).size, 5);
+assert.equal(mergedQuestions.find((q) => q.id === "MAN-1760").taxonomy.bibliography_id, "ittc-resistance-cfd-2024");
+assert.ok(facets.works.some((x) => x.id === "ittc-resistance-cfd-2024"));
+assert.ok(facets.chapters.some((x) => x.id === "ittc-resistance-cfd-2024::sec2-1"));
 assert.notEqual(mergedQuestions.find(q => q.id === "MAN-1758").question, byId.get("MAN-732").question, "MAN-1758 não deve duplicar o enunciado de MAN-732");
 assert.notEqual(mergedQuestions.find(q => q.id === "MAN-1755").question, byId.get("MAN-295").question, "MAN-1755 duplicou literalmente MAN-295");
 assert.notEqual(mergedQuestions.find(q => q.id === "MAN-1755").question, byId.get("MAN-1754").question, "MAN-1755 duplicou literalmente MAN-1754");
