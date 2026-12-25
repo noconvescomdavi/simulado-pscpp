@@ -25,23 +25,23 @@ Correção no commit f45d4cd022f57248682a30116c40fb9a716fb102:
 - incluído MAN-1762 no vetor expected com gabarito B, obra larsson-resistance, capítulo larsson-resistance::ch3 e filtro por “similitude”;
 - incluído pack1762.questions em allPackQuestions;
 - adicionada asserção explícita da importação e conexão ao auditedContentEdits.
-O novo commit ainda aguarda resultado do gate e do build. Não declarar o teste aprovado até a execução concluída.
+No novo commit f45d4cd, npm ci e o teste Node de serving/filtros concluíram SUCCESS (run 51851376691). O build npm run build permanece IN_PROGRESS na última consulta; portanto o gate completo ainda não está aprovado.
 
-## Estado dos gates no SHA anterior 03c19685
+## Estado dos gates no SHA anterior 03c19685 e revalidação
 - Full Question Bank Audit: SUCCESS (run 51844528288).
 - Audit Main Question Banks: SUCCESS (run 51844528257).
 - Gate Manobrabilidade MAN-1741–1762: FAILURE (run 51844528273), pelo erro de matriz acima; correção aplicada em f45d4cd.
 - CI: FAILURE (run 51844528269), teste Complete assertion stems/shared component regression; falha ANV-0006, divergência de hash já identificada historicamente na baseline main.
 - PSCPP Integral Bank Audit: FAILURE (run 51844528260), taxonomy validation de Arte Naval; fora do diff de Manobrabilidade, sem baseline integral equivalente demonstrada.
-- O build do gate dedicado foi skipped porque o teste falhou antes dele.
+- O build do gate no SHA 03c19685 foi skipped porque o teste falhou antes dele.\n- Reexecução no SHA f45d4cd: npm ci SUCCESS; teste Node SUCCESS; npm run build IN_PROGRESS (run 51851376691).
 
 ## Vercel
 - Preview SHA 03c19685: READY, deployment dpl_8Mi5h3YmtbMdrTprtfzYuNMhPi26. Isso valida apenas o preview desse commit, não o commit subsequente f45d4cd.
-- Preview do commit f45d4cd: BUILDING no último polling, deployment dpl_BRmSnMRCyADAnYCDZfx7FhDAPPcN.
+- Preview do commit f45d4cd: BUILDING, deployment dpl_BRmSnMRCyADAnYCDZfx7FhDAPPcN.\n- Preview do checkpoint documental 6f33e349: QUEUED, deployment dpl_Aa5PaogtjCctwi6yZ9FK3vDCWhdT.
 - Production: READY somente para main ed166b3cab90597c527b286c8fe526d873f1260d (deployment dpl_D8raSBukkJzgsTe3TZXR3vEHoixc). Nenhuma correção publicada.
 
 ## PR / integração
-PR #432 permanece OPEN, DRAFT e não merged. A API marcou mergeable=false após a atualização; investigar estado/conflitos e branch protections após os checks. Compare main...branch: 108 commits ahead, 0 behind, merge base main. Não contornar proteção nem fazer merge com checks obrigatórios falhando.
+PR #432 permanece OPEN, DRAFT e não merged; último estado reportou mergeable=true. Compare main...branch: 108 commits ahead, 0 behind, merge base main. Compare main...branch: 108 commits ahead, 0 behind, merge base main. Não contornar proteção nem fazer merge com checks obrigatórios falhando.
 PR #422 e demais PRs de auditoria devem ser reconciliados antes de integração global.
 
 ## Próximo lote
