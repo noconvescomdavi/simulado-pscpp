@@ -22,6 +22,7 @@ const pack1757 = JSON.parse(await read("../data/question-restorations/manobrabil
 const pack1758 = JSON.parse(await read("../data/question-restorations/manobrabilidade-auditoria-man1758.json"));
 const pack1759 = JSON.parse(await read("../data/question-restorations/manobrabilidade-auditoria-man1759.json"));
 const pack1760 = JSON.parse(await read("../data/question-restorations/manobrabilidade-auditoria-man1760.json"));
+const pack1761 = JSON.parse(await read("../data/question-restorations/manobrabilidade-auditoria-man1761.json"));
 const loader = await read("../lib/question-restorations.js");
 const serving = await read("../lib/question-banks-source.js");
 const filters = await read("../lib/question-filters.js");
@@ -52,6 +53,7 @@ assert.ok(loader.includes('import manAudit1756 from "../data/question-restoratio
 assert.ok(loader.includes("...manAudit1756.questions"), "MAN-1756 não conectado ao serving");
 assert.ok(loader.includes('import manAudit1760 from "../data/question-restorations/manobrabilidade-auditoria-man1760.json";'));
 assert.ok(loader.includes("...manAudit1760.questions"), "MAN-1760 não conectado a auditedContentEdits");
+assert.ok(loader.includes("...manAudit1761.questions"), "MAN-1761 não conectado a auditedContentEdits");
 assert.ok(loader.includes("...manAudit1755.questions"), "MAN-1755 não conectado ao serving");
 assert.ok(serving.includes(".map(q => applyContentEditorialRestoration(slug, q))"), "serving não aplica os overrides editoriais");
 assert.ok(serving.includes(".filter(q => isCanonicalAuditedNormam112(q) || isQuestionActive(q))"), "política de atividade não localizada no serving");
@@ -86,11 +88,12 @@ const expected = [
   { id: "MAN-1758", answer: "C", work: "larsson-resistance", chapter: "larsson-resistance::ch6", query: "camada-limite" },
   { id: "MAN-1759", answer: "D", work: "larsson-resistance", chapter: "larsson-resistance::ch5", query: "resistência de formação de ondas" },
   { id: "MAN-1760", answer: "E", work: "ittc-resistance-cfd-2024", chapter: "ittc-resistance-cfd-2024::sec2-1", query: "parâmetro adimensional" },
+  { id: "MAN-1761", answer: "A", work: "larsson-resistance", chapter: "larsson-resistance::ch3", query: "número de froude" },
 ];
 
 const byId = new Map(canonical.questions.map((q) => [String(q.id), q]));
 assert.equal(byId.size, canonical.questions.length, "IDs duplicados no canônico");
-const allPackQuestions = [...pack.questions, ...pack1745.questions, ...pack1746.questions, ...pack1747.questions, ...pack1748.questions, ...pack1749.questions, ...pack1750.questions, ...pack1751.questions, ...pack1752.questions, ...pack1753.questions, ...pack1754.questions, ...pack1755.questions, ...pack1756.questions, ...pack1757.questions, ...pack1758.questions, ...pack1759.questions, ...pack1760.questions];
+const allPackQuestions = [...pack.questions, ...pack1745.questions, ...pack1746.questions, ...pack1747.questions, ...pack1748.questions, ...pack1749.questions, ...pack1750.questions, ...pack1751.questions, ...pack1752.questions, ...pack1753.questions, ...pack1754.questions, ...pack1755.questions, ...pack1756.questions, ...pack1757.questions, ...pack1758.questions, ...pack1759.questions, ...pack1760.questions, ...pack1761.questions];
 assert.equal(allPackQuestions.length, expected.length);
 
 const mergedQuestions = [];
@@ -132,6 +135,7 @@ assert.ok(facets.works.some((x) => x.id === "msc1228"));
 assert.ok(facets.works.some((x) => x.id === "a601"));
 assert.ok(facets.chapters.some((x) => x.id === "a601::s1"));
 assert.ok(facets.chapters.some((x) => x.id === "larsson-resistance::ch6"));
+assert.ok(facets.chapters.some((x) => x.id === "larsson-resistance::ch3"));
 assert.ok(facets.chapters.some((x) => x.id === "larsson-resistance::ch5"));
 assert.ok(facets.chapters.some((x) => x.id === "pna-v3::ch9-s12"));
 assert.ok(facets.chapters.some((x) => x.id === "pna-v3::ch9-s13"));
@@ -158,6 +162,9 @@ assert.equal(new Set(pack1760.questions[0].options.map((o) => o.text)).size, 5);
 assert.equal(mergedQuestions.find((q) => q.id === "MAN-1760").taxonomy.bibliography_id, "ittc-resistance-cfd-2024");
 assert.ok(facets.works.some((x) => x.id === "ittc-resistance-cfd-2024"));
 assert.ok(facets.chapters.some((x) => x.id === "ittc-resistance-cfd-2024::sec2-1"));
+assert.ok(mergedQuestions.some((q) => q.id === "MAN-1761" && q.correct_answer === "A" && q.source.locator.includes("Eq. (3.13)") && q.source.locator.includes("§3.3.1") && q.explanation.includes("gravidade")));
+assert.equal(pack1761.questions.length, 1);
+assert.equal(mergedQuestions.find((q) => q.id === "MAN-1761").taxonomy.bibliography_id, "larsson-resistance");
 assert.notEqual(mergedQuestions.find(q => q.id === "MAN-1758").question, byId.get("MAN-732").question, "MAN-1758 não deve duplicar o enunciado de MAN-732");
 assert.notEqual(mergedQuestions.find(q => q.id === "MAN-1755").question, byId.get("MAN-295").question, "MAN-1755 duplicou literalmente MAN-295");
 assert.notEqual(mergedQuestions.find(q => q.id === "MAN-1755").question, byId.get("MAN-1754").question, "MAN-1755 duplicou literalmente MAN-1754");
