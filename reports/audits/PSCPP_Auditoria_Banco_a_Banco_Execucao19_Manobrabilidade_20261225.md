@@ -3,7 +3,7 @@ Data: 25/12/2026
 Banco: Manobrabilidade
 Lote individual: MAN-1760
 PR: #432 — branch `audit/manobrabilidade-1741-1743-fontes-20261224`
-HEAD de código: `b8c1045244da16f70bb98b42def57c390f974c47`
+HEAD de código após correção do teste: `a97a3452a38e2e598d6a39f06d09ec0363f5e854`
 
 ## Reconciliação
 - Main confirmada: `b3db0c3ddda46c7deb87ae239a0ef33f848c8341`.
