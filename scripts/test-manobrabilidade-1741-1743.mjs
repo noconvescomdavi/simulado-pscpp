@@ -19,6 +19,7 @@ const pack1754 = JSON.parse(await read("../data/question-restorations/manobrabil
 const pack1755 = JSON.parse(await read("../data/question-restorations/manobrabilidade-auditoria-man1755.json"));
 const pack1756 = JSON.parse(await read("../data/question-restorations/manobrabilidade-auditoria-man1756.json"));
 const pack1757 = JSON.parse(await read("../data/question-restorations/manobrabilidade-auditoria-man1757.json"));
+const pack1758 = JSON.parse(await read("../data/question-restorations/manobrabilidade-auditoria-man1758.json"));
 const loader = await read("../lib/question-restorations.js");
 const serving = await read("../lib/question-banks-source.js");
 const filters = await read("../lib/question-filters.js");
@@ -77,11 +78,12 @@ const expected = [
   { id: "MAN-1755", answer: "E", work: "a601", chapter: "a601::s1", query: "curvas de giro" },
   { id: "MAN-1756", answer: "A", work: "msc1228", chapter: "msc1228::s1", query: "adversas" },
   { id: "MAN-1757", answer: "B", work: "larsson-resistance", chapter: "larsson-resistance::ch4", query: "resistência total" },
+  { id: "MAN-1758", answer: "C", work: "larsson-resistance", chapter: "larsson-resistance::ch6", query: "camada-limite" },
 ];
 
 const byId = new Map(canonical.questions.map((q) => [String(q.id), q]));
 assert.equal(byId.size, canonical.questions.length, "IDs duplicados no canônico");
-const allPackQuestions = [...pack.questions, ...pack1745.questions, ...pack1746.questions, ...pack1747.questions, ...pack1748.questions, ...pack1749.questions, ...pack1750.questions, ...pack1751.questions, ...pack1752.questions, ...pack1753.questions, ...pack1754.questions, ...pack1755.questions, ...pack1756.questions, ...pack1757.questions];
+const allPackQuestions = [...pack.questions, ...pack1745.questions, ...pack1746.questions, ...pack1747.questions, ...pack1748.questions, ...pack1749.questions, ...pack1750.questions, ...pack1751.questions, ...pack1752.questions, ...pack1753.questions, ...pack1754.questions, ...pack1755.questions, ...pack1756.questions, ...pack1757.questions, ...pack1758.questions];
 assert.equal(allPackQuestions.length, expected.length);
 
 const mergedQuestions = [];
@@ -122,6 +124,7 @@ assert.ok(facets.works.some((x) => x.id === "pna-v3"));
 assert.ok(facets.works.some((x) => x.id === "msc1228"));
 assert.ok(facets.works.some((x) => x.id === "a601"));
 assert.ok(facets.chapters.some((x) => x.id === "a601::s1"));
+assert.ok(facets.chapters.some((x) => x.id === "larsson-resistance::ch6"));
 assert.ok(facets.chapters.some((x) => x.id === "pna-v3::ch9-s12"));
 assert.ok(facets.chapters.some((x) => x.id === "pna-v3::ch9-s13"));
 assert.ok(mergedQuestions.some((q) => q.id === "MAN-1744" && q.source.locator.includes("§13.5")));
@@ -139,6 +142,8 @@ assert.ok(mergedQuestions.some((q) => q.id === "MAN-1754" && q.question.includes
 assert.ok(mergedQuestions.some((q) => q.id === "MAN-1755" && q.source.locator.includes("Appendix 2") && q.source.locator.includes("p.6") && q.options.find(o => o.key === "E")?.text.includes("água rasa")), "MAN-1755 deve refletir o diagrama de curvas de giro do Appendix 2");
 assert.ok(mergedQuestions.some((q) => q.id === "MAN-1756" && q.source.locator.includes("§§1.1–1.2") && q.explanation.includes("forte ondulação")), "MAN-1756 deve refletir a definição de condições adversas e vulnerabilidade da IMO");
 assert.ok(mergedQuestions.some((q) => q.id === "MAN-1757" && q.source.locator.includes("§4.1.2") && q.explanation.includes("quebra de ondas")), "MAN-1757 deve refletir a decomposição do §4.1.2");
+assert.ok(mergedQuestions.some((q) => q.id === "MAN-1758" && q.source.locator.includes("§§6.2.1–6.2.3") && q.explanation.includes("Eq. 6.7")), "MAN-1758 deve refletir as relações de tensão de cisalhamento e atrito local do Capítulo 6");
+assert.notEqual(mergedQuestions.find(q => q.id === "MAN-1758").question, byId.get("MAN-732").question, "MAN-1758 não deve duplicar o enunciado de MAN-732");
 assert.notEqual(mergedQuestions.find(q => q.id === "MAN-1755").question, byId.get("MAN-295").question, "MAN-1755 duplicou literalmente MAN-295");
 assert.notEqual(mergedQuestions.find(q => q.id === "MAN-1755").question, byId.get("MAN-1754").question, "MAN-1755 duplicou literalmente MAN-1754");
 assert.notEqual(mergedQuestions.find(q => q.id === "MAN-1754").question, byId.get("MAN-291").question, "MAN-1754 duplicou literalmente MAN-291");
@@ -146,6 +151,7 @@ assert.equal(pack1754.questions.length, 1);
 assert.equal(pack1755.questions.length, 1);
 assert.equal(pack1756.questions.length, 1);
 assert.equal(pack1757.questions.length, 1);
+assert.equal(pack1758.questions.length, 1);
 assert.equal(pack1752.questions.length, 1);
 assert.equal(pack1753.questions.length, 1);
 assert.ok(facets.chapters.some((x) => x.id === "msc1228::s4"));
