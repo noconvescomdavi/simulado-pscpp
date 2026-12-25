@@ -11,7 +11,7 @@ Data: 2026-12-25
 - PR #432, branch audit/manobrabilidade-1741-1743-fontes-20261224.
 
 ## MAN-1762 — cotejo e correção
-Fonte primária: Larsson & Raven, Ship Resistance and Flow (2010), PDF original da Biblioteca/Drive; Chapter 3 §3.2 Eq. (3.11), printed p.11/PDF p.28; §§3.3.1–3.3.2, printed pp.11–12/PDF pp.28–29.
+Fonte primária relida nesta execução na Biblioteca: Larsson & Raven, Ship Resistance and Flow (2010), PDF original; páginas PDF 28–29 (páginas impressas 11–12). §3.2 Eq. (3.11): Rn=UL/ν; §3.3.1 exige igualdade de Reynolds para similaridade viscosa; §3.3.2 descreve a impossibilidade prática de igualar simultaneamente Reynolds/Froude em modelo menor no mesmo fluido ajustando apenas a velocidade. Texto extraído diretamente do PDF; a imagem de página 29 não estava disponível no leitor, e nenhuma figura foi usada como evidência.
 - Defeitos do original: assertivas I/III redundantes; II/IV repetiam alegação falsa sobre potência no eixo; justificativa circular; localizador genérico Chapters 1–8.
 - Override reescreve as quatro assertivas para tratar Reynolds, similitude viscosa e impossibilidade prática de igualar simultaneamente Reynolds/Froude em modelo reduzido no mesmo fluido.
 - Sequência correta I e III verdadeiras; gabarito B preservado.
