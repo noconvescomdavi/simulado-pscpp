@@ -10,6 +10,7 @@ const pack1745 = JSON.parse(await read("../data/question-restorations/manobrabil
 const pack1746 = JSON.parse(await read("../data/question-restorations/manobrabilidade-auditoria-man1746.json"));
 const pack1747 = JSON.parse(await read("../data/question-restorations/manobrabilidade-auditoria-man1747.json"));
 const pack1748 = JSON.parse(await read("../data/question-restorations/manobrabilidade-auditoria-man1748.json"));
+const pack1749 = JSON.parse(await read("../data/question-restorations/manobrabilidade-auditoria-man1749.json"));
 const loader = await read("../lib/question-restorations.js");
 const serving = await read("../lib/question-banks-source.js");
 const filters = await read("../lib/question-filters.js");
@@ -25,6 +26,8 @@ assert.ok(loader.includes('import manAudit1747 from "../data/question-restoratio
 assert.ok(loader.includes("...manAudit1747.questions"), "MAN-1747 não conectado a auditedContentEdits");
 assert.ok(loader.includes('import manAudit1748 from "../data/question-restorations/manobrabilidade-auditoria-man1748.json";'));
 assert.ok(loader.includes("...manAudit1748.questions"), "MAN-1748 não conectado a auditedContentEdits");
+assert.ok(loader.includes('import manAudit1749 from "../data/question-restorations/manobrabilidade-auditoria-man1749.json";'));
+assert.ok(loader.includes("...manAudit1749.questions"), "MAN-1749 não conectado a auditedContentEdits");
 assert.ok(serving.includes(".map(q => applyContentEditorialRestoration(slug, q))"), "serving não aplica os overrides editoriais");
 assert.ok(serving.includes(".filter(q => isCanonicalAuditedNormam112(q) || isQuestionActive(q))"), "política de atividade não localizada no serving");
 assert.ok(filters.includes("filters.work_id && taxonomy.work.id !== filters.work_id"));
@@ -44,11 +47,12 @@ const expected = [
   { id: "MAN-1746", answer: "A", work: "pna-v3", chapter: "pna-v3::ch9-s13", query: "navio" },
   { id: "MAN-1747", answer: "B", work: "pna-v3", chapter: "pna-v3::ch9-s13", query: "canal" },
   { id: "MAN-1748", answer: "C", work: "mgn-199", chapter: "mgn-199::s3", query: "folga sob a quilha" },
+  { id: "MAN-1749", answer: "D", work: "msc1228", chapter: "msc1228::s3", query: "surf-riding" },
 ];
 
 const byId = new Map(canonical.questions.map((q) => [String(q.id), q]));
 assert.equal(byId.size, canonical.questions.length, "IDs duplicados no canônico");
-const allPackQuestions = [...pack.questions, ...pack1745.questions, ...pack1746.questions, ...pack1747.questions, ...pack1748.questions];
+const allPackQuestions = [...pack.questions, ...pack1745.questions, ...pack1746.questions, ...pack1747.questions, ...pack1748.questions, ...pack1749.questions];
 assert.equal(allPackQuestions.length, expected.length);
 
 const mergedQuestions = [];
@@ -86,6 +90,7 @@ for (const item of expected) {
 }
 const facets = buildQuestionFilterFacets(mergedQuestions, "manobrabilidade");
 assert.ok(facets.works.some((x) => x.id === "pna-v3"));
+assert.ok(facets.works.some((x) => x.id === "msc1228"));
 assert.ok(facets.chapters.some((x) => x.id === "pna-v3::ch9-s12"));
 assert.ok(facets.chapters.some((x) => x.id === "pna-v3::ch9-s13"));
 assert.ok(mergedQuestions.some((q) => q.id === "MAN-1744" && q.source.locator.includes("§13.5")));
@@ -93,8 +98,10 @@ assert.ok(mergedQuestions.some((q) => q.id === "MAN-1745" && q.source.locator.in
 assert.ok(mergedQuestions.some((q) => q.id === "MAN-1746" && q.source.locator.includes("§13.4")));
 assert.ok(mergedQuestions.some((q) => q.id === "MAN-1747" && q.source.locator.includes("§13.3")));
 assert.ok(mergedQuestions.some((q) => q.id === "MAN-1748" && q.source.locator.includes("§3.1")));
+assert.ok(mergedQuestions.some((q) => q.id === "MAN-1749" && q.source.locator.includes("§3.1.1")));
+assert.equal(pack1749.questions.length, 1);
 assert.equal(pack1746.questions.length, 1);
 assert.equal(pack1747.questions.length, 1);
 assert.equal(pack1748.questions.length, 1);
 assert.equal(pack1745.questions.length, 1);
-console.log("MAN-1741–1748: JSON, IDs, gabaritos, alternativas, fontes, taxonomia, preservação de estado, conexão ao serving e filtros runtime validados.");
+console.log("MAN-1741–1749: JSON, IDs, gabaritos, alternativas, fontes, taxonomia, preservação de estado, conexão ao serving e filtros runtime validados.");
