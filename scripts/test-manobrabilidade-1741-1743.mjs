@@ -24,6 +24,7 @@ const pack1759 = JSON.parse(await read("../data/question-restorations/manobrabil
 const pack1760 = JSON.parse(await read("../data/question-restorations/manobrabilidade-auditoria-man1760.json"));
 const pack1761 = JSON.parse(await read("../data/question-restorations/manobrabilidade-auditoria-man1761.json"));
 const pack1762 = JSON.parse(await read("../data/question-restorations/manobrabilidade-auditoria-man1762.json"));
+const pack1763 = JSON.parse(await read("../data/question-restorations/manobrabilidade-auditoria-man1763.json"));
 const loader = await read("../lib/question-restorations.js");
 const serving = await read("../lib/question-banks-source.js");
 const filters = await read("../lib/question-filters.js");
@@ -57,6 +58,8 @@ assert.ok(loader.includes("...manAudit1760.questions"), "MAN-1760 não conectado
 assert.ok(loader.includes("...manAudit1761.questions"), "MAN-1761 não conectado a auditedContentEdits");
 assert.ok(loader.includes('import manAudit1762 from "../data/question-restorations/manobrabilidade-auditoria-man1762.json";'));
 assert.ok(loader.includes("...manAudit1762.questions"), "MAN-1762 não conectado a auditedContentEdits");
+assert.ok(loader.includes('import manAudit1763 from "../data/question-restorations/manobrabilidade-auditoria-man1763.json";'));
+assert.ok(loader.includes("...manAudit1763.questions"), "MAN-1763 não conectado a auditedContentEdits");
 assert.ok(loader.includes("...manAudit1755.questions"), "MAN-1755 não conectado ao serving");
 assert.ok(serving.includes(".map(q => applyContentEditorialRestoration(slug, q))"), "serving não aplica os overrides editoriais");
 assert.ok(serving.includes(".filter(q => isCanonicalAuditedNormam112(q) || isQuestionActive(q))"), "política de atividade não localizada no serving");
@@ -93,11 +96,12 @@ const expected = [
   { id: "MAN-1760", answer: "E", work: "ittc-resistance-cfd-2024", chapter: "ittc-resistance-cfd-2024::sec2-1", query: "parâmetro adimensional" },
   { id: "MAN-1761", answer: "A", work: "larsson-resistance", chapter: "larsson-resistance::ch3", query: "superfície livre" },
   { id: "MAN-1762", answer: "B", work: "larsson-resistance", chapter: "larsson-resistance::ch3", query: "similitude" },
+  { id: "MAN-1763", answer: "B", work: "larsson-resistance", chapter: "larsson-resistance::ch6", query: "separação" },
 ];
 
 const byId = new Map(canonical.questions.map((q) => [String(q.id), q]));
 assert.equal(byId.size, canonical.questions.length, "IDs duplicados no canônico");
-const allPackQuestions = [...pack.questions, ...pack1745.questions, ...pack1746.questions, ...pack1747.questions, ...pack1748.questions, ...pack1749.questions, ...pack1750.questions, ...pack1751.questions, ...pack1752.questions, ...pack1753.questions, ...pack1754.questions, ...pack1755.questions, ...pack1756.questions, ...pack1757.questions, ...pack1758.questions, ...pack1759.questions, ...pack1760.questions, ...pack1761.questions, ...pack1762.questions];
+const allPackQuestions = [...pack.questions, ...pack1745.questions, ...pack1746.questions, ...pack1747.questions, ...pack1748.questions, ...pack1749.questions, ...pack1750.questions, ...pack1751.questions, ...pack1752.questions, ...pack1753.questions, ...pack1754.questions, ...pack1755.questions, ...pack1756.questions, ...pack1757.questions, ...pack1758.questions, ...pack1759.questions, ...pack1760.questions, ...pack1761.questions, ...pack1762.questions, ...pack1763.questions];
 assert.equal(allPackQuestions.length, expected.length);
 
 const mergedQuestions = [];
@@ -169,6 +173,11 @@ assert.ok(facets.chapters.some((x) => x.id === "ittc-resistance-cfd-2024::sec2-1
 assert.ok(mergedQuestions.some((q) => q.id === "MAN-1761" && q.correct_answer === "A" && q.source.locator.includes("Eq. (3.13)") && q.source.locator.includes("§3.3.1") && q.explanation.includes("gravidade")));
 assert.equal(pack1761.questions.length, 1);
 assert.equal(pack1762.questions.length, 1);
+assert.equal(pack1763.questions.length, 1);
+assert.equal(mergedQuestions.find(q => q.id === "MAN-1763").correct_answer, "B");
+assert.ok(mergedQuestions.find(q => q.id === "MAN-1763").source.locator.includes("§6.4.4"));
+assert.ok(mergedQuestions.find(q => q.id === "MAN-1763").explanation.includes("escoamento reverso"));
+assert.ok(facets.chapters.some(x => x.id === "larsson-resistance::ch6"));
 assert.equal(mergedQuestions.find(q => q.id === "MAN-1762").correct_answer, "B");
 assert.ok(mergedQuestions.find(q => q.id === "MAN-1762").source.locator.includes("§3.3.1"));
 assert.equal(new Set(mergedQuestions.find(q => q.id === "MAN-1762").options.map(o => o.text)).size, 5);
@@ -193,4 +202,4 @@ assert.equal(pack1746.questions.length, 1);
 assert.equal(pack1747.questions.length, 1);
 assert.equal(pack1748.questions.length, 1);
 assert.equal(pack1745.questions.length, 1);
-console.log("MAN-1741–1762: JSON, IDs, gabaritos, alternativas, fontes, taxonomia, preservação de estado, conexão ao serving e filtros runtime validados.");
+console.log("MAN-1741–1763: JSON, IDs, gabaritos, alternativas, fontes, taxonomia, preservação de estado, conexão ao serving e filtros runtime validados.");
