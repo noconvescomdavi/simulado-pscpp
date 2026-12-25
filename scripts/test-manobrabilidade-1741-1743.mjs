@@ -13,6 +13,7 @@ const pack1748 = JSON.parse(await read("../data/question-restorations/manobrabil
 const pack1749 = JSON.parse(await read("../data/question-restorations/manobrabilidade-auditoria-man1749.json"));
 const pack1750 = JSON.parse(await read("../data/question-restorations/manobrabilidade-auditoria-man1750.json"));
 const pack1751 = JSON.parse(await read("../data/question-restorations/manobrabilidade-auditoria-man1751.json"));
+const pack1752 = JSON.parse(await read("../data/question-restorations/manobrabilidade-auditoria-man1752.json"));
 const loader = await read("../lib/question-restorations.js");
 const serving = await read("../lib/question-banks-source.js");
 const filters = await read("../lib/question-filters.js");
@@ -34,6 +35,8 @@ assert.ok(loader.includes('import manAudit1750 from "../data/question-restoratio
 assert.ok(loader.includes("...manAudit1750.questions"), "MAN-1750 não conectado a auditedContentEdits");
 assert.ok(loader.includes('import manAudit1751 from "../data/question-restorations/manobrabilidade-auditoria-man1751.json";'));
 assert.ok(loader.includes("...manAudit1751.questions"), "MAN-1751 não conectado a auditedContentEdits");
+assert.ok(loader.includes('import manAudit1752 from "../data/question-restorations/manobrabilidade-auditoria-man1752.json";'));
+assert.ok(loader.includes("...manAudit1752.questions"), "MAN-1752 não conectado a auditedContentEdits");
 assert.ok(serving.includes(".map(q => applyContentEditorialRestoration(slug, q))"), "serving não aplica os overrides editoriais");
 assert.ok(serving.includes(".filter(q => isCanonicalAuditedNormam112(q) || isQuestionActive(q))"), "política de atividade não localizada no serving");
 assert.ok(filters.includes("filters.work_id && taxonomy.work.id !== filters.work_id"));
@@ -56,11 +59,12 @@ const expected = [
   { id: "MAN-1749", answer: "D", work: "msc1228", chapter: "msc1228::s3", query: "surf-riding" },
   { id: "MAN-1750", answer: "E", work: "msc1228", chapter: "msc1228::s4", query: "surf-riding" },
   { id: "MAN-1751", answer: "A", work: "msc1228", chapter: "msc1228::s3", query: "rolamento síncrono" },
+  { id: "MAN-1752", answer: "B", work: "msc1228", chapter: "msc1228::s3", query: "rolamento paramétrico" },
 ];
 
 const byId = new Map(canonical.questions.map((q) => [String(q.id), q]));
 assert.equal(byId.size, canonical.questions.length, "IDs duplicados no canônico");
-const allPackQuestions = [...pack.questions, ...pack1745.questions, ...pack1746.questions, ...pack1747.questions, ...pack1748.questions, ...pack1749.questions, ...pack1750.questions, ...pack1751.questions];
+const allPackQuestions = [...pack.questions, ...pack1745.questions, ...pack1746.questions, ...pack1747.questions, ...pack1748.questions, ...pack1749.questions, ...pack1750.questions, ...pack1751.questions, ...pack1752.questions];
 assert.equal(allPackQuestions.length, expected.length);
 
 const mergedQuestions = [];
@@ -109,6 +113,8 @@ assert.ok(mergedQuestions.some((q) => q.id === "MAN-1748" && q.source.locator.in
 assert.ok(mergedQuestions.some((q) => q.id === "MAN-1749" && q.source.locator.includes("§3.1.1")));
 assert.ok(mergedQuestions.some((q) => q.id === "MAN-1750" && q.source.locator.includes("§4.2.1")));
 assert.ok(mergedQuestions.some((q) => q.id === "MAN-1751" && q.source.locator.includes("§3.2")));
+assert.ok(mergedQuestions.some((q) => q.id === "MAN-1752" && q.source.locator.includes("§3.3.1")));
+assert.equal(pack1752.questions.length, 1);
 assert.ok(facets.chapters.some((x) => x.id === "msc1228::s4"));
 assert.equal(pack1749.questions.length, 1);
 assert.equal(pack1750.questions.length, 1);
@@ -117,4 +123,4 @@ assert.equal(pack1746.questions.length, 1);
 assert.equal(pack1747.questions.length, 1);
 assert.equal(pack1748.questions.length, 1);
 assert.equal(pack1745.questions.length, 1);
-console.log("MAN-1741–1751: JSON, IDs, gabaritos, alternativas, fontes, taxonomia, preservação de estado, conexão ao serving e filtros runtime validados.");
+console.log("MAN-1741–1752: JSON, IDs, gabaritos, alternativas, fontes, taxonomia, preservação de estado, conexão ao serving e filtros runtime validados.");
