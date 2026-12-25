@@ -76,7 +76,7 @@ const expected = [
   { id: "MAN-1754", answer: "B", work: "a601", chapter: "a601::s1", query: "pilot card" },
   { id: "MAN-1755", answer: "E", work: "a601", chapter: "a601::s1", query: "curvas de giro" },
   { id: "MAN-1756", answer: "A", work: "msc1228", chapter: "msc1228::s1", query: "adversas" },
-  { id: "MAN-1757", answer: "B", work: "larsson-resistance", chapter: "larsson-resistance::ch4", query: "decomposição" },
+  { id: "MAN-1757", answer: "B", work: "larsson-resistance", chapter: "larsson-resistance::ch4", query: "resistência total" },
 ];
 
 const byId = new Map(canonical.questions.map((q) => [String(q.id), q]));
