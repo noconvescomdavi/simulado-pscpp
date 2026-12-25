@@ -88,7 +88,7 @@ const expected = [
   { id: "MAN-1758", answer: "C", work: "larsson-resistance", chapter: "larsson-resistance::ch6", query: "camada-limite" },
   { id: "MAN-1759", answer: "D", work: "larsson-resistance", chapter: "larsson-resistance::ch5", query: "resistência de formação de ondas" },
   { id: "MAN-1760", answer: "E", work: "ittc-resistance-cfd-2024", chapter: "ittc-resistance-cfd-2024::sec2-1", query: "parâmetro adimensional" },
-  { id: "MAN-1761", answer: "A", work: "larsson-resistance", chapter: "larsson-resistance::ch3", query: "número de froude" },
+  { id: "MAN-1761", answer: "A", work: "larsson-resistance", chapter: "larsson-resistance::ch3", query: "superfície livre" },
 ];
 
 const byId = new Map(canonical.questions.map((q) => [String(q.id), q]));
