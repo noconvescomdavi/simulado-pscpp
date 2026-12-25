@@ -2,36 +2,36 @@
   "questions": [
     {
       "id": "MAN-1754",
-      "question": "Segundo a Resolução IMO A.601(15), qual alternativa descreve corretamente a finalidade e a apresentação das três formas de informação de manobra a bordo?",
+      "question": "Durante a preparação da praticagem, o comandante identifica que o navio está em condição de carregamento diferente daquela usada como referência no wheelhouse poster. Como devem ser utilizadas as informações de manobra previstas na IMO A.601(15)?",
       "options": [
         {
           "key": "A",
-          "text": "O pilot card é um relatório de ensaios especiais preenchido pelo prático após a atracação; o pôster e o booklet são opcionais e mantidos em terra."
+          "text": "O prático deve substituir o pilot card pelo wheelhouse poster, pois o pôster registra automaticamente a condição instantânea de carregamento."
         },
         {
           "key": "B",
-          "text": "O wheelhouse poster deve ser entregue ao prático no embarque, enquanto o pilot card permanece permanentemente exposto no passadiço."
+          "text": "O comandante deve preencher o pilot card com a condição atual de carregamento, propulsão e equipamentos; o poster permanece como referência de características de manobra e o booklet reúne detalhes abrangentes, considerando que o desempenho real pode variar com carregamento, casco e ambiente."
         },
         {
           "key": "C",
-          "text": "O manoeuvring booklet substitui o pilot card e deve conter somente dados de estabilidade transversal, sem resultados de ensaios."
+          "text": "O manoeuvring booklet deve ser descartado quando houver diferença de carregamento, pois contém apenas resultados de uma única prova de mar."
         },
         {
           "key": "D",
-          "text": "O pilot card, preenchido pelo comandante, informa ao prático a condição atual do navio; o wheelhouse poster fica exposto no passadiço com suas características de manobra; e o manoeuvring booklet reúne detalhes abrangentes dessas características e dados relacionados."
+          "text": "O pilot card deve reproduzir somente os dados permanentes do poster, sem registrar a condição atual do navio."
         },
         {
           "key": "E",
-          "text": "As três formas devem apresentar conteúdo idêntico, dispensando atualização após modificações que alterem as características de manobra."
+          "text": "As três formas de informação devem ser idênticas e não podem ser interpretadas à luz da condição operacional presente."
         }
       ],
-      "correct_answer": "D",
-      "explanation": "A Resolução A.601(15), Annex, distingue as três apresentações. O pilot card, preenchido pelo comandante, fornece ao prático informações sobre a condição atual do navio, incluindo carregamento, propulsão e equipamentos de manobra (3.1). O wheelhouse poster deve permanecer exposto no passadiço e apresentar dados gerais e detalhados das características de manobra; o desempenho pode variar com ambiente, casco e carregamento (3.2). O manoeuvring booklet deve estar disponível a bordo e reunir detalhes abrangentes das características de manobra e outros dados relevantes, incluindo as informações do pôster e dados obtidos por estimativa ou ensaios (3.3). A alternativa D é a única que preserva as finalidades e diferenças estabelecidas pela IMO.",
+      "correct_answer": "B",
+      "explanation": "A Resolução A.601(15) atribui funções distintas e complementares aos documentos. O pilot card, preenchido pelo comandante, informa ao prático a condição atual do navio, incluindo carregamento, propulsão e equipamentos de manobra (Annex §3.1). O wheelhouse poster fica permanentemente exposto no passadiço e apresenta características gerais e detalhadas de manobra; a própria resolução alerta que o desempenho pode diferir conforme condições ambientais, do casco e de carregamento (§3.2). O manoeuvring booklet deve estar disponível a bordo e reunir detalhes abrangentes e outros dados relevantes (§3.3). Portanto, o comandante deve atualizar a informação de condição atual no pilot card, sem tratar os dados de referência do poster como garantia de desempenho invariável.",
       "source": {
         "author": "INTERNATIONAL MARITIME ORGANIZATION (IMO)",
         "title": "Resolution A.601(15) — Provision and Display of Manoeuvring Information on Board Ships",
         "edition": "Adopted 19 November 1987; issued 4 January 1988",
-        "locator": "Annex §§1.1–1.2, printed p.3 (official PDF p.5); §3.1–3.3, printed p.4 (official PDF p.6)",
+        "locator": "Annex §§1.1–1.2, printed p.3 (official PDF p.5); §§3.1–3.3, printed p.4 (official PDF p.6)",
         "url": "https://wwwcdn.imo.org/localresources/en/KnowledgeCentre/IndexofIMOResolutions/AssemblyDocuments/A.601%2815%29.pdf"
       },
       "tags": [
@@ -40,6 +40,7 @@
         "pilot card",
         "wheelhouse poster",
         "manoeuvring booklet",
+        "carregamento",
         "a601",
         "a601::s1",
         "características de manobra"
@@ -75,7 +76,7 @@
       "provenance": {
         "technical_audit": {
           "baseline_commit": "ed166b3cab90597c527b286c8fe526d873f1260d",
-          "reason": "individual-source-audit-man1754",
+          "reason": "individual-source-audit-man1754-distinct-applied-use",
           "reviewed_on": "2026-12-25",
           "method": "official-imo-resolution-direct-review",
           "supporting_sources": [
