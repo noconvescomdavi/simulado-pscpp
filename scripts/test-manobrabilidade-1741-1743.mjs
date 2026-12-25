@@ -55,6 +55,8 @@ assert.ok(loader.includes("...manAudit1756.questions"), "MAN-1756 não conectado
 assert.ok(loader.includes('import manAudit1760 from "../data/question-restorations/manobrabilidade-auditoria-man1760.json";'));
 assert.ok(loader.includes("...manAudit1760.questions"), "MAN-1760 não conectado a auditedContentEdits");
 assert.ok(loader.includes("...manAudit1761.questions"), "MAN-1761 não conectado a auditedContentEdits");
+assert.ok(loader.includes('import manAudit1762 from "../data/question-restorations/manobrabilidade-auditoria-man1762.json";'));
+assert.ok(loader.includes("...manAudit1762.questions"), "MAN-1762 não conectado a auditedContentEdits");
 assert.ok(loader.includes("...manAudit1755.questions"), "MAN-1755 não conectado ao serving");
 assert.ok(serving.includes(".map(q => applyContentEditorialRestoration(slug, q))"), "serving não aplica os overrides editoriais");
 assert.ok(serving.includes(".filter(q => isCanonicalAuditedNormam112(q) || isQuestionActive(q))"), "política de atividade não localizada no serving");
@@ -90,11 +92,12 @@ const expected = [
   { id: "MAN-1759", answer: "D", work: "larsson-resistance", chapter: "larsson-resistance::ch5", query: "resistência de formação de ondas" },
   { id: "MAN-1760", answer: "E", work: "ittc-resistance-cfd-2024", chapter: "ittc-resistance-cfd-2024::sec2-1", query: "parâmetro adimensional" },
   { id: "MAN-1761", answer: "A", work: "larsson-resistance", chapter: "larsson-resistance::ch3", query: "superfície livre" },
+  { id: "MAN-1762", answer: "B", work: "larsson-resistance", chapter: "larsson-resistance::ch3", query: "similitude" },
 ];
 
 const byId = new Map(canonical.questions.map((q) => [String(q.id), q]));
 assert.equal(byId.size, canonical.questions.length, "IDs duplicados no canônico");
-const allPackQuestions = [...pack.questions, ...pack1745.questions, ...pack1746.questions, ...pack1747.questions, ...pack1748.questions, ...pack1749.questions, ...pack1750.questions, ...pack1751.questions, ...pack1752.questions, ...pack1753.questions, ...pack1754.questions, ...pack1755.questions, ...pack1756.questions, ...pack1757.questions, ...pack1758.questions, ...pack1759.questions, ...pack1760.questions, ...pack1761.questions];
+const allPackQuestions = [...pack.questions, ...pack1745.questions, ...pack1746.questions, ...pack1747.questions, ...pack1748.questions, ...pack1749.questions, ...pack1750.questions, ...pack1751.questions, ...pack1752.questions, ...pack1753.questions, ...pack1754.questions, ...pack1755.questions, ...pack1756.questions, ...pack1757.questions, ...pack1758.questions, ...pack1759.questions, ...pack1760.questions, ...pack1761.questions, ...pack1762.questions];
 assert.equal(allPackQuestions.length, expected.length);
 
 const mergedQuestions = [];
