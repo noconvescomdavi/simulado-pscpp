@@ -1,0 +1,96 @@
+{
+  "questions": [
+    {
+      "id": "MAN-1746",
+      "question": "Quando um navio passa próximo a outro, de quais parâmetros dependem as forças e os momentos hidrodinâmicos de interação entre as embarcações, segundo Lewis?",
+      "options": [
+        {
+          "key": "A",
+          "text": "Da separação longitudinal entre os navios (x₀), da distância lateral (y₀), dos ângulos de guinada e das dimensões relativas das embarcações."
+        },
+        {
+          "key": "B",
+          "text": "Somente da distância transversal e do ângulo de guinada do navio, como no modelo idealizado de interação com uma margem de canal."
+        },
+        {
+          "key": "C",
+          "text": "Apenas da velocidade sobre o fundo; as posições longitudinais e laterais relativas não influenciam as forças."
+        },
+        {
+          "key": "D",
+          "text": "Exclusivamente do deslocamento dos navios; a orientação relativa e suas dimensões não alteram a interação."
+        },
+        {
+          "key": "E",
+          "text": "Somente da distância lateral; a separação longitudinal deixa de importar quando os navios estão em movimento."
+        }
+      ],
+      "correct_answer": "A",
+      "explanation": "Lewis distingue a interação com uma fronteira de canal da interação entre duas embarcações. Para a fronteira idealizada, as forças e os momentos podem ser tratados como dependentes da distância transversal y₀ e do ângulo de guinada ψ. Quando um navio passa próximo a outro, a dependência inclui também a separação longitudinal x₀, além da distância lateral y₀, dos ângulos de guinada e dos tamanhos relativos dos navios. Por isso, a alternativa A reúne os parâmetros indicados; B transfere indevidamente para navio-navio a simplificação do caso de margem, e C, D e E eliminam variáveis explicitamente citadas.",
+      "source": {
+        "author": "LEWIS, Edward V. (ed.)",
+        "title": "Principles of Naval Architecture, Volume III",
+        "edition": "Second Revision (third edition), copyright 1989; first printing November 1989",
+        "locator": "Chapter IX, §13.4 — Interaction Between Two Vessels, pp. impressas 287–288",
+        "url": "https://drive.google.com/file/d/1Za6N1Cbbo6v_ZZ-g1UxFWQ82SLsMrOjp/view"
+      },
+      "tags": [
+        "Efeitos ambientais, águas rasas e interações",
+        "Interação navio-navio",
+        "interação hidrodinâmica entre navios",
+        "separação longitudinal",
+        "separação lateral",
+        "ângulo de guinada",
+        "manobrabilidade",
+        "pna-v3",
+        "pna-v3::ch9-s13",
+        "interacao-navio-navio"
+      ],
+      "taxonomy": {
+        "subject_id": "I",
+        "subject_slug": "manobrabilidade",
+        "bibliography_id": "pna-v3",
+        "chapter_id": "pna-v3::ch9-s13",
+        "topic_id": "I-pna-v3-ch9-s13-5-44-interacao-navio-navio",
+        "subtopic_id": null
+      },
+      "tracking": {
+        "subject_slug": "manobrabilidade",
+        "work": {
+          "id": "pna-v3",
+          "title": "LEWIS — Principles of Naval Architecture, Volume III",
+          "author": "LEWIS, Edward V."
+        },
+        "chapter": {
+          "id": "pna-v3::ch9-s13",
+          "number": "ch9-s13",
+          "title": "Chapter IX — Section 13: Vessel Waterway Interactions",
+          "label": "Chapter IX — Section 13: Vessel Waterway Interactions"
+        },
+        "section": "Chapter IX, §13.4 — Interaction Between Two Vessels",
+        "module": "5. Efeitos ambientais, águas rasas e interações",
+        "topic": {
+          "id": "I-pna-v3-ch9-s13-5-44-interacao-navio-navio",
+          "title": "Interação navio-navio"
+        }
+      },
+      "provenance": {
+        "technical_audit": {
+          "baseline_commit": "ed166b3cab90597c527b286c8fe526d873f1260d",
+          "reason": "individual-source-audit-man1746",
+          "reviewed_on": "2026-12-25",
+          "method": "primary-source-section-text-review",
+          "supporting_sources": [
+            {
+              "author": "LEWIS, Edward V. (ed.)",
+              "title": "Principles of Naval Architecture, Volume III",
+              "edition": "Second Revision (third edition), 1989",
+              "locator": "Chapter IX, §13.4, pp. printed 287–288; PDF transcription lines 10396–10400",
+              "url": "https://ftp.idu.ac.id/wp-content/uploads/ebook/tdg/ADNVANCED%20MILITARY%20PLATFORM%20DESIGN/Principles%20of%20Naval%20Architecture%20%28Second%20Revision%29%2C%20Volume%20III.pdf"
+            }
+          ]
+        }
+      }
+    }
+  ]
+}
