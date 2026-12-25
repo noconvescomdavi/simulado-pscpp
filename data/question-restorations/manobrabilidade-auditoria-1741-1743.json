@@ -294,7 +294,7 @@
         "author": "LEWIS, Edward V. (ed.)",
         "title": "Principles of Naval Architecture, Volume III",
         "edition": "Second Revision (third edition), 1989",
-        "locator": "Chapter IX, §13.5, pp. impressas aprox. 289–291; texto extraído diretamente do PDF no Google Drive. Figuras/equações do recorte não foram inspecionadas visualmente.",
+        "locator": "Chapter IX, §13.5 — Sinkage and Trim, página impressa 290 (PDF p.299). Definição textual de squat como resultante do sinkage e da rotação de trim bow-up.",
         "url": "https://drive.google.com/file/d/1Za6N1Cbbo6v_ZZ-g1UxFWQ82SLsMrOjp/view"
       },
       "tags": [
@@ -338,10 +338,33 @@
       "provenance": {
         "technical_audit": {
           "baseline_commit": "ed166b3cab90597c527b286c8fe526d873f1260d",
-          "reason": "individual-source-audit-man1744",
-          "reviewed_on": "2026-12-24",
-          "method": "primary-source-extracted-text-review",
-          "supporting_sources": []
+          "reason": "individual-source-reconciliation-man1744",
+          "reviewed_on": "2026-12-25",
+          "method": "primary-source-pdf-text-review",
+          "primary_source": {
+            "work": "LEWIS, Edward V. (ed.), Principles of Naval Architecture, Volume III, Second Revision, SNAME, 1989",
+            "url": "https://drive.google.com/file/d/1Za6N1Cbbo6v_ZZ-g1UxFWQ82SLsMrOjp/view",
+            "locator": "Chapter IX §13.5, printed p.290 / PDF p.299"
+          },
+          "evidence": "A leitura direta da página impressa 290 define sinkage como deslocamento vertical descendente do centro de gravidade e trim positivo como rotação bow-up; define squat como o movimento resultante desses dois componentes. O texto também registra que, em baixa velocidade em água rasa, o trim pode ser negativo (bow-down).",
+          "fields_reviewed": [
+            "enunciado",
+            "alternativas A–E",
+            "gabarito",
+            "justificativa",
+            "edição",
+            "seção",
+            "página",
+            "taxonomia",
+            "correspondência com catálogo",
+            "resposta única"
+          ],
+          "visual_review": {
+            "figures_reviewed": false,
+            "equations_used": false,
+            "notes": "Figuras 117–120 não foram usadas para sustentar a definição; leitura visual das figuras permanece fora desta confirmação textual."
+          },
+          "result": "textual-definition-verified; visual-figure-review-pending"
         }
       }
     }
