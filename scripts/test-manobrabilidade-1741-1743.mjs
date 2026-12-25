@@ -50,6 +50,8 @@ assert.ok(loader.includes("...manAudit1754.questions"), "MAN-1754 não conectado
 assert.ok(loader.includes('import manAudit1755 from "../data/question-restorations/manobrabilidade-auditoria-man1755.json";'));
 assert.ok(loader.includes('import manAudit1756 from "../data/question-restorations/manobrabilidade-auditoria-man1756.json";'));
 assert.ok(loader.includes("...manAudit1756.questions"), "MAN-1756 não conectado ao serving");
+assert.ok(loader.includes('import manAudit1760 from "../data/question-restorations/manobrabilidade-auditoria-man1760.json";'));
+assert.ok(loader.includes("...manAudit1760.questions"), "MAN-1760 não conectado a auditedContentEdits");
 assert.ok(loader.includes("...manAudit1755.questions"), "MAN-1755 não conectado ao serving");
 assert.ok(serving.includes(".map(q => applyContentEditorialRestoration(slug, q))"), "serving não aplica os overrides editoriais");
 assert.ok(serving.includes(".filter(q => isCanonicalAuditedNormam112(q) || isQuestionActive(q))"), "política de atividade não localizada no serving");
@@ -59,6 +61,7 @@ assert.ok(filters.includes("if (filters.query)"));
 assert.ok(filters.includes("question?.question") && filters.includes("source.locator"));
 assert.ok(catalog.includes('E("pna-v3"'));
 assert.ok(catalog.includes('E("larsson-resistance"'));
+assert.ok(catalog.includes('E("ittc-resistance-cfd-2024"'));
 assert.ok(catalog.includes('E("mgn-199"'));
 assert.ok(catalog.includes('E("a601"'), "A.601(15) ausente do catálogo");
 
@@ -82,11 +85,12 @@ const expected = [
   { id: "MAN-1757", answer: "B", work: "larsson-resistance", chapter: "larsson-resistance::ch4", query: "resistência total" },
   { id: "MAN-1758", answer: "C", work: "larsson-resistance", chapter: "larsson-resistance::ch6", query: "camada-limite" },
   { id: "MAN-1759", answer: "D", work: "larsson-resistance", chapter: "larsson-resistance::ch5", query: "resistência de formação de ondas" },
+  { id: "MAN-1760", answer: "E", work: "ittc-resistance-cfd-2024", chapter: "ittc-resistance-cfd-2024::sec2-1", query: "parâmetro adimensional" },
 ];
 
 const byId = new Map(canonical.questions.map((q) => [String(q.id), q]));
 assert.equal(byId.size, canonical.questions.length, "IDs duplicados no canônico");
-const allPackQuestions = [...pack.questions, ...pack1745.questions, ...pack1746.questions, ...pack1747.questions, ...pack1748.questions, ...pack1749.questions, ...pack1750.questions, ...pack1751.questions, ...pack1752.questions, ...pack1753.questions, ...pack1754.questions, ...pack1755.questions, ...pack1756.questions, ...pack1757.questions, ...pack1758.questions, ...pack1759.questions];
+const allPackQuestions = [...pack.questions, ...pack1745.questions, ...pack1746.questions, ...pack1747.questions, ...pack1748.questions, ...pack1749.questions, ...pack1750.questions, ...pack1751.questions, ...pack1752.questions, ...pack1753.questions, ...pack1754.questions, ...pack1755.questions, ...pack1756.questions, ...pack1757.questions, ...pack1758.questions, ...pack1759.questions, ...pack1760.questions];
 assert.equal(allPackQuestions.length, expected.length);
 
 const mergedQuestions = [];
