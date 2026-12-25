@@ -26,5 +26,5 @@ jobs:
           node-version: 22
           cache: npm
       - run: npm ci
-      - run: node scripts/test-manobrabilidade-1741-1743.mjs
+      - run: node --no-warnings --experimental-loader ./scripts/pscpp-json-loader.mjs scripts/test-manobrabilidade-1741-1743.mjs
       - run: npm run build
