@@ -50,6 +50,7 @@ assert.ok(filters.includes("question?.question") && filters.includes("source.loc
 assert.ok(catalog.includes('E("pna-v3"'));
 assert.ok(catalog.includes('E("larsson-resistance"'));
 assert.ok(catalog.includes('E("mgn-199"'));
+assert.ok(catalog.includes('E("a601"'), "A.601(15) ausente do catálogo");
 
 const expected = [
   { id: "MAN-1741", answer: "A", work: "pna-v3", chapter: "pna-v3::ch9-s12", query: "vento" },
@@ -124,6 +125,8 @@ assert.ok(mergedQuestions.some((q) => q.id === "MAN-1751" && q.source.locator.in
 assert.ok(mergedQuestions.some((q) => q.id === "MAN-1752" && q.source.locator.includes("§3.3.1")));
 assert.ok(mergedQuestions.some((q) => q.id === "MAN-1753" && q.source.locator.includes("§4.2.3.2")));
 assert.ok(mergedQuestions.some((q) => q.id === "MAN-1754" && q.source.locator.includes("§3.1–3.3")));
+assert.ok(mergedQuestions.some((q) => q.id === "MAN-1754" && q.question.includes("condição de carregamento") && q.options.find(o => o.key === "B")?.text.includes("pilot card")), "MAN-1754 deve testar aplicação contextual e documentos distintos");
+assert.notEqual(mergedQuestions.find(q => q.id === "MAN-1754").question, byId.get("MAN-291").question, "MAN-1754 duplicou literalmente MAN-291");
 assert.equal(pack1754.questions.length, 1);
 assert.equal(pack1752.questions.length, 1);
 assert.equal(pack1753.questions.length, 1);
