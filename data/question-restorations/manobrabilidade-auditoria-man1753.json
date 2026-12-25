@@ -1,0 +1,93 @@
+{
+  "questions": [
+    {
+      "id": "MAN-1753",
+      "question": "Segundo a IMO MSC.1/Circ.1228, qual condição operacional deve ser evitada para reduzir o risco de rolamento paramétrico?",
+      "options": [
+        {
+          "key": "A",
+          "text": "Manter o período de encontro afastado do período de encontro da onda, sem considerar o período natural de rolamento do navio."
+        },
+        {
+          "key": "B",
+          "text": "Evitar apenas a coincidência entre o período de encontro e o período próprio da onda, pois o período natural de rolamento não interfere no fenômeno."
+        },
+        {
+          "key": "C",
+          "text": "Selecionar rumo e velocidade para evitar que o período de encontro fique próximo do período natural de rolamento ou de metade dele."
+        },
+        {
+          "key": "D",
+          "text": "Manter o período de encontro próximo do dobro do período natural de rolamento, pois essa relação elimina a variação de estabilidade entre crista e cava."
+        },
+        {
+          "key": "E",
+          "text": "Alterar somente o rumo para manter o período de encontro próximo do período natural de rolamento, independentemente da velocidade do navio."
+        }
+      ],
+      "correct_answer": "C",
+      "explanation": "A orientação operacional da IMO para evitar rolamento paramétrico é selecionar rumo e velocidade de modo que o período de encontro não fique próximo do período natural de rolamento do navio (TE ≈ TR) nem de metade desse período (TE ≈ 0,5 TR). Essas relações correspondem às duas condições de excitação descritas no §3.3.1. O período de encontro depende da velocidade e do ângulo de encontro, além do período da onda; por isso, a seleção conjunta de rumo e velocidade é a medida indicada. A, B e D substituem os períodos relevantes ou descrevem relações que não afastam as condições perigosas; E restringe indevidamente a medida ao rumo e ignora a velocidade.",
+      "source": {
+        "author": "INTERNATIONAL MARITIME ORGANIZATION (IMO)",
+        "title": "Revised Guidance to the Master for Avoiding Dangerous Situations in Adverse Weather and Sea Conditions",
+        "edition": "MSC.1/Circ.1228, 11 January 2007",
+        "locator": "Annex, §4.2.3.2, printed p.6 (official PDF p.7); supporting definitions §1.6, printed p.1 (PDF p.3), and dangerous conditions §3.3.1(.1)–(.2), printed pp.3–4 (PDF pp.5–6)",
+        "url": "https://wwwcdn.imo.org/localresources/en/OurWork/Safety/Documents/Stability/MSC.1-CIRC.1228.pdf"
+      },
+      "tags": [
+        "Mar adverso e informações de manobra a bordo",
+        "Orientação para evitar rolamento paramétrico",
+        "rolamento paramétrico",
+        "período de encontro",
+        "período natural de rolamento",
+        "msc1228",
+        "msc1228::s4",
+        "orientação operacional"
+      ],
+      "taxonomy": {
+        "subject_id": "I",
+        "subject_slug": "manobrabilidade",
+        "bibliography_id": "msc1228",
+        "chapter_id": "msc1228::s4",
+        "topic_id": "I-msc1228-s4-6-51-orientacao-operacional-em-mau-tempo",
+        "subtopic_id": null
+      },
+      "tracking": {
+        "subject_slug": "manobrabilidade",
+        "work": {
+          "id": "msc1228",
+          "title": "IMO MSC.1/Circ.1228 — Revised Guidance in Adverse Weather",
+          "author": "INTERNATIONAL MARITIME ORGANIZATION (IMO)"
+        },
+        "chapter": {
+          "id": "msc1228::s4",
+          "number": "s4",
+          "title": "4. Operational guidance",
+          "label": "4. Operational guidance"
+        },
+        "section": "§4.2.3.2 — For synchronous rolling and parametric rolling motions",
+        "module": "6. Mar adverso e informações de manobra a bordo",
+        "topic": {
+          "id": "I-msc1228-s4-6-51-orientacao-operacional-em-mau-tempo",
+          "title": "Orientação para evitar rolamento paramétrico"
+        }
+      },
+      "provenance": {
+        "technical_audit": {
+          "baseline_commit": "ed166b3cab90597c527b286c8fe526d873f1260d",
+          "reason": "individual-source-audit-man1753",
+          "reviewed_on": "2026-12-25",
+          "method": "official-imo-primary-circular-direct-review",
+          "supporting_sources": [
+            {
+              "author": "International Maritime Organization",
+              "title": "MSC.1/Circ.1228",
+              "locator": "Annex §4.2.3.2, printed p.6/PDF p.7; §1.6; §3.3.1(.1)–(.2)",
+              "url": "https://wwwcdn.imo.org/localresources/en/OurWork/Safety/Documents/Stability/MSC.1-CIRC.1228.pdf"
+            }
+          ]
+        }
+      }
+    }
+  ]
+}
