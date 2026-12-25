@@ -16,6 +16,7 @@ const pack1751 = JSON.parse(await read("../data/question-restorations/manobrabil
 const pack1752 = JSON.parse(await read("../data/question-restorations/manobrabilidade-auditoria-man1752.json"));
 const pack1753 = JSON.parse(await read("../data/question-restorations/manobrabilidade-auditoria-man1753.json"));
 const pack1754 = JSON.parse(await read("../data/question-restorations/manobrabilidade-auditoria-man1754.json"));
+const pack1755 = JSON.parse(await read("../data/question-restorations/manobrabilidade-auditoria-man1755.json"));
 const loader = await read("../lib/question-restorations.js");
 const serving = await read("../lib/question-banks-source.js");
 const filters = await read("../lib/question-filters.js");
@@ -41,6 +42,8 @@ assert.ok(loader.includes('import manAudit1752 from "../data/question-restoratio
 assert.ok(loader.includes("...manAudit1752.questions"), "MAN-1752 não conectado a auditedContentEdits");
 assert.ok(loader.includes('import manAudit1754 from "../data/question-restorations/manobrabilidade-auditoria-man1754.json";'));
 assert.ok(loader.includes("...manAudit1754.questions"), "MAN-1754 não conectado ao serving");
+assert.ok(loader.includes('import manAudit1755 from "../data/question-restorations/manobrabilidade-auditoria-man1755.json";'));
+assert.ok(loader.includes("...manAudit1755.questions"), "MAN-1755 não conectado ao serving");
 assert.ok(serving.includes(".map(q => applyContentEditorialRestoration(slug, q))"), "serving não aplica os overrides editoriais");
 assert.ok(serving.includes(".filter(q => isCanonicalAuditedNormam112(q) || isQuestionActive(q))"), "política de atividade não localizada no serving");
 assert.ok(filters.includes("filters.work_id && taxonomy.work.id !== filters.work_id"));
@@ -67,11 +70,12 @@ const expected = [
   { id: "MAN-1752", answer: "B", work: "msc1228", chapter: "msc1228::s3", query: "rolamento paramétrico" },
   { id: "MAN-1753", answer: "C", work: "msc1228", chapter: "msc1228::s4", query: "rolamento paramétrico" },
   { id: "MAN-1754", answer: "B", work: "a601", chapter: "a601::s1", query: "pilot card" },
+  { id: "MAN-1755", answer: "E", work: "a601", chapter: "a601::s1", query: "curvas de giro" },
 ];
 
 const byId = new Map(canonical.questions.map((q) => [String(q.id), q]));
 assert.equal(byId.size, canonical.questions.length, "IDs duplicados no canônico");
-const allPackQuestions = [...pack.questions, ...pack1745.questions, ...pack1746.questions, ...pack1747.questions, ...pack1748.questions, ...pack1749.questions, ...pack1750.questions, ...pack1751.questions, ...pack1752.questions, ...pack1753.questions, ...pack1754.questions];
+const allPackQuestions = [...pack.questions, ...pack1745.questions, ...pack1746.questions, ...pack1747.questions, ...pack1748.questions, ...pack1749.questions, ...pack1750.questions, ...pack1751.questions, ...pack1752.questions, ...pack1753.questions, ...pack1754.questions, ...pack1755.questions];
 assert.equal(allPackQuestions.length, expected.length);
 
 const mergedQuestions = [];
@@ -126,8 +130,12 @@ assert.ok(mergedQuestions.some((q) => q.id === "MAN-1752" && q.source.locator.in
 assert.ok(mergedQuestions.some((q) => q.id === "MAN-1753" && q.source.locator.includes("§4.2.3.2")));
 assert.ok(mergedQuestions.some((q) => q.id === "MAN-1754" && q.source.locator.includes("§3.1–3.3")));
 assert.ok(mergedQuestions.some((q) => q.id === "MAN-1754" && q.question.includes("condição de carregamento") && q.options.find(o => o.key === "B")?.text.includes("pilot card")), "MAN-1754 deve testar aplicação contextual e documentos distintos");
+assert.ok(mergedQuestions.some((q) => q.id === "MAN-1755" && q.source.locator.includes("Appendix 2") && q.source.locator.includes("p.6") && q.options.find(o => o.key === "E")?.text.includes("água rasa")), "MAN-1755 deve refletir o diagrama de curvas de giro do Appendix 2");
+assert.notEqual(mergedQuestions.find(q => q.id === "MAN-1755").question, byId.get("MAN-295").question, "MAN-1755 duplicou literalmente MAN-295");
+assert.notEqual(mergedQuestions.find(q => q.id === "MAN-1755").question, byId.get("MAN-1754").question, "MAN-1755 duplicou literalmente MAN-1754");
 assert.notEqual(mergedQuestions.find(q => q.id === "MAN-1754").question, byId.get("MAN-291").question, "MAN-1754 duplicou literalmente MAN-291");
 assert.equal(pack1754.questions.length, 1);
+assert.equal(pack1755.questions.length, 1);
 assert.equal(pack1752.questions.length, 1);
 assert.equal(pack1753.questions.length, 1);
 assert.ok(facets.chapters.some((x) => x.id === "msc1228::s4"));
