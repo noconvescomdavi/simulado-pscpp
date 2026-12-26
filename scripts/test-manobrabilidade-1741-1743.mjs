@@ -28,6 +28,7 @@ const pack1763 = JSON.parse(await read("../data/question-restorations/manobrabil
 const pack1764 = JSON.parse(await read("../data/question-restorations/manobrabilidade-auditoria-man1764.json"));
 const pack1765 = JSON.parse(await read("../data/question-restorations/manobrabilidade-auditoria-man1765.json"));
 const pack1766 = JSON.parse(await read("../data/question-restorations/manobrabilidade-auditoria-man1766.json"));
+const pack1767 = JSON.parse(await read("../data/question-restorations/manobrabilidade-auditoria-man1767.json"));
 const loader = await read("../lib/question-restorations.js");
 const serving = await read("../lib/question-banks-source.js");
 const filters = await read("../lib/question-filters.js");
@@ -75,6 +76,7 @@ assert.ok(filters.includes("filters.chapter_id && taxonomy.chapter?.id !== filte
 assert.ok(filters.includes("if (filters.query)"));
 assert.ok(filters.includes("question?.question") && filters.includes("source.locator"));
 assert.ok(catalog.includes('E("pna-v3"'));
+assert.ok(catalog.includes('E("pna-v2"'));
 assert.ok(catalog.includes('E("larsson-resistance"'));
 assert.ok(catalog.includes('E("ittc-resistance-cfd-2024"'));
 assert.ok(catalog.includes('E("mgn-199"'));
@@ -107,11 +109,12 @@ const expected = [
   { id: "MAN-1764", answer: "D", work: "larsson-resistance", chapter: "larsson-resistance::ch6-s6-2-1", query: "camada-limite" },
   { id: "MAN-1765", answer: "B", work: "larsson-resistance", chapter: "larsson-resistance::ch8-s8-4-2", query: "esteira nominal" },
   { id: "MAN-1766", answer: "A", work: "larsson-resistance", chapter: "larsson-resistance::ch8-s8-2-1", query: "tanque de reboque" },
+  { id: "MAN-1767", answer: "C", work: "pna-v2", chapter: "pna-v2::ch6-s2", query: "impulso axial" },
 ];
 
 const byId = new Map(canonical.questions.map((q) => [String(q.id), q]));
 assert.equal(byId.size, canonical.questions.length, "IDs duplicados no canônico");
-const allPackQuestions = [...pack.questions, ...pack1745.questions, ...pack1746.questions, ...pack1747.questions, ...pack1748.questions, ...pack1749.questions, ...pack1750.questions, ...pack1751.questions, ...pack1752.questions, ...pack1753.questions, ...pack1754.questions, ...pack1755.questions, ...pack1756.questions, ...pack1757.questions, ...pack1758.questions, ...pack1759.questions, ...pack1760.questions, ...pack1761.questions, ...pack1762.questions, ...pack1763.questions, ...pack1764.questions, ...pack1765.questions, ...pack1766.questions];
+const allPackQuestions = [...pack.questions, ...pack1745.questions, ...pack1746.questions, ...pack1747.questions, ...pack1748.questions, ...pack1749.questions, ...pack1750.questions, ...pack1751.questions, ...pack1752.questions, ...pack1753.questions, ...pack1754.questions, ...pack1755.questions, ...pack1756.questions, ...pack1757.questions, ...pack1758.questions, ...pack1759.questions, ...pack1760.questions, ...pack1761.questions, ...pack1762.questions, ...pack1763.questions, ...pack1764.questions, ...pack1765.questions, ...pack1766.questions, ...pack1767.questions];
 assert.equal(allPackQuestions.length, expected.length);
 
 const mergedQuestions = [];
@@ -151,6 +154,8 @@ const facets = buildQuestionFilterFacets(mergedQuestions, "manobrabilidade");
 assert.ok(facets.works.some((x) => x.id === "pna-v3"));
 assert.ok(facets.works.some((x) => x.id === "msc1228"));
 assert.ok(facets.works.some((x) => x.id === "a601"));
+assert.ok(facets.works.some((x) => x.id === "pna-v2"));
+assert.ok(facets.chapters.some((x) => x.id === "pna-v2::ch6-s2"));
 assert.ok(facets.chapters.some((x) => x.id === "a601::s1"));
 assert.ok(facets.chapters.some((x) => x.id === "larsson-resistance::ch6"));
 assert.ok(facets.chapters.some((x) => x.id === "larsson-resistance::ch3"));
@@ -207,6 +212,19 @@ assert.ok(man1766.source.locator.includes("PDF p.119"));
 assert.equal(man1766.taxonomy.chapter_id, "larsson-resistance::ch8-s8-2-1");
 assert.ok(facets.chapters.some((x) => x.id === "larsson-resistance::ch8-s8-2-1"));
 assert.notEqual(man1766.question, byId.get("MAN-1765").question, "MAN-1766 deve avaliar ensaio de resistência, não medição do campo de esteira");
+const man1767 = mergedQuestions.find((q) => q.id === "MAN-1767");
+assert.equal(man1767.correct_answer, "C");
+assert.ok(man1767.question.includes("impulso axial"));
+assert.equal(man1767.options.length, 5);
+assert.equal(new Set(man1767.options.map(o => o.text)).size, 5);
+assert.ok(man1767.options.find(o => o.key === "C").text.includes("24 kN·s"));
+assert.ok(man1767.explanation.includes("12 kN × 2,0 s = 24 kN·s"));
+assert.ok(man1767.source.locator.includes("§2.1"));
+assert.ok(man1767.source.locator.includes("§2.3"));
+assert.ok(man1767.source.locator.includes("PDF pp.140–141"));
+assert.equal(man1767.taxonomy.bibliography_id, "pna-v2");
+assert.equal(man1767.taxonomy.chapter_id, "pna-v2::ch6-s2");
+assert.notEqual(man1767.question, byId.get("MAN-1011").question, "MAN-1767 não deve repetir a definição genérica de MAN-1011");
 assert.equal(man1765.taxonomy.chapter_id, "larsson-resistance::ch8-s8-4-2");
 assert.notEqual(man1765.question, byId.get("MAN-097").question, "MAN-1765 não deve duplicar a definição de MAN-097");
 assert.notEqual(man1765.question, byId.get("MAN-3817").question, "MAN-1765 não deve duplicar a sequência de MAN-3817");
@@ -241,4 +259,4 @@ assert.equal(pack1746.questions.length, 1);
 assert.equal(pack1747.questions.length, 1);
 assert.equal(pack1748.questions.length, 1);
 assert.equal(pack1745.questions.length, 1);
-console.log("MAN-1741–1763: JSON, IDs, gabaritos, alternativas, fontes, taxonomia, preservação de estado, conexão ao serving e filtros runtime validados.");
+console.log("MAN-1741–1767: JSON, IDs, gabaritos, alternativas, fontes, taxonomia, preservação de estado, conexão ao serving e filtros runtime validados.");
