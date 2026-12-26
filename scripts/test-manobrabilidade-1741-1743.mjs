@@ -31,6 +31,7 @@ const pack1766 = JSON.parse(await read("../data/question-restorations/manobrabil
 const pack1767 = JSON.parse(await read("../data/question-restorations/manobrabilidade-auditoria-man1767.json"));
 const pack1768 = JSON.parse(await read("../data/question-restorations/manobrabilidade-auditoria-man1768.json"));
 const pack1769 = JSON.parse(await read("../data/question-restorations/manobrabilidade-auditoria-man1769.json"));
+const pack1770 = JSON.parse(await read("../data/question-restorations/manobrabilidade-auditoria-man1770.json"));
 const loader = await read("../lib/question-restorations.js");
 const serving = await read("../lib/question-banks-source.js");
 const filters = await read("../lib/question-filters.js");
@@ -116,11 +117,12 @@ const expected = [
   { id: "MAN-1767", answer: "C", work: "pna-v2", chapter: "pna-v2::ch6-s2", query: "impulso axial" },
   { id: "MAN-1768", answer: "C", work: "pna-v2", chapter: "pna-v2::ch6-s2", query: "elementos de pá" },
   { id: "MAN-1769", answer: "D", work: "pna-v2", chapter: "pna-v2::ch6-s6", query: "passo" },
+  { id: "MAN-1770", answer: "E", work: "pna-v2", chapter: "pna-v2::ch6-s2", query: "razão de avanço" },
 ];
 
 const byId = new Map(canonical.questions.map((q) => [String(q.id), q]));
 assert.equal(byId.size, canonical.questions.length, "IDs duplicados no canônico");
-const allPackQuestions = [...pack.questions, ...pack1745.questions, ...pack1746.questions, ...pack1747.questions, ...pack1748.questions, ...pack1749.questions, ...pack1750.questions, ...pack1751.questions, ...pack1752.questions, ...pack1753.questions, ...pack1754.questions, ...pack1755.questions, ...pack1756.questions, ...pack1757.questions, ...pack1758.questions, ...pack1759.questions, ...pack1760.questions, ...pack1761.questions, ...pack1762.questions, ...pack1763.questions, ...pack1764.questions, ...pack1765.questions, ...pack1766.questions, ...pack1767.questions, ...pack1768.questions, ...pack1769.questions];
+const allPackQuestions = [...pack.questions, ...pack1745.questions, ...pack1746.questions, ...pack1747.questions, ...pack1748.questions, ...pack1749.questions, ...pack1750.questions, ...pack1751.questions, ...pack1752.questions, ...pack1753.questions, ...pack1754.questions, ...pack1755.questions, ...pack1756.questions, ...pack1757.questions, ...pack1758.questions, ...pack1759.questions, ...pack1760.questions, ...pack1761.questions, ...pack1762.questions, ...pack1763.questions, ...pack1764.questions, ...pack1765.questions, ...pack1766.questions, ...pack1767.questions, ...pack1768.questions, ...pack1769.questions, ...pack1770.questions];
 assert.equal(allPackQuestions.length, expected.length);
 
 const mergedQuestions = [];
@@ -252,6 +254,16 @@ assert.ok(man1769.source.locator.includes("PDF pp.173–174"));
 assert.equal(man1769.taxonomy.bibliography_id, "pna-v2");
 assert.equal(man1769.taxonomy.chapter_id, "pna-v2::ch6-s6");
 assert.equal(pack1769.questions.length, 1);
+const man1770 = mergedQuestions.find((q) => q.id === "MAN-1770");
+assert.equal(man1770.correct_answer, "E");
+assert.equal(man1770.options.length, 5);
+assert.equal(new Set(man1770.options.map((o) => o.text)).size, 5);
+assert.ok(man1770.question.includes("velocidade de avanço relativa à água"));
+assert.ok(man1770.explanation.includes("J = VA/(nD)"));
+assert.ok(man1770.source.locator.includes("printed p.145"));
+assert.equal(man1770.taxonomy.bibliography_id, "pna-v2");
+assert.equal(man1770.taxonomy.chapter_id, "pna-v2::ch6-s2");
+assert.equal(pack1770.questions.length, 1);
 assert.notEqual(man1768.question, byId.get("MAN-1767").question, "MAN-1768 deve avaliar torque por elementos de pá, não impulso axial");
 assert.notEqual(man1767.question, byId.get("MAN-1011").question, "MAN-1767 não deve repetir a definição genérica de MAN-1011");
 assert.equal(man1765.taxonomy.chapter_id, "larsson-resistance::ch8-s8-4-2");
@@ -288,4 +300,4 @@ assert.equal(pack1746.questions.length, 1);
 assert.equal(pack1747.questions.length, 1);
 assert.equal(pack1748.questions.length, 1);
 assert.equal(pack1745.questions.length, 1);
-console.log("MAN-1741–1768: JSON, IDs, gabaritos, alternativas, fontes, taxonomia, preservação de estado, conexão ao serving e filtros runtime validados.");
+console.log("MAN-1741–1770: JSON, IDs, gabaritos, alternativas, fontes, taxonomia, preservação de estado, conexão ao serving e filtros runtime validados.");
