@@ -29,6 +29,7 @@ const pack1764 = JSON.parse(await read("../data/question-restorations/manobrabil
 const pack1765 = JSON.parse(await read("../data/question-restorations/manobrabilidade-auditoria-man1765.json"));
 const pack1766 = JSON.parse(await read("../data/question-restorations/manobrabilidade-auditoria-man1766.json"));
 const pack1767 = JSON.parse(await read("../data/question-restorations/manobrabilidade-auditoria-man1767.json"));
+const pack1768 = JSON.parse(await read("../data/question-restorations/manobrabilidade-auditoria-man1768.json"));
 const loader = await read("../lib/question-restorations.js");
 const serving = await read("../lib/question-banks-source.js");
 const filters = await read("../lib/question-filters.js");
@@ -110,11 +111,12 @@ const expected = [
   { id: "MAN-1765", answer: "B", work: "larsson-resistance", chapter: "larsson-resistance::ch8-s8-4-2", query: "esteira nominal" },
   { id: "MAN-1766", answer: "A", work: "larsson-resistance", chapter: "larsson-resistance::ch8-s8-2-1", query: "tanque de reboque" },
   { id: "MAN-1767", answer: "C", work: "pna-v2", chapter: "pna-v2::ch6-s2", query: "impulso axial" },
+  { id: "MAN-1768", answer: "C", work: "pna-v2", chapter: "pna-v2::ch6-s2", query: "elementos de pá" },
 ];
 
 const byId = new Map(canonical.questions.map((q) => [String(q.id), q]));
 assert.equal(byId.size, canonical.questions.length, "IDs duplicados no canônico");
-const allPackQuestions = [...pack.questions, ...pack1745.questions, ...pack1746.questions, ...pack1747.questions, ...pack1748.questions, ...pack1749.questions, ...pack1750.questions, ...pack1751.questions, ...pack1752.questions, ...pack1753.questions, ...pack1754.questions, ...pack1755.questions, ...pack1756.questions, ...pack1757.questions, ...pack1758.questions, ...pack1759.questions, ...pack1760.questions, ...pack1761.questions, ...pack1762.questions, ...pack1763.questions, ...pack1764.questions, ...pack1765.questions, ...pack1766.questions, ...pack1767.questions];
+const allPackQuestions = [...pack.questions, ...pack1745.questions, ...pack1746.questions, ...pack1747.questions, ...pack1748.questions, ...pack1749.questions, ...pack1750.questions, ...pack1751.questions, ...pack1752.questions, ...pack1753.questions, ...pack1754.questions, ...pack1755.questions, ...pack1756.questions, ...pack1757.questions, ...pack1758.questions, ...pack1759.questions, ...pack1760.questions, ...pack1761.questions, ...pack1762.questions, ...pack1763.questions, ...pack1764.questions, ...pack1765.questions, ...pack1766.questions, ...pack1767.questions, ...pack1768.questions];
 assert.equal(allPackQuestions.length, expected.length);
 
 const mergedQuestions = [];
