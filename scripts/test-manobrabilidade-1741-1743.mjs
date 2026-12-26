@@ -163,7 +163,7 @@ assert.ok(mergedQuestions.some((q) => q.id === "MAN-1755" && q.source.locator.in
 assert.ok(mergedQuestions.some((q) => q.id === "MAN-1756" && q.source.locator.includes("§§1.1–1.2") && q.explanation.includes("forte ondulação")), "MAN-1756 deve refletir a definição de condições adversas e vulnerabilidade da IMO");
 assert.ok(mergedQuestions.some((q) => q.id === "MAN-1757" && q.source.locator.includes("§4.1.2") && q.explanation.includes("quebra de ondas")), "MAN-1757 deve refletir a decomposição do §4.1.2");
 assert.ok(mergedQuestions.some((q) => q.id === "MAN-1758" && q.source.locator.includes("§§6.2.1–6.2.3") && q.explanation.includes("Eq. 6.7")), "MAN-1758 deve refletir as relações de tensão de cisalhamento e atrito local do Capítulo 6");
-assert.ok(mergedQuestions.some((q) => q.id === "MAN-1759" && q.source.locator.includes("§5.5") && q.source.locator.includes("Eq. (5.31)") && q.explanation.includes("resultante longitudinal")), "MAN-1759 deve refletir a definição de resistência de formação de ondas do §5.5");
+assert.ok(mergedQuestions.some((q) => q.id === "MAN-1759" && q.source.locator.includes("§5.5") && q.source.locator.includes("Eq. (5.31)") && q.source.locator.includes("PDF p.50") && q.explanation.includes("resultante longitudinal")), "MAN-1759 deve refletir a definição de resistência de formação de ondas do §5.5");
 assert.ok(mergedQuestions.some((q) => q.id === "MAN-1760" && q.correct_answer === "E" && q.source.locator.includes("§2.1") && q.explanation.includes("Lpp")), "MAN-1760 deve refletir a definição oficial de Reynolds da ITTC 2024");
 assert.equal(pack1760.questions.length, 1);
 assert.equal(new Set(pack1760.questions[0].options.map((o) => o.text)).size, 5);
