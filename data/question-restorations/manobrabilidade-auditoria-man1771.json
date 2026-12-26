@@ -1,0 +1,105 @@
+{
+  "questions": [
+    {
+      "id": "MAN-1771",
+      "subject": "Manobrabilidade do Navio",
+      "module": "2. Propulsão do navio e propulsores",
+      "topic_code": "2.15",
+      "topic": "Cavitação",
+      "difficulty": "Médio",
+      "style": "Aplicação conceitual",
+      "question": "Uma seção de pá de hélice trabalha com ângulo de ataque positivo. Segundo a descrição de Lewis para cavitação em folha (sheet cavitation), em que região ela surge primeiro?",
+      "options": [
+        {
+          "key": "A",
+          "text": "Na aresta de ataque, na face de sucção (dorso) da pá."
+        },
+        {
+          "key": "B",
+          "text": "Na aresta de ataque, na face de pressão (face) da pá."
+        },
+        {
+          "key": "C",
+          "text": "No bordo de fuga, na face de sucção, independentemente do ângulo de ataque."
+        },
+        {
+          "key": "D",
+          "text": "No meio da corda, como bolhas isoladas, característica própria da cavitação em folha."
+        },
+        {
+          "key": "E",
+          "text": "Exclusivamente no núcleo do vórtice de ponta, sem relação com o ângulo de ataque."
+        }
+      ],
+      "correct_answer": "A",
+      "explanation": "Lewis descreve que a cavitação em folha começa na aresta de ataque do dorso (face de sucção) quando a seção trabalha com ângulo de ataque positivo. Com ângulo negativo, a primeira ocorrência é na face de pressão. A cavitação de bolhas, por sua vez, aparece inicialmente no meio da corda ou próximo da espessura máxima, o que distingue esse mecanismo da cavitação em folha. Assim, apenas A corresponde à condição expressa no enunciado.",
+      "source": {
+        "author": "LEWIS, Edward V. (ed.)",
+        "title": "Principles of Naval Architecture, Volume II",
+        "edition": "Second Revision, 1988",
+        "locator": "Chapter VI — Propulsion, §7.2 Types of Cavitation; sheet cavitation paragraph, printed pp.174–175, PDF pp.183–184."
+      },
+      "tags": [
+        "Propulsão do navio e propulsores",
+        "Cavitação",
+        "cavitação em folha",
+        "sheet cavitation",
+        "pna-v2",
+        "pna-v2::ch6-s7",
+        "cavitacao"
+      ],
+      "taxonomy": {
+        "subject_id": "I",
+        "subject_slug": "manobrabilidade",
+        "bibliography_id": "pna-v2",
+        "chapter_id": "pna-v2::ch6-s7",
+        "topic_id": "I-pna-v2-ch6-s7-2-15-cavitacao",
+        "subtopic_id": null
+      },
+      "tracking": {
+        "subject_slug": "manobrabilidade",
+        "work": {
+          "id": "pna-v2",
+          "title": "LEWIS — Principles of Naval Architecture, Volume II",
+          "author": "LEWIS, Edward V."
+        },
+        "chapter": {
+          "id": "pna-v2::ch6-s7",
+          "number": "ch6-s7",
+          "title": "Chapter VI – Propulsion — Section 7: Cavitation",
+          "label": "Chapter VI – Propulsion — Section 7: Cavitation"
+        },
+        "section": "Chapter VI — Propulsion, §7.2 Types of Cavitation",
+        "module": "2. Propulsão do navio e propulsores",
+        "topic": {
+          "id": "I-pna-v2-ch6-s7-2-15-cavitacao",
+          "title": "Cavitação"
+        }
+      },
+      "provenance": {
+        "method": "individual-primary-source-audit",
+        "rewrite_reason": "replace-generic-definition-with-source-grounded-identification-of-sheet-cavitation-location-under-positive-angle-of-attack",
+        "technical_audit": {
+          "audit_id": "PSCPP-MAN-1771-20261226",
+          "reviewed_on": "2026-12-26",
+          "baseline_main_sha": "ed166b3cab90597c527b286c8fe526d873f1260d",
+          "canonical_blob_sha": "7d91a960b5901e1595e723d0382ddd3693616a62",
+          "primary_source": {
+            "author": "LEWIS, Edward V. (ed.)",
+            "title": "Principles of Naval Architecture, Volume II",
+            "edition": "Second Revision, 1988",
+            "section": "Chapter VI, §7.2 Types of Cavitation",
+            "printed_pages": "174–175",
+            "pdf_pages": "183–184",
+            "library_file_name": "Lewis E.V. Principles of Naval Architecture Second Revision. Volume II, 1988.pdf"
+          },
+          "answer_uniqueness": "A alone matches sheet cavitation at the leading edge on the suction/back side for positive angle of attack; B describes the negative-angle face condition; C/D describe other locations/forms; E describes vortex cavitation.",
+          "duplicate_review": {
+            "finding": "Focused distinction between sheet cavitation and bubble/vortex cavitation; not equivalent to generic cavitation definition in canonical MAN-1771."
+          },
+          "serving_scope": "editorial override only; canonical bank, learner history and activity state unchanged"
+        }
+      }
+    }
+  ]
+}

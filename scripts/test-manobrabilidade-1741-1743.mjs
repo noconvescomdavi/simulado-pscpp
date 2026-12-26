@@ -32,11 +32,14 @@ const pack1767 = JSON.parse(await read("../data/question-restorations/manobrabil
 const pack1768 = JSON.parse(await read("../data/question-restorations/manobrabilidade-auditoria-man1768.json"));
 const pack1769 = JSON.parse(await read("../data/question-restorations/manobrabilidade-auditoria-man1769.json"));
 const pack1770 = JSON.parse(await read("../data/question-restorations/manobrabilidade-auditoria-man1770.json"));
+const pack1771 = JSON.parse(await read("../data/question-restorations/manobrabilidade-auditoria-man1771.json"));
 const loader = await read("../lib/question-restorations.js");
 const serving = await read("../lib/question-banks-source.js");
 const filters = await read("../lib/question-filters.js");
 const catalog = await read("../data/study/bibliography.js");
 
+assert.ok(loader.includes('import manAudit1771 from "../data/question-restorations/manobrabilidade-auditoria-man1771.json";'));
+assert.ok(loader.includes("...manAudit1771.questions"), "MAN-1771 não conectado a auditedContentEdits");
 assert.ok(loader.includes('import manAudit1741_1743 from "../data/question-restorations/manobrabilidade-auditoria-1741-1743.json";'));
 assert.ok(loader.includes("...manAudit1741_1743.questions"), "pack anterior não conectado a auditedContentEdits");
 assert.ok(loader.includes('import manAudit1745 from "../data/question-restorations/manobrabilidade-auditoria-man1745.json";'));
@@ -118,11 +121,12 @@ const expected = [
   { id: "MAN-1768", answer: "C", work: "pna-v2", chapter: "pna-v2::ch6-s2", query: "elementos de pá" },
   { id: "MAN-1769", answer: "D", work: "pna-v2", chapter: "pna-v2::ch6-s6", query: "passo" },
   { id: "MAN-1770", answer: "E", work: "pna-v2", chapter: "pna-v2::ch6-s2", query: "razão de avanço" },
+  { id: "MAN-1771", answer: "A", work: "pna-v2", chapter: "pna-v2::ch6-s7", query: "ângulo de ataque positivo" },
 ];
 
 const byId = new Map(canonical.questions.map((q) => [String(q.id), q]));
 assert.equal(byId.size, canonical.questions.length, "IDs duplicados no canônico");
-const allPackQuestions = [...pack.questions, ...pack1745.questions, ...pack1746.questions, ...pack1747.questions, ...pack1748.questions, ...pack1749.questions, ...pack1750.questions, ...pack1751.questions, ...pack1752.questions, ...pack1753.questions, ...pack1754.questions, ...pack1755.questions, ...pack1756.questions, ...pack1757.questions, ...pack1758.questions, ...pack1759.questions, ...pack1760.questions, ...pack1761.questions, ...pack1762.questions, ...pack1763.questions, ...pack1764.questions, ...pack1765.questions, ...pack1766.questions, ...pack1767.questions, ...pack1768.questions, ...pack1769.questions, ...pack1770.questions];
+const allPackQuestions = [...pack.questions, ...pack1745.questions, ...pack1746.questions, ...pack1747.questions, ...pack1748.questions, ...pack1749.questions, ...pack1750.questions, ...pack1751.questions, ...pack1752.questions, ...pack1753.questions, ...pack1754.questions, ...pack1755.questions, ...pack1756.questions, ...pack1757.questions, ...pack1758.questions, ...pack1759.questions, ...pack1760.questions, ...pack1761.questions, ...pack1762.questions, ...pack1763.questions, ...pack1764.questions, ...pack1765.questions, ...pack1766.questions, ...pack1767.questions, ...pack1768.questions, ...pack1769.questions, ...pack1770.questions, ...pack1771.questions];
 assert.equal(allPackQuestions.length, expected.length);
 
 const mergedQuestions = [];
@@ -254,6 +258,16 @@ assert.ok(man1769.source.locator.includes("PDF pp.173–174"));
 assert.equal(man1769.taxonomy.bibliography_id, "pna-v2");
 assert.equal(man1769.taxonomy.chapter_id, "pna-v2::ch6-s6");
 assert.equal(pack1769.questions.length, 1);
+const man1771 = mergedQuestions.find((q) => q.id === "MAN-1771");
+assert.equal(man1771.correct_answer, "A");
+assert.equal(man1771.options.length, 5);
+assert.equal(new Set(man1771.options.map((o) => o.text)).size, 5);
+assert.ok(man1771.question.includes("ângulo de ataque positivo"));
+assert.ok(man1771.explanation.includes("aresta de ataque"));
+assert.ok(man1771.source.locator.includes("§7.2"));
+assert.equal(man1771.taxonomy.bibliography_id, "pna-v2");
+assert.equal(man1771.taxonomy.chapter_id, "pna-v2::ch6-s7");
+assert.equal(pack1771.questions.length, 1);
 const man1770 = mergedQuestions.find((q) => q.id === "MAN-1770");
 assert.equal(man1770.correct_answer, "E");
 assert.equal(man1770.options.length, 5);
@@ -300,4 +314,4 @@ assert.equal(pack1746.questions.length, 1);
 assert.equal(pack1747.questions.length, 1);
 assert.equal(pack1748.questions.length, 1);
 assert.equal(pack1745.questions.length, 1);
-console.log("MAN-1741–1770: JSON, IDs, gabaritos, alternativas, fontes, taxonomia, preservação de estado, conexão ao serving e filtros runtime validados.");
+console.log("MAN-1741–1771: JSON, IDs, gabaritos, alternativas, fontes, taxonomia, preservação de estado, conexão ao serving e filtros runtime validados.");
