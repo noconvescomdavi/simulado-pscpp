@@ -205,6 +205,17 @@ assert.ok(mergedQuestions.some((q) => q.id === "MAN-1756" && q.source.locator.in
 assert.ok(mergedQuestions.some((q) => q.id === "MAN-1757" && q.source.locator.includes("§4.1.2") && q.explanation.includes("quebra de ondas")), "MAN-1757 deve refletir a decomposição do §4.1.2");
 assert.ok(mergedQuestions.some((q) => q.id === "MAN-1758" && q.source.locator.includes("§§6.2.1–6.2.3") && q.explanation.includes("Eq. 6.7")), "MAN-1758 deve refletir as relações de tensão de cisalhamento e atrito local do Capítulo 6");
 assert.ok(mergedQuestions.some((q) => q.id === "MAN-1759" && q.source.locator.includes("§5.5") && q.source.locator.includes("Eq. (5.31)") && q.source.locator.includes("PDF p.50") && q.explanation.includes("resultante longitudinal")), "MAN-1759 deve refletir a definição de resistência de formação de ondas do §5.5");
+const man1759 = mergedQuestions.find((q) => q.id === "MAN-1759");
+assert.equal(man1759.correct_answer, "D");
+assert.equal(man1759.options.length, 5);
+assert.equal(new Set(man1759.options.map((o) => o.text.trim())).size, 5);
+assert.equal(man1759.taxonomy.chapter_id, "larsson-resistance::ch5");
+assert.ok(man1759.source.locator.includes("printed p.31"));
+assert.ok(man1759.source.locator.includes("PDF p.50"));
+assert.ok(man1759.source.locator.includes("Eq. (5.31)"));
+assert.ok(man1759.explanation.includes("pressão hidrostática e hidrodinâmica"));
+assert.ok(man1759.explanation.includes("energia transferida às ondas"));
+
 assert.ok(mergedQuestions.some((q) => q.id === "MAN-1760" && q.correct_answer === "E" && q.source.locator.includes("§2.1") && q.explanation.includes("Lpp")), "MAN-1760 deve refletir a definição oficial de Reynolds da ITTC 2024");
 assert.equal(pack1760.questions.length, 1);
 assert.equal(new Set(pack1760.questions[0].options.map((o) => o.text)).size, 5);
