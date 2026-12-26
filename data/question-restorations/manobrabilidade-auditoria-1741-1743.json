@@ -265,37 +265,36 @@
     },
     {
       "id": "MAN-1744",
-      "question": "Durante a navegação em canal com profundidade limitada, o que caracteriza o squat do navio?",
+      "question": "Segundo Lewis, no estudo do movimento de um navio em águas rasas ou restritas, qual definição descreve corretamente o squat?",
       "options": [
         {
           "key": "A",
-          "text": "O aumento permanente do calado estático provocado pelo acréscimo de carga antes da partida."
+          "text": "O deslocamento vertical descendente do casco, considerado isoladamente, sem incluir a rotação longitudinal de trim."
         },
         {
           "key": "B",
-          "text": "O movimento periódico de arfagem e caturro provocado por ondas, sem relação com o escoamento ao redor do casco."
+          "text": "A rotação longitudinal de trim, considerada isoladamente, sem incluir o afundamento vertical do centro de gravidade."
         },
         {
           "key": "C",
-          "text": "Uma alteração de trim sem variação do afundamento médio do casco."
+          "text": "O aumento permanente do calado estático causado pelo acréscimo de carga antes da partida do navio."
         },
         {
           "key": "D",
-          "text": "A combinação dinâmica de afundamento (sinkage) e alteração de trim que ocorre com o navio em movimento em água rasa ou restrita."
+          "text": "O movimento resultante formado pelo afundamento vertical do centro de gravidade (sinkage) e pela rotação longitudinal para proa acima (trim bow-up)."
         },
         {
           "key": "E",
-          "text": "A cavitação nas pás do hélice, sem alteração da imersão do casco."
+          "text": "A oscilação periódica de arfagem e caturro provocada pelo encontro com ondas, independentemente da profundidade da via."
         }
       ],
       "correct_answer": "D",
-      "explanation": "Squat é a resposta dinâmica do casco ao escoamento modificado pela profundidade limitada e pelo confinamento da via navegável. No recorte consultado, Lewis descreve o movimento resultante como combinação de sinkage (afundamento) e variação de trim durante o avanço em águas rasas ou restritas; a folga sob a quilha é uma consequência operacional relevante. O valor e a distribuição do efeito dependem da velocidade e da geometria/profundidade do canal, não podendo ser inferidos apenas de uma razão profundidade/calado. A, B, C e E descrevem, respectivamente, aumento estático por carga, movimento induzido por ondas, trim sem sinkage e cavitação — fenômenos distintos da definição de squat.",
+      "explanation": "Na página impressa 290, §13.5, Lewis define sinkage como o deslocamento vertical descendente do centro de gravidade do navio e trim positivo como a rotação longitudinal com a proa para cima (bow-up). O texto define squat como o movimento resultante da combinação do sinkage com essa rotação de trim. A própria seção ressalva que, em certas condições de operação em água rasa e baixa velocidade, o trim pode ser negativo (proa para baixo); isso não transforma squat em afundamento isolado nem em movimento periódico de ondas. Portanto, D é a única alternativa que reproduz a definição apresentada. A e B omitem um dos componentes; C descreve alteração estática de carga; E descreve movimentos induzidos por ondas, não a definição de squat.",
       "source": {
         "author": "LEWIS, Edward V. (ed.)",
         "title": "Principles of Naval Architecture, Volume III",
         "edition": "Second Revision (third edition), 1989",
-        "locator": "Chapter IX, §13.5 — Sinkage and Trim, página impressa 290 (PDF p.299). Definição textual de squat como resultante do sinkage e da rotação de trim bow-up.",
-        "url": "https://drive.google.com/file/d/1Za6N1Cbbo6v_ZZ-g1UxFWQ82SLsMrOjp/view"
+        "locator": "Chapter IX, §13.5 — Sinkage and Trim, printed p.290 (PDF p.299), definição textual de squat."
       },
       "tags": [
         "Efeitos ambientais, águas rasas e interações",
@@ -360,11 +359,15 @@
             "resposta única"
           ],
           "visual_review": {
-            "figures_reviewed": false,
-            "equations_used": false,
-            "notes": "Figuras 117–120 não foram usadas para sustentar a definição; leitura visual das figuras permanece fora desta confirmação textual."
+            "figures_reviewed": [
+              "Fig. 120 — Limiting speeds in canals based on squat (printed p.290 / PDF p.299)"
+            ],
+            "equations_reviewed": [
+              "Eq. (119) — visualmente localizada na mesma página; não utilizada como fundamento do enunciado ou gabarito"
+            ],
+            "notes": "Inspeção visual direta da página PDF 299. A Figura 120 foi examinada; as Figuras 117–119 não foram necessárias para sustentar a definição e não foram declaradas como inspecionadas. A definição é sustentada pelo texto de §13.5 na mesma página."
           },
-          "result": "textual-definition-verified; visual-figure-review-pending"
+          "result": "text-and-visual-page-review-complete; figure-120-inspected; equation-119-not-used"
         }
       }
     }
