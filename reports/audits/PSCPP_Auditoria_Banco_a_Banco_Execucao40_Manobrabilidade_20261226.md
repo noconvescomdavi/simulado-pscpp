@@ -31,3 +31,12 @@ PRs concorrentes e mergeable=false: reconciliar.
 Próximo lote: confirmar checks e deployment do HEAD final; depois MAN-1774. Não iniciar NAR nesta execução.
 
 Banco canônico, histórico dos alunos, estados de atividade/quarentena, banco separado do Simulado PSCPP e Neon não foram alterados.
+
+
+## Addendum de validação — execução 40
+- O primeiro gate dedicado (run 51962456817) falhou no harness porque MAN-1773 foi importada e testada individualmente, mas não entrou no vetor `expected` nem no agregado `allPackQuestions`. O log localiza a asserção em “MAN-1773 deve ser servido pelo override editorial”; não foi falha do conteúdo técnico nem do loader em runtime.
+- Corrigido o harness no commit `dfe19663842a00b0beb7a9b75cd4b8184dca4134`: MAN-1773 adicionada à matriz esperada (C, pna-v2, ch6-s4) e ao agregado de packs. Novo gate deve confirmar serving, filtros e build; não marcar aprovado antes do resultado.
+- Os workflows Full Question Bank Audit e Audit Main Question Banks passaram no SHA anterior; CI e PSCPP Integral Bank Audit estavam em andamento na última consulta.
+- Preview Vercel para checkpoint SHA `cf437fb7dcfd7cf4ad3976e13e5b5a3a0e64c3c6` estava BUILDING; Production continuava READY somente para main `ed166b3cab90597c527b286c8fe526d873f1260d`.
+- Upload do checkpoint na Biblioteca foi tentado e recusado com `library_storage_limit_exceeded`; o arquivo está preservado no GitHub e no arquivo local.
+- O PR #432 voltou a reportar mergeable=true, mas mergeable_state=unstable e draft=true. Não houve merge.
