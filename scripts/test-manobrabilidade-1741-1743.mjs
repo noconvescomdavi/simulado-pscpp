@@ -104,11 +104,12 @@ const expected = [
   { id: "MAN-1762", answer: "B", work: "larsson-resistance", chapter: "larsson-resistance::ch3", query: "similitude" },
   { id: "MAN-1763", answer: "B", work: "larsson-resistance", chapter: "larsson-resistance::ch6", query: "separação" },
   { id: "MAN-1764", answer: "D", work: "larsson-resistance", chapter: "larsson-resistance::ch6-s6-2-1", query: "camada-limite" },
+  { id: "MAN-1765", answer: "B", work: "larsson-resistance", chapter: "larsson-resistance::ch8-s8-4-2", query: "esteira nominal" },
 ];
 
 const byId = new Map(canonical.questions.map((q) => [String(q.id), q]));
 assert.equal(byId.size, canonical.questions.length, "IDs duplicados no canônico");
-const allPackQuestions = [...pack.questions, ...pack1745.questions, ...pack1746.questions, ...pack1747.questions, ...pack1748.questions, ...pack1749.questions, ...pack1750.questions, ...pack1751.questions, ...pack1752.questions, ...pack1753.questions, ...pack1754.questions, ...pack1755.questions, ...pack1756.questions, ...pack1757.questions, ...pack1758.questions, ...pack1759.questions, ...pack1760.questions, ...pack1761.questions, ...pack1762.questions, ...pack1763.questions, ...pack1764.questions];
+const allPackQuestions = [...pack.questions, ...pack1745.questions, ...pack1746.questions, ...pack1747.questions, ...pack1748.questions, ...pack1749.questions, ...pack1750.questions, ...pack1751.questions, ...pack1752.questions, ...pack1753.questions, ...pack1754.questions, ...pack1755.questions, ...pack1756.questions, ...pack1757.questions, ...pack1758.questions, ...pack1759.questions, ...pack1760.questions, ...pack1761.questions, ...pack1762.questions, ...pack1763.questions, ...pack1764.questions, ...pack1765.questions];
 assert.equal(allPackQuestions.length, expected.length);
 
 const mergedQuestions = [];
