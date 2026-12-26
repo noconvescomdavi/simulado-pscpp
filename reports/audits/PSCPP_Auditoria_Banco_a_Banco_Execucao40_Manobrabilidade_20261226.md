@@ -57,3 +57,12 @@ Banco canônico, histórico dos alunos, estados de atividade/quarentena, banco s
 - Vercel Preview do SHA `cf437fb7dcfd7cf4ad3976e13e5b5a3a0e64c3c6`: READY (`dpl_7YNLFNSEsZvAejuTyjuBXikVvxVC`). Preview do checkpoint SHA `ece4bbba56433915528236201428fa31459be22f`: QUEUED (`dpl_HQUCJNHsFpamt5qgg4c54kRkDyTT`). Production READY apenas para main `ed166b3cab90597c527b286c8fe526d873f1260d` (`dpl_D8raSBukkJzgsTe3TZXR3vEHoixc`).
 - PR #432 OPEN/DRAFT, mergeable=true, mergeable_state=unstable; sem merge.
 - Upload da Biblioteca recusado por `library_storage_limit_exceeded`.
+
+## Encerramento técnico desta rodada — resultados finais dos gates
+- Gate dedicado MAN-1741–1773, run `51962579829`: SUCCESS. `npm ci`, teste Node de serving/filtros e `npm run build` passaram no commit `dfe19663842a00b0beb7a9b75cd4b8184dca4134`. A correção do harness foi confirmada.
+- CI run `51962579861`: FAILURE em `Complete assertion stems and shared component regression`, precisamente `Options changed: ANV-0006`, hash atual `6851ac73729f9fba2729b6a493534e40acdc19a5f83ef9408943a46460cc811f` vs esperado `14b37be7dffcce990bed8f600c47de482e012ee7eb0e7d510d4a068326940454`. Baseline main run `51626842121` foi consultado diretamente e reproduz exatamente o mesmo ID e os mesmos dois hashes. Portanto, esta falha é preexistente, não regressão introduzida pelo lote MAN-1773.
+- Audit Main Question Banks run `51962579874`: SUCCESS. Full Question Bank Audit run `51962579988`: SUCCESS.
+- PSCPP Integral Bank Audit run `51962579849`: FAILURE em `Taxonomy validation`; demais etapas até `Question structure tests` SUCCESS. O log do job não ficou disponível (BlobNotFound); não atribuir a falha a Manobrabilidade nem alegar comparação de baseline para essa etapa.
+- PR #432 continua OPEN/DRAFT, mergeable=true, mergeable_state=unstable; sem merge.
+- Vercel: Preview `cf437fb` READY; Preview para SHA `ece4bb` estava BUILDING; checkpoint HEAD posterior `b0ffeb` estava QUEUED. Production READY apenas para main SHA `ed166b3`; nenhuma correção deste PR foi publicada.
+- Biblioteca recusou o upload do checkpoint com `library_storage_limit_exceeded`; cópia durável está neste caminho do GitHub e no arquivo local.
