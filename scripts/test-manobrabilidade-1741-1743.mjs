@@ -247,7 +247,7 @@ assert.equal(man1769.options.length, 5);
 assert.equal(new Set(man1769.options.map(o => o.text)).size, 5);
 assert.ok(man1769.question.includes("passo P"));
 assert.ok(man1769.explanation.includes("revolução"));
-assert.ok(man1769.source.locator.includes("§6.2"));
+assert.ok(man1769.source.locator.includes("§§6.1–6.2"));
 assert.ok(man1769.source.locator.includes("PDF pp.173–174"));
 assert.equal(man1769.taxonomy.bibliography_id, "pna-v2");
 assert.equal(man1769.taxonomy.chapter_id, "pna-v2::ch6-s6");
