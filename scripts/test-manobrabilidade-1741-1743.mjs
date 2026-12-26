@@ -70,6 +70,8 @@ assert.ok(loader.includes('import manAudit1764 from "../data/question-restoratio
 assert.ok(loader.includes("...manAudit1764.questions"), "MAN-1764 não conectado a auditedContentEdits");
 assert.ok(loader.includes('import manAudit1765 from "../data/question-restorations/manobrabilidade-auditoria-man1765.json";'));
 assert.ok(loader.includes("...manAudit1765.questions"), "MAN-1765 não conectado a auditedContentEdits");
+assert.ok(loader.includes('import manAudit1769 from "../data/question-restorations/manobrabilidade-auditoria-man1769.json";'));
+assert.ok(loader.includes("...manAudit1769.questions"), "MAN-1769 não conectado a auditedContentEdits");
 assert.ok(loader.includes("...manAudit1755.questions"), "MAN-1755 não conectado ao serving");
 assert.ok(serving.includes(".map(q => applyContentEditorialRestoration(slug, q))"), "serving não aplica os overrides editoriais");
 assert.ok(serving.includes(".filter(q => isCanonicalAuditedNormam112(q) || isQuestionActive(q))"), "política de atividade não localizada no serving");
@@ -113,11 +115,12 @@ const expected = [
   { id: "MAN-1766", answer: "A", work: "larsson-resistance", chapter: "larsson-resistance::ch8-s8-2-1", query: "tanque de reboque" },
   { id: "MAN-1767", answer: "C", work: "pna-v2", chapter: "pna-v2::ch6-s2", query: "impulso axial" },
   { id: "MAN-1768", answer: "C", work: "pna-v2", chapter: "pna-v2::ch6-s2", query: "elementos de pá" },
+  { id: "MAN-1769", answer: "D", work: "pna-v2", chapter: "pna-v2::ch6-s6", query: "passo P" },
 ];
 
 const byId = new Map(canonical.questions.map((q) => [String(q.id), q]));
 assert.equal(byId.size, canonical.questions.length, "IDs duplicados no canônico");
-const allPackQuestions = [...pack.questions, ...pack1745.questions, ...pack1746.questions, ...pack1747.questions, ...pack1748.questions, ...pack1749.questions, ...pack1750.questions, ...pack1751.questions, ...pack1752.questions, ...pack1753.questions, ...pack1754.questions, ...pack1755.questions, ...pack1756.questions, ...pack1757.questions, ...pack1758.questions, ...pack1759.questions, ...pack1760.questions, ...pack1761.questions, ...pack1762.questions, ...pack1763.questions, ...pack1764.questions, ...pack1765.questions, ...pack1766.questions, ...pack1767.questions, ...pack1768.questions];
+const allPackQuestions = [...pack.questions, ...pack1745.questions, ...pack1746.questions, ...pack1747.questions, ...pack1748.questions, ...pack1749.questions, ...pack1750.questions, ...pack1751.questions, ...pack1752.questions, ...pack1753.questions, ...pack1754.questions, ...pack1755.questions, ...pack1756.questions, ...pack1757.questions, ...pack1758.questions, ...pack1759.questions, ...pack1760.questions, ...pack1761.questions, ...pack1762.questions, ...pack1763.questions, ...pack1764.questions, ...pack1765.questions, ...pack1766.questions, ...pack1767.questions, ...pack1768.questions, ...pack1769.questions];
 assert.equal(allPackQuestions.length, expected.length);
 
 const mergedQuestions = [];
