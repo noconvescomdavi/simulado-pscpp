@@ -127,11 +127,12 @@ const expected = [
   { id: "MAN-1770", answer: "E", work: "pna-v2", chapter: "pna-v2::ch6-s2", query: "razão de avanço" },
   { id: "MAN-1771", answer: "A", work: "pna-v2", chapter: "pna-v2::ch6-s7", query: "ângulo de ataque positivo" },
   { id: "MAN-1772", answer: "B", work: "pna-v2", chapter: "pna-v2::ch6-s10", query: "passo controlável" },
+  { id: "MAN-1773", answer: "C", work: "pna-v2", chapter: "pna-v2::ch6-s4", query: "interação entre o casco e o hélice" },
 ];
 
 const byId = new Map(canonical.questions.map((q) => [String(q.id), q]));
 assert.equal(byId.size, canonical.questions.length, "IDs duplicados no canônico");
-const allPackQuestions = [...pack.questions, ...pack1745.questions, ...pack1746.questions, ...pack1747.questions, ...pack1748.questions, ...pack1749.questions, ...pack1750.questions, ...pack1751.questions, ...pack1752.questions, ...pack1753.questions, ...pack1754.questions, ...pack1755.questions, ...pack1756.questions, ...pack1757.questions, ...pack1758.questions, ...pack1759.questions, ...pack1760.questions, ...pack1761.questions, ...pack1762.questions, ...pack1763.questions, ...pack1764.questions, ...pack1765.questions, ...pack1766.questions, ...pack1767.questions, ...pack1768.questions, ...pack1769.questions, ...pack1770.questions, ...pack1771.questions, ...pack1772.questions];
+const allPackQuestions = [...pack.questions, ...pack1745.questions, ...pack1746.questions, ...pack1747.questions, ...pack1748.questions, ...pack1749.questions, ...pack1750.questions, ...pack1751.questions, ...pack1752.questions, ...pack1753.questions, ...pack1754.questions, ...pack1755.questions, ...pack1756.questions, ...pack1757.questions, ...pack1758.questions, ...pack1759.questions, ...pack1760.questions, ...pack1761.questions, ...pack1762.questions, ...pack1763.questions, ...pack1764.questions, ...pack1765.questions, ...pack1766.questions, ...pack1767.questions, ...pack1768.questions, ...pack1769.questions, ...pack1770.questions, ...pack1771.questions, ...pack1772.questions, ...pack1773.questions];
 assert.equal(allPackQuestions.length, expected.length);
 
 const mergedQuestions = [];
