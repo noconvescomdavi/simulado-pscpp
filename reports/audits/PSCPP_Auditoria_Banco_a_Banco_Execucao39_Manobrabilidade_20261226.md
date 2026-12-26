@@ -44,3 +44,11 @@ Banco: Manobrabilidade
 - Pendentes: MAN-1759 confirmação em cópia autorizada; inspeção visual MAN-1744; sobreposição semântica MAN-1754; reconciliação de PRs concorrentes; baseline das falhas globais CI/Integral Audit.
 - Próximo lote: MAN-1773 após conclusão dos gates e conferência do Preview. Não iniciar NAR antes de concluir e publicar Manobrabilidade.
 - Nenhum dado de aluno, histórico, atividade/quarentena, banco separado do Simulado PSCPP ou Neon foi alterado.
+
+
+## Addendum de validação — 2026-12-26
+- Gate dedicado run 51956268246: `npm ci` SUCCESS; teste Node FAILURE na nova asserção de texto, porque o teste esperava “enquanto o propulsor continua girando”, mas a justificativa usa “com o propulsor em funcionamento”. Corrigido no commit `b8e35150df7e2cfb05cb9565e83fc694ef0707f3`; nenhum conteúdo da questão foi alterado.
+- No mesmo SHA `5d26a7c`: Full Question Bank Audit SUCCESS; Audit Main Question Banks SUCCESS; CI FAILURE em ANV-0006 (hash atual `6851ac73729f9fba2729b6a493534e40acdc19a5f83ef9408943a46460cc811f` vs esperado `14b37be7dffcce990bed8f600c47de482e012ee7eb0e7d510d4a068326940454)); PSCPP Integral Bank Audit FAILURE em taxonomia de Arte Naval (AN-C10-* vs ANV-* e expansões sem question_type/provenance; mais 3.523 falhas reportadas).
+- Novo gate do commit de correção `b8e3515` e novo Preview ainda precisam ser consultados.
+- A conferência da Biblioteca encontrou relatório amplo de triagem que sinaliza MAN-1770 como `IDENTICAL_QUESTION_OTHER_ID`. Esse alerta é apenas indício automatizado, não conclusão; adicionar MAN-1770 à fila de comparação individual antes do encerramento do banco.
+- O PR #432 segue OPEN/DRAFT; não houve merge. Production continua no SHA main `ed166b3...`.
