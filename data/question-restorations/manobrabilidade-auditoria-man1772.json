@@ -1,0 +1,106 @@
+{
+  "questions": [
+    {
+      "id": "MAN-1772",
+      "subject": "Manobrabilidade do Navio",
+      "module": "2. Propulsão do navio e propulsores",
+      "topic_code": "2.16",
+      "topic": "Propulsor de passo controlável",
+      "difficulty": "Médio",
+      "style": "Aplicação conceitual",
+      "question": "Em um propulsor de passo controlável, qual característica permite obter empuxo a ré sem inverter o sentido de rotação do eixo?",
+      "options": [
+        {
+          "key": "A",
+          "text": "As pás permanecem com passo fixo, enquanto uma embreagem inverte mecanicamente o sentido de rotação do eixo."
+        },
+        {
+          "key": "B",
+          "text": "As pás têm passo ajustável por mecanismo interno no cubo, podendo ter seu ângulo alterado ou invertido enquanto o propulsor continua girando."
+        },
+        {
+          "key": "C",
+          "text": "O cubo desloca axialmente o propulsor inteiro para inverter o escoamento, sem alterar o ângulo das pás."
+        },
+        {
+          "key": "D",
+          "text": "As pás são articuladas apenas para reduzir o diâmetro efetivo, mantendo constante o passo durante a operação."
+        },
+        {
+          "key": "E",
+          "text": "O empuxo a ré é obtido exclusivamente pela parada do eixo e pela rotação do motor no sentido oposto."
+        }
+      ],
+      "correct_answer": "B",
+      "explanation": "Na descrição de Lewis, as pás do propulsor de passo controlável são montadas separadamente no cubo, cada uma em seu eixo, e um mecanismo interno permite alterar e até inverter o passo com o propulsor em funcionamento. Assim, o sentido do empuxo pode ser invertido sem exigir a inversão do sentido de rotação do eixo. As alternativas A e E atribuem a reversão à rotação do eixo; C e D descrevem mecanismos que não correspondem à definição de passo controlável. O livro também observa que a eficiência pode se aproximar da de um propulsor de pás fixas em uma condição escolhida, não que seja superior em todas as condições.",
+      "source": {
+        "author": "LEWIS, Edward V. (ed.)",
+        "title": "Principles of Naval Architecture, Volume II: Resistance, Propulsion and Vibration",
+        "edition": "Second Revision (third edition), 1988",
+        "locator": "Chapter VI — Propulsion, §10.6 Controllable-Pitch Propellers, printed pp.230–231."
+      },
+      "tags": [
+        "Propulsão do navio e propulsores",
+        "Propulsor de passo controlável",
+        "passo controlável",
+        "CPP",
+        "pna-v2",
+        "pna-v2::ch6-s10",
+        "propulsor-de-passo-controlavel"
+      ],
+      "taxonomy": {
+        "subject_id": "I",
+        "subject_slug": "manobrabilidade",
+        "bibliography_id": "pna-v2",
+        "chapter_id": "pna-v2::ch6-s10",
+        "topic_id": "I-pna-v2-ch6-s10-2-16-propulsor-de-passo-controlavel",
+        "subtopic_id": null
+      },
+      "tracking": {
+        "subject_slug": "manobrabilidade",
+        "work": {
+          "id": "pna-v2",
+          "title": "LEWIS — Principles of Naval Architecture, Volume II",
+          "author": "LEWIS, Edward V."
+        },
+        "chapter": {
+          "id": "pna-v2::ch6-s10",
+          "number": "ch6-s10",
+          "title": "Chapter VI – Propulsion — Section 10: Other propulsion devices",
+          "label": "Chapter VI – Propulsion — Section 10: Other propulsion devices"
+        },
+        "section": "Chapter VI — Propulsion, §10.6 Controllable-Pitch Propellers",
+        "module": "2. Propulsão do navio e propulsores",
+        "topic": {
+          "id": "I-pna-v2-ch6-s10-2-16-propulsor-de-passo-controlavel",
+          "title": "Propulsor de passo controlável"
+        }
+      },
+      "provenance": {
+        "method": "individual-primary-source-audit",
+        "rewrite_reason": "remove-generic-safety-preamble-and-test-the-source-defined-operating-principle-of-controllable-pitch-propellers",
+        "technical_audit": {
+          "audit_id": "PSCPP-MAN-1772-20261226",
+          "reviewed_on": "2026-12-26",
+          "baseline_main_sha": "ed166b3cab90597c527b286c8fe526d873f1260d",
+          "canonical_blob_sha": "7d91a960b5901e1595e723d0382ddd3693616a62",
+          "primary_source": {
+            "author": "J.D. van Manen and P. van Oossanen; edited by Edward V. Lewis",
+            "title": "Principles of Naval Architecture, Volume II: Resistance, Propulsion and Vibration",
+            "publisher": "Society of Naval Architects and Marine Engineers",
+            "edition": "Second Revision (third edition), first printing November 1988",
+            "section": "Chapter VI, §10.6 Controllable-Pitch Propellers",
+            "printed_pages": "230–231",
+            "source_access": "Digital reproduction of the original SNAME book; third-party hosting. Exact primary text and page numbering inspected. Authorized Drive/Library copy was not found in this run.",
+            "evidence_url": "https://www.academia.edu/40316946/Principles_of_Naval_Architecture_Second_Revision_Volume_II_Resistance_Propulsion_and_Vibration_EV_Lewis_1988"
+          },
+          "answer_uniqueness": "B alone states the source definition: independently mounted blades with pitch changed or reversed while the propeller runs by an internal hub mechanism. A and E require shaft reversal; C and D do not describe pitch reversal.",
+          "duplicate_review": {
+            "finding": "Distinct from MAN-112, which tests the broad definition of CPP; MAN-1772 tests the specific mechanism and reversal of thrust while the shaft continues in the same direction."
+          },
+          "serving_scope": "editorial override only; canonical bank, learner history and activity state unchanged"
+        }
+      }
+    }
+  ]
+}
