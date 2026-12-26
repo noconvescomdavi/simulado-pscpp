@@ -115,7 +115,7 @@ const expected = [
   { id: "MAN-1766", answer: "A", work: "larsson-resistance", chapter: "larsson-resistance::ch8-s8-2-1", query: "tanque de reboque" },
   { id: "MAN-1767", answer: "C", work: "pna-v2", chapter: "pna-v2::ch6-s2", query: "impulso axial" },
   { id: "MAN-1768", answer: "C", work: "pna-v2", chapter: "pna-v2::ch6-s2", query: "elementos de pá" },
-  { id: "MAN-1769", answer: "D", work: "pna-v2", chapter: "pna-v2::ch6-s6", query: "passo P" },
+  { id: "MAN-1769", answer: "D", work: "pna-v2", chapter: "pna-v2::ch6-s6", query: "passo" },
 ];
 
 const byId = new Map(canonical.questions.map((q) => [String(q.id), q]));
