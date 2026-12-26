@@ -47,3 +47,13 @@ Banco canônico, histórico dos alunos, estados de atividade/quarentena, banco s
 - Full Question Bank Audit e Audit Main Question Banks haviam passado no SHA anterior. CI e PSCPP Integral Bank Audit ainda sem conclusão para o HEAD final na última consulta.
 - Vercel Preview do checkpoint SHA `ece4bbba56433915528236201428fa31459be22f`: QUEUED. Preview do código `cf437fb` também não foi confirmado READY no último refresh. Production READY apenas para main SHA `ed166b3cab90597c527b286c8fe526d873f1260d`; sem publicação das correções.
 - Biblioteca: upload falhou com `library_storage_limit_exceeded`; checkpoint preservado neste arquivo versionado e na cópia local.
+
+## Estado final consultado nesta execução (2026-12-26)
+- Run dedicado PR `51962579829`: `npm ci` SUCCESS; teste Node de serving/filtros SUCCESS; `npm run build` IN PROGRESS.
+- `Audit Main Question Banks` run `51962579874`: SUCCESS.
+- `Full Question Bank Audit` run `51962579988`: SUCCESS.
+- `PSCPP Integral Bank Audit` run `51962579849`: FAILURE no job `Taxonomy validation`. Os logs do job retornaram BlobNotFound ao tentar recuperar o texto; não atribuir a falha a Manobrabilidade nem afirmar baseline equivalente nesta execução.
+- CI run `51962579861`: IN PROGRESS.
+- Vercel Preview do SHA `cf437fb7dcfd7cf4ad3976e13e5b5a3a0e64c3c6`: READY (`dpl_7YNLFNSEsZvAejuTyjuBXikVvxVC`). Preview do checkpoint SHA `ece4bbba56433915528236201428fa31459be22f`: QUEUED (`dpl_HQUCJNHsFpamt5qgg4c54kRkDyTT`). Production READY apenas para main `ed166b3cab90597c527b286c8fe526d873f1260d` (`dpl_D8raSBukkJzgsTe3TZXR3vEHoixc`).
+- PR #432 OPEN/DRAFT, mergeable=true, mergeable_state=unstable; sem merge.
+- Upload da Biblioteca recusado por `library_storage_limit_exceeded`.
