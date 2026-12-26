@@ -232,7 +232,7 @@ assert.ok(man1768.question.includes("teoria dos elementos de pá"));
 assert.equal(man1768.options.length, 5);
 assert.equal(new Set(man1768.options.map(o => o.text)).size, 5);
 assert.ok(man1768.options.find(o => o.key === "C").text.includes("componente tangencial"));
-assert.ok(man1768.explanation.includes("integração"));
+assert.ok(man1768.explanation.includes("integrada do cubo à ponta"));
 assert.ok(man1768.source.locator.includes("§2.5"));
 assert.ok(man1768.source.locator.includes("PDF pp.144 e 148–149"));
 assert.equal(man1768.taxonomy.bibliography_id, "pna-v2");
