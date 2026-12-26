@@ -1,0 +1,99 @@
+{
+  "questions": [
+    {
+      "id": "MAN-1759",
+      "question": "Segundo Larsson e Raven, na decomposição física da resistência do navio, o que representa a resistência de formação de ondas (wave-making resistance)?",
+      "options": [
+        {
+          "key": "A",
+          "text": "A força longitudinal resultante exclusivamente do cisalhamento viscoso na superfície molhada do casco."
+        },
+        {
+          "key": "B",
+          "text": "A força aerodinâmica produzida pelo escoamento do ar sobre a superestrutura e o convés."
+        },
+        {
+          "key": "C",
+          "text": "A soma das forças hidrostáticas de empuxo, independentemente da presença de superfície livre."
+        },
+        {
+          "key": "D",
+          "text": "A resultante longitudinal das forças de pressão exercidas sobre o casco na presença do padrão de ondas gerado pelo navio."
+        },
+        {
+          "key": "E",
+          "text": "A energia potencial total armazenada em todas as ondas do mar, sem relação com a pressão sobre o casco."
+        }
+      ],
+      "correct_answer": "D",
+      "explanation": "Larsson e Raven definem a resistência de formação de ondas como a resultante longitudinal da distribuição de pressão sobre o casco quando o navio se desloca na ou próximo à superfície livre e gera um padrão de ondas. No §5.5, a expressão é formulada pela integração da pressão, incluindo as parcelas hidrostática e hidrodinâmica, multiplicada pela componente longitudinal da normal à superfície molhada (Eq. 5.31). A energia transferida às ondas está relacionada ao trabalho realizado contra essa resistência, mas não é, por si só, a definição da força de resistência. A alternativa D identifica a grandeza física; A descreve resistência viscosa, B resistência do ar e C/E não representam a definição apresentada.",
+      "source": {
+        "author": "LARSSON, Lars; RAVEN, Hoyte C.",
+        "title": "Ship Resistance and Flow",
+        "edition": "2010",
+        "locator": "Chapter 5, §5.5 — Wave Resistance, printed p.31 (Library PDF p.50), Eq. (5.31)",
+        "repository_reference": "ChatGPT Library: LARSSON C. Ship resistance and flow..pdf",
+        "pdf_page": 50
+      },
+      "tags": [
+        "Resistência do navio e métodos de obtenção",
+        "Resistência de ondas",
+        "wave-making resistance",
+        "padrão de ondas",
+        "larsson-resistance",
+        "larsson-resistance::ch5",
+        "resistencia-de-ondas"
+      ],
+      "taxonomy": {
+        "subject_id": "I",
+        "subject_slug": "manobrabilidade",
+        "bibliography_id": "larsson-resistance",
+        "chapter_id": "larsson-resistance::ch5",
+        "topic_id": "I-larsson-resistance-ch5-1-3-resistencia-de-ondas",
+        "subtopic_id": null
+      },
+      "tracking": {
+        "subject_slug": "manobrabilidade",
+        "work": {
+          "id": "larsson-resistance",
+          "title": "LARSSON & RAVEN — Ship Resistance and Flow",
+          "author": "LARSSON, Lars; RAVEN, Hoyte C."
+        },
+        "chapter": {
+          "id": "larsson-resistance::ch5",
+          "number": "ch5",
+          "title": "Chapter 5 — Inviscid Flow Around the Hull, Wave Making, and Wave Resistance",
+          "label": "Chapter 5 — Inviscid Flow Around the Hull, Wave Making, and Wave Resistance"
+        },
+        "section": "Chapter 5, §5.5 — Wave Resistance",
+        "module": "1. Resistência do navio e métodos de obtenção",
+        "topic": {
+          "id": "I-larsson-resistance-ch5-1-3-resistencia-de-ondas",
+          "title": "Resistência de ondas"
+        }
+      },
+      "provenance": {
+        "technical_audit": {
+          "baseline_commit": "ed166b3cab90597c527b286c8fe526d873f1260d",
+          "reason": "individual-source-audit-man1759-wave-making-resistance-definition",
+          "reviewed_on": "2026-12-25",
+          "method": "primary-Library-PDF-page-review-crosschecked-with-official-DPC-bibliography",
+          "supporting_sources": [
+            {
+              "author": "Lars Larsson; Hoyte C. Raven",
+              "title": "Ship Resistance and Flow",
+              "locator": "Chapter 5 §5.5, printed p.31 / Library PDF p.50, Eq. (5.31)",
+              "repository_reference": "ChatGPT Library: LARSSON C. Ship resistance and flow..pdf"
+            },
+            {
+              "author": "Diretoria de Portos e Costas — Marinha do Brasil",
+              "title": "Bibliografia — Anexos 2-A e 2-B da NORMAM-311/DPC",
+              "locator": "Resistência do Navio, item 3: Larsson & Raven, Ship Resistance and Flow (2010), Chapter 5",
+              "url": "https://www.marinha.mil.br/dpc/sites/www.marinha.mil.br.dpc/files/2026-04/BIBLIOGRAFIA%20-%20FINAL.pdf#page=2"
+            }
+          ]
+        }
+      }
+    }
+  ]
+}

@@ -1,0 +1,105 @@
+{
+  "questions": [
+    {
+      "id": "MAN-1769",
+      "subject": "Manobrabilidade do Navio",
+      "module": "2. Propulsão do navio e propulsores",
+      "topic_code": "2.13",
+      "topic": "Passo geométrico",
+      "difficulty": "Fácil",
+      "style": "Conceitual",
+      "question": "Ao desenvolver em um plano a superfície cilíndrica sobre a qual está traçada uma hélice geométrica, o que representa o passo P dessa hélice?",
+      "options": [
+        {
+          "key": "A",
+          "text": "O comprimento do arco circunferencial percorrido pelo ponto gerador durante meia volta."
+        },
+        {
+          "key": "B",
+          "text": "A distância radial entre o eixo de rotação e a ponta da pá."
+        },
+        {
+          "key": "C",
+          "text": "O comprimento da corda da seção da pá medido na direção tangencial."
+        },
+        {
+          "key": "D",
+          "text": "O avanço axial do ponto da hélice durante uma revolução completa em torno do eixo."
+        },
+        {
+          "key": "E",
+          "text": "A distância axial percorrida pelo navio em uma volta real da hélice, já descontado o escorregamento."
+        }
+      ],
+      "correct_answer": "D",
+      "explanation": "Lewis define o passo P pela distância que um ponto da hélice avança enquanto completa uma revolução. Ao desenvolver a superfície cilíndrica, a hélice torna-se uma linha reta cuja inclinação é o ângulo de passo. Essa grandeza é geométrica: não é o avanço real do navio por volta, que depende do escoamento e do escorregamento do propulsor.",
+      "source": {
+        "author": "LEWIS, Edward V. (ed.)",
+        "title": "Principles of Naval Architecture, Volume II",
+        "edition": "Second Revision, 1988",
+        "locator": "Chapter VI — Propulsion, §6 Geometry of the Screw Propeller, §§6.1–6.2; páginas impressas 164–165 (PDF pp.173–174)."
+      },
+      "tags": [
+        "Propulsão do navio e propulsores",
+        "Passo geométrico",
+        "hélice",
+        "geometria da hélice",
+        "pna-v2",
+        "pna-v2::ch6-s6",
+        "passo-geometrico"
+      ],
+      "taxonomy": {
+        "subject_id": "I",
+        "subject_slug": "manobrabilidade",
+        "bibliography_id": "pna-v2",
+        "chapter_id": "pna-v2::ch6-s6",
+        "topic_id": "I-pna-v2-ch6-s6-2-13-passo-geometrico",
+        "subtopic_id": null
+      },
+      "tracking": {
+        "subject_slug": "manobrabilidade",
+        "work": {
+          "id": "pna-v2",
+          "title": "LEWIS — Principles of Naval Architecture, Volume II",
+          "author": "LEWIS, Edward V."
+        },
+        "chapter": {
+          "id": "pna-v2::ch6-s6",
+          "number": "ch6-s6",
+          "title": "Chapter VI – Propulsion — Section 6: Geometry of the Screw Propeller",
+          "label": "Chapter VI – Propulsion — Section 6: Geometry of the Screw Propeller"
+        },
+        "section": "Chapter VI — Propulsion, §6.2 Geometry of Helix",
+        "module": "2. Propulsão do navio e propulsores",
+        "topic": {
+          "id": "I-pna-v2-ch6-s6-2-13-passo-geometrico",
+          "title": "Passo geométrico"
+        }
+      },
+      "provenance": {
+        "method": "individual-primary-source-audit",
+        "rewrite_reason": "remove-contextual-boilerplate-and-distinguish-geometric-pitch-from-actual-advance",
+        "technical_audit": {
+          "audit_id": "PSCPP-MAN-1769-20261226",
+          "reviewed_on": "2026-12-26",
+          "baseline_main_sha": "ed166b3cab90597c527b286c8fe526d873f1260d",
+          "canonical_blob_sha": "7d91a960b5901e1595e723d0382ddd3693616a62",
+          "primary_source": {
+            "author": "LEWIS, Edward V. (ed.)",
+            "title": "Principles of Naval Architecture, Volume II",
+            "edition": "Second Revision, 1988",
+            "section": "Chapter VI, §6.2 Geometry of Helix",
+            "printed_pages": "164–165",
+            "pdf_pages": "173–174",
+            "library_file_name": "Lewis E.V. Principles of Naval Architecture Second Revision. Volume II, 1988.pdf"
+          },
+          "answer_uniqueness": "D alone states axial advance per complete revolution. A is circumferential travel; B is radius; C is chord; E incorrectly substitutes actual ship advance after slip.",
+          "duplicate_review": {
+            "finding": "Question evaluates geometric helix pitch; distinct from MAN-1768 blade-element torque and MAN-1767 impulse."
+          },
+          "serving_scope": "editorial override only; canonical bank, learner history and activity state unchanged"
+        }
+      }
+    }
+  ]
+}

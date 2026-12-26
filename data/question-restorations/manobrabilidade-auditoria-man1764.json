@@ -1,0 +1,120 @@
+{
+  "questions": [
+    {
+      "id": "MAN-1764",
+      "subject": "Manobrabilidade do Navio",
+      "module": "1. Resistência do navio e métodos de obtenção",
+      "topic_code": "1.8",
+      "topic": "Camada limite",
+      "difficulty": "Difícil",
+      "style": "Conceitual",
+      "question": "Segundo Larsson e Raven, qual descrição caracteriza a camada-limite que se desenvolve junto à superfície do casco?",
+      "options": [
+        {
+          "key": "A",
+          "text": "É a região externa ao escoamento próximo ao casco, onde os gradientes de velocidade são desprezíveis e os efeitos viscosos podem ser negligenciados."
+        },
+        {
+          "key": "B",
+          "text": "É uma película em que a velocidade relativa ao casco permanece nula em toda a espessura, sem transição para o escoamento externo."
+        },
+        {
+          "key": "C",
+          "text": "É uma região restrita à esteira a jusante, sem desenvolvimento ao longo da superfície molhada do casco."
+        },
+        {
+          "key": "D",
+          "text": "É uma região de pequena espessura relativa às dimensões do corpo, junto à superfície, na qual a velocidade aumenta a partir da condição de não deslizamento e os efeitos viscosos são relevantes."
+        },
+        {
+          "key": "E",
+          "text": "É uma região de espessura uniforme em todo o casco, independente da geometria, do comprimento percorrido e das condições do escoamento."
+        }
+      ],
+      "correct_answer": "D",
+      "explanation": "A condição de não deslizamento estabelece velocidade relativa nula na interface sólido-fluido. Afastando-se da superfície, a velocidade aumenta dentro de uma região de pequena espessura em comparação com as dimensões do corpo: a camada-limite. Larsson e Raven descrevem que ela cobre a superfície e, em geral, cresce em espessura a jusante. A região externa, na qual os gradientes de velocidade são desprezíveis, é tratada como escoamento invíscido na aproximação de primeira ordem; ela não é a camada-limite. Assim, somente D reúne a localização junto à superfície, a pequena espessura relativa e a variação de velocidade associada aos efeitos viscosos.",
+      "source": {
+        "author": "LARSSON, Lars; RAVEN, Hoyte C.",
+        "title": "Ship Resistance and Flow",
+        "edition": "2010",
+        "locator": "Chapter 6, §6.2.1 — Physical Description of the Boundary Layer, página impressa 51 (PDF p.70); apoio conceitual em §§6.2.2–6.2.3, impressas pp.52–53 (PDF pp.71–72).",
+        "url": "https://drive.google.com/file/d/13HdSKrNRXnV7T2tuKRleVVt7VTYmY7iZ/view"
+      },
+      "tags": [
+        "Resistência do navio e métodos de obtenção",
+        "Camada limite",
+        "camada-limite",
+        "viscosidade",
+        "condição de não deslizamento",
+        "larsson-resistance",
+        "larsson-resistance::ch6-s6-2-1",
+        "camada-limite-no-casco"
+      ],
+      "taxonomy": {
+        "subject_id": "I",
+        "subject_slug": "manobrabilidade",
+        "bibliography_id": "larsson-resistance",
+        "chapter_id": "larsson-resistance::ch6-s6-2-1",
+        "topic_id": "I-larsson-resistance-ch6-1-8-camada-limite",
+        "subtopic_id": null
+      },
+      "tracking": {
+        "subject_slug": "manobrabilidade",
+        "work": {
+          "id": "larsson-resistance",
+          "title": "LARSSON & RAVEN — Ship Resistance and Flow",
+          "author": "LARSSON, Lars; Raven, Hoyte C."
+        },
+        "chapter": {
+          "id": "larsson-resistance::ch6-s6-2-1",
+          "number": "ch6-s6-2-1",
+          "title": "Chapter 6 §6.2.1 — Physical Description of the Boundary Layer",
+          "label": "Chapter 6 §6.2.1 — Physical Description of the Boundary Layer"
+        },
+        "section": "§6.2.1 — Physical Description of the Boundary Layer",
+        "module": "1. Resistência do navio e métodos de obtenção",
+        "topic": {
+          "id": "I-larsson-resistance-ch6-1-8-camada-limite",
+          "title": "Camada limite"
+        }
+      },
+      "provenance": {
+        "method": "individual-primary-source-audit",
+        "rewrite_reason": "remove-generic-operational-context-and-test-the-source-bounded-definition-of-the-hull-boundary-layer",
+        "technical_audit": {
+          "audit_id": "PSCPP-MAN-1764-20261226",
+          "reviewed_on": "2026-12-26",
+          "baseline_main_sha": "ed166b3cab90597c527b286c8fe526d873f1260d",
+          "canonical_blob_sha": "7d91a960b5901e1595e723d0382ddd3693616a62",
+          "primary_source": {
+            "author": "LARSSON, Lars; RAVEN, Hoyte C.",
+            "title": "Ship Resistance and Flow",
+            "edition": "2010",
+            "url": "https://drive.google.com/file/d/13HdSKrNRXnV7T2tuKRleVVt7VTYmY7iZ/view",
+            "locator": "Chapter 6 §6.2.1, printed p.51/PDF p.70; supporting §§6.2.2–6.2.3, printed pp.52–53/PDF pp.71–72."
+          },
+          "fields_reviewed": [
+            "enunciado",
+            "cinco alternativas",
+            "gabarito",
+            "justificativa",
+            "obra",
+            "edição",
+            "seção",
+            "página impressa",
+            "página PDF",
+            "taxonomia",
+            "catálogo",
+            "resposta única"
+          ],
+          "evidence": "PDF original da Biblioteca consultado diretamente. §6.2.1 define a camada-limite a partir da condição de não deslizamento: a velocidade relativa é zero na superfície e aumenta ao afastar-se dela dentro de região de pequena espessura relativa às dimensões do corpo; cobre a superfície e geralmente cresce a jusante. §6.2.2 distingue o escoamento externo, com gradientes de velocidade desprezíveis na aproximação de primeira ordem. §6.2.3 trata das medidas de espessura.",
+          "related_ids_checked": [
+            "MAN-1758",
+            "MAN-1763"
+          ],
+          "result": "source-verified-correction-prepared; runtime-tests-pending"
+        }
+      }
+    }
+  ]
+}

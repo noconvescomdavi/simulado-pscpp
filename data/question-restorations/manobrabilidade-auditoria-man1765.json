@@ -1,0 +1,126 @@
+{
+  "questions": [
+    {
+      "id": "MAN-1765",
+      "subject": "Manobrabilidade do Navio",
+      "module": "1. Resistência do navio e métodos de obtenção",
+      "topic_code": "1.9",
+      "topic": "Esteira nominal",
+      "difficulty": "Fácil",
+      "style": "Conceitual",
+      "question": "Na medição convencional do campo de esteira nominal em tanque de provas, quais componentes de velocidade são obtidas no plano do propulsor?",
+      "options": [
+        {
+          "key": "A",
+          "text": "Somente a componente axial."
+        },
+        {
+          "key": "B",
+          "text": "As componentes axial, radial e tangencial."
+        },
+        {
+          "key": "C",
+          "text": "As componentes axial e radial, sem a componente tangencial."
+        },
+        {
+          "key": "D",
+          "text": "Somente as componentes radial e tangencial."
+        },
+        {
+          "key": "E",
+          "text": "A componente tangencial e a pressão estática no casco."
+        }
+      ],
+      "correct_answer": "B",
+      "explanation": "A medição convencional do campo de esteira nominal determina o campo de velocidades na posição do propulsor para um modelo sem propulsor instalado. O procedimento descrito utiliza uma régua (rake) com tubos de Pitot, girada em torno do centro do eixo e posicionada em diferentes ângulos e raios para percorrer o plano do propulsor. A fonte especifica a medição das três componentes de velocidade: axial, radial e tangencial. A alternativa B reproduz exatamente esse conjunto; as demais omitem pelo menos uma componente ou introduzem pressão estática, que não é uma das três componentes de velocidade solicitadas.",
+      "source": {
+        "author": "LARSSON, Lars; RAVEN, Hoyte C.",
+        "title": "Ship Resistance and Flow",
+        "edition": "2010",
+        "locator": "Chapter 8, §8.4.2 — Wake Field/Flow Field Measurement, página impressa 105 (PDF p.125).",
+        "url": "https://drive.google.com/file/d/13HdSKrNRXnV7T2tuKRleVVt7VTYmY7iZ/view"
+      },
+      "tags": [
+        "Resistência do navio e métodos de obtenção",
+        "Esteira nominal",
+        "nominal wake field",
+        "campo de velocidades",
+        "plano do propulsor",
+        "larsson-resistance",
+        "larsson-resistance::ch8-s8-4-2"
+      ],
+      "taxonomy": {
+        "subject_id": "I",
+        "subject_slug": "manobrabilidade",
+        "bibliography_id": "larsson-resistance",
+        "chapter_id": "larsson-resistance::ch8-s8-4-2",
+        "topic_id": "I-larsson-resistance-ch8-1-9-esteira-nominal",
+        "subtopic_id": null
+      },
+      "tracking": {
+        "subject_slug": "manobrabilidade",
+        "work": {
+          "id": "larsson-resistance",
+          "title": "LARSSON & RAVEN — Ship Resistance and Flow",
+          "author": "LARSSON, Lars; Raven, Hoyte C."
+        },
+        "chapter": {
+          "id": "larsson-resistance::ch8-s8-4-2",
+          "number": "ch8-s8-4-2",
+          "title": "Chapter 8 §8.4.2 — Wake Field/Flow Field Measurement",
+          "label": "Chapter 8 §8.4.2 — Wake Field/Flow Field Measurement"
+        },
+        "section": "§8.4.2 — Wake Field/Flow Field Measurement",
+        "module": "1. Resistência do navio e métodos de obtenção",
+        "topic": {
+          "id": "I-larsson-resistance-ch8-1-9-esteira-nominal",
+          "title": "Esteira nominal"
+        }
+      },
+      "provenance": {
+        "method": "individual-primary-source-audit",
+        "rewrite_reason": "replace-generic-boilerplate-with-source-specific-test-of-the-three-measured-velocity-components-in-the-nominal-wake-field",
+        "technical_audit": {
+          "audit_id": "PSCPP-MAN-1765-20261226",
+          "reviewed_on": "2026-12-26",
+          "baseline_main_sha": "ed166b3cab90597c527b286c8fe526d873f1260d",
+          "canonical_blob_sha": "7d91a960b5901e1595e723d0382ddd3693616a62",
+          "primary_source": {
+            "author": "LARSSON, Lars; RAVEN, Hoyte C.",
+            "title": "Ship Resistance and Flow",
+            "edition": "2010",
+            "locator": "Chapter 8, §8.4.2, printed p.105 / PDF p.125",
+            "drive_file_name": "LARSSON C. Ship resistance and flow..pdf",
+            "drive_file_id": "13HdSKrNRXnV7T2tuKRleVVt7VTYmY7iZ",
+            "drive_url": "https://drive.google.com/file/d/13HdSKrNRXnV7T2tuKRleVVt7VTYmY7iZ/view"
+          },
+          "duplicate_review": {
+            "compared_ids": [
+              "MAN-097",
+              "MAN-080",
+              "MAN-3817",
+              "MAN-360",
+              "MAN-519",
+              "MAN-1009",
+              "MAN-1063",
+              "MAN-1171",
+              "MAN-1225",
+              "MAN-1279",
+              "MAN-1333",
+              "MAN-1387",
+              "MAN-1441",
+              "MAN-1495",
+              "MAN-1549",
+              "MAN-1603",
+              "MAN-1657",
+              "MAN-1711"
+            ],
+            "finding": "MAN-097 tests the definition of nominal wake as the field associated with the hull without propeller acceleration; MAN-3817 tests that concept in a multi-assertion sequence. MAN-1765 was redirected to the separate measurement-method detail: the three velocity components measured in §8.4.2. A larger family of generic nominal-wake stems remains duplicated/repetitive and is not resolved by this single-item correction."
+          },
+          "answer_uniqueness": "B is the only option listing all three source-specified velocity components; each other option omits at least one or adds a non-velocity quantity.",
+          "serving_scope": "editorial override only; canonical bank, activity state and learner history unchanged"
+        }
+      }
+    }
+  ]
+}

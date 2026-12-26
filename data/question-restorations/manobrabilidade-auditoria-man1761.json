@@ -1,0 +1,119 @@
+{
+  "questions": [
+    {
+      "id": "MAN-1761",
+      "subject": "Manobrabilidade do Navio",
+      "module": "1. Resistência do navio e métodos de obtenção",
+      "topic_code": "1.5",
+      "topic": "Número de Froude",
+      "difficulty": "Fácil",
+      "style": "Conceitual",
+      "question": "Qual parâmetro adimensional compara os efeitos da inércia e da gravidade no escoamento ao redor do casco e estabelece a semelhança dos fenômenos de superfície livre?",
+      "options": [
+        {
+          "key": "A",
+          "text": "O número de Froude, Fn = V/√(gL), cujo quadrado expressa a razão entre as escalas características de inércia e gravidade."
+        },
+        {
+          "key": "B",
+          "text": "O número de Reynolds, Re = VL/ν, que relaciona os efeitos inerciais e viscosos."
+        },
+        {
+          "key": "C",
+          "text": "O número de Euler, que relaciona diferenças de pressão à pressão dinâmica."
+        },
+        {
+          "key": "D",
+          "text": "O número de Weber, que relaciona efeitos inerciais e tensão superficial."
+        },
+        {
+          "key": "E",
+          "text": "O número de cavitação, que expressa a margem de pressão em relação à pressão de vapor."
+        }
+      ],
+      "correct_answer": "A",
+      "explanation": "Larsson e Raven definem Fn = V/√(gL) na Eq. (3.13). Seu quadrado, V²/(gL), representa a razão entre as escalas características dos efeitos inerciais e gravitacionais. Na §3.3.1, os autores afirmam que o número de Froude deve ser igual entre modelo e navio para reproduzir o efeito da gravidade na superfície livre. Como a gravidade é a força motriz das ondas, a igualdade de Froude é requisito para ondas corretamente escaladas e para a parcela de resistência associada à geração de ondas. Reynolds trata dos efeitos viscosos; Euler, das pressões; Weber, da tensão superficial; e o número de cavitação, da margem até a pressão de vapor.",
+      "source": {
+        "author": "LARSSON, Lars; RAVEN, Hoyte C.",
+        "title": "Ship Resistance and Flow",
+        "edition": "2010",
+        "locator": "Chapter 3, §3.2, Eq. (3.13), página impressa 11 (PDF p.28); §3.3.1, páginas impressas 11–12 (PDF pp.28–29).",
+        "url": "https://drive.google.com/file/d/13HdSKrNRXnV7T2tuKRleVVt7VTYmY7iZ/view"
+      },
+      "tags": [
+        "Resistência do navio e métodos de obtenção",
+        "Número de Froude",
+        "número de froude",
+        "manobrabilidade",
+        "larsson-resistance",
+        "larsson-resistance::ch3",
+        "numero-de-froude",
+        "similitude"
+      ],
+      "taxonomy": {
+        "subject_id": "I",
+        "subject_slug": "manobrabilidade",
+        "bibliography_id": "larsson-resistance",
+        "chapter_id": "larsson-resistance::ch3",
+        "topic_id": "I-larsson-resistance-ch3-1-5-numero-de-froude",
+        "subtopic_id": null
+      },
+      "tracking": {
+        "subject_slug": "manobrabilidade",
+        "work": {
+          "id": "larsson-resistance",
+          "title": "LARSSON & RAVEN — Ship Resistance and Flow",
+          "author": "LARSSON, Lars; RAVEN, Hoyte C."
+        },
+        "chapter": {
+          "id": "larsson-resistance::ch3",
+          "number": "ch3",
+          "title": "Chapter 3",
+          "label": "Chapter 3"
+        },
+        "section": "§3.2 — Proof of Similarity; §3.3.1 — Summary of Requirements",
+        "module": "1. Resistência do navio e métodos de obtenção",
+        "topic": {
+          "id": "I-larsson-resistance-ch3-1-5-numero-de-froude",
+          "title": "Número de Froude"
+        }
+      },
+      "provenance": {
+        "method": "individual-source-audit",
+        "rewrite_reason": "remove-template; precise-source-locator; distinguish-Froude-from-Reynolds-Euler-Weber-and-cavitation",
+        "technical_audit": {
+          "audit_id": "PSCPP-MAN-1761-20261225",
+          "reviewed_on": "2026-12-25",
+          "baseline_main_sha": "ed166b3cab90597c527b286c8fe526d873f1260d",
+          "canonical_blob_sha": "7d91a960b5901e1595e723d0382ddd3693616a62",
+          "primary_source": {
+            "author": "LARSSON, Lars; RAVEN, Hoyte C.",
+            "title": "Ship Resistance and Flow",
+            "edition": "2010",
+            "url": "https://drive.google.com/file/d/13HdSKrNRXnV7T2tuKRleVVt7VTYmY7iZ/view",
+            "locator": "Chapter 3, §3.2, Eq. (3.13), printed p.11/PDF p.28; §3.3.1, printed pp.11–12/PDF pp.28–29"
+          },
+          "fields_reviewed": [
+            "question",
+            "options",
+            "correct_answer",
+            "explanation",
+            "source",
+            "taxonomy",
+            "tracking",
+            "catalog",
+            "single_answer"
+          ],
+          "evidence": "PDF original consultado na Biblioteca: Eq. (3.13) define Fn = V/√(gL); §3.3.1 exige igualdade de Froude para reproduzir gravidade na superfície livre e escala das ondas.",
+          "related_ids_checked": [
+            "MAN-1757",
+            "MAN-1758",
+            "MAN-1759",
+            "MAN-1760"
+          ],
+          "result": "corrected-and-source-verified"
+        }
+      }
+    }
+  ]
+}

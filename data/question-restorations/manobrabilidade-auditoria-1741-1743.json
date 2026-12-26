@@ -1,0 +1,372 @@
+{
+  "questions": [
+    {
+      "id": "MAN-1741",
+      "question": "Segundo Lewis, quais fatores determinam a intensidade das forças e dos momentos aerodinâmicos exercidos pelo vento sobre um navio?",
+      "options": [
+        {
+          "key": "A",
+          "text": "A área exposta acima d’água, a distância entre o centro da área lateral e o centro de gravidade longitudinal (LCG), os coeficientes de arrasto, a velocidade relativa e a direção do vento."
+        },
+        {
+          "key": "B",
+          "text": "Somente a área submersa do casco e a densidade da água, independentemente da direção do vento."
+        },
+        {
+          "key": "C",
+          "text": "Apenas a velocidade do navio; o vento não produz momento de guinada."
+        },
+        {
+          "key": "D",
+          "text": "O efeito é desprezível sempre que o navio avança em baixa velocidade."
+        },
+        {
+          "key": "E",
+          "text": "A força atua exclusivamente no sentido longitudinal e independe da superestrutura."
+        }
+      ],
+      "correct_answer": "A",
+      "explanation": "Lewis relaciona o aumento dos efeitos de um vento dado à área acima d’água, à distância entre o centro da área lateral e o LCG e aos coeficientes de arrasto aerodinâmico. As equações de forças e momentos incluem componentes de surge, sway e yaw calculadas com a velocidade relativa do vento. A obra também observa que mesmo vento moderado pode dificultar o controle de um navio em baixa velocidade. Por isso, B, C, D e E contradizem o texto.",
+      "source": {
+        "author": "LEWIS, Edward V. (ed.)",
+        "title": "Principles of Naval Architecture, Volume III",
+        "edition": "Second Revision, 1989",
+        "locator": "Chapter IX, §12.2, pp. impressas 268–270 (PDF pp.277–279)",
+        "url": "https://drive.google.com/file/d/1Za6N1Cbbo6v_ZZ-g1UxFWQ82SLsMrOjp/view"
+      },
+      "tags": [
+        "Efeitos ambientais, águas rasas e interações",
+        "Vento sobre o navio",
+        "vento relativo",
+        "forças aerodinâmicas",
+        "manobrabilidade",
+        "pna-v3",
+        "pna-v3::ch9-s12",
+        "vento-sobre-o-navio"
+      ],
+      "taxonomy": {
+        "subject_id": "I",
+        "subject_slug": "manobrabilidade",
+        "bibliography_id": "pna-v3",
+        "chapter_id": "pna-v3::ch9-s12",
+        "topic_id": "I-pna-v3-ch9-s12-5-39-vento-sobre-o-navio",
+        "subtopic_id": null
+      },
+      "tracking": {
+        "subject_slug": "manobrabilidade",
+        "work": {
+          "id": "pna-v3",
+          "title": "LEWIS — Principles of Naval Architecture, Volume III",
+          "author": "LEWIS, Edward V."
+        },
+        "chapter": {
+          "id": "pna-v3::ch9-s12",
+          "number": "ch9-s12",
+          "title": "Chapter IX — Section 12: Effects of the Environment",
+          "label": "Chapter IX — Section 12: Effects of the Environment"
+        },
+        "section": "Chapter IX, §12.2 — Dynamic Behavior in Wind",
+        "module": "5. Efeitos ambientais, águas rasas e interações",
+        "topic": {
+          "id": "I-pna-v3-ch9-s12-5-39-vento-sobre-o-navio",
+          "title": "Vento sobre o navio"
+        }
+      },
+      "provenance": {
+        "technical_audit": {
+          "baseline_commit": "ed166b3cab90597c527b286c8fe526d873f1260d",
+          "reason": "individual-source-audit-man1741",
+          "reviewed_on": "2026-12-24",
+          "method": "primary-source-page-review",
+          "supporting_sources": []
+        }
+      }
+    },
+    {
+      "id": "MAN-1742",
+      "question": "Ao avaliar uma corrente uniforme, qual afirmação distingue corretamente o movimento do navio através da água do movimento observado sobre o fundo?",
+      "options": [
+        {
+          "key": "A",
+          "text": "A corrente atua como o vento e seus efeitos independem da densidade do fluido."
+        },
+        {
+          "key": "B",
+          "text": "A velocidade e o rumo sobre o fundo resultam da composição vetorial da velocidade do navio relativa à água com a corrente; as forças hidrodinâmicas de controle dependem do movimento relativo navio–água."
+        },
+        {
+          "key": "C",
+          "text": "A corrente só influencia o navio quando ele navega em águas profundas."
+        },
+        {
+          "key": "D",
+          "text": "Uma corrente uniforme elimina a velocidade do navio através da água."
+        },
+        {
+          "key": "E",
+          "text": "Uma corrente uniforme não altera o movimento do navio em relação ao fundo."
+        }
+      ],
+      "correct_answer": "B",
+      "explanation": "Lewis trata o efeito da corrente pela velocidade relativa entre navio e água e define o vetor de corrente em relação a eixos fixos à Terra (Chapter IX, §12.3). A orientação oficial da MCA distingue a estabilização pelo fundo (curso e velocidade sobre o fundo, derivados do GNSS) da estabilização pela água (curso e velocidade através da água, com set e drift tratados separadamente). Assim, a corrente integra o vetor de movimento sobre o fundo, enquanto a velocidade relativa navio–água é a referência para as forças hidrodinâmicas de controle. A distinção não significa que uma corrente uniforme elimine a velocidade através da água.",
+      "source": {
+        "author": "LEWIS, Edward V. (ed.)",
+        "title": "Principles of Naval Architecture, Volume III",
+        "edition": "Second Revision, 1989",
+        "locator": "Chapter IX, §12.3, pp. impressas 271–272 (PDF pp.280–281); conferência complementar: UK MCA, MGN 379 (M+F) Amendment 1, §3.6.1",
+        "url": "https://drive.google.com/file/d/1Za6N1Cbbo6v_ZZ-g1UxFWQ82SLsMrOjp/view"
+      },
+      "tags": [
+        "Efeitos ambientais, águas rasas e interações",
+        "Corrente",
+        "velocidade através da água",
+        "velocidade sobre o fundo",
+        "set e drift",
+        "manobrabilidade",
+        "pna-v3",
+        "pna-v3::ch9-s12"
+      ],
+      "taxonomy": {
+        "subject_id": "I",
+        "subject_slug": "manobrabilidade",
+        "bibliography_id": "pna-v3",
+        "chapter_id": "pna-v3::ch9-s12",
+        "topic_id": "I-pna-v3-ch9-s12-5-40-corrente",
+        "subtopic_id": null
+      },
+      "tracking": {
+        "subject_slug": "manobrabilidade",
+        "work": {
+          "id": "pna-v3",
+          "title": "LEWIS — Principles of Naval Architecture, Volume III",
+          "author": "LEWIS, Edward V."
+        },
+        "chapter": {
+          "id": "pna-v3::ch9-s12",
+          "number": "ch9-s12",
+          "title": "Chapter IX — Section 12: Effects of the Environment",
+          "label": "Chapter IX — Section 12: Effects of the Environment"
+        },
+        "section": "Chapter IX, §12.3 — Current Effects",
+        "module": "5. Efeitos ambientais, águas rasas e interações",
+        "topic": {
+          "id": "I-pna-v3-ch9-s12-5-40-corrente",
+          "title": "Corrente"
+        }
+      },
+      "provenance": {
+        "technical_audit": {
+          "baseline_commit": "ed166b3cab90597c527b286c8fe526d873f1260d",
+          "reason": "individual-source-audit-man1742",
+          "reviewed_on": "2026-12-24",
+          "method": "primary-source-page-review",
+          "supporting_sources": [
+            {
+              "author": "UK Maritime and Coastguard Agency",
+              "title": "MGN 379 (M+F) Amendment 1: Use of Electronic Navigational Aids",
+              "locator": "§3.6.1 — Ground Stabilisation / Sea Stabilisation",
+              "url": "https://www.gov.uk/government/publications/mgn-379-mf-amendment-1-use-of-electronic-navigational-aids/mgn-379-mf-amendment-1-use-of-electronic-navigational-aids"
+            }
+          ]
+        }
+      }
+    },
+    {
+      "id": "MAN-1743",
+      "question": "Qual conjunto de efeitos pode ocorrer quando um navio navega em água rasa, em comparação com águas profundas?",
+      "options": [
+        {
+          "key": "A",
+          "text": "A água rasa reduz necessariamente a resistência do navio em qualquer velocidade e condição de carregamento."
+        },
+        {
+          "key": "B",
+          "text": "A profundidade não altera forças laterais, momentos de guinada nem a trajetória de giro."
+        },
+        {
+          "key": "C",
+          "text": "A proximidade do fundo modifica o escoamento e o campo de pressão; pode aumentar a resistência, alterar o afundamento e o trim e modificar as forças laterais, os momentos de guinada e a trajetória de giro."
+        },
+        {
+          "key": "D",
+          "text": "A condição de água rasa é definida apenas pela largura do canal, sem relação com profundidade, calado ou velocidade."
+        },
+        {
+          "key": "E",
+          "text": "O escoamento em torno do casco permanece igual ao de águas profundas enquanto não houver contato físico com o fundo."
+        }
+      ],
+      "correct_answer": "C",
+      "explanation": "Larsson e Raven explicam que a proximidade do fundo restringe o escoamento sob o casco, aumenta a velocidade do fluxo junto às laterais e os gradientes de pressão; isso pode elevar o afundamento dinâmico e a resistência viscosa. Nas proximidades da velocidade crítica baseada na profundidade, a resistência de ondas, o trim e o sinkage também podem crescer acentuadamente; os efeitos dependem de h/T, h/B e do regime de Froude de profundidade (Chapter 5, §§5.9.1–5.10). Lewis complementa que a profundidade altera forças laterais, momentos de guinada e trajetórias de giro, podendo aumentar substancialmente o diâmetro de giro (§13.2). A alternativa C reúne esses efeitos condicionais sem afirmar que ocorram sempre com a mesma magnitude.",
+      "source": {
+        "author": "LEWIS, Edward V. (ed.)",
+        "title": "Principles of Naval Architecture, Volume III",
+        "edition": "Second Revision (third edition), 1989",
+        "locator": "Chapter IX, §13.2, pp. impressas 280–281 (PDF pp.289–290); mecanismo de resistência complementar: Larsson & Raven, Ship Resistance and Flow, Chapter 5, §§5.9.1–5.10, pp. impressas 38–44 (PDF pp.57–63)",
+        "url": "https://drive.google.com/file/d/1Za6N1Cbbo6v_ZZ-g1UxFWQ82SLsMrOjp/view"
+      },
+      "tags": [
+        "Efeitos ambientais, águas rasas e interações",
+        "Águas rasas",
+        "resistência em água rasa",
+        "sinkage",
+        "trim",
+        "trajetória de giro",
+        "manobrabilidade",
+        "larsson-resistance",
+        "larsson-resistance::ch5",
+        "pna-v3::ch9-s13"
+      ],
+      "taxonomy": {
+        "subject_id": "I",
+        "subject_slug": "manobrabilidade",
+        "bibliography_id": "pna-v3",
+        "chapter_id": "pna-v3::ch9-s13",
+        "topic_id": "I-pna-v3-ch9-s13-5-41-aguas-rasas",
+        "subtopic_id": null
+      },
+      "tracking": {
+        "subject_slug": "manobrabilidade",
+        "work": {
+          "id": "pna-v3",
+          "title": "LEWIS — Principles of Naval Architecture, Volume III",
+          "author": "LEWIS, Edward V."
+        },
+        "chapter": {
+          "id": "pna-v3::ch9-s13",
+          "number": "ch9-s13",
+          "title": "Chapter IX — Section 13: Vessel Waterway Interactions",
+          "label": "Chapter IX — Section 13: Vessel Waterway Interactions"
+        },
+        "section": "Chapter IX, §13.2 — Shallow-Water Effects",
+        "module": "5. Efeitos ambientais, águas rasas e interações",
+        "topic": {
+          "id": "I-pna-v3-ch9-s13-5-41-aguas-rasas",
+          "title": "Águas rasas"
+        }
+      },
+      "provenance": {
+        "technical_audit": {
+          "baseline_commit": "ed166b3cab90597c527b286c8fe526d873f1260d",
+          "reason": "individual-source-audit-man1743",
+          "reviewed_on": "2026-12-24",
+          "method": "primary-source-page-review",
+          "supporting_sources": [
+            {
+              "author": "LARSSON, Lars; RAVEN, Hoyte C.",
+              "title": "Ship Resistance and Flow",
+              "edition": "First Printing, 2010",
+              "locator": "Chapter 5, §§5.9.1–5.10, pp. impressas 38–44 (PDF pp.57–63)",
+              "library_reference": "LARSSON C. Ship resistance and flow..pdf"
+            }
+          ]
+        }
+      }
+    },
+    {
+      "id": "MAN-1744",
+      "question": "Durante a navegação em canal com profundidade limitada, o que caracteriza o squat do navio?",
+      "options": [
+        {
+          "key": "A",
+          "text": "O aumento permanente do calado estático provocado pelo acréscimo de carga antes da partida."
+        },
+        {
+          "key": "B",
+          "text": "O movimento periódico de arfagem e caturro provocado por ondas, sem relação com o escoamento ao redor do casco."
+        },
+        {
+          "key": "C",
+          "text": "Uma alteração de trim sem variação do afundamento médio do casco."
+        },
+        {
+          "key": "D",
+          "text": "A combinação dinâmica de afundamento (sinkage) e alteração de trim que ocorre com o navio em movimento em água rasa ou restrita."
+        },
+        {
+          "key": "E",
+          "text": "A cavitação nas pás do hélice, sem alteração da imersão do casco."
+        }
+      ],
+      "correct_answer": "D",
+      "explanation": "Squat é a resposta dinâmica do casco ao escoamento modificado pela profundidade limitada e pelo confinamento da via navegável. No recorte consultado, Lewis descreve o movimento resultante como combinação de sinkage (afundamento) e variação de trim durante o avanço em águas rasas ou restritas; a folga sob a quilha é uma consequência operacional relevante. O valor e a distribuição do efeito dependem da velocidade e da geometria/profundidade do canal, não podendo ser inferidos apenas de uma razão profundidade/calado. A, B, C e E descrevem, respectivamente, aumento estático por carga, movimento induzido por ondas, trim sem sinkage e cavitação — fenômenos distintos da definição de squat.",
+      "source": {
+        "author": "LEWIS, Edward V. (ed.)",
+        "title": "Principles of Naval Architecture, Volume III",
+        "edition": "Second Revision (third edition), 1989",
+        "locator": "Chapter IX, §13.5 — Sinkage and Trim, página impressa 290 (PDF p.299). Definição textual de squat como resultante do sinkage e da rotação de trim bow-up.",
+        "url": "https://drive.google.com/file/d/1Za6N1Cbbo6v_ZZ-g1UxFWQ82SLsMrOjp/view"
+      },
+      "tags": [
+        "Efeitos ambientais, águas rasas e interações",
+        "Squat",
+        "sinkage",
+        "trim",
+        "folga sob a quilha",
+        "manobrabilidade",
+        "pna-v3",
+        "pna-v3::ch9-s13"
+      ],
+      "taxonomy": {
+        "subject_id": "I",
+        "subject_slug": "manobrabilidade",
+        "bibliography_id": "pna-v3",
+        "chapter_id": "pna-v3::ch9-s13",
+        "topic_id": "I-pna-v3-ch9-s13-5-42-squat",
+        "subtopic_id": null
+      },
+      "tracking": {
+        "subject_slug": "manobrabilidade",
+        "work": {
+          "id": "pna-v3",
+          "title": "LEWIS — Principles of Naval Architecture, Volume III",
+          "author": "LEWIS, Edward V."
+        },
+        "chapter": {
+          "id": "pna-v3::ch9-s13",
+          "number": "ch9-s13",
+          "title": "Chapter IX — Section 13: Vessel Waterway Interactions",
+          "label": "Chapter IX — Section 13: Vessel Waterway Interactions"
+        },
+        "section": "Chapter IX, §13.5 — Squat",
+        "module": "5. Efeitos ambientais, águas rasas e interações",
+        "topic": {
+          "id": "I-pna-v3-ch9-s13-5-42-squat",
+          "title": "Squat"
+        }
+      },
+      "provenance": {
+        "technical_audit": {
+          "baseline_commit": "ed166b3cab90597c527b286c8fe526d873f1260d",
+          "reason": "individual-source-reconciliation-man1744",
+          "reviewed_on": "2026-12-25",
+          "method": "primary-source-pdf-text-review",
+          "primary_source": {
+            "work": "LEWIS, Edward V. (ed.), Principles of Naval Architecture, Volume III, Second Revision, SNAME, 1989",
+            "url": "https://drive.google.com/file/d/1Za6N1Cbbo6v_ZZ-g1UxFWQ82SLsMrOjp/view",
+            "locator": "Chapter IX §13.5, printed p.290 / PDF p.299"
+          },
+          "evidence": "A leitura direta da página impressa 290 define sinkage como deslocamento vertical descendente do centro de gravidade e trim positivo como rotação bow-up; define squat como o movimento resultante desses dois componentes. O texto também registra que, em baixa velocidade em água rasa, o trim pode ser negativo (bow-down).",
+          "fields_reviewed": [
+            "enunciado",
+            "alternativas A–E",
+            "gabarito",
+            "justificativa",
+            "edição",
+            "seção",
+            "página",
+            "taxonomia",
+            "correspondência com catálogo",
+            "resposta única"
+          ],
+          "visual_review": {
+            "figures_reviewed": false,
+            "equations_used": false,
+            "notes": "Figuras 117–120 não foram usadas para sustentar a definição; leitura visual das figuras permanece fora desta confirmação textual."
+          },
+          "result": "textual-definition-verified; visual-figure-review-pending"
+        }
+      }
+    }
+  ]
+}

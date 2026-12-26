@@ -1,0 +1,121 @@
+{
+  "questions": [
+    {
+      "id": "MAN-1767",
+      "subject": "Manobrabilidade do Navio",
+      "module": "2. Propulsão do navio e propulsores",
+      "topic_code": "2.11",
+      "topic": "Empuxo do propulsor",
+      "difficulty": "Médio",
+      "style": "Cálculo",
+      "question": "Um propulsor exerce sobre a água uma força axial média de 12 kN durante 2,0 s. Segundo o princípio do momentum, qual é o impulso axial transferido ao fluido nesse intervalo?",
+      "options": [
+        {
+          "key": "A",
+          "text": "6 kN·s, pois o impulso corresponde à força média dividida pelo intervalo de atuação."
+        },
+        {
+          "key": "B",
+          "text": "12 kN·s, pois o impulso conserva o valor numérico da força média, independentemente do tempo."
+        },
+        {
+          "key": "C",
+          "text": "24 kN·s, pois o impulso é o produto da força axial média pelo intervalo de atuação."
+        },
+        {
+          "key": "D",
+          "text": "36 kN·s, pois o intervalo deve ser somado à força antes da conversão para impulso."
+        },
+        {
+          "key": "E",
+          "text": "48 kN·s, pois a força deve ser multiplicada pelo dobro do intervalo para considerar a reação do fluido."
+        }
+      ],
+      "correct_answer": "C",
+      "explanation": "O §2.1 define o impulso como a integral da força no intervalo e estabelece que ele é igual à variação do momentum. Para força média constante, I = F̄·Δt. Assim, I = 12 kN × 2,0 s = 24 kN·s. O §2.3 aplica o princípio ao propulsor: a variação do momentum do escoamento por unidade de tempo corresponde ao empuxo no disco; pela terceira lei de Newton, a reação sobre o propulsor tem igual magnitude e sentido oposto. A reação não duplica o impulso transferido ao fluido.",
+      "source": {
+        "author": "LEWIS, Edward V. (ed.)",
+        "title": "Principles of Naval Architecture, Volume II",
+        "edition": "Second Revision, 1988",
+        "locator": "Chapter VI — Propulsion, §2.1 Momentum Principle e §2.3 The Momentum Theory of Propeller Action; páginas impressas 131–132 (PDF pp.140–141)."
+      },
+      "tags": [
+        "Propulsão do navio e propulsores",
+        "Empuxo do propulsor",
+        "impulso",
+        "momentum",
+        "quantidade de movimento",
+        "pna-v2",
+        "pna-v2::ch6-s2"
+      ],
+      "taxonomy": {
+        "subject_id": "I",
+        "subject_slug": "manobrabilidade",
+        "bibliography_id": "pna-v2",
+        "chapter_id": "pna-v2::ch6-s2",
+        "topic_id": "I-pna-v2-ch6-s2-2-11-empuxo-do-propulsor",
+        "subtopic_id": null
+      },
+      "tracking": {
+        "subject_slug": "manobrabilidade",
+        "work": {
+          "id": "pna-v2",
+          "title": "LEWIS — Principles of Naval Architecture, Volume II",
+          "author": "LEWIS, Edward V."
+        },
+        "chapter": {
+          "id": "pna-v2::ch6-s2",
+          "number": "ch6-s2",
+          "title": "Chapter VI – Propulsion — Section 2: Theory of Propeller Action",
+          "label": "Chapter VI – Propulsion — Section 2: Theory of Propeller Action"
+        },
+        "section": "Chapter VI, §§2.1 e 2.3 — Momentum Principle / The Momentum Theory of Propeller Action",
+        "module": "2. Propulsão do navio e propulsores",
+        "topic": {
+          "id": "I-pna-v2-ch6-s2-2-11-empuxo-do-propulsor",
+          "title": "Empuxo do propulsor"
+        }
+      },
+      "provenance": {
+        "method": "individual-primary-source-audit",
+        "rewrite_reason": "replace-duplicated-generic-thrust-definition-with-source-grounded-impulse-momentum-application",
+        "technical_audit": {
+          "audit_id": "PSCPP-MAN-1767-20261226",
+          "reviewed_on": "2026-12-26",
+          "baseline_main_sha": "ed166b3cab90597c527b286c8fe526d873f1260d",
+          "canonical_blob_sha": "7d91a960b5901e1595e723d0382ddd3693616a62",
+          "primary_source": {
+            "author": "LEWIS, Edward V. (ed.)",
+            "title": "Principles of Naval Architecture, Volume II",
+            "edition": "Second Revision, 1988",
+            "section": "Chapter VI, §§2.1 e 2.3",
+            "printed_pages": "131–132",
+            "pdf_pages": "140–141",
+            "library_file_name": "Lewis E.V.  Principles of Naval Architecture Second Revision. Volume II, 1988.pdf"
+          },
+          "answer_uniqueness": "C is the only option equal to the time integral of the stated constant mean force: 12 kN × 2.0 s = 24 kN·s. The source states impulse equals momentum change and applies momentum flux to propeller thrust.",
+          "duplicate_review": {
+            "compared_ids": [
+              "MAN-1011",
+              "MAN-1065",
+              "MAN-1119",
+              "MAN-1173",
+              "MAN-1227",
+              "MAN-1281",
+              "MAN-1335",
+              "MAN-1389",
+              "MAN-1443",
+              "MAN-1497",
+              "MAN-1551",
+              "MAN-1605",
+              "MAN-1659",
+              "MAN-1713"
+            ],
+            "finding": "These nearby PNA Volume II records repeat the same generic definition of propeller thrust with boilerplate scenario changes and rotated answer keys. MAN-1767 is converted into a distinct numerical impulse/momentum application; no literal or task-equivalent duplication was found in the compared records."
+          },
+          "serving_scope": "editorial override only; canonical bank, learner history and activity state unchanged"
+        }
+      }
+    }
+  ]
+}

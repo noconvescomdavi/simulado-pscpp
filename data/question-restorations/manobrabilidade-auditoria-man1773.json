@@ -1,0 +1,107 @@
+{
+  "questions": [
+    {
+      "id": "MAN-1773",
+      "subject": "Manobrabilidade do Navio",
+      "module": "2. Propulsão do navio e propulsores",
+      "topic_code": "2.17",
+      "topic": "Interação casco-propulsor",
+      "difficulty": "Médio",
+      "style": "Aplicação conceitual",
+      "question": "Em um navio autopropelido, qual combinação descreve corretamente a interação entre o casco e o hélice?",
+      "options": [
+        {
+          "key": "A",
+          "text": "A esteira do casco torna o escoamento de entrada uniforme e igual à água não perturbada, enquanto o hélice não altera as pressões na popa."
+        },
+        {
+          "key": "B",
+          "text": "O casco modifica apenas a resistência ao avanço; a velocidade de entrada no hélice e sua eficiência permanecem iguais às condições de água livre."
+        },
+        {
+          "key": "C",
+          "text": "A esteira produz um escoamento de entrada diferente da água livre, reduzindo a velocidade de avanço relativa do hélice; ao gerar empuxo, o hélice também altera a velocidade e a pressão na região da popa, afetando a resistência do casco."
+        },
+        {
+          "key": "D",
+          "text": "A interação é exclusivamente aerodinâmica e não depende do escoamento ao redor da popa nem do funcionamento do hélice."
+        },
+        {
+          "key": "E",
+          "text": "A presença do casco afeta somente a direção do empuxo, sem modificar o torque, a eficiência ou a resistência do navio."
+        }
+      ],
+      "correct_answer": "C",
+      "explanation": "Lewis descreve duas vias acopladas. Primeiro, o casco deixa uma esteira: a água junto à popa possui movimento para vante, de modo que o hélice trabalha em escoamento diferente da água não perturbada e sua velocidade de avanço relativa VA fica abaixo da velocidade do navio V. Segundo, ao desenvolver empuxo, o hélice acelera a água que chega a ele; isso reduz a pressão na região da popa e aumenta a velocidade local, elevando a resistência em comparação com o casco rebocado. Por isso, as relações de empuxo, torque e rotação medidas em água livre não podem ser transferidas sem correção para a condição atrás do casco. A alternativa C reúne esses efeitos.",
+      "source": {
+        "author": "LEWIS, Edward V. (ed.)",
+        "title": "Principles of Naval Architecture, Volume II: Resistance, Propulsion and Vibration",
+        "edition": "Second Revision (third edition), 1988",
+        "locator": "Chapter VI — Propulsion, §4.1 General, printed pp.154–155; §4.5 Augment of Resistance and Thrust Deduction, printed pp.161–162."
+      },
+      "tags": [
+        "Propulsão do navio e propulsores",
+        "Interação casco-propulsor",
+        "interação casco-propulsor",
+        "esteira",
+        "velocidade de avanço",
+        "dedução de empuxo",
+        "pna-v2",
+        "pna-v2::ch6-s4",
+        "interacao-casco-propulsor"
+      ],
+      "taxonomy": {
+        "subject_id": "I",
+        "subject_slug": "manobrabilidade",
+        "bibliography_id": "pna-v2",
+        "chapter_id": "pna-v2::ch6-s4",
+        "topic_id": "I-pna-v2-ch6-s4-2-17-interacao-casco-propulsor",
+        "subtopic_id": null
+      },
+      "tracking": {
+        "subject_slug": "manobrabilidade",
+        "work": {
+          "id": "pna-v2",
+          "title": "LEWIS — Principles of Naval Architecture, Volume II",
+          "author": "LEWIS, Edward V."
+        },
+        "chapter": {
+          "id": "pna-v2::ch6-s4",
+          "number": "ch6-s4",
+          "title": "Chapter VI – Propulsion — Section 4: Interaction between Hull and Propeller",
+          "label": "Chapter VI – Propulsion — Section 4: Interaction between Hull and Propeller"
+        },
+        "section": "Chapter VI — Propulsion, §4.1 General and §4.5 Augment of Resistance and Thrust Deduction",
+        "module": "2. Propulsão do navio e propulsores",
+        "topic": {
+          "id": "I-pna-v2-ch6-s4-2-17-interacao-casco-propulsor",
+          "title": "Interação casco-propulsor"
+        }
+      },
+      "provenance": {
+        "method": "individual-primary-source-audit",
+        "rewrite_reason": "replace-generic-preamble-and-vague-definition-with-the-two-source-described-coupled-hull-propeller-effects",
+        "technical_audit": {
+          "audit_id": "PSCPP-MAN-1773-20261226",
+          "reviewed_on": "2026-12-26",
+          "baseline_main_sha": "ed166b3cab90597c527b286c8fe526d873f1260d",
+          "canonical_blob_sha": "7d91a960b5901e1595e723d0382ddd3693616a62",
+          "primary_source": {
+            "author": "J.D. van Manen and P. van Oossanen; edited by Edward V. Lewis",
+            "title": "Principles of Naval Architecture, Volume II: Resistance, Propulsion and Vibration",
+            "publisher": "Society of Naval Architects and Marine Engineers",
+            "edition": "Second Revision (third edition), 1988",
+            "section": "Chapter VI, §4.1 General and §4.5 Augment of Resistance and Thrust Deduction",
+            "printed_pages": "154–155 and 161–162",
+            "source_access": "Full-volume PDF in Library: Lewis E.V. Principles of Naval Architecture Second Revision. Volume II, 1988.pdf; corresponding Google Drive source 12usJCuBo5b7MKuUdFjHE6OPx-Xq_WzVA."
+          },
+          "answer_uniqueness": "C alone combines the wake-induced change in propeller inflow with the propeller-induced change in stern velocity/pressure and resistance.",
+          "duplicate_review": {
+            "finding": "Distinct from MAN-1772: MAN-1772 tests controllable-pitch reversal; MAN-1773 tests coupled wake/inflow and resistance-augment effects. No claim of a completed global duplicate scan."
+          },
+          "serving_scope": "editorial override on the existing canonical MAN-1773; no canonical-bank, user-history, or activity-state mutation."
+        }
+      }
+    }
+  ]
+}

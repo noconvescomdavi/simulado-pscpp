@@ -1,0 +1,78 @@
+{
+  "questions": [
+    {
+      "id": "MAN-1770",
+      "subject": "Manobrabilidade do Navio",
+      "module": "2. Propulsão do navio e propulsores",
+      "topic_code": "2.14",
+      "topic": "Razão de avanço",
+      "difficulty": "Médio",
+      "style": "Aplicação conceitual",
+      "question": "Em um ensaio de propulsor em água aberta, a velocidade de avanço relativa à água é 6,0 m/s, o diâmetro do hélice é 2,0 m e a rotação é 3,0 rev/s. Qual é a razão de avanço J?",
+      "options": [
+        {"key":"A","text":"J = 6,0, pois a razão de avanço é a velocidade de avanço expressa em m/s."},
+        {"key":"B","text":"J = 4,0, pois se divide a velocidade de avanço pelo diâmetro e se multiplica pela rotação."},
+        {"key":"C","text":"J = 1,0, pois a razão de avanço é a razão entre a velocidade do navio e a rotação, sem considerar o diâmetro."},
+        {"key":"D","text":"J = 0,50, pois se utiliza a velocidade do navio dividida pelo produto da rotação pelo raio do propulsor."},
+        {"key":"E","text":"J = 1,0, pois J = VA/(nD) = 6,0/(3,0 × 2,0), usando a velocidade de avanço VA, a rotação n em rev/s e o diâmetro D."}
+      ],
+      "correct_answer": "E",
+      "explanation": "Lewis define a razão de avanço como J = VA/(nD). Substituindo os dados, J = 6,0/(3,0 × 2,0) = 1,0. A razão é adimensional porque nD tem dimensão de velocidade. Deve-se usar VA, a velocidade de avanço do propulsor relativa à água, e não automaticamente a velocidade do navio V; atrás do casco, a esteira faz VA diferir de V. A rotação deve ser expressa em revoluções por unidade de tempo, aqui rev/s. A, B, C e D omitem ou substituem indevidamente variáveis da definição.",
+      "source": {
+        "author": "LEWIS, Edward V. (ed.)",
+        "title": "Principles of Naval Architecture, Volume II",
+        "edition": "Second Revision, 1988",
+        "locator": "Chapter VI — Propulsion, §3 (propeller characteristics), printed pp.144–145, PDF pp.153–154; definition J = VA/(nD) on printed p.145."
+      },
+      "tags": [
+        "Propulsão do navio e propulsores",
+        "Razão de avanço",
+        "advance ratio",
+        "coeficiente de avanço",
+        "pna-v2",
+        "pna-v2::ch6-s2",
+        "razao-de-avanco"
+      ],
+      "taxonomy": {
+        "subject_id": "I",
+        "subject_slug": "manobrabilidade",
+        "bibliography_id": "pna-v2",
+        "chapter_id": "pna-v2::ch6-s2",
+        "topic_id": "I-pna-v2-ch6-s2-2-14-razao-de-avanco",
+        "subtopic_id": null
+      },
+      "tracking": {
+        "subject_slug": "manobrabilidade",
+        "work": {"id":"pna-v2","title":"LEWIS — Principles of Naval Architecture, Volume II","author":"LEWIS, Edward V."},
+        "chapter": {"id":"pna-v2::ch6-s2","number":"ch6-s2","title":"Chapter VI – Propulsion — Section 2: Theory of Propeller Action","label":"Chapter VI – Propulsion — Section 2: Theory of Propeller Action"},
+        "section": "Chapter VI — Propulsion, §3 Propeller characteristics",
+        "module": "2. Propulsão do navio e propulsores",
+        "topic": {"id":"I-pna-v2-ch6-s2-2-14-razao-de-avanco","title":"Razão de avanço"}
+      },
+      "provenance": {
+        "method": "individual-primary-source-audit",
+        "rewrite_reason": "replace-template-stem-and-distractors-with-dimensional-application-of-the-advance-ratio",
+        "technical_audit": {
+          "audit_id": "PSCPP-MAN-1770-20261226",
+          "reviewed_on": "2026-12-26",
+          "baseline_main_sha": "ed166b3cab90597c527b286c8fe526d873f1260d",
+          "canonical_blob_sha": "7d91a960b5901e1595e723d0382ddd3693616a62",
+          "primary_source": {
+            "author": "LEWIS, Edward V. (ed.)",
+            "title": "Principles of Naval Architecture, Volume II",
+            "edition": "Second Revision, 1988",
+            "section": "Chapter VI, §3; advance ratio definition",
+            "printed_pages": "144–145",
+            "pdf_pages": "153–154",
+            "library_file_name": "Lewis E.V. Principles of Naval Architecture Second Revision. Volume II, 1988.pdf"
+          },
+          "answer_uniqueness": "E alone applies J=VA/(nD) and obtains 1.0; distractors omit D, reverse a factor, use ship speed without qualification, or use radius instead of diameter.",
+          "duplicate_review": {
+            "finding": "Quantitative dimensional application of advance ratio; distinct from MAN-1767 impulse, MAN-1768 blade-element torque, and MAN-1769 geometric pitch."
+          },
+          "serving_scope": "editorial override only; canonical bank, learner history and activity state unchanged"
+        }
+      }
+    }
+  ]
+}
