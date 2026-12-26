@@ -213,7 +213,7 @@ assert.equal(man1759.taxonomy.chapter_id, "larsson-resistance::ch5");
 assert.ok(man1759.source.locator.includes("printed p.31"));
 assert.ok(man1759.source.locator.includes("PDF p.50"));
 assert.ok(man1759.source.locator.includes("Eq. (5.31)"));
-assert.ok(man1759.explanation.includes("pressão hidrostática e hidrodinâmica"));
+assert.ok(man1759.explanation.includes("parcelas hidrostática e hidrodinâmica"));
 assert.ok(man1759.explanation.includes("energia transferida às ondas"));
 
 assert.ok(mergedQuestions.some((q) => q.id === "MAN-1760" && q.correct_answer === "E" && q.source.locator.includes("§2.1") && q.explanation.includes("Lpp")), "MAN-1760 deve refletir a definição oficial de Reynolds da ITTC 2024");
