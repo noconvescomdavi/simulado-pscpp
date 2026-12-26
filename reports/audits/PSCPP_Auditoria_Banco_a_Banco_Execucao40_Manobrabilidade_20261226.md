@@ -1,0 +1,33 @@
+# PSCPP_Auditoria_Banco_a_Banco — execução 40
+Data: 2026-12-26
+Banco exclusivo: Manobrabilidade
+Main: ed166b3cab90597c527b286c8fe526d873f1260d
+Banco canônico: data/questions/manobrabilidade.json
+Blob SHA: 7d91a960b5901e1595e723d0382ddd3693616a62
+Contagem: 4.089
+PR: #432 — OPEN/DRAFT; branch audit/manobrabilidade-1741-1743-fontes-20261224
+
+## MAN-1773 — corrigida por override
+ID, gabarito C, módulo 2, topic_code 2.17 e capítulo pna-v2::ch6-s4 preservados. O enunciado foi reconstruído para avaliar as duas vias da interação casco-propulsor: esteira do casco alterando o escoamento de entrada/velocidade de avanço relativa; ação do hélice alterando pressão e velocidade na popa e elevando a resistência. Cinco alternativas reconstruídas, C preservado, justificativa explicativa e localizadores pontuais.
+Fonte: Lewis (ed.), Principles of Naval Architecture, Volume II, Second Revision (third edition), 1988, Chapter VI §4.1, pp.154–155, e §4.5, pp.161–162. Cópia integral em PDF na Biblioteca: “Lewis E.V. Principles of Naval Architecture Second Revision. Volume II, 1988.pdf”. O registro bibliográfico do PSCPP também aponta o Drive ID 12usJCuBo5b7MKuUdFjHE6OPx-Xq_WzVA.
+Evidência textual: §4.1 descreve a esteira, o escoamento perturbado e a velocidade de avanço inferior à velocidade do navio; descreve também a aceleração da água pelo hélice e a redução de pressão na popa. §4.5 desenvolve o aumento de resistência e a dedução de empuxo.
+Arquivos: data/question-restorations/manobrabilidade-auditoria-man1773.json; lib/question-restorations.js; scripts/test-manobrabilidade-1741-1743.mjs; .github/workflows/manobrabilidade-1741-1743.yml.
+Commits: pack 52ab20c; loader b20121b; teste 4e683bd; workflow 73f138d e ajuste final 5c6d5f4.
+
+## MAN-1772 — procedência da fonte atualizada
+A cópia integral de Lewis na Biblioteca foi localizada e as páginas impressas 230–231 foram lidas diretamente. O override existente foi atualizado para registrar a fonte da Biblioteca e remover o endereço de reprodução de terceiro como evidência usada. Enunciado, opções, gabarito B e justificativa não foram alterados. Commit b16bc39.
+
+## Validação e deploy
+No SHA 4e683bdf625579e095307846399103b2215af12f, os workflows dedicado, CI, Audit Main, Full Audit e Integral Audit estavam QUEUED. O workflow foi depois alterado para incluir MAN-1773 nos filtros PR e push; aguardar os runs do HEAD final.
+Vercel: Preview do SHA 4e683bdf QUEUED; 52ab20c BUILDING; b20121b QUEUED; Preview do checkpoint anterior fa068121 READY. Production READY apenas para main ed166b3. Nenhuma correção desta execução publicada; sem merge ou promoção.
+PR #432 permanece draft; mergeable=false na resposta de atualização, requer nova inspeção de conflitos/checks.
+
+## Pendências
+MAN-1759: Eq. 5.31 requer confirmação em cópia primária autorizada.
+MAN-1744: inspeção visual pendente.
+MAN-1754: sobreposição semântica pendente.
+MAN-1770: alerta automatizado de duplicidade, não conclusão técnica.
+PRs concorrentes e mergeable=false: reconciliar.
+Próximo lote: confirmar checks e deployment do HEAD final; depois MAN-1774. Não iniciar NAR nesta execução.
+
+Banco canônico, histórico dos alunos, estados de atividade/quarentena, banco separado do Simulado PSCPP e Neon não foram alterados.
