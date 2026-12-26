@@ -277,7 +277,7 @@ assert.equal(man1772.correct_answer, "B");
 assert.equal(man1772.options.length, 5);
 assert.equal(new Set(man1772.options.map((o) => o.text)).size, 5);
 assert.ok(man1772.question.includes("passo controlável"));
-assert.ok(man1772.explanation.includes("enquanto o propulsor continua girando"));
+assert.ok(man1772.explanation.includes("com o propulsor em funcionamento"));
 assert.ok(man1772.source.locator.includes("§10.6"));
 assert.ok(man1772.source.locator.includes("printed pp.230–231"));
 assert.equal(man1772.taxonomy.bibliography_id, "pna-v2");
