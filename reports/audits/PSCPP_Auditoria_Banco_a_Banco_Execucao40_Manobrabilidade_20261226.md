@@ -40,3 +40,10 @@ Banco canônico, histórico dos alunos, estados de atividade/quarentena, banco s
 - Preview Vercel para checkpoint SHA `cf437fb7dcfd7cf4ad3976e13e5b5a3a0e64c3c6` estava BUILDING; Production continuava READY somente para main `ed166b3cab90597c527b286c8fe526d873f1260d`.
 - Upload do checkpoint na Biblioteca foi tentado e recusado com `library_storage_limit_exceeded`; o arquivo está preservado no GitHub e no arquivo local.
 - O PR #432 voltou a reportar mergeable=true, mas mergeable_state=unstable e draft=true. Não houve merge.
+
+## Resultado confirmado após correção do harness
+- Run dedicado PR `51962579829`: `npm ci` SUCCESS; teste Node de serving/filtros SUCCESS; `npm run build` IN PROGRESS na última consulta.
+- A falha do run anterior `51962456817` foi do harness: MAN-1773 não estava na matriz `expected` nem em `allPackQuestions`. O harness foi corrigido no commit `dfe19663842a00b0beb7a9b75cd4b8184dca4134`; o teste passou no novo run.
+- Full Question Bank Audit e Audit Main Question Banks haviam passado no SHA anterior. CI e PSCPP Integral Bank Audit ainda sem conclusão para o HEAD final na última consulta.
+- Vercel Preview do checkpoint SHA `ece4bbba56433915528236201428fa31459be22f`: QUEUED. Preview do código `cf437fb` também não foi confirmado READY no último refresh. Production READY apenas para main SHA `ed166b3cab90597c527b286c8fe526d873f1260d`; sem publicação das correções.
+- Biblioteca: upload falhou com `library_storage_limit_exceeded`; checkpoint preservado neste arquivo versionado e na cópia local.
