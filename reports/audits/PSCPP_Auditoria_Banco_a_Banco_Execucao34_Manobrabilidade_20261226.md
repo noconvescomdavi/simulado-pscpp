@@ -40,3 +40,9 @@ Production permanece na main ed166b3; nenhum override foi publicado. Preview do 
 7. Próximo lote: MAN-1770, após os gates atuais.
 Manobrabilidade continua em andamento. NAR, Legislação, Meteorologia/Oceanografia, Comunicações e Conhecimentos Gerais ainda não iniciados. Arte Naval fica por último; saldo anterior de 1.497 não recalculado nesta execução.
 Nenhum dado de aluno, histórico, atividade/quarentena, banco separado do Simulado PSCPP ou Neon foi alterado. Banco canônico e catálogo em main não foram modificados.
+
+## Addendum de validação — execução 34
+- Gate no SHA dfa40e8: npm ci SUCCESS; teste Node falhou porque o novo MAN-1769 não havia sido acrescentado à matriz `expected` e ao vetor `allPackQuestions`; erro observado em `man1769.correct_answer` undefined. Build foi pulado.
+- Corrigido no commit `3cca247a69f7b2bb4318b9b11937da59829a6df8`: MAN-1769 adicionado à matriz, pack esperado e asserções de serving; loader e override já estavam conectados.
+- No SHA 3cca247, os gates dedicados e CI foram disparados e estavam QUEUED na última captura. Preview Vercel do mesmo SHA também QUEUED.
+- No SHA ae7029, Full Question Bank Audit e Audit Main Question Banks SUCCESS; PSCPP Integral Bank Audit FAILURE em taxonomia Arte Naval; gate dedicado falhou no defeito de harness descrito acima. Nenhum merge.
