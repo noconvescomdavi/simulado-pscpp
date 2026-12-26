@@ -338,6 +338,8 @@ assert.ok(man1775.source.locator.includes("§4.7"));
 assert.ok(man1775.source.locator.includes("Eq. (39)"));
 assert.equal(man1775.taxonomy.bibliography_id, "pna-v2");
 assert.equal(man1775.taxonomy.chapter_id, "pna-v2::ch6-s4");
+assert.equal(man1775.taxonomy.topic_id, "I-pna-v2-ch6-s4-2-19-eficiencia-propulsiva");
+assert.equal(man1775.tracking.topic.id, "I-pna-v2-ch6-s4-2-19-eficiencia-propulsiva");
 assert.equal(pack1775.questions.length, 1);
 assert.equal(pack1775.questions[0].id, "MAN-1775");
 assert.notEqual(man1775.question, byId.get("MAN-1774").question, "MAN-1775 deve avaliar a decomposição da eficiência, não a dedução de empuxo");
