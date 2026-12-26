@@ -39,3 +39,9 @@ MAN-1767 permanece aplicação numérica do princípio de impulso/momentum (§§
 3. Reconciliar PRs concorrentes e verificar conflitos de loader/IDs antes de qualquer merge.
 4. Continuar Manobrabilidade com MAN-1769; não avançar para Navegação em Águas Restritas antes de concluir/publicar Manobrabilidade.
 5. Manter pendências históricas MAN-1759 (cópia primária autorizada) e inspeção visual de MAN-1744 explícitas.
+
+
+## Addendum de validação — 2026-12-26
+- O primeiro gate dedicado do commit `263a8cdb` falhou no teste Node: o novo registro estava no loader, mas o harness ainda não havia incluído o pack MAN-1768 no vetor `allPackQuestions` e em `expected`. Erro observado: `Cannot read properties of undefined (reading 'correct_answer')` na asserção de MAN-1768. `npm ci` passou; build foi pulado em razão da falha no teste.
+- Corrigido no commit `5f9d13259151d5e2cd0e25434c5c19d5000f7bc1`: o teste agora carrega `pack1768`, inclui o ID em `expected` e no conjunto de overrides, e mantém as asserções de serving/filtros.
+- O novo run deve ser consultado; até esta atualização não há resultado de teste/build aprovado para o commit de correção. Não declarar gate aprovado.
