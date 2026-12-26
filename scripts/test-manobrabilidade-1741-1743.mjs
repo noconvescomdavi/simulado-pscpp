@@ -34,6 +34,7 @@ const pack1769 = JSON.parse(await read("../data/question-restorations/manobrabil
 const pack1770 = JSON.parse(await read("../data/question-restorations/manobrabilidade-auditoria-man1770.json"));
 const pack1771 = JSON.parse(await read("../data/question-restorations/manobrabilidade-auditoria-man1771.json"));
 const pack1772 = JSON.parse(await read("../data/question-restorations/manobrabilidade-auditoria-man1772.json"));
+const pack1773 = JSON.parse(await read("../data/question-restorations/manobrabilidade-auditoria-man1773.json"));
 const loader = await read("../lib/question-restorations.js");
 const serving = await read("../lib/question-banks-source.js");
 const filters = await read("../lib/question-filters.js");
@@ -284,6 +285,23 @@ assert.equal(man1772.taxonomy.bibliography_id, "pna-v2");
 assert.equal(man1772.taxonomy.chapter_id, "pna-v2::ch6-s10");
 assert.equal(pack1772.questions.length, 1);
 assert.notEqual(man1772.question, byId.get("MAN-112").question, "MAN-1772 deve testar a reversão de passo em funcionamento, não repetir a definição geral de CPP");
+
+const man1773 = mergedQuestions.find((q) => q.id === "MAN-1773");
+assert.ok(man1773, "MAN-1773 deve ser servido pelo override editorial");
+assert.equal(man1773.correct_answer, "C");
+assert.equal(man1773.options.length, 5);
+assert.equal(new Set(man1773.options.map((o) => o.text)).size, 5);
+assert.ok(man1773.question.includes("interação entre o casco e o hélice"));
+assert.ok(man1773.options.find((o) => o.key === "C").text.includes("esteira"));
+assert.ok(man1773.explanation.includes("velocidade de avanço relativa"));
+assert.ok(man1773.explanation.includes("aumentando a resistência") || man1773.explanation.includes("elevando a resistência"));
+assert.ok(man1773.source.locator.includes("§4.1"));
+assert.ok(man1773.source.locator.includes("§4.5"));
+assert.equal(man1773.taxonomy.bibliography_id, "pna-v2");
+assert.equal(man1773.taxonomy.chapter_id, "pna-v2::ch6-s4");
+assert.equal(pack1773.questions.length, 1);
+assert.notEqual(man1773.question, byId.get("MAN-1772").question, "MAN-1773 deve avaliar interação casco-propulsor, não CPP");
+
 const man1770 = mergedQuestions.find((q) => q.id === "MAN-1770");
 assert.equal(man1770.correct_answer, "E");
 assert.equal(man1770.options.length, 5);
@@ -330,4 +348,4 @@ assert.equal(pack1746.questions.length, 1);
 assert.equal(pack1747.questions.length, 1);
 assert.equal(pack1748.questions.length, 1);
 assert.equal(pack1745.questions.length, 1);
-console.log("MAN-1741–1772: JSON, IDs, gabaritos, alternativas, fontes, taxonomia, preservação de estado, conexão ao serving e filtros runtime validados.");
+console.log("MAN-1741–1773: JSON, IDs, gabaritos, alternativas, fontes, taxonomia, preservação de estado, conexão ao serving e filtros runtime validados.");
