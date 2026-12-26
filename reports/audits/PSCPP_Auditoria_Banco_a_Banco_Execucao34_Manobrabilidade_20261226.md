@@ -46,3 +46,5 @@ Nenhum dado de aluno, histórico, atividade/quarentena, banco separado do Simula
 - Corrigido no commit `3cca247a69f7b2bb4318b9b11937da59829a6df8`: MAN-1769 adicionado à matriz, pack esperado e asserções de serving; loader e override já estavam conectados.
 - No SHA 3cca247, os gates dedicados e CI foram disparados e estavam QUEUED na última captura. Preview Vercel do mesmo SHA também QUEUED.
 - No SHA ae7029, Full Question Bank Audit e Audit Main Question Banks SUCCESS; PSCPP Integral Bank Audit FAILURE em taxonomia Arte Naval; gate dedicado falhou no defeito de harness descrito acima. Nenhum merge.
+
+- Novo gate no SHA d7b6c88: npm ci SUCCESS; teste Node falhou na asserção genérica de termo de filtro porque o valor de expected estava com maiúscula ("passo P") enquanto o teste normaliza o enunciado para minúsculas. A asserção técnica específica "passo P" permanece; corrigido o termo do filtro para "passo" no commit 02a1297289f4377daebc100718b0ceab6cb16813. Build foi pulado após falha do teste. Novo gate disparado para o SHA corrigido; ainda sem resultado.
