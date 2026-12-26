@@ -63,9 +63,10 @@ O pack usa override editorial; não altera o JSON canônico, `active`, `status`,
 
 ## 4. Testes e gates
 
-- Teste Node atualizado, ainda **não concluído** na última consulta.
-- Workflow dedicado `Manobrabilidade MAN-1741–1765`: run `51898163343`, estado `in_progress`.
-- Vercel Preview para o SHA exato `9e321d5`: deployment `dpl_ApxYHTvjauvm5ysAa5rn98C9d4kM`, estado `QUEUED`.
+- Primeiro resultado do gate dedicado: FAILURE nos runs `51898163343` e `51898164838`. A causa foi no harness de teste: MAN-1765 foi adicionada às asserções, mas ficou ausente dos vetores `expected` e `allPackQuestions`, fazendo `mergedQuestions.find()` retornar `undefined`. Não foi uma falha da lógica de serving nem da questão.
+- Correção do harness implementada no commit `13a6266c6f4001c98210ae941a576cb0df820363`: MAN-1765 agora consta no vetor esperado e na lista cumulativa de packs. Nova execução automática ainda precisa concluir.
+- Vercel Preview do código MAN-1765: deployment `dpl_ApxYHTvjauvm5ysAa5rn98C9d4kM`, estado `QUEUED` na última consulta; o checkpoint também disparou Preview `dpl_EWeNJ1ibiRimW8sQgmCWE5CovpCJ`, que estava BUILDING.
+- CI, Audit Main, Full Audit e Integral Audit foram iniciados no HEAD do checkpoint; Audit Main e Full Audit já passaram, CI e Integral ainda estavam em andamento nessa fotografia. No HEAD anterior `08a8313`, CI falhou em ANV-0006 e Integral Bank Audit falhou em taxonomia de Arte Naval. Essas falhas são baseline anterior e precisam ser reconsultadas no novo SHA antes de qualquer integração.
 - Checks globais para o novo SHA ainda não foram considerados aprovados. No HEAD anterior `08a8313`, Audit Main e Full Audit passaram; CI falhou em ANV-0006 e Integral Bank Audit falhou em taxonomia de Arte Naval. Essas falhas são baseline anterior e precisam ser reconsultadas no novo SHA antes de qualquer integração.
 
 ## 5. Produção
