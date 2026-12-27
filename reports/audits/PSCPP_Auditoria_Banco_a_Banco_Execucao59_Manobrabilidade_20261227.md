@@ -26,7 +26,7 @@ Data: 2026-12-27
 - Loader: conexão em auditedContentEdits.manobrabilidade em lib/question-restorations.js.
 - Teste: scripts/test-manobrabilidade-man3916.mjs.
 - Workflow: .github/workflows/manobrabilidade-man3916.yml.
-- Teste e build: aguardando Actions; não declarar aprovação antes dos resultados.
+- Gate dedicado PR run #52089678855: SUCCESS; `npm ci`, teste `Validate MAN-3916 editorial serving` e `npm run build` concluídos sem falhas. O run de push #52089674758 ainda estava em andamento na última consulta.
 - O banco canônico não foi alterado. O merge editorial preserva active, status e validation_status omitidos no override. Nenhum dado de usuário, histórico, Neon, banco separado do Simulado PSCPP ou estado de quarentena foi alterado.
 
 ### MAN-3915 — dependência
