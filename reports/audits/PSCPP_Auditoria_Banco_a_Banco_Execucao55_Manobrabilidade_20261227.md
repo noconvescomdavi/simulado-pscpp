@@ -49,3 +49,11 @@ Não houve homologação de Manobrabilidade nem certificação de ausência de d
 - Reconciliar #419/#422/#432 e selecionar o próximo ID não coberto; não avançar a NAR enquanto Manobrabilidade tiver pendências.
 - Pendências anteriores no PR #432: MAN-1744 inspeção visual; MAN-1754 sobreposição semântica; MAN-1759 confirmação de cópia primária autorizada; investigar gate MAN-1741–1776.
 - Nenhum dado de aluno, histórico, estado de atividade/quarentena, banco separado do Simulado PSCPP ou Neon foi alterado. Nenhuma questão em quarentena reativada.
+
+
+## Regressões/gates globais identificados após a validação do lote
+- No evento pull_request do commit `6f875f6`, o gate dedicado MAN-1665/1668 (run `52063773322`) concluiu SUCCESS, assim como Full Question Bank Audit e Audit Main Question Banks.
+- O gate antigo MAN-1741–1776 (run `52063773369`) falhou em `scripts/test-manobrabilidade-1741-1743.mjs:437`: o teste ainda esperava 6 questões no pack de razão de avanço, mas o pack já contém 9 após a execução 54. Isso é regressão do harness introduzida pela expansão anterior do pack, não defeito de MAN-1665/1668. Corrigido nesta rodada no commit `cd47b3898c8fd1c85c2c2db1635486469d77caf4`: esperado atualizado para 9, gabaritos de MAN-1500/1554/1608 incluídos e capítulos §3 alinhados. Reexecuções do gate MAN-1741–1776 (`52064015210`) e dos gates de PR (`52064015133`) estão em andamento; ainda sem resultado final.
+- CI (run `52063773326`) falhou em `test-notebook-complete-stems` para ANV-0006: hash atual `6851ac73729f9fba2729b6a493534e40acdc19a5f83ef9408943a46460cc811f` versus hash esperado `14b37be7dffcce990bed8f600c47de482e012ee7eb0e7d510d4a068326940454`. A mesma divergência foi documentada na baseline main anterior; classificada como preexistente.
+- PSCPP Integral Bank Audit (run `52063773333`) falhou na validação de taxonomia de Arte Naval, com IDs `AN-C10-*` no lugar dos `ANV-*` e expansões sem `question_type/provenance`, mais 3.523 falhas reportadas. Não é alteração do diff Manobrabilidade; baseline integral equivalente não foi executada nesta rodada, portanto não se afirma formalmente preexistente.
+- Vercel Preview do HEAD atual precisa ser acompanhado após os commits de correção do harness/checkpoint. Production permanece na main anterior.
