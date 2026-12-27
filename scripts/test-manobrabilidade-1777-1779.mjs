@@ -4,8 +4,8 @@ import pack from "../data/question-restorations/manobrabilidade-auditoria-man177
 import { applyContentEditorialRestoration } from "../lib/question-restorations.js";
 import { questionMatchesFilters } from "../lib/question-filters.js";
 
-const expected = new Map([["MAN-1777","B"],["MAN-1778","C"],["MAN-1779","D"]]);
-assert.equal(pack.questions.length, 3);
+const expected = new Map([["MAN-1777","B"],["MAN-1778","C"],["MAN-1779","D"],["MAN-1780","E"]]);
+assert.equal(pack.questions.length, 4);
 const byId = new Map(canonicalBank.questions.map((q) => [q.id, q]));
 for (const item of pack.questions) {
   const canonical = byId.get(item.id);
@@ -26,6 +26,12 @@ for (const item of pack.questions) {
   assert.equal(served.taxonomy.bibliography_id, "pna-v3");
   assert.equal(served.taxonomy.chapter_id, "pna-v3::ch9-s14");
   assert.ok(served.source.locator.includes("Section 14"));
+  if (item.id === "MAN-1780") {
+    assert.ok(served.source.locator.includes("§14.2"));
+    assert.match(served.question, /estol do leme/i);
+    assert.match(served.explanation, /descontinuidade/i);
+    assert.ok(!/discussão de segurança antes de uma manobra em baixa velocidade/i.test(served.question));
+  }
   assert.ok(served.provenance.technical_audit.primary_source.pdf_pages);
   assert.ok(!/discussão de segurança antes de uma manobra em baixa velocidade/i.test(served.question));
   assert.equal(questionMatchesFilters(served, {
