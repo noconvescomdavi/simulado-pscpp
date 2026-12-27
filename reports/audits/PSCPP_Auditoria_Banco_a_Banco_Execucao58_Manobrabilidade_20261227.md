@@ -32,7 +32,7 @@ Correção implementada no PR #433:
 - Justificativa explica a razão PE/PD e a decomposição do coeficiente quase-propulsivo em eficiência do casco, eficiência rotativa relativa e eficiência do propulsor em água aberta.
 - Localizador corrigido: §1.4, p.130/PDF 139; conferência cruzada §4.7, p.153/PDF 162.
 - Catálogo corrigido: Section 1 pp.126–130; Section 2 pp.131–142; Section 3 pp.143–144; Section 4 pp.145–153.
-- Teste dedicado atualizado para verificar os dois localizadores, as quatro faixas de catálogo, serving, gabarito, cinco alternativas, taxonomia, filtros por obra/seção/consulta e preservação de active/status, module, topic_code, tags, taxonomy, tracking e validation.
+- Teste dedicado atualizado para verificar os dois localizadores, as quatro faixas de catálogo, serving, gabarito, cinco alternativas, taxonomia, filtros por obra/seção/consulta e preservação de active/status, module, topic_code, tags, taxonomy e validation; tracking.chapter/topic/module permanecem, e MAN-1664 recebe apenas refinamento de tracking.section para §10.6.
 
 ## Commits da execução
 - Pack MAN-1667 + localizador: ba098b3f95a32a68bfaa111a8ddcf6fb5abc8dc4
@@ -40,11 +40,13 @@ Correção implementada no PR #433:
 - Teste de faixas/localizadores: 5d0590314b9a8eb6b00a4d38e99a84659ae5fa12
 - Correção final das asserções de fonte e catálogo: bf5eae4864600441714c242b46cca8c13b978022
 - Teste de filtros por obra, seção e consulta: 661148fd9f55fcf9a9a8c38e7cd870994262c8c7
-- Teste de preservação de module, topic_code, tags, taxonomy, tracking e validation: 8fde07fd8e0ade54790bfb4b906e52310bc96193
-- HEAD de código para validação final: 8fde07fd8e0ade54790bfb4b906e52310bc96193
+- Teste de preservação de module, topic_code, tags, taxonomy e validation: 8fde07fd8e0ade54790bfb4b906e52310bc96193
+- Ajuste do teste para permitir o refinamento documentado de tracking.section em MAN-1664: d00ccbcb71093a020b9953e94cdfc6cdf6fb1051
+- Correção do regex §10.6 no teste: 1f2ad2cef4864936b05dafd7aa0854605656b075
+- HEAD de código para validação final: 1f2ad2cef4864936b05dafd7aa0854605656b075
 
 ## Testes e publicação
-- Após o commit 661148f, o gate dedicado confirmou npm ci e teste com filtros SUCCESS, mas o build ainda estava em andamento. O teste foi ampliado novamente no commit 8fde07f para proteger todos os campos canônicos de identidade/taxonomia/validação; o novo run precisa ser acompanhado. Audit Main e Full Bank Audit do HEAD anterior foram SUCCESS.
+- Após o commit 661148f, o gate dedicado confirmou npm ci e teste com filtros SUCCESS, mas o build ainda estava em andamento. O teste ampliado no commit 8fde07f inicialmente falhou porque exigia igualdade literal de tracking.section para MAN-1664, embora o override refine corretamente a seção para §10.6. Ajustei a asserção para preservar capítulo/tópico/módulo e aceitar o refinamento; corrigi também o regex. O novo run do HEAD 1f2ad2c precisa ser acompanhado. Audit Main e Full Bank Audit do HEAD anterior foram SUCCESS.
 - Preview Vercel para o checkpoint 824f39a chegou a READY; o commit 661148f estava BUILDING e o novo HEAD 8fde07f/checkpoint descendente precisam de novo acompanhamento.
 - Production READY somente para main ed166b3cab90597c527b286c8fe526d873f1260d; as correções não estão publicadas.
 - PR #433 permanece OPEN/DRAFT; sem merge.
