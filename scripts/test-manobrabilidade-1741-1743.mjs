@@ -443,7 +443,7 @@ for (const item of packAdvanceRatio.questions) {
   assert.equal(new Set(served.options.map(o => o.text.trim())).size, 5);
   assert.ok(served.source.locator.includes("printed pp.144–145"));
   assert.equal(served.taxonomy.chapter_id, "pna-v2::ch6-s2");
-  assert.equal(questionMatchesFilters(served, { subject: "manobrabilidade" }), true);
+  assert.equal(questionMatchesFilters(served, { work_id: "pna-v2", chapter_id: "pna-v2::ch6-s2", query: "razão de avanço" }, "manobrabilidade"), true);
 }
 assert.notEqual(applyContentEditorialRestoration("manobrabilidade", byId.get("MAN-1014")).question, applyContentEditorialRestoration("manobrabilidade", byId.get("MAN-1068")).question);
 assert.notEqual(applyContentEditorialRestoration("manobrabilidade", byId.get("MAN-1068")).question, applyContentEditorialRestoration("manobrabilidade", byId.get("MAN-1122")).question);
