@@ -68,3 +68,9 @@ Nenhum dado de aluno, histórico, estado active/status/quarantine, banco separad
 - Vercel Preview do SHA 0df1410a: QUEUED; Preview do checkpoint SHA 71f9b46d: QUEUED.
 - Production verificada com filtro target=production: READY apenas para main SHA ed166b3cab90597c527b286c8fe526d873f1260d. Nenhum deployment Production para os commits da branch.
 - PR #432 permanece OPEN/DRAFT; sem merge.
+
+### Baseline adicional — 2026-12-27
+- Main SHA ed166b3: execução CI 51626842121 FAILURE; status combinado da main registra Vercel SUCCESS.
+- HEAD de código do lote (0df1410a): status Vercel PENDING e execução dedicada 52051796008 com npm ci/teste SUCCESS e npm run build ainda IN_PROGRESS.
+- A falha de CI é preexistente no SHA da main; a causa específica não foi reaberta nesta rodada, portanto não foi atribuída ao lote MAN-1338/1392/1446.
+- Deployment Preview do checkpoint documental c9640dbae919ed4e2b07c5f6ea5a645c79e15e3e segue QUEUED; Production READY permanece apenas em ed166b3.
