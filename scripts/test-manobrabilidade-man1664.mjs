@@ -25,7 +25,7 @@ for (const [id, answer, chapter, query] of [["MAN-1664","D","pna-v2::ch6-s10","p
   assert.equal(served.tracking.topic.id, canonical.tracking.topic.id);
   assert.equal(served.tracking.module, canonical.tracking.module);
   if (id === "MAN-1667") assert.equal(served.tracking.section, canonical.tracking.section);
-  else assert.match(served.tracking.section,/§10\\.6/);
+  else assert.match(served.tracking.section,/§10\.6/);
   assert.equal(served.validation_status, canonical.validation_status);
   assert.deepEqual(served.validation, canonical.validation);
   assert.equal(questionMatchesFilters(served, { work_id: "pna-v2", chapter_id: chapter, query }, "manobrabilidade"), true);
