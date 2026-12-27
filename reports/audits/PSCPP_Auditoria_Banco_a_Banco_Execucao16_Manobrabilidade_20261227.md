@@ -45,3 +45,10 @@ Conclusão: a execução 15 identificou corretamente que §14 não sustenta o t�
 Permanecer em Manobrabilidade. Resolver a autorização bibliográfica de PNA III §17.9 no recorte oficial do PSCPP ou identificar fonte alternativa autorizada. Depois revisar MAN-1782 e demais IDs pendentes. Não iniciar NAR antes de Manobrabilidade estar tecnicamente concluída e integrada/publicada.
 
 Nenhum dado de aluno, histórico, estado active/quarantine, banco separado do Simulado PSCPP ou banco Neon foi alterado.
+
+## Complemento de evidência direta nesta execução
+O PDF foi lido nesta execução nas páginas PDF 410–412 (páginas impressas 401–403). A p.410 impressa 401 descreve a componente tangencial do jato do propulsor incidindo obliquamente na parte superior do leme e o momento de guinada resultante. A p.411 impressa 402 descreve a postergação do estol do leme na race, menor pronunciamento do estol, e o aumento da velocidade média sobre a área do leme em função do slip, com razão Vr/V; a p.412 impressa 403 continua a discussão. O leitor de arquivos não disponibilizou imagens renderizadas dessas páginas, portanto figuras 248–250 não foram inspecionadas visualmente nesta execução. O texto reforça a pertinência técnica da seção, mas não remove a restrição de escopo do inventário bibliográfico.
+
+## Verificação Vercel final desta execução
+- Preview SHA b1d05a274f5053ceff99cda88fa7cd759a88c4e9: READY, deployment dpl_ADfjTumYB69CEMTwnTf6u7Humktp; target não é Production.
+- Consulta explícita ao ambiente Production retornou READY apenas para SHA main ed166b3cab90597c527b286c8fe526d873f1260d (deployment dpl_D8raSBukkJzgsTe3TZXR3vEHoixc). Nenhuma correção desta branch está em produção.
