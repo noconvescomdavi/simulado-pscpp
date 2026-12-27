@@ -10,7 +10,7 @@ Data: 2026-12-27
 
 ## MAN-1782 — revisão individual
 - Gabarito canônico B; tema leme compensado.
-- Fonte primária: Lewis, Principles of Naval Architecture, Volume III, Second Revision, 1988, Chapter IX §14.7, Influence of Fixed Structure and Flapped Control Surfaces.
+- Fonte primária: Lewis, Principles of Naval Architecture, Volume III, Second Revision / third edition, copyright 1989, Chapter IX §14.7, Influence of Fixed Structure and Flapped Control Surfaces. O nome do PDF contém 1988, mas o inventário vigente identifica copyright interno 1989.
 - PDF original da Biblioteca: página impressa 310 / PDF p.319 afirma que a parte móvel incorpora área de compensação à vante da linha de centro da madre para reduzir o torque. Figura 143, página impressa 309 / PDF p.318, mostra lemes balanceados e semibalanceados.
 - Conclusão: alternativa B é sustentada e única entre as opções atuais; gabarito preservado.
 - Defeito editorial: contexto de discussão de segurança antes de uma manobra em baixa velocidade é artificial; distratores são simplistas. Recomenda-se reconstruir o enunciado e alternativas distinguindo área de compensação, eixo da madre, torque hidrodinâmico e suporte estrutural.
@@ -28,6 +28,6 @@ Lewis PNA III §17.9 (printed pp.401–403 / PDF pp.410–412) sustenta o efeito
 - Vercel Preview READY para 5ad491ca (dpl_9bmY92tGbAdEya9CKRRng81DL5KT). Production permanece no SHA main ed166b3; sem publicação das correções.
 
 ## Biblioteca e próximo lote
-Busca do prefixo na Biblioteca sem resultados; listagem de /PSCPP_Auditoria/Checkpoints mostra apenas checkpoints antigos. Upload anterior reportado como library_storage_limit_exceeded; novo upload tentado nesta execução. Próximo lote: implementar override e teste de MAN-1782; resolver autorização de §17.9 para MAN-1781; manter Manobrabilidade ativa até concluir e publicar o banco.
+Busca do prefixo na Biblioteca sem resultados; listagem de /PSCPP_Auditoria/Checkpoints mostra apenas checkpoints antigos. Upload da execução 59 recusado com library_storage_limit_exceeded. Checkpoint durável commitado no PR #432 e comentário publicado. Próximo lote: implementar override e teste de MAN-1782; resolver autorização de §17.9 para MAN-1781; manter Manobrabilidade ativa até concluir e publicar o banco.
 
 Nenhum dado de aluno, histórico, Neon, estado de atividade/quarentena ou banco separado do Simulado PSCPP foi alterado.
