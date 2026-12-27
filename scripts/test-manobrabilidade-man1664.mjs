@@ -18,7 +18,8 @@ for (const [id, answer, chapter] of [["MAN-1664","D","pna-v2::ch6-s10"],["MAN-16
   assert.equal(served.status, canonical.status);
 }
 const man1667=applyContentEditorialRestoration("manobrabilidade",canonicalBank.questions.find(q=>q.id==="MAN-1667"));
-assert.match(man1667.source.locator,/§1\.4.*printed p\.139.*PDF p\.148/);
+assert.match(man1667.source.locator,/§1\\.4.*printed p\\.130.*PDF p\\.139/);
+assert.match(man1667.source.locator,/§4\\.7.*printed p\\.153.*PDF p\\.162/);
 assert.match(man1667.explanation,/coeficiente quase-propulsivo.*eficiência de transmissão/i);
 const bibliography = await readFile(new URL("../data/study/bibliography.js", import.meta.url), "utf8");
 assert.match(bibliography,/ch6-s1[^\n]*pageStart:136,pageEnd:139/);
