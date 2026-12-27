@@ -32,22 +32,23 @@ Correção implementada no PR #433:
 - Justificativa explica a razão PE/PD e a decomposição do coeficiente quase-propulsivo em eficiência do casco, eficiência rotativa relativa e eficiência do propulsor em água aberta.
 - Localizador corrigido: §1.4, p.130/PDF 139; conferência cruzada §4.7, p.153/PDF 162.
 - Catálogo corrigido: Section 1 pp.126–130; Section 2 pp.131–142; Section 3 pp.143–144; Section 4 pp.145–153.
-- Teste dedicado atualizado para verificar os dois localizadores, as quatro faixas de catálogo, serving, gabarito, cinco alternativas, taxonomia e preservação de active/status.
+- Teste dedicado atualizado para verificar os dois localizadores, as quatro faixas de catálogo, serving, gabarito, cinco alternativas, taxonomia, filtros por obra/seção/consulta e preservação de active/status.
 
 ## Commits da execução
 - Pack MAN-1667 + localizador: ba098b3f95a32a68bfaa111a8ddcf6fb5abc8dc4
 - Catálogo PNA II: cf3e2df5034a2eeafc6fe9c7b3c4db11c4455a9b
 - Teste de faixas/localizadores: 5d0590314b9a8eb6b00a4d38e99a84659ae5fa12
-- Correção final das asserções do teste: bf5eae4864600441714c242b46cca8c13b978022
-- HEAD de código antes deste checkpoint: bf5eae4864600441714c242b46cca8c13b978022
+- Correção final das asserções de fonte e catálogo: bf5eae4864600441714c242b46cca8c13b978022
+- Teste de filtros por obra, seção e consulta: 661148fd9f55fcf9a9a8c38e7cd870994262c8c7
+- HEAD de código para validação final: 661148fd9f55fcf9a9a8c38e7cd870994262c8c7
 
 ## Testes e publicação
-- Workflows disparados para o novo HEAD; na última consulta, Manobrabilidade MAN-1664, Audit Main Question Banks, Full Question Bank Audit e PSCPP Integral Bank Audit estavam QUEUED; CI estava IN_PROGRESS. Nenhuma aprovação final declarada.
-- Preview Vercel para o HEAD bf5eae4 estava pendente/QUEUED na última consulta. Deployments intermediários dos commits anteriores da branch existem, mas não são o HEAD final.
+- Após o commit de teste 661148f, os workflows foram disparados novamente. O run anterior do gate dedicado MAN-1664 terminou SUCCESS, incluindo npm ci, teste e npm run build; o novo run com as asserções de filtros ainda precisa ser acompanhado. Audit Main e Full Bank Audit do HEAD anterior foram SUCCESS.
+- Preview Vercel para o checkpoint 824f39a estava BUILDING; o novo commit 661148f e o checkpoint descendente precisam de novo acompanhamento.
 - Production READY somente para main ed166b3cab90597c527b286c8fe526d873f1260d; as correções não estão publicadas.
 - PR #433 permanece OPEN/DRAFT; sem merge.
 - PR #432, #434 e #435 permanecem abertos; não foram integrados.
-- Falhas anteriores de CI em ANV-0006 e de PSCPP Integral Bank Audit em taxonomia de Arte Naval são dívida preexistente observada nos checks anteriores; aguardando nova comparação dos checks deste HEAD.
+- CI do HEAD bf5eae4 falhou na etapa Complete assertion stems and shared component regression com os mesmos hashes actual/expected do CI da main ed166b3; comparação direta dos logs confirmou falha idêntica, portanto baseline, não regressão. PSCPP Integral Bank Audit falhou por expansão de Arte Naval AN-C10 com IDs esperados ANV-1539–ANV-1569 e campos question_type/provenance ausentes; é falha fora do banco Manobrabilidade. O novo gate dedicado ainda precisa ser acompanhado.
 
 ## Biblioteca
 - Busca pelo prefixo PSCPP_Auditoria_Banco_a_Banco não encontrou checkpoint recente.
