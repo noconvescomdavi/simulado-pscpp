@@ -7,13 +7,13 @@
 - Blob SHA: `7d91a960b5901e1595e723d0382ddd3693616a62`
 - Total declarado e lido: 4.089 registros
 - Branch: `audit/manobrabilidade-man3920-a601-20261227`
-- PR: pendente de criação nesta execução.
+- PR: #435 (OPEN/DRAFT), HEAD atualizado após preservação explícita da inatividade..
 
 ## Revisão individual
 
 | ID | Canônico | Resultado |
 |---|---|---|
-| MAN-3920 | A | Corrigida em override editorial; resposta preservada |
+| MAN-3920 | A | Corrigida em override editorial; resposta A preservada; permanece inativa |
 | MAN-3915 | A | Pendente de acesso ao PDF primário Larsson & Raven (2010) |
 
 ### MAN-3920 — evidência
@@ -24,7 +24,7 @@ Fonte primária: IMO Resolution A.601(15), adotada em 19/11/1987, documento data
 - §3.2: wheelhouse poster permanentemente exposto; descreve características de manobra; desempenho pode diferir por condições ambientais, casco e carregamento.
 - §3.3: manoeuvring booklet contém dados abrangentes, inclui os do poster e pode ser complementado durante a vida do navio.
 
-Gabarito A preservado. I, II e IV verdadeiras; III e V falsas.
+Gabarito A preservado. I, II e IV verdadeiras; III e V falsas. A questão permanece inativa no serving, pois o item canônico não passava na política de ativação; a correção editorial não reativa a questão.
 
 A taxonomia foi alinhada ao catálogo com a inclusão de `a601::s3`; subject, módulo, topic_code, dificuldade, estilo, ID e gabarito permanecem. O serving usa `applyContentEditorialRestoration`; banco canônico não foi editado.
 
