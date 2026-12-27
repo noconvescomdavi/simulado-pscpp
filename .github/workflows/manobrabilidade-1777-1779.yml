@@ -1,4 +1,4 @@
-name: Manobrabilidade MAN-1777–1779
+name: Manobrabilidade MAN-1777–1780
 on:
   pull_request:
     branches: [main]
@@ -22,7 +22,7 @@ jobs:
           node-version: 22
           cache: npm
       - run: npm ci
-      - name: Validate MAN-1777–1779 serving and filters
+      - name: Validate MAN-1777–1780 serving and filters
         run: node --no-warnings --experimental-loader ./scripts/pscpp-json-loader.mjs scripts/test-manobrabilidade-1777-1779.mjs
       - name: Build
         run: npm run build
