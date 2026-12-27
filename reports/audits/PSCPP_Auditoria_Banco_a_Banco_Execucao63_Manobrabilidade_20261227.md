@@ -38,12 +38,12 @@ Data: 27/12/2026
 
 ## Testes e regressões
 - No SHA anterior 9406596034639fd063df033bff7fabe5eb0665b4, os gates MAN-1782/1783/1784, Audit Main Question Banks e Full Question Bank Audit concluíram SUCCESS.
-- No mesmo SHA, CI concluiu FAILURE e PSCPP Integral Bank Audit concluiu FAILURE. Não tratar como aprovados. A baseline atual da main permanece SHA ed166b3; as falhas de CI/ANV-0006 e da auditoria integral de Arte Naval são pendências globais documentadas em comentários anteriores do PR e precisam ser comparadas com execuções no mesmo SHA da main para classificação definitiva.
-- Para o HEAD do checkpoint, os workflows CI, PSCPP Integral Bank Audit, MAN-1782/1783/1784, Full Question Bank Audit e Audit Main Question Banks foram criados e estavam QUEUED na última consulta. Não há aprovação técnica por triagem automatizada.
+- No mesmo SHA, CI concluiu FAILURE e PSCPP Integral Bank Audit concluiu FAILURE. Não tratar como aprovados. A comparação de baseline foi concluída para CI: a main SHA ed166b3 também falha em `Complete assertion stems and shared component regression`, com `Options changed: ANV-0006`, hash atual `6851ac73729f9fba2729b6a493534e40acdc19a5f83ef9408943a46460cc811f` versus esperado `14b37be7dffcce990bed8f600c47de482e012ee7eb0e7d510d4a068326940454`; portanto é falha preexistente, não regressão desta revisão. O PSCPP Integral Bank Audit falhou por taxonomia/expansões de Arte Naval (IDs AN-C10-* vs ANV-* e ausência de question_type/provenance; 3.523 ocorrências adicionais), sem baseline integral equivalente confirmada nesta rodada.
+- Para o HEAD `fb4129b1987eb5cd4b4d9573871a51fad756d905`, workflows CI (52189003978), PSCPP Integral Bank Audit (52189003919), Full Question Bank Audit (52189003923), Audit Main Question Banks (52189003944), MAN-1782/1783/1784 (52189003940) e demais gates estavam QUEUED na última consulta. O teste MAN-1785 está incluído no workflow MAN-1782/1783/1784 ampliado; a execução ainda precisa terminar. Não há aprovação técnica por triagem automatizada.
 
 ## Vercel
 - Production confirmada READY para main SHA ed166b3cab90597c527b286c8fe526d873f1260d; deployment dpl_D8raSBukkJzgsTe3TZXR3vEHoixc.
-- Preview do checkpoint anterior dpl_HrfJdN18XqiBuSVbNQ1cnEtDtWsm READY para SHA 9406596034639fd063df033bff7fabe5eb0665b4. Preview do HEAD 7945455: deployment `dpl_BjAoei9njnLPTrQ8DzXeaVvqBibK`, QUEUED.
+- Preview do checkpoint anterior dpl_HrfJdN18XqiBuSVbNQ1cnEtDtWsm READY para SHA 9406596034639fd063df033bff7fabe5eb0665b4. Preview do HEAD `fb4129b`: deployment `dpl_EyVGzew7z8t12SF8R4YKsp68jwhx`, BUILDING na última consulta.
 - Nenhuma correção das execuções 60–63 está publicada em Production. O deployment READY de Preview não é publicação em produção.
 
 ## Biblioteca
