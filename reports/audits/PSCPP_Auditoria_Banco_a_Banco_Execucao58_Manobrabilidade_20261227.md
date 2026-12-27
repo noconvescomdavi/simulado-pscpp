@@ -47,9 +47,9 @@ Correção implementada no PR #433:
 
 ## Testes e publicação
 - O gate dedicado MAN-1664 do HEAD 1f2ad2c terminou SUCCESS: npm ci, teste (incluindo filtros por obra/seção/consulta e invariantes) e npm run build passaram. O teste intermediário 8fde07f falhou por igualdade literal excessiva de tracking.section em MAN-1664; a asserção foi corrigida para aceitar o refinamento válido para §10.6, e o novo run passou. Audit Main e Full Bank Audit do HEAD anterior foram SUCCESS.
-- Preview Vercel para o checkpoint c4d844a5 estava BUILDING na última consulta; aguardar READY para o HEAD do checkpoint ou descendente comprovado. Production permanece READY somente para main ed166b3.
+- Preview do commit c4d844a5 (descendente do código 1f2ad2c, sem mudanças de código após o gate) chegou a READY: deployment dpl_2m9GFnAbhJEt57NfwGF5ccG356ed. O checkpoint final afda573bfcee299fca8b05c29688ab36248995a4 tem deployment próprio ainda BUILDING: dpl_8wihiqDXFBh2yUiEiJ2macQ6coST. Production permanece READY somente para main ed166b3.
 - Production READY somente para main ed166b3cab90597c527b286c8fe526d873f1260d; as correções não estão publicadas.
-- PR #433 permanece OPEN/DRAFT; sem merge.
+- PR #433 permanece OPEN/DRAFT; sem merge. A consulta ao endpoint de proteção de main retornou 403 Resource not accessible by integration; não contornei nem tentei forçar merge.
 - PR #432, #434 e #435 permanecem abertos; não foram integrados.
 - CI do HEAD bf5eae4 falhou na etapa Complete assertion stems and shared component regression com os mesmos hashes actual/expected do CI da main ed166b3; comparação direta dos logs confirmou falha idêntica, portanto baseline, não regressão. PSCPP Integral Bank Audit falhou por expansão de Arte Naval AN-C10 com IDs esperados ANV-1539–ANV-1569 e campos question_type/provenance ausentes; é falha fora do banco Manobrabilidade. O novo gate dedicado ainda precisa ser acompanhado.
 
