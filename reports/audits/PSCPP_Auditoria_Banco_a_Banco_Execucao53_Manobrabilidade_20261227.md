@@ -61,3 +61,10 @@ Continuar exclusivamente Manobrabilidade com MAN-1500, MAN-1554 e MAN-1608. Ante
 
 ### Preservação
 Nenhum dado de aluno, histórico, estado active/status/quarantine, banco separado do Simulado PSCPP ou dados Neon foi alterado. Nenhuma questão em quarentena foi reativada.
+
+
+### Atualização de validação — 2026-12-27
+- GitHub Actions run 52051796008: `npm ci` SUCCESS; teste Node MAN-1338/1392/1446 SUCCESS; `npm run build` IN_PROGRESS na última consulta.
+- Vercel Preview do SHA 0df1410a: QUEUED; Preview do checkpoint SHA 71f9b46d: QUEUED.
+- Production verificada com filtro target=production: READY apenas para main SHA ed166b3cab90597c527b286c8fe526d873f1260d. Nenhum deployment Production para os commits da branch.
+- PR #432 permanece OPEN/DRAFT; sem merge.
