@@ -437,7 +437,7 @@ E("msc137","IMO Resolution MSC.137(76) — Standards for Ship Manoeuvrability",[
 E("santos-manobrabilidade","SANTOS — A Manobrabilidade do Navio no Século 21",[1,2,3,4,5,6,7,8,9,10,11].map(n=>S("ch"+n,"Capítulo "+n)) ),
 E("santos-hidrodinamica","SANTOS — Princípios de Hidrodinâmica e Ação das Ondas",[S("ch3","Capítulo 3 – O movimento do navio em ondas regulares"),S("ch4","Capítulo 4 – O mar irregular e o mar confuso – o movimento do navio")]),
 E("msc1228","IMO MSC.1/Circ.1228 — Revised Guidance in Adverse Weather",[S("s1","1. General"),S("s3","3. Dangerous phenomena"),S("s4","4. Operational guidance")]),
-E("a601","IMO Resolution A.601(15) — Provision and Display of Manoeuvring Information",[S("s1","1. Manoeuvring information")])
+E("a601","IMO Resolution A.601(15) — Provision and Display of Manoeuvring Information",[S("s1","1. Manoeuvring information"),S("s3","3. Manoeuvring information")])
 ],
 "arte-naval":[
 E("fonseca-arte-v1","FONSECA — Arte Naval, Volume 1, 8ª ed.",[
