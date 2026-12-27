@@ -46,4 +46,4 @@ for (const item of pack.questions) {
   const served = applyContentEditorialRestoration("manobrabilidade", byId.get(item.id));
   assert.equal(served.question, item.question);
 }
-console.log("MAN-1777–1779: gabaritos, alternativas únicas, fonte primária, taxonomia, filtros runtime, serving e estados canônicos preservados.");
+console.log("MAN-1777–1780: gabaritos, alternativas únicas, fonte primária, taxonomia, filtros runtime, serving e estados canônicos preservados.");
