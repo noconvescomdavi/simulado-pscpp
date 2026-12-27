@@ -71,3 +71,9 @@ Status Vercel do commit: PENDING. Nenhuma aprovação técnica final declarada a
 
 ### Preservação
 Nenhum dado de usuário, histórico, estado active/status/quarantine, banco separado do Simulado PSCPP ou dado do Neon foi alterado. Nenhuma questão em quarentena foi reativada.
+
+
+## Saldo cumulativo da família Razão de avanço
+- 48 registros canônicos identificados por topic.
+- 13 IDs com overrides específicos: MAN-1014, MAN-1068, MAN-1122, MAN-1176, MAN-1230, MAN-1284, MAN-1338, MAN-1392, MAN-1446, MAN-1500, MAN-1554, MAN-1608 e MAN-1770.
+- Saldo provisório: 35 IDs sem override específico nessa família. Esta contagem é estrutural, não aprovação técnica; confirmar todos os packs e a unicidade global antes de encerrar a família.
