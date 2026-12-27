@@ -1,0 +1,75 @@
+{
+  "questions": [
+    {
+      "id": "MAN-1667",
+      "question": "Segundo Lewis, como deve ser expressa a eficiência propulsiva de um navio quando se considera a potência útil obtida, as perdas na transmissão do eixo e o desempenho hidrodinâmico do conjunto casco–propulsor?",
+      "options": [
+        {
+          "key": "A",
+          "text": "Pelo produto da eficiência mecânica do motor pela eficiência volumétrica do propulsor, sem considerar a transmissão do eixo."
+        },
+        {
+          "key": "B",
+          "text": "Pelo produto do coeficiente quase-propulsivo pela eficiência de transmissão do eixo."
+        },
+        {
+          "key": "C",
+          "text": "Pela razão entre potência indicada no cilindro e potência de empuxo, independentemente do arranjo de máquinas."
+        },
+        {
+          "key": "D",
+          "text": "Pela razão entre potência entregue ao propulsor e potência efetiva do navio, pois a potência de entrada deve ser maior."
+        },
+        {
+          "key": "E",
+          "text": "Pela eficiência em águas livres do hélice isolado, que representa integralmente as perdas do navio."
+        }
+      ],
+      "correct_answer": "B",
+      "explanation": "Lewis define o coeficiente quase-propulsivo como a razão entre a potência efetiva útil e a potência efetivamente entregue ao propulsor. A eficiência propulsiva é esse coeficiente multiplicado pela eficiência de transmissão do eixo. Assim, a definição considera o desempenho hidrodinâmico do conjunto e as perdas entre a máquina e o propulsor; não se confunde com a eficiência em águas livres do hélice isolado.",
+      "source": {
+        "author": "LEWIS, Edward V.",
+        "title": "Principles of Naval Architecture, Volume II",
+        "edition": "Second Revision, 1988",
+        "locator": "Chapter VI — Propulsion, §1.4 Propulsive Efficiency, printed p.130 (PDF p.139); conferência cruzada com §4.7, printed p.153 (PDF p.162)."
+      },
+      "provenance": {
+        "method": "individual-source-audit",
+        "rewrite_reason": "replaced templated acceptance-test stem and generic options with the source-defined distinction between quasi-propulsive coefficient and propulsive efficiency",
+        "source_audit": {
+          "audit_id": "PSCPP-MAN-1667-20261227",
+          "reviewed_on": "2026-12-27",
+          "baseline_main_sha": "ed166b3cab90597c527b286c8fe526d873f1260d",
+          "canonical_blob_sha": "7d91a960b5901e1595e723d0382ddd3693616a62",
+          "primary_source": {
+            "author": "LEWIS, Edward V.",
+            "title": "Principles of Naval Architecture, Volume II",
+            "edition": "Second Revision, 1988",
+            "filename": "Lewis E.V. Principles of Naval Architecture Second Revision. Volume II, 1988.pdf",
+            "locator": "Chapter VI §1.4, printed p.130 (PDF p.139); §4.7, printed p.153 (PDF p.162)"
+          },
+          "related_ids_checked": [
+            "MAN-1667"
+          ],
+          "fields_reviewed": [
+            "enunciado",
+            "alternativas A–E",
+            "gabarito",
+            "justificativa",
+            "obra",
+            "edição",
+            "capítulo",
+            "seção",
+            "página impressa",
+            "página PDF",
+            "taxonomia",
+            "módulo",
+            "topic_code",
+            "serving"
+          ],
+          "answer_key_changed": false
+        }
+      }
+    }
+  ]
+}
