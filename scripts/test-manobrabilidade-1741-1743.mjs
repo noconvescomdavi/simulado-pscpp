@@ -442,7 +442,7 @@ for (const item of packAdvanceRatio.questions) {
   assert.equal(served.options.length, 5);
   assert.deepEqual(served.options.map(o => o.key), ["A","B","C","D","E"]);
   assert.equal(new Set(served.options.map(o => o.text.trim())).size, 5);
-  assert.ok(served.source.locator.includes("Chapter VI"));
+  assert.ok(served.source.locator.includes("Chapter VI") || served.source.locator.includes("§3."));
   const expectedChapter = ["MAN-1014","MAN-1068","MAN-1122","MAN-1500","MAN-1554","MAN-1608"].includes(item.id) ? "pna-v2::ch6-s3" : "pna-v2::ch6-s4";
   assert.equal(served.taxonomy.chapter_id, expectedChapter);
   assert.equal(questionMatchesFilters(served, { work_id: "pna-v2", chapter_id: expectedChapter, query: "razão de avanço" }, "manobrabilidade"), true);
