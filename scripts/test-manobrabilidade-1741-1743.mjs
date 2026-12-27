@@ -38,6 +38,7 @@ const pack1773 = JSON.parse(await read("../data/question-restorations/manobrabil
 const pack1774 = JSON.parse(await read("../data/question-restorations/manobrabilidade-auditoria-man1774.json"));
 const pack1775 = JSON.parse(await read("../data/question-restorations/manobrabilidade-auditoria-man1775.json"));
 const pack1776 = JSON.parse(await read("../data/question-restorations/manobrabilidade-auditoria-man1776.json"));
+const packAdvanceRatio = JSON.parse(await read("../data/question-restorations/manobrabilidade-auditoria-razao-avanco-1014-1068-1122.json"));
 const loader = await read("../lib/question-restorations.js");
 const serving = await read("../lib/question-banks-source.js");
 const filters = await read("../lib/question-filters.js");
@@ -431,4 +432,20 @@ assert.equal(pack1746.questions.length, 1);
 assert.equal(pack1747.questions.length, 1);
 assert.equal(pack1748.questions.length, 1);
 assert.equal(pack1745.questions.length, 1);
-console.log("MAN-1741–1775: JSON, IDs, gabaritos, alternativas, fontes, taxonomia, preservação de estado, conexão ao serving e filtros runtime validados.");
+
+const advanceRatioExpected = new Map([["MAN-1014","C"],["MAN-1068","B"],["MAN-1122","C"]]);
+assert.equal(packAdvanceRatio.questions.length, 3);
+for (const item of packAdvanceRatio.questions) {
+  const served = applyContentEditorialRestoration("manobrabilidade", byId.get(item.id));
+  assert.ok(served, `${item.id} deve ser servido pelo override de razão de avanço`);
+  assert.equal(served.correct_answer, advanceRatioExpected.get(item.id));
+  assert.equal(served.options.length, 5);
+  assert.equal(new Set(served.options.map(o => o.text.trim())).size, 5);
+  assert.ok(served.source.locator.includes("printed pp.144–145"));
+  assert.equal(served.taxonomy.chapter_id, "pna-v2::ch6-s2");
+  assert.equal(questionMatchesFilters(served, { subject: "manobrabilidade" }), true);
+}
+assert.notEqual(applyContentEditorialRestoration("manobrabilidade", byId.get("MAN-1014")).question, applyContentEditorialRestoration("manobrabilidade", byId.get("MAN-1068")).question);
+assert.notEqual(applyContentEditorialRestoration("manobrabilidade", byId.get("MAN-1068")).question, applyContentEditorialRestoration("manobrabilidade", byId.get("MAN-1122")).question);
+
+console.log("MAN-1741–1776 + MAN-1014/1068/1122: JSON, IDs, gabaritos, alternativas, fontes, taxonomia, preservação de estado, conexão ao serving e filtros runtime validados.");
