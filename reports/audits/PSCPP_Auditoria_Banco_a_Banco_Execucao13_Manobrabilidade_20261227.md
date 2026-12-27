@@ -53,3 +53,8 @@ Fonte primária: Lewis, Edward V. (ed.), Principles of Naval Architecture, Volum
 Permanecer em Manobrabilidade. Primeiro concluir MAN-1780 com cotejo do PDF primário; depois revisar MAN-1781 em sua fonte específica (não presumir que Section 14 a cobre, pois o próprio Lewis remete os efeitos do propulsor à Section 17). Não iniciar Navegação em Águas Restritas antes da conclusão técnica e publicação segura de Manobrabilidade.
 
 Nenhum dado de aluno, histórico, Neon, banco separado do Simulado PSCPP ou estado de quarentena foi alterado.
+
+### Reteste do lote MAN-1777–1779
+- Primeira execução do teste falhou por divergência do campo `style` em MAN-1778 (override havia usado `Aplicada`; banco canônico usa `Conceitual`).
+- Corrigido o override para `Conceitual`, preservando o valor canônico. Novo teste deve ser acompanhado no HEAD descendente; não considerar aprovado até resultado SUCCESS.
+- Commit da correção de estilo: `6af0794b69f1a61bd5bac146d6220d606c1e13b5`.
