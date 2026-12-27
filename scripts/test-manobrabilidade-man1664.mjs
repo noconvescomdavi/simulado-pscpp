@@ -1,7 +1,7 @@
 import assert from "node:assert/strict";
+import { readFile } from "node:fs/promises";
 import canonicalBank from "../data/questions/manobrabilidade.json";
 import { applyContentEditorialRestoration } from "../lib/question-restorations.js";
-import bibliography from "../data/study/bibliography.js";
 
 for (const [id, answer, chapter] of [["MAN-1664","D","pna-v2::ch6-s10"],["MAN-1667","B","pna-v2::ch6-s1"]]) {
   const canonical = canonicalBank.questions.find((q) => q.id === id);
@@ -20,5 +20,6 @@ for (const [id, answer, chapter] of [["MAN-1664","D","pna-v2::ch6-s10"],["MAN-16
 const man1667=applyContentEditorialRestoration("manobrabilidade",canonicalBank.questions.find(q=>q.id==="MAN-1667"));
 assert.match(man1667.source.locator,/§1\.4.*printed p\.139.*PDF p\.148/);
 assert.match(man1667.explanation,/coeficiente quase-propulsivo.*eficiência de transmissão/i);
-assert.match(JSON.stringify(bibliography),/ch6-s1/);
+const bibliography = await readFile(new URL("../data/study/bibliography.js", import.meta.url), "utf8");
+assert.match(bibliography,/ch6-s1[^\n]*pageStart:136,pageEnd:139/);
 console.log("MAN-1664/MAN-1667 editorial serving, answer keys, options, taxonomy, source and activity invariants: PASS");
