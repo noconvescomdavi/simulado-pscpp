@@ -1,0 +1,31 @@
+name: Manobrabilidade MAN-3920
+
+on:
+  pull_request:
+    branches: [main]
+    paths:
+      - "data/question-restorations/manobrabilidade-audit-man3920-a601.json"
+      - "data/study/bibliography.js"
+      - "lib/question-restorations.js"
+      - "lib/question-banks-source.js"
+      - "lib/question-filters.js"
+      - "scripts/test-manobrabilidade-man3920.mjs"
+      - ".github/workflows/manobrabilidade-man3920.yml"
+  push:
+    branches:
+      - audit/manobrabilidade-man3920-a601-20261227
+
+jobs:
+  audit:
+    runs-on: ubuntu-latest
+    steps:
+      - uses: actions/checkout@v4
+      - uses: actions/setup-node@v4
+        with:
+          node-version: 22
+          cache: npm
+      - run: npm ci
+      - name: Validate MAN-3920 serving and filters
+        run: node --no-warnings --experimental-loader ./scripts/pscpp-json-loader.mjs scripts/test-manobrabilidade-man3920.mjs
+      - name: Build
+        run: npm run build
