@@ -62,3 +62,11 @@ Todos os seis IDs mantidos. Cinco alternativas A–E distintas por item. Banco c
 5. Não iniciar Navegação em Águas Restritas antes de Manobrabilidade estar concluída e publicada.
 
 Banco separado do Simulado PSCPP, Neon, dados de usuários, histórico e estados de atividade/quarentena permanecem intocados.
+
+
+## Reconciliação final desta execução — 2026-12-27
+- Recontagem direta do banco main (blob 7d91a960...): 48 registros com tópico/código da família Razão de avanço; 47 ainda têm enunciado no template genérico na versão canônica. O override editorial deste PR já cobre seis IDs (MAN-1014, 1068, 1122, 1176, 1230, 1284) e MAN-1770 já possui override individual anterior. Saldo atual estimado de templates genéricos ainda não substituídos no serving: 41 (47 − 6); confirmar serving efetivo nos testes finais. IDs da família: MAN-1014, 1068, 1122, 1176, 1230, 1284, 1338, 1392, 1446, 1500, 1554, 1608, 1662, 1716, 1770, 1824, 1878, 1932, 1986, 2040, 2094, 2148, 2202, 2256, 2310, 2364, 2418, 2472, 2526, 2580, 2634, 2688, 2742, 2796, 2850, 2904, 2958, 3012, 3066, 3120, 3174, 3228, 3282, 3336, 3390, 3444, 3498, 3888.
+- PR #432 HEAD confirmado: a244d28073fde95bcb9f5bcceb705aa4b491b90b; 241 commits, 72 arquivos; OPEN/DRAFT, mergeable=true, não merged.
+- Actions para o HEAD a244d28: Manobrabilidade MAN-1741–1776 IN_PROGRESS; CI IN_PROGRESS; PSCPP Integral Bank Audit IN_PROGRESS; Audit Main Question Banks SUCCESS; Full Question Bank Audit SUCCESS. Não há resultado final dos checks em andamento.
+- Vercel Preview para SHA a244d28: QUEUED, deployment dpl_Ly9d9BMud1r6wRqUnQ1oFkPoaZFz. Production: READY apenas para main SHA ed166b3cab90597c527b286c8fe526d873f1260d; nenhuma correção do PR #432 publicada.
+- Upload do checkpoint à Biblioteca falhou com library_storage_limit_exceeded; não foram apagados arquivos. Cópia durável neste branch/GitHub.
