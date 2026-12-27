@@ -433,8 +433,8 @@ assert.equal(pack1747.questions.length, 1);
 assert.equal(pack1748.questions.length, 1);
 assert.equal(pack1745.questions.length, 1);
 
-const advanceRatioExpected = new Map([["MAN-1014","C"],["MAN-1068","B"],["MAN-1122","C"],["MAN-1176","A"],["MAN-1230","D"],["MAN-1284","B"]]);
-assert.equal(packAdvanceRatio.questions.length, 6);
+const advanceRatioExpected = new Map([["MAN-1014","C"],["MAN-1068","B"],["MAN-1122","C"],["MAN-1176","A"],["MAN-1230","D"],["MAN-1284","B"],["MAN-1500","E"],["MAN-1554","D"],["MAN-1608","C"]]);
+assert.equal(packAdvanceRatio.questions.length, 9);
 for (const item of packAdvanceRatio.questions) {
   const served = applyContentEditorialRestoration("manobrabilidade", byId.get(item.id));
   assert.ok(served, `${item.id} deve ser servido pelo override de razão de avanço`);
@@ -443,7 +443,7 @@ for (const item of packAdvanceRatio.questions) {
   assert.deepEqual(served.options.map(o => o.key), ["A","B","C","D","E"]);
   assert.equal(new Set(served.options.map(o => o.text.trim())).size, 5);
   assert.ok(served.source.locator.includes("Chapter VI"));
-  const expectedChapter = ["MAN-1014","MAN-1068","MAN-1122"].includes(item.id) ? "pna-v2::ch6-s3" : "pna-v2::ch6-s4";
+  const expectedChapter = ["MAN-1014","MAN-1068","MAN-1122","MAN-1500","MAN-1554","MAN-1608"].includes(item.id) ? "pna-v2::ch6-s3" : "pna-v2::ch6-s4";
   assert.equal(served.taxonomy.chapter_id, expectedChapter);
   assert.equal(questionMatchesFilters(served, { work_id: "pna-v2", chapter_id: expectedChapter, query: "razão de avanço" }, "manobrabilidade"), true);
   assert.equal(served.active, byId.get(item.id).active);
