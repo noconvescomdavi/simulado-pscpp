@@ -46,8 +46,8 @@ Correção implementada no PR #433:
 - HEAD de código para validação final: 1f2ad2cef4864936b05dafd7aa0854605656b075
 
 ## Testes e publicação
-- Após o commit 661148f, o gate dedicado confirmou npm ci e teste com filtros SUCCESS, mas o build ainda estava em andamento. O teste ampliado no commit 8fde07f inicialmente falhou porque exigia igualdade literal de tracking.section para MAN-1664, embora o override refine corretamente a seção para §10.6. Ajustei a asserção para preservar capítulo/tópico/módulo e aceitar o refinamento; corrigi também o regex. O novo run do HEAD 1f2ad2c precisa ser acompanhado. Audit Main e Full Bank Audit do HEAD anterior foram SUCCESS.
-- Preview Vercel para o checkpoint 824f39a chegou a READY; o commit 661148f estava BUILDING e o novo HEAD 8fde07f/checkpoint descendente precisam de novo acompanhamento.
+- O gate dedicado MAN-1664 do HEAD 1f2ad2c terminou SUCCESS: npm ci, teste (incluindo filtros por obra/seção/consulta e invariantes) e npm run build passaram. O teste intermediário 8fde07f falhou por igualdade literal excessiva de tracking.section em MAN-1664; a asserção foi corrigida para aceitar o refinamento válido para §10.6, e o novo run passou. Audit Main e Full Bank Audit do HEAD anterior foram SUCCESS.
+- Preview Vercel para o checkpoint c4d844a5 estava BUILDING na última consulta; aguardar READY para o HEAD do checkpoint ou descendente comprovado. Production permanece READY somente para main ed166b3.
 - Production READY somente para main ed166b3cab90597c527b286c8fe526d873f1260d; as correções não estão publicadas.
 - PR #433 permanece OPEN/DRAFT; sem merge.
 - PR #432, #434 e #435 permanecem abertos; não foram integrados.
