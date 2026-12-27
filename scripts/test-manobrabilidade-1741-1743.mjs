@@ -433,19 +433,27 @@ assert.equal(pack1747.questions.length, 1);
 assert.equal(pack1748.questions.length, 1);
 assert.equal(pack1745.questions.length, 1);
 
-const advanceRatioExpected = new Map([["MAN-1014","C"],["MAN-1068","B"],["MAN-1122","C"]]);
-assert.equal(packAdvanceRatio.questions.length, 3);
+const advanceRatioExpected = new Map([["MAN-1014","C"],["MAN-1068","B"],["MAN-1122","C"],["MAN-1176","A"],["MAN-1230","D"],["MAN-1284","B"]]);
+assert.equal(packAdvanceRatio.questions.length, 6);
 for (const item of packAdvanceRatio.questions) {
   const served = applyContentEditorialRestoration("manobrabilidade", byId.get(item.id));
   assert.ok(served, `${item.id} deve ser servido pelo override de razão de avanço`);
   assert.equal(served.correct_answer, advanceRatioExpected.get(item.id));
   assert.equal(served.options.length, 5);
+  assert.deepEqual(served.options.map(o => o.key), ["A","B","C","D","E"]);
   assert.equal(new Set(served.options.map(o => o.text.trim())).size, 5);
-  assert.ok(served.source.locator.includes("printed pp.144–145"));
-  assert.equal(served.taxonomy.chapter_id, "pna-v2::ch6-s2");
-  assert.equal(questionMatchesFilters(served, { work_id: "pna-v2", chapter_id: "pna-v2::ch6-s2", query: "razão de avanço" }, "manobrabilidade"), true);
+  assert.ok(served.source.locator.includes("Chapter VI"));
+  const expectedChapter = ["MAN-1014","MAN-1068","MAN-1122"].includes(item.id) ? "pna-v2::ch6-s3" : "pna-v2::ch6-s4";
+  assert.equal(served.taxonomy.chapter_id, expectedChapter);
+  assert.equal(questionMatchesFilters(served, { work_id: "pna-v2", chapter_id: expectedChapter, query: "razão de avanço" }, "manobrabilidade"), true);
+  assert.equal(served.active, byId.get(item.id).active);
+  assert.equal(served.status, byId.get(item.id).status);
 }
 assert.notEqual(applyContentEditorialRestoration("manobrabilidade", byId.get("MAN-1014")).question, applyContentEditorialRestoration("manobrabilidade", byId.get("MAN-1068")).question);
 assert.notEqual(applyContentEditorialRestoration("manobrabilidade", byId.get("MAN-1068")).question, applyContentEditorialRestoration("manobrabilidade", byId.get("MAN-1122")).question);
+assert.notEqual(applyContentEditorialRestoration("manobrabilidade", byId.get("MAN-1176")).question, applyContentEditorialRestoration("manobrabilidade", byId.get("MAN-1230")).question);
+assert.notEqual(applyContentEditorialRestoration("manobrabilidade", byId.get("MAN-1230")).question, applyContentEditorialRestoration("manobrabilidade", byId.get("MAN-1284")).question);
+assert.ok(applyContentEditorialRestoration("manobrabilidade", byId.get("MAN-1230")).source.locator.includes("Eq. (26)"));
+assert.ok(applyContentEditorialRestoration("manobrabilidade", byId.get("MAN-1284")).source.locator.includes("printed p.146"));
 
-console.log("MAN-1741–1776 + MAN-1014/1068/1122: JSON, IDs, gabaritos, alternativas, fontes, taxonomia, preservação de estado, conexão ao serving e filtros runtime validados.");
+console.log("MAN-1741–1776 + MAN-1014/1068/1122/1176/1230/1284: JSON, IDs, gabaritos, alternativas, fontes, taxonomia, estado preservado, serving e filtros runtime validados.");
