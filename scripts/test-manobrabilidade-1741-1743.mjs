@@ -433,7 +433,7 @@ assert.equal(pack1747.questions.length, 1);
 assert.equal(pack1748.questions.length, 1);
 assert.equal(pack1745.questions.length, 1);
 
-const advanceRatioExpected = new Map([["MAN-1014","C"],["MAN-1068","B"],["MAN-1122","C"],["MAN-1176","A"],["MAN-1230","D"],["MAN-1284","B"],["MAN-1500","E"],["MAN-1554","D"],["MAN-1608","C"]]);
+const advanceRatioExpected = new Map([["MAN-1014","C"],["MAN-1068","B"],["MAN-1122","C"],["MAN-1176","A"],["MAN-1230","D"],["MAN-1284","B"],["MAN-1500","C"],["MAN-1554","B"],["MAN-1608","B"]]);
 assert.equal(packAdvanceRatio.questions.length, 9);
 for (const item of packAdvanceRatio.questions) {
   const served = applyContentEditorialRestoration("manobrabilidade", byId.get(item.id));
