@@ -1,0 +1,145 @@
+{
+  "audit": {
+    "batch": "Manobrabilidade — revisão individual MAN-3920",
+    "audit_id": "PSCPP-MAN-3920-A601-20261227",
+    "reviewed_on": "2026-12-27",
+    "baseline_main_sha": "ed166b3cab90597c527b286c8fe526d873f1260d",
+    "canonical_bank_path": "data/questions/manobrabilidade.json",
+    "canonical_bank_blob_sha": "7d91a960b5901e1595e723d0382ddd3693616a62",
+    "restoration_loader_path": "lib/question-restorations.js",
+    "serving_path": "lib/question-banks-source.js",
+    "bibliography_path": "data/study/bibliography.js",
+    "primary_source": "IMO Resolution A.601(15), adopted 19 November 1987, Annex §§3.1–3.3; PDF p.5 / printed p.4",
+    "records": [
+      {
+        "id": "MAN-3920",
+        "answer_before": "A",
+        "answer_after": "A",
+        "prior_served_layer": "canonical",
+        "served_layer_after": "data/question-restorations/manobrabilidade-audit-man3920-a601.json",
+        "result": "reviewed-and-corrected",
+        "defect": "As proposições misturavam seções distintas sob localizador genérico; III e V eram inadequadas e a justificativa não demonstrava cada afirmativa.",
+        "correction": "I, II e IV verdadeiras; III e V falsas, com cotejo nos §§3.1–3.3. Gabarito A preservado. A questão permanece inativa no serving; a correção não a reativa.",
+        "source_evidence": "§3.1 pilot card; §3.2 wheelhouse poster e variação ambiental/casco/carregamento; §3.3 manoeuvring booklet e complementação ao longo da vida do navio."
+      }
+    ],
+    "preserved_invariants": [
+      "ID e gabarito preservados",
+      "module, topic_code, difficulty e style preservados",
+      "taxonomia alinhada à seção 3 do catálogo",
+      "banco canônico e banco separado do Simulado PSCPP inalterados",
+      "nenhum dado de usuário, histórico, Neon ou estado de quarentena alterado",
+      "MAN-3920 permanece inativa no serving, pois a versão canônica não passava na política de ativação; correção editorial não reativa a questão."
+    ],
+    "pending_dependencies": [
+      "MAN-3915: PDF primário Larsson & Raven, 2010, Drive file 13HdSKrNRXnV7T2tuKRleVVt7VTYmY7iZ não localizado."
+    ],
+    "next_lot": "Continuar Manobrabilidade; manter MAN-3915 pendente até acesso à fonte primária."
+  },
+  "questions": [
+    {
+      "id": "MAN-3920",
+      "question": "Com base na IMO Resolution A.601(15), Annex, §§3.1–3.3, analise as afirmativas sobre as informações de manobra mantidas a bordo e assinale a alternativa correta:\nI) O pilot card é preenchido pelo comandante e fornece ao prático informações sobre a condição atual do navio, incluindo carregamento, propulsão e equipamentos de manobra.\nII) O wheelhouse poster deve permanecer exposto no passadiço e apresentar dados gerais e informações detalhadas sobre as características de manobra do navio.\nIII) O desempenho de manobra indicado no wheelhouse poster não sofre diferenças em razão das condições ambientais, do casco ou do carregamento.\nIV) O manoeuvring booklet reúne informações abrangentes sobre as características de manobra, inclui os dados do wheelhouse poster e outras informações disponíveis, podendo ser complementado durante a vida operacional do navio.\nV) As informações do pilot card somente podem ser utilizadas depois da realização de ensaios especiais de manobra.",
+      "options": [
+        {
+          "key": "A",
+          "text": "Apenas as afirmativas I, II e IV são verdadeiras."
+        },
+        {
+          "key": "B",
+          "text": "Apenas as afirmativas I, III e V são verdadeiras."
+        },
+        {
+          "key": "C",
+          "text": "Apenas as afirmativas II, III e IV são verdadeiras."
+        },
+        {
+          "key": "D",
+          "text": "Apenas as afirmativas I, II e III são verdadeiras."
+        },
+        {
+          "key": "E",
+          "text": "Apenas as afirmativas II, IV e V são verdadeiras."
+        }
+      ],
+      "correct_answer": "A",
+      "explanation": "A alternativa A é a única correta. I é verdadeira: o §3.1 determina que o pilot card, preenchido pelo comandante, informe ao prático a condição atual do navio quanto a carregamento, propulsão, equipamentos de manobra e outros equipamentos relevantes. II é verdadeira: o §3.2 estabelece que o wheelhouse poster permaneça exposto no passadiço e contenha dados gerais e informações detalhadas das características de manobra. III é falsa: o próprio §3.2 adverte que o desempenho pode diferir do indicado no poster em razão das condições ambientais, do casco e do carregamento. IV é verdadeira: o §3.3 define o manoeuvring booklet como documento disponível a bordo, com detalhes abrangentes, incluindo as informações do poster e outras disponíveis, e admite complementação ao longo da vida do navio. V é falsa: o §3.1 declara que o conteúdo do pilot card pode ser utilizado sem a necessidade de ensaios especiais de manobra.",
+      "source": {
+        "author": "INTERNATIONAL MARITIME ORGANIZATION",
+        "title": "Provision and Display of Manoeuvring Information on Board Ships",
+        "edition": "Resolution A.601(15), adopted 19 November 1987; document dated 4 January 1988",
+        "locator": "Annex, §§3.1–3.3 (PDF p.5; printed p.4)."
+      },
+      "taxonomy": {
+        "subject_id": "I",
+        "subject_slug": "manobrabilidade",
+        "bibliography_id": "a601",
+        "chapter_id": "a601::s3",
+        "topic_id": "I-a601-s3-3-1-formas-de-informacao-de-manobra",
+        "subtopic_id": null
+      },
+      "tracking": {
+        "subject_slug": "manobrabilidade",
+        "work": {
+          "id": "a601",
+          "title": "IMO Resolution A.601(15) — Provision and Display of Manoeuvring Information",
+          "author": "INTERNATIONAL MARITIME ORGANIZATION"
+        },
+        "chapter": {
+          "id": "a601::s3",
+          "number": "s3",
+          "title": "3. Manoeuvring information",
+          "label": "3. Manoeuvring information"
+        },
+        "section": "3. Manoeuvring information",
+        "module": "6. Mar adverso e informações de manobra a bordo",
+        "topic": {
+          "id": "I-a601-s3-3-1-formas-de-informacao-de-manobra",
+          "title": "Formas de informação de manobra"
+        }
+      },
+      "provenance": {
+        "method": "individual-source-audit",
+        "rewrite_reason": "substituted mixed-section assertions with five independently testable statements grounded in one contiguous official IMO section",
+        "source_audit": {
+          "audit_id": "PSCPP-MAN-3920-A601-20261227",
+          "reviewed_on": "2026-12-27",
+          "baseline_main_sha": "ed166b3cab90597c527b286c8fe526d873f1260d",
+          "canonical_blob_sha": "7d91a960b5901e1595e723d0382ddd3693616a62",
+          "prior_served_layer": "canonical",
+          "primary_source": {
+            "author": "INTERNATIONAL MARITIME ORGANIZATION",
+            "title": "Provision and Display of Manoeuvring Information on Board Ships",
+            "edition": "Resolution A.601(15), adopted 19 November 1987; document dated 4 January 1988",
+            "filename": "A.601(15).pdf",
+            "url": "https://wwwcdn.imo.org/localresources/en/KnowledgeCentre/IndexofIMOResolutions/AssemblyDocuments/A.601%2815%29.pdf",
+            "locator": "Annex §§3.1–3.3 (PDF p.5; printed p.4; official IMO PDF)."
+          },
+          "related_ids_checked": [
+            "MAN-3915",
+            "MAN-3917"
+          ],
+          "fields_reviewed": [
+            "enunciado",
+            "afirmativas I–V",
+            "alternativas A–E",
+            "gabarito",
+            "justificativa",
+            "obra",
+            "edição",
+            "seção",
+            "página PDF",
+            "taxonomia",
+            "módulo",
+            "topic_code",
+            "tracking",
+            "serving"
+          ],
+          "answer_key_changed": false,
+          "source_evidence": "§3.1 describes the pilot card and states its contents can be used without special manoeuvring trials. §3.2 describes the wheelhouse poster and notes performance may differ due to environmental, hull and loading conditions. §3.3 describes the comprehensive manoeuvring booklet, its relationship to the poster and supplementation during the ship's life."
+        }
+      },
+      "active": false
+    }
+  ]
+}
