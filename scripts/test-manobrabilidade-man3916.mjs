@@ -1,0 +1,30 @@
+import assert from "node:assert/strict";
+import { readFile } from "node:fs/promises";
+import canonicalBank from "../data/questions/manobrabilidade.json";
+import { applyContentEditorialRestoration } from "../lib/question-restorations.js";
+
+const canonical = canonicalBank.questions.find((q) => q.id === "MAN-3916");
+assert.ok(canonical, "MAN-3916 must exist in the canonical bank");
+const served = applyContentEditorialRestoration("manobrabilidade", canonical);
+assert.equal(served.id, "MAN-3916");
+assert.equal(served.correct_answer, "B");
+assert.equal(canonical.correct_answer, "B", "canonical answer must remain unchanged");
+assert.equal(served.taxonomy.chapter_id, "msc1228::s1");
+assert.equal(served.topic_code, canonical.topic_code);
+assert.deepEqual(served.options.map((o) => o.key), ["A", "B", "C", "D", "E"]);
+assert.equal(new Set(served.options.map((o) => o.text.trim())).size, 5);
+assert.equal(served.active, canonical.active);
+assert.equal(served.status, canonical.status);
+assert.equal(served.validation_status, canonical.validation_status);
+assert.notEqual(served.question, canonical.question);
+assert.match(served.question, /ondas geradas pelo vento ou swell intenso/i);
+assert.match(served.question, /parâmetros reais de estabilidade/i);
+assert.match(served.explanation, /§1\.1/);
+assert.match(served.explanation, /§1\.2/);
+assert.match(served.explanation, /§1\.3/);
+assert.match(served.source.locator, /Annex, §§1\.1–1\.3 \(PDF p\.3\)/);
+assert.equal(served.provenance.method, "individual-source-audit");
+
+const bibliography = await readFile(new URL("../data/study/bibliography.js", import.meta.url), "utf8");
+assert.match(bibliography, /E\("msc1228"[^\n]*S\("s1","1\. General"\)/);
+console.log("MAN-3916 editorial serving, unique answer sequence, official source locator, taxonomy and activity invariants: PASS");
