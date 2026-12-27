@@ -28,9 +28,9 @@ Estado: correção editorial implementada no PR #432; aguardando gates.
 - PR: #432, OPEN/DRAFT. Nenhum merge.
 
 ## Testes e deploy
-- Workflow individual MAN-1782 run `52168991695`: QUEUED na última consulta; npm ci, teste e build ainda sem resultado.
+- Workflow individual MAN-1782 run `52168991695`: IN_PROGRESS na última consulta; npm ci, teste e build ainda sem conclusão.
 - Teste individual verifica ID/gabarito, cinco alternativas, unicidade textual, fonte §14.7, taxonomia/tracking, preservação de estado, serving e filtros.
-- CI run `52168991655`, Full Audit `52168991664`, Audit Main `52168991637`, Integral Audit `52168991681` estavam IN_PROGRESS/QUEUED na última consulta; nenhuma aprovação global declarada.
+- Full Question Bank Audit run `52168991664`: SUCCESS; Audit Main run `52168991637`: SUCCESS; CI run `52168991655`: FAILURE; PSCPP Integral Bank Audit run `52168991681`: FAILURE. Nenhuma aprovação global declarada.
 - Preview do HEAD `ebc862a96357798982b532d9a0b285faedf39473`: QUEUED, deployment `dpl_95ZdYhyQbkHyQT8L98JJkCRjTpVu`.
 - Preview anterior SHA `32cadad3250f76167d6b6eec191bac5cec6c9403`: READY, não é produção.
 - Production: READY somente para SHA main `ed166b3cab90597c527b286c8fe526d873f1260d`; não contém a correção MAN-1782.
