@@ -1,0 +1,160 @@
+{
+  "audit": {
+    "batch": "Manobrabilidade — revisão individual MAN-1664",
+    "audit_id": "PSCPP-MAN-1664-20261227",
+    "reviewed_on": "2026-12-27",
+    "baseline_main_sha": "ed166b3cab90597c527b286c8fe526d873f1260d",
+    "canonical_bank_path": "data/questions/manobrabilidade.json",
+    "canonical_bank_blob_sha": "7d91a960b5901e1595e723d0382ddd3693616a62",
+    "restoration_loader_path": "lib/question-restorations.js",
+    "bibliography_path": "data/study/bibliography.js",
+    "source_files": [
+      {
+        "author": "LEWIS, Edward V.",
+        "title": "Principles of Naval Architecture, Volume II",
+        "edition": "Second Revision, 1988",
+        "filename": "Lewis E.V. Principles of Naval Architecture Second Revision. Volume II, 1988.pdf",
+        "checked_locators": [
+          "Chapter VI §10.6, printed pp.230–231 (PDF pp.239–240)"
+        ]
+      }
+    ],
+    "records": [
+      {
+        "id": "MAN-1664",
+        "answer_before": "D",
+        "answer_after": "D",
+        "prior_served_layer": "canonical",
+        "served_layer_after": "data/question-restorations/manobrabilidade-audit-man1664.json",
+        "primary_locator": "Chapter VI §10.6, printed pp.230–231 (PDF pp.239–240).",
+        "related_ids_checked": [
+          "MAN-1664"
+        ],
+        "result": "reviewed-and-corrected",
+        "source_evidence": "Lewis defines controllable-pitch propellers as having blades separately mounted on the hub on individual axes, with pitch change and reversal possible while the propeller runs by an internal hub mechanism. It specifically describes ferries reversing thrust by reversing pitch while engines continue in the same direction."
+      }
+    ],
+    "preserved_invariants": [
+      "ID MAN-1664 preservado",
+      "gabarito canônico D preservado",
+      "module, topic_code, taxonomy, tracking e estado de atividade herdados do registro canônico",
+      "banco canônico não alterado",
+      "banco separado do Simulado PSCPP não alterado",
+      "histórico do aluno preservado por manter ID estável",
+      "nenhuma questão em quarentena reativada",
+      "nenhum dado de usuário ou Neon alterado"
+    ],
+    "static_validation": {
+      "ids_exact_and_unique": true,
+      "options_a_to_e_unique_texts": true,
+      "answer_exists": true,
+      "answer_preserved": true,
+      "source_locator_present": true,
+      "serving_layer": "applyContentEditorialRestoration"
+    },
+    "next_lot": "MAN-1667; depois reconciliar MAN-1674, MAN-1679, MAN-1681 e MAN-3915 com os PRs existentes antes de qualquer novo trabalho."
+  },
+  "questions": [
+    {
+      "id": "MAN-1664",
+      "question_type": "multiple_choice_single_answer",
+      "question": "Em um ferry equipado com propulsor de passo controlável, o comandante precisa inverter o empuxo para iniciar a marcha a ré, mas o sistema de propulsão permite manter o motor em funcionamento no mesmo sentido de rotação. Qual característica do propulsor torna essa manobra possível?",
+      "options": [
+        {
+          "key": "A",
+          "text": "As pás são rigidamente fixadas ao cubo, e o empuxo a ré é obtido exclusivamente pela inversão do sentido de rotação do eixo."
+        },
+        {
+          "key": "B",
+          "text": "O mecanismo altera apenas a rotação do motor, sem modificar o passo geométrico das pás."
+        },
+        {
+          "key": "C",
+          "text": "O passo das pás somente pode ser ajustado com o propulsor parado e desacoplado do eixo."
+        },
+        {
+          "key": "D",
+          "text": "As pás são montadas individualmente no cubo e podem ter seu passo alterado ou invertido durante o funcionamento, permitindo inverter o empuxo sem inverter o sentido de rotação do motor."
+        },
+        {
+          "key": "E",
+          "text": "O empuxo é invertido girando todo o conjunto propulsor em torno de um eixo vertical, como em um propulsor azimutal."
+        }
+      ],
+      "correct_answer": "D",
+      "explanation": "Lewis define o propulsor de passo controlável como aquele cujas pás são montadas separadamente no cubo, cada uma em seu eixo, permitindo alterar — e até inverter — o passo enquanto o propulsor está em funcionamento por meio de um mecanismo interno ao cubo. O texto cita ferries que precisam parar, arrancar e inverter repetidamente: neles, a inversão do passo disponibiliza potência a ré enquanto o motor continua girando no mesmo sentido. A alternativa D reúne esses elementos. A descreve um propulsor de passo fixo com reversão por rotação; B confunde controle de passo com controle de rotação; C contradiz a possibilidade de ajuste em funcionamento; E descreve orientação azimutal, não inversão do passo.",
+      "source": {
+        "author": "LEWIS, Edward V.",
+        "title": "Principles of Naval Architecture, Volume II",
+        "edition": "Second Revision, 1988",
+        "locator": "Chapter VI — Propulsion, §10.6 Controllable-Pitch Propellers, printed pp.230–231 (PDF pp.239–240)."
+      },
+      "taxonomy": {
+        "subject_id": "I",
+        "subject_slug": "manobrabilidade",
+        "bibliography_id": "pna-v2",
+        "chapter_id": "pna-v2::ch6-s10",
+        "topic_id": "I-pna-v2-ch6-s10-2-16-propulsor-de-passo-controlavel",
+        "subtopic_id": null
+      },
+      "tracking": {
+        "subject_slug": "manobrabilidade",
+        "work": {
+          "id": "pna-v2",
+          "title": "LEWIS — Principles of Naval Architecture, Volume II",
+          "author": "LEWIS, Edward V."
+        },
+        "chapter": {
+          "id": "pna-v2::ch6-s10",
+          "number": "ch6-s10",
+          "title": "Chapter VI – Propulsion — Section 10: Other propulsion devices",
+          "label": "Chapter VI – Propulsion — Section 10: Other propulsion devices"
+        },
+        "section": "Chapter VI – Propulsion — Section 10: Other propulsion devices, §10.6 Controllable-Pitch Propellers",
+        "module": "2. Propulsão do navio e propulsores",
+        "topic": {
+          "id": "I-pna-v2-ch6-s10-2-16-propulsor-de-passo-controlavel",
+          "title": "Propulsor de passo controlável"
+        }
+      },
+      "provenance": {
+        "method": "individual-source-audit",
+        "rewrite_reason": "replaced templated stem and generic distractors with a source-specific operational problem; answer D retained",
+        "source_audit": {
+          "audit_id": "PSCPP-MAN-1664-20261227",
+          "reviewed_on": "2026-12-27",
+          "baseline_main_sha": "ed166b3cab90597c527b286c8fe526d873f1260d",
+          "canonical_blob_sha": "7d91a960b5901e1595e723d0382ddd3693616a62",
+          "prior_served_layer": "canonical",
+          "primary_source": {
+            "author": "LEWIS, Edward V.",
+            "title": "Principles of Naval Architecture, Volume II",
+            "edition": "Second Revision, 1988",
+            "filename": "Lewis E.V. Principles of Naval Architecture Second Revision. Volume II, 1988.pdf",
+            "locator": "Chapter VI §10.6, printed pp.230–231 (PDF pp.239–240)"
+          },
+          "related_ids_checked": [
+            "MAN-1664"
+          ],
+          "fields_reviewed": [
+            "enunciado",
+            "alternativas A–E",
+            "gabarito",
+            "justificativa",
+            "obra",
+            "edição",
+            "capítulo",
+            "seção",
+            "página impressa",
+            "página PDF",
+            "taxonomia",
+            "módulo",
+            "topic_code",
+            "serving"
+          ],
+          "answer_key_changed": false
+        }
+      }
+    }
+  ]
+}
