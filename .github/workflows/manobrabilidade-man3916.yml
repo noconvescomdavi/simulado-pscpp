@@ -1,0 +1,28 @@
+name: Manobrabilidade MAN-3916
+
+on:
+  pull_request:
+    branches: [main]
+    paths:
+      - "data/question-restorations/manobrabilidade-audit-man3916-msc1228.json"
+      - "lib/question-restorations.js"
+      - "scripts/test-manobrabilidade-man3916.mjs"
+      - ".github/workflows/manobrabilidade-man3916.yml"
+  push:
+    branches:
+      - audit/manobrabilidade-man3916-msc1228-20261227
+
+jobs:
+  audit:
+    runs-on: ubuntu-latest
+    steps:
+      - uses: actions/checkout@v4
+      - uses: actions/setup-node@v4
+        with:
+          node-version: 22
+          cache: npm
+      - run: npm ci
+      - name: Validate MAN-3916 editorial serving
+        run: node --no-warnings --experimental-loader ./scripts/pscpp-json-loader.mjs scripts/test-manobrabilidade-man3916.mjs
+      - name: Build
+        run: npm run build
