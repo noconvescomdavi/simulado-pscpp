@@ -17,6 +17,13 @@ for (const [id, answer, chapter, query] of [["MAN-1664","D","pna-v2::ch6-s10","p
   assert.equal(new Set(served.options.map((o) => o.text.trim())).size, 5);
   assert.equal(served.active, canonical.active);
   assert.equal(served.status, canonical.status);
+  assert.equal(served.module, canonical.module);
+  assert.equal(served.topic_code, canonical.topic_code);
+  assert.deepEqual(served.tags, canonical.tags);
+  assert.deepEqual(served.taxonomy, canonical.taxonomy);
+  assert.deepEqual(served.tracking, canonical.tracking);
+  assert.equal(served.validation_status, canonical.validation_status);
+  assert.deepEqual(served.validation, canonical.validation);
   assert.equal(questionMatchesFilters(served, { work_id: "pna-v2", chapter_id: chapter, query }, "manobrabilidade"), true);
 }
 const man1667=applyContentEditorialRestoration("manobrabilidade",canonicalBank.questions.find(q=>q.id==="MAN-1667"));
