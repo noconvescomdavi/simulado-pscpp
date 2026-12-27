@@ -2,8 +2,9 @@ import assert from "node:assert/strict";
 import { readFile } from "node:fs/promises";
 import canonicalBank from "../data/questions/manobrabilidade.json";
 import { applyContentEditorialRestoration } from "../lib/question-restorations.js";
+import { questionMatchesFilters } from "../lib/question-filters.js";
 
-for (const [id, answer, chapter] of [["MAN-1664","D","pna-v2::ch6-s10"],["MAN-1667","B","pna-v2::ch6-s1"]]) {
+for (const [id, answer, chapter, query] of [["MAN-1664","D","pna-v2::ch6-s10","passo controlável"],["MAN-1667","B","pna-v2::ch6-s1","eficiência propulsiva"]]) {
   const canonical = canonicalBank.questions.find((q) => q.id === id);
   assert.ok(canonical, `${id} must exist in the canonical bank`);
   const served = applyContentEditorialRestoration("manobrabilidade", canonical);
@@ -16,6 +17,7 @@ for (const [id, answer, chapter] of [["MAN-1664","D","pna-v2::ch6-s10"],["MAN-16
   assert.equal(new Set(served.options.map((o) => o.text.trim())).size, 5);
   assert.equal(served.active, canonical.active);
   assert.equal(served.status, canonical.status);
+  assert.equal(questionMatchesFilters(served, { work_id: "pna-v2", chapter_id: chapter, query }, "manobrabilidade"), true);
 }
 const man1667=applyContentEditorialRestoration("manobrabilidade",canonicalBank.questions.find(q=>q.id==="MAN-1667"));
 assert.match(man1667.source.locator,/§1\.4.*printed p\.130.*PDF p\.139/);
