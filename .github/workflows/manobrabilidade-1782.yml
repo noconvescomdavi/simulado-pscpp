@@ -1,11 +1,13 @@
-name: Manobrabilidade MAN-1782
+name: Manobrabilidade MAN-1782 e MAN-1783
 on:
   pull_request:
     branches: [main]
     paths:
       - "data/question-restorations/manobrabilidade-auditoria-man1782.json"
+      - "data/question-restorations/manobrabilidade-auditoria-man1783.json"
       - "lib/question-restorations.js"
       - "scripts/test-manobrabilidade-1782.mjs"
+      - "scripts/test-manobrabilidade-1783.mjs"
       - ".github/workflows/manobrabilidade-1782.yml"
   push:
     branches: [audit/manobrabilidade-1741-1743-fontes-20261224]
@@ -15,7 +17,7 @@ on:
       - "scripts/test-manobrabilidade-1782.mjs"
       - ".github/workflows/manobrabilidade-1782.yml"
 jobs:
-  validate-man1782:
+  validate-man1782-1783:
     runs-on: ubuntu-latest
     steps:
       - uses: actions/checkout@v4
@@ -25,4 +27,5 @@ jobs:
           cache: npm
       - run: npm ci
       - run: node --no-warnings --experimental-loader ./scripts/pscpp-json-loader.mjs scripts/test-manobrabilidade-1782.mjs
+      - run: node --no-warnings --experimental-loader ./scripts/pscpp-json-loader.mjs scripts/test-manobrabilidade-1783.mjs
       - run: npm run build
