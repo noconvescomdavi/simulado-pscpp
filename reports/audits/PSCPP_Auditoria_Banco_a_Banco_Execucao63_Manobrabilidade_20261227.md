@@ -29,26 +29,26 @@ Data: 27/12/2026
 - Loader atualizado: lib/question-restorations.js registra o override em auditedContentEdits.manobrabilidade.
 - Teste dedicado: scripts/test-manobrabilidade-1785.mjs; verifica serving, chave E, cinco alternativas distintas, fonte, taxonomia, tracking, filtros e estados.
 - Workflow dedicado: .github/workflows/manobrabilidade-1782.yml ampliado para executar também MAN-1785 e build.
-- Commits nesta rodada:
+- Commits nesta rodada (código):
   - pack: 25f401f58170c1ff6fa66da7b302cc7fc2f527d4
   - teste: 40d8060c64d497b789e1bbd2fecf00a2072b50f5
   - loader: 2d2789f3295bf653033bdbaee78be3e1265f7115
   - workflow: 81af57020c85a91241eb473a264a4df8186f3f54
-- HEAD de código/checkpoint a registrar após este documento: pendente de leitura final da branch.
+- HEAD após os commits desta execução: `7945455ccc81c7e361978ba97aa26b41aaaeb7d2` (commit do checkpoint).
 
 ## Testes e regressões
 - No SHA anterior 9406596034639fd063df033bff7fabe5eb0665b4, os gates MAN-1782/1783/1784, Audit Main Question Banks e Full Question Bank Audit concluíram SUCCESS.
 - No mesmo SHA, CI concluiu FAILURE e PSCPP Integral Bank Audit concluiu FAILURE. Não tratar como aprovados. A baseline atual da main permanece SHA ed166b3; as falhas de CI/ANV-0006 e da auditoria integral de Arte Naval são pendências globais documentadas em comentários anteriores do PR e precisam ser comparadas com execuções no mesmo SHA da main para classificação definitiva.
-- A execução dedicada para MAN-1785 e o build do HEAD novo ainda precisam concluir; não há aprovação técnica por triagem automatizada.
+- Para o HEAD do checkpoint, os workflows CI, PSCPP Integral Bank Audit, MAN-1782/1783/1784, Full Question Bank Audit e Audit Main Question Banks foram criados e estavam QUEUED na última consulta. Não há aprovação técnica por triagem automatizada.
 
 ## Vercel
 - Production confirmada READY para main SHA ed166b3cab90597c527b286c8fe526d873f1260d; deployment dpl_D8raSBukkJzgsTe3TZXR3vEHoixc.
-- Preview do checkpoint anterior dpl_HrfJdN18XqiBuSVbNQ1cnEtDtWsm READY para SHA 9406596034639fd063df033bff7fabe5eb0665b4.
+- Preview do checkpoint anterior dpl_HrfJdN18XqiBuSVbNQ1cnEtDtWsm READY para SHA 9406596034639fd063df033bff7fabe5eb0665b4. Preview do HEAD 7945455: deployment `dpl_BjAoei9njnLPTrQ8DzXeaVvqBibK`, QUEUED.
 - Nenhuma correção das execuções 60–63 está publicada em Production. O deployment READY de Preview não é publicação em produção.
 
 ## Biblioteca
 - Busca dirigida pela Biblioteca não encontrou checkpoint com o prefixo exato; busca semântica retornou relatórios e bancos antigos, não um checkpoint cumulativo recente.
-- Tentativa anterior de upload foi recusada por library_storage_limit_exceeded. Esta execução tentará novamente sem excluir documentos existentes.
+- Nova tentativa de upload do checkpoint desta execução retornou `library_storage_limit_exceeded`. A cópia durável está no GitHub; nenhum documento da Biblioteca foi excluído.
 
 ## Pendências e próximo lote
 1. Confirmar o workflow dedicado MAN-1785 e npm run build no HEAD novo.
