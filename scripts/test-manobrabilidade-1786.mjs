@@ -10,6 +10,7 @@ const canonical=canonicalBank.questions.find(q=>q.id==="MAN-1786");
 assert.ok(canonical,"MAN-1786 existe no banco canônico");
 assert.equal(canonical.correct_answer,"A");
 assert.equal(edited.correct_answer,canonical.correct_answer);
+const served=applyContentEditorialRestoration("manobrabilidade",canonical);
 for (const field of ["subject","module","topic_code","topic","difficulty","style"]) {
   assert.equal(served[field],canonical[field],field);
 }
@@ -18,7 +19,6 @@ assert.equal(new Set(edited.options.map(o=>o.text.trim())).size,5);
 assert.match(edited.source.locator,/§4\.2\.3/);
 assert.match(edited.source.locator,/printed p\.3/);
 assert.match(edited.tracking.section,/§4\.2\.3/);
-const served=applyContentEditorialRestoration("manobrabilidade",canonical);
 assert.equal(served.question,edited.question);
 assert.deepEqual(served.options,edited.options);
 assert.equal(served.correct_answer,"A");
