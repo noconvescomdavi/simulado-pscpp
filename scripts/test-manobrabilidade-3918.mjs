@@ -1,3 +1,4 @@
+// Revalidação pós-registro do workflow MAN-3918.
 import assert from "node:assert/strict";
 import { readFile } from "node:fs/promises";
 import { applyContentEditorialRestoration } from "../lib/question-restorations.js";
