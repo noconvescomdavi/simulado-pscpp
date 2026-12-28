@@ -61,3 +61,12 @@ Nenhum dado de usuário, histórico, Neon, estado de atividade/quarentena ou ban
 - Primeiro CI do PR #438: o step individual MAN-1781 falhou apenas na asserção de ordem do array de tags. O conteúdo servido continha o mesmo conjunto de tags esperado, com o marcador de capítulo substituído; a comparação deepEqual sensível à ordem gerou falso negativo.
 - Ajuste do teste: comparar conjuntos ordenados, mantendo a exigência de que somente `pna-v3::ch9-s14` seja substituído por `pna-v3::ch9-s17-2`.
 - Reteste ainda pendente após o novo commit; não declarar aprovado até nova execução do step.
+
+
+## Estado final desta rodada
+- Após o primeiro teste falhar por ordem dos elementos de `tags`, o teste foi corrigido para comparar o conjunto ordenado, sem relaxar a exigência de preservar todos os marcadores e substituir apenas o capítulo.
+- Commit de ajuste do teste: 429180cb5e12435d86a4506c26e4e4ba17312ecb.
+- Commit final do checkpoint cumulativo desta rodada: 25271c3eb1d9e63a45b752793da63b611b640b17.
+- PR #438 permanece OPEN e mergeable, mas os checks do novo HEAD ainda estão QUEUED. O teste MAN-1781 do primeiro HEAD falhou na asserção de ordem; o reteste após o ajuste ainda não terminou.
+- Preview Vercel associado a commits intermediários da branch permanece QUEUED/BUILDING; não há deployment READY confirmado para o HEAD final 25271c3. Production continua READY apenas para main ed166b3cab90597c527b286c8fe526d873f1260d.
+- Nenhum merge foi realizado. A revisão MAN-1781 está corrigida em PR, mas não aprovada até o reteste.
