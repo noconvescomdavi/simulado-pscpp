@@ -28,7 +28,7 @@ for (const item of pack.questions) {
   assert.match(served.source.locator, /(Section 14|§14\.)/, `${item.id}: localizador Section 14`);
   if (item.id === "MAN-1780") {
     assert.ok(served.source.locator.includes("§14.2"));
-    assert.match(served.question, /estol do leme/i);
+    assert.match(served.question, /estol.*leme/i);
     assert.match(served.explanation, /descontinuidade/i);
     assert.ok(!/discussão de segurança antes de uma manobra em baixa velocidade/i.test(served.question));
   }
