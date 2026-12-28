@@ -62,3 +62,10 @@ Continuar apenas Manobrabilidade. Confirmar CI do PR #436 e comparar com baselin
 - Status combinado do HEAD mostrava Vercel pending. Preview dpl_NRBRmN3g9AFy7YTrnSszeeMJs1tX, SHA 2749b9d1bd47206428e39310117f5c4499282da9, estava QUEUED. Production permanece READY para main ed166b3... (dpl_D8raSBukkJzgsTe3TZXR3vEHoixc).
 - PR #432 também recebeu pack/test/workflow em branch própria, mas continua sendo um PR amplo e não foi integrado. O PR #436 é o caminho focalizado para MAN-3918.
 - Upload deste checkpoint à Biblioteca foi tentado nesta execução e falhou com library_storage_limit_exceeded; não foram removidos arquivos.
+
+## Atualização final desta execução
+- Após a abertura do PR #436, o teste recebeu duas asserções adicionais: topic_code PSCPP.V4.AST.10019 e preservação explícita da tag cobertura-v2. Commit de teste: 495be49257bdeaedb72ee8ebfe00a86ffe4cd11c.
+- A API de Actions retornou os runs do PR #436 para o HEAD anterior 2749b9d1bd47206428e39310117f5c4499282da9: CI 52287963855 QUEUED; Full Question Bank Audit 52287963820 QUEUED; Audit Main Question Banks 52287963816 QUEUED; PSCPP Integral Bank Audit 52287963898 IN_PROGRESS. O run CI tem job validate QUEUED. Não houve PASS e não foi feito merge.
+- A API não retornou runs associados ao commit 495be... na consulta final; portanto, as duas asserções novas ainda não têm execução confirmada. O código de serving/override não mudou depois do HEAD 2749.
+- Preview mais recente consultado: dpl_5xetXJBF1jwLRAaznWiKKRNZ8MzY, QUEUED, SHA 495be49257bdeaedb72ee8ebfe00a86ffe4cd11c. Production continua READY no SHA main ed166b3cab90597c527b286c8fe526d873f1260d.
+- Upload à Biblioteca foi tentado nesta execução e falhou com library_storage_limit_exceeded; o checkpoint está preservado no GitHub e em cópia local.
