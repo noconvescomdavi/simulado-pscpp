@@ -24,6 +24,8 @@ assert.equal(served.taxonomy.bibliography_id, "pna-v3");
 assert.equal(served.taxonomy.chapter_id, "pna-v3::ch9-s6");
 assert.equal(served.taxonomy.topic_id, "I-pna-v3-ch9-s6-fase-estacionaria");
 assert.equal(served.provenance.method, "individual-source-audit");
+assert.equal(served.topic_code, "PSCPP.V4.AST.10019");
+assert.ok(served.tags.includes("cobertura-v2"), "marcador de quarentena deve ser preservado");
 assert.equal(questionMatchesFilters(served, {
   work_id: "pna-v3",
   chapter_id: "pna-v3::ch9-s6",
