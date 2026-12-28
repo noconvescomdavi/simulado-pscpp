@@ -27,7 +27,7 @@ jobs:
         run: npm run check:repo
 
       - name: MAN-3918 serving, fonte e filtros
-        run: node scripts/test-manobrabilidade-3918.mjs
+        run: node --no-warnings --experimental-loader ./scripts/pscpp-json-loader.mjs scripts/test-manobrabilidade-3918.mjs
 
       - name: Study Plan V3 invariants
         run: npm run validate:study-plan
