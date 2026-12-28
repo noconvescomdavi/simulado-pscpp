@@ -25,7 +25,7 @@ for (const item of pack.questions) {
   assert.equal(served.status, canonical.status, `${item.id}: status preservado`);
   assert.equal(served.taxonomy.bibliography_id, "pna-v3");
   assert.equal(served.taxonomy.chapter_id, "pna-v3::ch9-s14");
-  assert.match(served.source.locator, /(Section 14|§14\\.)/, `${item.id}: localizador Section 14`);
+  assert.match(served.source.locator, /(Section 14|§14\.)/, `${item.id}: localizador Section 14`);
   if (item.id === "MAN-1780") {
     assert.ok(served.source.locator.includes("§14.2"));
     assert.match(served.question, /estol do leme/i);
