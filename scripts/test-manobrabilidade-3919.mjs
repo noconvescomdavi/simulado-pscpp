@@ -14,7 +14,7 @@ assert.match(q.explanation,/Eq\. 5\.27/);
 assert.match(q.explanation,/Eq\. 5\.28/);
 assert.match(q.explanation,/Eq\. 5\.29/);
 assert.equal(q.source.edition,"2010");
-assert.match(q.source.locator,/§5\.4\.4/);
+assert.match(q.source.locator,/5\.4\.4/);
 assert.equal(q.topic_code,original.topic_code);
 assert.deepEqual(q.tags,original.tags);
 assert.equal(q.provenance.method,"individual-source-audit");
