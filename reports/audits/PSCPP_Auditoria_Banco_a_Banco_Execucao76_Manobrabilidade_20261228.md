@@ -47,11 +47,15 @@ Data: 2026-12-28 (America/Sao_Paulo)
 - Aguardando nova execução Actions para confirmar.
 
 ## Testes, PR e deploy
-- MAN-1780: workflow dedicado foi adicionado com o loader JSON do projeto; resultado do novo HEAD ainda pendente.
-- PR específico MAN-1780: #437 OPEN, branch `audit/manobrabilidade-man1780-pna-v3-20261228`, HEAD `2bb203d0ca11816b7608edbc6c1445275c2244a5`.
-- Vercel: Preview anterior #436 para SHA `a3b6e38aa742f49b084805e9bc4a0441717ade1f` está READY (deployment `dpl_92XF5Fm1Diiem2CbW2QG7u5DrGEi`). Novo Preview #436 para SHA `98ce5951a1c05e522b0bb95c1e6ffc0c2daa41be` está BUILDING (deployment `dpl_HPgZ64ca7M7f7iiGTEu5aVhh95wq`). Preview #437 para SHA `2bb203d0ca11816b7608edbc6c1445275c2244a5` está QUEUED (deployment `dpl_67jpXm7oBUyyc9C4kqkvG9H6jp8L`). São previews, não produção.
+- MAN-1780: teste individual no run 52296584260 passou (step 6 SUCCESS), incluindo serving/fonte/filtros/quarentena. Build geral não executou até o fim porque o CI falhou antes, na etapa global de assertion stems.
+- Audit Main Question Banks: run 52296584725 SUCCESS.
+- Full Question Bank Audit: run 52296584379 SUCCESS.
+- CI: run 52296584260 FAILURE na etapa `Complete assertion stems and shared component regression`; hashes actual/expected idênticos ao CI da main (run 51626842121), portanto falha preexistente, não regressão MAN-1780.
+- PSCPP Integral Bank Audit: run 52296584442 FAILURE em taxonomia de Arte Naval (AN-C10-* / question_type/provenance), fora do escopo deste banco.
+- PR específico MAN-1780: #437 OPEN, branch `audit/manobrabilidade-man1780-pna-v3-20261228`; o HEAD `2bb203d0ca11816b7608edbc6c1445275c2244a5` teve teste individual SUCCESS; o checkpoint será atualizado em novo commit.
+- Vercel: Preview anterior #436 para SHA `a3b6e38aa742f49b084805e9bc4a0441717ade1f` está READY (deployment `dpl_92XF5Fm1Diiem2CbW2QG7u5DrGEi`). Novo Preview #436 para SHA `98ce5951a1c05e522b0bb95c1e6ffc0c2daa41be` está READY (deployment `dpl_HPgZ64ca7M7f7iiGTEu5aVhh95wq`). Preview #437 para SHA `2bb203d0ca11816b7608edbc6c1445275c2244a5` estava BUILDING na última consulta (deployment `dpl_67jpXm7oBUyyc9C9qkqvG9H6jp8L`). São previews, não produção.
 - Production permanece na main `ed166b3cab90597c527b286c8fe526d873f1260d`; correções não publicadas.
-- Falhas globais observadas: CI #436 no teste MAN-3918 (causa identificada e correção do loader aplicada, reteste pendente); PSCPP Integral Bank Audit continua falhando em taxonomia de Arte Naval (AN-C10-* e question_type/provenance). Audit Main Question Banks e Full Question Bank Audit passaram no HEAD #436 anterior.
+- Falhas globais observadas: CI #436 passou no teste MAN-3918 após a correção do loader, mas falhou depois na mesma etapa global ANV-0006 observada na main; PSCPP Integral Bank Audit continua falhando em taxonomia de Arte Naval (AN-C10-* e question_type/provenance). Audit Main Question Banks e Full Question Bank Audit passaram no HEAD #436 anterior.
 - Não houve merge, alteração de dados de alunos, Neon, histórico, estado de atividade ou banco separado do Simulado PSCPP.
 
 ## IDs concluídos e pendentes
