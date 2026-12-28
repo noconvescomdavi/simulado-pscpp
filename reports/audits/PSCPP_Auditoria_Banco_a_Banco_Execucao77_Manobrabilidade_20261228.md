@@ -55,3 +55,9 @@ Data: 2026-12-28
 
 ## Segurança e escopo
 Nenhum dado de usuário, histórico, Neon, estado de atividade/quarentena ou banco separado do Simulado PSCPP foi alterado. Nenhuma questão em quarentena foi reativada.
+
+
+## Reteste — correção do teste de tags
+- Primeiro CI do PR #438: o step individual MAN-1781 falhou apenas na asserção de ordem do array de tags. O conteúdo servido continha o mesmo conjunto de tags esperado, com o marcador de capítulo substituído; a comparação deepEqual sensível à ordem gerou falso negativo.
+- Ajuste do teste: comparar conjuntos ordenados, mantendo a exigência de que somente `pna-v3::ch9-s14` seja substituído por `pna-v3::ch9-s17-2`.
+- Reteste ainda pendente após o novo commit; não declarar aprovado até nova execução do step.
