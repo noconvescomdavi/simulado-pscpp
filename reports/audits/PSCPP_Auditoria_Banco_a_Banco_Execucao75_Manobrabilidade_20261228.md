@@ -55,3 +55,10 @@ Cópia integral da Biblioteca: Lewis E.V. Principles of Naval Architecture Secon
 
 ## Próximo lote
 Continuar apenas Manobrabilidade. Confirmar CI do PR #436 e comparar com baseline; mergear apenas o PR isolado se os gates passarem e a proteção permitir. Manter PR #432 amplo aberto sem merge até reconciliação. Depois revisar MAN-1781 (fonte §17.9), MAN-3915 (fonte primária), MAN-1744 (reconciliar proveniência/figuras) e MAN-1754 (sobreposição semântica). Não iniciar Navegação em Águas Restritas até concluir/publicar Manobrabilidade. Não alterar banco separado do Simulado PSCPP, dados de alunos, histórico, estados de atividade/quarentena ou Neon sem necessidade.
+
+## Atualização após abertura do PR dedicado
+- PR #436 criado e marcado READY FOR REVIEW: https://github.com/noconvescomdavi/simulado-pscpp/pull/436. Estado OPEN, mergeable=true na resposta de criação/atualização, base main SHA ed166b3..., head SHA 2749b9d1bd47206428e39310117f5c4499282da9.
+- O CI principal e os audits globais foram enfileirados no evento pull_request para o HEAD do PR #436: CI run 52287963855, Full Question Bank Audit run 52287963820, Audit Main Question Banks run 52287963816, PSCPP Integral Bank Audit run 52287963898. Na última consulta todos estavam QUEUED; nenhum resultado de teste foi declarado.
+- Status combinado do HEAD mostrava Vercel pending. Preview dpl_NRBRmN3g9AFy7YTrnSszeeMJs1tX, SHA 2749b9d1bd47206428e39310117f5c4499282da9, estava QUEUED. Production permanece READY para main ed166b3... (dpl_D8raSBukkJzgsTe3TZXR3vEHoixc).
+- PR #432 também recebeu pack/test/workflow em branch própria, mas continua sendo um PR amplo e não foi integrado. O PR #436 é o caminho focalizado para MAN-3918.
+- Upload deste checkpoint à Biblioteca foi tentado nesta execução e falhou com library_storage_limit_exceeded; não foram removidos arquivos.
