@@ -11,7 +11,7 @@ assert.deepEqual(q.options.map(x=>x.key),["A","B","C","D","E"]);
 assert.equal(new Set(q.options.map(x=>x.text.trim())).size,5);
 assert.match(q.question,/Section 4/);
 assert.match(q.options[0].text,/razão entre a eficiência/);
-assert.match(q.explanation,/Eq\. \(35\)/);
+assert.match(q.explanation,/Eq\. 35/);
 assert.equal(q.source.edition,"Second Revision, 1988");
 assert.match(q.source.locator,/§4\.4/);
 assert.equal(q.topic_code,original.topic_code);
