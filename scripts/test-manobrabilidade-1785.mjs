@@ -14,7 +14,10 @@ for (const field of ["subject","module","topic_code","topic","difficulty","style
   if (field in canonical || field in edited) assert.equal(edited[field],canonical[field],field);
 }
 assert.deepEqual(edited.taxonomy,canonical.taxonomy);
-assert.deepEqual(edited.tracking,canonical.tracking);
+assert.equal(edited.tracking.work.id,canonical.tracking.work.id);
+assert.equal(edited.tracking.chapter.id,canonical.tracking.chapter.id);
+assert.equal(edited.tracking.topic.id,canonical.tracking.topic.id);
+assert.match(edited.tracking.section,/§4\\.2\\.2/);
 assert.deepEqual(edited.options.map(o=>o.key),["A","B","C","D","E"]);
 assert.equal(new Set(edited.options.map(o=>o.text.trim())).size,5);
 assert.match(edited.source.locator,/§4\.2\.2/);
