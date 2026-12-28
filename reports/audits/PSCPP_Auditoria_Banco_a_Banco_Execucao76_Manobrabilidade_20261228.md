@@ -12,7 +12,8 @@ Data: 2026-12-28 (America/Sao_Paulo)
 - Catálogo: `data/study/bibliography.js`, blob `e5ab2901f77987859aa4148b8b08189a508e7472`
 - Loader na main: `lib/question-restorations.js`, blob `a337a1ae264aec158c7e7926e7f331070b40e4a4`
 - Serving: `lib/question-banks-source.js`, blob `3557d2ebd8c5f6e6b17a68b9bb5d4deacb1a27ed`
-- PR individual anterior: #436, HEAD `a3b6e38aa742f49b084805e9bc4a0441717ade1f`, OPEN.
+- PR #436 (MAN-3918), HEAD `98ce5951a1c05e522b0bb95c1e6ffc0c2daa41be`, OPEN; reteste do step individual passou, job global ainda em andamento.
+- PR #437 (MAN-1780), HEAD `2bb203d0ca11816b7608edbc6c1445275c2244a5`, OPEN; workflows em andamento.
 - PR amplo: #432, OPEN; não integrado.
 - PRs concorrentes identificados: #433, #434 e #435, OPEN.
 
@@ -47,21 +48,21 @@ Data: 2026-12-28 (America/Sao_Paulo)
 
 ## Testes, PR e deploy
 - MAN-1780: workflow dedicado foi adicionado com o loader JSON do projeto; resultado do novo HEAD ainda pendente.
-- PR específico MAN-1780: branch criada; PR ainda não aberto no momento deste checkpoint.
-- Vercel: Preview do PR #436 para SHA `a3b6e38aa742f49b084805e9bc4a0441717ade1f` confirmado READY (deployment `dpl_92XF5Fm1Diiem2CbW2QG7u5DrGEi`). É preview, não produção.
+- PR específico MAN-1780: #437 OPEN, branch `audit/manobrabilidade-man1780-pna-v3-20261228`, HEAD `2bb203d0ca11816b7608edbc6c1445275c2244a5`.
+- Vercel: Preview anterior #436 para SHA `a3b6e38aa742f49b084805e9bc4a0441717ade1f` está READY (deployment `dpl_92XF5Fm1Diiem2CbW2QG7u5DrGEi`). Novo Preview #436 para SHA `98ce5951a1c05e522b0bb95c1e6ffc0c2daa41be` está BUILDING (deployment `dpl_HPgZ64ca7M7f7iiGTEu5aVhh95wq`). Preview #437 para SHA `2bb203d0ca11816b7608edbc6c1445275c2244a5` está QUEUED (deployment `dpl_67jpXm7oBUyyc9C4kqkvG9H6jp8L`). São previews, não produção.
 - Production permanece na main `ed166b3cab90597c527b286c8fe526d873f1260d`; correções não publicadas.
 - Falhas globais observadas: CI #436 no teste MAN-3918 (causa identificada e correção do loader aplicada, reteste pendente); PSCPP Integral Bank Audit continua falhando em taxonomia de Arte Naval (AN-C10-* e question_type/provenance). Audit Main Question Banks e Full Question Bank Audit passaram no HEAD #436 anterior.
 - Não houve merge, alteração de dados de alunos, Neon, histórico, estado de atividade ou banco separado do Simulado PSCPP.
 
 ## IDs concluídos e pendentes
 - Revisões individuais com cotejo e evidência registrada: MAN-1754, MAN-1755, MAN-1759, MAN-1787, MAN-3918, MAN-1780 (este lote).
-- Correções editoriais existentes ou implementadas em PRs: MAN-1787, MAN-3918, MAN-1780; PRs #432 e #436 seguem sem merge.
+- Correções editoriais existentes ou implementadas em PRs: MAN-1787, MAN-3918, MAN-1780; PRs #432, #436 e #437 seguem sem merge.
 - Pendências do banco: MAN-1781 (fonte específica §17.9); MAN-3915 (fonte primária Larsson & Raven ainda precisa ser reconciliada com fonte autorizada); MAN-1744 (reconciliação de proveniência/inspeção visual); MAN-1754 (sobreposição semântica); revisão de PRs #432–#436 e dos lotes antigos ainda não reconciliados.
 - Nenhuma questão em quarentena foi reativada.
 
 ## Próximo lote
 1. Confirmar o teste MAN-1780 e build no novo HEAD.
-2. Confirmar reteste MAN-3918 após corrigir o loader no PR #436.
+2. Confirmar conclusão do CI/build do PR #436 após corrigir o loader; o step MAN-3918 já passou no reteste.
 3. Comparar checks com a baseline main e reconciliar PRs sobrepostos.
 4. Continuar Manobrabilidade; não iniciar Navegação em Águas Restritas até integrar e publicar as correções verificadas do banco.
 5. Depois seguir na ordem: NAR, Legislação e Regulamentação, Meteorologia e Oceanografia, Comunicações, Conhecimentos Gerais e, por último, Arte Naval com recálculo do saldo histórico de 1.497 gabaritos.
