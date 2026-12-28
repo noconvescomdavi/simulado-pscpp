@@ -1,0 +1,64 @@
+{
+  "source_bank": "data/questions/manobrabilidade.json",
+  "source_blob_sha": "7d91a960b5901e1595e723d0382ddd3693616a62",
+  "audit_id": "MAN-3917",
+  "questions": [
+    {
+      "id": "MAN-3917",
+      "question": "Com base em Lewis, Principles of Naval Architecture, Volume II, Chapter VI, Section 4, assinale a alternativa INCORRETA sobre a interação entre casco e propulsor.",
+      "options": [
+        {
+          "key": "A",
+          "text": "A eficiência rotativa relativa é a razão entre a eficiência do propulsor atrás do casco e sua eficiência em água aberta, nas mesmas condições de empuxo e velocidade efetiva de avanço."
+        },
+        {
+          "key": "B",
+          "text": "A dedução de empuxo expressa a parcela do empuxo que não fica disponível para vencer a resistência do navio, em razão da interação entre casco e propulsor."
+        },
+        {
+          "key": "C",
+          "text": "A velocidade de entrada da água no hélice é sempre exatamente igual à velocidade do navio, independentemente da esteira do casco."
+        },
+        {
+          "key": "D",
+          "text": "A ação do propulsor pode alterar a distribuição de pressão na região de popa e aumentar a resistência do casco autopropelido em relação ao casco rebocado."
+        },
+        {
+          "key": "E",
+          "text": "A esteira do casco produz um campo de escoamento não uniforme na região do hélice, de modo que a velocidade efetiva de avanço pode diferir da velocidade do navio."
+        }
+      ],
+      "answer": "C",
+      "explanation": "A é verdadeira: a eficiência rotativa relativa é definida como a razão entre a eficiência atrás do casco e a eficiência em água aberta, sob a mesma velocidade efetiva de avanço e o mesmo empuxo (§4.4, Eq. 35). A diferença de torque decorre, entre outros fatores, da esteira heterogênea e das diferentes condições de escoamento sobre as pás. B é compatível com a definição de dedução de empuxo em §4.5, Eq. 37. D também é compatível com §4.5: a aceleração da água pelo propulsor reduz parte da pressão na popa, diminui a componente favorável da força de pressão e aumenta a resistência. E corresponde à discussão de esteira em §4.2. C é a única incorreta, pois a velocidade de avanço efetiva do hélice é afetada pela esteira e não é, em geral, idêntica à velocidade do navio. Portanto, C é a única resposta.",
+      "source": {
+        "author": "LEWIS, Edward V. (ed.)",
+        "title": "Principles of Naval Architecture, Volume II",
+        "edition": "Second Revision, 1988",
+        "locator": "Chapter VI — Section 4: Interaction Between Hull and Propeller, §§4.2, 4.4–4.5; §4.4, Eq. (35), printed p.160; §4.5, printed pp.160–161",
+        "drive_file_name": "Lewis E.V. Principles of Naval Architecture Second Revision. Volume II, 1988.pdf",
+        "drive_file_id": "file_00000000ef94820e8f9ae0718efd9071"
+      },
+      "tags": [
+        "propulsão",
+        "manobrabilidade",
+        "pna-v2",
+        "pna-v2::ch6-s4",
+        "eficiencia-rotativa-relativa",
+        "pscpp-style-v4",
+        "formato-pscpp-incorreta-v4",
+        "pscpp-stem-dedup-v5"
+      ],
+      "topic_code": "PSCPP.V4.INC.10018",
+      "provenance": {
+        "method": "individual-source-audit",
+        "verified_on": "2026-12-28",
+        "evidence": [
+          "Lewis, PNA Volume II, Second Revision (1988), Chapter VI §4.4, printed p.160: relative rotative efficiency is the ratio of behind-hull to open-water efficiencies at the same effective advance speed and thrust; Eq. (35).",
+          "Lewis, Chapter VI §4.2: heterogeneous wake behind the hull means propeller inflow differs from ship speed and varies over the propeller disk.",
+          "Lewis, Chapter VI §4.5, printed pp.160–161: propeller acceleration of stern flow reduces the favorable stern pressure component, increasing resistance and explaining thrust deduction."
+        ],
+        "note": "A formula/equation visual inspection was not available from the PDF page renderer in this run; the parsed source text explicitly labels Eq. (35) and defines the ratio. The distractor was corrected to match the prose definition."
+      }
+    }
+  ]
+}
