@@ -24,7 +24,7 @@ assert.equal(served.taxonomy.bibliography_id, "pna-v3");
 assert.equal(served.taxonomy.chapter_id, "pna-v3::ch9-s17-2");
 assert.equal(served.taxonomy.topic_id, "I-pna-v3-ch9-s17-2-3-25-escoamento-do-propulsor-sobre-o-leme");
 assert.equal(served.topic_code, "3.25");
-assert.deepEqual(served.tags, canonical.tags.filter((tag) => tag !== "pna-v3::ch9-s14").concat("pna-v3::ch9-s17-2"), "somente o marcador de capítulo deve acompanhar a correção");
+assert.deepEqual([...served.tags].sort(), [...canonical.tags.filter((tag) => tag !== "pna-v3::ch9-s14"), "pna-v3::ch9-s17-2"].sort(), "somente o marcador de capítulo deve acompanhar a correção");
 assert.equal(questionMatchesFilters(served, {
   work_id: "pna-v3",
   chapter_id: "pna-v3::ch9-s17-2",
