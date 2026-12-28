@@ -62,3 +62,14 @@ Manobrabilidade permanece o único banco ativo. Não iniciar Navegação em Águ
 5. Prosseguir pelo próximo ID individual ainda não revisado somente depois de reconciliar o estado cumulativo do banco.
 
 Nenhum dado de aluno, histórico, estado de atividade/quarentena, banco separado do Simulado PSCPP ou Neon foi alterado.
+
+
+## Complemento após nova execução do gate (HEAD 63a4526)
+
+O run `52210831824` repetiu a falha em MAN-1777–1780: a primeira correção ainda deixou o ponto de escape duplicado na expressão regular. Log: `MAN-1780: localizador Section 14`; string real `Chapter IX, §14.2 ...`. Corrigido novamente no commit `0f8573ed1058f84e9a7c1da19bf1da56a2cb4e86`, agora com regex literal `/(Section 14|§14\.)/`.
+
+Também reforcei MAN-1785 no commit `4cb6beff0f4554c8259acfb87ccbf2a225924b5a`: o teste valida IDs estruturais de obra/capítulo/tópico e a seção específica em ambos os objetos editado e servido, em vez de comparar o tracking inteiro com o canônico. O localizador específico é esperado, não regressão.
+
+Novo HEAD da branch: `4cb6beff0f4554c8259acfb87ccbf2a225924b5a`. Novo gate MAN-1777–1780 run `52210918166` QUEUED; ainda não aprovado. Preview desse HEAD `dpl_2HdbBgQsCTHKjXgpAFx1sz7s2gRf` QUEUED. Production segue READY apenas para main `ed166b3`.
+
+Upload à Biblioteca tentado em `/PSCPP_Auditoria_Banco_a_Banco_Execucao66_Manobrabilidade_20261227.md`; falhou com `library_storage_limit_exceeded`. O checkpoint durável permanece no GitHub/PR.
