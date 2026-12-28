@@ -34,3 +34,14 @@ Data: 27/12/2026
 Continuar Manobrabilidade, sem iniciar NAR. MAN-1781 segue bloqueada pelo recorte bibliográfico de §17.9; MAN-3915 depende da cópia primária autorizada de Larsson & Raven. Próximo ID sequencial independente: MAN-1787, após conferir concorrência.
 
 Nenhum dado/histórico de aluno, banco separado do Simulado PSCPP, Neon, quarentena ou estado de atividade foi alterado.
+
+
+## Fechamento da execução — reconciliação após os commits
+- Commit de código/validação mais recente: `50b64c48d863aeb3e3ffab920ea281eea4692d70` (ajuste final do teste de invariantes).
+- Commits de implementação: pack `6ae30e3bc296e7f32f3e095b390ae5dc774ebc03`; loader `9a6481225ebd7fab02a2e6f02af05780e3df92a8`; teste inicial `0d589eccdc399017ba31f9ff8aef1d536989d0b8`; workflow `8ce1ab55cc6d986b2618a259c835d18cdee1abd9`; teste reforçado `50b64c48d863aeb3e3ffab920ea281eea4692d70`.
+- GitHub Actions no SHA de código: gate MAN-1786 run `52196620923` QUEUED; gate amplo MAN-1782–1785 run `52196620926` QUEUED; Audit Main `52196620991` QUEUED; Full Bank Audit `52196621041` QUEUED; CI `52196620960` QUEUED; PSCPP Integral Bank Audit `52196620961` IN_PROGRESS (ainda sem conclusão).
+- Vercel Preview `dpl_3ciNL5PA6tv4GHmFse1WJnXN7pHZ` QUEUED, branch `audit/manobrabilidade-1741-1743-fontes-20261224`, SHA `50b64c48d863aeb3e3ffab920ea281eea4692d70`, target null (Preview).
+- Vercel Production consultada: deployment `dpl_D8raSBukkJzgsTe3TZXR3vEHoixc` READY, target production, SHA main `ed166b3cab90597c527b286c8fe526d873f1260d`. Não contém MAN-1786; não houve merge.
+- PR #432 permanece OPEN/DRAFT. Não executar merge enquanto os checks obrigatórios estiverem pendentes/falhos e as pendências anteriores de Manobrabilidade não estiverem resolvidas.
+- Busca dirigida na Biblioteca pelo prefixo `PSCPP_Auditoria_Banco_a_Banco` não localizou checkpoint recente. A tentativa de upload do checkpoint desta execução será registrada separadamente; não excluir arquivos existentes.
+- Próximo lote obrigatório: voltar a MAN-1780 (pendente em checkpoint anterior; fonte Lewis PNA III §14.2 acessível, mas requer delimitação correta entre ângulo de leme e ângulo de ataque); manter MAN-1781 pendente pelo recorte bibliográfico §17.9; MAN-3915 pendente da cópia primária Larsson & Raven. Não iniciar NAR.
