@@ -1,0 +1,70 @@
+# PSCPP_Auditoria_Banco_a_Banco — execução 76 — Manobrabilidade
+
+Data: 2026-12-28 (America/Sao_Paulo)
+
+## Reconciliação
+- Repositório: `noconvescomdavi/simulado-pscpp`
+- Branch de revisão individual: `audit/manobrabilidade-man1780-pna-v3-20261228`
+- Main lida nesta execução: `ed166b3cab90597c527b286c8fe526d873f1260d`
+- Banco canônico: `data/questions/manobrabilidade.json`
+- Blob do banco canônico: `7d91a960b5901e1595e723d0382ddd3693616a62`
+- Total canônico: 4.089 questões
+- Catálogo: `data/study/bibliography.js`, blob `e5ab2901f77987859aa4148b8b08189a508e7472`
+- Loader na main: `lib/question-restorations.js`, blob `a337a1ae264aec158c7e7926e7f331070b40e4a4`
+- Serving: `lib/question-banks-source.js`, blob `3557d2ebd8c5f6e6b17a68b9bb5d4deacb1a27ed`
+- PR individual anterior: #436, HEAD `a3b6e38aa742f49b084805e9bc4a0441717ade1f`, OPEN.
+- PR amplo: #432, OPEN; não integrado.
+- PRs concorrentes identificados: #433, #434 e #435, OPEN.
+
+## Lote individual desta execução
+### MAN-1780 — revisada e correção implementada
+- Canônico: gabarito E; módulo 3; `topic_code=3.24`; bibliografia `pna-v3`; capítulo `pna-v3::ch9-s14`.
+- Fonte primária lida diretamente na Biblioteca: Lewis (ed.), *Principles of Naval Architecture*, Volume III, Second Revision, 1989, Chapter IX, §14.1–§14.3.
+- Páginas impressas 291–296; PDF pp. 300–305; Figuras 122–126.
+- Evidência específica:
+  - §14.1, pp. impressas 291–292 / PDF 300–301: o leme desenvolve força hidrodinâmica; componentes de sustentação, arrasto e força transversal de controle; o ângulo de ataque resulta do escoamento relativo.
+  - §14.2, p. impressa 293 / PDF 302: estol é descontinuidade na curva sustentação × ângulo de ataque; separação avança pela corda, reduz a inclinação e, no ângulo crítico, a sustentação deixa de crescer e passa a diminuir.
+  - §14.3, pp. impressas 294–296 / PDF 303–305: Reynolds e rugosidade afetam o ângulo de estol e a sustentação máxima.
+- Defeito confirmado: enunciado e alternativas canônicos eram templated/generic, não definiam a relação entre ângulo de ataque, força de controle e estol. A alternativa E era a única plausível, mas a redação não distinguia ângulo geométrico do leme e ângulo de ataque efetivo.
+- Correção: novo override específico, enunciado e alternativas reconstruídos; gabarito E preservado; cinco alternativas; explicação distingue estol de cavitação.
+- IDs, módulo, topic_code, dificuldade, estilo, tags e estado canônico preservados.
+- Catálogo: a entrada `pna-v3::ch9-s14` já existe com seção Hydrodynamics of Control Surfaces; sem alteração necessária no catálogo.
+- Serving: novo arquivo conectado por `applyContentEditorialRestoration` via `auditedContentEdits.manobrabilidade`.
+- Arquivos alterados na branch:
+  - `data/question-restorations/manobrabilidade-pna-v3-man1780.json`
+  - `lib/question-restorations.js`
+  - `scripts/test-manobrabilidade-1780.mjs`
+  - `.github/workflows/ci.yml`
+- Teste dedicado cobre serving, gabarito, cinco alternativas, fonte, localizador, taxonomia, filtros e preservação de tags/estado.
+
+### MAN-3918 — correção anterior, sem repetição
+- PR #436 continua OPEN, não merged.
+- Teste individual falhou em 2026-12-28 no run 52288249437, não por conteúdo: Node 20 não carregou JSON importado por `lib/question-restorations.js` sem o loader do projeto.
+- Diagnóstico no log: `ERR_IMPORT_ASSERTION_TYPE_MISSING` para `data/question-restorations/comunicacoes.json`.
+- Corrigido o comando do workflow no branch #436 para usar `node --no-warnings --experimental-loader ./scripts/pscpp-json-loader.mjs`.
+- Commit dessa correção: `98ce5951a1c05e522b0bb95c1e6ffc0c2daa41be`.
+- Aguardando nova execução Actions para confirmar.
+
+## Testes, PR e deploy
+- MAN-1780: workflow dedicado foi adicionado com o loader JSON do projeto; resultado do novo HEAD ainda pendente.
+- PR específico MAN-1780: branch criada; PR ainda não aberto no momento deste checkpoint.
+- Vercel: Preview do PR #436 para SHA `a3b6e38aa742f49b084805e9bc4a0441717ade1f` confirmado READY (deployment `dpl_92XF5Fm1Diiem2CbW2QG7u5DrGEi`). É preview, não produção.
+- Production permanece na main `ed166b3cab90597c527b286c8fe526d873f1260d`; correções não publicadas.
+- Falhas globais observadas: CI #436 no teste MAN-3918 (causa identificada e correção do loader aplicada, reteste pendente); PSCPP Integral Bank Audit continua falhando em taxonomia de Arte Naval (AN-C10-* e question_type/provenance). Audit Main Question Banks e Full Question Bank Audit passaram no HEAD #436 anterior.
+- Não houve merge, alteração de dados de alunos, Neon, histórico, estado de atividade ou banco separado do Simulado PSCPP.
+
+## IDs concluídos e pendentes
+- Revisões individuais com cotejo e evidência registrada: MAN-1754, MAN-1755, MAN-1759, MAN-1787, MAN-3918, MAN-1780 (este lote).
+- Correções editoriais existentes ou implementadas em PRs: MAN-1787, MAN-3918, MAN-1780; PRs #432 e #436 seguem sem merge.
+- Pendências do banco: MAN-1781 (fonte específica §17.9); MAN-3915 (fonte primária Larsson & Raven ainda precisa ser reconciliada com fonte autorizada); MAN-1744 (reconciliação de proveniência/inspeção visual); MAN-1754 (sobreposição semântica); revisão de PRs #432–#436 e dos lotes antigos ainda não reconciliados.
+- Nenhuma questão em quarentena foi reativada.
+
+## Próximo lote
+1. Confirmar o teste MAN-1780 e build no novo HEAD.
+2. Confirmar reteste MAN-3918 após corrigir o loader no PR #436.
+3. Comparar checks com a baseline main e reconciliar PRs sobrepostos.
+4. Continuar Manobrabilidade; não iniciar Navegação em Águas Restritas até integrar e publicar as correções verificadas do banco.
+5. Depois seguir na ordem: NAR, Legislação e Regulamentação, Meteorologia e Oceanografia, Comunicações, Conhecimentos Gerais e, por último, Arte Naval com recálculo do saldo histórico de 1.497 gabaritos.
+
+## Persistência
+Este checkpoint é versionado no GitHub. A busca na Biblioteca por títulos com prefixo `PSCPP_Auditoria_Banco_a_Banco` não retornou checkpoint correspondente nesta execução. Tentativa de upload na Biblioteca ainda precisa ser feita; não declarar persistência na Biblioteca antes de confirmação.
