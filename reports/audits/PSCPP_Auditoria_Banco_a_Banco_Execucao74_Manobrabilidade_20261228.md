@@ -5,7 +5,7 @@ Status geral: revisão individual MAN-1759 concluída; banco ainda não homologa
 
 ## 1. Reconciliação de versão
 - Repositório: noconvescomdavi/simulado-pscpp
-- main: ed166b3cab90597c527b286c8fe526d873f1260d (branch protegida; proteção reportada enabled=true, required checks enforcement off).
+- main: ed166b3cab90597c527b286c8fe526d873f1260d (API: protected=true; objeto protection.enabled=false; required status checks enforcement_level=off).
 - PR #432: OPEN, DRAFT, mergeable=true, base main; branch audit/manobrabilidade-1741-1743-fontes-20261224; HEAD 8af6b3b4fe9e15296decd7e7ad27527a4f64ba06.
 - Banco canônico: data/questions/manobrabilidade.json; blob SHA 7d91a960b5901e1595e723d0382ddd3693616a62; 4.089 registros na versão consultada.
 - Catálogo: data/study/bibliography.js; blob SHA e5ab2901f77987859aa4148b8b08189a508e7472; entrada larsson-resistance existe e contém Chapter 5.
@@ -71,3 +71,12 @@ No HEAD 8af6b3b4fe9e15296decd7e7ad27527a4f64ba06, 13 workflows foram associados 
 
 ## 7. Próxima execução
 Continuar somente Manobrabilidade. Próximo lote: revisar MAN-1781 e MAN-3915 após localizar as respectivas fontes primárias autorizadas; em paralelo, reconciliar a pendência semântica de MAN-1754 e validar proveniência/testes de MAN-1744. Não iniciar Navegação em Águas Restritas antes de concluir e publicar Manobrabilidade. Não alterar banco canônico, dados de alunos, histórico, estados de atividade/quarentena, Neon ou banco separado do Simulado PSCPP.
+
+
+## 8. Atualização pós-checkpoint (2026-12-28)
+- Primeiro commit documental: e4d3c097ff99b7ff05bf782a1a5aaf2e9635f49b.
+- Após esse commit, o branch PR continuou OPEN/DRAFT e o HEAD de código permaneceu com os mesmos arquivos de Manobrabilidade; a main permaneceu em ed166b3cab90597c527b286c8fe526d873f1260d.
+- Workflows disparados pelo commit documental e observados na última consulta: MAN-1777–1780 run 52277093725 IN_PROGRESS; MAN-1787 run 52277093865 IN_PROGRESS.
+- Preview para SHA e4d3c097ff99b7ff05bf782a1a5aaf2e9635f49b: deployment dpl_BGWoYbPNd5CSFXoyRytsmA2LSbUW BUILDING, URL https://estibordo-pscpp-kz7yaxazt-estibordo.vercel.app.
+- Production continua READY para SHA main ed166b3cab90597c527b286c8fe526d873f1260d; nenhum conteúdo do PR publicado.
+- A tentativa de upload deste checkpoint na Biblioteca falhou com library_storage_limit_exceeded; nenhuma exclusão foi realizada.
