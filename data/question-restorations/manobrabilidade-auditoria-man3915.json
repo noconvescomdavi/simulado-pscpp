@@ -1,0 +1,64 @@
+{
+  "source_bank": "data/questions/manobrabilidade.json",
+  "source_blob_sha": "7d91a960b5901e1595e723d0382ddd3693616a62",
+  "audit_id": "MAN-3915",
+  "questions": [
+    {
+      "id": "MAN-3915",
+      "question": "Com base em Larsson e Raven, analise as afirmativas sobre ensaios de resistência e métodos de previsão e assinale a opção correta:\nI) Em um tanque de provas, um modelo de navio pode ser rebocado a velocidade constante em água tranquila para medir resistência.\nII) Na validação de um método computacional, o resultado calculado, preferencialmente após verificação numérica, é comparado com dados experimentais.\nIII) Métodos empíricos para estimar resistência utilizam exclusivamente a pressão hidrostática, sem recorrer a séries sistemáticas ou fórmulas estatísticas.\nIV) Validação é a faixa de erro decorrente de medições, modelos, escala e simplificações numéricas.",
+      "options": [
+        {
+          "key": "A",
+          "text": "Apenas as afirmativas I e II são verdadeiras."
+        },
+        {
+          "key": "B",
+          "text": "Apenas as afirmativas I e III são verdadeiras."
+        },
+        {
+          "key": "C",
+          "text": "Apenas as afirmativas II e IV são verdadeiras."
+        },
+        {
+          "key": "D",
+          "text": "Apenas as afirmativas III e IV são verdadeiras."
+        },
+        {
+          "key": "E",
+          "text": "As afirmativas I, II, III e IV são verdadeiras."
+        }
+      ],
+      "answer": "A",
+      "explanation": "I é verdadeira: em tanque de provas, o modelo é rebocado a velocidade constante em água tranquila (Larsson & Raven, §8.1). II é verdadeira: validação compara o resultado computacional, após a etapa de verificação, com dados experimentais (§9.3). III é falsa: métodos empíricos incluem séries sistemáticas e fórmulas estatísticas baseadas em dados não sistemáticos (§1.2.2). IV é falsa: faixas de incerteza e fontes de erro são tratadas em §§9.2–9.3, mas não constituem a definição de validação; esta é a comparação com dados experimentais (§9.3). Assim, somente I e II são verdadeiras, tornando A a única resposta.",
+      "source": {
+        "author": "Lars Larsson; Hoyte C. Raven",
+        "title": "Ship Resistance and Flow",
+        "edition": "2010",
+        "locator": "Chapter 1 §1.2.1–§1.2.2; Chapter 8 §8.1; Chapter 9 §§9.2–9.3",
+        "drive_file_name": "LARSSON C. Ship resistance and flow..pdf",
+        "drive_file_id": "13HdSKrNRXnV7T2tuKRleVVt7VTYmY7iZ"
+      },
+      "tags": [
+        "manobrabilidade",
+        "larsson-resistance",
+        "larsson-resistance::ch1",
+        "tanque-de-provas",
+        "cobertura-v2",
+        "pscpp-style-v4",
+        "formato-pscpp-assertivas-v4"
+      ],
+      "topic_code": "PSCPP.V4.AST.10016",
+      "provenance": {
+        "method": "individual-source-audit",
+        "verified_on": "2026-12-28",
+        "evidence": [
+          "Chapter 1 §1.2.1, printed p.1: model testing background.",
+          "Chapter 1 §1.2.2, printed pp.2–3: empirical methods are systematic series and statistical formulas based on unsystematic data.",
+          "Chapter 8 §8.1, printed p.98: model towed at constant speed in still water in towing tank.",
+          "Chapter 9 §§9.2–9.3, printed pp.108–110: numerical/modeling errors, solution verification, validation against experimental data and uncertainty bands."
+        ],
+        "note": "II foi delimitada à definição de validação em §9.3; IV distingue incerteza de validação."
+      }
+    }
+  ]
+}
