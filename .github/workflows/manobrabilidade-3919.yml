@@ -1,0 +1,30 @@
+name: Manobrabilidade MAN-3919
+on:
+  pull_request:
+    paths:
+      - "data/question-restorations/manobrabilidade-auditoria-man3919.json"
+      - "lib/question-restorations.js"
+      - "scripts/test-manobrabilidade-3919.mjs"
+      - ".github/workflows/manobrabilidade-3919.yml"
+  push:
+    branches:
+      - audit/manobrabilidade-man3919-larsson-ch5-20261228
+    paths:
+      - "data/question-restorations/manobrabilidade-auditoria-man3919.json"
+      - "lib/question-restorations.js"
+      - "scripts/test-manobrabilidade-3919.mjs"
+      - ".github/workflows/manobrabilidade-3919.yml"
+jobs:
+  validate:
+    runs-on: ubuntu-latest
+    steps:
+      - uses: actions/checkout@v4
+      - uses: actions/setup-node@v4
+        with:
+          node-version: 20
+          cache: npm
+      - run: npm ci
+      - name: MAN-3919 serving, source and filters
+        run: node --no-warnings --experimental-loader ./scripts/pscpp-json-loader.mjs scripts/test-manobrabilidade-3919.mjs
+      - name: Production build
+        run: npm run build
