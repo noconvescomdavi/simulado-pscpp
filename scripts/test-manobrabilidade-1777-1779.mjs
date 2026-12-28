@@ -1,6 +1,7 @@
 import assert from "node:assert/strict";
 import canonicalBank from "../data/questions/manobrabilidade.json";
 import pack from "../data/question-restorations/manobrabilidade-auditoria-man1777-1779.json";
+import pack1780 from "../data/question-restorations/manobrabilidade-auditoria-man1780.json";
 import { applyContentEditorialRestoration } from "../lib/question-restorations.js";
 import { questionMatchesFilters } from "../lib/question-filters.js";
 
@@ -44,6 +45,7 @@ for (const item of pack.questions) {
 }
 for (const item of pack.questions) {
   const served = applyContentEditorialRestoration("manobrabilidade", byId.get(item.id));
-  assert.equal(served.question, item.question);
+  const expectedQuestion = item.id === "MAN-1780" ? pack1780.questions.find(q => q.id === item.id)?.question : item.question;
+  assert.equal(served.question, expectedQuestion, `${item.id}: enunciado servido corresponde ao pack editorial vigente`);
 }
 console.log("MAN-1777–1780: gabaritos, alternativas únicas, fonte primária, taxonomia, filtros runtime, serving e estados canônicos preservados.");
