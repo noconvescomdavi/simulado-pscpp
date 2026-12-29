@@ -9,7 +9,7 @@ assert.ok(original, "MAN-3922 exists in canonical bank");
 const q = applyContentEditorialRestoration("manobrabilidade", original);
 
 const expected = [
-  "pode crescer aproximadamente com a sexta potência da velocidade ou mais.",
+  "torna-se progressivamente mais importante, e a interferência apenas das ondas transversais deixa de determinar corretamente os máximos superiores.",
   "os sistemas de ondas do casco e do bulbo interferem favoravelmente, se o bulbo estiver corretamente posicionado.",
   "a variação das pressões normais do fluido, causada pelas ondas, produz uma força resultante longitudinal sobre o casco.",
   "ação direta das ondas, difração e reflexão pelo casco, movimentos do navio (os seis graus de liberdade), ondas de amortecimento radiadas pelo casco em oscilação e ação do leme.",
@@ -22,7 +22,7 @@ assert.equal(q.options.length, 5);
 assert.deepEqual(q.options.map((x) => x.key), ["A", "B", "C", "D", "E"]);
 assert.equal(new Set(q.options.map((x) => x.text.trim())).size, 5);
 assert.notEqual(q.question, original.question);
-assert.match(q.question, /Fn = 0,45/);
+assert.match(q.question, /Fn = 0,4/);
 assert.match(q.question, /padrão de ondas de Kelvin.*semiângulo/i);
 const expectedSequence = expected.join(" — ");
 const matches = q.options.filter((x) => x.text === expectedSequence);
@@ -38,7 +38,7 @@ assert.equal(q.taxonomy.topic_id, "I-pna-v2-ch5-s4-1-2-resistencia-de-ondas");
 assert.equal(q.source.edition, original.source.edition);
 assert.match(q.source.locator, /§8\.10/);
 assert.match(q.source.locator, /Chapter VIII – Motions in Waves \(Volume III\), §5\.6/);
-for (const locator of ["§4.1", "§4.2", "§4.3", "§5.3", "§8.10", "§5.6"]) {
+for (const locator of ["§4.1", "§4.2", "§4.5", "§5.3", "§8.10", "§5.6"]) {
   assert.ok(q.explanation.includes(locator), `missing locator ${locator}`);
 }
 assert.ok(q.explanation.includes("19°28′"));
