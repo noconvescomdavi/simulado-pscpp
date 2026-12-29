@@ -1,0 +1,32 @@
+name: Manobrabilidade MAN-3921
+on:
+  pull_request:
+    paths:
+      - "data/question-restorations/manobrabilidade-fontes-lote-139.json"
+      - "lib/question-restorations.js"
+      - "data/study/bibliography.js"
+      - "scripts/test-manobrabilidade-3921.mjs"
+      - ".github/workflows/manobrabilidade-3921.yml"
+  push:
+    branches:
+      - audit/manobrabilidade-man3921-larsson-ch7-20261228
+    paths:
+      - "data/question-restorations/manobrabilidade-fontes-lote-139.json"
+      - "lib/question-restorations.js"
+      - "data/study/bibliography.js"
+      - "scripts/test-manobrabilidade-3921.mjs"
+      - ".github/workflows/manobrabilidade-3921.yml"
+jobs:
+  validate:
+    runs-on: ubuntu-latest
+    steps:
+      - uses: actions/checkout@v4
+      - uses: actions/setup-node@v4
+        with:
+          node-version: 20
+          cache: npm
+      - run: npm ci
+      - name: MAN-3921 serving, source, catalog and filters
+        run: node --no-warnings --experimental-loader ./scripts/pscpp-json-loader.mjs scripts/test-manobrabilidade-3921.mjs
+      - name: Production build
+        run: npm run build
