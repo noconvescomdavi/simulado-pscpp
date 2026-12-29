@@ -1,8 +1,10 @@
-name: Manobrabilidade MAN-3921 a MAN-3925
+name: Manobrabilidade MAN-3921 a MAN-3927
 on:
   pull_request:
     paths:
       - "data/question-restorations/manobrabilidade-fontes-lote-139.json"
+      - "data/question-restorations/manobrabilidade-fontes-lote-140.json"
+      - "data/question-restorations/manobrabilidade-fontes-lote-141.json"
       - "lib/question-restorations.js"
       - "data/study/bibliography.js"
       - "scripts/test-manobrabilidade-3921.mjs"
@@ -10,6 +12,7 @@ on:
       - "scripts/test-manobrabilidade-3923.mjs"
       - "scripts/test-manobrabilidade-3924.mjs"
       - "scripts/test-manobrabilidade-3925.mjs"
+      - "scripts/test-manobrabilidade-3927.mjs"
       - ".github/workflows/manobrabilidade-3921.yml"
   push:
     branches:
@@ -43,5 +46,7 @@ jobs:
         run: node --no-warnings --experimental-loader ./scripts/pscpp-json-loader.mjs scripts/test-manobrabilidade-3924.mjs
       - name: MAN-3925 serving, unique answer, IMO source, catalog and filters
         run: node --no-warnings --experimental-loader ./scripts/pscpp-json-loader.mjs scripts/test-manobrabilidade-3925.mjs
+      - name: MAN-3927 serving, unique answer, Bertram source, catalog and filters
+        run: node --no-warnings --experimental-loader ./scripts/pscpp-json-loader.mjs scripts/test-manobrabilidade-3927.mjs
       - name: Production build
         run: npm run build
