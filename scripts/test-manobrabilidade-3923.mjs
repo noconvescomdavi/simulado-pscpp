@@ -20,7 +20,7 @@ assert.equal(q.taxonomy.bibliography_id, "pna-v3");
 assert.equal(q.taxonomy.chapter_id, "pna-v3::ch9-s14");
 assert.equal(q.taxonomy.topic_id, "I-pna-v3-ch9-s14-3-1-forca-no-leme");
 assert.equal(q.topic, "Força no leme");
-assert.equal(q.source.edition, "3. ed., Second Revision, 1988");
+assert.equal(q.source.edition, "3. ed., Second Revision, first printing November 1989");
 assert.match(q.source.locator, /Section 14, §14\.1, pp\.291–292/);
 const work = BIBLIOGRAPHY.manobrabilidade.find((item) => item.key === "pna-v3");
 assert.ok(work?.sections.some((item) => item.key === "ch9-s14" && item.pageStart === 300 && item.pageEnd === 324));
