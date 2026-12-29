@@ -1,7 +1,7 @@
 {
   "audit": {
-    "batch": "Manobrabilidade — revisão individual MAN-3921 a MAN-3923",
-    "audit_id": "PSCPP-MAN-3921-3922-3923",
+    "batch": "Manobrabilidade — revisão individual MAN-3921 a MAN-3924",
+    "audit_id": "PSCPP-MAN-3921-3922-3923-3924",
     "reviewed_on": "2026-12-29",
     "baseline_main_sha": "ed166b3cab90597c527b286c8fe526d873f1260d",
     "canonical_bank_path": "data/questions/manobrabilidade.json",
@@ -55,6 +55,18 @@
           "Chapter IX, Section 14, §14.1, printed pp.291–292 (PDF pp.300–302)"
         ],
         "evidence": "Title page identifies Second Revision, Volume III; copyright page records ©1989 and First Printing, November 1989; §14.1 supports the five force/moment propositions."
+      },
+      {
+        "title": "LARSSON & RAVEN — Ship Resistance and Flow",
+        "edition": "2010",
+        "library_file_id": "file_00000000511c820ea31acd96d6b1771c",
+        "checked_locators": [
+          "Chapter 3 §3.1 p.10",
+          "§§3.2–3.3.1 pp.10–12",
+          "§3.3.2 p.12",
+          "Chapter 3 ends p.13"
+        ],
+        "evidence": "Leitura direta do PDF indexado na Biblioteca: semelhança geométrica, cinemática e dinâmica; Reynolds deve ser igual para efeitos viscosos; Froude deve ser igual para gravidade e ondas de superfície livre; na prática não é possível satisfazer simultaneamente Reynolds, Froude e Weber apenas ajustando velocidade do modelo menor."
       }
     ],
     "records": [
@@ -122,6 +134,23 @@
         "source_evidence": "I verdadeira: circulação e sustentação no modelo ideal bidimensional (§14.1 p.291). II verdadeira: vórtices de raiz e ponta em razão de aspecto finita geram arrasto induzido (§14.1 p.291). III verdadeira: viscosidade, atrito e separação acrescentam resistência (§14.1 pp.291–292). IV falsa: em fluido real a resultante é mais próxima da normal ao plano central do leme (§14.1 p.292). V falsa: o momento de controle depende do componente lateral e do braço longitudinal x_R (§14.1 p.292, Eqs.121a–121b).",
         "edition": "3. ed., Second Revision, first printing November 1989",
         "edition_evidence": "Biblioteca PNA Volume III, title page and copyright page: Copyright © 1989; First Printing, November, 1989."
+      },
+      {
+        "id": "MAN-3924",
+        "answer_before": "E",
+        "answer_after": "E",
+        "prior_served_layer": "canonical",
+        "served_layer_after": "data/question-restorations/manobrabilidade-fontes-lote-139.json",
+        "primary_locator": "Chapter 3, §§3.1–3.3.2, pp.10–13 (páginas impressas; §§3.3.1–3.3.2, pp.11–12).",
+        "related_ids_checked": [
+          "MAN-1708",
+          "MAN-1816",
+          "MAN-1923",
+          "MAN-2030",
+          "MAN-2086"
+        ],
+        "result": "reconstructed-and-source-verified",
+        "source_evidence": "PDF primário lido diretamente na Biblioteca, páginas impressas 10–13. §3.3.1: igualdade de Reynolds para efeitos viscosos e igualdade de Froude para gravidade na superfície livre/ondas. §3.3.2: modelo menor em água não satisfaz simultaneamente requisitos Reynolds, Froude e Weber apenas ajustando velocidade; a prática prioriza Froude e corrige efeitos de Reynolds."
       }
     ],
     "preserved_invariants": [
@@ -136,7 +165,8 @@
       "nenhum dado de usuário ou Neon alterado",
       "nenhuma questão em quarentena reativada",
       "MAN-3922: ID, gabarito C, topic_code, tags e taxonomia preservados",
-      "MAN-3922: banco canônico e estados de atividade preservados"
+      "MAN-3922: banco canônico e estados de atividade preservados",
+      "MAN-3924: ID, gabarito E, taxonomia, topic_code, tags e estado de atividade preservados; apenas conteúdo editorial servido por override."
     ],
     "static_validation": {
       "ids_exact_and_unique": true,
@@ -145,7 +175,7 @@
       "answer_preserved": true,
       "source_locator_present": true
     },
-    "next_lot": "Continuar revisão individual de Manobrabilidade a partir de MAN-3924; não iniciar NAR antes de fechar Manobrabilidade."
+    "next_lot": "Continuar revisão individual de Manobrabilidade a partir de MAN-3925; não iniciar NAR antes de fechar Manobrabilidade."
   },
   "questions": [
     {
@@ -325,6 +355,91 @@
         ],
         "note": "Reformulada para eliminar a composição redundante de cinco tópicos que repetia questões individuais já existentes. O novo foco é forças e momentos hidrodinâmicos do leme, com taxonomia válida de Força no leme.",
         "edition_evidence": "Copyright 1989; first printing November 1989, title/copyright pages 1–2."
+      }
+    },
+    {
+      "id": "MAN-3924",
+      "topic": "Similitude de modelos",
+      "question": "De acordo com “Ship Resistance and Flow”, sobre os requisitos de similitude em ensaios com modelos de navios, analise as afirmativas e assinale a opção correta:\nI) A semelhança geométrica entre modelo e navio elimina a necessidade de considerar efeitos de escala associados à viscosidade.\nII) Em modelos geometricamente semelhantes, menores que o navio e ensaiados em água, não é possível satisfazer simultaneamente, na prática, os requisitos de Reynolds, Froude e Weber apenas ajustando a velocidade.\nIII) O número de Froude é relevante apenas em ensaios de propulsores, não sendo necessário para reproduzir ondas de superfície livre.\nIV) A igualdade do número de Reynolds entre modelo e navio é necessária para reproduzir corretamente os efeitos da viscosidade.\nV) A igualdade do número de Froude entre modelo e navio é necessária para reproduzir corretamente o efeito da gravidade sobre a superfície livre e as ondas.",
+      "options": [
+        {
+          "key": "A",
+          "text": "Apenas as afirmativas I, II e IV são verdadeiras."
+        },
+        {
+          "key": "B",
+          "text": "Apenas as afirmativas I, III e V são verdadeiras."
+        },
+        {
+          "key": "C",
+          "text": "Apenas as afirmativas II, III e IV são verdadeiras."
+        },
+        {
+          "key": "D",
+          "text": "Apenas as afirmativas I, II e III são verdadeiras."
+        },
+        {
+          "key": "E",
+          "text": "Apenas as afirmativas II, IV e V são verdadeiras."
+        }
+      ],
+      "correct_answer": "E",
+      "explanation": "Sequência F–V–F–V–V; alternativa E. I é falsa: a semelhança geométrica, por si só, não elimina os efeitos de escala viscosos; o texto distingue semelhança geométrica, cinemática e dinâmica (§§3.1–3.3.1, pp.10–12). II é verdadeira: o modelo é menor e, em água, não se consegue satisfazer simultaneamente os requisitos de Reynolds, Froude e Weber apenas ajustando a velocidade (§3.3.2, p.12). III é falsa: o número de Froude deve ser igual entre as escalas para reproduzir o efeito da gravidade na superfície livre e obter ondas corretamente escaladas (§3.3.1, pp.11–12). IV é verdadeira: Reynolds deve ser igual para reproduzir corretamente os efeitos da viscosidade (§3.3.1, p.11). V é verdadeira: Froude deve ser igual para reproduzir o efeito da gravidade sobre a superfície livre e as ondas (§3.3.1, pp.11–12).",
+      "taxonomy": {
+        "subject_id": "I",
+        "subject_slug": "manobrabilidade",
+        "bibliography_id": "larsson-resistance",
+        "chapter_id": "larsson-resistance::ch3",
+        "topic_id": "I-larsson-resistance-ch3-1-6-similitude-de-modelos",
+        "subtopic_id": null
+      },
+      "tracking": {
+        "subject_slug": "manobrabilidade",
+        "work": {
+          "id": "larsson-resistance",
+          "title": "LARSSON & RAVEN — Ship Resistance and Flow",
+          "author": "LARSSON, Lars; RAVEN, Hoyte C."
+        },
+        "chapter": {
+          "id": "larsson-resistance::ch3",
+          "number": "ch3",
+          "title": "Chapter 3",
+          "label": "Chapter 3"
+        },
+        "section": "Chapter 3, §§3.1–3.3.2, pp.10–13 (páginas impressas).",
+        "module": "1. Resistência do navio e métodos de obtenção",
+        "topic": {
+          "id": "I-larsson-resistance-ch3-1-6-similitude-de-modelos",
+          "title": "Similitude de modelos"
+        }
+      },
+      "source": {
+        "author": "LARSSON, Lars; RAVEN, Hoyte C.",
+        "title": "Ship Resistance and Flow",
+        "edition": "2010",
+        "locator": "Chapter 3, §§3.1–3.3.2, pp.10–13 (páginas impressas; §§3.3.1–3.3.2, pp.11–12)."
+      },
+      "provenance": {
+        "method": "individual-source-audit",
+        "derived_from_question_ids": [
+          "MAN-1708",
+          "MAN-1816",
+          "MAN-1923",
+          "MAN-2030",
+          "MAN-2086"
+        ],
+        "benchmark": "PSCPP/DPC 2006, 2008, 2011, 2012 e 2023",
+        "audit_id": "PSCPP-MAN-3924",
+        "reviewed_on": "2026-12-29",
+        "source_file_id": "file_00000000511c820ea31acd96d6b1771c",
+        "related_question_ids_checked": [
+          "MAN-1708",
+          "MAN-1816",
+          "MAN-1923",
+          "MAN-2030",
+          "MAN-2086"
+        ],
+        "note": "Reconstruída após cotejo direto do PDF primário de Larsson & Raven, páginas impressas 10–13. II e V tratam de requisitos distintos: incompatibilidade prática conjunta dos parâmetros e condição específica de similitude de ondas."
       }
     }
   ]
