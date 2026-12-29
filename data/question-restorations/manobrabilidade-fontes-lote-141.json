@@ -1,0 +1,162 @@
+{
+  "audit": {
+    "batch": "Manobrabilidade — revisão individual MAN-3927",
+    "audit_id": "PSCPP-MAN-3927",
+    "reviewed_on": "2026-12-29",
+    "baseline_main_sha": "ed166b3cab90597c527b286c8fe526d873f1260d",
+    "canonical_bank_path": "data/questions/manobrabilidade.json",
+    "canonical_bank_blob_sha": "7d91a960b5901e1595e723d0382ddd3693616a62",
+    "source_files": [
+      {
+        "title": "BERTRAM — Practical Ship Hydrodynamics",
+        "edition": "Second edition, 2012",
+        "library_file_id": "libfile_4d874eed7f908191a16ff90b27817e70",
+        "file_name": "PracticalShipHydrodynamics.pdf",
+        "checked_locators": [
+          "Chapter 6 §6.1, printed pp.241–242 (PDF pp.242–243)",
+          "Chapter 6 §6.4.1, printed pp.270–274 (PDF pp.271–275)",
+          "Chapter 6 §6.4.3, printed pp.282–284 (PDF pp.283–285)",
+          "Chapter 6 §6.4.4, printed p.284 (PDF p.285)",
+          "Chapter 6 §6.4.7, printed p.295 (PDF p.296)"
+        ],
+        "evidence": "PDF primário lido diretamente na Biblioteca. Folha de rosto e copyright: segunda edição, 2012 (PDF pp.1–2). §6.1 define manobrabilidade incluindo course keeping, course changing, track keeping e speed changing e afirma que a dificuldade central é determinar forças do fluido sobre casco, propulsor e leme. §6.4.3 compara lemes semi-balanceados e spade e descreve rudder propellers como dispositivos ativos de empuxo direcionável; §6.4.4 quantifica forças típicas no jato do propulsor; §6.4.7 declara que não há regulamentos para rating da área do leme e apresenta recomendações proporcionais à área lateral submersa."
+      }
+    ],
+    "related_records": {
+      "MAN-200": "Definição de capacidade de giro sustentado; verificada para evitar repetir a pergunta de qualidades de manobra.",
+      "MAN-140": "Leme flap; não reutilizado na nova proposição II.",
+      "MAN-155": "Leme Schilling; não reutilizado na nova proposição III.",
+      "MAN-325": "Leme a baixa velocidade; proposição IV substituída por comparação quantitativa específica do jato do propulsor.",
+      "MAN-141": "Leme balanceado; proposição V substituída por dimensionamento da área do leme."
+    },
+    "records": [
+      {
+        "id": "MAN-3927",
+        "answer_before": "C",
+        "answer_after": "C",
+        "result": "reconstructed-and-source-verified",
+        "primary_locator": "Chapter 6 §§6.1, 6.4.3, 6.4.4 and §6.4.7; printed pp.241–242, 283–285 and 295.",
+        "sequence": "F–V–V–V–F",
+        "source_evidence": "I falsa (§6.1): manobrabilidade inclui curso, trajetória e velocidade. II verdadeira (§6.4.3): leme semi-balanceado fornece aproximadamente metade da força transversal de spade de mesma área em curva sustentada. III verdadeira (§6.4.3): rudder propellers são dispositivos ativos de empuxo direcionável, úteis em baixa velocidade. IV verdadeira (§6.4.4): forças no leme no jato do propulsor são tipicamente mais que o dobro em avanço permanente. V falsa (§6.4.7): não há regulamentos para rating da área; recomendações usam área lateral submersa L×T e relação geométrica, não potência do motor.",
+        "defects_corrected": [
+          "Proposição I negava componentes de manobrabilidade explicitamente listados na fonte.",
+          "Proposições II e III tinham sobreposição e misturavam tipos distintos de leme/dispositivo.",
+          "Proposição V era fragmentária e não permitia julgamento verdadeiro/falso."
+        ],
+        "related_ids_checked": [
+          "MAN-200",
+          "MAN-140",
+          "MAN-155",
+          "MAN-325",
+          "MAN-141"
+        ]
+      }
+    ],
+    "preserved_invariants": [
+      "ID MAN-3927 preservado",
+      "gabarito C preservado",
+      "alternativas A–E preservadas",
+      "taxonomy, tracking, topic_code, tags e estado de atividade preservados",
+      "banco canônico não alterado",
+      "nenhum registro de usuário ou histórico de aluno alterado",
+      "nenhuma questão em quarentena reativada",
+      "banco separado do Simulado PSCPP não alterado",
+      "Neon não utilizado"
+    ],
+    "next_lot": "Permanecer em Manobrabilidade; reconciliar MAN-3927 no serving e seguir a sequência de IDs do banco. Não iniciar NAR até concluir o banco."
+  },
+  "questions": [
+    {
+      "id": "MAN-3927",
+      "subject": "Manobrabilidade do Navio",
+      "module": "4. Controlabilidade e padrões de manobrabilidade",
+      "topic_code": "PSCPP.V8.VF5.00002",
+      "topic": "Qualidades de manobra",
+      "difficulty": "Difícil",
+      "style": "Sequência V/F (5 itens)",
+      "question_type": "Sequência V/F (5 itens)",
+      "question": "Com base em Bertram, Practical Ship Hydrodynamics, 2ª edição (2012), Chapter 6, analise as afirmativas e assinale a sequência correta:\nI) A manobrabilidade do navio limita-se à direção de seu eixo longitudinal, não abrangendo a manutenção da trajetória nem a alteração da velocidade.\nII) Em curvas de giro sustentadas, um leme semi-balanceado produz aproximadamente metade da força transversal de um leme spade de mesma área, incluindo a área do horn.\nIII) Propulsores de leme (rudder propellers) são dispositivos ativos com empuxo direcionável e podem melhorar as qualidades de manobra especialmente em baixas velocidades.\nIV) Em avanço permanente, as forças no leme situado no jato do propulsor são tipicamente mais que o dobro das forças em um leme fora desse jato.\nV) Bertram afirma que existem regulamentos universais obrigatórios para dimensionar a área do leme e que essa área é determinada exclusivamente pela potência do motor.",
+      "options": [
+        {
+          "key": "A",
+          "text": "( V ) ( V ) ( F ) ( V ) ( F )"
+        },
+        {
+          "key": "B",
+          "text": "( V ) ( F ) ( V ) ( F ) ( V )"
+        },
+        {
+          "key": "C",
+          "text": "( F ) ( V ) ( V ) ( V ) ( F )"
+        },
+        {
+          "key": "D",
+          "text": "( V ) ( V ) ( V ) ( F ) ( F )"
+        },
+        {
+          "key": "E",
+          "text": "( F ) ( V ) ( F ) ( V ) ( V )"
+        }
+      ],
+      "correct_answer": "C",
+      "explanation": "Sequência F–V–V–V–F; alternativa C. I é falsa: a definição de manobrabilidade inclui manter rumo, alterar rumo, manter trajetória e alterar velocidade (§6.1, pp. impressas 241–242). II é verdadeira: em curvas de giro sustentadas, o leme semi-balanceado produz aproximadamente metade da força transversal de um leme spade de mesma área, contando a área do horn; Bertram explica a redução pela abertura da folga e pelo ângulo de ataque desfavorável do horn (§6.4.3, pp. impressas 283–284). III é verdadeira: rudder propellers são propulsores azimutais, em duto ou livres, que fornecem empuxo direcionável e melhoram a manobrabilidade especialmente em baixa velocidade (§6.4.3, p. impressa 284). IV é verdadeira: em avanço permanente, as forças no leme no jato do propulsor são tipicamente mais que o dobro das de um leme fora do jato (§6.4.4, p. impressa 284). V é falsa: a seção de projeto afirma expressamente que não há regulamentos para a classificação da área do leme; recomendações a expressam como percentual da área lateral submersa L×T, com relação geométrica que inclui B/L, não potência do motor (§6.4.7, p. impressa 295).",
+      "taxonomy": {
+        "subject_id": "I",
+        "subject_slug": "manobrabilidade",
+        "bibliography_id": "bertram",
+        "chapter_id": "bertram::ch6",
+        "topic_id": "I-bertram-ch6-8-1-1-qualidades-de-manobra",
+        "subtopic_id": null
+      },
+      "tracking": {
+        "subject_slug": "manobrabilidade",
+        "work": {
+          "id": "bertram",
+          "title": "BERTRAM — Practical Ship Hydrodynamics, 2ª ed.",
+          "author": "BERTRAM, Volker"
+        },
+        "chapter": {
+          "id": "bertram::ch6",
+          "number": "ch6",
+          "title": "Chapter 6 – Ship manoeuvering",
+          "label": "Chapter 6 – Ship manoeuvering"
+        },
+        "section": "Chapter 6 §§6.1, 6.4.3, 6.4.4 and 6.4.7",
+        "module": "4. Controlabilidade e padrões de manobrabilidade",
+        "topic": {
+          "id": "I-bertram-ch6-8-1-1-qualidades-de-manobra",
+          "title": "Qualidades de manobra"
+        }
+      },
+      "source": {
+        "author": "BERTRAM, Volker",
+        "title": "Practical Ship Hydrodynamics",
+        "edition": "2nd ed., 2012",
+        "locator": "Chapter 6 §§6.1, §§6.4.3–6.4.4 and §6.4.7; printed pp. 241–242, 283–285 and 295 (PDF pp. 242–243, 284–286 and 296)."
+      },
+      "tags": [
+        "controlabilidade",
+        "manobrabilidade",
+        "bertram",
+        "bertram::ch6",
+        "qualidades-de-manobra",
+        "pscpp-cleanup-v8",
+        "cleanup-vf-5"
+      ],
+      "provenance": {
+        "method": "individual-source-audit",
+        "audit_id": "PSCPP-MAN-3927",
+        "reviewed_on": "2026-12-29",
+        "source_url": "https://drive.google.com/file/d/1SIEdgocYhzy10UXMEoyTz2afcsRg3AdM/view",
+        "related_question_ids_checked": [
+          "MAN-200",
+          "MAN-140",
+          "MAN-155",
+          "MAN-325",
+          "MAN-141"
+        ],
+        "note": "Reescrita após leitura direta do PDF primário. Distingue a definição abrangente de manobrabilidade, a força comparativa de lemes semi-balanceados, os propulsores de leme ativos, a interação leme–propulsor e os critérios de dimensionamento. A proposição V fragmentária foi substituída por afirmação verificável. Gabarito C preservado."
+      }
+    }
+  ]
+}

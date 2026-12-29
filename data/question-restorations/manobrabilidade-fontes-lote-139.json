@@ -1,0 +1,446 @@
+{
+  "audit": {
+    "batch": "Manobrabilidade — revisão individual MAN-3921 a MAN-3924",
+    "audit_id": "PSCPP-MAN-3921-3922-3923-3924",
+    "reviewed_on": "2026-12-29",
+    "baseline_main_sha": "ed166b3cab90597c527b286c8fe526d873f1260d",
+    "canonical_bank_path": "data/questions/manobrabilidade.json",
+    "canonical_bank_blob_sha": "7d91a960b5901e1595e723d0382ddd3693616a62",
+    "source_files": [
+      {
+        "title": "LARSSON & RAVEN — Ship Resistance and Flow",
+        "edition": "2010",
+        "drive_file_id": "13HdSKrNRXnV7T2tuKRleVVt7VTYmY7iZ",
+        "checked_locators": [
+          "Chapter 7 §7.1 p.78",
+          "§§7.1.1–7.1.2 pp.78–79",
+          "§7.2 p.82",
+          "§7.3 p.91",
+          "§7.3.1 pp.91–92"
+        ],
+        "url": "https://drive.google.com/file/d/13HdSKrNRXnV7T2tuKRleVVt7VTYmY7iZ/view",
+        "evidence": "§7.1 relaciona resistência induzida à sustentação em escoamento assimétrico; §§7.1.1–7.1.2 tratam sustentação e vórtices; §7.2 descreve resistência viscosa de apêndices; §7.3 trata resistência do ar; §7.3.1 distingue vento verdadeiro de vento aparente e define o caso de ar parado."
+      },
+      {
+        "title": "LEWIS — Principles of Naval Architecture, Volume II",
+        "edition": "3rd ed., Second Revision, 1988",
+        "library_file_id": "libfile_016a134222c08191acaaf65643ed7673",
+        "checked_locators": [
+          "Chapter V §4.1 p.15",
+          "Chapter V §4.2 pp.15–16",
+          "Chapter V §5.3 p.34",
+          "Chapter V §8.10 pp.79–80",
+          "Chapter V §4.5 p.24"
+        ],
+        "evidence": "§4.1 define a resistência de ondas como força longitudinal resultante das pressões normais alteradas pelas ondas; §4.2 descreve o padrão de Kelvin e o ângulo de 19°28′; §4.5 trata da contribuição das ondas divergentes acima de Fn 0,4 e da interferência com as transversais; §5.3 descreve resistência adicional em ondas por difração e movimentos; §8.10 descreve a redução de resistência por interferência favorável entre sistemas de onda do casco e do bulbo.",
+        "library_ref": "turn63file8"
+      },
+      {
+        "title": "LEWIS — Principles of Naval Architecture, Volume III",
+        "edition": "3rd ed., Second Revision, 1988",
+        "library_file_id": "libfile_a1e618858e888191ad2c56aa36d4ad01",
+        "checked_locators": [
+          "Chapter VIII §5.6 pp.118–120"
+        ],
+        "evidence": "§5.6 descreve resistência adicional por ação direta do vento e das ondas, efeitos indiretos dos seis movimentos, ação do leme e ondas de amortecimento radiadas pelo casco oscilante.",
+        "library_ref": "turn67file0"
+      },
+      {
+        "title": "LEWIS — Principles of Naval Architecture, Volume III",
+        "edition": "3. ed., Second Revision, first printing November 1989",
+        "library_file_id": "libfile_a1e618858e888191ad2c56aa36d4ad01",
+        "checked_locators": [
+          "Title page (PDF p.1)",
+          "Copyright/first printing (PDF p.2)",
+          "Chapter IX, Section 14, §14.1, printed pp.291–292 (PDF pp.300–302)"
+        ],
+        "evidence": "Title page identifies Second Revision, Volume III; copyright page records ©1989 and First Printing, November 1989; §14.1 supports the five force/moment propositions."
+      },
+      {
+        "title": "LARSSON & RAVEN — Ship Resistance and Flow",
+        "edition": "2010",
+        "library_file_id": "file_00000000511c820ea31acd96d6b1771c",
+        "checked_locators": [
+          "Chapter 3 §3.1 p.10",
+          "§§3.2–3.3.1 pp.10–12",
+          "§3.3.2 p.12",
+          "Chapter 3 ends p.13"
+        ],
+        "evidence": "Leitura direta do PDF indexado na Biblioteca: semelhança geométrica, cinemática e dinâmica; Reynolds deve ser igual para efeitos viscosos; Froude deve ser igual para gravidade e ondas de superfície livre; na prática não é possível satisfazer simultaneamente Reynolds, Froude e Weber apenas ajustando velocidade do modelo menor."
+      }
+    ],
+    "records": [
+      {
+        "id": "MAN-3921",
+        "answer_before": "B",
+        "answer_after": "B",
+        "prior_served_layer": "canonical",
+        "served_layer_after": "data/question-restorations/manobrabilidade-fontes-lote-139.json",
+        "primary_locator": "Chapter 7, §§7.1–7.3.1, pp. 78–92 (páginas impressas).",
+        "related_ids_checked": [
+          "MAN-053",
+          "MAN-309",
+          "MAN-362",
+          "MAN-415",
+          "MAN-468",
+          "MAN-574",
+          "MAN-627",
+          "MAN-680",
+          "MAN-3687",
+          "MAN-3688",
+          "MAN-3690",
+          "MAN-3693",
+          "MAN-3696",
+          "MAN-3787"
+        ],
+        "result": "reviewed-and-editorially-corrected",
+        "source_evidence": "I verdadeira: apêndices imersos acrescentam resistência (§7.2). II falsa: vento verdadeiro é o vento meteorológico que existiria sem o navio, não ângulo de abatimento (§7.3.1). III verdadeira: abatimento gera escoamento assimétrico e sustentação/resistência induzida (§§7.1–7.1.2). IV falsa: sustentação hidrodinâmica/resistência induzida e resistência viscosa de apêndices são componentes distintos (§§7.1 e 7.2). V verdadeira: o movimento do navio através de ar parado gera arrasto na parte emersa (§7.3)."
+      },
+      {
+        "id": "MAN-3922",
+        "answer_before": "C",
+        "answer_after": "C",
+        "prior_served_layer": "canonical",
+        "served_layer_after": "data/question-restorations/manobrabilidade-fontes-lote-139.json",
+        "primary_locator": "Chapter V – Resistance (Volume II), §§4.1–4.2, §4.5, §5.3 e §8.10 (páginas impressas 15–16, 24, 34 e 79–80); referência complementar para o item IV: Chapter VIII – Motions in Waves (Volume III), §5.6 (páginas impressas 118–120).",
+        "related_ids_checked": [
+          "MAN-019",
+          "MAN-034",
+          "MAN-033",
+          "MAN-727",
+          "MAN-780",
+          "MAN-939",
+          "MAN-568",
+          "MAN-833"
+        ],
+        "result": "reviewed-and-editorially-corrected",
+        "source_evidence": "I revisada para a contribuição crescente das ondas divergentes acima de Fn 0,4 e sua influência nos máximos de resistência (§4.5 p.24), distinta da formulação genérica de MAN-034. II usa interferência favorável entre sistemas de onda do casco e do bulbo corretamente posicionado (§8.10 pp.79–80). III trata a força longitudinal resultante da distribuição de pressões normais alterada pelas ondas (§4.1 p.15), distinta da formulação energética de MAN-019. IV usa mecanismos sustentados por PNA II §5.3 p.34 e PNA III §5.6 pp.118–120. V usa o semiângulo do padrão de Kelvin de 19°28′ (§4.2 pp.15–16), em vez da definição genérica de ondas divergentes repetida em itens relacionados."
+      },
+      {
+        "id": "MAN-3923",
+        "answer_before": "D",
+        "answer_after": "D",
+        "prior_served_layer": "canonical",
+        "served_layer_after": "data/question-restorations/manobrabilidade-fontes-lote-139.json",
+        "primary_locator": "Chapter IX, Section 14, §14.1, pp.291–292 (páginas impressas; PDF pp.300–302).",
+        "related_ids_checked": [
+          "MAN-131",
+          "MAN-138",
+          "MAN-321",
+          "MAN-483",
+          "MAN-1022"
+        ],
+        "result": "reconstructed-and-source-verified",
+        "source_evidence": "I verdadeira: circulação e sustentação no modelo ideal bidimensional (§14.1 p.291). II verdadeira: vórtices de raiz e ponta em razão de aspecto finita geram arrasto induzido (§14.1 p.291). III verdadeira: viscosidade, atrito e separação acrescentam resistência (§14.1 pp.291–292). IV falsa: em fluido real a resultante é mais próxima da normal ao plano central do leme (§14.1 p.292). V falsa: o momento de controle depende do componente lateral e do braço longitudinal x_R (§14.1 p.292, Eqs.121a–121b).",
+        "edition": "3. ed., Second Revision, first printing November 1989",
+        "edition_evidence": "Biblioteca PNA Volume III, title page and copyright page: Copyright © 1989; First Printing, November, 1989."
+      },
+      {
+        "id": "MAN-3924",
+        "answer_before": "E",
+        "answer_after": "E",
+        "prior_served_layer": "canonical",
+        "served_layer_after": "data/question-restorations/manobrabilidade-fontes-lote-139.json",
+        "primary_locator": "Chapter 3, §§3.1–3.3.2, pp.10–13 (páginas impressas; §§3.3.1–3.3.2, pp.11–12).",
+        "related_ids_checked": [
+          "MAN-1708",
+          "MAN-1816",
+          "MAN-1923",
+          "MAN-2030",
+          "MAN-2086"
+        ],
+        "result": "reconstructed-and-source-verified",
+        "source_evidence": "PDF primário lido diretamente na Biblioteca, páginas impressas 10–13. §3.3.1: igualdade de Reynolds para efeitos viscosos e igualdade de Froude para gravidade na superfície livre/ondas. §3.3.2: modelo menor em água não satisfaz simultaneamente requisitos Reynolds, Froude e Weber apenas ajustando velocidade; a prática prioriza Froude e corrige efeitos de Reynolds."
+      }
+    ],
+    "preserved_invariants": [
+      "ID MAN-3921 preservado",
+      "gabarito B preservado",
+      "cinco alternativas A–E e seus textos preservados",
+      "topic_code e tags preservados",
+      "bibliography_id e chapter_id preservados",
+      "histórico do aluno compatível",
+      "banco canônico não alterado",
+      "banco separado do Simulado PSCPP não alterado",
+      "nenhum dado de usuário ou Neon alterado",
+      "nenhuma questão em quarentena reativada",
+      "MAN-3922: ID, gabarito C, topic_code, tags e taxonomia preservados",
+      "MAN-3922: banco canônico e estados de atividade preservados",
+      "MAN-3924: ID, gabarito E, taxonomia, topic_code, tags e estado de atividade preservados; apenas conteúdo editorial servido por override."
+    ],
+    "static_validation": {
+      "ids_exact_and_unique": true,
+      "options_a_to_e_unique_texts": true,
+      "answer_exists": true,
+      "answer_preserved": true,
+      "source_locator_present": true
+    },
+    "next_lot": "Continuar revisão individual de Manobrabilidade a partir de MAN-3925; não iniciar NAR antes de fechar Manobrabilidade."
+  },
+  "questions": [
+    {
+      "id": "MAN-3921",
+      "topic": "Resistência hidrodinâmica e aerodinâmica",
+      "taxonomy": {
+        "subject_id": "I",
+        "subject_slug": "manobrabilidade",
+        "bibliography_id": "larsson-resistance",
+        "chapter_id": "larsson-resistance::ch7",
+        "topic_id": "I-larsson-resistance-ch7-resistencia-hidrodinamica-aerodinamica",
+        "subtopic_id": null
+      },
+      "tracking": {
+        "subject_slug": "manobrabilidade",
+        "work": {
+          "id": "larsson-resistance",
+          "title": "LARSSON & RAVEN — Ship Resistance and Flow",
+          "author": "LARSSON, Lars; RAVEN, Hoyte C."
+        },
+        "chapter": {
+          "id": "larsson-resistance::ch7",
+          "number": "ch7",
+          "title": "Chapter 7",
+          "label": "Chapter 7"
+        },
+        "section": "Chapter 7, §§7.1–7.3.1, pp. 78–92",
+        "module": "1. Resistência do navio e métodos de obtenção",
+        "topic": {
+          "id": "I-larsson-resistance-ch7-resistencia-hidrodinamica-aerodinamica",
+          "title": "Resistência hidrodinâmica e aerodinâmica"
+        }
+      },
+      "source": {
+        "author": "LARSSON, Lars; RAVEN, Hoyte C.",
+        "title": "Ship Resistance and Flow",
+        "edition": "2010",
+        "locator": "Chapter 7, §§7.1–7.3.1, pp. 78–92 (páginas impressas)."
+      },
+      "explanation": "A sequência é V–F–V–F–V (alternativa B). I é verdadeira: apêndices imersos acrescentam resistência ao casco nu e alteram o escoamento local (§7.2, p.82). II é falsa: vento verdadeiro é o vento meteorológico que existiria independentemente do movimento do navio; ângulo de abatimento descreve escoamento lateral relativo (§7.3.1, pp.91–92). III é verdadeira: abatimento não nulo produz escoamento assimétrico, sustentação hidrodinâmica e resistência induzida (§§7.1–7.1.2, pp.78–79). IV é falsa: sustentação/resistência induzida não é equivalente à resistência viscosa de apêndices, que inclui atrito e perdas de pressão (§§7.1 e 7.2). V é verdadeira: mesmo com vento verdadeiro nulo, o navio em movimento atravessa o ar e sofre arrasto na parte emersa (§7.3, p.91)."
+    },
+    {
+      "id": "MAN-3922",
+      "question": "Com base em “Principles of Naval Architecture, Volume II”, complete corretamente as lacunas e assinale a opção que apresenta a sequência adequada:\n(I) Acima de Fn = 0,4, a contribuição das ondas divergentes para a resistência de ondas: = ______\n(II) O uso de um bulbo de proa pode reduzir a resistência de ondas quando: = ______\n(III) A resistência de ondas, como força longitudinal resultante sobre o casco, decorre de: = ______\n(IV) A resistência adicional em ondas do mar resulta, entre outros mecanismos, de: = ______\n(V) No padrão de ondas de Kelvin, o semiângulo entre os limites externos do leque e a trajetória do navio, em águas profundas, é aproximadamente: = ______",
+      "options": [
+        {
+          "key": "A",
+          "text": "a variação das pressões normais do fluido, causada pelas ondas, produz uma força resultante longitudinal sobre o casco. — os sistemas de ondas do casco e do bulbo interferem favoravelmente, se o bulbo estiver corretamente posicionado. — torna-se progressivamente mais importante, e a interferência apenas das ondas transversais deixa de determinar corretamente os máximos superiores. — ação direta das ondas, difração e reflexão pelo casco, movimentos do navio (os seis graus de liberdade), ondas de amortecimento radiadas pelo casco em oscilação e ação do leme. — 19°28′"
+        },
+        {
+          "key": "B",
+          "text": "os sistemas de ondas do casco e do bulbo interferem favoravelmente, se o bulbo estiver corretamente posicionado. — torna-se progressivamente mais importante, e a interferência apenas das ondas transversais deixa de determinar corretamente os máximos superiores. — a variação das pressões normais do fluido, causada pelas ondas, produz uma força resultante longitudinal sobre o casco. — 19°28′ — ação direta das ondas, difração e reflexão pelo casco, movimentos do navio (os seis graus de liberdade), ondas de amortecimento radiadas pelo casco em oscilação e ação do leme."
+        },
+        {
+          "key": "C",
+          "text": "torna-se progressivamente mais importante, e a interferência apenas das ondas transversais deixa de determinar corretamente os máximos superiores. — os sistemas de ondas do casco e do bulbo interferem favoravelmente, se o bulbo estiver corretamente posicionado. — a variação das pressões normais do fluido, causada pelas ondas, produz uma força resultante longitudinal sobre o casco. — ação direta das ondas, difração e reflexão pelo casco, movimentos do navio (os seis graus de liberdade), ondas de amortecimento radiadas pelo casco em oscilação e ação do leme. — 19°28′"
+        },
+        {
+          "key": "D",
+          "text": "ação direta das ondas, difração e reflexão pelo casco, movimentos do navio (os seis graus de liberdade), ondas de amortecimento radiadas pelo casco em oscilação e ação do leme. — a variação das pressões normais do fluido, causada pelas ondas, produz uma força resultante longitudinal sobre o casco. — os sistemas de ondas do casco e do bulbo interferem favoravelmente, se o bulbo estiver corretamente posicionado. — torna-se progressivamente mais importante, e a interferência apenas das ondas transversais deixa de determinar corretamente os máximos superiores. — 19°28′"
+        },
+        {
+          "key": "E",
+          "text": "19°28′ — ação direta das ondas, difração e reflexão pelo casco, movimentos do navio (os seis graus de liberdade), ondas de amortecimento radiadas pelo casco em oscilação e ação do leme. — a variação das pressões normais do fluido, causada pelas ondas, produz uma força resultante longitudinal sobre o casco. — os sistemas de ondas do casco e do bulbo interferem favoravelmente, se o bulbo estiver corretamente posicionado. — torna-se progressivamente mais importante, e a interferência apenas das ondas transversais deixa de determinar corretamente os máximos superiores."
+        }
+      ],
+      "correct_answer": "C",
+      "taxonomy": {
+        "subject_id": "I",
+        "subject_slug": "manobrabilidade",
+        "bibliography_id": "pna-v2",
+        "chapter_id": "pna-v2::ch5-s4",
+        "topic_id": "I-pna-v2-ch5-s4-1-2-resistencia-de-ondas",
+        "subtopic_id": null
+      },
+      "tracking": {
+        "subject_slug": "manobrabilidade",
+        "work": {
+          "id": "pna-v2",
+          "title": "LEWIS — Principles of Naval Architecture, Volume II",
+          "author": "LEWIS, Edward V. (ed.)"
+        },
+        "chapter": {
+          "id": "pna-v2::ch5-s4",
+          "number": "ch5-s4",
+          "title": "Chapter V – Resistance (seções citadas no localizador)",
+          "label": "Chapter V – Resistance (seções citadas no localizador)"
+        },
+        "section": "Chapter V – Resistance (Volume II), §§4.1–4.2, §4.5, §5.3 e §8.10 (páginas impressas 15–16, 24, 34 e 79–80); referência complementar para o item IV: Chapter VIII – Motions in Waves (Volume III), §5.6 (páginas impressas 118–120).",
+        "module": "1. Resistência do navio e métodos de obtenção",
+        "topic": {
+          "id": "I-pna-v2-ch5-s4-1-2-resistencia-de-ondas",
+          "title": "Resistência de ondas"
+        }
+      },
+      "source": {
+        "author": "LEWIS, Edward V. (ed.)",
+        "title": "Principles of Naval Architecture, Volume II",
+        "edition": "3. ed., 1988-1989",
+        "locator": "Chapter V – Resistance (Volume II), §§4.1–4.2, §4.5, §5.3 e §8.10 (páginas impressas 15–16, 24, 34 e 79–80); referência complementar para o item IV: Chapter VIII – Motions in Waves (Volume III), §5.6 (páginas impressas 118–120)."
+      },
+      "explanation": "Sequência correta: C. (I) Acima de Fn 0,4, a contribuição das ondas divergentes torna-se cada vez mais importante, e a interferência apenas das ondas transversais não determina corretamente os máximos superiores (PNA Vol. II, Chapter V, §4.5, p.24). (II) Um bulbo corretamente posicionado reduz a resistência quando o sistema de ondas do bulbo interfere favoravelmente com o sistema do casco (PNA Vol. II, Chapter V, §8.10, pp.79–80). (III) A resistência de ondas é a força longitudinal resultante da distribuição de pressões normais sobre o casco alterada pelas ondas (PNA Vol. II, Chapter V, §4.1, p.15). (IV) A resistência adicional em ondas inclui ação direta do vento e das ondas, difração/reflexão, efeitos dos movimentos do navio, ondas de amortecimento radiadas pelo casco oscilante e ação do leme (PNA Vol. II, Chapter V, §5.3, p.34; PNA Vol. III, Chapter VIII, §5.6, pp.118–120). (V) O semiângulo do padrão de Kelvin é aproximadamente 19°28′ em relação à trajetória (PNA Vol. II, Chapter V, §4.2, pp.15–16)."
+    },
+    {
+      "id": "MAN-3923",
+      "topic": "Força no leme",
+      "question": "Com base no §14.1 de “Principles of Naval Architecture, Volume III”, sobre as forças e os momentos hidrodinâmicos que atuam em um leme, analise as afirmativas e assinale a opção correta:\nI) No modelo ideal bidimensional, não viscoso e com ângulo de ataque, a circulação induzida em torno do leme produz força de sustentação.\nII) Em um leme de razão de aspecto finita, os vórtices associados às regiões de raiz e ponta induzem velocidades que contribuem para o arrasto induzido.\nIII) Em fluido real, atrito e separação da camada-limite acrescentam componentes de resistência ao sistema de forças do leme.\nIV) Em fluido real, a força hidrodinâmica resultante atua necessariamente normal à direção do escoamento livre, como no modelo ideal bidimensional.\nV) O momento de controle do leme em torno do eixo vertical do navio independe da posição longitudinal do leme em relação à origem adotada.",
+      "options": [
+        {
+          "key": "A",
+          "text": "Apenas as afirmativas I, II e IV são verdadeiras."
+        },
+        {
+          "key": "B",
+          "text": "Apenas as afirmativas I, III e V são verdadeiras."
+        },
+        {
+          "key": "C",
+          "text": "Apenas as afirmativas II, III e IV são verdadeiras."
+        },
+        {
+          "key": "D",
+          "text": "Apenas as afirmativas I, II e III são verdadeiras."
+        },
+        {
+          "key": "E",
+          "text": "Apenas as afirmativas II, IV e V são verdadeiras."
+        }
+      ],
+      "correct_answer": "D",
+      "explanation": "Sequência V–V–V–F–F; alternativa D. I é verdadeira: no modelo ideal bidimensional, a combinação de velocidade de avanço e ângulo de ataque induz circulação e sustentação (§14.1, p.291). II é verdadeira: a razão de aspecto finita permite vórtices na raiz e na ponta; as velocidades induzidas acrescentam arrasto induzido (§14.1, p.291). III é verdadeira: em fluido viscoso, atrito superficial e separação da camada-limite acrescentam forças de resistência, incluindo arrasto de forma (§14.1, pp.291–292). IV é falsa: em fluido real, a resultante é descrita como mais próxima da normal ao plano central do leme, não necessariamente normal ao escoamento livre (§14.1, p.292). V é falsa: o componente lateral do leme e o momento de controle dependem da posição do centro de pressão e do braço longitudinal x_R em relação à origem do navio; a expressão de Y_rudder inclui esse braço (§14.1, p.292, Eqs. 121a–121b).",
+      "taxonomy": {
+        "subject_id": "I",
+        "subject_slug": "manobrabilidade",
+        "bibliography_id": "pna-v3",
+        "chapter_id": "pna-v3::ch9-s14",
+        "topic_id": "I-pna-v3-ch9-s14-3-1-forca-no-leme",
+        "subtopic_id": null
+      },
+      "tracking": {
+        "subject_slug": "manobrabilidade",
+        "work": {
+          "id": "pna-v3",
+          "title": "LEWIS — Principles of Naval Architecture, Volume III",
+          "author": "LEWIS, Edward V. (ed.)"
+        },
+        "chapter": {
+          "id": "pna-v3::ch9-s14",
+          "number": "ch9-s14",
+          "title": "Chapter IX — Section 14: Hydrodynamics of Control Surfaces",
+          "label": "Chapter IX — Section 14: Hydrodynamics of Control Surfaces"
+        },
+        "section": "Chapter IX, Section 14, §14.1, pp.291–292 (páginas impressas; PDF pp.300–302).",
+        "module": "3. Superfícies de controle - lemes",
+        "topic": {
+          "id": "I-pna-v3-ch9-s14-3-1-forca-no-leme",
+          "title": "Força no leme"
+        }
+      },
+      "source": {
+        "author": "LEWIS, Edward V. (ed.)",
+        "title": "Principles of Naval Architecture, Volume III",
+        "edition": "3. ed., Second Revision, first printing November 1989",
+        "locator": "Chapter IX — Controllability, Section 14, §14.1, pp.291–292 (páginas impressas; PDF pp.300–302)."
+      },
+      "provenance": {
+        "method": "individual-source-audit",
+        "audit_id": "PSCPP-MAN-3923",
+        "reviewed_on": "2026-12-29",
+        "source_file_id": "libfile_a1e618858e888191ad2c56aa36d4ad01",
+        "related_question_ids_checked": [
+          "MAN-131",
+          "MAN-138",
+          "MAN-321",
+          "MAN-483",
+          "MAN-1022"
+        ],
+        "note": "Reformulada para eliminar a composição redundante de cinco tópicos que repetia questões individuais já existentes. O novo foco é forças e momentos hidrodinâmicos do leme, com taxonomia válida de Força no leme.",
+        "edition_evidence": "Copyright 1989; first printing November 1989, title/copyright pages 1–2."
+      }
+    },
+    {
+      "id": "MAN-3924",
+      "topic": "Similitude de modelos",
+      "question": "De acordo com “Ship Resistance and Flow”, sobre os requisitos de similitude em ensaios com modelos de navios, analise as afirmativas e assinale a opção correta:\nI) A semelhança geométrica entre modelo e navio elimina a necessidade de considerar efeitos de escala associados à viscosidade.\nII) Em modelos geometricamente semelhantes, menores que o navio e ensaiados em água, não é possível satisfazer simultaneamente, na prática, os requisitos de Reynolds, Froude e Weber apenas ajustando a velocidade.\nIII) O número de Froude é relevante apenas em ensaios de propulsores, não sendo necessário para reproduzir ondas de superfície livre.\nIV) A igualdade do número de Reynolds entre modelo e navio é necessária para reproduzir corretamente os efeitos da viscosidade.\nV) A igualdade do número de Froude entre modelo e navio é necessária para reproduzir corretamente o efeito da gravidade sobre a superfície livre e as ondas.",
+      "options": [
+        {
+          "key": "A",
+          "text": "Apenas as afirmativas I, II e IV são verdadeiras."
+        },
+        {
+          "key": "B",
+          "text": "Apenas as afirmativas I, III e V são verdadeiras."
+        },
+        {
+          "key": "C",
+          "text": "Apenas as afirmativas II, III e IV são verdadeiras."
+        },
+        {
+          "key": "D",
+          "text": "Apenas as afirmativas I, II e III são verdadeiras."
+        },
+        {
+          "key": "E",
+          "text": "Apenas as afirmativas II, IV e V são verdadeiras."
+        }
+      ],
+      "correct_answer": "E",
+      "explanation": "Sequência F–V–F–V–V; alternativa E. I é falsa: a semelhança geométrica, por si só, não elimina os efeitos de escala viscosos; o texto distingue semelhança geométrica, cinemática e dinâmica (§§3.1–3.3.1, pp.10–12). II é verdadeira: o modelo é menor e, em água, não se consegue satisfazer simultaneamente os requisitos de Reynolds, Froude e Weber apenas ajustando a velocidade (§3.3.2, p.12). III é falsa: o número de Froude deve ser igual entre as escalas para reproduzir o efeito da gravidade na superfície livre e obter ondas corretamente escaladas (§3.3.1, pp.11–12). IV é verdadeira: Reynolds deve ser igual para reproduzir corretamente os efeitos da viscosidade (§3.3.1, p.11). V é verdadeira: Froude deve ser igual para reproduzir o efeito da gravidade sobre a superfície livre e as ondas (§3.3.1, pp.11–12).",
+      "taxonomy": {
+        "subject_id": "I",
+        "subject_slug": "manobrabilidade",
+        "bibliography_id": "larsson-resistance",
+        "chapter_id": "larsson-resistance::ch3",
+        "topic_id": "I-larsson-resistance-ch3-1-6-similitude-de-modelos",
+        "subtopic_id": null
+      },
+      "tracking": {
+        "subject_slug": "manobrabilidade",
+        "work": {
+          "id": "larsson-resistance",
+          "title": "LARSSON & RAVEN — Ship Resistance and Flow",
+          "author": "LARSSON, Lars; RAVEN, Hoyte C."
+        },
+        "chapter": {
+          "id": "larsson-resistance::ch3",
+          "number": "ch3",
+          "title": "Chapter 3",
+          "label": "Chapter 3"
+        },
+        "section": "Chapter 3, §§3.1–3.3.2, pp.10–13 (páginas impressas).",
+        "module": "1. Resistência do navio e métodos de obtenção",
+        "topic": {
+          "id": "I-larsson-resistance-ch3-1-6-similitude-de-modelos",
+          "title": "Similitude de modelos"
+        }
+      },
+      "source": {
+        "author": "LARSSON, Lars; RAVEN, Hoyte C.",
+        "title": "Ship Resistance and Flow",
+        "edition": "2010",
+        "locator": "Chapter 3, §§3.1–3.3.2, pp.10–13 (páginas impressas; §§3.3.1–3.3.2, pp.11–12)."
+      },
+      "provenance": {
+        "method": "individual-source-audit",
+        "derived_from_question_ids": [
+          "MAN-1708",
+          "MAN-1816",
+          "MAN-1923",
+          "MAN-2030",
+          "MAN-2086"
+        ],
+        "benchmark": "PSCPP/DPC 2006, 2008, 2011, 2012 e 2023",
+        "audit_id": "PSCPP-MAN-3924",
+        "reviewed_on": "2026-12-29",
+        "source_file_id": "file_00000000511c820ea31acd96d6b1771c",
+        "related_question_ids_checked": [
+          "MAN-1708",
+          "MAN-1816",
+          "MAN-1923",
+          "MAN-2030",
+          "MAN-2086"
+        ],
+        "note": "Reconstruída após cotejo direto do PDF primário de Larsson & Raven, páginas impressas 10–13. II e V tratam de requisitos distintos: incompatibilidade prática conjunta dos parâmetros e condição específica de similitude de ondas."
+      }
+    }
+  ]
+}

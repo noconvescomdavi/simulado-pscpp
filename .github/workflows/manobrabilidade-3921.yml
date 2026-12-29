@@ -1,0 +1,52 @@
+name: Manobrabilidade MAN-3921 a MAN-3927
+on:
+  pull_request:
+    paths:
+      - "data/question-restorations/manobrabilidade-fontes-lote-139.json"
+      - "data/question-restorations/manobrabilidade-fontes-lote-140.json"
+      - "data/question-restorations/manobrabilidade-fontes-lote-141.json"
+      - "lib/question-restorations.js"
+      - "data/study/bibliography.js"
+      - "scripts/test-manobrabilidade-3921.mjs"
+      - "scripts/test-manobrabilidade-3922.mjs"
+      - "scripts/test-manobrabilidade-3923.mjs"
+      - "scripts/test-manobrabilidade-3924.mjs"
+      - "scripts/test-manobrabilidade-3925.mjs"
+      - "scripts/test-manobrabilidade-3927.mjs"
+      - ".github/workflows/manobrabilidade-3921.yml"
+  push:
+    branches:
+      - audit/manobrabilidade-man3921-larsson-ch7-20261228
+    paths:
+      - "data/question-restorations/manobrabilidade-fontes-lote-139.json"
+      - "lib/question-restorations.js"
+      - "data/study/bibliography.js"
+      - "scripts/test-manobrabilidade-3921.mjs"
+      - "scripts/test-manobrabilidade-3922.mjs"
+      - "scripts/test-manobrabilidade-3923.mjs"
+      - "scripts/test-manobrabilidade-3924.mjs"
+      - ".github/workflows/manobrabilidade-3921.yml"
+jobs:
+  validate:
+    runs-on: ubuntu-latest
+    steps:
+      - uses: actions/checkout@v4
+      - uses: actions/setup-node@v4
+        with:
+          node-version: 20
+          cache: npm
+      - run: npm ci
+      - name: MAN-3921 serving, source, catalog and filters
+        run: node --no-warnings --experimental-loader ./scripts/pscpp-json-loader.mjs scripts/test-manobrabilidade-3921.mjs
+      - name: MAN-3922 serving, unique answer, source, catalog and filters
+        run: node --no-warnings --experimental-loader ./scripts/pscpp-json-loader.mjs scripts/test-manobrabilidade-3922.mjs
+      - name: MAN-3923 serving, force components, source, catalog and filters
+        run: node --no-warnings --experimental-loader ./scripts/pscpp-json-loader.mjs scripts/test-manobrabilidade-3923.mjs
+      - name: MAN-3924 serving, unique answer, source, catalog and filters
+        run: node --no-warnings --experimental-loader ./scripts/pscpp-json-loader.mjs scripts/test-manobrabilidade-3924.mjs
+      - name: MAN-3925 serving, unique answer, IMO source, catalog and filters
+        run: node --no-warnings --experimental-loader ./scripts/pscpp-json-loader.mjs scripts/test-manobrabilidade-3925.mjs
+      - name: MAN-3927 serving, unique answer, Bertram source, catalog and filters
+        run: node --no-warnings --experimental-loader ./scripts/pscpp-json-loader.mjs scripts/test-manobrabilidade-3927.mjs
+      - name: Production build
+        run: npm run build
