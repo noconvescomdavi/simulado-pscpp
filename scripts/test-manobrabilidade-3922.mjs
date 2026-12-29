@@ -37,7 +37,7 @@ assert.equal(q.taxonomy.chapter_id, "pna-v2::ch5-s4");
 assert.equal(q.taxonomy.topic_id, "I-pna-v2-ch5-s4-1-2-resistencia-de-ondas");
 assert.equal(q.source.edition, original.source.edition);
 assert.match(q.source.locator, /§8\.10/);
-assert.match(q.source.locator, /Volume III, Chapter VIII §5\.6/);
+assert.match(q.source.locator, /Chapter VIII – Motions in Waves \(Volume III\), §5\.6/);
 for (const locator of ["§4.1", "§4.2", "§4.3", "§5.3", "§8.10", "§5.6"]) {
   assert.ok(q.explanation.includes(locator), `missing locator ${locator}`);
 }
