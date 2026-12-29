@@ -23,7 +23,7 @@ assert.deepEqual(q.options.map((x) => x.key), ["A", "B", "C", "D", "E"]);
 assert.equal(new Set(q.options.map((x) => x.text.trim())).size, 5);
 assert.notEqual(q.question, original.question);
 assert.match(q.question, /Fn = 0,45/);
-assert.match(q.question, /semiângulo.*padrão de ondas de Kelvin/i);
+assert.match(q.question, /padrão de ondas de Kelvin.*semiângulo/i);
 const expectedSequence = expected.join(" — ");
 const matches = q.options.filter((x) => x.text === expectedSequence);
 assert.deepEqual(matches.map((x) => x.key), ["C"], "only option C matches all five source-verified blanks");
