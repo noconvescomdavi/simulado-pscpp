@@ -1,4 +1,4 @@
-name: Manobrabilidade MAN-3921 a MAN-3923
+name: Manobrabilidade MAN-3921 a MAN-3924
 on:
   pull_request:
     paths:
@@ -8,6 +8,7 @@ on:
       - "scripts/test-manobrabilidade-3921.mjs"
       - "scripts/test-manobrabilidade-3922.mjs"
       - "scripts/test-manobrabilidade-3923.mjs"
+      - "scripts/test-manobrabilidade-3924.mjs"
       - ".github/workflows/manobrabilidade-3921.yml"
   push:
     branches:
@@ -36,5 +37,7 @@ jobs:
         run: node --no-warnings --experimental-loader ./scripts/pscpp-json-loader.mjs scripts/test-manobrabilidade-3922.mjs
       - name: MAN-3923 serving, force components, source, catalog and filters
         run: node --no-warnings --experimental-loader ./scripts/pscpp-json-loader.mjs scripts/test-manobrabilidade-3923.mjs
+      - name: MAN-3924 serving, unique answer, source, catalog and filters
+        run: node --no-warnings --experimental-loader ./scripts/pscpp-json-loader.mjs scripts/test-manobrabilidade-3924.mjs
       - name: Production build
         run: npm run build
