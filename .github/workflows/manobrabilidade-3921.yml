@@ -1,4 +1,4 @@
-name: Manobrabilidade MAN-3921
+name: Manobrabilidade MAN-3921 e MAN-3922
 on:
   pull_request:
     paths:
@@ -6,6 +6,7 @@ on:
       - "lib/question-restorations.js"
       - "data/study/bibliography.js"
       - "scripts/test-manobrabilidade-3921.mjs"
+      - "scripts/test-manobrabilidade-3922.mjs"
       - ".github/workflows/manobrabilidade-3921.yml"
   push:
     branches:
@@ -28,5 +29,7 @@ jobs:
       - run: npm ci
       - name: MAN-3921 serving, source, catalog and filters
         run: node --no-warnings --experimental-loader ./scripts/pscpp-json-loader.mjs scripts/test-manobrabilidade-3921.mjs
+      - name: MAN-3922 serving, unique answer, source, catalog and filters
+        run: node --no-warnings --experimental-loader ./scripts/pscpp-json-loader.mjs scripts/test-manobrabilidade-3922.mjs
       - name: Production build
         run: npm run build
