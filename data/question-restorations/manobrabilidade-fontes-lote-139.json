@@ -1,8 +1,8 @@
 {
   "audit": {
-    "batch": "Manobrabilidade — revisão individual MAN-3921 e MAN-3922",
-    "audit_id": "PSCPP-MAN-3921-3922",
-    "reviewed_on": "2026-12-28",
+    "batch": "Manobrabilidade — revisão individual MAN-3921 a MAN-3923",
+    "audit_id": "PSCPP-MAN-3921-3922-3923",
+    "reviewed_on": "2026-12-29",
     "baseline_main_sha": "ed166b3cab90597c527b286c8fe526d873f1260d",
     "canonical_bank_path": "data/questions/manobrabilidade.json",
     "canonical_bank_blob_sha": "7d91a960b5901e1595e723d0382ddd3693616a62",
@@ -92,6 +92,23 @@
         ],
         "result": "reviewed-and-editorially-corrected",
         "source_evidence": "I revisada para a contribuição crescente das ondas divergentes acima de Fn 0,4 e sua influência nos máximos de resistência (§4.5 p.24), distinta da formulação genérica de MAN-034. II usa interferência favorável entre sistemas de onda do casco e do bulbo corretamente posicionado (§8.10 pp.79–80). III trata a força longitudinal resultante da distribuição de pressões normais alterada pelas ondas (§4.1 p.15), distinta da formulação energética de MAN-019. IV usa mecanismos sustentados por PNA II §5.3 p.34 e PNA III §5.6 pp.118–120. V usa o semiângulo do padrão de Kelvin de 19°28′ (§4.2 pp.15–16), em vez da definição genérica de ondas divergentes repetida em itens relacionados."
+      },
+      {
+        "id": "MAN-3923",
+        "answer_before": "D",
+        "answer_after": "D",
+        "prior_served_layer": "canonical",
+        "served_layer_after": "data/question-restorations/manobrabilidade-fontes-lote-139.json",
+        "primary_locator": "Chapter IX, Section 14, §14.1, pp.291–292 (páginas impressas; PDF pp.300–302).",
+        "related_ids_checked": [
+          "MAN-131",
+          "MAN-138",
+          "MAN-321",
+          "MAN-483",
+          "MAN-1022"
+        ],
+        "result": "reconstructed-and-source-verified",
+        "source_evidence": "I verdadeira: circulação e sustentação no modelo ideal bidimensional (§14.1 p.291). II verdadeira: vórtices de raiz e ponta em razão de aspecto finita geram arrasto induzido (§14.1 p.291). III verdadeira: viscosidade, atrito e separação acrescentam resistência (§14.1 pp.291–292). IV falsa: em fluido real a resultante é mais próxima da normal ao plano central do leme (§14.1 p.292). V falsa: o momento de controle depende do componente lateral e do braço longitudinal x_R (§14.1 p.292, Eqs.121a–121b)."
       }
     ],
     "preserved_invariants": [
@@ -115,7 +132,7 @@
       "answer_preserved": true,
       "source_locator_present": true
     },
-    "next_lot": "Continuar revisão individual de Manobrabilidade a partir de MAN-3923; não iniciar NAR antes de fechar o banco."
+    "next_lot": "Continuar revisão individual de Manobrabilidade a partir de MAN-3924; não iniciar NAR antes de fechar Manobrabilidade."
   },
   "questions": [
     {
@@ -218,6 +235,83 @@
         "locator": "Chapter V – Resistance (Volume II), §§4.1–4.2, §4.5, §5.3 e §8.10 (páginas impressas 15–16, 24, 34 e 79–80); referência complementar para o item IV: Chapter VIII – Motions in Waves (Volume III), §5.6 (páginas impressas 118–120)."
       },
       "explanation": "Sequência correta: C. (I) Acima de Fn 0,4, a contribuição das ondas divergentes torna-se cada vez mais importante, e a interferência apenas das ondas transversais não determina corretamente os máximos superiores (PNA Vol. II, Chapter V, §4.5, p.24). (II) Um bulbo corretamente posicionado reduz a resistência quando o sistema de ondas do bulbo interfere favoravelmente com o sistema do casco (PNA Vol. II, Chapter V, §8.10, pp.79–80). (III) A resistência de ondas é a força longitudinal resultante da distribuição de pressões normais sobre o casco alterada pelas ondas (PNA Vol. II, Chapter V, §4.1, p.15). (IV) A resistência adicional em ondas inclui ação direta do vento e das ondas, difração/reflexão, efeitos dos movimentos do navio, ondas de amortecimento radiadas pelo casco oscilante e ação do leme (PNA Vol. II, Chapter V, §5.3, p.34; PNA Vol. III, Chapter VIII, §5.6, pp.118–120). (V) O semiângulo do padrão de Kelvin é aproximadamente 19°28′ em relação à trajetória (PNA Vol. II, Chapter V, §4.2, pp.15–16)."
+    },
+    {
+      "id": "MAN-3923",
+      "topic": "Força no leme",
+      "question": "Com base no §14.1 de “Principles of Naval Architecture, Volume III”, sobre as forças e os momentos hidrodinâmicos que atuam em um leme, analise as afirmativas e assinale a opção correta:\nI) No modelo ideal bidimensional, não viscoso e com ângulo de ataque, a circulação induzida em torno do leme produz força de sustentação.\nII) Em um leme de razão de aspecto finita, os vórtices associados às regiões de raiz e ponta induzem velocidades que contribuem para o arrasto induzido.\nIII) Em fluido real, atrito e separação da camada-limite acrescentam componentes de resistência ao sistema de forças do leme.\nIV) Em fluido real, a força hidrodinâmica resultante atua necessariamente normal à direção do escoamento livre, como no modelo ideal bidimensional.\nV) O momento de controle do leme em torno do eixo vertical do navio independe da posição longitudinal do leme em relação à origem adotada.",
+      "options": [
+        {
+          "key": "A",
+          "text": "Apenas as afirmativas I, II e IV são verdadeiras."
+        },
+        {
+          "key": "B",
+          "text": "Apenas as afirmativas I, III e V são verdadeiras."
+        },
+        {
+          "key": "C",
+          "text": "Apenas as afirmativas II, III e IV são verdadeiras."
+        },
+        {
+          "key": "D",
+          "text": "Apenas as afirmativas I, II e III são verdadeiras."
+        },
+        {
+          "key": "E",
+          "text": "Apenas as afirmativas II, IV e V são verdadeiras."
+        }
+      ],
+      "correct_answer": "D",
+      "explanation": "Sequência V–V–V–F–F; alternativa D. I é verdadeira: no modelo ideal bidimensional, a combinação de velocidade de avanço e ângulo de ataque induz circulação e sustentação (§14.1, p.291). II é verdadeira: a razão de aspecto finita permite vórtices na raiz e na ponta; as velocidades induzidas acrescentam arrasto induzido (§14.1, p.291). III é verdadeira: em fluido viscoso, atrito superficial e separação da camada-limite acrescentam forças de resistência, incluindo arrasto de forma (§14.1, pp.291–292). IV é falsa: em fluido real, a resultante é descrita como mais próxima da normal ao plano central do leme, não necessariamente normal ao escoamento livre (§14.1, p.292). V é falsa: o componente lateral do leme e o momento de controle dependem da posição do centro de pressão e do braço longitudinal x_R em relação à origem do navio; a expressão de Y_rudder inclui esse braço (§14.1, p.292, Eqs. 121a–121b).",
+      "taxonomy": {
+        "subject_id": "I",
+        "subject_slug": "manobrabilidade",
+        "bibliography_id": "pna-v3",
+        "chapter_id": "pna-v3::ch9-s14",
+        "topic_id": "I-pna-v3-ch9-s14-3-1-forca-no-leme",
+        "subtopic_id": null
+      },
+      "tracking": {
+        "subject_slug": "manobrabilidade",
+        "work": {
+          "id": "pna-v3",
+          "title": "LEWIS — Principles of Naval Architecture, Volume III",
+          "author": "LEWIS, Edward V. (ed.)"
+        },
+        "chapter": {
+          "id": "pna-v3::ch9-s14",
+          "number": "ch9-s14",
+          "title": "Chapter IX — Section 14: Hydrodynamics of Control Surfaces",
+          "label": "Chapter IX — Section 14: Hydrodynamics of Control Surfaces"
+        },
+        "section": "Chapter IX, Section 14, §14.1, pp.291–292 (páginas impressas; PDF pp.300–302).",
+        "module": "3. Superfícies de controle - lemes",
+        "topic": {
+          "id": "I-pna-v3-ch9-s14-3-1-forca-no-leme",
+          "title": "Força no leme"
+        }
+      },
+      "source": {
+        "author": "LEWIS, Edward V. (ed.)",
+        "title": "Principles of Naval Architecture, Volume III",
+        "edition": "3. ed., Second Revision, 1988",
+        "locator": "Chapter IX — Controllability, Section 14, §14.1, pp.291–292 (páginas impressas; PDF pp.300–302)."
+      },
+      "provenance": {
+        "method": "individual-source-audit",
+        "audit_id": "PSCPP-MAN-3923",
+        "reviewed_on": "2026-12-29",
+        "source_file_id": "libfile_a1e618858e888191ad2c56aa36d4ad01",
+        "related_question_ids_checked": [
+          "MAN-131",
+          "MAN-138",
+          "MAN-321",
+          "MAN-483",
+          "MAN-1022"
+        ],
+        "note": "Reformulada para eliminar a composição redundante de cinco tópicos que repetia questões individuais já existentes. O novo foco é forças e momentos hidrodinâmicos do leme, com taxonomia válida de Força no leme."
+      }
     }
   ]
 }
