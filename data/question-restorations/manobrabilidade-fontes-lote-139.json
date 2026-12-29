@@ -28,11 +28,11 @@
         "checked_locators": [
           "Chapter V §4.1 p.15",
           "Chapter V §4.2 pp.15–16",
-          "Chapter V §4.3 p.17",
           "Chapter V §5.3 p.34",
-          "Chapter V §8.10 pp.79–80"
+          "Chapter V §8.10 pp.79–80",
+          "Chapter V §4.5 p.24"
         ],
-        "evidence": "§4.1 define a resistência de ondas como força longitudinal resultante das pressões normais alteradas pelas ondas; §4.2 descreve o padrão de Kelvin e o ângulo de 19°28′; §4.3 descreve a evolução da resistência em Fn próximo de 0,45; §5.3 descreve resistência adicional em ondas por difração e movimentos; §8.10 descreve a redução de resistência por interferência favorável entre sistemas de onda do casco e do bulbo.",
+        "evidence": "§4.1 define a resistência de ondas como força longitudinal resultante das pressões normais alteradas pelas ondas; §4.2 descreve o padrão de Kelvin e o ângulo de 19°28′; §4.5 trata da contribuição das ondas divergentes acima de Fn 0,4 e da interferência com as transversais; §5.3 descreve resistência adicional em ondas por difração e movimentos; §8.10 descreve a redução de resistência por interferência favorável entre sistemas de onda do casco e do bulbo.",
         "library_ref": "turn63file8"
       },
       {
@@ -79,7 +79,7 @@
         "answer_after": "C",
         "prior_served_layer": "canonical",
         "served_layer_after": "data/question-restorations/manobrabilidade-fontes-lote-139.json",
-        "primary_locator": "Chapter V – Resistance (Volume II), §§4.1–4.3, §5.3 e §8.10 (páginas impressas 15–17, 34 e 79–80); referência complementar para o item IV: Chapter VIII – Motions in Waves (Volume III), §5.6 (páginas impressas 118–120).",
+        "primary_locator": "Chapter V – Resistance (Volume II), §§4.1–4.2, §4.5, §5.3 e §8.10 (páginas impressas 15–16, 24, 34 e 79–80); referência complementar para o item IV: Chapter VIII – Motions in Waves (Volume III), §5.6 (páginas impressas 118–120).",
         "related_ids_checked": [
           "MAN-019",
           "MAN-034",
@@ -91,7 +91,7 @@
           "MAN-833"
         ],
         "result": "reviewed-and-editorially-corrected",
-        "source_evidence": "I reformulada para o comportamento de resistência próximo de Fn 0,45, sem repetir MAN-034 (§4.3 p.17). II usa a interferência favorável entre sistemas de onda do casco e bulbo corretamente posicionado (§8.10 pp.79–80). III reformulada como força longitudinal resultante da pressão normal alterada pelas ondas, sem repetir a formulação energética de MAN-019 (§4.1 p.15). IV reescrita para mecanismos efetivamente sustentados por PNA II §5.3 p.34 e PNA III §5.6 pp.118–120; removidas referências não demonstradas a impactos e variações repetidas de área molhada/trim. V substituída pela abertura angular do padrão de Kelvin, 19°28′ (§4.2 pp.15–16), evitando repetição da definição genérica de ondas divergentes encontrada em itens relacionados."
+        "source_evidence": "I revisada para a contribuição crescente das ondas divergentes acima de Fn 0,4 e sua influência nos máximos de resistência (§4.5 p.24), distinta da formulação genérica de MAN-034. II usa interferência favorável entre sistemas de onda do casco e do bulbo corretamente posicionado (§8.10 pp.79–80). III trata a força longitudinal resultante da distribuição de pressões normais alterada pelas ondas (§4.1 p.15), distinta da formulação energética de MAN-019. IV usa mecanismos sustentados por PNA II §5.3 p.34 e PNA III §5.6 pp.118–120. V usa o semiângulo do padrão de Kelvin de 19°28′ (§4.2 pp.15–16), em vez da definição genérica de ondas divergentes repetida em itens relacionados."
       }
     ],
     "preserved_invariants": [
@@ -159,27 +159,27 @@
     },
     {
       "id": "MAN-3922",
-      "question": "Com base em “Principles of Naval Architecture, Volume II”, complete corretamente as lacunas e assinale a opção que apresenta a sequência adequada:\n(I) Ao se aproximar de Fn = 0,45, a resistência de ondas em um casco de deslocamento pode: = ______\n(II) O uso de um bulbo de proa pode reduzir a resistência de ondas quando: = ______\n(III) A resistência de ondas, como força longitudinal resultante sobre o casco, decorre de: = ______\n(IV) A resistência adicional em ondas do mar resulta, entre outros mecanismos, de: = ______\n(V) No padrão de ondas de Kelvin, o semiângulo entre os limites externos do leque e a trajetória do navio, em águas profundas, é aproximadamente: = ______",
+      "question": "Com base em “Principles of Naval Architecture, Volume II”, complete corretamente as lacunas e assinale a opção que apresenta a sequência adequada:\n(I) Acima de Fn = 0,4, a contribuição das ondas divergentes para a resistência de ondas: = ______\n(II) O uso de um bulbo de proa pode reduzir a resistência de ondas quando: = ______\n(III) A resistência de ondas, como força longitudinal resultante sobre o casco, decorre de: = ______\n(IV) A resistência adicional em ondas do mar resulta, entre outros mecanismos, de: = ______\n(V) No padrão de ondas de Kelvin, o semiângulo entre os limites externos do leque e a trajetória do navio, em águas profundas, é aproximadamente: = ______",
       "options": [
         {
           "key": "A",
-          "text": "a variação das pressões normais do fluido, causada pelas ondas, produz uma força resultante longitudinal sobre o casco. — os sistemas de ondas do casco e do bulbo interferem favoravelmente, se o bulbo estiver corretamente posicionado. — pode crescer aproximadamente com a sexta potência da velocidade ou mais. — ação direta das ondas, difração e reflexão pelo casco, movimentos do navio (os seis graus de liberdade), ondas de amortecimento radiadas pelo casco em oscilação e ação do leme. — 19°28′"
+          "text": "a variação das pressões normais do fluido, causada pelas ondas, produz uma força resultante longitudinal sobre o casco. — os sistemas de ondas do casco e do bulbo interferem favoravelmente, se o bulbo estiver corretamente posicionado. — torna-se progressivamente mais importante, e a interferência apenas das ondas transversais deixa de determinar corretamente os máximos superiores. — ação direta das ondas, difração e reflexão pelo casco, movimentos do navio (os seis graus de liberdade), ondas de amortecimento radiadas pelo casco em oscilação e ação do leme. — 19°28′"
         },
         {
           "key": "B",
-          "text": "os sistemas de ondas do casco e do bulbo interferem favoravelmente, se o bulbo estiver corretamente posicionado. — pode crescer aproximadamente com a sexta potência da velocidade ou mais. — a variação das pressões normais do fluido, causada pelas ondas, produz uma força resultante longitudinal sobre o casco. — 19°28′ — ação direta das ondas, difração e reflexão pelo casco, movimentos do navio (os seis graus de liberdade), ondas de amortecimento radiadas pelo casco em oscilação e ação do leme."
+          "text": "os sistemas de ondas do casco e do bulbo interferem favoravelmente, se o bulbo estiver corretamente posicionado. — torna-se progressivamente mais importante, e a interferência apenas das ondas transversais deixa de determinar corretamente os máximos superiores. — a variação das pressões normais do fluido, causada pelas ondas, produz uma força resultante longitudinal sobre o casco. — 19°28′ — ação direta das ondas, difração e reflexão pelo casco, movimentos do navio (os seis graus de liberdade), ondas de amortecimento radiadas pelo casco em oscilação e ação do leme."
         },
         {
           "key": "C",
-          "text": "pode crescer aproximadamente com a sexta potência da velocidade ou mais. — os sistemas de ondas do casco e do bulbo interferem favoravelmente, se o bulbo estiver corretamente posicionado. — a variação das pressões normais do fluido, causada pelas ondas, produz uma força resultante longitudinal sobre o casco. — ação direta das ondas, difração e reflexão pelo casco, movimentos do navio (os seis graus de liberdade), ondas de amortecimento radiadas pelo casco em oscilação e ação do leme. — 19°28′"
+          "text": "torna-se progressivamente mais importante, e a interferência apenas das ondas transversais deixa de determinar corretamente os máximos superiores. — os sistemas de ondas do casco e do bulbo interferem favoravelmente, se o bulbo estiver corretamente posicionado. — a variação das pressões normais do fluido, causada pelas ondas, produz uma força resultante longitudinal sobre o casco. — ação direta das ondas, difração e reflexão pelo casco, movimentos do navio (os seis graus de liberdade), ondas de amortecimento radiadas pelo casco em oscilação e ação do leme. — 19°28′"
         },
         {
           "key": "D",
-          "text": "ação direta das ondas, difração e reflexão pelo casco, movimentos do navio (os seis graus de liberdade), ondas de amortecimento radiadas pelo casco em oscilação e ação do leme. — a variação das pressões normais do fluido, causada pelas ondas, produz uma força resultante longitudinal sobre o casco. — os sistemas de ondas do casco e do bulbo interferem favoravelmente, se o bulbo estiver corretamente posicionado. — pode crescer aproximadamente com a sexta potência da velocidade ou mais. — 19°28′"
+          "text": "ação direta das ondas, difração e reflexão pelo casco, movimentos do navio (os seis graus de liberdade), ondas de amortecimento radiadas pelo casco em oscilação e ação do leme. — a variação das pressões normais do fluido, causada pelas ondas, produz uma força resultante longitudinal sobre o casco. — os sistemas de ondas do casco e do bulbo interferem favoravelmente, se o bulbo estiver corretamente posicionado. — torna-se progressivamente mais importante, e a interferência apenas das ondas transversais deixa de determinar corretamente os máximos superiores. — 19°28′"
         },
         {
           "key": "E",
-          "text": "19°28′ — ação direta das ondas, difração e reflexão pelo casco, movimentos do navio (os seis graus de liberdade), ondas de amortecimento radiadas pelo casco em oscilação e ação do leme. — a variação das pressões normais do fluido, causada pelas ondas, produz uma força resultante longitudinal sobre o casco. — os sistemas de ondas do casco e do bulbo interferem favoravelmente, se o bulbo estiver corretamente posicionado. — pode crescer aproximadamente com a sexta potência da velocidade ou mais."
+          "text": "19°28′ — ação direta das ondas, difração e reflexão pelo casco, movimentos do navio (os seis graus de liberdade), ondas de amortecimento radiadas pelo casco em oscilação e ação do leme. — a variação das pressões normais do fluido, causada pelas ondas, produz uma força resultante longitudinal sobre o casco. — os sistemas de ondas do casco e do bulbo interferem favoravelmente, se o bulbo estiver corretamente posicionado. — torna-se progressivamente mais importante, e a interferência apenas das ondas transversais deixa de determinar corretamente os máximos superiores."
         }
       ],
       "correct_answer": "C",
@@ -204,7 +204,7 @@
           "title": "Chapter V – Resistance (seções citadas no localizador)",
           "label": "Chapter V – Resistance (seções citadas no localizador)"
         },
-        "section": "Chapter V – Resistance (Volume II), §§4.1–4.3, §5.3 e §8.10 (páginas impressas 15–17, 34 e 79–80); referência complementar para o item IV: Chapter VIII – Motions in Waves (Volume III), §5.6 (páginas impressas 118–120).",
+        "section": "Chapter V – Resistance (Volume II), §§4.1–4.2, §4.5, §5.3 e §8.10 (páginas impressas 15–16, 24, 34 e 79–80); referência complementar para o item IV: Chapter VIII – Motions in Waves (Volume III), §5.6 (páginas impressas 118–120).",
         "module": "1. Resistência do navio e métodos de obtenção",
         "topic": {
           "id": "I-pna-v2-ch5-s4-1-2-resistencia-de-ondas",
@@ -215,9 +215,9 @@
         "author": "LEWIS, Edward V. (ed.)",
         "title": "Principles of Naval Architecture, Volume II",
         "edition": "3. ed., 1988-1989",
-        "locator": "Chapter V – Resistance (Volume II), §§4.1–4.3, §5.3 e §8.10 (páginas impressas 15–17, 34 e 79–80); referência complementar para o item IV: Chapter VIII – Motions in Waves (Volume III), §5.6 (páginas impressas 118–120)."
+        "locator": "Chapter V – Resistance (Volume II), §§4.1–4.2, §4.5, §5.3 e §8.10 (páginas impressas 15–16, 24, 34 e 79–80); referência complementar para o item IV: Chapter VIII – Motions in Waves (Volume III), §5.6 (páginas impressas 118–120)."
       },
-      "explanation": "Sequência correta: C. (I) Em Fn próximo de 0,45, a resistência de ondas pode variar com uma potência da velocidade de seis ou mais (PNA Vol. II, Chapter V, §4.3, p.17). (II) Um bulbo corretamente posicionado reduz a resistência quando o sistema de ondas do bulbo interfere favoravelmente com o sistema do casco (PNA Vol. II, Chapter V, §8.10, pp.79–80). (III) A resistência de ondas é a força longitudinal resultante da distribuição de pressões normais sobre o casco alterada pelas ondas (PNA Vol. II, Chapter V, §4.1, p.15). (IV) A resistência adicional em ondas inclui ação direta do vento e das ondas, difração/reflexão, efeitos dos movimentos do navio, ondas de amortecimento radiadas pelo casco oscilante e ação do leme (PNA Vol. II, Chapter V, §5.3, p.34; PNA Vol. III, Chapter VIII, §5.6, pp.118–120). (V) O semiângulo do padrão de Kelvin é aproximadamente 19°28′ em relação à trajetória (PNA Vol. II, Chapter V, §4.2, pp.15–16)."
+      "explanation": "Sequência correta: C. (I) Acima de Fn 0,4, a contribuição das ondas divergentes torna-se cada vez mais importante, e a interferência apenas das ondas transversais não determina corretamente os máximos superiores (PNA Vol. II, Chapter V, §4.5, p.24). (II) Um bulbo corretamente posicionado reduz a resistência quando o sistema de ondas do bulbo interfere favoravelmente com o sistema do casco (PNA Vol. II, Chapter V, §8.10, pp.79–80). (III) A resistência de ondas é a força longitudinal resultante da distribuição de pressões normais sobre o casco alterada pelas ondas (PNA Vol. II, Chapter V, §4.1, p.15). (IV) A resistência adicional em ondas inclui ação direta do vento e das ondas, difração/reflexão, efeitos dos movimentos do navio, ondas de amortecimento radiadas pelo casco oscilante e ação do leme (PNA Vol. II, Chapter V, §5.3, p.34; PNA Vol. III, Chapter VIII, §5.6, pp.118–120). (V) O semiângulo do padrão de Kelvin é aproximadamente 19°28′ em relação à trajetória (PNA Vol. II, Chapter V, §4.2, pp.15–16)."
     }
   ]
 }
