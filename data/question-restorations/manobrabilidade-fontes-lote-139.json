@@ -1,0 +1,115 @@
+{
+  "audit": {
+    "batch": "Manobrabilidade — revisão individual MAN-3921",
+    "audit_id": "PSCPP-MAN-3921",
+    "reviewed_on": "2026-12-28",
+    "baseline_main_sha": "ed166b3cab90597c527b286c8fe526d873f1260d",
+    "canonical_bank_path": "data/questions/manobrabilidade.json",
+    "canonical_bank_blob_sha": "7d91a960b5901e1595e723d0382ddd3693616a62",
+    "source_files": [
+      {
+        "title": "LARSSON & RAVEN — Ship Resistance and Flow",
+        "edition": "2010",
+        "drive_file_id": "13HdSKrNRXnV7T2tuKRleVVt7VTYmY7iZ",
+        "checked_locators": [
+          "Chapter 7 §7.1 p.78",
+          "§§7.1.1–7.1.2 pp.78–79",
+          "§7.2 p.82",
+          "§7.3 p.91",
+          "§7.3.1 pp.91–92"
+        ],
+        "url": "https://drive.google.com/file/d/13HdSKrNRXnV7T2tuKRleVVt7VTYmY7iZ/view",
+        "evidence": "§7.1 relaciona resistência induzida à sustentação em escoamento assimétrico; §§7.1.1–7.1.2 tratam sustentação e vórtices; §7.2 descreve resistência viscosa de apêndices; §7.3 trata resistência do ar; §7.3.1 distingue vento verdadeiro de vento aparente e define o caso de ar parado."
+      }
+    ],
+    "records": [
+      {
+        "id": "MAN-3921",
+        "answer_before": "B",
+        "answer_after": "B",
+        "prior_served_layer": "canonical",
+        "served_layer_after": "data/question-restorations/manobrabilidade-fontes-lote-139.json",
+        "primary_locator": "Chapter 7, §§7.1–7.3.1, pp. 78–92 (páginas impressas).",
+        "related_ids_checked": [
+          "MAN-053",
+          "MAN-309",
+          "MAN-362",
+          "MAN-415",
+          "MAN-468",
+          "MAN-574",
+          "MAN-627",
+          "MAN-680",
+          "MAN-3687",
+          "MAN-3688",
+          "MAN-3690",
+          "MAN-3693",
+          "MAN-3696",
+          "MAN-3787"
+        ],
+        "result": "reviewed-and-editorially-corrected",
+        "source_evidence": "I verdadeira: apêndices imersos acrescentam resistência (§7.2). II falsa: vento verdadeiro é o vento meteorológico que existiria sem o navio, não ângulo de abatimento (§7.3.1). III verdadeira: abatimento gera escoamento assimétrico e sustentação/resistência induzida (§§7.1–7.1.2). IV falsa: sustentação hidrodinâmica/resistência induzida e resistência viscosa de apêndices são componentes distintos (§§7.1 e 7.2). V verdadeira: o movimento do navio através de ar parado gera arrasto na parte emersa (§7.3)."
+      }
+    ],
+    "preserved_invariants": [
+      "ID MAN-3921 preservado",
+      "gabarito B preservado",
+      "cinco alternativas A–E e seus textos preservados",
+      "topic_code e tags preservados",
+      "bibliography_id e chapter_id preservados",
+      "histórico do aluno compatível",
+      "banco canônico não alterado",
+      "banco separado do Simulado PSCPP não alterado",
+      "nenhum dado de usuário ou Neon alterado",
+      "nenhuma questão em quarentena reativada"
+    ],
+    "static_validation": {
+      "ids_exact_and_unique": true,
+      "options_a_to_e_unique_texts": true,
+      "answer_exists": true,
+      "answer_preserved": true,
+      "source_locator_present": true
+    },
+    "next_lot": "Continuar revisão individual de Manobrabilidade após MAN-3921; não iniciar NAR antes de fechar o banco."
+  },
+  "questions": [
+    {
+      "id": "MAN-3921",
+      "topic": "Resistência hidrodinâmica e aerodinâmica",
+      "taxonomy": {
+        "subject_id": "I",
+        "subject_slug": "manobrabilidade",
+        "bibliography_id": "larsson-resistance",
+        "chapter_id": "larsson-resistance::ch7",
+        "topic_id": "I-larsson-resistance-ch7-resistencia-hidrodinamica-aerodinamica",
+        "subtopic_id": null
+      },
+      "tracking": {
+        "subject_slug": "manobrabilidade",
+        "work": {
+          "id": "larsson-resistance",
+          "title": "LARSSON & RAVEN — Ship Resistance and Flow",
+          "author": "LARSSON, Lars; RAVEN, Hoyte C."
+        },
+        "chapter": {
+          "id": "larsson-resistance::ch7",
+          "number": "ch7",
+          "title": "Chapter 7",
+          "label": "Chapter 7"
+        },
+        "section": "Chapter 7, §§7.1–7.3.1, pp. 78–92",
+        "module": "1. Resistência do navio e métodos de obtenção",
+        "topic": {
+          "id": "I-larsson-resistance-ch7-resistencia-hidrodinamica-aerodinamica",
+          "title": "Resistência hidrodinâmica e aerodinâmica"
+        }
+      },
+      "source": {
+        "author": "LARSSON, Lars; RAVEN, Hoyte C.",
+        "title": "Ship Resistance and Flow",
+        "edition": "2010",
+        "locator": "Chapter 7, §§7.1–7.3.1, pp. 78–92 (páginas impressas)."
+      },
+      "explanation": "A sequência é V–F–V–F–V (alternativa B). I é verdadeira: apêndices imersos acrescentam resistência ao casco nu e alteram o escoamento local (§7.2, p.82). II é falsa: vento verdadeiro é o vento meteorológico que existiria independentemente do movimento do navio; ângulo de abatimento descreve escoamento lateral relativo (§7.3.1, pp.91–92). III é verdadeira: abatimento não nulo produz escoamento assimétrico, sustentação hidrodinâmica e resistência induzida (§§7.1–7.1.2, pp.78–79). IV é falsa: sustentação/resistência induzida não é equivalente à resistência viscosa de apêndices, que inclui atrito e perdas de pressão (§§7.1 e 7.2). V é verdadeira: mesmo com vento verdadeiro nulo, o navio em movimento atravessa o ar e sofre arrasto na parte emersa (§7.3, p.91)."
+    }
+  ]
+}
