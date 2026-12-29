@@ -1,7 +1,7 @@
 {
   "audit": {
-    "batch": "Manobrabilidade — revisão individual MAN-3921",
-    "audit_id": "PSCPP-MAN-3921",
+    "batch": "Manobrabilidade — revisão individual MAN-3921 e MAN-3922",
+    "audit_id": "PSCPP-MAN-3921-3922",
     "reviewed_on": "2026-12-28",
     "baseline_main_sha": "ed166b3cab90597c527b286c8fe526d873f1260d",
     "canonical_bank_path": "data/questions/manobrabilidade.json",
@@ -20,6 +20,30 @@
         ],
         "url": "https://drive.google.com/file/d/13HdSKrNRXnV7T2tuKRleVVt7VTYmY7iZ/view",
         "evidence": "§7.1 relaciona resistência induzida à sustentação em escoamento assimétrico; §§7.1.1–7.1.2 tratam sustentação e vórtices; §7.2 descreve resistência viscosa de apêndices; §7.3 trata resistência do ar; §7.3.1 distingue vento verdadeiro de vento aparente e define o caso de ar parado."
+      },
+      {
+        "title": "LEWIS — Principles of Naval Architecture, Volume II",
+        "edition": "3rd ed., Second Revision, 1988",
+        "library_file_id": "libfile_016a134222c08191acaaf65643ed7673",
+        "checked_locators": [
+          "Chapter V §4.1 p.15",
+          "Chapter V §4.2 pp.15–16",
+          "Chapter V §4.3 p.17",
+          "Chapter V §5.3 p.34",
+          "Chapter V §8.10 pp.79–80"
+        ],
+        "evidence": "§4.1 define a resistência de ondas como força longitudinal resultante das pressões normais alteradas pelas ondas; §4.2 descreve o padrão de Kelvin e o ângulo de 19°28′; §4.3 descreve a evolução da resistência em Fn próximo de 0,45; §5.3 descreve resistência adicional em ondas por difração e movimentos; §8.10 descreve a redução de resistência por interferência favorável entre sistemas de onda do casco e do bulbo.",
+        "library_ref": "turn63file8"
+      },
+      {
+        "title": "LEWIS — Principles of Naval Architecture, Volume III",
+        "edition": "3rd ed., Second Revision, 1988",
+        "library_file_id": "libfile_a1e618858e888191ad2c56aa36d4ad01",
+        "checked_locators": [
+          "Chapter VIII §5.6 pp.118–120"
+        ],
+        "evidence": "§5.6 descreve resistência adicional por ação direta do vento e das ondas, efeitos indiretos dos seis movimentos, ação do leme e ondas de amortecimento radiadas pelo casco oscilante.",
+        "library_ref": "turn67file0"
       }
     ],
     "records": [
@@ -48,6 +72,26 @@
         ],
         "result": "reviewed-and-editorially-corrected",
         "source_evidence": "I verdadeira: apêndices imersos acrescentam resistência (§7.2). II falsa: vento verdadeiro é o vento meteorológico que existiria sem o navio, não ângulo de abatimento (§7.3.1). III verdadeira: abatimento gera escoamento assimétrico e sustentação/resistência induzida (§§7.1–7.1.2). IV falsa: sustentação hidrodinâmica/resistência induzida e resistência viscosa de apêndices são componentes distintos (§§7.1 e 7.2). V verdadeira: o movimento do navio através de ar parado gera arrasto na parte emersa (§7.3)."
+      },
+      {
+        "id": "MAN-3922",
+        "answer_before": "C",
+        "answer_after": "C",
+        "prior_served_layer": "canonical",
+        "served_layer_after": "data/question-restorations/manobrabilidade-fontes-lote-139.json",
+        "primary_locator": "Chapter V – Resistance (Volume II), §§4.1–4.3, §5.3 e §8.10 (páginas impressas 15–17, 34 e 79–80); referência complementar para o item IV: Chapter VIII – Motions in Waves (Volume III), §5.6 (páginas impressas 118–120).",
+        "related_ids_checked": [
+          "MAN-019",
+          "MAN-034",
+          "MAN-033",
+          "MAN-727",
+          "MAN-780",
+          "MAN-939",
+          "MAN-568",
+          "MAN-833"
+        ],
+        "result": "reviewed-and-editorially-corrected",
+        "source_evidence": "I reformulada para o comportamento de resistência próximo de Fn 0,45, sem repetir MAN-034 (§4.3 p.17). II usa a interferência favorável entre sistemas de onda do casco e bulbo corretamente posicionado (§8.10 pp.79–80). III reformulada como força longitudinal resultante da pressão normal alterada pelas ondas, sem repetir a formulação energética de MAN-019 (§4.1 p.15). IV reescrita para mecanismos efetivamente sustentados por PNA II §5.3 p.34 e PNA III §5.6 pp.118–120; removidas referências não demonstradas a impactos e variações repetidas de área molhada/trim. V substituída pela abertura angular do padrão de Kelvin, 19°28′ (§4.2 pp.15–16), evitando repetição da definição genérica de ondas divergentes encontrada em itens relacionados."
       }
     ],
     "preserved_invariants": [
@@ -60,7 +104,9 @@
       "banco canônico não alterado",
       "banco separado do Simulado PSCPP não alterado",
       "nenhum dado de usuário ou Neon alterado",
-      "nenhuma questão em quarentena reativada"
+      "nenhuma questão em quarentena reativada",
+      "MAN-3922: ID, gabarito C, topic_code, tags e taxonomia preservados",
+      "MAN-3922: banco canônico e estados de atividade preservados"
     ],
     "static_validation": {
       "ids_exact_and_unique": true,
@@ -69,7 +115,7 @@
       "answer_preserved": true,
       "source_locator_present": true
     },
-    "next_lot": "Continuar revisão individual de Manobrabilidade após MAN-3921; não iniciar NAR antes de fechar o banco."
+    "next_lot": "Continuar revisão individual de Manobrabilidade a partir de MAN-3923; não iniciar NAR antes de fechar o banco."
   },
   "questions": [
     {
@@ -110,6 +156,68 @@
         "locator": "Chapter 7, §§7.1–7.3.1, pp. 78–92 (páginas impressas)."
       },
       "explanation": "A sequência é V–F–V–F–V (alternativa B). I é verdadeira: apêndices imersos acrescentam resistência ao casco nu e alteram o escoamento local (§7.2, p.82). II é falsa: vento verdadeiro é o vento meteorológico que existiria independentemente do movimento do navio; ângulo de abatimento descreve escoamento lateral relativo (§7.3.1, pp.91–92). III é verdadeira: abatimento não nulo produz escoamento assimétrico, sustentação hidrodinâmica e resistência induzida (§§7.1–7.1.2, pp.78–79). IV é falsa: sustentação/resistência induzida não é equivalente à resistência viscosa de apêndices, que inclui atrito e perdas de pressão (§§7.1 e 7.2). V é verdadeira: mesmo com vento verdadeiro nulo, o navio em movimento atravessa o ar e sofre arrasto na parte emersa (§7.3, p.91)."
+    },
+    {
+      "id": "MAN-3922",
+      "question": "Com base em “Principles of Naval Architecture, Volume II”, complete corretamente as lacunas e assinale a opção que apresenta a sequência adequada:\n(I) Ao se aproximar de Fn = 0,45, a resistência de ondas em um casco de deslocamento pode: = ______\n(II) O uso de um bulbo de proa pode reduzir a resistência de ondas quando: = ______\n(III) A resistência de ondas, como força longitudinal resultante sobre o casco, decorre de: = ______\n(IV) A resistência adicional em ondas do mar resulta, entre outros mecanismos, de: = ______\n(V) No padrão de ondas de Kelvin, o semiângulo entre os limites externos do leque e a trajetória do navio, em águas profundas, é aproximadamente: = ______",
+      "options": [
+        {
+          "key": "A",
+          "text": "a variação das pressões normais do fluido, causada pelas ondas, produz uma força resultante longitudinal sobre o casco. — os sistemas de ondas do casco e do bulbo interferem favoravelmente, se o bulbo estiver corretamente posicionado. — pode crescer aproximadamente com a sexta potência da velocidade ou mais. — ação direta das ondas, difração e reflexão pelo casco, movimentos do navio (os seis graus de liberdade), ondas de amortecimento radiadas pelo casco em oscilação e ação do leme. — 19°28′"
+        },
+        {
+          "key": "B",
+          "text": "os sistemas de ondas do casco e do bulbo interferem favoravelmente, se o bulbo estiver corretamente posicionado. — pode crescer aproximadamente com a sexta potência da velocidade ou mais. — a variação das pressões normais do fluido, causada pelas ondas, produz uma força resultante longitudinal sobre o casco. — 19°28′ — ação direta das ondas, difração e reflexão pelo casco, movimentos do navio (os seis graus de liberdade), ondas de amortecimento radiadas pelo casco em oscilação e ação do leme."
+        },
+        {
+          "key": "C",
+          "text": "pode crescer aproximadamente com a sexta potência da velocidade ou mais. — os sistemas de ondas do casco e do bulbo interferem favoravelmente, se o bulbo estiver corretamente posicionado. — a variação das pressões normais do fluido, causada pelas ondas, produz uma força resultante longitudinal sobre o casco. — ação direta das ondas, difração e reflexão pelo casco, movimentos do navio (os seis graus de liberdade), ondas de amortecimento radiadas pelo casco em oscilação e ação do leme. — 19°28′"
+        },
+        {
+          "key": "D",
+          "text": "ação direta das ondas, difração e reflexão pelo casco, movimentos do navio (os seis graus de liberdade), ondas de amortecimento radiadas pelo casco em oscilação e ação do leme. — a variação das pressões normais do fluido, causada pelas ondas, produz uma força resultante longitudinal sobre o casco. — os sistemas de ondas do casco e do bulbo interferem favoravelmente, se o bulbo estiver corretamente posicionado. — pode crescer aproximadamente com a sexta potência da velocidade ou mais. — 19°28′"
+        },
+        {
+          "key": "E",
+          "text": "19°28′ — ação direta das ondas, difração e reflexão pelo casco, movimentos do navio (os seis graus de liberdade), ondas de amortecimento radiadas pelo casco em oscilação e ação do leme. — a variação das pressões normais do fluido, causada pelas ondas, produz uma força resultante longitudinal sobre o casco. — os sistemas de ondas do casco e do bulbo interferem favoravelmente, se o bulbo estiver corretamente posicionado. — pode crescer aproximadamente com a sexta potência da velocidade ou mais."
+        }
+      ],
+      "correct_answer": "C",
+      "taxonomy": {
+        "subject_id": "I",
+        "subject_slug": "manobrabilidade",
+        "bibliography_id": "pna-v2",
+        "chapter_id": "pna-v2::ch5-s4",
+        "topic_id": "I-pna-v2-ch5-s4-1-2-resistencia-de-ondas",
+        "subtopic_id": null
+      },
+      "tracking": {
+        "subject_slug": "manobrabilidade",
+        "work": {
+          "id": "pna-v2",
+          "title": "LEWIS — Principles of Naval Architecture, Volume II",
+          "author": "LEWIS, Edward V. (ed.)"
+        },
+        "chapter": {
+          "id": "pna-v2::ch5-s4",
+          "number": "ch5-s4",
+          "title": "Chapter V – Resistance (seções citadas no localizador)",
+          "label": "Chapter V – Resistance (seções citadas no localizador)"
+        },
+        "section": "Chapter V – Resistance (Volume II), §§4.1–4.3, §5.3 e §8.10 (páginas impressas 15–17, 34 e 79–80); referência complementar para o item IV: Chapter VIII – Motions in Waves (Volume III), §5.6 (páginas impressas 118–120).",
+        "module": "1. Resistência do navio e métodos de obtenção",
+        "topic": {
+          "id": "I-pna-v2-ch5-s4-1-2-resistencia-de-ondas",
+          "title": "Resistência de ondas"
+        }
+      },
+      "source": {
+        "author": "LEWIS, Edward V. (ed.)",
+        "title": "Principles of Naval Architecture, Volume II",
+        "edition": "3. ed., 1988-1989",
+        "locator": "Chapter V – Resistance (Volume II), §§4.1–4.3, §5.3 e §8.10 (páginas impressas 15–17, 34 e 79–80); referência complementar para o item IV: Chapter VIII – Motions in Waves (Volume III), §5.6 (páginas impressas 118–120)."
+      },
+      "explanation": "Sequência correta: C. (I) Em Fn próximo de 0,45, a resistência de ondas pode variar com uma potência da velocidade de seis ou mais (PNA Vol. II, Chapter V, §4.3, p.17). (II) Um bulbo corretamente posicionado reduz a resistência quando o sistema de ondas do bulbo interfere favoravelmente com o sistema do casco (PNA Vol. II, Chapter V, §8.10, pp.79–80). (III) A resistência de ondas é a força longitudinal resultante da distribuição de pressões normais sobre o casco alterada pelas ondas (PNA Vol. II, Chapter V, §4.1, p.15). (IV) A resistência adicional em ondas inclui ação direta do vento e das ondas, difração/reflexão, efeitos dos movimentos do navio, ondas de amortecimento radiadas pelo casco oscilante e ação do leme (PNA Vol. II, Chapter V, §5.3, p.34; PNA Vol. III, Chapter VIII, §5.6, pp.118–120). (V) O semiângulo do padrão de Kelvin é aproximadamente 19°28′ em relação à trajetória (PNA Vol. II, Chapter V, §4.2, pp.15–16)."
     }
   ]
 }
