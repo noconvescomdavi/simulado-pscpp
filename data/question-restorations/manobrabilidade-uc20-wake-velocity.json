@@ -1,0 +1,29 @@
+{
+  "audit": {
+    "audit_id": "PSCPP-MAN-UC20-M2-20261230",
+    "baseline_main_sha": "ed166b3cab90597c527b286c8fe526d873f1260d",
+    "source_file_id": "file_000000000f84820eb81fc2f39af35ba5",
+    "drive_file_id": "1Zymbk_t99_IUAHNyoNrcCWCkBLwIX8Ok",
+    "source_locator": "Crenshaw, Naval Shiphandling, 4th ed., Chapter 2, printed p.22 / PDF p.33; blade velocity diagram, Figure 2-6 on PDF p.34",
+    "reason": "Remove reference to a diagram not embedded in the student-facing item and state the velocity relation required to solve it."
+  },
+  "questions": [
+    {
+      "id": "MAN-NSH-C02-UC20-M2",
+      "question": "Em determinada posição do disco, a velocidade da following wake aumenta, mantendo-se constantes a velocidade do navio e o rpm. Considere VA = velocidade do navio menos velocidade da following wake. Qual sequência de efeitos é compatível com essa mudança?",
+      "correct_answer": "B",
+      "explanation": "Como VA é a velocidade do navio menos a velocidade da esteira, o aumento da following wake reduz VA. Com o rpm constante, a componente tangencial permanece associada ao raio e à rotação; a resultante V0 e o ângulo de ataque mudam, podendo alterar o thrust e o torque locais. A relação e a cadeia de efeitos são descritas por Crenshaw no diagrama de velocidades da seção da pá.",
+      "provenance": {
+        "method": "individual-source-audit",
+        "baseline_main_sha": "ed166b3cab90597c527b286c8fe526d873f1260d",
+        "source_file_id": "file_000000000f84820eb81fc2f39af35ba5",
+        "source_locator": "Chapter 2, blade velocity diagram, printed p.22 / PDF p.33; Figure 2-6, PDF p.34",
+        "related_ids_checked": [
+          "MAN-NSH-C02-UC20-M1",
+          "MAN-NSH-C02-UC20-M3"
+        ],
+        "editorial_reason": "The original stem referred to a diagram from the book without including that diagram in the student-facing item. The revised stem makes the VA relationship explicit, so the item is self-contained while retaining the original assessed concept and answer B."
+      }
+    }
+  ]
+}
