@@ -5,6 +5,7 @@ import { historicalSubject } from "../lib/historical-exam-blueprint.js";
 import { collectActivePscppQuestions } from "../lib/pscpp-exam-source.js";
 import { questionQualityState } from "../lib/question-quality-policy.js";
 import { reformulateLeakingStem } from "../lib/question-quality.js";
+import importedQuestions20261230Second from "../data/pscpp/imported-questions-20261230-02.json";
 import importedQuestions20261230 from "../data/pscpp/imported-questions-20261230.json";
 import { validateQuestionTaxonomy } from "../lib/question-taxonomy.js";
 import santosLote003 from "../data/question-extensions/manobrabilidade-santos-lote-003.json";
@@ -49,6 +50,34 @@ for (const question of imported20261230) {
   assert.ok(isPscppEditoriallyEligible(runtime));
   assert.deepEqual(validateQuestionTaxonomy(runtime, runtime.source_subject).errors, []);
 }
+
+// Segundo lote: respostas apuradas sem gabarito fornecido, pendências isoladas.
+const secondImport = importedQuestions20261230Second;
+assert.equal(secondImport.raw_occurrences, 69);
+assert.equal(secondImport.duplicates.length, 4);
+assert.equal(secondImport.questions.length, 64);
+assert.equal(secondImport.quarantined_questions.length, 1);
+assert.equal(new Set([...secondImport.questions, ...secondImport.quarantined_questions].map(q => q.id)).size, 65);
+for (const question of secondImport.questions) {
+  const runtime = runtimeById.get(question.id);
+  assert.ok(runtime, `Questão do segundo lote ausente: ${question.id}`);
+  assert.equal(runtime.question, question.question);
+  assert.deepEqual(runtime.options, question.options);
+  assert.equal(runtime.correct_answer, question.correct_answer);
+  assert.ok(/^[A-E]$/.test(question.correct_answer));
+  assert.equal(question.validation.key_transcribed, false);
+  assert.equal(question.validation.key_reviewed, true);
+  assert.equal(question.options.length, 5);
+  assert.ok(isPscppEditoriallyEligible(runtime));
+  assert.deepEqual(validateQuestionTaxonomy(runtime, runtime.source_subject).errors, []);
+}
+for (const question of secondImport.quarantined_questions) {
+  assert.equal(question.active, false);
+  assert.equal(question.correct_answer, null);
+  assert.ok(!runtimeById.has(question.id));
+}
+for (const d of secondImport.duplicates) assert.ok(runtimeById.has(d.existing_id));
+console.log("Segundo lote de importação: 64 ativas, 1 em quarentena, 4 duplicatas suprimidas.");
 
 const santosActive=new Set(activePscpp.filter(q=>/^MSN21-REV-\d{3}$/.test(String(q.id))).map(q=>String(q.id)));
 const santosMissing=Array.from({length:150},(_,i)=>"MSN21-REV-"+String(i+1).padStart(3,"0")).filter(id=>!santosActive.has(id));
