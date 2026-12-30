@@ -5,14 +5,14 @@ import { collectActiveQuestionBanks } from "../lib/question-banks-source.js";
 import { questionQualityState } from "../lib/question-quality-policy.js";
 import { questionMatchesFilters, buildQuestionFilterFacets } from "../lib/question-filters.js";
 const expected = new Map([
- ["MAN-1715",{answer:"E",chapter:"pna-v2::ch6-s6",query:"Passo geométrico"}],
+ ["MAN-1715",{answer:"E",chapter:"pna-v2::ch6-s6",query:"Passo geométrico",locator:"§6.2 — Geometry of Helix, printed pp. 164–165."}],
  ["MAN-1716",{answer:"A",chapter:"pna-v2::ch6-s2",query:"Razão de avanço"}],
- ["MAN-1717",{answer:"B",chapter:"pna-v2::ch6-s7",query:"Cavitação"}],
- ["MAN-1718",{answer:"C",chapter:"pna-v2::ch6-s10",query:"Propulsor de passo controlável"}],
+ ["MAN-1717",{answer:"B",chapter:"pna-v2::ch6-s7",query:"Cavitação",locator:"§7 — Cavitation, printed pp. 172–175."}],
+ ["MAN-1718",{answer:"C",chapter:"pna-v2::ch6-s10",query:"Propulsor de passo controlável",locator:"§10.6 — Controllable-Pitch Propellers, printed pp. 230–231."}],
  ["MAN-1719",{answer:"D",chapter:"pna-v2::ch6-s4",query:"Interação casco-propulsor"}],
  ["MAN-1720",{answer:"E",chapter:"pna-v2::ch6-s4",query:"Dedução de empuxo"}],
  ["MAN-1721",{answer:"A",chapter:"pna-v2::ch6-s1",query:"Eficiência propulsiva"}],
- ["MAN-1722",{answer:"B",chapter:"pna-v2::ch6-s10",query:"Propulsores contra-rotativos"}],
+ ["MAN-1722",{answer:"B",chapter:"pna-v2::ch6-s10",query:"Propulsores contra-rotativos",locator:"§10.7 — Tandem and Contrarotating Propellers, printed pp. 231–232."}],
 ]);
 const originals = new Map(canonical.questions.map(q=>[String(q.id),q]));
 for (const [id,item] of expected) {
