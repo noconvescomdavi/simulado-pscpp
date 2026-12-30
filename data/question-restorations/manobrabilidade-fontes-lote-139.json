@@ -1,0 +1,657 @@
+{
+  "audit": {
+    "batch": "Manobrabilidade lote 139 — MAN-1790–1794",
+    "audit_id": "PSCPP-MAN-139",
+    "reviewed_on": "2026-12-30",
+    "baseline_main_sha": "ed166b3cab90597c527b286c8fe526d873f1260d",
+    "canonical_bank_path": "data/questions/manobrabilidade.json",
+    "canonical_bank_blob_sha": "7d91a960b5901e1595e723d0382ddd3693616a62",
+    "restoration_loader_path": "lib/question-restorations.js",
+    "source_files": [
+      {
+        "title": "Principles of Naval Architecture — Second Revision, Volume III",
+        "edition": "Second Revision, 1988; copyright 1989; first printing November 1989",
+        "google_drive_file_id": "1Za6N1Cbbo6v_ZZ-g1UxFWQ82SLsMrOjp",
+        "drive_url": "https://drive.google.com/file/d/1Za6N1Cbbo6v_ZZ-g1UxFWQ82SLsMrOjp/view",
+        "checked_locators": [
+          "Chapter IX §3.2(b), printed p.196 / PDF p.205",
+          "Chapter IX §10.9, printed p.263 / PDF p.272, Eq.95"
+        ]
+      },
+      {
+        "title": "Explanatory Notes to the Standards for Ship Manoeuvrability",
+        "edition": "IMO MSC/Circ.1053, 16 December 2002",
+        "official_url": "https://www.register-iri.com/wp-content/uploads/MSC.1-Circ.1053.pdf",
+        "checked_locators": [
+          "Annex Appendix 4 §2.1.6, printed p.30 / PDF p.32"
+        ]
+      },
+      {
+        "title": "Standards for Ship Manoeuvrability",
+        "edition": "IMO Resolution MSC.137(76), adopted 4 December 2002",
+        "official_url": "https://navcen.uscg.gov/sites/default/files/pdf/marcomms/imo/msc_resolutions/Resolution%20MSC.137%2876%29.pdf",
+        "checked_locators": [
+          "Annex 6 §§4.2.10–4.2.11, printed p.4",
+          "Annex 6 §5.3.3.1, printed p.5"
+        ]
+      }
+    ],
+    "records": [
+      {
+        "id": "MAN-1790",
+        "answer_before": "E",
+        "answer_after": "E",
+        "primary_locator": "Lewis III, Chapter IX §3.2(b), printed p.196 / PDF p.205",
+        "related_ids_checked": [
+          "MAN-331",
+          "MAN-384"
+        ],
+        "result": "rewritten-to-distinguish-controls-fixed-and-working",
+        "source_evidence": "Lewis states that a conventional self-propelled ship with stern propulsion cannot possess directional or positional stability with controls fixed in the horizontal plane, but must possess both with controls working."
+      },
+      {
+        "id": "MAN-1791",
+        "answer_before": "A",
+        "answer_after": "A",
+        "primary_locator": "IMO MSC/Circ.1053, Annex Appendix 4 §2.1.6, printed p.30 / PDF p.32",
+        "related_ids_checked": [
+          "MAN-181",
+          "MAN-332",
+          "MAN-1035"
+        ],
+        "result": "rewritten-as-procedure-not-generic-definition",
+        "source_evidence": "The direct spiral procedure specifies steady initial course/speed, data recording, about 15° rudder held until yaw rate is constant for about one minute, then approximately 5° increments held until each steady yaw rate is obtained."
+      },
+      {
+        "id": "MAN-1792",
+        "answer_before": "B",
+        "answer_after": "B",
+        "primary_locator": "IMO MSC.137(76), Annex 6 §§4.2.10–4.2.11, printed p.4",
+        "related_ids_checked": [
+          "MAN-225",
+          "MAN-226",
+          "MAN-382",
+          "MAN-487"
+        ],
+        "result": "rewritten-to-test-track-reach-definition",
+        "source_evidence": "Track reach is the distance along the path described by the midship point from the full-astern order position until the ship stops in the water."
+      },
+      {
+        "id": "MAN-1793",
+        "answer_before": "C",
+        "answer_after": "C",
+        "primary_locator": "Lewis III, Chapter IX §10.9, printed p.263 / PDF p.272, Eq.95",
+        "related_ids_checked": [
+          "MAN-335",
+          "MAN-386",
+          "MAN-388",
+          "MAN-439",
+          "MAN-440",
+          "MAN-441"
+        ],
+        "result": "rewritten-to-test-work-energy-backing-speed",
+        "source_evidence": "Lewis explains that astern speed V from rest is estimated by equating the work of accelerating force X over distance S to the ship's kinetic energy at V."
+      },
+      {
+        "id": "MAN-1794",
+        "answer_before": "D",
+        "answer_after": "D",
+        "primary_locator": "IMO MSC.137(76), Annex 6 §5.3.3.1, printed p.5",
+        "related_ids_checked": [
+          "MAN-337",
+          "MAN-433",
+          "MAN-486",
+          "MAN-601",
+          "MAN-644"
+        ],
+        "result": "rewritten-as-numeric-first-overshoot-application",
+        "source_evidence": "For 10 s ≤ L/V < 30 s, the first overshoot limit is (5 + 1/2(L/V)) degrees; 216 m / 12 m/s = 18 s, yielding 14 degrees."
+      }
+    ],
+    "preserved_invariants": [
+      "All five MAN IDs preserved",
+      "Existing answer keys E/A/B/C/D preserved",
+      "Canonical bank not edited",
+      "Student history and existing activity fields preserved by content-only restoration",
+      "No quarantined question reactivated",
+      "Separate Simulado PSCPP bank untouched",
+      "No Neon or user data changed"
+    ],
+    "static_validation": {
+      "ids_exact_and_unique": true,
+      "options_a_to_e_unique_texts": true,
+      "answer_exists": true,
+      "answer_preserved": true,
+      "source_locator_present": true,
+      "topic_and_module_preserved": true
+    },
+    "next_lot": "After this batch passes serving/filtros/build and review, continue Manobrabilidade with MAN-1795 onward; do not start NAR until Manobrabilidade is complete."
+  },
+  "questions": [
+    {
+      "id": "MAN-1790",
+      "subject": "Manobrabilidade do Navio",
+      "module": "4. Controlabilidade e padrões de manobrabilidade",
+      "topic_code": "4.34",
+      "topic": "Estabilidade direcional",
+      "difficulty": "Médio",
+      "style": "Conceitual",
+      "question": "Considere um navio autopropelido convencional, com propulsão a hélice na popa, navegando em mar aberto no plano horizontal. Segundo Lewis, qual afirmação distingue corretamente a estabilidade direcional com controles fixos daquela com controles trabalhando?",
+      "options": [
+        {
+          "key": "A",
+          "text": "Com o leme fixo a meio, a estabilidade direcional é garantida sempre que o navio apresente estabilidade em linha reta."
+        },
+        {
+          "key": "B",
+          "text": "A estabilidade direcional com controles fixos é obrigatória em qualquer navio autopropelido, independentemente da configuração propulsiva."
+        },
+        {
+          "key": "C",
+          "text": "A estabilidade direcional somente existe quando o navio está parado e sem ação do propulsor."
+        },
+        {
+          "key": "D",
+          "text": "A estabilidade direcional com controles trabalhando significa que o navio retorna necessariamente à mesma posição transversal da trajetória original."
+        },
+        {
+          "key": "E",
+          "text": "No caso descrito, o navio não pode possuir estabilidade direcional com controles fixos no plano horizontal; deve possuir estabilidade direcional com os controles trabalhando, sob governo manual ou automático."
+        }
+      ],
+      "correct_answer": "E",
+      "explanation": "Lewis distingue estabilidade posicional, direcional e em linha reta. Para navio autopropelido convencional com propulsão a ré no plano horizontal, não há estabilidade posicional nem direcional com controles fixos, pois não existe o mecanismo de restauração hidrostática horizontal. O navio deve, porém, apresentar estabilidade direcional com controles trabalhando, por governo manual ou automático. A alternativa E expressa essa distinção; estabilidade direcional não é sinônimo de estabilidade transversal nem de estabilidade em linha reta.",
+      "source": {
+        "author": "LEWIS, Edward V. (ed.)",
+        "title": "Principles of Naval Architecture — Second Revision, Volume III",
+        "edition": "Second Revision, 1988; copyright 1989; first printing November 1989",
+        "locator": "Chapter IX, §3.2(b), printed p.196 (PDF p.205); distinction introduced in §3.1, printed p.195 (PDF p.204)."
+      },
+      "tags": [
+        "Controlabilidade e padrões de manobrabilidade",
+        "manobrabilidade",
+        "auditoria-individual",
+        "PSCPP-MAN-139",
+        "Estabilidade direcional",
+        "pna-v3",
+        "pna-v3::ch9-s3"
+      ],
+      "taxonomy": {
+        "subject_id": "I",
+        "subject_slug": "manobrabilidade",
+        "bibliography_id": "pna-v3",
+        "chapter_id": "pna-v3::ch9-s3",
+        "topic_id": "I-msc137-annex6-4-34-estabilidade-direcional",
+        "subtopic_id": null
+      },
+      "tracking": {
+        "subject_slug": "manobrabilidade",
+        "work": {
+          "id": "pna-v3",
+          "title": "Principles of Naval Architecture — Second Revision, Volume III",
+          "author": "LEWIS, Edward V. (ed.)"
+        },
+        "chapter": {
+          "id": "pna-v3::ch9-s3",
+          "number": "ch9-s3",
+          "title": "Chapter IX — Section 3: Motion Stability",
+          "label": "pna-v3::ch9-s3"
+        },
+        "section": "Chapter IX, §3.2(b), printed p.196 (PDF p.205); distinction introduced in §3.1, printed p.195 (PDF p.204).",
+        "module": "4. Controlabilidade e padrões de manobrabilidade",
+        "topic": {
+          "id": "I-msc137-annex6-4-34-estabilidade-direcional",
+          "title": "Estabilidade direcional"
+        }
+      },
+      "provenance": {
+        "method": "individual-source-audit",
+        "rewrite_reason": "replaced-generic-template-with-source-specific-single-answer-item",
+        "source_audit": {
+          "audit_id": "PSCPP-MAN-139",
+          "reviewed_on": "2026-12-30",
+          "baseline_main_sha": "ed166b3cab90597c527b286c8fe526d873f1260d",
+          "canonical_blob_sha": "7d91a960b5901e1595e723d0382ddd3693616a62",
+          "prior_served_layer": "canonical",
+          "primary_source": {
+            "author": "LEWIS, Edward V. (ed.)",
+            "title": "Principles of Naval Architecture — Second Revision, Volume III",
+            "edition": "Second Revision, 1988; copyright 1989; first printing November 1989",
+            "locator": "Chapter IX, §3.2(b), printed p.196 (PDF p.205); distinction introduced in §3.1, printed p.195 (PDF p.204).",
+            "drive_file_id": "1Za6N1Cbbo6v_ZZ-g1UxFWQ82SLsMrOjp",
+            "official_url": null
+          },
+          "evidence": "Lewis states that a conventional self-propelled ship with stern propulsion cannot possess directional or positional stability with controls fixed in the horizontal plane, but must possess both with controls working.",
+          "related_ids_checked": [
+            "MAN-331",
+            "MAN-384"
+          ]
+        },
+        "preserve_answer": true,
+        "preserve_identity": true
+      }
+    },
+    {
+      "id": "MAN-1791",
+      "subject": "Manobrabilidade do Navio",
+      "module": "4. Controlabilidade e padrões de manobrabilidade",
+      "topic_code": "4.35",
+      "topic": "Curva espiral",
+      "difficulty": "Médio",
+      "style": "Normativa",
+      "question": "Durante a execução de uma espiral direta para investigar a estabilidade dinâmica, qual procedimento corresponde à orientação da IMO para obter pontos confiáveis da relação entre taxa de guinada e ângulo do leme?",
+      "options": [
+        {
+          "key": "A",
+          "text": "Estabelecer rumo e velocidade estáveis, iniciar o registro, aplicar cerca de 15° de leme até a taxa de guinada permanecer constante por aproximadamente um minuto e, depois, reduzir o leme em incrementos próximos de 5°, aguardando uma taxa de guinada estacionária em cada ponto."
+        },
+        {
+          "key": "B",
+          "text": "Aplicar alternadamente 10° de leme sempre que o rumo variar 10°, encerrando o ensaio após o terceiro execute."
+        },
+        {
+          "key": "C",
+          "text": "Manter o leme a meio durante todo o ensaio e registrar somente o tempo necessário para o navio parar."
+        },
+        {
+          "key": "D",
+          "text": "Alterar simultaneamente rotação do propulsor e ângulo do leme em intervalos aleatórios, sem aguardar estabilização da taxa de guinada."
+        },
+        {
+          "key": "E",
+          "text": "Executar uma única curva de 360° com leme máximo e utilizar apenas o diâmetro tático como resultado da espiral."
+        }
+      ],
+      "correct_answer": "A",
+      "explanation": "A MSC/Circ.1053, Appendix 4, §2.1.6, descreve a espiral direta como uma sequência controlada: rumo e velocidade estáveis; início do registro; aplicação de aproximadamente 15° de leme até a taxa de guinada ficar constante por cerca de um minuto; reduções sucessivas de aproximadamente 5°, mantendo cada ângulo até obter e registrar taxa de guinada estacionária; repetição para ângulos de ambos os bordos. O procedimento evita confundir transientes com instabilidade.",
+      "source": {
+        "author": "INTERNATIONAL MARITIME ORGANIZATION (IMO)",
+        "title": "Explanatory Notes to the Standards for Ship Manoeuvrability",
+        "edition": "MSC/Circ.1053, 16 December 2002",
+        "locator": "Annex, Appendix 4, §2.1.6, printed p.30 (PDF p.32)."
+      },
+      "tags": [
+        "Controlabilidade e padrões de manobrabilidade",
+        "manobrabilidade",
+        "auditoria-individual",
+        "PSCPP-MAN-139",
+        "Curva espiral",
+        "msc1053",
+        "msc1053::app4"
+      ],
+      "taxonomy": {
+        "subject_id": "I",
+        "subject_slug": "manobrabilidade",
+        "bibliography_id": "msc1053",
+        "chapter_id": "msc1053::app4",
+        "topic_id": "I-msc137-annex6-4-35-curva-espiral",
+        "subtopic_id": null
+      },
+      "tracking": {
+        "subject_slug": "manobrabilidade",
+        "work": {
+          "id": "msc1053",
+          "title": "Explanatory Notes to the Standards for Ship Manoeuvrability",
+          "author": "INTERNATIONAL MARITIME ORGANIZATION (IMO)"
+        },
+        "chapter": {
+          "id": "msc1053::app4",
+          "number": "app4",
+          "title": "Appendix 4 — Additional Manoeuvres",
+          "label": "msc1053::app4"
+        },
+        "section": "Annex, Appendix 4, §2.1.6, printed p.30 (PDF p.32).",
+        "module": "4. Controlabilidade e padrões de manobrabilidade",
+        "topic": {
+          "id": "I-msc137-annex6-4-35-curva-espiral",
+          "title": "Curva espiral"
+        }
+      },
+      "provenance": {
+        "method": "individual-source-audit",
+        "rewrite_reason": "replaced-generic-template-with-source-specific-single-answer-item",
+        "source_audit": {
+          "audit_id": "PSCPP-MAN-139",
+          "reviewed_on": "2026-12-30",
+          "baseline_main_sha": "ed166b3cab90597c527b286c8fe526d873f1260d",
+          "canonical_blob_sha": "7d91a960b5901e1595e723d0382ddd3693616a62",
+          "prior_served_layer": "canonical",
+          "primary_source": {
+            "author": "INTERNATIONAL MARITIME ORGANIZATION (IMO)",
+            "title": "Explanatory Notes to the Standards for Ship Manoeuvrability",
+            "edition": "MSC/Circ.1053, 16 December 2002",
+            "locator": "Annex, Appendix 4, §2.1.6, printed p.30 (PDF p.32).",
+            "drive_file_id": null,
+            "official_url": "https://www.register-iri.com/wp-content/uploads/MSC.1-Circ.1053.pdf"
+          },
+          "evidence": "The direct spiral procedure specifies steady initial course/speed, data recording, about 15° rudder held until yaw rate is constant for about one minute, then approximately 5° increments held until each steady yaw rate is obtained.",
+          "related_ids_checked": [
+            "MAN-181",
+            "MAN-332",
+            "MAN-1035"
+          ]
+        },
+        "preserve_answer": true,
+        "preserve_identity": true
+      }
+    },
+    {
+      "id": "MAN-1792",
+      "subject": "Manobrabilidade do Navio",
+      "module": "4. Controlabilidade e padrões de manobrabilidade",
+      "topic_code": "4.36",
+      "topic": "Parada crash stop",
+      "difficulty": "Difícil",
+      "style": "Normativa",
+      "question": "No ensaio padronizado de parada com ordem de máquina a toda força a ré, o relatório deve registrar o track reach. De acordo com a definição da MSC.137(76), essa grandeza corresponde a qual distância?",
+      "options": [
+        {
+          "key": "A",
+          "text": "À distância longitudinal percorrida pelo navio desde a velocidade de teste até a rotação do propulsor atingir zero, ainda que o navio continue com seguimento."
+        },
+        {
+          "key": "B",
+          "text": "À distância ao longo da trajetória descrita pelo ponto médio do navio, desde a posição em que é dada a ordem de toda força a ré até a posição em que o navio para na água."
+        },
+        {
+          "key": "C",
+          "text": "À distância transversal entre o rumo inicial e a posição final do centro de gravidade, independentemente do caminho percorrido."
+        },
+        {
+          "key": "D",
+          "text": "À distância entre a proa e o ponto de parada, medida somente depois de cessar a corrente de esteira."
+        },
+        {
+          "key": "E",
+          "text": "À distância percorrida durante a reversão do motor, excluindo o trecho navegado após o desenvolvimento do empuxo a ré."
+        }
+      ],
+      "correct_answer": "B",
+      "explanation": "A MSC.137(76), Annex 6, §4.2.10, define o full astern stopping test como a determinação do track reach desde a ordem de toda força a ré até o navio parar na água. O §4.2.11 define track reach como a distância ao longo do caminho descrito pelo ponto médio do navio, entre a posição da ordem e a posição de parada. Portanto, a alternativa B é a única que preserva simultaneamente o ponto de referência, o percurso e os dois marcos temporais.",
+      "source": {
+        "author": "INTERNATIONAL MARITIME ORGANIZATION (IMO)",
+        "title": "Standards for Ship Manoeuvrability",
+        "edition": "Resolution MSC.137(76), adopted 4 December 2002",
+        "locator": "Annex 6, §§4.2.10–4.2.11, printed p.4."
+      },
+      "tags": [
+        "Controlabilidade e padrões de manobrabilidade",
+        "manobrabilidade",
+        "auditoria-individual",
+        "PSCPP-MAN-139",
+        "Parada crash stop",
+        "msc137",
+        "msc137::annex6"
+      ],
+      "taxonomy": {
+        "subject_id": "I",
+        "subject_slug": "manobrabilidade",
+        "bibliography_id": "msc137",
+        "chapter_id": "msc137::annex6",
+        "topic_id": "I-msc137-annex6-4-36-parada-crash-stop",
+        "subtopic_id": null
+      },
+      "tracking": {
+        "subject_slug": "manobrabilidade",
+        "work": {
+          "id": "msc137",
+          "title": "Standards for Ship Manoeuvrability",
+          "author": "INTERNATIONAL MARITIME ORGANIZATION (IMO)"
+        },
+        "chapter": {
+          "id": "msc137::annex6",
+          "number": "annex6",
+          "title": "Annex 6 — Standards for Ship Manoeuvrability",
+          "label": "msc137::annex6"
+        },
+        "section": "Annex 6, §§4.2.10–4.2.11, printed p.4.",
+        "module": "4. Controlabilidade e padrões de manobrabilidade",
+        "topic": {
+          "id": "I-msc137-annex6-4-36-parada-crash-stop",
+          "title": "Parada crash stop"
+        }
+      },
+      "provenance": {
+        "method": "individual-source-audit",
+        "rewrite_reason": "replaced-generic-template-with-source-specific-single-answer-item",
+        "source_audit": {
+          "audit_id": "PSCPP-MAN-139",
+          "reviewed_on": "2026-12-30",
+          "baseline_main_sha": "ed166b3cab90597c527b286c8fe526d873f1260d",
+          "canonical_blob_sha": "7d91a960b5901e1595e723d0382ddd3693616a62",
+          "prior_served_layer": "canonical",
+          "primary_source": {
+            "author": "INTERNATIONAL MARITIME ORGANIZATION (IMO)",
+            "title": "Standards for Ship Manoeuvrability",
+            "edition": "Resolution MSC.137(76), adopted 4 December 2002",
+            "locator": "Annex 6, §§4.2.10–4.2.11, printed p.4.",
+            "drive_file_id": null,
+            "official_url": "https://navcen.uscg.gov/sites/default/files/pdf/marcomms/imo/msc_resolutions/Resolution%20MSC.137%2876%29.pdf"
+          },
+          "evidence": "Track reach is the distance along the path described by the midship point from the full-astern order position until the ship stops in the water.",
+          "related_ids_checked": [
+            "MAN-225",
+            "MAN-226",
+            "MAN-382",
+            "MAN-487"
+          ]
+        },
+        "preserve_answer": true,
+        "preserve_identity": true
+      }
+    },
+    {
+      "id": "MAN-1793",
+      "subject": "Manobrabilidade do Navio",
+      "module": "4. Controlabilidade e padrões de manobrabilidade",
+      "topic_code": "4.37",
+      "topic": "Movimento a ré",
+      "difficulty": "Fácil",
+      "style": "Aplicada",
+      "question": "Ao estimar a velocidade a ré alcançada por um navio que parte do repouso após percorrer uma distância S, Lewis apresenta uma relação baseada no trabalho da força aceleradora X. Qual interpretação física corresponde à Eq. (95)?",
+      "options": [
+        {
+          "key": "A",
+          "text": "A velocidade é obtida igualando a distância S ao deslocamento angular do propulsor, sem considerar energia ou força."
+        },
+        {
+          "key": "B",
+          "text": "O cálculo considera apenas a potência nominal do motor, independentemente da distância percorrida e da força efetiva."
+        },
+        {
+          "key": "C",
+          "text": "O trabalho associado à força aceleradora X ao longo da distância S é igual à energia cinética do navio na velocidade a ré V alcançada."
+        },
+        {
+          "key": "D",
+          "text": "A energia cinética permanece nula enquanto o navio estiver com movimento a ré, pois a força atua no sentido oposto ao avanço anterior."
+        },
+        {
+          "key": "E",
+          "text": "A velocidade a ré depende exclusivamente do tempo de reversão do motor, não do trabalho realizado sobre o navio."
+        }
+      ],
+      "correct_answer": "C",
+      "explanation": "Na seção sobre tempos, distâncias e velocidades a ré, Lewis descreve que a velocidade V alcançada a partir do repouso pode ser obtida igualando o produto da força aceleradora instantânea X pela distância percorrida S à energia cinética do navio na velocidade V. A Eq. (95) aplica o princípio trabalho–energia; não afirma que o movimento a ré seja hidrodinamicamente idêntico ao avanço.",
+      "source": {
+        "author": "LEWIS, Edward V. (ed.)",
+        "title": "Principles of Naval Architecture — Second Revision, Volume III",
+        "edition": "Second Revision, 1988; copyright 1989; first printing November 1989",
+        "locator": "Chapter IX, §10.9, “Backing Times, Distances, and Velocities”, printed p.263 (PDF p.272), Eq. (95)."
+      },
+      "tags": [
+        "Controlabilidade e padrões de manobrabilidade",
+        "manobrabilidade",
+        "auditoria-individual",
+        "PSCPP-MAN-139",
+        "Movimento a ré",
+        "pna-v3",
+        "pna-v3::ch9-s10"
+      ],
+      "taxonomy": {
+        "subject_id": "I",
+        "subject_slug": "manobrabilidade",
+        "bibliography_id": "pna-v3",
+        "chapter_id": "pna-v3::ch9-s10",
+        "topic_id": "I-msc137-annex6-4-37-movimento-a-re",
+        "subtopic_id": null
+      },
+      "tracking": {
+        "subject_slug": "manobrabilidade",
+        "work": {
+          "id": "pna-v3",
+          "title": "Principles of Naval Architecture — Second Revision, Volume III",
+          "author": "LEWIS, Edward V. (ed.)"
+        },
+        "chapter": {
+          "id": "pna-v3::ch9-s10",
+          "number": "ch9-s10",
+          "title": "Chapter IX — Section 10: Accelerating, Stopping and Backing",
+          "label": "pna-v3::ch9-s10"
+        },
+        "section": "Chapter IX, §10.9, “Backing Times, Distances, and Velocities”, printed p.263 (PDF p.272), Eq. (95).",
+        "module": "4. Controlabilidade e padrões de manobrabilidade",
+        "topic": {
+          "id": "I-msc137-annex6-4-37-movimento-a-re",
+          "title": "Movimento a ré"
+        }
+      },
+      "provenance": {
+        "method": "individual-source-audit",
+        "rewrite_reason": "replaced-generic-template-with-source-specific-single-answer-item",
+        "source_audit": {
+          "audit_id": "PSCPP-MAN-139",
+          "reviewed_on": "2026-12-30",
+          "baseline_main_sha": "ed166b3cab90597c527b286c8fe526d873f1260d",
+          "canonical_blob_sha": "7d91a960b5901e1595e723d0382ddd3693616a62",
+          "prior_served_layer": "canonical",
+          "primary_source": {
+            "author": "LEWIS, Edward V. (ed.)",
+            "title": "Principles of Naval Architecture — Second Revision, Volume III",
+            "edition": "Second Revision, 1988; copyright 1989; first printing November 1989",
+            "locator": "Chapter IX, §10.9, “Backing Times, Distances, and Velocities”, printed p.263 (PDF p.272), Eq. (95).",
+            "drive_file_id": "1Za6N1Cbbo6v_ZZ-g1UxFWQ82SLsMrOjp",
+            "official_url": null
+          },
+          "evidence": "Lewis explains that astern speed V from rest is estimated by equating the work of accelerating force X over distance S to the ship's kinetic energy at V.",
+          "related_ids_checked": [
+            "MAN-335",
+            "MAN-386",
+            "MAN-388",
+            "MAN-439",
+            "MAN-440",
+            "MAN-441"
+          ]
+        },
+        "preserve_answer": true,
+        "preserve_identity": true
+      }
+    },
+    {
+      "id": "MAN-1794",
+      "subject": "Manobrabilidade do Navio",
+      "module": "4. Controlabilidade e padrões de manobrabilidade",
+      "topic_code": "4.38",
+      "topic": "Critérios IMO",
+      "difficulty": "Médio",
+      "style": "Cálculo",
+      "question": "Em um ensaio zig-zag 10°/10°, um navio tem comprimento L = 216 m e velocidade de ensaio V = 12 m/s. Para 10 s ≤ L/V < 30 s, qual é o limite do primeiro ângulo de sobressinal estabelecido pela MSC.137(76)?",
+      "options": [
+        {
+          "key": "A",
+          "text": "13°."
+        },
+        {
+          "key": "B",
+          "text": "15°."
+        },
+        {
+          "key": "C",
+          "text": "12°."
+        },
+        {
+          "key": "D",
+          "text": "14°."
+        },
+        {
+          "key": "E",
+          "text": "16°."
+        }
+      ],
+      "correct_answer": "D",
+      "explanation": "Calcula-se primeiro L/V = 216/12 = 18 s. Como 18 s está no intervalo de 10 s a menos de 30 s, aplica-se o critério do primeiro sobressinal do Annex 6, §5.3.3.1: 5 + ½(L/V) = 5 + ½(18) = 14°. Logo, a alternativa D é a única correta. O cálculo utiliza L em metros e V em metros por segundo, conforme a própria resolução.",
+      "source": {
+        "author": "INTERNATIONAL MARITIME ORGANIZATION (IMO)",
+        "title": "Standards for Ship Manoeuvrability",
+        "edition": "Resolution MSC.137(76), adopted 4 December 2002",
+        "locator": "Annex 6, §5.3.3.1, printed p.5."
+      },
+      "tags": [
+        "Controlabilidade e padrões de manobrabilidade",
+        "manobrabilidade",
+        "auditoria-individual",
+        "PSCPP-MAN-139",
+        "Critérios IMO",
+        "msc137",
+        "msc137::annex6"
+      ],
+      "taxonomy": {
+        "subject_id": "I",
+        "subject_slug": "manobrabilidade",
+        "bibliography_id": "msc137",
+        "chapter_id": "msc137::annex6",
+        "topic_id": "I-msc137-annex6-4-38-criterios-imo",
+        "subtopic_id": null
+      },
+      "tracking": {
+        "subject_slug": "manobrabilidade",
+        "work": {
+          "id": "msc137",
+          "title": "Standards for Ship Manoeuvrability",
+          "author": "INTERNATIONAL MARITIME ORGANIZATION (IMO)"
+        },
+        "chapter": {
+          "id": "msc137::annex6",
+          "number": "annex6",
+          "title": "Annex 6 — Standards for Ship Manoeuvrability",
+          "label": "msc137::annex6"
+        },
+        "section": "Annex 6, §5.3.3.1, printed p.5.",
+        "module": "4. Controlabilidade e padrões de manobrabilidade",
+        "topic": {
+          "id": "I-msc137-annex6-4-38-criterios-imo",
+          "title": "Critérios IMO"
+        }
+      },
+      "provenance": {
+        "method": "individual-source-audit",
+        "rewrite_reason": "replaced-generic-template-with-source-specific-single-answer-item",
+        "source_audit": {
+          "audit_id": "PSCPP-MAN-139",
+          "reviewed_on": "2026-12-30",
+          "baseline_main_sha": "ed166b3cab90597c527b286c8fe526d873f1260d",
+          "canonical_blob_sha": "7d91a960b5901e1595e723d0382ddd3693616a62",
+          "prior_served_layer": "canonical",
+          "primary_source": {
+            "author": "INTERNATIONAL MARITIME ORGANIZATION (IMO)",
+            "title": "Standards for Ship Manoeuvrability",
+            "edition": "Resolution MSC.137(76), adopted 4 December 2002",
+            "locator": "Annex 6, §5.3.3.1, printed p.5.",
+            "drive_file_id": null,
+            "official_url": "https://navcen.uscg.gov/sites/default/files/pdf/marcomms/imo/msc_resolutions/Resolution%20MSC.137%2876%29.pdf"
+          },
+          "evidence": "For 10 s ≤ L/V < 30 s, the first overshoot limit is (5 + 1/2(L/V)) degrees; 216 m / 12 m/s = 18 s, yielding 14 degrees.",
+          "related_ids_checked": [
+            "MAN-337",
+            "MAN-433",
+            "MAN-486",
+            "MAN-601",
+            "MAN-644"
+          ]
+        },
+        "preserve_answer": true,
+        "preserve_identity": true
+      }
+    }
+  ]
+}

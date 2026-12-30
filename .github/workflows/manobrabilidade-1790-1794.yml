@@ -1,0 +1,29 @@
+name: Manobrabilidade MAN-1790-1794
+on:
+  push:
+    branches:
+      - audit/manobrabilidade-1790-1794-20261230
+  pull_request:
+    branches:
+      - main
+    paths:
+      - data/questions/manobrabilidade.json
+      - data/question-restorations/manobrabilidade-fontes-lote-139.json
+      - lib/question-restorations.js
+      - lib/question-banks-source.js
+      - lib/question-filters.js
+      - data/study/bibliography.js
+      - scripts/test-manobrabilidade-1790-1794.mjs
+      - .github/workflows/manobrabilidade-1790-1794.yml
+jobs:
+  validate:
+    runs-on: ubuntu-latest
+    steps:
+      - uses: actions/checkout@v4
+      - uses: actions/setup-node@v4
+        with:
+          node-version: 22
+          cache: npm
+      - run: npm ci
+      - run: node --no-warnings --experimental-loader ./scripts/pscpp-json-loader.mjs scripts/test-manobrabilidade-1790-1794.mjs
+      - run: npm run build
