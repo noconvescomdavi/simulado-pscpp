@@ -5,6 +5,8 @@ import { historicalSubject } from "../lib/historical-exam-blueprint.js";
 import { collectActivePscppQuestions } from "../lib/pscpp-exam-source.js";
 import { questionQualityState } from "../lib/question-quality-policy.js";
 import { reformulateLeakingStem } from "../lib/question-quality.js";
+import importedQuestions20261230 from "../data/pscpp/imported-questions-20261230.json";
+import { validateQuestionTaxonomy } from "../lib/question-taxonomy.js";
 import santosLote003 from "../data/question-extensions/manobrabilidade-santos-lote-003.json";
 
 const pool = Object.entries(PSCPP_QUOTAS).flatMap(([subject, quota]) =>
@@ -33,6 +35,21 @@ assert.throws(() => buildFixedPscppExam(pool.map((q) => q.source_subject === "co
 
 const optionLikeAssertion = /^(?:\s*(?:I|II|III|IV|V|VI|VII|VIII|IX|X|[a-e])\s*[).:-]?\s*)?(?:(?:apenas|somente)\s+(?:(?:as\s+)?(?:afirmativas?|assertivas?)\s+)?(?:I|II|III|IV|V|VI|VII|VIII|IX|X)(?:\s*[,;]\s*(?:I|II|III|IV|V|VI|VII|VIII|IX|X))*(?:\s+e\s+(?:I|II|III|IV|V|VI|VII|VIII|IX|X))?\s+(?:s[aã]o|est[aã]o)\s+(?:verdadeiras?|falsas?|corretas?|incorretas?)|(?:todas|nenhuma)\s+(?:as\s+)?(?:afirmativas?|assertivas?)\s+(?:s[aã]o|est[aã]o)\s+(?:verdadeiras?|falsas?|corretas?|incorretas?))/i;
 const activePscpp = collectActivePscppQuestions();
+// Importação 30/12: cada registro deve chegar ao pool real sem reescrita do enunciado.
+const imported20261230 = importedQuestions20261230.questions;
+const runtimeById = new Map(activePscpp.map(q => [String(q.id), q]));
+assert.equal(imported20261230.length, 111);
+assert.equal(new Set(imported20261230.map(q => q.id)).size, 111);
+for (const question of imported20261230) {
+  const runtime = runtimeById.get(question.id);
+  assert.ok(runtime, `Questão importada ausente: ${question.id}`);
+  assert.equal(runtime.question, question.question);
+  assert.deepEqual(runtime.options, question.options);
+  assert.equal(runtime.correct_answer, question.correct_answer);
+  assert.ok(isPscppEditoriallyEligible(runtime));
+  assert.deepEqual(validateQuestionTaxonomy(runtime, runtime.source_subject).errors, []);
+}
+
 const santosActive=new Set(activePscpp.filter(q=>/^MSN21-REV-\d{3}$/.test(String(q.id))).map(q=>String(q.id)));
 const santosMissing=Array.from({length:150},(_,i)=>"MSN21-REV-"+String(i+1).padStart(3,"0")).filter(id=>!santosActive.has(id));
 if(santosMissing.length){
@@ -67,3 +84,4 @@ for (const seed of ["alpha", "bravo", "charlie", "delta"]) {
 }
 
 console.log("Matriz fixa PSCPP: OK");
+
