@@ -5,10 +5,10 @@ import { collectActiveQuestionBanks } from "../lib/question-banks-source.js";
 import { questionQualityState } from "../lib/question-quality-policy.js";
 import { buildQuestionFilterFacets, questionMatchesFilters } from "../lib/question-filters.js";
 const expected = new Map([
- ["MAN-1703",{answer:"C",chapter:"larsson-resistance::ch4",locator:"Chapter 4, §4.1.1"}],
- ["MAN-1704",{answer:"D",chapter:"larsson-resistance::ch6",locator:"Chapter 4, §4.1.2"}],
- ["MAN-1705",{answer:"A",chapter:"larsson-resistance::ch5",locator:"Chapter 4, §4.1.2"}],
- ["MAN-1706",{answer:"A",chapter:"larsson-resistance::ch3",locator:"Chapter 3, §3.2"}],
+ ["MAN-1703",{answer:"C",chapter:"larsson-resistance::ch4",locators:["Chapter 4, §4.1.1, Eq. (4.1)","§4.1.2, printed pp. 13–15"]}],
+ ["MAN-1704",{answer:"D",chapter:"larsson-resistance::ch6",locators:["Chapter 4, §4.1.2, printed p. 15","Chapter 6, §§6.2.1–6.2.2, printed pp. 51–52"]}],
+ ["MAN-1705",{answer:"A",chapter:"larsson-resistance::ch5",locators:["Chapter 4, §4.1.2, printed p. 15","Chapter 5, §5.6, printed pp. 34–35"]}],
+ ["MAN-1706",{answer:"A",chapter:"larsson-resistance::ch3",locators:["Chapter 3, §3.2, Eq. (3.11)","§3.3.1, printed pp. 11–12"]}],
 ]);
 const originals=new Map(canonical.questions.map(q=>[q.id,q]));
 const served=collectActiveQuestionBanks().manobrabilidade.questions;
@@ -22,7 +22,7 @@ for(const [id,spec] of expected){
  assert.ok(q.options.some(o=>o.key===q.correct_answer));
  assert.equal(q.taxonomy.bibliography_id,"larsson-resistance"); assert.equal(q.taxonomy.chapter_id,spec.chapter);
  assert.equal(q.tracking.topic.id,q.taxonomy.topic_id); assert.ok(q.tags.includes(spec.chapter));
- assert.ok(q.source.locator.includes(spec.locator)); assert.ok(q.explanation.length>100);
+ for(const locator of spec.locators) assert.ok(q.source.locator.includes(locator), `${id} missing source locator: ${locator}`); assert.ok(q.explanation.length>100);
  assert.equal(questionQualityState(q).active,questionQualityState(original).active);
  if(questionQualityState(original).active){const sq=servedById.get(id);assert.ok(sq);assert.equal(sq.correct_answer,spec.answer);assert.ok(questionMatchesFilters(sq,{work_id:"larsson-resistance",chapter_id:spec.chapter},"manobrabilidade"));}
  else assert.ok(!servedById.has(id));
