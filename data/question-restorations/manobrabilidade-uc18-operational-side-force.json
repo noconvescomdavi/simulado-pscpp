@@ -1,0 +1,110 @@
+{
+  "audit": {
+    "batch": "Manobrabilidade — UC18 — distinção da consequência operacional da força lateral",
+    "audit_id": "PSCPP-MAN-UC18-20261230",
+    "reviewed_on": "2026-12-30",
+    "baseline_main_sha": "ed166b3cab90597c527b286c8fe526d873f1260d",
+    "canonical_bank_path": "data/questions/manobrabilidade.json",
+    "canonical_bank_blob_sha": "7d91a960b5901e1595e723d0382ddd3693616a62",
+    "restoration_loader_path": "lib/question-restorations.js",
+    "restoration_loader_blob_sha": "a337a1ae264aec158c7e7926e7f331070b40e4a4",
+    "source_files": [
+      {
+        "title": "Naval Shiphandling",
+        "author": "R. S. Crenshaw, Jr.",
+        "edition": "Fourth Edition, 1975",
+        "library_file_id": "file_000000000f84820eb81fc2f39af35ba5",
+        "drive_file_id": "1Zymbk_t99_IUAHNyoNrcCWCkBLwIX8Ok",
+        "checked_locators": [
+          "Chapter 2, Side Force from a Single Screw — ideal versus installed propeller, printed p.20 (PDF p.31)"
+        ]
+      }
+    ],
+    "records": [
+      {
+        "id": "MAN-NSH-C02-UC18-M3",
+        "answer_before": "A",
+        "answer_after": "A",
+        "prior_served_layer": "canonical",
+        "served_layer_after": "data/question-restorations/manobrabilidade-uc18-operational-side-force.json",
+        "primary_locator": "Chapter 2, Side Force from a Single Screw — ideal versus installed propeller, printed p.20 (PDF p.31)",
+        "related_ids_checked": [
+          "MAN-NSH-C02-UC18-M1",
+          "MAN-NSH-C02-UC18-M2"
+        ],
+        "result": "reviewed-and-reconstructed-to-remove-semantic-redundancy",
+        "source_evidence": "Crenshaw states that an installed single-screw propeller produces appreciable side force in addition to thrust along the shaft; the side force must always be considered in shiphandler calculations and can determine whether a maneuver can be accomplished."
+      }
+    ],
+    "preserved_invariants": [
+      "ID MAN-NSH-C02-UC18-M3 preservado",
+      "gabarito A preservado",
+      "topic_code, taxonomy, tracking, source locator and active state preserved",
+      "canonical question bank unchanged",
+      "separate Simulado PSCPP bank unchanged",
+      "no user or Neon data changed",
+      "no quarantined question reactivated"
+    ]
+  },
+  "questions": [
+    {
+      "id": "MAN-NSH-C02-UC18-M3",
+      "question": "Considerando a força lateral gerada pelo propulsor de um hélice em um navio real, julgue as afirmativas:\nI. A força lateral atua além do empuxo dirigido ao longo do eixo do propulsor.\nII. O responsável pela manobra deve incluir essa força nos cálculos do navio.\nIII. A força lateral pode ser determinante para a possibilidade de executar determinada manobra.\nIV. A força lateral é desprezível sempre que o propulsor também produz empuxo axial.",
+      "options": [
+        {
+          "key": "A",
+          "text": "V – V – V – F"
+        },
+        {
+          "key": "B",
+          "text": "V – V – F – F"
+        },
+        {
+          "key": "C",
+          "text": "V – F – V – F"
+        },
+        {
+          "key": "D",
+          "text": "F – V – V – F"
+        },
+        {
+          "key": "E",
+          "text": "V – V – V – V"
+        }
+      ],
+      "correct_answer": "A",
+      "explanation": "Gabarito A — V–V–V–F. I é verdadeira: a obra distingue o empuxo ao longo do eixo da força lateral apreciável produzida pelo propulsor instalado. II é verdadeira: o texto afirma que a força lateral deve sempre ser considerada nos cálculos do shiphandler. III é verdadeira: ela pode ser o fator determinante para que uma manobra seja ou não realizável. IV é falsa: a existência simultânea de empuxo axial não torna desprezível a força lateral.",
+      "distractor_analysis": {
+        "A": "CORRETA — as três primeiras afirmações reproduzem a consequência operacional descrita na página 20; a quarta contradiz a necessidade de considerar a força lateral.",
+        "B": "INCORRETA — III é verdadeira: a fonte diz que a força lateral frequentemente determina se uma manobra pode ser executada.",
+        "C": "INCORRETA — II é verdadeira: a força lateral deve ser considerada nos cálculos do shiphandler.",
+        "D": "INCORRETA — I é verdadeira: a força lateral existe além do empuxo axial.",
+        "E": "INCORRETA — IV é falsa: o empuxo axial não elimina a força lateral."
+      },
+      "tags": [
+        "pscpp",
+        "manobrabilidade",
+        "naval-shiphandling",
+        "capitulo-2",
+        "uc18",
+        "single-screw",
+        "side-force",
+        "forca-lateral",
+        "empuxo-axial",
+        "calculos-de-manobra",
+        "true_false"
+      ],
+      "provenance": {
+        "method": "individual-source-audit",
+        "baseline_main_sha": "ed166b3cab90597c527b286c8fe526d873f1260d",
+        "source_file_id": "file_000000000f84820eb81fc2f39af35ba5",
+        "source_locator": "Chapter 2, printed p.20 (PDF p.31)",
+        "editorial_reason": "The original M3 repeated the ideal-versus-installed flow asymmetry already tested by M1 and M2. The revised item tests the distinct operational consequence expressly stated by the source: the side force must be included in maneuver calculations and may determine maneuver feasibility.",
+        "related_ids_checked": [
+          "MAN-NSH-C02-UC18-M1",
+          "MAN-NSH-C02-UC18-M2"
+        ]
+      }
+    }
+  ]
+}

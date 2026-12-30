@@ -1,0 +1,45 @@
+name: Manobrabilidade UC18 — força lateral operacional
+on:
+  pull_request:
+    paths:
+      - "data/question-restorations/manobrabilidade-uc18-operational-side-force.json"
+      - "lib/question-restorations.js"
+      - "scripts/test-manobrabilidade-uc18.mjs"
+      - ".github/workflows/manobrabilidade-uc18.yml"
+  push:
+    branches:
+      - audit/manobrabilidade-uc18-operational-side-force
+    paths:
+      - "data/question-restorations/manobrabilidade-uc18-operational-side-force.json"
+      - "lib/question-restorations.js"
+      - "scripts/test-manobrabilidade-uc18.mjs"
+      - ".github/workflows/manobrabilidade-uc18.yml"
+jobs:
+  validate:
+    runs-on: ubuntu-latest
+    steps:
+      - uses: actions/checkout@v4
+      - uses: actions/setup-node@v4
+        with:
+          node-version: 20
+          cache: npm
+      - run: npm ci
+      - name: Validate UC18 source-backed serving and invariants
+        run: node --no-warnings --experimental-loader ./scripts/pscpp-json-loader.mjs scripts/test-manobrabilidade-uc18.mjs
+      - name: Build
+        run: npm run build
+
+  baseline-arte-naval-taxonomy:
+    runs-on: ubuntu-latest
+    continue-on-error: true
+    steps:
+      - uses: actions/checkout@v4
+        with:
+          ref: main
+      - uses: actions/setup-node@v4
+        with:
+          node-version: 20
+          cache: npm
+      - run: npm ci
+      - name: Compare existing Arte Naval taxonomy baseline on main
+        run: npm run validate:taxonomy:arte-naval
