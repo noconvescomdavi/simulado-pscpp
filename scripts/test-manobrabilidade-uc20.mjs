@@ -1,0 +1,23 @@
+import assert from "node:assert/strict";
+import { readFile } from "node:fs/promises";
+import { applyContentEditorialRestoration } from "../lib/question-restorations.js";
+
+const bank = JSON.parse(await readFile(new URL("../data/questions/manobrabilidade.json", import.meta.url), "utf8"));
+const get = (id) => bank.questions.find((q) => q.id === id);
+const m1 = get("MAN-NSH-C02-UC20-M1");
+const m2 = get("MAN-NSH-C02-UC20-M2");
+const m3 = get("MAN-NSH-C02-UC20-M3");
+assert.ok(m1 && m2 && m3, "UC20 must contain the three canonical IDs");
+const servedM1 = applyContentEditorialRestoration("manobrabilidade", m1);
+const servedM2 = applyContentEditorialRestoration("manobrabilidade", m2);
+const servedM3 = applyContentEditorialRestoration("manobrabilidade", m3);
+assert.match(servedM2.question, /VA\s*=\s*velocidade do navio menos velocidade da following wake/i);
+assert.doesNotMatch(servedM2.question, /diagrama apresentado pela obra/i);
+assert.equal(servedM2.correct_answer, "B");
+assert.deepEqual(servedM2.options, m2.options);
+assert.equal(servedM2.active, true);
+assert.equal(servedM2.topic_code, m2.topic_code);
+assert.equal(servedM2.source.printed_page, 22);
+assert.equal(servedM1.question, m1.question);
+assert.equal(servedM3.question, m3.question);
+console.log("UC20 M2 serving restoration: PASS");
