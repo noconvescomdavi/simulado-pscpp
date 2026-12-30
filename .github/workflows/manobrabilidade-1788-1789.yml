@@ -1,0 +1,28 @@
+name: Manobrabilidade MAN-1788–1789
+on:
+  pull_request:
+    branches: [main]
+    paths:
+      - "data/question-restorations/manobrabilidade-auditoria-man1788-1789.json"
+      - "lib/question-restorations.js"
+      - "lib/question-banks-source.js"
+      - "lib/question-filters.js"
+      - "scripts/test-manobrabilidade-1788-1789.mjs"
+      - ".github/workflows/manobrabilidade-1788-1789.yml"
+  push:
+    branches:
+      - audit/manobrabilidade-1741-1743-fontes-20261224
+jobs:
+  audit:
+    runs-on: ubuntu-latest
+    steps:
+      - uses: actions/checkout@v4
+      - uses: actions/setup-node@v4
+        with:
+          node-version: 22
+          cache: npm
+      - run: npm ci
+      - name: Validate MAN-1788–1789 source, serving and filters
+        run: node --no-warnings --experimental-loader ./scripts/pscpp-json-loader.mjs scripts/test-manobrabilidade-1788-1789.mjs
+      - name: Build
+        run: npm run build
