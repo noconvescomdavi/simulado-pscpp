@@ -1,0 +1,166 @@
+{
+  "audit": {
+    "batch": "Manobrabilidade MAN-1738",
+    "audit_id": "PSCPP-MAN-157",
+    "reviewed_on": "2026-12-24",
+    "baseline_main_sha": "b3db0c3ddda46c7deb87ae239a0ef33f848c8341",
+    "canonical_bank_path": "data/questions/manobrabilidade.json",
+    "canonical_bank_blob_sha": "7d91a960b5901e1595e723d0382ddd3693616a62",
+    "canonical_record_count": 4089,
+    "catalog_path": "data/study/bibliography.js",
+    "catalog_source_blob_sha": "6a7d34d8190d92d09e76256998648bd5e505ec27",
+    "source_files": [
+      {
+        "title": "IMO Resolution MSC.137(76) — Standards for Ship Manoeuvrability",
+        "edition": "Adopted 4 December 2002; MSC 76/23/Add.1, Annex 6",
+        "official_reference": "https://navcen.uscg.gov/sites/default/files/pdf/marcomms/imo/msc_resolutions/Resolution%20MSC.137%2876%29.pdf",
+        "catalog_key": "msc137",
+        "catalog_chapter_key": "annex6",
+        "checked_locators": [
+          "Annex 6 §4.2.10–§4.2.11, printed Annex 6 p.4",
+          "Annex 6 §5.3.4, printed Annex 6 p.5"
+        ],
+        "evidence": "§4.2.10 defines the full astern stopping test as determining track reach from the full-astern order until the ship stops in the water. §4.2.11 defines track reach along the path of the midship point. §5.3.4 sets a 15L criterion, which the Administration may modify for large-displacement ships but never above 20L."
+      }
+    ],
+    "records": [
+      {
+        "id": "MAN-1738",
+        "answer_before": "C",
+        "answer_after": "C",
+        "result": "source-verified-editorial-and-bibliographic-correction",
+        "prior_served_layer": "canonical",
+        "served_layer_after": "data/question-restorations/manobrabilidade-fontes-lote-157.json",
+        "source_locator": "Annex 6 §§4.2.10–4.2.11, p.4; §5.3.4, p.5",
+        "checks": [
+          "enunciado",
+          "cinco alternativas",
+          "resposta única",
+          "gabarito",
+          "justificativa",
+          "resolução e data de adoção",
+          "anexo/seções/páginas",
+          "taxonomia",
+          "tracking",
+          "catálogo",
+          "preservação do estado de atividade",
+          "runtime serving e filtros — falha anterior isolada: busca textual não encontrava track reach no enunciado"
+        ]
+      }
+    ],
+    "preservation": [
+      "ID MAN-1738 e gabarito C preservados",
+      "Módulo 4 e topic_code 4.36 preservados",
+      "nenhuma alteração no banco canônico",
+      "nenhuma reativação de quarentena",
+      "histórico e dados dos alunos não modificados",
+      "banco separado do Simulado PSCPP não modificado"
+    ]
+  },
+  "questions": [
+    {
+      "id": "MAN-1738",
+      "subject": "Manobrabilidade do Navio",
+      "module": "4. Controlabilidade e padrões de manobrabilidade",
+      "topic_code": "4.36",
+      "topic": "Parada crash stop",
+      "difficulty": "Médio",
+      "style": "Conceitual",
+      "question_type": "Múltipla escolha",
+      "taxonomy": {
+        "subject_id": "I",
+        "subject_slug": "manobrabilidade",
+        "bibliography_id": "msc137",
+        "chapter_id": "msc137::annex6",
+        "topic_id": "I-msc137-annex6-4-36-parada-crash-stop",
+        "subtopic_id": null
+      },
+      "tracking": {
+        "subject_slug": "manobrabilidade",
+        "work": {
+          "id": "msc137",
+          "title": "IMO Resolution MSC.137(76) — Standards for Ship Manoeuvrability",
+          "author": "INTERNATIONAL MARITIME ORGANIZATION (IMO)"
+        },
+        "chapter": {
+          "id": "msc137::annex6",
+          "number": "annex6",
+          "title": "Annex 6 – Standards for Ship Manoeuvrability",
+          "label": "Annex 6 – Standards for Ship Manoeuvrability"
+        },
+        "section": "Annex 6 §§4.2.10–4.2.11 and §5.3.4 — Full astern stopping test",
+        "module": "4. Controlabilidade e padrões de manobrabilidade",
+        "topic": {
+          "id": "I-msc137-annex6-4-36-parada-crash-stop",
+          "title": "Parada crash stop"
+        }
+      },
+      "source": {
+        "author": "INTERNATIONAL MARITIME ORGANIZATION (IMO)",
+        "title": "Resolution MSC.137(76) — Standards for Ship Manoeuvrability",
+        "edition": "Adopted 4 December 2002; MSC 76/23/Add.1",
+        "locator": "Annex 6 §§4.2.10–4.2.11, p.4; §5.3.4, p.5"
+      },
+      "tags": [
+        "Controlabilidade e padrões de manobrabilidade",
+        "Parada crash stop",
+        "parada crash stop",
+        "manobrabilidade",
+        "msc137",
+        "msc137::annex6",
+        "parada-crash-stop",
+        "pscpp-style-v4"
+      ],
+      "provenance": {
+        "method": "individual-source-audit",
+        "source_audit": {
+          "audit_id": "PSCPP-MAN-157",
+          "reviewed_on": "2026-12-24",
+          "primary_source": "IMO Resolution MSC.137(76), adopted 4 December 2002.",
+          "evidence": "Annex 6 §4.2.10 defines the full astern stopping test by the track reach from the full-astern order until the ship stops in the water. §4.2.11 defines track reach as the distance along the path described by the midship point. §5.3.4 establishes 15 ship lengths as the stopping-ability criterion; the Administration may modify it for large-displacement ships, but not above 20 ship lengths.",
+          "source_url": "https://navcen.uscg.gov/sites/default/files/pdf/marcomms/imo/msc_resolutions/Resolution%20MSC.137%2876%29.pdf",
+          "checks": [
+            "stem",
+            "five distinct options",
+            "unique answer",
+            "answer key",
+            "explanation",
+            "official resolution/date",
+            "annex/sections/printed pages",
+            "taxonomy",
+            "tracking",
+            "catalog section/page range",
+            "runtime serving and filters",
+            "activity-state preservation"
+          ],
+          "result": "source-cited-editorial-correction; runtime-filter-validation-pending"
+        }
+      },
+      "question": "No ensaio de parada a ré a toda força previsto no Annex 6, qual grandeza denominada track reach é medida para avaliar o desempenho de parada do navio?",
+      "options": [
+        {
+          "key": "A",
+          "text": "O avanço (advance) medido na curva de giro, desde a ordem de leme até a mudança de rumo de 90°."
+        },
+        {
+          "key": "B",
+          "text": "O diâmetro tático, medido perpendicularmente ao rumo original quando o navio completa 180° de mudança de rumo."
+        },
+        {
+          "key": "C",
+          "text": "O percurso de trajetória (track reach), medido ao longo do caminho descrito pelo ponto médio do navio entre a ordem de máquina a ré a toda força e a parada na água."
+        },
+        {
+          "key": "D",
+          "text": "O primeiro ângulo de sobressinal, correspondente ao desvio adicional de rumo após a segunda execução do leme no ensaio zig-zag."
+        },
+        {
+          "key": "E",
+          "text": "A distância de parada longitudinal (head reach), medida exclusivamente na direção do rumo original, independentemente da trajetória efetivamente descrita."
+        }
+      ],
+      "correct_answer": "C",
+      "explanation": "A alternativa C corresponde à definição normativa. O Annex 6 §4.2.10 estabelece que o full astern stopping test determina o track reach desde a ordem de máquina a ré a toda força até o navio parar na água. O §4.2.11 define track reach como a distância ao longo da trajetória descrita pelo ponto médio do navio. O critério de desempenho em §5.3.4 limita esse percurso a 15 comprimentos do navio; para navios de grande deslocamento a Administração pode modificar o valor, mas nunca acima de 20 comprimentos. A alternativa E descreve uma medida longitudinal diferente, não a distância ao longo de toda a trajetória."
+    }
+  ]
+}

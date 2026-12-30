@@ -1,0 +1,263 @@
+{
+  "audit": {
+    "batch": "Manobrabilidade MAN-1713–1714",
+    "audit_id": "PSCPP-MAN-146",
+    "reviewed_on": "2026-12-23",
+    "baseline_main_sha": "b3db0c3ddda46c7deb87ae239a0ef33f848c8341",
+    "canonical_bank_path": "data/questions/manobrabilidade.json",
+    "canonical_bank_blob_sha": "7d91a960b5901e1595e723d0382ddd3693616a62",
+    "source_files": [
+      {
+        "title": "LEWIS, Edward V. Principles of Naval Architecture, Second Revision, Volume II",
+        "edition": "1988",
+        "library_file_id": "file_00000000ef94820e8f9ae0718efd9071",
+        "checked_locators": [
+          "Chapter VI — Propulsion, §2 — Theory of Propeller Action, printed pp. 140–151; blade-element thrust and torque contributions and integration to total T and Q."
+        ]
+      }
+    ],
+    "records": [
+      {
+        "id": "MAN-1713",
+        "answer_before": "C",
+        "answer_after": "C",
+        "locator": "Chapter VI — Propulsion, §2 — Theory of Propeller Action, printed pp. 139–141; blade-element force components and integration of dT/dr to total thrust T.",
+        "result": "reviewed-and-corrected"
+      },
+      {
+        "id": "MAN-1714",
+        "answer_before": "D",
+        "answer_after": "D",
+        "locator": "Chapter VI — Propulsion, §2 — Theory of Propeller Action, printed pp. 139–141; blade-element torque contribution dQ/dr and integration to total torque Q.",
+        "result": "reviewed-and-corrected"
+      }
+    ],
+    "preserved": [
+      "ID/gabarito",
+      "módulo/topic_code",
+      "taxonomia/tracking",
+      "estado calculado de atividade",
+      "banco canônico",
+      "banco separado Simulado PSCPP",
+      "dados de usuário/Neon"
+    ]
+  },
+  "questions": [
+    {
+      "id": "MAN-1713",
+      "subject": "Manobrabilidade do Navio",
+      "module": "2. Propulsão e resistência",
+      "topic_code": "2.11",
+      "topic": "Empuxo do propulsor",
+      "difficulty": "Difícil",
+      "style": "Aplicada",
+      "question": "Na teoria de elemento de pá de uma hélice, qual grandeza resulta da integração das componentes axiais das forças hidrodinâmicas ao longo das pás?",
+      "options": [
+        {
+          "key": "A",
+          "text": "O torque no eixo, obtido pela soma dos momentos das componentes tangenciais em torno do eixo."
+        },
+        {
+          "key": "B",
+          "text": "A potência entregue ao eixo, expressa como produto do torque pela velocidade angular."
+        },
+        {
+          "key": "C",
+          "text": "O empuxo total da hélice, isto é, a força resultante na direção do eixo propulsor."
+        },
+        {
+          "key": "D",
+          "text": "A força lateral do leme, determinada pela circulação ao redor do perfil do leme."
+        },
+        {
+          "key": "E",
+          "text": "A resistência de reboque do casco sem propulsor, medida no dinamômetro do carro."
+        }
+      ],
+      "correct_answer": "C",
+      "explanation": "Na análise por elementos de pá, as forças de sustentação e arrasto em cada elemento são decompostas nas direções que contribuem para empuxo e torque. A componente axial fornece a contribuição diferencial de empuxo dT; a integração ao longo do raio e a soma das pás produzem o empuxo total T. O torque é uma grandeza distinta, associada ao momento das componentes tangenciais em torno do eixo. A alternativa C expressa essa distinção.",
+      "source": {
+        "author": "LEWIS, Edward V.",
+        "title": "Principles of Naval Architecture, Volume II",
+        "edition": "Second Revision, 1988",
+        "locator": "Chapter VI — Propulsion, §2 — Theory of Propeller Action, printed pp. 139–141; blade-element thrust contributions and integration to total T."
+      },
+      "tags": [
+        "Propulsão",
+        "Empuxo do propulsor",
+        "propulsor",
+        "hélice",
+        "pna-v2",
+        "pna-v2::ch6-s2",
+        "empuxo"
+      ],
+      "taxonomy": {
+        "subject_id": "I",
+        "subject_slug": "manobrabilidade",
+        "bibliography_id": "pna-v2",
+        "chapter_id": "pna-v2::ch6-s2",
+        "topic_id": "I-pna-v2-ch6-s2-2-11-empuxo-do-propulsor",
+        "subtopic_id": null
+      },
+      "tracking": {
+        "subject_slug": "manobrabilidade",
+        "work": {
+          "id": "pna-v2",
+          "title": "LEWIS — Principles of Naval Architecture, Volume II",
+          "author": "LEWIS, Edward V."
+        },
+        "chapter": {
+          "id": "pna-v2::ch6-s2",
+          "number": "ch6-s2",
+          "title": "Chapter VI — Propulsion — Section 2: Theory of Propeller Action",
+          "label": "Chapter VI — Propulsion — Section 2: Theory of Propeller Action"
+        },
+        "section": "§2 — Theory of Propeller Action, printed pp. 139–141",
+        "module": "2. Propulsão e resistência",
+        "topic": {
+          "id": "I-pna-v2-ch6-s2-2-11-empuxo-do-propulsor",
+          "title": "Empuxo do propulsor"
+        }
+      },
+      "provenance": {
+        "method": "individual-source-audit",
+        "rewrite_reason": "substituted generic template with a source-specific question distinguishing axial thrust from shaft torque",
+        "source_audit": {
+          "audit_id": "PSCPP-MAN-146",
+          "reviewed_on": "2026-12-23",
+          "baseline_main_sha": "b3db0c3ddda46c7deb87ae239a0ef33f848c8341",
+          "canonical_bank_blob_sha": "7d91a960b5901e1595e723d0382ddd3693616a62",
+          "primary_source": {
+            "title": "LEWIS, Edward V. Principles of Naval Architecture, Volume II",
+            "edition": "Second Revision, 1988",
+            "library_file_id": "file_00000000ef94820e8f9ae0718efd9071",
+            "locator": "Chapter VI, §2, printed pp. 139–141"
+          },
+          "fields_reviewed": [
+            "enunciado",
+            "alternativas A–E",
+            "gabarito",
+            "justificativa",
+            "obra",
+            "edição",
+            "capítulo",
+            "páginas",
+            "taxonomia",
+            "tracking",
+            "catálogo",
+            "estado de atividade"
+          ],
+          "result": "reviewed-and-corrected"
+        }
+      }
+    },
+    {
+      "id": "MAN-1714",
+      "subject": "Manobrabilidade do Navio",
+      "module": "2. Propulsão e resistência",
+      "topic_code": "2.12",
+      "topic": "Torque do propulsor",
+      "difficulty": "Difícil",
+      "style": "Aplicada",
+      "question": "Na teoria de elemento de pá de uma hélice, como se determina a contribuição de torque de cada elemento para o torque total no eixo?",
+      "options": [
+        {
+          "key": "A",
+          "text": "Pela componente axial da força, sem considerar a distância ao eixo."
+        },
+        {
+          "key": "B",
+          "text": "Pela diferença entre a velocidade do navio e a velocidade de avanço, expressa em nós."
+        },
+        {
+          "key": "C",
+          "text": "Pela força lateral gerada pelo leme multiplicada pelo braço até o centro de pressão."
+        },
+        {
+          "key": "D",
+          "text": "Pelo momento das componentes tangenciais das forças hidrodinâmicas em relação ao eixo; as contribuições elementares são integradas ao longo das pás."
+        },
+        {
+          "key": "E",
+          "text": "Pela resistência residual do casco multiplicada pelo deslocamento."
+        }
+      ],
+      "correct_answer": "D",
+      "explanation": "A teoria de elemento de pá de Lewis decompõe as forças hidrodinâmicas em componentes que contribuem para o empuxo axial e para o torque. A contribuição diferencial de torque dQ decorre do momento da componente tangencial em relação ao eixo, considerando seu braço radial. A integração das contribuições ao longo das pás fornece o torque total Q. Portanto, torque não é força axial, velocidade nem potência; a alternativa D descreve a grandeza e o procedimento correspondentes.",
+      "source": {
+        "author": "LEWIS, Edward V.",
+        "title": "Principles of Naval Architecture, Volume II",
+        "edition": "Second Revision, 1988",
+        "locator": "Chapter VI — Propulsion, §2 — Theory of Propeller Action, printed pp. 139–141; blade-element torque contributions and integration to total Q."
+      },
+      "tags": [
+        "Propulsão",
+        "Torque do propulsor",
+        "propulsor",
+        "hélice",
+        "pna-v2",
+        "pna-v2::ch6-s2",
+        "torque"
+      ],
+      "taxonomy": {
+        "subject_id": "I",
+        "subject_slug": "manobrabilidade",
+        "bibliography_id": "pna-v2",
+        "chapter_id": "pna-v2::ch6-s2",
+        "topic_id": "I-pna-v2-ch6-s2-2-12-torque-do-propulsor",
+        "subtopic_id": null
+      },
+      "tracking": {
+        "subject_slug": "manobrabilidade",
+        "work": {
+          "id": "pna-v2",
+          "title": "LEWIS — Principles of Naval Architecture, Volume II",
+          "author": "LEWIS, Edward V."
+        },
+        "chapter": {
+          "id": "pna-v2::ch6-s2",
+          "number": "ch6-s2",
+          "title": "Chapter VI — Propulsion — Section 2: Theory of Propeller Action",
+          "label": "Chapter VI — Propulsion — Section 2: Theory of Propeller Action"
+        },
+        "section": "§2 — Theory of Propeller Action, printed pp. 139–141",
+        "module": "2. Propulsão e resistência",
+        "topic": {
+          "id": "I-pna-v2-ch6-s2-2-12-torque-do-propulsor",
+          "title": "Torque do propulsor"
+        }
+      },
+      "provenance": {
+        "method": "individual-source-audit",
+        "rewrite_reason": "substituted generic template with a source-specific question distinguishing propeller torque from axial thrust and power",
+        "source_audit": {
+          "audit_id": "PSCPP-MAN-146",
+          "reviewed_on": "2026-12-23",
+          "baseline_main_sha": "b3db0c3ddda46c7deb87ae239a0ef33f848c8341",
+          "canonical_bank_blob_sha": "7d91a960b5901e1595e723d0382ddd3693616a62",
+          "primary_source": {
+            "title": "LEWIS, Edward V. Principles of Naval Architecture, Volume II",
+            "edition": "Second Revision, 1988",
+            "library_file_id": "file_00000000ef94820e8f9ae0718efd9071",
+            "locator": "Chapter VI, §2, printed pp. 139–141"
+          },
+          "fields_reviewed": [
+            "enunciado",
+            "alternativas A–E",
+            "gabarito",
+            "justificativa",
+            "obra",
+            "edição",
+            "capítulo",
+            "páginas",
+            "taxonomia",
+            "tracking",
+            "catálogo",
+            "estado de atividade"
+          ],
+          "result": "reviewed-and-corrected"
+        }
+      }
+    }
+  ]
+}

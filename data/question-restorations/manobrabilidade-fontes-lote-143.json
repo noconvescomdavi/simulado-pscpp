@@ -1,0 +1,527 @@
+{
+  "audit": {
+    "batch": "Manobrabilidade MAN-1707–MAN-1710",
+    "audit_id": "PSCPP-MAN-143",
+    "reviewed_on": "2026-12-23",
+    "baseline_main_sha": "b3db0c3ddda46c7deb87ae239a0ef33f848c8341",
+    "canonical_bank_path": "data/questions/manobrabilidade.json",
+    "canonical_bank_blob_sha": "7d91a960b5901e1595e723d0382ddd3693616a62",
+    "restoration_loader_path": "lib/question-restorations.js",
+    "source_files": [
+      {
+        "title": "LARSSON, Lars; RAVEN, Hoyte C. — Ship Resistance and Flow",
+        "edition": "The Principles of Naval Architecture Series, SNAME, 2010",
+        "filename": "LARSSON C. Ship resistance and flow..pdf",
+        "google_drive_file_id": "13HdSKrNRXnV7T2tuKRleVVt7VTYmY7iZ",
+        "checked_locators": [
+          "Chapter 3 §§3.2–3.3.2, printed pp.10–12 (PDF pp.27–29)",
+          "Chapter 6 §6.2.1, printed p.51 (PDF p.70)",
+          "Chapter 6 §6.4.4, printed pp.60–61 (PDF pp.79–80)"
+        ]
+      }
+    ],
+    "records": [
+      {
+        "id": "MAN-1707",
+        "answer_before": "B",
+        "answer_after": "B",
+        "prior_served_layer": "canonical",
+        "served_layer_after": "data/question-restorations/manobrabilidade-fontes-lote-143.json",
+        "primary_locator": "Chapter 3, §3.2, Eq. (3.13), and §3.3.1, printed pp. 10–12 (PDF pp. 27–29).",
+        "result": "reviewed-and-editorially-corrected",
+        "source_evidence": "A igualdade de Froude é a condição para reproduzir o efeito da gravidade na superfície livre. Larsson e Raven definem Fn = U/√(gL) no §3.2, Eq. (3.13), e explicam no §3.3.1 que a igualdade de Fn é necessária para escalar corretamente as ondas. A igualdade de Reynolds trata dos efeitos viscosos; Euler e Weber representam outros parâmetros de semelhança."
+      },
+      {
+        "id": "MAN-1708",
+        "answer_before": "C",
+        "answer_after": "C",
+        "prior_served_layer": "canonical",
+        "served_layer_after": "data/question-restorations/manobrabilidade-fontes-lote-143.json",
+        "primary_locator": "Chapter 3, §§3.3.1–3.3.2, printed pp. 11–12 (PDF pp. 28–29).",
+        "result": "reviewed-and-editorially-corrected",
+        "source_evidence": "No modelo menor, com o mesmo fluido e gravidade, a igualdade de Fn requer velocidade proporcional à raiz do comprimento; a igualdade de Rn = UL/ν requer velocidade inversamente proporcional ao comprimento. As exigências são incompatíveis em escalas diferentes. O procedimento prático descrito por Larsson e Raven é manter Froude para reproduzir as ondas e corrigir os principais efeitos da diferença de Reynolds na parcela viscosa."
+      },
+      {
+        "id": "MAN-1709",
+        "answer_before": "D",
+        "answer_after": "D",
+        "prior_served_layer": "canonical",
+        "served_layer_after": "data/question-restorations/manobrabilidade-fontes-lote-143.json",
+        "primary_locator": "Chapter 6, §6.4.4, printed pp. 60–61 (PDF pp. 79–80).",
+        "result": "reviewed-and-editorially-corrected",
+        "source_evidence": "Um aumento suficientemente rápido da pressão na direção do escoamento exerce força desaceleradora sobre os elementos de fluido próximos à superfície. Quando o movimento longitudinal local cessa, as linhas de corrente deixam a parede e forma-se uma região de escoamento reverso: é a separação descrita no §6.4.4."
+      },
+      {
+        "id": "MAN-1710",
+        "answer_before": "E",
+        "answer_after": "E",
+        "prior_served_layer": "canonical",
+        "served_layer_after": "data/question-restorations/manobrabilidade-fontes-lote-143.json",
+        "primary_locator": "Chapter 6, §6.2.1, printed p. 51 (PDF p. 70).",
+        "result": "reviewed-and-editorially-corrected",
+        "source_evidence": "A condição de não deslizamento estabelece velocidade relativa nula na parede sólida. Afastando-se da superfície, a velocidade aumenta dentro de uma região relativamente fina, a camada limite, que cobre a superfície e se desenvolve a jusante. Essa descrição é apresentada em §6.2.1."
+      }
+    ],
+    "semantic_duplicate_review": {
+      "status": "pending",
+      "candidates": [
+        "MAN-021",
+        "MAN-024",
+        "MAN-358",
+        "MAN-465",
+        "MAN-517",
+        "MAN-518",
+        "MAN-573",
+        "MAN-781",
+        "MAN-009",
+        "MAN-010",
+        "MAN-516"
+      ],
+      "note": "A triagem localizou candidatos temáticos no banco vigente. A comparação integral de enunciados e alternativas ainda precisa ser concluída; não declarar unicidade global."
+    },
+    "preserved_invariants": [
+      "IDs e gabaritos preservados",
+      "taxonomia e tracking atualizados apenas com capítulo/localizador específicos",
+      "nenhum campo explícito de atividade/quarentena adicionado",
+      "banco canônico não alterado",
+      "banco separado do Simulado PSCPP não alterado",
+      "nenhum dado de usuário ou Neon alterado",
+      "nenhuma questão em quarentena reativada"
+    ],
+    "next_lot": "MAN-1711 em diante; continuar em Manobrabilidade."
+  },
+  "questions": [
+    {
+      "id": "MAN-1707",
+      "subject": "Manobrabilidade do Navio",
+      "module": "1. Resistência do navio e métodos de obtenção",
+      "topic_code": "1.5",
+      "topic": "Número de Froude",
+      "difficulty": "Médio",
+      "style": "Conceitual",
+      "question": "Um navio de 150 m realiza ensaio de resistência com modelo geometricamente semelhante de 6 m, no mesmo campo gravitacional. Se a velocidade do navio é 15 nós, qual velocidade do modelo atende à semelhança de Froude?",
+      "options": [
+        {
+          "key": "A",
+          "text": "0,6 nó."
+        },
+        {
+          "key": "B",
+          "text": "3 nós."
+        },
+        {
+          "key": "C",
+          "text": "15 nós."
+        },
+        {
+          "key": "D",
+          "text": "60 nós."
+        },
+        {
+          "key": "E",
+          "text": "75 nós."
+        }
+      ],
+      "correct_answer": "B",
+      "explanation": "Pela igualdade de Froude, Vm/Vs = √(Lm/Ls). Como Lm/Ls = 6/150 = 0,04, Vm/Vs = 0,2. Portanto, Vm = 15 × 0,2 = 3 nós. A igualdade de Froude preserva a relação entre inércia e gravidade e escala os fenômenos de superfície livre e ondas.",
+      "source": {
+        "author": "LARSSON, Lars; RAVEN, Hoyte C.",
+        "title": "Ship Resistance and Flow",
+        "edition": "The Principles of Naval Architecture Series, SNAME, 2010",
+        "locator": "Chapter 3, §3.2, Eq. (3.13), and §3.3.1, printed pp. 10–12 (PDF pp. 27–29)."
+      },
+      "tags": [
+        "resistência do navio e métodos de obtenção",
+        "Número de Froude",
+        "manobrabilidade",
+        "larsson-resistance",
+        "larsson-resistance::ch3",
+        "número-de-froude"
+      ],
+      "taxonomy": {
+        "subject_id": "I",
+        "subject_slug": "manobrabilidade",
+        "bibliography_id": "larsson-resistance",
+        "chapter_id": "larsson-resistance::ch3",
+        "topic_id": "I-larsson-resistance-ch3-1-5-numero-de-froude",
+        "subtopic_id": null
+      },
+      "tracking": {
+        "subject_slug": "manobrabilidade",
+        "work": {
+          "id": "larsson-resistance",
+          "title": "LARSSON & RAVEN — Ship Resistance and Flow",
+          "author": "LARSSON, Lars; Raven, Hoyte C."
+        },
+        "chapter": {
+          "id": "larsson-resistance::ch3",
+          "number": "ch3",
+          "title": "Similarity"
+        },
+        "section": "Chapter 3, §3.2, Eq. (3.13), and §3.3.1, printed pp. 10–12 (PDF pp. 27–29).",
+        "module": "1. Resistência do navio e métodos de obtenção",
+        "topic": {
+          "id": "I-larsson-resistance-ch3-1-5-numero-de-froude",
+          "title": "Número de Froude"
+        }
+      },
+      "provenance": {
+        "method": "individual-source-audit",
+        "rewrite_reason": "remove template and differentiate this question's task from existing Manobrabilidade items MAN-005, MAN-009, MAN-010, MAN-021 and MAN-023 while retaining the source-supported concept",
+        "source_audit": {
+          "audit_id": "PSCPP-MAN-143",
+          "reviewed_on": "2026-12-23",
+          "baseline_main_sha": "b3db0c3ddda46c7deb87ae239a0ef33f848c8341",
+          "canonical_blob_sha": "7d91a960b5901e1595e723d0382ddd3693616a62",
+          "fields_reviewed": [
+            "enunciado",
+            "alternativas A-E",
+            "gabarito",
+            "justificativa",
+            "obra",
+            "edição",
+            "capítulo",
+            "seção",
+            "página impressa",
+            "página PDF",
+            "taxonomia",
+            "tracking",
+            "resposta única"
+          ],
+          "result": "source-cited-rewrite-with-semantic-overlap-remediation-pending-CI",
+          "primary_source": {
+            "title": "LARSSON, Lars; RAVEN, Hoyte C. — Ship Resistance and Flow",
+            "edition": "The Principles of Naval Architecture Series, SNAME, 2010",
+            "filename": "LARSSON C. Ship resistance and flow..pdf",
+            "google_drive_file_id": "13HdSKrNRXnV7T2tuKRleVVt7VTYmY7iZ",
+            "locator": "Chapter 3, §3.2, Eq. (3.13), and §3.3.1, printed pp. 10–12 (PDF pp. 27–29)."
+          }
+        }
+      }
+    },
+    {
+      "id": "MAN-1708",
+      "subject": "Manobrabilidade do Navio",
+      "module": "1. Resistência do navio e métodos de obtenção",
+      "topic_code": "1.6",
+      "topic": "Similitude de modelos",
+      "difficulty": "Médio",
+      "style": "Conceitual",
+      "question": "Em um ensaio com modelo geométrico em escala 1:25, usando água e a mesma gravidade nas duas escalas, quais relações de velocidade seriam exigidas, respectivamente, para igualar Froude e Reynolds?",
+      "options": [
+        {
+          "key": "A",
+          "text": "Froude: 25 vezes a velocidade do navio; Reynolds: um quinto da velocidade do navio."
+        },
+        {
+          "key": "B",
+          "text": "Ambos exigem a mesma velocidade do navio."
+        },
+        {
+          "key": "C",
+          "text": "Froude: um quinto da velocidade do navio; Reynolds: 25 vezes a velocidade do navio."
+        },
+        {
+          "key": "D",
+          "text": "Froude: cinco vezes a velocidade do navio; Reynolds: a mesma velocidade do navio."
+        },
+        {
+          "key": "E",
+          "text": "Ambos exigem um quinto da velocidade do navio."
+        }
+      ],
+      "correct_answer": "C",
+      "explanation": "Para escala geométrica Lm/Ls = 1/25, a igualdade de Froude exige Vm/Vs = √(1/25) = 1/5. Já a igualdade de Reynolds, com o mesmo fluido, exige VmLm = VsLs, portanto Vm/Vs = 25. As exigências são incompatíveis; na prática, mantém-se Froude para reproduzir as ondas e corrigem-se os principais efeitos viscosos associados à diferença de Reynolds.",
+      "source": {
+        "author": "LARSSON, Lars; RAVEN, Hoyte C.",
+        "title": "Ship Resistance and Flow",
+        "edition": "The Principles of Naval Architecture Series, SNAME, 2010",
+        "locator": "Chapter 3, §§3.3.1–3.3.2, printed pp. 11–12 (PDF pp. 28–29)."
+      },
+      "tags": [
+        "resistência do navio e métodos de obtenção",
+        "Similitude de modelos",
+        "manobrabilidade",
+        "larsson-resistance",
+        "larsson-resistance::ch3",
+        "similitude-de-modelos"
+      ],
+      "taxonomy": {
+        "subject_id": "I",
+        "subject_slug": "manobrabilidade",
+        "bibliography_id": "larsson-resistance",
+        "chapter_id": "larsson-resistance::ch3",
+        "topic_id": "I-larsson-resistance-ch3-1-6-similitude-de-modelos",
+        "subtopic_id": null
+      },
+      "tracking": {
+        "subject_slug": "manobrabilidade",
+        "work": {
+          "id": "larsson-resistance",
+          "title": "LARSSON & RAVEN — Ship Resistance and Flow",
+          "author": "LARSSON, Lars; Raven, Hoyte C."
+        },
+        "chapter": {
+          "id": "larsson-resistance::ch3",
+          "number": "ch3",
+          "title": "Similarity"
+        },
+        "section": "Chapter 3, §§3.3.1–3.3.2, printed pp. 11–12 (PDF pp. 28–29).",
+        "module": "1. Resistência do navio e métodos de obtenção",
+        "topic": {
+          "id": "I-larsson-resistance-ch3-1-6-similitude-de-modelos",
+          "title": "Similitude de modelos"
+        }
+      },
+      "provenance": {
+        "method": "individual-source-audit",
+        "rewrite_reason": "remove template and differentiate this question's task from existing Manobrabilidade items MAN-005, MAN-009, MAN-010, MAN-021 and MAN-023 while retaining the source-supported concept",
+        "source_audit": {
+          "audit_id": "PSCPP-MAN-143",
+          "reviewed_on": "2026-12-23",
+          "baseline_main_sha": "b3db0c3ddda46c7deb87ae239a0ef33f848c8341",
+          "canonical_blob_sha": "7d91a960b5901e1595e723d0382ddd3693616a62",
+          "fields_reviewed": [
+            "enunciado",
+            "alternativas A-E",
+            "gabarito",
+            "justificativa",
+            "obra",
+            "edição",
+            "capítulo",
+            "seção",
+            "página impressa",
+            "página PDF",
+            "taxonomia",
+            "tracking",
+            "resposta única"
+          ],
+          "result": "source-cited-rewrite-with-semantic-overlap-remediation-pending-CI",
+          "primary_source": {
+            "title": "LARSSON, Lars; RAVEN, Hoyte C. — Ship Resistance and Flow",
+            "edition": "The Principles of Naval Architecture Series, SNAME, 2010",
+            "filename": "LARSSON C. Ship resistance and flow..pdf",
+            "google_drive_file_id": "13HdSKrNRXnV7T2tuKRleVVt7VTYmY7iZ",
+            "locator": "Chapter 3, §§3.3.1–3.3.2, printed pp. 11–12 (PDF pp. 28–29)."
+          }
+        }
+      }
+    },
+    {
+      "id": "MAN-1709",
+      "subject": "Manobrabilidade do Navio",
+      "module": "1. Resistência do navio e métodos de obtenção",
+      "topic_code": "1.7",
+      "topic": "Separação do escoamento",
+      "difficulty": "Médio",
+      "style": "Conceitual",
+      "question": "Depois que a separação se estabelece na região de popa de um corpo, qual efeito ela própria produz sobre a distribuição de pressão descrita por Larsson e Raven?",
+      "options": [
+        {
+          "key": "A",
+          "text": "Aumenta indefinidamente o gradiente adverso e eleva a pressão de popa acima da condição invíscida."
+        },
+        {
+          "key": "B",
+          "text": "Elimina a região de esteira e restabelece imediatamente o escoamento aderido."
+        },
+        {
+          "key": "C",
+          "text": "Torna uniforme a pressão em todo o casco, independentemente da geometria."
+        },
+        {
+          "key": "D",
+          "text": "Reduz o gradiente de pressão e limita o aumento de pressão na popa, porque as linhas de corrente externas passam a seguir trajetória mais reta atrás da zona separada."
+        },
+        {
+          "key": "E",
+          "text": "Converte a separação em cavitação, que passa a controlar a pressão na superfície."
+        }
+      ],
+      "correct_answer": "D",
+      "explanation": "A fonte distingue a causa e o efeito da separação: um aumento de pressão suficientemente rápido pode desacelerar o fluido junto à superfície até cessar seu movimento longitudinal, formando escoamento reverso; uma vez estabelecida, a zona separada reduz o gradiente de pressão e o aumento de pressão na popa, pois as linhas de corrente externas seguem mais retas.",
+      "source": {
+        "author": "LARSSON, Lars; RAVEN, Hoyte C.",
+        "title": "Ship Resistance and Flow",
+        "edition": "The Principles of Naval Architecture Series, SNAME, 2010",
+        "locator": "Chapter 6, §6.4.4, printed pp. 60–61 (PDF pp. 79–80)."
+      },
+      "tags": [
+        "resistência do navio e métodos de obtenção",
+        "Separação do escoamento",
+        "manobrabilidade",
+        "larsson-resistance",
+        "larsson-resistance::ch6",
+        "separação-do-escoamento"
+      ],
+      "taxonomy": {
+        "subject_id": "I",
+        "subject_slug": "manobrabilidade",
+        "bibliography_id": "larsson-resistance",
+        "chapter_id": "larsson-resistance::ch6",
+        "topic_id": "I-larsson-resistance-ch6-1-7-separacao-do-escoamento",
+        "subtopic_id": null
+      },
+      "tracking": {
+        "subject_slug": "manobrabilidade",
+        "work": {
+          "id": "larsson-resistance",
+          "title": "LARSSON & RAVEN — Ship Resistance and Flow",
+          "author": "LARSSON, Lars; Raven, Hoyte C."
+        },
+        "chapter": {
+          "id": "larsson-resistance::ch6",
+          "number": "ch6",
+          "title": "The Flow Around the Hull and the Viscous Resistance"
+        },
+        "section": "Chapter 6, §6.4.4, printed pp. 60–61 (PDF pp. 79–80).",
+        "module": "1. Resistência do navio e métodos de obtenção",
+        "topic": {
+          "id": "I-larsson-resistance-ch6-1-7-separacao-do-escoamento",
+          "title": "Separação do escoamento"
+        }
+      },
+      "provenance": {
+        "method": "individual-source-audit",
+        "rewrite_reason": "remove template and differentiate this question's task from existing Manobrabilidade items MAN-005, MAN-009, MAN-010, MAN-021 and MAN-023 while retaining the source-supported concept",
+        "source_audit": {
+          "audit_id": "PSCPP-MAN-143",
+          "reviewed_on": "2026-12-23",
+          "baseline_main_sha": "b3db0c3ddda46c7deb87ae239a0ef33f848c8341",
+          "canonical_blob_sha": "7d91a960b5901e1595e723d0382ddd3693616a62",
+          "fields_reviewed": [
+            "enunciado",
+            "alternativas A-E",
+            "gabarito",
+            "justificativa",
+            "obra",
+            "edição",
+            "capítulo",
+            "seção",
+            "página impressa",
+            "página PDF",
+            "taxonomia",
+            "tracking",
+            "resposta única"
+          ],
+          "result": "source-cited-rewrite-with-semantic-overlap-remediation-pending-CI",
+          "primary_source": {
+            "title": "LARSSON, Lars; RAVEN, Hoyte C. — Ship Resistance and Flow",
+            "edition": "The Principles of Naval Architecture Series, SNAME, 2010",
+            "filename": "LARSSON C. Ship resistance and flow..pdf",
+            "google_drive_file_id": "13HdSKrNRXnV7T2tuKRleVVt7VTYmY7iZ",
+            "locator": "Chapter 6, §6.4.4, printed pp. 60–61 (PDF pp. 79–80)."
+          }
+        }
+      }
+    },
+    {
+      "id": "MAN-1710",
+      "subject": "Manobrabilidade do Navio",
+      "module": "1. Resistência do navio e métodos de obtenção",
+      "topic_code": "1.8",
+      "topic": "Camada limite",
+      "difficulty": "Médio",
+      "style": "Conceitual",
+      "question": "Na aproximação bidimensional da camada limite laminar, qual relação expressa a tensão de cisalhamento longitudinal em função do gradiente normal de velocidade?",
+      "options": [
+        {
+          "key": "A",
+          "text": "A tensão é igual à pressão hidrostática multiplicada pela profundidade."
+        },
+        {
+          "key": "B",
+          "text": "A tensão é independente da viscosidade e do gradiente de velocidade."
+        },
+        {
+          "key": "C",
+          "text": "A tensão é proporcional ao gradiente longitudinal da pressão, sem depender da velocidade."
+        },
+        {
+          "key": "D",
+          "text": "A tensão é nula em todo o escoamento porque a condição de não deslizamento elimina o cisalhamento."
+        },
+        {
+          "key": "E",
+          "text": "A tensão de cisalhamento é proporcional à viscosidade dinâmica multiplicada por ∂u/∂y: τyx = μ(∂u/∂y)."
+        }
+      ],
+      "correct_answer": "E",
+      "explanation": "Na seção 6.2.1, Larsson e Raven relacionam a tensão de cisalhamento longitudinal ao gradiente normal de velocidade. Para a camada limite bidimensional, a Eq. (6.1) é τyx = μ ∂u/∂y, em que μ é a viscosidade dinâmica. A relação mostra como o gradiente de velocidade através das camadas produz cisalhamento viscoso.",
+      "source": {
+        "author": "LARSSON, Lars; RAVEN, Hoyte C.",
+        "title": "Ship Resistance and Flow",
+        "edition": "The Principles of Naval Architecture Series, SNAME, 2010",
+        "locator": "Chapter 6, §6.2.1, Eq. (6.1), printed pp. 51–52 (PDF pp. 70–71)."
+      },
+      "tags": [
+        "resistência do navio e métodos de obtenção",
+        "Camada limite",
+        "manobrabilidade",
+        "larsson-resistance",
+        "larsson-resistance::ch6",
+        "camada-limite"
+      ],
+      "taxonomy": {
+        "subject_id": "I",
+        "subject_slug": "manobrabilidade",
+        "bibliography_id": "larsson-resistance",
+        "chapter_id": "larsson-resistance::ch6",
+        "topic_id": "I-larsson-resistance-ch6-1-8-camada-limite",
+        "subtopic_id": null
+      },
+      "tracking": {
+        "subject_slug": "manobrabilidade",
+        "work": {
+          "id": "larsson-resistance",
+          "title": "LARSSON & RAVEN — Ship Resistance and Flow",
+          "author": "LARSSON, Lars; Raven, Hoyte C."
+        },
+        "chapter": {
+          "id": "larsson-resistance::ch6",
+          "number": "ch6",
+          "title": "The Flow Around the Hull and the Viscous Resistance"
+        },
+        "section": "Chapter 6, §6.2.1, Eq. (6.1), printed pp. 51–52 (PDF pp. 70–71).",
+        "module": "1. Resistência do navio e métodos de obtenção",
+        "topic": {
+          "id": "I-larsson-resistance-ch6-1-8-camada-limite",
+          "title": "Camada limite"
+        }
+      },
+      "provenance": {
+        "method": "individual-source-audit",
+        "rewrite_reason": "remove template and differentiate this question's task from existing Manobrabilidade items MAN-005, MAN-009, MAN-010, MAN-021 and MAN-023 while retaining the source-supported concept",
+        "source_audit": {
+          "audit_id": "PSCPP-MAN-143",
+          "reviewed_on": "2026-12-23",
+          "baseline_main_sha": "b3db0c3ddda46c7deb87ae239a0ef33f848c8341",
+          "canonical_blob_sha": "7d91a960b5901e1595e723d0382ddd3693616a62",
+          "fields_reviewed": [
+            "enunciado",
+            "alternativas A-E",
+            "gabarito",
+            "justificativa",
+            "obra",
+            "edição",
+            "capítulo",
+            "seção",
+            "página impressa",
+            "página PDF",
+            "taxonomia",
+            "tracking",
+            "resposta única"
+          ],
+          "result": "source-cited-rewrite-with-semantic-overlap-remediation-pending-CI",
+          "primary_source": {
+            "title": "LARSSON, Lars; RAVEN, Hoyte C. — Ship Resistance and Flow",
+            "edition": "The Principles of Naval Architecture Series, SNAME, 2010",
+            "filename": "LARSSON C. Ship resistance and flow..pdf",
+            "google_drive_file_id": "13HdSKrNRXnV7T2tuKRleVVt7VTYmY7iZ",
+            "locator": "Chapter 6, §6.2.1, Eq. (6.1), printed pp. 51–52 (PDF pp. 70–71)."
+          }
+        }
+      }
+    }
+  ]
+}

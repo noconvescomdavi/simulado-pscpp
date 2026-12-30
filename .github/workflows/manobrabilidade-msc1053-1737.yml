@@ -1,0 +1,25 @@
+name: Manobrabilidade IMO MSC-Circ-1053 audit MAN-1737
+on:
+  pull_request:
+    paths:
+      - "data/question-restorations/manobrabilidade-fontes-lote-156.json"
+      - "lib/question-restorations.js"
+      - "lib/question-banks-source.js"
+      - "data/study/bibliography.js"
+      - "scripts/test-manobrabilidade-msc1053-1737.mjs"
+      - ".github/workflows/manobrabilidade-msc1053-1737.yml"
+  push:
+    branches:
+      - "audit/manobrabilidade-preservar-atividade-1703-20261222"
+jobs:
+  verify:
+    runs-on: ubuntu-latest
+    steps:
+      - uses: actions/checkout@v4
+      - uses: actions/setup-node@v4
+        with:
+          node-version: 22
+          cache: npm
+      - run: npm ci
+      - run: node --no-warnings --experimental-loader ./scripts/pscpp-json-loader.mjs scripts/test-manobrabilidade-msc1053-1737.mjs
+      - run: npm run build
