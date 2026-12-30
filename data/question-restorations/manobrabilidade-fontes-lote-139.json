@@ -1,0 +1,78 @@
+{
+  "audit": {
+    "batch": "Manobrabilidade — revisão individual MAN-1681",
+    "audit_id": "PSCPP-MAN-MSC137-FIRST-OVERSHOOT-1681",
+    "reviewed_on": "2026-12-30",
+    "baseline_main_sha": "ed166b3cab90597c527b286c8fe526d873f1260d",
+    "canonical_bank_path": "data/questions/manobrabilidade.json",
+    "canonical_bank_blob_sha": "7d91a960b5901e1595e723d0382ddd3693616a62",
+    "canonical_record_count": 4089,
+    "source": "IMO Resolution MSC.137(76), adopted 4 December 2002, Annex 6.",
+    "source_url": "https://navcen.uscg.gov/sites/default/files/pdf/marcomms/imo/msc_resolutions/Resolution%20MSC.137%2876%29.pdf",
+    "locator": "Annex 6 §§4.2.6–4.2.7 (printed Annex 6 page 4 / PDF p.4): 10°/10° zig-zag procedure and definition of first overshoot angle.",
+    "catalog": "msc137::annex6 — existing bibliography entry for IMO Resolution MSC.137(76).",
+    "finding": "The canonical answer A is substantively correct, but the phrase 'após a primeira inversão do leme' is less precise than the normative definition and may be confused with the first rudder execution. Paragraph 4.2.7 defines first overshoot as the additional heading deviation following the second execute. The canonical source locator 'Annex — Sections 1–6' is overbroad.",
+    "invariants": [
+      "ID MAN-1681 preserved",
+      "Original answer A preserved",
+      "Canonical bank unchanged",
+      "Taxonomy, topic_code, tracking and activity state inherited unchanged",
+      "No learner data/history/quarantine state changed",
+      "Separate Simulado PSCPP bank untouched"
+    ]
+  },
+  "questions": [
+    {
+      "id": "MAN-1681",
+      "style": "Normativa",
+      "question": "No ensaio de zigue-zague 10°/10° previsto pela Resolução IMO MSC.137(76), o que define o primeiro ângulo de sobressinal (first overshoot angle)?",
+      "options": [
+        {
+          "key": "A",
+          "text": "O desvio adicional de rumo experimentado pelo navio após o segundo execute do ensaio de zigue-zague."
+        },
+        {
+          "key": "B",
+          "text": "O desvio adicional de rumo experimentado após o terceiro execute, correspondente ao segundo ângulo de sobressinal."
+        },
+        {
+          "key": "C",
+          "text": "A alteração de rumo de 10° que determina a primeira inversão do leme em relação ao rumo original."
+        },
+        {
+          "key": "D",
+          "text": "A distância longitudinal percorrida pelo ponto médio do navio entre a ordem de leme e a alteração de rumo de 90°."
+        },
+        {
+          "key": "E",
+          "text": "O ângulo formado entre a linha de centro do navio e a posição física do leme durante a execução."
+        }
+      ],
+      "correct_answer": "A",
+      "explanation": "A alternativa A é correta. A MSC.137(76), Annex 6, §4.2.6 descreve a sequência do ensaio 10°/10°: primeiro execute, segundo execute quando o rumo se afasta 10° do rumo original e terceiro execute após a resposta subsequente. O §4.2.7 define o primeiro ângulo de sobressinal como o desvio adicional de rumo experimentado após o segundo execute. O §4.2.8 reserva a definição após o terceiro execute ao segundo ângulo de sobressinal. Portanto, B descreve o segundo sobressinal; C confunde o limite de alteração de rumo com o ângulo de sobressinal; D descreve avanço; e E não corresponde à definição normativa.",
+      "source": {
+        "author": "INTERNATIONAL MARITIME ORGANIZATION (IMO)",
+        "title": "Standards for Ship Manoeuvrability",
+        "edition": "Resolution MSC.137(76), adopted 4 December 2002",
+        "locator": "Annex 6 §§4.2.6–4.2.7 (printed Annex 6 p.4 / PDF p.4)."
+      },
+      "provenance": {
+        "method": "individual-primary-source-audit",
+        "audit_id": "PSCPP-MAN-MSC137-FIRST-OVERSHOOT-1681",
+        "reviewed_on": "2026-12-30",
+        "baseline_main_sha": "ed166b3cab90597c527b286c8fe526d873f1260d",
+        "canonical_blob_sha": "7d91a960b5901e1595e723d0382ddd3693616a62",
+        "fields_reviewed": [
+          "stem",
+          "options A-E",
+          "correct_answer",
+          "explanation",
+          "source edition/annex/sections/page",
+          "taxonomy/catalog compatibility",
+          "single-answer check"
+        ],
+        "serving_layer": "auditedContentEdits.manobrabilidade"
+      }
+    }
+  ]
+}
