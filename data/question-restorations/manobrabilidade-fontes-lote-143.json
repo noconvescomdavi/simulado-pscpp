@@ -99,31 +99,31 @@
       "topic": "Número de Froude",
       "difficulty": "Médio",
       "style": "Conceitual",
-      "question": "Em um ensaio de resistência com modelo em escala, qual condição de semelhança deve ser mantida para reproduzir corretamente os efeitos da gravidade sobre a superfície livre e a escala do sistema de ondas?",
+      "question": "Um navio de 150 m realiza ensaio de resistência com modelo geometricamente semelhante de 6 m, no mesmo campo gravitacional. Se a velocidade do navio é 15 nós, qual velocidade do modelo atende à semelhança de Froude?",
       "options": [
         {
           "key": "A",
-          "text": "A igualdade do número de Reynolds, porque esse parâmetro representa diretamente a ação da gravidade sobre as ondas."
+          "text": "0,6 nó."
         },
         {
           "key": "B",
-          "text": "A igualdade do número de Froude, Fr = V/√(gL), porque ela conserva a relação entre inércia e gravidade e permite escalar corretamente os fenômenos de superfície livre."
+          "text": "3 nós."
         },
         {
           "key": "C",
-          "text": "A igualdade do número de Euler, porque ele determina sozinho o comprimento das ondas geradas pelo casco."
+          "text": "15 nós."
         },
         {
           "key": "D",
-          "text": "A igualdade do número de Weber, porque a tensão superficial é o mecanismo dominante da onda de gravidade em escala de navio."
+          "text": "60 nós."
         },
         {
           "key": "E",
-          "text": "A igualdade da velocidade dimensional, independentemente do comprimento característico e da aceleração da gravidade."
+          "text": "75 nós."
         }
       ],
       "correct_answer": "B",
-      "explanation": "A igualdade de Froude é a condição para reproduzir o efeito da gravidade na superfície livre. Larsson e Raven definem Fn = U/√(gL) no §3.2, Eq. (3.13), e explicam no §3.3.1 que a igualdade de Fn é necessária para escalar corretamente as ondas. A igualdade de Reynolds trata dos efeitos viscosos; Euler e Weber representam outros parâmetros de semelhança.",
+      "explanation": "Pela igualdade de Froude, Vm/Vs = √(Lm/Ls). Como Lm/Ls = 6/150 = 0,04, Vm/Vs = 0,2. Portanto, Vm = 15 × 0,2 = 3 nós. A igualdade de Froude preserva a relação entre inércia e gravidade e escala os fenômenos de superfície livre e ondas.",
       "source": {
         "author": "LARSSON, Lars; RAVEN, Hoyte C.",
         "title": "Ship Resistance and Flow",
@@ -167,7 +167,7 @@
       },
       "provenance": {
         "method": "individual-source-audit",
-        "rewrite_reason": "replace templated stem and generic all-chapters locator with a direct, source-specific technical question",
+        "rewrite_reason": "remove template and differentiate this question's task from existing Manobrabilidade items MAN-005, MAN-009, MAN-010, MAN-021 and MAN-023 while retaining the source-supported concept",
         "source_audit": {
           "audit_id": "PSCPP-MAN-143",
           "reviewed_on": "2026-12-23",
@@ -188,7 +188,7 @@
             "tracking",
             "resposta única"
           ],
-          "result": "source-cited-editorial-correction-pending-semantic-deduplication",
+          "result": "source-cited-rewrite-with-semantic-overlap-remediation-pending-CI",
           "primary_source": {
             "title": "LARSSON, Lars; RAVEN, Hoyte C. — Ship Resistance and Flow",
             "edition": "The Principles of Naval Architecture Series, SNAME, 2010",
@@ -207,31 +207,31 @@
       "topic": "Similitude de modelos",
       "difficulty": "Médio",
       "style": "Conceitual",
-      "question": "Em um ensaio de modelo geometricamente menor, usando água nas duas escalas, por que não se consegue em geral satisfazer simultaneamente a semelhança de Froude e de Reynolds apenas ajustando a velocidade do modelo?",
+      "question": "Em um ensaio com modelo geométrico em escala 1:25, usando água e a mesma gravidade nas duas escalas, quais relações de velocidade seriam exigidas, respectivamente, para igualar Froude e Reynolds?",
       "options": [
         {
           "key": "A",
-          "text": "Porque os dois números são independentes da velocidade e dependem somente da forma do casco."
+          "text": "Froude: 25 vezes a velocidade do navio; Reynolds: um quinto da velocidade do navio."
         },
         {
           "key": "B",
-          "text": "Porque a igualdade de Reynolds exige velocidade menor no modelo, enquanto a igualdade de Froude exige velocidade maior."
+          "text": "Ambos exigem a mesma velocidade do navio."
         },
         {
           "key": "C",
-          "text": "Porque a igualdade de Froude exige velocidade menor no modelo, enquanto a igualdade de Reynolds exige velocidade maior; na prática, mantém-se Froude e corrigem-se os efeitos viscosos associados à diferença de Reynolds."
+          "text": "Froude: um quinto da velocidade do navio; Reynolds: 25 vezes a velocidade do navio."
         },
         {
           "key": "D",
-          "text": "Porque o número de Reynolds só se aplica a escoamentos de ar, não sendo pertinente a ensaios de modelos em água."
+          "text": "Froude: cinco vezes a velocidade do navio; Reynolds: a mesma velocidade do navio."
         },
         {
           "key": "E",
-          "text": "Porque a semelhança de Froude elimina os efeitos viscosos e torna desnecessária qualquer correção de escala."
+          "text": "Ambos exigem um quinto da velocidade do navio."
         }
       ],
       "correct_answer": "C",
-      "explanation": "No modelo menor, com o mesmo fluido e gravidade, a igualdade de Fn requer velocidade proporcional à raiz do comprimento; a igualdade de Rn = UL/ν requer velocidade inversamente proporcional ao comprimento. As exigências são incompatíveis em escalas diferentes. O procedimento prático descrito por Larsson e Raven é manter Froude para reproduzir as ondas e corrigir os principais efeitos da diferença de Reynolds na parcela viscosa.",
+      "explanation": "Para escala geométrica Lm/Ls = 1/25, a igualdade de Froude exige Vm/Vs = √(1/25) = 1/5. Já a igualdade de Reynolds, com o mesmo fluido, exige VmLm = VsLs, portanto Vm/Vs = 25. As exigências são incompatíveis; na prática, mantém-se Froude para reproduzir as ondas e corrigem-se os principais efeitos viscosos associados à diferença de Reynolds.",
       "source": {
         "author": "LARSSON, Lars; RAVEN, Hoyte C.",
         "title": "Ship Resistance and Flow",
@@ -275,7 +275,7 @@
       },
       "provenance": {
         "method": "individual-source-audit",
-        "rewrite_reason": "replace templated stem and generic all-chapters locator with a direct, source-specific technical question",
+        "rewrite_reason": "remove template and differentiate this question's task from existing Manobrabilidade items MAN-005, MAN-009, MAN-010, MAN-021 and MAN-023 while retaining the source-supported concept",
         "source_audit": {
           "audit_id": "PSCPP-MAN-143",
           "reviewed_on": "2026-12-23",
@@ -296,7 +296,7 @@
             "tracking",
             "resposta única"
           ],
-          "result": "source-cited-editorial-correction-pending-semantic-deduplication",
+          "result": "source-cited-rewrite-with-semantic-overlap-remediation-pending-CI",
           "primary_source": {
             "title": "LARSSON, Lars; RAVEN, Hoyte C. — Ship Resistance and Flow",
             "edition": "The Principles of Naval Architecture Series, SNAME, 2010",
@@ -315,31 +315,31 @@
       "topic": "Separação do escoamento",
       "difficulty": "Médio",
       "style": "Conceitual",
-      "question": "Na região de popa do casco, um gradiente longitudinal adverso de pressão torna-se suficientemente intenso. Qual mecanismo pode provocar a separação do escoamento na camada limite?",
+      "question": "Depois que a separação se estabelece na região de popa de um corpo, qual efeito ela própria produz sobre a distribuição de pressão descrita por Larsson e Raven?",
       "options": [
         {
           "key": "A",
-          "text": "A aceleração do fluido junto à parede, que aumenta a aderência e impede qualquer reversão do escoamento."
+          "text": "Aumenta indefinidamente o gradiente adverso e eleva a pressão de popa acima da condição invíscida."
         },
         {
           "key": "B",
-          "text": "A redução da pressão na direção do escoamento, que força as linhas de corrente a atravessarem a superfície sólida."
+          "text": "Elimina a região de esteira e restabelece imediatamente o escoamento aderido."
         },
         {
           "key": "C",
-          "text": "A formação de cavitação, que é condição necessária para que a camada limite se desprenda do casco."
+          "text": "Torna uniforme a pressão em todo o casco, independentemente da geometria."
         },
         {
           "key": "D",
-          "text": "A desaceleração dos elementos de fluido próximos à parede até cessar o movimento longitudinal, fazendo as linhas de corrente deixarem a superfície e surgir uma região de escoamento reverso."
+          "text": "Reduz o gradiente de pressão e limita o aumento de pressão na popa, porque as linhas de corrente externas passam a seguir trajetória mais reta atrás da zona separada."
         },
         {
           "key": "E",
-          "text": "A equalização instantânea da velocidade em toda a camada limite com a velocidade do escoamento externo."
+          "text": "Converte a separação em cavitação, que passa a controlar a pressão na superfície."
         }
       ],
       "correct_answer": "D",
-      "explanation": "Um aumento suficientemente rápido da pressão na direção do escoamento exerce força desaceleradora sobre os elementos de fluido próximos à superfície. Quando o movimento longitudinal local cessa, as linhas de corrente deixam a parede e forma-se uma região de escoamento reverso: é a separação descrita no §6.4.4.",
+      "explanation": "A fonte distingue a causa e o efeito da separação: um aumento de pressão suficientemente rápido pode desacelerar o fluido junto à superfície até cessar seu movimento longitudinal, formando escoamento reverso; uma vez estabelecida, a zona separada reduz o gradiente de pressão e o aumento de pressão na popa, pois as linhas de corrente externas seguem mais retas.",
       "source": {
         "author": "LARSSON, Lars; RAVEN, Hoyte C.",
         "title": "Ship Resistance and Flow",
@@ -383,7 +383,7 @@
       },
       "provenance": {
         "method": "individual-source-audit",
-        "rewrite_reason": "replace templated stem and generic all-chapters locator with a direct, source-specific technical question",
+        "rewrite_reason": "remove template and differentiate this question's task from existing Manobrabilidade items MAN-005, MAN-009, MAN-010, MAN-021 and MAN-023 while retaining the source-supported concept",
         "source_audit": {
           "audit_id": "PSCPP-MAN-143",
           "reviewed_on": "2026-12-23",
@@ -404,7 +404,7 @@
             "tracking",
             "resposta única"
           ],
-          "result": "source-cited-editorial-correction-pending-semantic-deduplication",
+          "result": "source-cited-rewrite-with-semantic-overlap-remediation-pending-CI",
           "primary_source": {
             "title": "LARSSON, Lars; RAVEN, Hoyte C. — Ship Resistance and Flow",
             "edition": "The Principles of Naval Architecture Series, SNAME, 2010",
@@ -423,36 +423,36 @@
       "topic": "Camada limite",
       "difficulty": "Médio",
       "style": "Conceitual",
-      "question": "Em escoamento viscoso ao longo do casco, qual descrição corresponde à camada limite?",
+      "question": "Na aproximação bidimensional da camada limite laminar, qual relação expressa a tensão de cisalhamento longitudinal em função do gradiente normal de velocidade?",
       "options": [
         {
           "key": "A",
-          "text": "É uma região de velocidade uniforme desde a parede até o escoamento externo, sem gradiente normal de velocidade."
+          "text": "A tensão é igual à pressão hidrostática multiplicada pela profundidade."
         },
         {
           "key": "B",
-          "text": "É uma região que existe somente a jusante do propulsor e não se desenvolve sobre a superfície do casco."
+          "text": "A tensão é independente da viscosidade e do gradiente de velocidade."
         },
         {
           "key": "C",
-          "text": "É uma região na qual a velocidade relativa do fluido na parede é igual à velocidade do escoamento externo."
+          "text": "A tensão é proporcional ao gradiente longitudinal da pressão, sem depender da velocidade."
         },
         {
           "key": "D",
-          "text": "É uma região sem tensão de cisalhamento, pois a condição de não deslizamento elimina os efeitos viscosos."
+          "text": "A tensão é nula em todo o escoamento porque a condição de não deslizamento elimina o cisalhamento."
         },
         {
           "key": "E",
-          "text": "É a região próxima à superfície sólida em que, devido à condição de não deslizamento, a velocidade relativa parte de zero e aumenta em direção à velocidade do escoamento externo, em uma espessura pequena comparada às dimensões do corpo."
+          "text": "A tensão de cisalhamento é proporcional à viscosidade dinâmica multiplicada por ∂u/∂y: τyx = μ(∂u/∂y)."
         }
       ],
       "correct_answer": "E",
-      "explanation": "A condição de não deslizamento estabelece velocidade relativa nula na parede sólida. Afastando-se da superfície, a velocidade aumenta dentro de uma região relativamente fina, a camada limite, que cobre a superfície e se desenvolve a jusante. Essa descrição é apresentada em §6.2.1.",
+      "explanation": "Na seção 6.2.1, Larsson e Raven relacionam a tensão de cisalhamento longitudinal ao gradiente normal de velocidade. Para a camada limite bidimensional, a Eq. (6.1) é τyx = μ ∂u/∂y, em que μ é a viscosidade dinâmica. A relação mostra como o gradiente de velocidade através das camadas produz cisalhamento viscoso.",
       "source": {
         "author": "LARSSON, Lars; RAVEN, Hoyte C.",
         "title": "Ship Resistance and Flow",
         "edition": "The Principles of Naval Architecture Series, SNAME, 2010",
-        "locator": "Chapter 6, §6.2.1, printed p. 51 (PDF p. 70)."
+        "locator": "Chapter 6, §6.2.1, Eq. (6.1), printed pp. 51–52 (PDF pp. 70–71)."
       },
       "tags": [
         "resistência do navio e métodos de obtenção",
@@ -482,7 +482,7 @@
           "number": "ch6",
           "title": "The Flow Around the Hull and the Viscous Resistance"
         },
-        "section": "Chapter 6, §6.2.1, printed p. 51 (PDF p. 70).",
+        "section": "Chapter 6, §6.2.1, Eq. (6.1), printed pp. 51–52 (PDF pp. 70–71).",
         "module": "1. Resistência do navio e métodos de obtenção",
         "topic": {
           "id": "I-larsson-resistance-ch6-1-8-camada-limite",
@@ -491,7 +491,7 @@
       },
       "provenance": {
         "method": "individual-source-audit",
-        "rewrite_reason": "replace templated stem and generic all-chapters locator with a direct, source-specific technical question",
+        "rewrite_reason": "remove template and differentiate this question's task from existing Manobrabilidade items MAN-005, MAN-009, MAN-010, MAN-021 and MAN-023 while retaining the source-supported concept",
         "source_audit": {
           "audit_id": "PSCPP-MAN-143",
           "reviewed_on": "2026-12-23",
@@ -512,13 +512,13 @@
             "tracking",
             "resposta única"
           ],
-          "result": "source-cited-editorial-correction-pending-semantic-deduplication",
+          "result": "source-cited-rewrite-with-semantic-overlap-remediation-pending-CI",
           "primary_source": {
             "title": "LARSSON, Lars; RAVEN, Hoyte C. — Ship Resistance and Flow",
             "edition": "The Principles of Naval Architecture Series, SNAME, 2010",
             "filename": "LARSSON C. Ship resistance and flow..pdf",
             "google_drive_file_id": "13HdSKrNRXnV7T2tuKRleVVt7VTYmY7iZ",
-            "locator": "Chapter 6, §6.2.1, printed p. 51 (PDF p. 70)."
+            "locator": "Chapter 6, §6.2.1, Eq. (6.1), printed pp. 51–52 (PDF pp. 70–71)."
           }
         }
       }
