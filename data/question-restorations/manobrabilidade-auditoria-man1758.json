@@ -1,0 +1,93 @@
+{
+  "questions": [
+    {
+      "id": "MAN-1758",
+      "question": "Considerando a camada-limite junto ao casco, qual afirmação descreve corretamente a tensão de cisalhamento e sua relação com a resistência friccional, segundo Larsson e Raven?",
+      "options": [
+        {
+          "key": "A",
+          "text": "A resistência friccional é a força normal resultante da pressão hidrostática distribuída sobre o casco."
+        },
+        {
+          "key": "B",
+          "text": "Na camada-limite, a tensão de cisalhamento longitudinal independe do gradiente normal da velocidade e da viscosidade do fluido."
+        },
+        {
+          "key": "C",
+          "text": "Na camada-limite bidimensional, a tensão de cisalhamento longitudinal é proporcional ao gradiente normal da velocidade; o coeficiente local de atrito relaciona a tensão de cisalhamento na parede à pressão dinâmica local."
+        },
+        {
+          "key": "D",
+          "text": "Na camada-limite turbulenta, a tensão de cisalhamento é calculada apenas com a viscosidade molecular, pois a contribuição da viscosidade turbulenta é nula."
+        },
+        {
+          "key": "E",
+          "text": "O coeficiente total de atrito é obtido integrando a pressão hidrostática normal ao casco, e não a componente longitudinal da fricção local."
+        }
+      ],
+      "correct_answer": "C",
+      "explanation": "Larsson e Raven apresentam, para a camada-limite bidimensional, a tensão de cisalhamento longitudinal como proporcional ao gradiente normal da velocidade (Eq. 6.1). Na camada-limite turbulenta, a tensão é expressa com a viscosidade efetiva, formada pela contribuição molecular e pela turbulenta (Eqs. 6.2–6.3). O coeficiente local de atrito Cf relaciona a tensão de cisalhamento na parede à pressão dinâmica local (Eq. 6.7); o coeficiente total resulta da integração da componente longitudinal da fricção local sobre a superfície do corpo (Eq. 6.8). A alternativa C é a única que reúne corretamente essas relações. Pressão hidrostática normal não é a origem da resistência friccional.",
+      "source": {
+        "author": "LARSSON, Lars; RAVEN, Hoyte C.",
+        "title": "Ship Resistance and Flow",
+        "edition": "2010",
+        "locator": "Chapter 6, §§6.2.1–6.2.3, printed pp.51–54 (PDF pp.70–73), Eqs. (6.1)–(6.3) and (6.7)–(6.8)",
+        "url": "https://drive.google.com/file/d/13HdSKrNRXnV7T2tuKRleVVt7VTYmY7iZ/view"
+      },
+      "tags": [
+        "Resistência do navio e métodos de obtenção",
+        "Resistência friccional",
+        "camada-limite",
+        "tensão de cisalhamento",
+        "coeficiente local de atrito",
+        "larsson-resistance",
+        "larsson-resistance::ch6",
+        "resistencia-friccional"
+      ],
+      "taxonomy": {
+        "subject_id": "I",
+        "subject_slug": "manobrabilidade",
+        "bibliography_id": "larsson-resistance",
+        "chapter_id": "larsson-resistance::ch6",
+        "topic_id": "I-larsson-resistance-ch6-1-2-resistencia-friccional",
+        "subtopic_id": null
+      },
+      "tracking": {
+        "subject_slug": "manobrabilidade",
+        "work": {
+          "id": "larsson-resistance",
+          "title": "LARSSON & RAVEN — Ship Resistance and Flow",
+          "author": "LARSSON, Lars; RAVEN, Hoyte C."
+        },
+        "chapter": {
+          "id": "larsson-resistance::ch6",
+          "number": "ch6",
+          "title": "Chapter 6 — The Flow Around the Hull and the Viscous Resistance",
+          "label": "Chapter 6 — The Flow Around the Hull and the Viscous Resistance"
+        },
+        "section": "Chapter 6, §§6.2.1–6.2.3 — Physical Description and Local Boundary-Layer Quantities",
+        "module": "1. Resistência do navio e métodos de obtenção",
+        "topic": {
+          "id": "I-larsson-resistance-ch6-1-2-resistencia-friccional",
+          "title": "Resistência friccional"
+        }
+      },
+      "provenance": {
+        "technical_audit": {
+          "baseline_commit": "ed166b3cab90597c527b286c8fe526d873f1260d",
+          "reason": "individual-source-audit-man1758-boundary-layer-friction",
+          "reviewed_on": "2026-12-25",
+          "method": "primary-source-library-pdf-page-review",
+          "supporting_sources": [
+            {
+              "author": "Lars Larsson; Hoyte C. Raven",
+              "title": "Ship Resistance and Flow",
+              "locator": "Chapter 6 §§6.2.1–6.2.3, printed pp.51–54 / PDF pp.70–73; Eqs. (6.1)–(6.3), (6.7)–(6.8)",
+              "url": "https://drive.google.com/file/d/13HdSKrNRXnV7T2tuKRleVVt7VTYmY7iZ/view"
+            }
+          ]
+        }
+      }
+    }
+  ]
+}

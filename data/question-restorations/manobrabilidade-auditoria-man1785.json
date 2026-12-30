@@ -1,0 +1,138 @@
+{
+  "audit": {
+    "batch": "Manobrabilidade — revisão individual MAN-1785",
+    "audit_id": "PSCPP-MAN-1785-MSC137-20261227",
+    "reviewed_on": "2026-12-27",
+    "baseline_main_sha": "ed166b3cab90597c527b286c8fe526d873f1260d",
+    "canonical_bank_path": "data/questions/manobrabilidade.json",
+    "canonical_bank_blob_sha": "7d91a960b5901e1595e723d0382ddd3693616a62",
+    "primary_source": {
+      "work": "IMO Resolution MSC.137(76) — Standards for Ship Manoeuvrability, adopted 4 December 2002",
+      "section": "Annex 6, §4.2.2 — Turning circle manoeuvre",
+      "printed_pages": "3",
+      "pdf_pages": "4",
+      "official_copy": "https://navcen.uscg.gov/sites/default/files/pdf/marcomms/imo/msc_resolutions/Resolution%20MSC.137%2876%29.pdf"
+    },
+    "source_access": "Texto oficial da resolução consultado diretamente na cópia hospedada pelo USCG; §4.2.2 conferido nas linhas do documento que definem execução para ambos os bordos, 35° ou máximo permitido à velocidade de ensaio, após aproximação estável com taxa de guinada zero.",
+    "records": [
+      {
+        "id": "MAN-1785",
+        "answer_before": "E",
+        "answer_after": "E",
+        "source_locator": "Annex 6, §4.2.2 — Turning circle manoeuvre, printed p.3 (PDF p.4).",
+        "technical_audit": {
+          "audit_id": "PSCPP-MAN-1785-MSC137-20261227",
+          "reviewed_on": "2026-12-27",
+          "baseline_main_sha": "ed166b3cab90597c527b286c8fe526d873f1260d",
+          "canonical_blob_sha": "7d91a960b5901e1595e723d0382ddd3693616a62",
+          "primary_source": {
+            "work": "IMO Resolution MSC.137(76), adopted 4 December 2002",
+            "section": "Annex 6, §4.2.2",
+            "printed_pages": "3",
+            "pdf_pages": "4"
+          },
+          "answer_uniqueness": "E é a única alternativa que reúne os quatro elementos cumulativos de §4.2.2: ambos os bordos, 35° ou máximo permitido, velocidade de ensaio e aproximação estável com taxa de guinada zero. A–D alteram pelo menos um desses elementos.",
+          "duplicate_review": "Foram comparados MAN-188 (condição inicial) e MAN-189 (ângulo de leme), que tratam separadamente partes da regra; MAN-1785 foi reformulada como verificação integrada dos quatro elementos, não como repetição literal. A busca semântica integral de 4.089 registros não foi concluída; não se certifica ausência global de duplicatas.",
+          "serving_scope": "Override editorial por ID, antes da filtragem/serving dos cadernos; banco canônico e estados do aluno preservados."
+        }
+      }
+    ]
+  },
+  "questions": [
+    {
+      "id": "MAN-1785",
+      "subject": "Manobrabilidade do Navio",
+      "module": "4. Controlabilidade e padrões de manobrabilidade",
+      "topic_code": "4.29",
+      "topic": "Curva de giro",
+      "difficulty": "Fácil",
+      "style": "Conceitual",
+      "question": "Segundo a Resolução IMO MSC.137(76), qual conjunto de condições caracteriza a execução padronizada da manobra de curva de giro?",
+      "options": [
+        {
+          "key": "A",
+          "text": "Executar somente para boreste, com 35° de leme, após aproximação já em guinada."
+        },
+        {
+          "key": "B",
+          "text": "Executar para ambos os bordos com 10° de leme, mantendo qualquer velocidade e taxa de guinada inicial."
+        },
+        {
+          "key": "C",
+          "text": "Executar para ambos os bordos com o máximo ângulo físico do leme, independentemente do limite permitido na velocidade de ensaio."
+        },
+        {
+          "key": "D",
+          "text": "Executar para ambos os bordos após aproximação estabilizada, mas sem considerar a taxa de guinada inicial."
+        },
+        {
+          "key": "E",
+          "text": "Executar para boreste e bombordo com 35° de leme ou o máximo permitido à velocidade de ensaio, após aproximação estável com taxa de guinada zero."
+        }
+      ],
+      "correct_answer": "E",
+      "explanation": "O §4.2.2 define a turning circle manoeuvre para ambos os bordos, com 35° de leme ou o máximo ângulo permissível à velocidade de ensaio, após aproximação estável com taxa de guinada zero. A alternativa E preserva todos esses requisitos. A limita indevidamente a um bordo e admite guinada prévia; B troca o ângulo e elimina as condições de ensaio; C ignora o máximo permissível; D omite a taxa de guinada zero.",
+      "source": {
+        "author": "INTERNATIONAL MARITIME ORGANIZATION (IMO)",
+        "title": "Standards for Ship Manoeuvrability",
+        "edition": "Resolution MSC.137(76), adopted 4 December 2002",
+        "locator": "Annex 6, §4.2.2 — Turning circle manoeuvre, printed p.3 (PDF p.4)."
+      },
+      "tags": [
+        "Controlabilidade e padrões de manobrabilidade",
+        "Curva de giro",
+        "curva de giro",
+        "manobrabilidade",
+        "msc137",
+        "msc137::annex6",
+        "turning-circle-manoeuvre"
+      ],
+      "taxonomy": {
+        "subject_id": "I",
+        "subject_slug": "manobrabilidade",
+        "bibliography_id": "msc137",
+        "chapter_id": "msc137::annex6",
+        "topic_id": "I-msc137-annex6-4-29-curva-de-giro",
+        "subtopic_id": null
+      },
+      "tracking": {
+        "subject_slug": "manobrabilidade",
+        "work": {
+          "id": "msc137",
+          "title": "IMO Resolution MSC.137(76) — Standards for Ship Manoeuvrability",
+          "author": "INTERNATIONAL MARITIME ORGANIZATION (IMO)"
+        },
+        "chapter": {
+          "id": "msc137::annex6",
+          "number": "annex6",
+          "title": "Annex 6 – Standards for Ship Manoeuvrability",
+          "label": "Annex 6 – Standards for Ship Manoeuvrability"
+        },
+        "section": "Annex 6, §4.2.2 — Turning circle manoeuvre",
+        "module": "4. Controlabilidade e padrões de manobrabilidade",
+        "topic": {
+          "id": "I-msc137-annex6-4-29-curva-de-giro",
+          "title": "Curva de giro"
+        }
+      },
+      "provenance": {
+        "method": "individual-source-audit",
+        "technical_audit": {
+          "audit_id": "PSCPP-MAN-1785-MSC137-20261227",
+          "reviewed_on": "2026-12-27",
+          "baseline_main_sha": "ed166b3cab90597c527b286c8fe526d873f1260d",
+          "canonical_blob_sha": "7d91a960b5901e1595e723d0382ddd3693616a62",
+          "primary_source": {
+            "work": "IMO Resolution MSC.137(76), adopted 4 December 2002",
+            "section": "Annex 6, §4.2.2",
+            "printed_pages": "3",
+            "pdf_pages": "4"
+          },
+          "answer_uniqueness": "E é a única alternativa que reúne os quatro elementos cumulativos de §4.2.2.",
+          "duplicate_review": "MAN-188 e MAN-189 cobrem separadamente aspectos da regra; a revisão integral de duplicatas semânticas em todo o banco permanece pendente.",
+          "serving_scope": "Override editorial por ID; identidade, gabarito, taxonomia, tracking e estados canônicos preservados."
+        }
+      }
+    }
+  ]
+}

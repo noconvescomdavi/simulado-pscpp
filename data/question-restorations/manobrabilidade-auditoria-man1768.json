@@ -1,0 +1,108 @@
+{
+  "questions": [
+    {
+      "id": "MAN-1768",
+      "subject": "Manobrabilidade do Navio",
+      "module": "2. Propulsão do navio e propulsores",
+      "topic_code": "2.12",
+      "topic": "Torque do propulsor",
+      "difficulty": "Difícil",
+      "style": "Conceitual",
+      "question": "Na teoria dos elementos de pá, as forças hidrodinâmicas dL e dD atuam sobre uma faixa de pá situada no raio r. Qual grandeza representa o elemento de torque dQ produzido por essa faixa?",
+      "options": [
+        {
+          "key": "A",
+          "text": "A componente axial das forças da faixa, integrada ao longo do raio, sem considerar distância ao eixo."
+        },
+        {
+          "key": "B",
+          "text": "O produto da força normal à pá pelo diâmetro total do propulsor, independentemente da posição radial."
+        },
+        {
+          "key": "C",
+          "text": "O momento, em torno do eixo do propulsor, da componente tangencial resultante das forças na faixa; a integração das contribuições radiais fornece o torque total Q."
+        },
+        {
+          "key": "D",
+          "text": "A força de empuxo dT multiplicada pela velocidade de avanço, que corresponde diretamente ao torque no eixo."
+        },
+        {
+          "key": "E",
+          "text": "A potência transmitida dividida pelo diâmetro do propulsor, sem relação com a rotação."
+        }
+      ],
+      "correct_answer": "C",
+      "explanation": "Lewis descreve que as forças elementares de sustentação e arrasto em cada faixa da pá são resolvidas em uma contribuição de empuxo dT, na direção axial, e uma contribuição de torque dQ no plano de rotação. O torque elementar é o momento da componente tangencial em relação ao eixo, com braço radial r; a distribuição dQ/dr é integrada do cubo à ponta para obter o torque total Q. Portanto, torque não é a força axial de empuxo nem a potência.",
+      "source": {
+        "author": "LEWIS, Edward V. (ed.)",
+        "title": "Principles of Naval Architecture, Volume II",
+        "edition": "Second Revision, 1988",
+        "locator": "Chapter VI — Propulsion, §2.5 Blade Element Theory of Screw Propeller; páginas impressas 135 e 139–140 (PDF pp.144 e 148–149)."
+      },
+      "tags": [
+        "Propulsão do navio e propulsores",
+        "Torque do propulsor",
+        "torque",
+        "teoria dos elementos de pá",
+        "momento no eixo",
+        "pna-v2",
+        "pna-v2::ch6-s2"
+      ],
+      "taxonomy": {
+        "subject_id": "I",
+        "subject_slug": "manobrabilidade",
+        "bibliography_id": "pna-v2",
+        "chapter_id": "pna-v2::ch6-s2",
+        "topic_id": "I-pna-v2-ch6-s2-2-12-torque-do-propulsor",
+        "subtopic_id": null
+      },
+      "tracking": {
+        "subject_slug": "manobrabilidade",
+        "work": {
+          "id": "pna-v2",
+          "title": "LEWIS — Principles of Naval Architecture, Volume II",
+          "author": "LEWIS, Edward V."
+        },
+        "chapter": {
+          "id": "pna-v2::ch6-s2",
+          "number": "ch6-s2",
+          "title": "Chapter VI – Propulsion — Section 2: Theory of Propeller Action",
+          "label": "Chapter VI – Propulsion — Section 2: Theory of Propeller Action"
+        },
+        "section": "Chapter VI, §2.5 — Blade Element Theory of Screw Propeller",
+        "module": "2. Propulsão do navio e propulsores",
+        "topic": {
+          "id": "I-pna-v2-ch6-s2-2-12-torque-do-propulsor",
+          "title": "Torque do propulsor"
+        }
+      },
+      "provenance": {
+        "method": "individual-primary-source-audit",
+        "rewrite_reason": "replace-boilerplate-torque-definition-with-blade-element-moment-and-radial-integration",
+        "technical_audit": {
+          "audit_id": "PSCPP-MAN-1768-20261226",
+          "reviewed_on": "2026-12-26",
+          "baseline_main_sha": "ed166b3cab90597c527b286c8fe526d873f1260d",
+          "canonical_blob_sha": "7d91a960b5901e1595e723d0382ddd3693616a62",
+          "primary_source": {
+            "author": "LEWIS, Edward V. (ed.)",
+            "title": "Principles of Naval Architecture, Volume II",
+            "edition": "Second Revision, 1988",
+            "section": "Chapter VI, §2.5",
+            "printed_pages": "135, 139–140",
+            "pdf_pages": "144, 148–149",
+            "library_file_name": "Lewis E.V.  Principles of Naval Architecture Second Revision. Volume II, 1988.pdf"
+          },
+          "answer_uniqueness": "C is the only alternative describing dQ as the moment of the tangential force component about the propeller axis and Q as the radial integral of dQ/dr. A and D confuse axial thrust/power; B uses an incorrect arm; E confuses torque and power.",
+          "duplicate_review": {
+            "compared_ids": [
+              "MAN-1767"
+            ],
+            "finding": "MAN-1767 is a numerical impulse/momentum application (§§2.1, 2.3); MAN-1768 evaluates blade-element torque (§2.5). The tasks and locators are distinct."
+          },
+          "serving_scope": "editorial override only; canonical bank, learner history and activity state unchanged"
+        }
+      }
+    }
+  ]
+}

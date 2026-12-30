@@ -1,0 +1,122 @@
+{
+  "questions": [
+    {
+      "id": "MAN-1760",
+      "subject": "Manobrabilidade do Navio",
+      "module": "1. Resistência do navio e métodos de obtenção",
+      "topic_code": "1.4",
+      "topic": "Número de Reynolds",
+      "difficulty": "Difícil",
+      "style": "Conceitual",
+      "question": "Em uma análise de escoamento viscoso ao redor do casco, qual parâmetro adimensional expressa a relação entre os efeitos inerciais e viscosos?",
+      "options": [
+        {
+          "key": "A",
+          "text": "O número de Froude, que compara os efeitos de inércia e gravidade e orienta a similitude dos fenômenos de superfície livre."
+        },
+        {
+          "key": "B",
+          "text": "A potência no eixo, que compara diretamente a energia fornecida pelo motor com a resistência total do casco."
+        },
+        {
+          "key": "C",
+          "text": "A razão entre calado e profundidade, que expressa a restrição geométrica do canal."
+        },
+        {
+          "key": "D",
+          "text": "Um parâmetro independente do comprimento característico, pois depende somente da velocidade do navio."
+        },
+        {
+          "key": "E",
+          "text": "O número de Reynolds, definido por Re = ρ V Lpp / μ, que relaciona os efeitos inerciais e viscosos do escoamento."
+        }
+      ],
+      "correct_answer": "E",
+      "explanation": "A ITTC identifica os números de Reynolds e de Froude como parâmetros adimensionais relevantes para escoamentos viscosos/turbulentos com superfície livre ao redor de navios. Em sua formulação, Re = ρ V Lpp / μ, em que ρ é a massa específica do fluido, V é a velocidade, Lpp é o comprimento entre perpendiculares e μ é a viscosidade dinâmica. O documento afirma que esses números medem a importância relativa dos efeitos viscosos, inerciais e, quando aplicável, de tensão superficial. Portanto, E é a única alternativa que identifica a relação inércia–viscosidade; A descreve Froude, B é potência, C é uma razão geométrica e D contradiz a dependência explícita do comprimento.",
+      "source": {
+        "author": "INTERNATIONAL TOWING TANK CONFERENCE (ITTC)",
+        "title": "Practical Guidelines for Ship Resistance CFD",
+        "edition": "Recommended Procedures and Guidelines 7.5-03-02-04, Effective Date 2024, Revision 02",
+        "locator": "§2.1 — Preliminaries, p.3 of 9 (PDF p.3), Eqs. (1)–(2) and explanatory paragraph",
+        "url": "https://ittc.info/media/11960/75-03-02-04.pdf#page=3"
+      },
+      "tags": [
+        "Resistência do navio e métodos de obtenção",
+        "Número de Reynolds",
+        "número de reynolds",
+        "manobrabilidade",
+        "ittc-resistance-cfd-2024",
+        "ittc-resistance-cfd-2024::sec2-1",
+        "numero-de-reynolds"
+      ],
+      "taxonomy": {
+        "subject_id": "I",
+        "subject_slug": "manobrabilidade",
+        "bibliography_id": "ittc-resistance-cfd-2024",
+        "chapter_id": "ittc-resistance-cfd-2024::sec2-1",
+        "topic_id": "I-ittc-resistance-cfd-2024-sec2-1-1-4-numero-de-reynolds",
+        "subtopic_id": null
+      },
+      "tracking": {
+        "subject_slug": "manobrabilidade",
+        "work": {
+          "id": "ittc-resistance-cfd-2024",
+          "title": "ITTC — Practical Guidelines for Ship Resistance CFD (2024)",
+          "author": "INTERNATIONAL TOWING TANK CONFERENCE (ITTC)"
+        },
+        "chapter": {
+          "id": "ittc-resistance-cfd-2024::sec2-1",
+          "number": "sec2-1",
+          "title": "Section 2.1 — Preliminaries",
+          "label": "Section 2.1 — Preliminaries"
+        },
+        "section": "§2.1 — Preliminaries",
+        "module": "1. Resistência do navio e métodos de obtenção",
+        "topic": {
+          "id": "I-ittc-resistance-cfd-2024-sec2-1-1-4-numero-de-reynolds",
+          "title": "Número de Reynolds"
+        }
+      },
+      "provenance": {
+        "method": "individual-source-audit",
+        "rewrite_reason": "removed-templated-context-and-overbroad-larsson-locator; aligned-definition-with-current-official-ittc-guideline",
+        "technical_audit": {
+          "audit_id": "PSCPP-MAN-1760-20261225",
+          "reviewed_on": "2026-12-25",
+          "baseline_main_sha": "b3db0c3ddda46c7deb87ae239a0ef33f848c8341",
+          "canonical_blob_sha": "7d91a960b5901e1595e723d0382ddd3693616a62",
+          "primary_source": {
+            "author": "INTERNATIONAL TOWING TANK CONFERENCE (ITTC)",
+            "title": "Practical Guidelines for Ship Resistance CFD",
+            "edition": "7.5-03-02-04, Effective Date 2024, Revision 02",
+            "url": "https://ittc.info/media/11960/75-03-02-04.pdf#page=3",
+            "locator": "§2.1 — Preliminaries, p.3 of 9 (PDF p.3), Eqs. (1)–(2) and explanatory paragraph"
+          },
+          "fields_reviewed": [
+            "enunciado",
+            "alternativas A–E",
+            "gabarito",
+            "justificativa",
+            "obra",
+            "edição",
+            "seção",
+            "página",
+            "equações",
+            "taxonomia",
+            "módulo",
+            "topic_code",
+            "catálogo",
+            "resposta única"
+          ],
+          "evidence": "ITTC §2.1 defines Re = ρ V Lpp / μ and Fr = V/√(gLpp), identifies both as dimensionless parameters for viscous/turbulent free-surface flows around ships, and states that these numbers measure relative importance between viscous and inertial forces.",
+          "related_ids_checked": [
+            "MAN-1757",
+            "MAN-1758",
+            "MAN-1759"
+          ],
+          "result": "corrected-and-source-verified"
+        }
+      }
+    }
+  ]
+}

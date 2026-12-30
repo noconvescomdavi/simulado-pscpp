@@ -1,0 +1,107 @@
+{
+  "questions": [
+    {
+      "id": "MAN-1774",
+      "subject": "Manobrabilidade do Navio",
+      "module": "2. Propulsão do navio e propulsores",
+      "topic_code": "2.18",
+      "topic": "Dedução de empuxo",
+      "difficulty": "Médio",
+      "style": "Aplicação conceitual",
+      "question": "Na análise da interação casco-propulsor, a ação do hélice reduz a contribuição favorável da pressão na popa e aumenta a resistência em relação ao casco rebocado. Como se denomina a fração de dedução de empuxo — a parcela do empuxo T considerada indisponível para vencer essa resistência aumentada?",
+      "options": [
+        {
+          "key": "A",
+          "text": "Coeficiente de pressão atmosférica na região da popa, independente do empuxo desenvolvido pelo hélice."
+        },
+        {
+          "key": "B",
+          "text": "Fração da esteira nominal que mede somente a diferença entre a velocidade do navio e a velocidade da água não perturbada."
+        },
+        {
+          "key": "C",
+          "text": "Redução obrigatória do torque transmitido ao eixo até zero, necessária para compensar a resistência adicional."
+        },
+        {
+          "key": "D",
+          "text": "Fração do empuxo T tratada como perda de empuxo disponível para vencer a resistência; o fator correspondente de empuxo disponível é (1 − t)."
+        },
+        {
+          "key": "E",
+          "text": "Relação geométrica entre o passo das pás e o diâmetro do hélice, sem relação com a interação de pressão na popa."
+        }
+      ],
+      "correct_answer": "D",
+      "explanation": "Lewis distingue as duas maneiras de descrever o mesmo efeito físico. Pelo ponto de vista da resistência, o aumento em relação ao casco rebocado é o augment of resistance, expresso pela fração de aumento de resistência a. Pelo ponto de vista do empuxo, a prática usual trata esse aumento como uma parcela do empuxo T que não fica disponível para vencer a resistência: essa parcela é a fração de dedução de empuxo t, e (1 − t) é o fator de dedução de empuxo. Portanto, t não é a própria fração de aumento de resistência a, nem a fração de esteira w. A alternativa D expressa a definição pelo lado do empuxo; A, B, C e E descrevem grandezas ou mecanismos diferentes.",
+      "source": {
+        "author": "LEWIS, Edward V. (ed.)",
+        "title": "Principles of Naval Architecture, Volume II: Resistance, Propulsion and Vibration",
+        "edition": "Second Revision (third edition), 1988",
+        "locator": "Chapter VI — Propulsion, §4.5 Augment of Resistance and Thrust Deduction, printed p.161 (PDF p.161), equations (36)–(37)."
+      },
+      "tags": [
+        "Propulsão do navio e propulsores",
+        "Dedução de empuxo",
+        "thrust deduction",
+        "augment of resistance",
+        "interação casco-propulsor",
+        "pna-v2",
+        "pna-v2::ch6-s4",
+        "deducao-de-empuxo"
+      ],
+      "taxonomy": {
+        "subject_id": "I",
+        "subject_slug": "manobrabilidade",
+        "bibliography_id": "pna-v2",
+        "chapter_id": "pna-v2::ch6-s4",
+        "topic_id": "I-pna-v2-ch6-s4-2-18-deducao-de-empuxo",
+        "subtopic_id": null
+      },
+      "tracking": {
+        "subject_slug": "manobrabilidade",
+        "work": {
+          "id": "pna-v2",
+          "title": "LEWIS — Principles of Naval Architecture, Volume II",
+          "author": "LEWIS, Edward V."
+        },
+        "chapter": {
+          "id": "pna-v2::ch6-s4",
+          "number": "ch6-s4",
+          "title": "Chapter VI – Propulsion — Section 4: Interaction between Hull and Propeller",
+          "label": "Chapter VI – Propulsion — Section 4: Interaction between Hull and Propeller"
+        },
+        "section": "Chapter VI — Propulsion, §4.5 Augment of Resistance and Thrust Deduction",
+        "module": "2. Propulsão do navio e propulsores",
+        "topic": {
+          "id": "I-pna-v2-ch6-s4-2-18-deducao-de-empuxo",
+          "title": "Dedução de empuxo"
+        }
+      },
+      "provenance": {
+        "method": "individual-primary-source-audit",
+        "rewrite_reason": "separate-resistance-augment-fraction-from-thrust-deduction-fraction-and-remove-repeated-safety-preamble",
+        "technical_audit": {
+          "audit_id": "PSCPP-MAN-1774-20261226",
+          "reviewed_on": "2026-12-26",
+          "baseline_main_sha": "ed166b3cab90597c527b286c8fe526d873f1260d",
+          "canonical_blob_sha": "7d91a960b5901e1595e723d0382ddd3693616a62",
+          "primary_source": {
+            "author": "J.D. van Manen and P. van Oossanen; edited by Edward V. Lewis",
+            "title": "Principles of Naval Architecture, Volume II: Resistance, Propulsion and Vibration",
+            "publisher": "Society of Naval Architects and Marine Engineers",
+            "edition": "Second Revision (third edition), 1988",
+            "section": "Chapter VI, §4.5 Augment of Resistance and Thrust Deduction",
+            "printed_pages": "161",
+            "equations": "(36)–(37)",
+            "source_access": "Full-volume PDF in the user's Library: Lewis E.V. Principles of Naval Architecture Second Revision. Volume II, 1988.pdf. The complete text of printed p.161 was read directly; the Google Drive source ID 12usJCuBo5b7MKuUdFjHE6OPx-Xq_WzVA is cited in prior bibliography records. The current verification relies on the Library copy."
+          },
+          "answer_uniqueness": "D alone defines t from the thrust viewpoint as the fraction of propeller thrust unavailable to overcome the resistance; (1 − t) is the thrust-deduction factor. Lewis explicitly distinguishes this from resistance-augment fraction a and wake fraction w.",
+          "duplicate_review": {
+            "finding": "Distinct from MAN-1773, which tests the coupled wake/inflow and pressure/resistance effects; MAN-1774 tests the separate thrust-deduction fraction t and its distinction from resistance-augment fraction a."
+          },
+          "serving_scope": "editorial override on existing canonical MAN-1774; canonical bank, learner history, active/status/quarantine state unchanged."
+        }
+      }
+    }
+  ]
+}

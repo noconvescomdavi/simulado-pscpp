@@ -1,0 +1,120 @@
+{
+  "questions": [
+    {
+      "id": "MAN-1763",
+      "subject": "Manobrabilidade do Navio",
+      "module": "1. Resistência do navio e métodos de obtenção",
+      "topic_code": "1.7",
+      "topic": "Separação do escoamento",
+      "difficulty": "Médio",
+      "style": "Conceitual",
+      "question": "Segundo Larsson e Raven, em um corpo submetido a um gradiente longitudinal adverso de pressão, qual fenômeno caracteriza a separação do escoamento na camada-limite?",
+      "options": [
+        {
+          "key": "A",
+          "text": "A camada-limite é acelerada junto à parede e sua espessura necessariamente diminui até desaparecer."
+        },
+        {
+          "key": "B",
+          "text": "A força desaceleradora associada ao aumento de pressão pode interromper o movimento longitudinal do fluido próximo à superfície, fazendo as linhas de corrente se afastarem da parede e formando uma região de escoamento reverso."
+        },
+        {
+          "key": "C",
+          "text": "O escoamento vaporiza exclusivamente por redução da pressão absoluta até a pressão de vapor, fenômeno denominado separação."
+        },
+        {
+          "key": "D",
+          "text": "A transição de regime laminar para turbulento ocorre sem alteração do sentido do escoamento junto à superfície."
+        },
+        {
+          "key": "E",
+          "text": "As linhas de corrente permanecem necessariamente aderidas à superfície, ainda que o fluido próximo à parede tenha velocidade longitudinal nula."
+        }
+      ],
+      "correct_answer": "B",
+      "explanation": "Na §6.4.4, Larsson e Raven explicam que o aumento de pressão na região posterior do corpo pode desacelerar intensamente os elementos de fluido próximos à superfície. Se a elevação for suficientemente rápida, o movimento longitudinal local cessa, as linhas de corrente deixam a superfície e surge uma zona de escoamento reverso: essa é a separação. O texto distingue esse mecanismo da transição laminar-turbulenta (§6.4.3) e da cavitação, que não é a definição apresentada. A §6.4.5 trata separadamente dos efeitos de forma e do fator de forma; por isso, não se atribui à §6.4.4 uma afirmação quantitativa de aumento da resistência total.",
+      "source": {
+        "author": "LARSSON, Lars; RAVEN, Hoyte C.",
+        "title": "Ship Resistance and Flow",
+        "edition": "2010",
+        "locator": "Chapter 6, §6.4.4 — Separation, páginas impressas 60–61 (PDF pp.79–80); distinção com §6.4.3 e §6.4.5.",
+        "url": "https://drive.google.com/file/d/13HdSKrNRXnV7T2tuKRleVVt7VTYmY7iZ/view"
+      },
+      "tags": [
+        "Resistência do navio e métodos de obtenção",
+        "Separação do escoamento",
+        "separação do escoamento",
+        "manobrabilidade",
+        "larsson-resistance",
+        "larsson-resistance::ch6",
+        "separacao-do-escoamento",
+        "gradiente adverso de pressão"
+      ],
+      "taxonomy": {
+        "subject_id": "I",
+        "subject_slug": "manobrabilidade",
+        "bibliography_id": "larsson-resistance",
+        "chapter_id": "larsson-resistance::ch6",
+        "topic_id": "I-larsson-resistance-ch6-1-7-separacao-do-escoamento",
+        "subtopic_id": null
+      },
+      "tracking": {
+        "subject_slug": "manobrabilidade",
+        "work": {
+          "id": "larsson-resistance",
+          "title": "LARSSON & RAVEN — Ship Resistance and Flow",
+          "author": "LARSSON, Lars; RAVEN, Hoyte C."
+        },
+        "chapter": {
+          "id": "larsson-resistance::ch6",
+          "number": "ch6",
+          "title": "Chapter 6",
+          "label": "Chapter 6"
+        },
+        "section": "§6.4.4 — Separation",
+        "module": "1. Resistência do navio e métodos de obtenção",
+        "topic": {
+          "id": "I-larsson-resistance-ch6-1-7-separacao-do-escoamento",
+          "title": "Separação do escoamento"
+        }
+      },
+      "provenance": {
+        "method": "individual-source-audit",
+        "rewrite_reason": "replace-generic-template-and-overclaim-about-resistance-with-source-bounded-definition-of-boundary-layer-separation",
+        "technical_audit": {
+          "audit_id": "PSCPP-MAN-1763-20261225",
+          "reviewed_on": "2026-12-25",
+          "baseline_main_sha": "ed166b3cab90597c527b286c8fe526d873f1260d",
+          "canonical_blob_sha": "7d91a960b5901e1595e723d0382ddd3693616a62",
+          "primary_source": {
+            "author": "LARSSON, Lars; RAVEN, Hoyte C.",
+            "title": "Ship Resistance and Flow",
+            "edition": "2010",
+            "url": "https://drive.google.com/file/d/13HdSKrNRXnV7T2tuKRleVVt7VTYmY7iZ/view",
+            "locator": "Chapter 6 §6.4.4, printed pp.60–61/PDF pp.79–80; compare §6.4.3 and §6.4.5."
+          },
+          "fields_reviewed": [
+            "enunciado",
+            "cinco alternativas",
+            "gabarito",
+            "justificativa",
+            "obra",
+            "edição",
+            "seção",
+            "página impressa",
+            "página PDF",
+            "taxonomia",
+            "catálogo",
+            "resposta única"
+          ],
+          "evidence": "PDF original da Biblioteca relido em texto e imagem nas páginas PDF 79–80. §6.4.4 define separação como desprendimento das linhas de corrente após o movimento longitudinal do fluido próximo à parede cessar sob aumento adverso de pressão, com formação de zona de escoamento reverso. §6.4.3 distingue transição; §6.4.5 trata efeitos de forma/fator de forma.",
+          "related_ids_checked": [
+            "MAN-1758",
+            "MAN-1762"
+          ],
+          "result": "source-verified-correction-prepared; runtime-tests-pending"
+        }
+      }
+    }
+  ]
+}

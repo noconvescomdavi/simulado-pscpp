@@ -1,0 +1,132 @@
+{
+  "audit": {
+    "batch": "Manobrabilidade — revisão individual MAN-1783",
+    "audit_id": "PSCPP-MAN-1783-PNA3-20261227",
+    "reviewed_on": "2026-12-27",
+    "baseline_main_sha": "ed166b3cab90597c527b286c8fe526d873f1260d",
+    "canonical_bank_path": "data/questions/manobrabilidade.json",
+    "canonical_bank_blob_sha": "7d91a960b5901e1595e723d0382ddd3693616a62",
+    "primary_source": "Lewis PNA Volume III, Chapter IX §14.6, printed pp.308–309 / PDF pp.317–318",
+    "source_access": "PDF original da Biblioteca, páginas 317–318, leitura textual e inspeção das páginas.",
+    "records": [
+      {
+        "id": "MAN-1783",
+        "answer_before": "C",
+        "answer_after": "C",
+        "source_locator": "Chapter IX §14.6, printed pp.308–309 / PDF pp.317–318",
+        "technical_audit": {
+          "audit_id": "PSCPP-MAN-1783-PNA3-20261227",
+          "reviewed_on": "2026-12-27",
+          "baseline_main_sha": "ed166b3cab90597c527b286c8fe526d873f1260d",
+          "canonical_blob_sha": "7d91a960b5901e1595e723d0382ddd3693616a62",
+          "primary_source": {
+            "work": "Lewis (ed.), Principles of Naval Architecture, Volume III, Second Revision; PDF filename 1988, inventory bibliographic identifies copyright 1989",
+            "section": "Chapter IX, §14.6 — Influence of Hull Shape on Effective Aspect Ratio of All-Movable Control Surfaces",
+            "printed_pages": "308–309",
+            "pdf_pages": "317–318"
+          },
+          "answer_uniqueness": "C é a única alternativa que reúne geometria do casco, variação da folga com a deflexão e alteração da razão de aspecto efetiva; A, B, D e E contradizem ou restringem indevidamente o mecanismo descrito.",
+          "duplicate_review": "Busca semântica global não concluída nesta execução; a redação foi delimitada ao mecanismo específico de §14.6. Não se certifica ausência de duplicata semântica.",
+          "serving_scope": "Override do banco de cadernos; identidade, gabarito, taxonomia, tracking e estados canônicos preservados."
+        }
+      }
+    ]
+  },
+  "questions": [
+    {
+      "id": "MAN-1783",
+      "subject": "Manobrabilidade do Navio",
+      "module": "3. Superfícies de controle - lemes",
+      "topic_code": "3.27",
+      "topic": "Interação casco-leme",
+      "difficulty": "Médio",
+      "style": "Conceitual",
+      "question": "Quando um leme móvel é instalado próximo ao casco, por que o comportamento hidrodinâmico observado em um ensaio contra uma placa plana pode diferir daquele obtido junto ao casco do navio?",
+      "options": [
+        {
+          "key": "A",
+          "text": "Porque o casco elimina a circulação em torno do leme em qualquer ângulo de deflexão."
+        },
+        {
+          "key": "B",
+          "text": "Porque a proximidade do casco torna constante a razão de aspecto efetiva, independentemente do ângulo do leme."
+        },
+        {
+          "key": "C",
+          "text": "Porque a geometria do casco e a variação da folga durante a deflexão alteram a razão de aspecto efetiva e, consequentemente, as características de sustentação do leme."
+        },
+        {
+          "key": "D",
+          "text": "Porque a placa plana reproduz integralmente a geometria tridimensional do casco e, por isso, sempre superestima a sustentação."
+        },
+        {
+          "key": "E",
+          "text": "Porque a interação com o casco só ocorre quando o navio está em águas rasas."
+        }
+      ],
+      "correct_answer": "C",
+      "explanation": "Lewis explica que a condição idealizada de ensaio contra uma placa de apoio não é reproduzida integralmente quando o leme está adjacente ao casco. A superfície do casco acima do leme raramente é um plano normal à madre; por isso, a folga entre raiz do leme e casco pode aumentar à medida que o leme é defletido. O efeito é uma variação da razão de aspecto efetiva e das características de sustentação. A alternativa C reúne esses mecanismos. A é incorreta porque o texto não afirma eliminação da circulação; B contradiz a variação com o ângulo; D afirma equivalência geométrica que o texto nega; E restringe indevidamente a interação a águas rasas.",
+      "source": {
+        "author": "LEWIS, Edward V. (ed.)",
+        "title": "Principles of Naval Architecture, Volume III",
+        "edition": "Second Revision; PDF identificado como 1988, copyright/edição interna PSCPP 1989",
+        "locator": "Chapter IX — Controllability, §14.6, “Influence of Hull Shape on Effective Aspect Ratio of All-Movable Control Surfaces”, printed pp.308–309 (PDF pp.317–318)."
+      },
+      "tags": [
+        "Superfícies de controle - lemes",
+        "Interação casco-leme",
+        "interação casco-leme",
+        "manobrabilidade",
+        "pna-v3",
+        "pna-v3::ch9-s14",
+        "interacao-casco-leme"
+      ],
+      "taxonomy": {
+        "subject_id": "I",
+        "subject_slug": "manobrabilidade",
+        "bibliography_id": "pna-v3",
+        "chapter_id": "pna-v3::ch9-s14",
+        "topic_id": "I-pna-v3-ch9-s14-3-27-interacao-casco-leme",
+        "subtopic_id": null
+      },
+      "tracking": {
+        "subject_slug": "manobrabilidade",
+        "work": {
+          "id": "pna-v3",
+          "title": "LEWIS — Principles of Naval Architecture, Volume III",
+          "author": "LEWIS, Edward V."
+        },
+        "chapter": {
+          "id": "pna-v3::ch9-s14",
+          "number": "ch9-s14",
+          "title": "Chapter IX — Section 14: Hydrodynamics of Control Surfaces",
+          "label": "Chapter IX — Section 14: Hydrodynamics of Control Surfaces"
+        },
+        "section": "Chapter IX — Section 14: Hydrodynamics of Control Surfaces",
+        "module": "3. Superfícies de controle - lemes",
+        "topic": {
+          "id": "I-pna-v3-ch9-s14-3-27-interacao-casco-leme",
+          "title": "Interação casco-leme"
+        }
+      },
+      "provenance": {
+        "method": "individual-source-audit",
+        "technical_audit": {
+          "audit_id": "PSCPP-MAN-1783-PNA3-20261227",
+          "reviewed_on": "2026-12-27",
+          "baseline_main_sha": "ed166b3cab90597c527b286c8fe526d873f1260d",
+          "canonical_blob_sha": "7d91a960b5901e1595e723d0382ddd3693616a62",
+          "primary_source": {
+            "work": "Lewis (ed.), Principles of Naval Architecture, Volume III, Second Revision; PDF filename 1988, inventory bibliographic identifies copyright 1989",
+            "section": "Chapter IX, §14.6 — Influence of Hull Shape on Effective Aspect Ratio of All-Movable Control Surfaces",
+            "printed_pages": "308–309",
+            "pdf_pages": "317–318"
+          },
+          "answer_uniqueness": "C é a única alternativa que reúne geometria do casco, variação da folga com a deflexão e alteração da razão de aspecto efetiva; A, B, D e E contradizem ou restringem indevidamente o mecanismo descrito.",
+          "duplicate_review": "Busca semântica global não concluída nesta execução; a redação foi delimitada ao mecanismo específico de §14.6. Não se certifica ausência de duplicata semântica.",
+          "serving_scope": "Override do banco de cadernos; identidade, gabarito, taxonomia, tracking e estados canônicos preservados."
+        }
+      }
+    }
+  ]
+}

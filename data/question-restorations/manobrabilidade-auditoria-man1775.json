@@ -1,0 +1,109 @@
+{
+  "questions": [
+    {
+      "id": "MAN-1775",
+      "subject": "Manobrabilidade do Navio",
+      "module": "2. Propulsão do navio e propulsores",
+      "topic_code": "2.19",
+      "topic": "Eficiência propulsiva",
+      "difficulty": "Médio",
+      "style": "Aplicação conceitual",
+      "question": "Segundo Lewis, como se decompõe a eficiência quase-propulsiva do conjunto casco–propulsor?",
+      "options": [
+        {
+          "key": "A",
+          "text": "Pelo produto da eficiência do casco pela eficiência do propulsor em água aberta, sem considerar a eficiência rotativa relativa."
+        },
+        {
+          "key": "B",
+          "text": "Pelo produto da eficiência rotativa relativa dividido pela eficiência do casco e multiplicado pela eficiência do propulsor em água aberta."
+        },
+        {
+          "key": "C",
+          "text": "Pela soma das eficiências do casco, rotativa relativa e do propulsor em água aberta."
+        },
+        {
+          "key": "D",
+          "text": "Pelo produto da eficiência do casco e da eficiência rotativa relativa, dividido pela eficiência do propulsor em água aberta."
+        },
+        {
+          "key": "E",
+          "text": "Pelo produto da eficiência do casco, da eficiência rotativa relativa e da eficiência do propulsor em água aberta."
+        }
+      ],
+      "correct_answer": "E",
+      "explanation": "Lewis decompõe a eficiência quase-propulsiva como o produto de três fatores: eficiência do casco, eficiência rotativa relativa e eficiência do propulsor em água aberta. A eficiência do casco relaciona a potência efetiva entregue ao navio à potência de empuxo; a eficiência rotativa relativa representa a diferença de desempenho rotativo entre as condições atrás do casco e em água aberta; a eficiência em água aberta caracteriza o propulsor isoladamente. Portanto, não se trata de uma soma, nem se pode omitir ou inverter um dos fatores.",
+      "source": {
+        "author": "J. D. van Manen e P. van Oossanen; edição por Edward V. Lewis",
+        "title": "Principles of Naval Architecture, Volume II: Resistance, Propulsion and Vibration",
+        "edition": "Second Revision (third edition), 1988",
+        "locator": "Chapter VI — Propulsion, §4.6 Hull Efficiency e §4.7 Propulsive Efficiency, printed p.153 (PDF p.162), Eq. (39)."
+      },
+      "tags": [
+        "Propulsão do navio e propulsores",
+        "Eficiência propulsiva",
+        "eficiência quase-propulsiva",
+        "quasi-propulsive efficiency",
+        "hull efficiency",
+        "relative rotative efficiency",
+        "open propeller efficiency",
+        "pna-v2",
+        "pna-v2::ch6-s4"
+      ],
+      "taxonomy": {
+        "subject_id": "I",
+        "subject_slug": "manobrabilidade",
+        "bibliography_id": "pna-v2",
+        "chapter_id": "pna-v2::ch6-s4",
+        "topic_id": "I-pna-v2-ch6-s4-2-19-eficiencia-propulsiva",
+        "subtopic_id": null
+      },
+      "tracking": {
+        "subject_slug": "manobrabilidade",
+        "work": {
+          "id": "pna-v2",
+          "title": "LEWIS — Principles of Naval Architecture, Volume II",
+          "author": "LEWIS, Edward V."
+        },
+        "chapter": {
+          "id": "pna-v2::ch6-s4",
+          "number": "ch6-s4",
+          "title": "Chapter VI – Propulsion — Section 4: Interaction between Hull and Propeller",
+          "label": "Chapter VI – Propulsion — Section 4: Interaction between Hull and Propeller"
+        },
+        "section": "§4.6 Hull Efficiency e §4.7 Propulsive Efficiency",
+        "module": "2. Propulsão do navio e propulsores",
+        "topic": {
+          "id": "I-pna-v2-ch6-s4-2-19-eficiencia-propulsiva",
+          "title": "Eficiência propulsiva"
+        }
+      },
+      "provenance": {
+        "method": "individual-primary-source-audit",
+        "rewrite_reason": "replace-generic-claim-and-nonfunctional-distractors-with-source-specific-efficiency-decomposition",
+        "technical_audit": {
+          "audit_id": "PSCPP-MAN-1775-20261226",
+          "reviewed_on": "2026-12-26",
+          "baseline_main_sha": "ed166b3cab90597c527b286c8fe526d873f1260d",
+          "canonical_blob_sha": "7d91a960b5901e1595e723d0382ddd3693616a62",
+          "primary_source": {
+            "author": "J. D. van Manen and P. van Oossanen; edited by Edward V. Lewis",
+            "title": "Principles of Naval Architecture, Volume II",
+            "publisher": "Society of Naval Architects and Marine Engineers",
+            "edition": "Second Revision (third edition), 1988",
+            "section": "Chapter VI, §4.6 and §4.7",
+            "printed_pages": "153",
+            "pdf_page": "162",
+            "equations": "(38)–(39)",
+            "source_access": "Library PDF read at PDF page 162/341; extracted page text explicitly states that quasi-propulsive efficiency equals hull efficiency times relative rotative efficiency times open propeller efficiency."
+          },
+          "answer_uniqueness": "Only E states the three-factor multiplicative decomposition specified in §4.7.",
+          "duplicate_review": {
+            "finding": "MAN-1773 addresses qualitative hull-propeller interaction; MAN-1774 addresses thrust-deduction fraction. A full-bank topic scan found 49 canonical records tagged with topic Eficiência propulsiva, including many near-identical generic stems and distractor templates. This family remains a separate pending review; this override corrects MAN-1775 only and does not certify the family."
+          },
+          "serving_scope": "Editorial override on canonical MAN-1775; no canonical row, learner history, or activity state changed."
+        }
+      }
+    }
+  ]
+}

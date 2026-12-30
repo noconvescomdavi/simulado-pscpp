@@ -1,0 +1,37 @@
+name: Manobrabilidade MAN-1782, MAN-1783 e MAN-1784
+on:
+  pull_request:
+    branches: [main]
+    paths:
+      - "data/question-restorations/manobrabilidade-auditoria-man1782.json"
+      - "data/question-restorations/manobrabilidade-auditoria-man1783.json"
+      - "data/question-restorations/manobrabilidade-auditoria-man1784.json"
+      - "data/question-restorations/manobrabilidade-auditoria-man1785.json"
+      - "lib/question-restorations.js"
+      - "scripts/test-manobrabilidade-1782.mjs"
+      - "scripts/test-manobrabilidade-1783.mjs"
+      - "scripts/test-manobrabilidade-1784.mjs"
+      - "scripts/test-manobrabilidade-1785.mjs"
+      - ".github/workflows/manobrabilidade-1782.yml"
+  push:
+    branches: [audit/manobrabilidade-1741-1743-fontes-20261224]
+    paths:
+      - "data/question-restorations/manobrabilidade-auditoria-man1782.json"
+      - "lib/question-restorations.js"
+      - "scripts/test-manobrabilidade-1782.mjs"
+      - ".github/workflows/manobrabilidade-1782.yml"
+jobs:
+  validate-man1782-1783-1784-1785:
+    runs-on: ubuntu-latest
+    steps:
+      - uses: actions/checkout@v4
+      - uses: actions/setup-node@v4
+        with:
+          node-version: 22
+          cache: npm
+      - run: npm ci
+      - run: node --no-warnings --experimental-loader ./scripts/pscpp-json-loader.mjs scripts/test-manobrabilidade-1782.mjs
+      - run: node --no-warnings --experimental-loader ./scripts/pscpp-json-loader.mjs scripts/test-manobrabilidade-1783.mjs
+      - run: node --no-warnings --experimental-loader ./scripts/pscpp-json-loader.mjs scripts/test-manobrabilidade-1784.mjs
+      - run: node --no-warnings --experimental-loader ./scripts/pscpp-json-loader.mjs scripts/test-manobrabilidade-1785.mjs
+      - run: npm run build

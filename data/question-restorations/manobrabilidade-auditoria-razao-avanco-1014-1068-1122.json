@@ -1,0 +1,892 @@
+{
+  "questions": [
+    {
+      "subject": "Manobrabilidade do Navio",
+      "module": "2. Propulsão do navio e propulsores",
+      "topic_code": "2.14",
+      "topic": "Razão de avanço",
+      "difficulty": "Médio",
+      "style": "Aplicação conceitual",
+      "taxonomy": {
+        "subject_id": "I",
+        "subject_slug": "manobrabilidade",
+        "bibliography_id": "pna-v2",
+        "chapter_id": "pna-v2::ch6-s3",
+        "topic_id": "I-pna-v2-ch6-s3-2-14-razao-de-avanco",
+        "subtopic_id": null
+      },
+      "tracking": {
+        "subject_slug": "manobrabilidade",
+        "work": {
+          "id": "pna-v2",
+          "title": "LEWIS — Principles of Naval Architecture, Volume II",
+          "author": "LEWIS, Edward V."
+        },
+        "chapter": {
+          "id": "pna-v2::ch6-s3",
+          "number": "ch6-s3",
+          "title": "Chapter VI – Propulsion — Section 3: Law of Similitude for Propellers",
+          "label": "Chapter VI – Propulsion — Section 3: Law of Similitude for Propellers"
+        },
+        "section": "Chapter VI — Propulsion, §3.1–§3.2; printed pp.144–145, PDF pp.153–154",
+        "module": "2. Propulsão do navio e propulsores",
+        "topic": {
+          "id": "I-pna-v2-ch6-s3-2-14-razao-de-avanco",
+          "title": "Razão de avanço"
+        }
+      },
+      "source": {
+        "author": "LEWIS, Edward V. (ed.)",
+        "title": "Principles of Naval Architecture, Volume II",
+        "edition": "Second Revision, 1988",
+        "locator": "Chapter VI — Propulsion, §3.1–§3.2, printed pp.144–145, PDF Library pp.153–154; definition J=VA/(nD) and Fig.16 open-water curves."
+      },
+      "tags": [
+        "Propulsão do navio e propulsores",
+        "Razão de avanço",
+        "advance ratio",
+        "open-water tests",
+        "pna-v2",
+        "pna-v2::ch6-s2"
+      ],
+      "provenance": {
+        "method": "individual-primary-source-audit",
+        "rewrite_reason": "replace repeated generic template with distinct source-grounded assessment task",
+        "technical_audit": {
+          "audit_id": "PSCPP-MAN-1014-1068-1122-20261226",
+          "reviewed_on": "2026-12-26",
+          "baseline_main_sha": "ed166b3cab90597c527b286c8fe526d873f1260d",
+          "canonical_blob_sha": "7d91a960b5901e1595e723d0382ddd3693616a62",
+          "primary_source": {
+            "author": "LEWIS, Edward V. (ed.)",
+            "title": "Principles of Naval Architecture, Volume II",
+            "edition": "Second Revision, 1988",
+            "locator": "Chapter VI — Propulsion, §3.1–§3.2, printed pp.144–145, PDF Library pp.153–154; definition J=VA/(nD) and Fig.16 open-water curves.",
+            "library_file_name": "Lewis E.V. Principles of Naval Architecture Second Revision. Volume II, 1988.pdf",
+            "library_pdf_pages": "153–154"
+          },
+          "serving_scope": "editorial override only; canonical bank, learner history and activity state unchanged",
+          "answer_uniqueness": "C identifica a velocidade de avanço do escoamento incidente no propulsor; V sobre o fundo, velocidade periférica e velocidade induzida a jusante não são VA.",
+          "duplicate_review": "Questão conceitual sobre identificação física de VA; distinta da aplicação numérica e da leitura das curvas em MAN-1068 e MAN-1122.",
+          "taxonomy_correction": "Chapter VI §3.1–§3.2 is catalogued as pna-v2::ch6-s3, not ch6-s2; corrected against bibliography.js on main."
+        }
+      },
+      "id": "MAN-1014",
+      "question": "Em um ensaio de propulsor em água aberta, qual grandeza deve ser usada no numerador da razão de avanço J?",
+      "options": [
+        {
+          "key": "A",
+          "text": "A velocidade do navio sobre o fundo, independentemente da corrente."
+        },
+        {
+          "key": "B",
+          "text": "A velocidade periférica da ponta da pá, πnD."
+        },
+        {
+          "key": "C",
+          "text": "A velocidade de avanço VA do escoamento que chega ao propulsor, relativa à água."
+        },
+        {
+          "key": "D",
+          "text": "A velocidade do navio V, obrigatoriamente igual à velocidade de avanço em qualquer instalação."
+        },
+        {
+          "key": "E",
+          "text": "A velocidade axial induzida exclusivamente a jusante do disco."
+        }
+      ],
+      "correct_answer": "C",
+      "explanation": "Lewis define J=VA/(nD). VA é a velocidade de avanço do propulsor relativa à água. Em água aberta, o propulsor é ensaiado em escoamento não perturbado; atrás do casco, a esteira faz VA diferir da velocidade do navio V. Por isso não se deve substituir VA automaticamente por velocidade sobre o fundo nem pela velocidade periférica da pá."
+    },
+    {
+      "subject": "Manobrabilidade do Navio",
+      "module": "2. Propulsão do navio e propulsores",
+      "topic_code": "2.14",
+      "topic": "Razão de avanço",
+      "difficulty": "Médio",
+      "style": "Aplicação conceitual",
+      "taxonomy": {
+        "subject_id": "I",
+        "subject_slug": "manobrabilidade",
+        "bibliography_id": "pna-v2",
+        "chapter_id": "pna-v2::ch6-s3",
+        "topic_id": "I-pna-v2-ch6-s3-2-14-razao-de-avanco",
+        "subtopic_id": null
+      },
+      "tracking": {
+        "subject_slug": "manobrabilidade",
+        "work": {
+          "id": "pna-v2",
+          "title": "LEWIS — Principles of Naval Architecture, Volume II",
+          "author": "LEWIS, Edward V."
+        },
+        "chapter": {
+          "id": "pna-v2::ch6-s3",
+          "number": "ch6-s3",
+          "title": "Chapter VI – Propulsion — Section 3: Law of Similitude for Propellers",
+          "label": "Chapter VI – Propulsion — Section 3: Law of Similitude for Propellers"
+        },
+        "section": "Chapter VI — Propulsion, §3.1–§3.2; printed pp.144–145, PDF pp.153–154",
+        "module": "2. Propulsão do navio e propulsores",
+        "topic": {
+          "id": "I-pna-v2-ch6-s3-2-14-razao-de-avanco",
+          "title": "Razão de avanço"
+        }
+      },
+      "source": {
+        "author": "LEWIS, Edward V. (ed.)",
+        "title": "Principles of Naval Architecture, Volume II",
+        "edition": "Second Revision, 1988",
+        "locator": "Chapter VI — Propulsion, §3.1–§3.2, printed pp.144–145, PDF Library pp.153–154; definition J=VA/(nD) and Fig.16 open-water curves."
+      },
+      "tags": [
+        "Propulsão do navio e propulsores",
+        "Razão de avanço",
+        "advance ratio",
+        "open-water tests",
+        "pna-v2",
+        "pna-v2::ch6-s2"
+      ],
+      "provenance": {
+        "method": "individual-primary-source-audit",
+        "rewrite_reason": "replace repeated generic template with distinct source-grounded assessment task",
+        "technical_audit": {
+          "audit_id": "PSCPP-MAN-1014-1068-1122-20261226",
+          "reviewed_on": "2026-12-26",
+          "baseline_main_sha": "ed166b3cab90597c527b286c8fe526d873f1260d",
+          "canonical_blob_sha": "7d91a960b5901e1595e723d0382ddd3693616a62",
+          "primary_source": {
+            "author": "LEWIS, Edward V. (ed.)",
+            "title": "Principles of Naval Architecture, Volume II",
+            "edition": "Second Revision, 1988",
+            "locator": "Chapter VI — Propulsion, §3.1–§3.2, printed pp.144–145, PDF Library pp.153–154; definition J=VA/(nD) and Fig.16 open-water curves.",
+            "library_file_name": "Lewis E.V. Principles of Naval Architecture Second Revision. Volume II, 1988.pdf",
+            "library_pdf_pages": "153–154"
+          },
+          "serving_scope": "editorial override only; canonical bank, learner history and activity state unchanged",
+          "answer_uniqueness": "B é a única que substitui corretamente as três grandezas e calcula 1,20; os demais resultados decorrem de omissão ou inversão de fatores.",
+          "duplicate_review": "Aplicação numérica com dados próprios; não repete a identificação conceitual de VA de MAN-1014.",
+          "taxonomy_correction": "Chapter VI §3.1–§3.2 is catalogued as pna-v2::ch6-s3, not ch6-s2; corrected against bibliography.js on main."
+        }
+      },
+      "id": "MAN-1068",
+      "question": "Em um ensaio em água aberta, o propulsor opera com VA=7,2 m/s, n=4,0 rev/s e D=1,5 m. Qual é a razão de avanço J?",
+      "options": [
+        {
+          "key": "A",
+          "text": "0,30, pois se divide n por VA e multiplica pelo diâmetro."
+        },
+        {
+          "key": "B",
+          "text": "1,20, pois J=VA/(nD)=7,2/(4,0×1,5)."
+        },
+        {
+          "key": "C",
+          "text": "1,80, pois se divide VA apenas pela rotação."
+        },
+        {
+          "key": "D",
+          "text": "4,80, pois se divide VA pelo diâmetro."
+        },
+        {
+          "key": "E",
+          "text": "9,60, pois se multiplica VA pelo produto nD."
+        }
+      ],
+      "correct_answer": "B",
+      "explanation": "Aplicando J=VA/(nD), obtém-se nD=4,0×1,5=6,0 m/s e J=7,2/6,0=1,20. Como numerador e denominador têm dimensão de velocidade, J é adimensional. A expressão exige a velocidade de avanço VA, a rotação por unidade de tempo e o diâmetro."
+    },
+    {
+      "subject": "Manobrabilidade do Navio",
+      "module": "2. Propulsão do navio e propulsores",
+      "topic_code": "2.14",
+      "topic": "Razão de avanço",
+      "difficulty": "Médio",
+      "style": "Aplicação conceitual",
+      "taxonomy": {
+        "subject_id": "I",
+        "subject_slug": "manobrabilidade",
+        "bibliography_id": "pna-v2",
+        "chapter_id": "pna-v2::ch6-s3",
+        "topic_id": "I-pna-v2-ch6-s3-2-14-razao-de-avanco",
+        "subtopic_id": null
+      },
+      "tracking": {
+        "subject_slug": "manobrabilidade",
+        "work": {
+          "id": "pna-v2",
+          "title": "LEWIS — Principles of Naval Architecture, Volume II",
+          "author": "LEWIS, Edward V."
+        },
+        "chapter": {
+          "id": "pna-v2::ch6-s3",
+          "number": "ch6-s3",
+          "title": "Chapter VI – Propulsion — Section 3: Law of Similitude for Propellers",
+          "label": "Chapter VI – Propulsion — Section 3: Law of Similitude for Propellers"
+        },
+        "section": "Chapter VI — Propulsion, §3.1–§3.2; printed pp.144–145, PDF pp.153–154",
+        "module": "2. Propulsão do navio e propulsores",
+        "topic": {
+          "id": "I-pna-v2-ch6-s3-2-14-razao-de-avanco",
+          "title": "Razão de avanço"
+        }
+      },
+      "source": {
+        "author": "LEWIS, Edward V. (ed.)",
+        "title": "Principles of Naval Architecture, Volume II",
+        "edition": "Second Revision, 1988",
+        "locator": "Chapter VI — Propulsion, §3.1–§3.2, printed pp.144–145, PDF Library pp.153–154; definition J=VA/(nD) and Fig.16 open-water curves."
+      },
+      "tags": [
+        "Propulsão do navio e propulsores",
+        "Razão de avanço",
+        "advance ratio",
+        "open-water tests",
+        "pna-v2",
+        "pna-v2::ch6-s2"
+      ],
+      "provenance": {
+        "method": "individual-primary-source-audit",
+        "rewrite_reason": "replace repeated generic template with distinct source-grounded assessment task",
+        "technical_audit": {
+          "audit_id": "PSCPP-MAN-1014-1068-1122-20261226",
+          "reviewed_on": "2026-12-26",
+          "baseline_main_sha": "ed166b3cab90597c527b286c8fe526d873f1260d",
+          "canonical_blob_sha": "7d91a960b5901e1595e723d0382ddd3693616a62",
+          "primary_source": {
+            "author": "LEWIS, Edward V. (ed.)",
+            "title": "Principles of Naval Architecture, Volume II",
+            "edition": "Second Revision, 1988",
+            "locator": "Chapter VI — Propulsion, §3.1–§3.2, printed pp.144–145, PDF Library pp.153–154; definition J=VA/(nD) and Fig.16 open-water curves.",
+            "library_file_name": "Lewis E.V. Principles of Naval Architecture Second Revision. Volume II, 1988.pdf",
+            "library_pdf_pages": "153–154"
+          },
+          "serving_scope": "editorial override only; canonical bank, learner history and activity state unchanged",
+          "answer_uniqueness": "C preserva a ressalva explícita de Lewis de que 0,85 é aproximado e se refere ao propulsor particular da Figura 16.",
+          "duplicate_review": "Leitura e interpretação da curva experimental da Figura 16; distinta de definição e cálculo de J.",
+          "taxonomy_correction": "Chapter VI §3.1–§3.2 is catalogued as pna-v2::ch6-s3, not ch6-s2; corrected against bibliography.js on main."
+        }
+      },
+      "id": "MAN-1122",
+      "question": "Na Figura 16 de Lewis, as curvas de um propulsor específico em água aberta mostram um máximo de eficiência próximo de J=0,85. Qual interpretação é tecnicamente adequada?",
+      "options": [
+        {
+          "key": "A",
+          "text": "Todo propulsor, qualquer que seja sua geometria e condição, deve atingir eficiência máxima exatamente em J=0,85."
+        },
+        {
+          "key": "B",
+          "text": "J=0,85 é o valor universal em que o empuxo necessariamente se anula."
+        },
+        {
+          "key": "C",
+          "text": "Para o propulsor ilustrado, a eficiência em água aberta atinge seu máximo aproximadamente nesse valor; a posição do máximo depende das características do propulsor."
+        },
+        {
+          "key": "D",
+          "text": "O máximo indica que a rotação é nula e, portanto, o propulsor não transmite potência."
+        },
+        {
+          "key": "E",
+          "text": "A curva representa a eficiência atrás do casco, não a condição de água aberta."
+        }
+      ],
+      "correct_answer": "C",
+      "explanation": "Lewis descreve a Figura 16 como curvas típicas de empuxo, torque e eficiência em água aberta. Para o propulsor particular ilustrado, a eficiência máxima ocorre em J próximo de 0,85. O texto não transforma esse valor em constante universal: as curvas e o ponto de operação dependem das características do propulsor. A figura também não indica empuxo nulo em J=0,85."
+    },
+    {
+      "subject": "Manobrabilidade do Navio",
+      "module": "2. Propulsão do navio e propulsores",
+      "topic_code": "2.14",
+      "topic": "Razão de avanço",
+      "difficulty": "Médio",
+      "style": "Aplicação conceitual",
+      "taxonomy": {
+        "subject_id": "I",
+        "subject_slug": "manobrabilidade",
+        "bibliography_id": "pna-v2",
+        "chapter_id": "pna-v2::ch6-s4",
+        "topic_id": "I-pna-v2-ch6-s4-2-14-interacao-casco-helice-avanco",
+        "subtopic_id": null
+      },
+      "tracking": {
+        "subject_slug": "manobrabilidade",
+        "work": {
+          "id": "pna-v2",
+          "title": "LEWIS — Principles of Naval Architecture, Volume II",
+          "author": "LEWIS, Edward V."
+        },
+        "chapter": {
+          "id": "pna-v2::ch6-s4",
+          "number": "ch6-s4",
+          "title": "Chapter VI – Propulsion — Section 4: Interaction between Hull and Propeller",
+          "label": "Chapter VI – Propulsion — Section 4: Interaction between Hull and Propeller"
+        },
+        "section": "Chapter VI §4.1",
+        "module": "2. Propulsão do navio e propulsores",
+        "topic": {
+          "id": "I-pna-v2-ch6-s4-2-14-interacao-casco-helice-avanco",
+          "title": "Interação casco–hélice e velocidade de avanço"
+        }
+      },
+      "source": {
+        "author": "LEWIS, Edward V. (ed.)",
+        "title": "Principles of Naval Architecture, Volume II",
+        "edition": "Second Revision, 1988",
+        "locator": "Chapter VI — Propulsion, §4.1, printed p.145, PDF Library p.154; interação casco–hélice e distinção entre V e VA."
+      },
+      "tags": [
+        "Propulsão do navio e propulsores",
+        "Razão de avanço",
+        "advance ratio",
+        "wake",
+        "hull-propeller interaction",
+        "pna-v2",
+        "pna-v2::ch6-s4"
+      ],
+      "provenance": {
+        "method": "individual-primary-source-audit",
+        "rewrite_reason": "substituir template genérico por tarefa específica baseada em interação casco–hélice",
+        "technical_audit": {
+          "audit_id": "PSCPP-MAN-1176-1230-1284-20261227",
+          "reviewed_on": "2026-12-27",
+          "baseline_main_sha": "ed166b3cab90597c527b286c8fe526d873f1260d",
+          "canonical_blob_sha": "7d91a960b5901e1595e723d0382ddd3693616a62",
+          "primary_source": {
+            "author": "LEWIS, Edward V. (ed.)",
+            "title": "Principles of Naval Architecture, Volume II",
+            "edition": "Second Revision, 1988",
+            "locator": "Chapter VI — Propulsion, §4.1, printed p.145, PDF Library p.154; interação casco–hélice e distinção entre V e VA.",
+            "library_file_name": "Lewis E.V. Principles of Naval Architecture Second Revision. Volume II, 1988.pdf",
+            "library_pdf_pages": "154"
+          },
+          "serving_scope": "editorial override only; canonical bank, learner history and activity state unchanged",
+          "answer_uniqueness": "A descreve a diferença física explicitamente exposta na fonte; B–E contradizem a descrição do escoamento perturbado e a distinção entre velocidade do navio e velocidade de avanço.",
+          "duplicate_review": "Avalia a origem física da diferença V–VA; não repete a identificação de VA em ensaio de água aberta (MAN-1014), o cálculo de J (MAN-1068) ou a leitura da Figura 16 (MAN-1122)."
+        }
+      },
+      "id": "MAN-1176",
+      "question": "Qual diferença caracteriza o escoamento encontrado pelo propulsor quando passa de um ensaio em água aberta para sua instalação atrás do casco?",
+      "options": [
+        {
+          "key": "A",
+          "text": "Em água aberta, o propulsor avança em água não perturbada; atrás do casco, o escoamento na região de popa é alterado pela esteira, de modo que a velocidade de avanço VA geralmente difere da velocidade do navio V."
+        },
+        {
+          "key": "B",
+          "text": "A esteira do casco elimina o movimento relativo da água e torna VA igual a zero em qualquer condição."
+        },
+        {
+          "key": "C",
+          "text": "A velocidade de avanço VA é sempre igual à velocidade do navio V, tanto em água aberta quanto atrás do casco."
+        },
+        {
+          "key": "D",
+          "text": "A água atrás do casco permanece em repouso em relação ao fundo, independentemente da velocidade do navio."
+        },
+        {
+          "key": "E",
+          "text": "As curvas de água aberta já incorporam a distribuição não uniforme da esteira produzida pelo casco."
+        }
+      ],
+      "correct_answer": "A",
+      "explanation": "Lewis distingue o ensaio em água aberta, no qual o propulsor avança em água não perturbada, da condição atrás do casco. Nesta última, o escoamento na popa foi modificado pela passagem do casco e possui, em geral, componente de movimento para vante; por isso a velocidade de avanço relativa à água VA não deve ser automaticamente substituída por V."
+    },
+    {
+      "subject": "Manobrabilidade do Navio",
+      "module": "2. Propulsão do navio e propulsores",
+      "topic_code": "2.14",
+      "topic": "Razão de avanço",
+      "difficulty": "Médio",
+      "style": "Aplicação conceitual",
+      "taxonomy": {
+        "subject_id": "I",
+        "subject_slug": "manobrabilidade",
+        "bibliography_id": "pna-v2",
+        "chapter_id": "pna-v2::ch6-s4",
+        "topic_id": "I-pna-v2-ch6-s4-2-14-interacao-casco-helice-avanco",
+        "subtopic_id": null
+      },
+      "tracking": {
+        "subject_slug": "manobrabilidade",
+        "work": {
+          "id": "pna-v2",
+          "title": "LEWIS — Principles of Naval Architecture, Volume II",
+          "author": "LEWIS, Edward V."
+        },
+        "chapter": {
+          "id": "pna-v2::ch6-s4",
+          "number": "ch6-s4",
+          "title": "Chapter VI – Propulsion — Section 4: Interaction between Hull and Propeller",
+          "label": "Chapter VI – Propulsion — Section 4: Interaction between Hull and Propeller"
+        },
+        "section": "Chapter VI §4.2, Eq. (26), e §3, definição de J",
+        "module": "2. Propulsão do navio e propulsores",
+        "topic": {
+          "id": "I-pna-v2-ch6-s4-2-14-interacao-casco-helice-avanco",
+          "title": "Interação casco–hélice e velocidade de avanço"
+        }
+      },
+      "source": {
+        "author": "LEWIS, Edward V. (ed.)",
+        "title": "Principles of Naval Architecture, Volume II",
+        "edition": "Second Revision, 1988",
+        "locator": "Chapter VI — Propulsion, §4.2, printed p.146, PDF Library p.155, Eq. (26), definição de fração de esteira de Taylor; combinado com J=VA/(nD), §3."
+      },
+      "tags": [
+        "Propulsão do navio e propulsores",
+        "Razão de avanço",
+        "advance ratio",
+        "wake",
+        "hull-propeller interaction",
+        "pna-v2",
+        "pna-v2::ch6-s4"
+      ],
+      "provenance": {
+        "method": "individual-primary-source-audit",
+        "rewrite_reason": "substituir template genérico por tarefa específica baseada em interação casco–hélice",
+        "technical_audit": {
+          "audit_id": "PSCPP-MAN-1176-1230-1284-20261227",
+          "reviewed_on": "2026-12-27",
+          "baseline_main_sha": "ed166b3cab90597c527b286c8fe526d873f1260d",
+          "canonical_blob_sha": "7d91a960b5901e1595e723d0382ddd3693616a62",
+          "primary_source": {
+            "author": "LEWIS, Edward V. (ed.)",
+            "title": "Principles of Naval Architecture, Volume II",
+            "edition": "Second Revision, 1988",
+            "locator": "Chapter VI — Propulsion, §4.2, printed p.146, PDF Library p.155, Eq. (26), definição de fração de esteira de Taylor; combinado com J=VA/(nD), §3.",
+            "library_file_name": "Lewis E.V. Principles of Naval Architecture Second Revision. Volume II, 1988.pdf",
+            "library_pdf_pages": "155"
+          },
+          "serving_scope": "editorial override only; canonical bank, learner history and activity state unchanged",
+          "answer_uniqueness": "Somente D aplica corretamente a fração de Taylor uma vez, calcula VA e usa nD no denominador; as demais opções omitem, duplicam ou invertem a operação.",
+          "duplicate_review": "Aplicação numérica combinando a definição de esteira de Taylor e J; distinta do cálculo de J em água aberta de MAN-1068."
+        }
+      },
+      "id": "MAN-1230",
+      "question": "Um navio avança a V=10,0 m/s. Adote a fração de esteira de Taylor wT=0,20. O propulsor gira a n=4,0 rev/s e tem diâmetro D=2,0 m. Usando VA=(1−wT)V, qual é a razão de avanço J?",
+      "options": [
+        {
+          "key": "A",
+          "text": "0,80, pois J deve ser calculado com a velocidade do navio dividida por nD e reduzido pela fração de esteira novamente."
+        },
+        {
+          "key": "B",
+          "text": "0,90, pois a velocidade de avanço é V−wT."
+        },
+        {
+          "key": "C",
+          "text": "1,20, pois se usa V/(nD) sem considerar a esteira."
+        },
+        {
+          "key": "D",
+          "text": "1,00, pois VA=8,0 m/s e J=8,0/(4,0×2,0)."
+        },
+        {
+          "key": "E",
+          "text": "1,25, pois se divide nD pela velocidade de avanço."
+        }
+      ],
+      "correct_answer": "D",
+      "explanation": "Pela definição de Taylor, wT=(V−VA)/V; portanto VA=(1−0,20)×10,0=8,0 m/s. Como nD=4,0×2,0=8,0 m/s, J=VA/(nD)=1,00. A fração de esteira deve ser aplicada uma única vez para obter VA; J é adimensional."
+    },
+    {
+      "subject": "Manobrabilidade do Navio",
+      "module": "2. Propulsão do navio e propulsores",
+      "topic_code": "2.14",
+      "topic": "Razão de avanço",
+      "difficulty": "Médio",
+      "style": "Aplicação conceitual",
+      "taxonomy": {
+        "subject_id": "I",
+        "subject_slug": "manobrabilidade",
+        "bibliography_id": "pna-v2",
+        "chapter_id": "pna-v2::ch6-s4",
+        "topic_id": "I-pna-v2-ch6-s4-2-14-interacao-casco-helice-avanco",
+        "subtopic_id": null
+      },
+      "tracking": {
+        "subject_slug": "manobrabilidade",
+        "work": {
+          "id": "pna-v2",
+          "title": "LEWIS — Principles of Naval Architecture, Volume II",
+          "author": "LEWIS, Edward V."
+        },
+        "chapter": {
+          "id": "pna-v2::ch6-s4",
+          "number": "ch6-s4",
+          "title": "Chapter VI – Propulsion — Section 4: Interaction between Hull and Propeller",
+          "label": "Chapter VI – Propulsion — Section 4: Interaction between Hull and Propeller"
+        },
+        "section": "Chapter VI §4.2",
+        "module": "2. Propulsão do navio e propulsores",
+        "topic": {
+          "id": "I-pna-v2-ch6-s4-2-14-interacao-casco-helice-avanco",
+          "title": "Interação casco–hélice e velocidade de avanço"
+        }
+      },
+      "source": {
+        "author": "LEWIS, Edward V. (ed.)",
+        "title": "Principles of Naval Architecture, Volume II",
+        "edition": "Second Revision, 1988",
+        "locator": "Chapter VI — Propulsion, §4.2, printed p.146, PDF Library p.155; parágrafo sobre dedução da esteira efetiva a partir do desempenho atrás do casco e em água aberta."
+      },
+      "tags": [
+        "Propulsão do navio e propulsores",
+        "Razão de avanço",
+        "advance ratio",
+        "wake",
+        "hull-propeller interaction",
+        "pna-v2",
+        "pna-v2::ch6-s4"
+      ],
+      "provenance": {
+        "method": "individual-primary-source-audit",
+        "rewrite_reason": "substituir template genérico por tarefa específica baseada em interação casco–hélice",
+        "technical_audit": {
+          "audit_id": "PSCPP-MAN-1176-1230-1284-20261227",
+          "reviewed_on": "2026-12-27",
+          "baseline_main_sha": "ed166b3cab90597c527b286c8fe526d873f1260d",
+          "canonical_blob_sha": "7d91a960b5901e1595e723d0382ddd3693616a62",
+          "primary_source": {
+            "author": "LEWIS, Edward V. (ed.)",
+            "title": "Principles of Naval Architecture, Volume II",
+            "edition": "Second Revision, 1988",
+            "locator": "Chapter VI — Propulsion, §4.2, printed p.146, PDF Library p.155; parágrafo sobre dedução da esteira efetiva a partir do desempenho atrás do casco e em água aberta.",
+            "library_file_name": "Lewis E.V. Principles of Naval Architecture Second Revision. Volume II, 1988.pdf",
+            "library_pdf_pages": "155"
+          },
+          "serving_scope": "editorial override only; canonical bank, learner history and activity state unchanged",
+          "answer_uniqueness": "B reproduz o procedimento de comparação a mesmo n e mesmo empuxo descrito na fonte; A, C, D e E substituem o procedimento por grandezas ou critérios que Lewis não define como VA efetiva.",
+          "duplicate_review": "Avalia o método de inferência da esteira efetiva por identidade de empuxo; não repete a definição geral de VA nem o cálculo direto de J."
+        }
+      },
+      "id": "MAN-1284",
+      "question": "Como se estima a velocidade efetiva de avanço VA de um propulsor trabalhando atrás do casco a partir de curvas de água aberta?",
+      "options": [
+        {
+          "key": "A",
+          "text": "Igualando a velocidade do navio à velocidade de avanço, sem considerar o empuxo desenvolvido."
+        },
+        {
+          "key": "B",
+          "text": "Para a mesma rotação, identifica-se nas curvas de água aberta a velocidade de avanço na qual o propulsor desenvolveria o mesmo empuxo observado atrás do casco; essa é a velocidade efetiva de avanço."
+        },
+        {
+          "key": "C",
+          "text": "Usando diretamente a velocidade periférica da ponta da pá como VA."
+        },
+        {
+          "key": "D",
+          "text": "Adotando sempre a velocidade correspondente ao máximo de eficiência da Figura 16, independentemente do empuxo e da rotação."
+        },
+        {
+          "key": "E",
+          "text": "Medindo apenas a velocidade do escoamento a jusante do disco, sem comparar o desempenho atrás do casco e em água aberta."
+        }
+      ],
+      "correct_answer": "B",
+      "explanation": "Lewis descreve a determinação da esteira efetiva pelo desempenho: para um propulsor que desenvolve determinado empuxo atrás do casco a uma dada rotação, consulta-se a curva de água aberta na mesma rotação e identifica-se a velocidade de avanço que produziria o mesmo empuxo. Essa velocidade é VA efetiva; o método não equivale a usar V ou a velocidade periférica da pá."
+    },
+    {
+      "subject": "Manobrabilidade do Navio",
+      "module": "2. Propulsão do navio e propulsores",
+      "topic_code": "2.14",
+      "topic": "Razão de avanço",
+      "difficulty": "Médio",
+      "style": "Aplicação conceitual",
+      "taxonomy": {
+        "subject_id": "I",
+        "subject_slug": "manobrabilidade",
+        "bibliography_id": "pna-v2",
+        "chapter_id": "pna-v2::ch6-s3",
+        "topic_id": "I-pna-v2-ch6-s3-2-14-razao-de-avanco",
+        "subtopic_id": null
+      },
+      "tracking": {
+        "subject_slug": "manobrabilidade",
+        "work": {
+          "id": "pna-v2",
+          "title": "LEWIS — Principles of Naval Architecture, Volume II",
+          "author": "LEWIS, Edward V."
+        },
+        "chapter": {
+          "id": "pna-v2::ch6-s3",
+          "number": "ch6-s3",
+          "title": "Chapter VI — Propulsion — Section 3: Law of Similitude for Propellers",
+          "label": "Chapter VI — Propulsion — Section 3: Law of Similitude for Propellers"
+        },
+        "module": "2. Propulsão do navio e propulsores",
+        "topic": {
+          "id": "I-pna-v2-ch6-s3-2-14-razao-de-avanco",
+          "title": "Razão de avanço"
+        },
+        "section": "Chapter VI — Propulsion, §3.1, printed p.144, PDF p.153."
+      },
+      "source": {
+        "author": "LEWIS, Edward V. (ed.)",
+        "title": "Principles of Naval Architecture, Volume II",
+        "edition": "Second Revision, 1988",
+        "locator": "§3.1, printed p.144 (PDF p.153): dimensional analysis and definition J=V_A/(nD)."
+      },
+      "tags": [
+        "Propulsão do navio e propulsores",
+        "Razão de avanço",
+        "advance ratio",
+        "open-water tests",
+        "pna-v2",
+        "pna-v2::ch6-s3"
+      ],
+      "id": "MAN-1500",
+      "question": "Na análise dimensional do desempenho de um propulsor em água aberta, a razão de avanço é definida por J = V_A/(nD), em que V_A é a velocidade de avanço, n é a rotação por unidade de tempo e D é o diâmetro. Qual interpretação dimensional está correta?",
+      "options": [
+        {
+          "key": "A",
+          "text": "J tem dimensão de comprimento, pois resulta da divisão de uma velocidade por uma rotação."
+        },
+        {
+          "key": "B",
+          "text": "J tem dimensão de tempo, porque nD representa uma frequência linear."
+        },
+        {
+          "key": "C",
+          "text": "J é adimensional: nD tem dimensão de velocidade, assim como V_A."
+        },
+        {
+          "key": "D",
+          "text": "J tem dimensão de aceleração, pois o diâmetro multiplica a rotação ao quadrado."
+        },
+        {
+          "key": "E",
+          "text": "J é uma força adimensionalizada pela massa específica da água."
+        }
+      ],
+      "correct_answer": "C",
+      "explanation": "A rotação n tem dimensão s⁻¹ e o diâmetro D tem dimensão m; portanto nD tem dimensão m/s. Como V_A também é uma velocidade, a razão J = V_A/(nD) é adimensional. A grandeza não é uma força nem uma medida direta de cavitação.",
+      "provenance": {
+        "method": "individual-primary-source-audit",
+        "rewrite_reason": "substituir template genérico por avaliação distinta fundamentada na análise dimensional e nas curvas de ensaio em água aberta de Lewis PNA II §3",
+        "technical_audit": {
+          "audit_id": "PSCPP-MAN-1500-1554-1608-20261227",
+          "reviewed_on": "2026-12-27",
+          "baseline_main_sha": "ed166b3cab90597c527b286c8fe526d873f1260d",
+          "canonical_blob_sha": "7d91a960b5901e1595e723d0382ddd3693616a62",
+          "serving_scope": "override editorial; banco canônico, IDs, histórico e estados de atividade preservados",
+          "primary_source": {
+            "author": "LEWIS, Edward V. (ed.)",
+            "title": "Principles of Naval Architecture, Volume II",
+            "edition": "Second Revision, 1988",
+            "locator": "§3.1, printed p.144 (PDF p.153): dimensional analysis and definition J=V_A/(nD).",
+            "library_file_name": "Lewis E.V. Principles of Naval Architecture Second Revision. Volume II, 1988.pdf",
+            "library_pdf_pages": "153–154"
+          },
+          "answer_uniqueness": "Uma única alternativa corresponde ao princípio e ao localizador específicos.",
+          "duplicate_review": "Análise dimensional da definição de J; distinta de calcular um valor numérico de J (MAN-1770) e de calcular fração de esteira (MAN-1392).",
+          "canonical_answer": "E",
+          "answer_key_changed": true,
+          "answer_key_change_reason": "O enunciado e as cinco alternativas foram reconstruídos; a letra correta foi recalculada a partir da nova alternativa tecnicamente correta. O ID canônico e o histórico do aluno permanecem preservados."
+        }
+      }
+    },
+    {
+      "subject": "Manobrabilidade do Navio",
+      "module": "2. Propulsão do navio e propulsores",
+      "topic_code": "2.14",
+      "topic": "Razão de avanço",
+      "difficulty": "Médio",
+      "style": "Aplicação conceitual",
+      "taxonomy": {
+        "subject_id": "I",
+        "subject_slug": "manobrabilidade",
+        "bibliography_id": "pna-v2",
+        "chapter_id": "pna-v2::ch6-s3",
+        "topic_id": "I-pna-v2-ch6-s3-2-14-razao-de-avanco",
+        "subtopic_id": null
+      },
+      "tracking": {
+        "subject_slug": "manobrabilidade",
+        "work": {
+          "id": "pna-v2",
+          "title": "LEWIS — Principles of Naval Architecture, Volume II",
+          "author": "LEWIS, Edward V."
+        },
+        "chapter": {
+          "id": "pna-v2::ch6-s3",
+          "number": "ch6-s3",
+          "title": "Chapter VI — Propulsion — Section 3: Law of Similitude for Propellers",
+          "label": "Chapter VI — Propulsion — Section 3: Law of Similitude for Propellers"
+        },
+        "module": "2. Propulsão do navio e propulsores",
+        "topic": {
+          "id": "I-pna-v2-ch6-s3-2-14-razao-de-avanco",
+          "title": "Razão de avanço"
+        },
+        "section": "Chapter VI — Propulsion, §3.1, printed pp.144–145, PDF pp.153–154."
+      },
+      "source": {
+        "author": "LEWIS, Edward V. (ed.)",
+        "title": "Principles of Naval Architecture, Volume II",
+        "edition": "Second Revision, 1988",
+        "locator": "§3.1, printed pp.144–145 (PDF pp.153–154): Equation (24), conditions for similarity and nondimensional coefficients as functions of J."
+      },
+      "tags": [
+        "Propulsão do navio e propulsores",
+        "Razão de avanço",
+        "advance ratio",
+        "open-water tests",
+        "pna-v2",
+        "pna-v2::ch6-s3"
+      ],
+      "id": "MAN-1554",
+      "question": "Em ensaios de propulsores geometricamente semelhantes, deseja-se transferir para o navio os coeficientes de empuxo e torque obtidos no modelo. Segundo a lei de similitude apresentada por Lewis, qual condição relativa à razão de avanço permite comparar os resultados nos pontos correspondentes das curvas de água aberta?",
+      "options": [
+        {
+          "key": "A",
+          "text": "Manter J diferente entre modelo e navio, desde que ambos tenham o mesmo diâmetro."
+        },
+        {
+          "key": "B",
+          "text": "Manter o mesmo J = V_A/(nD) nos pontos comparados, respeitadas as demais condições e limitações de similitude discutidas na seção."
+        },
+        {
+          "key": "C",
+          "text": "Manter apenas a mesma rotação n, independentemente de V_A e D."
+        },
+        {
+          "key": "D",
+          "text": "Manter a mesma velocidade absoluta V_A, mesmo que nD varie."
+        },
+        {
+          "key": "E",
+          "text": "Manter a mesma pressão atmosférica, pois J depende diretamente da pressão do ambiente."
+        }
+      ],
+      "correct_answer": "B",
+      "explanation": "A seção de similitude expressa os coeficientes adimensionais do propulsor em função de J. Para comparar pontos correspondentes em propulsores geometricamente semelhantes, o parâmetro J deve coincidir; isso não elimina as ressalvas da seção quanto a Reynolds, escala e cavitação, nem significa que a igualdade de J, isoladamente, resolva todas as condições de similitude.",
+      "provenance": {
+        "method": "individual-primary-source-audit",
+        "rewrite_reason": "substituir template genérico por avaliação distinta fundamentada na análise dimensional e nas curvas de ensaio em água aberta de Lewis PNA II §3",
+        "technical_audit": {
+          "audit_id": "PSCPP-MAN-1500-1554-1608-20261227",
+          "reviewed_on": "2026-12-27",
+          "baseline_main_sha": "ed166b3cab90597c527b286c8fe526d873f1260d",
+          "canonical_blob_sha": "7d91a960b5901e1595e723d0382ddd3693616a62",
+          "serving_scope": "override editorial; banco canônico, IDs, histórico e estados de atividade preservados",
+          "primary_source": {
+            "author": "LEWIS, Edward V. (ed.)",
+            "title": "Principles of Naval Architecture, Volume II",
+            "edition": "Second Revision, 1988",
+            "locator": "§3.1, printed pp.144–145 (PDF pp.153–154): Equation (24), conditions for similarity and nondimensional coefficients as functions of J.",
+            "library_file_name": "Lewis E.V. Principles of Naval Architecture Second Revision. Volume II, 1988.pdf",
+            "library_pdf_pages": "153–154"
+          },
+          "answer_uniqueness": "Uma única alternativa corresponde ao princípio e ao localizador específicos.",
+          "duplicate_review": "Aplicação à similitude modelo–navio; distinta da análise dimensional isolada de MAN-1500 e da leitura da curva específica de MAN-1608.",
+          "canonical_answer": "D",
+          "answer_key_changed": true,
+          "answer_key_change_reason": "O enunciado e as cinco alternativas foram reconstruídos; a letra correta foi recalculada a partir da nova alternativa tecnicamente correta. O ID canônico e o histórico do aluno permanecem preservados."
+        }
+      }
+    },
+    {
+      "subject": "Manobrabilidade do Navio",
+      "module": "2. Propulsão do navio e propulsores",
+      "topic_code": "2.14",
+      "topic": "Razão de avanço",
+      "difficulty": "Médio",
+      "style": "Aplicação conceitual",
+      "taxonomy": {
+        "subject_id": "I",
+        "subject_slug": "manobrabilidade",
+        "bibliography_id": "pna-v2",
+        "chapter_id": "pna-v2::ch6-s3",
+        "topic_id": "I-pna-v2-ch6-s3-2-14-razao-de-avanco",
+        "subtopic_id": null
+      },
+      "tracking": {
+        "subject_slug": "manobrabilidade",
+        "work": {
+          "id": "pna-v2",
+          "title": "LEWIS — Principles of Naval Architecture, Volume II",
+          "author": "LEWIS, Edward V."
+        },
+        "chapter": {
+          "id": "pna-v2::ch6-s3",
+          "number": "ch6-s3",
+          "title": "Chapter VI — Propulsion — Section 3: Law of Similitude for Propellers",
+          "label": "Chapter VI — Propulsion — Section 3: Law of Similitude for Propellers"
+        },
+        "module": "2. Propulsão do navio e propulsores",
+        "topic": {
+          "id": "I-pna-v2-ch6-s3-2-14-razao-de-avanco",
+          "title": "Razão de avanço"
+        },
+        "section": "Chapter VI — Propulsion, §3.2, printed p.145, PDF p.154, Fig.16."
+      },
+      "source": {
+        "author": "LEWIS, Edward V. (ed.)",
+        "title": "Principles of Naval Architecture, Volume II",
+        "edition": "Second Revision, 1988",
+        "locator": "§3.2, printed p.145 (PDF p.154), Fig.16: typical open-water thrust, torque and efficiency curves; illustrated propeller has four blades and face pitch ratio 1.00."
+      },
+      "tags": [
+        "Propulsão do navio e propulsores",
+        "Razão de avanço",
+        "advance ratio",
+        "open-water tests",
+        "pna-v2",
+        "pna-v2::ch6-s3"
+      ],
+      "id": "MAN-1608",
+      "question": "A Figura 16 de Lewis apresenta curvas típicas de empuxo, torque e eficiência em água aberta para um propulsor de quatro pás e razão de passo de face igual a 1,00. Qual leitura da figura é tecnicamente correta?",
+      "options": [
+        {
+          "key": "A",
+          "text": "A eficiência máxima ocorre necessariamente em J = 1,00 para qualquer propulsor, independentemente de geometria."
+        },
+        {
+          "key": "B",
+          "text": "Para o propulsor específico ilustrado, a eficiência máxima ocorre aproximadamente em J = 0,85; esse valor não deve ser tratado como universal."
+        },
+        {
+          "key": "C",
+          "text": "A curva demonstra que o empuxo se anula exatamente em J = 0,85."
+        },
+        {
+          "key": "D",
+          "text": "A figura representa desempenho atrás do casco, e não ensaio em água aberta."
+        },
+        {
+          "key": "E",
+          "text": "A eficiência permanece constante em toda a faixa de J, variando apenas o torque."
+        }
+      ],
+      "correct_answer": "B",
+      "explanation": "Lewis informa que o propulsor representado na Figura 16 atinge eficiência máxima em J aproximadamente igual a 0,85. A própria legenda especifica quatro pás e face pitch ratio 1,00; portanto, o valor caracteriza aquele exemplo e não uma regra universal. A figura mostra curvas de ensaio em água aberta.",
+      "provenance": {
+        "method": "individual-primary-source-audit",
+        "rewrite_reason": "substituir template genérico por avaliação distinta fundamentada na análise dimensional e nas curvas de ensaio em água aberta de Lewis PNA II §3",
+        "technical_audit": {
+          "audit_id": "PSCPP-MAN-1500-1554-1608-20261227",
+          "reviewed_on": "2026-12-27",
+          "baseline_main_sha": "ed166b3cab90597c527b286c8fe526d873f1260d",
+          "canonical_blob_sha": "7d91a960b5901e1595e723d0382ddd3693616a62",
+          "serving_scope": "override editorial; banco canônico, IDs, histórico e estados de atividade preservados",
+          "primary_source": {
+            "author": "LEWIS, Edward V. (ed.)",
+            "title": "Principles of Naval Architecture, Volume II",
+            "edition": "Second Revision, 1988",
+            "locator": "§3.2, printed p.145 (PDF p.154), Fig.16: typical open-water thrust, torque and efficiency curves; illustrated propeller has four blades and face pitch ratio 1.00.",
+            "library_file_name": "Lewis E.V. Principles of Naval Architecture Second Revision. Volume II, 1988.pdf",
+            "library_pdf_pages": "153–154"
+          },
+          "answer_uniqueness": "Uma única alternativa corresponde ao princípio e ao localizador específicos.",
+          "duplicate_review": "Interpretação de curva experimental e limite de generalização; não repete cálculo de J nem a condição de similitude.",
+          "canonical_answer": "C",
+          "answer_key_changed": true,
+          "answer_key_change_reason": "O enunciado e as cinco alternativas foram reconstruídos; a letra correta foi recalculada a partir da nova alternativa tecnicamente correta. O ID canônico e o histórico do aluno permanecem preservados."
+        }
+      }
+    }
+  ]
+}

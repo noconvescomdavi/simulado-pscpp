@@ -1,0 +1,92 @@
+{
+  "questions": [
+    {
+      "id": "MAN-3918",
+      "subject": "manobrabilidade",
+      "module": "Cobertura bibliográfica — Manobrabilidade do Navio",
+      "topic": "fase estacionária",
+      "difficulty": "Difícil",
+      "style": "Assertivas I–IV",
+      "question_type": "Assertivas I–IV",
+      "taxonomy": {
+        "subject_id": "I",
+        "subject_slug": "manobrabilidade",
+        "bibliography_id": "pna-v3",
+        "chapter_id": "pna-v3::ch9-s6",
+        "topic_id": "I-pna-v3-ch9-s6-fase-estacionaria",
+        "subtopic_id": null
+      },
+      "tracking": {
+        "subject_slug": "manobrabilidade",
+        "work": {
+          "id": "pna-v3",
+          "title": "LEWIS — Principles of Naval Architecture, Volume III",
+          "author": "E. V. Lewis (ed.)"
+        },
+        "chapter": {
+          "id": "pna-v3::ch9-s6",
+          "number": "ch9-s6",
+          "title": "Chapter IX — Section 6: Analysis of Turning Ability",
+          "label": "Chapter IX — Section 6: Analysis of Turning Ability"
+        },
+        "section": "Chapter IX, §6.1–§6.3, pp. impressas 209–211 / PDF pp. 218–220, Figs. 20–21, Eqs. (25)–(27)",
+        "module": "Cobertura bibliográfica — Manobrabilidade do Navio",
+        "topic": {
+          "id": "I-pna-v3-ch9-s6-fase-estacionaria",
+          "title": "fase estacionária"
+        }
+      },
+      "source": {
+        "author": "E. V. Lewis (ed.)",
+        "title": "LEWIS — Principles of Naval Architecture, Volume III",
+        "edition": "Second Revision, 1988",
+        "locator": "Chapter IX, §6.1–§6.3, pp. impressas 209–211 / PDF pp. 218–220, Figs. 20–21, Eqs. (25)–(27)"
+      },
+      "tags": [
+        "manobrabilidade",
+        "pna-v3",
+        "pna-v3::ch9-s6",
+        "fase-estacionaria",
+        "cobertura-v2",
+        "pscpp-style-v4",
+        "formato-pscpp-assertivas-v4"
+      ],
+      "provenance": {
+        "method": "pscpp-expansion-v4",
+        "derived_from_question_ids": [
+          "MAN-3626",
+          "MAN-3629",
+          "MAN-3632",
+          "MAN-3635"
+        ],
+        "benchmark": "PSCPP/DPC 2006, 2008, 2011, 2012 e 2023"
+      },
+      "topic_code": "PSCPP.V4.AST.10019",
+      "question": "Com base em LEWIS, Principles of Naval Architecture, Volume III, Chapter IX, Section 6 (Analysis of Turning Ability), julgue as afirmativas sobre a curva de giro de um navio, mantendo o leme a ângulo fixo após sua aplicação e desprezando forças externas significativas:\nI) Na fase estacionária, a velocidade de avanço e a taxa de guinada continuam variando, mesmo depois de estabelecido o equilíbrio final de forças.\nII) O avanço (advance) é a distância transversal entre a derrota inicial e a posição do navio quando sua proa muda 90°.\nIII) Na fase estacionária, a trajetória do navio é circular e o raio de giro pode ser relacionado à velocidade de avanço V e à taxa de guinada r por R = V/|r|, com r em rad/s.\nIV) A transferência é a distância lateral entre a derrota inicial e a posição do navio quando o eixo longitudinal muda 90°; o diâmetro tático é a distância lateral até a posição quando o eixo muda 180°.",
+      "options": [
+        {
+          "key": "A",
+          "text": "Apenas as afirmativas I e II são verdadeiras."
+        },
+        {
+          "key": "B",
+          "text": "Apenas as afirmativas I e III são verdadeiras."
+        },
+        {
+          "key": "C",
+          "text": "Apenas as afirmativas II e IV são verdadeiras."
+        },
+        {
+          "key": "D",
+          "text": "Apenas as afirmativas III e IV são verdadeiras."
+        },
+        {
+          "key": "E",
+          "text": "As afirmativas I, II, III e IV são verdadeiras."
+        }
+      ],
+      "correct_answer": "D",
+      "explanation": "A alternativa D é a única correta. I é falsa: após o equilíbrio final, a fase estacionária apresenta velocidade de avanço e taxa de guinada constantes, com trajetória circular na ausência de forças externas significativas. II é falsa: advance é a distância longitudinal desde o execute até a posição correspondente à mudança de proa de 90°; a distância transversal nessa condição é transfer. III é verdadeira: na fase estacionária, R = V/|r|, desde que r seja expresso em rad/s. IV é verdadeira: transfer é medido lateralmente a 90° e tactical diameter lateralmente a 180°. A figura 20 confirma as referências geométricas; a figura 21 distingue as fases transitórias da terceira fase estacionária."
+    }
+  ]
+}

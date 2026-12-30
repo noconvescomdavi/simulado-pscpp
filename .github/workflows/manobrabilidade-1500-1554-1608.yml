@@ -1,0 +1,30 @@
+name: Manobrabilidade — revisão MAN-1500/1554/1608
+on:
+  pull_request:
+    paths:
+      - "data/question-restorations/manobrabilidade-auditoria-razao-avanco-1014-1068-1122.json"
+      - "data/study/bibliography.js"
+      - "lib/question-restorations.js"
+      - "scripts/test-manobrabilidade-1500-1554-1608.mjs"
+      - ".github/workflows/manobrabilidade-1500-1554-1608.yml"
+  push:
+    branches:
+      - audit/manobrabilidade-1741-1743-fontes-20261224
+    paths:
+      - "data/question-restorations/manobrabilidade-auditoria-razao-avanco-1014-1068-1122.json"
+      - "data/study/bibliography.js"
+      - "lib/question-restorations.js"
+      - "scripts/test-manobrabilidade-1500-1554-1608.mjs"
+      - ".github/workflows/manobrabilidade-1500-1554-1608.yml"
+jobs:
+  verify:
+    runs-on: ubuntu-latest
+    steps:
+      - uses: actions/checkout@v4
+      - uses: actions/setup-node@v4
+        with:
+          node-version: 22
+          cache: npm
+      - run: npm ci
+      - run: node --no-warnings --experimental-loader ./scripts/pscpp-json-loader.mjs scripts/test-manobrabilidade-1500-1554-1608.mjs
+      - run: npm run build

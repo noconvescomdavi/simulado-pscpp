@@ -1,0 +1,137 @@
+{
+  "audit": {
+    "batch": "Manobrabilidade — revisão individual MAN-1784",
+    "audit_id": "PSCPP-MAN-1784-PNA3-20261227",
+    "reviewed_on": "2026-12-27",
+    "baseline_main_sha": "ed166b3cab90597c527b286c8fe526d873f1260d",
+    "canonical_bank_path": "data/questions/manobrabilidade.json",
+    "canonical_bank_blob_sha": "7d91a960b5901e1595e723d0382ddd3693616a62",
+    "primary_source": {
+      "work": "Lewis (ed.), Principles of Naval Architecture, Volume III, Second Revision; PDF filename 1988, inventory identifies copyright 1989",
+      "section": "Chapter IX, §14.2 — Flow Around a Ship's Rudder",
+      "printed_pages": "293–294",
+      "pdf_pages": "302–303"
+    },
+    "source_access": "PDF original da Biblioteca, páginas 302–303 lidas diretamente; texto de §14.2 conferido.",
+    "records": [
+      {
+        "id": "MAN-1784",
+        "answer_before": "D",
+        "answer_after": "D",
+        "source_locator": "Chapter IX — Controllability, §14.2, “Flow Around a Ship's Rudder”, printed pp.293–294 (PDF pp.302–303).",
+        "technical_audit": {
+          "audit_id": "PSCPP-MAN-1784-PNA3-20261227",
+          "reviewed_on": "2026-12-27",
+          "baseline_main_sha": "ed166b3cab90597c527b286c8fe526d873f1260d",
+          "canonical_blob_sha": "7d91a960b5901e1595e723d0382ddd3693616a62",
+          "primary_source": {
+            "work": "Lewis (ed.), Principles of Naval Architecture, Volume III, Second Revision; PDF filename 1988, inventory identifies copyright 1989",
+            "section": "Chapter IX, §14.2 — Flow Around a Ship's Rudder",
+            "printed_pages": "293–294",
+            "pdf_pages": "302–303"
+          },
+          "answer_uniqueness": "D é a única alternativa que descreve a definição de estol dada em §14.2: descontinuidade mais ou menos abrupta na curva sustentação–ângulo de ataque, seguida de redução da sustentação quando o ângulo ultrapassa o crítico. A, B, C e E contradizem explicitamente essa definição.",
+          "duplicate_review": "Busca semântica global não concluída; não se certifica ausência de duplicata semântica.",
+          "serving_scope": "Override editorial dos cadernos; ID, gabarito, taxonomia, tracking e estados canônicos preservados."
+        }
+      }
+    ]
+  },
+  "questions": [
+    {
+      "id": "MAN-1784",
+      "subject": "Manobrabilidade do Navio",
+      "module": "3. Superfícies de controle - lemes",
+      "topic_code": "3.28",
+      "topic": "Estol do leme",
+      "difficulty": "Difícil",
+      "style": "Conceitual",
+      "question": "Segundo Lewis, como se caracteriza o estol de um leme quando o ângulo de ataque aumenta?",
+      "options": [
+        {
+          "key": "A",
+          "text": "Como aumento contínuo da sustentação, sem limite, enquanto o ângulo de ataque cresce."
+        },
+        {
+          "key": "B",
+          "text": "Como fenômeno exclusivamente estrutural, sem relação com o escoamento ao redor do leme."
+        },
+        {
+          "key": "C",
+          "text": "Como o ponto em que o arrasto desaparece e a sustentação atinge eficiência máxima."
+        },
+        {
+          "key": "D",
+          "text": "Como uma descontinuidade mais ou menos abrupta na curva de sustentação em função do ângulo de ataque; após o ângulo crítico, a sustentação começa a diminuir."
+        },
+        {
+          "key": "E",
+          "text": "Como ocorrência restrita a ângulo de ataque igual a zero."
+        }
+      ],
+      "correct_answer": "D",
+      "explanation": "Lewis define estol como uma descontinuidade mais ou menos abrupta na curva de sustentação em função do ângulo de ataque. À medida que o ângulo aumenta, a separação no lado de sucção avança ao longo da corda e a inclinação da curva de sustentação diminui; ao atingir o ângulo crítico de estol, a sustentação (ou força normal) deixa de crescer abruptamente e passa a diminuir com novo aumento do ângulo. A alternativa D expressa essa sequência. A contradiz a queda pós-estol; B ignora o mecanismo hidrodinâmico; C inverte o efeito; E inventa condição angular não indicada.",
+      "source": {
+        "author": "LEWIS, Edward V.",
+        "title": "Principles of Naval Architecture, Volume III",
+        "edition": "2nd Revision, 1989",
+        "locator": "Chapter IX — Controllability, §14.2, “Flow Around a Ship's Rudder”, printed pp.293–294 (PDF pp.302–303)."
+      },
+      "tags": [
+        "Superfícies de controle - lemes",
+        "Estol do leme",
+        "estol do leme",
+        "manobrabilidade",
+        "pna-v3",
+        "pna-v3::ch9-s14",
+        "estol-do-leme"
+      ],
+      "taxonomy": {
+        "subject_id": "I",
+        "subject_slug": "manobrabilidade",
+        "bibliography_id": "pna-v3",
+        "chapter_id": "pna-v3::ch9-s14",
+        "topic_id": "I-pna-v3-ch9-s14-3-28-estol-do-leme",
+        "subtopic_id": null
+      },
+      "tracking": {
+        "subject_slug": "manobrabilidade",
+        "work": {
+          "id": "pna-v3",
+          "title": "LEWIS — Principles of Naval Architecture, Volume III",
+          "author": "LEWIS, Edward V."
+        },
+        "chapter": {
+          "id": "pna-v3::ch9-s14",
+          "number": "ch9-s14",
+          "title": "Chapter IX — Section 14: Hydrodynamics of Control Surfaces",
+          "label": "Chapter IX — Section 14: Hydrodynamics of Control Surfaces"
+        },
+        "section": "Chapter IX — Section 14: Hydrodynamics of Control Surfaces",
+        "module": "3. Superfícies de controle - lemes",
+        "topic": {
+          "id": "I-pna-v3-ch9-s14-3-28-estol-do-leme",
+          "title": "Estol do leme"
+        }
+      },
+      "provenance": {
+        "method": "individual-source-audit",
+        "technical_audit": {
+          "audit_id": "PSCPP-MAN-1784-PNA3-20261227",
+          "reviewed_on": "2026-12-27",
+          "baseline_main_sha": "ed166b3cab90597c527b286c8fe526d873f1260d",
+          "canonical_blob_sha": "7d91a960b5901e1595e723d0382ddd3693616a62",
+          "primary_source": {
+            "work": "Lewis (ed.), Principles of Naval Architecture, Volume III, Second Revision; PDF filename 1988, inventory identifies copyright 1989",
+            "section": "Chapter IX, §14.2 — Flow Around a Ship's Rudder",
+            "printed_pages": "293–294",
+            "pdf_pages": "302–303"
+          },
+          "answer_uniqueness": "D é a única alternativa que descreve a definição de estol dada em §14.2: descontinuidade mais ou menos abrupta na curva sustentação–ângulo de ataque, seguida de redução da sustentação quando o ângulo ultrapassa o crítico. A, B, C e E contradizem explicitamente essa definição.",
+          "duplicate_review": "Busca semântica global não concluída; não se certifica ausência de duplicata semântica.",
+          "serving_scope": "Override editorial dos cadernos; ID, gabarito, taxonomia, tracking e estados canônicos preservados."
+        }
+      }
+    }
+  ]
+}

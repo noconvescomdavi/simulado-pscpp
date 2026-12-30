@@ -1,0 +1,93 @@
+{
+  "questions": [
+    {
+      "id": "MAN-1748",
+      "question": "Durante o planejamento da passagem de um navio por canal raso, a equipe verifica que a folga sob a quilha é pequena. Qual afirmação descreve corretamente o squat e sua consequência para essa folga?",
+      "options": [
+        {
+          "key": "A",
+          "text": "O squat altera apenas a trajetória horizontal do navio; a folga sob a quilha permanece igual à calculada com o calado estático."
+        },
+        {
+          "key": "B",
+          "text": "O squat é um aumento permanente do calado estático causado pelo carregamento realizado antes da partida."
+        },
+        {
+          "key": "C",
+          "text": "O avanço do navio pela água pode produzir afundamento dinâmico e/ou alteração de trim, reduzindo a folga sob a quilha; o efeito é especialmente relevante quando essa folga já é pequena em águas rasas ou confinadas."
+        },
+        {
+          "key": "D",
+          "text": "Aumentar a velocidade reduz o squat, pois diminui o tempo de interação do casco com o fundo."
+        },
+        {
+          "key": "E",
+          "text": "O squat não guarda relação com a folga sob a quilha e pode ser desconsiderado quando a profundidade cartografada é conhecida."
+        }
+      ],
+      "correct_answer": "C",
+      "explanation": "A Maritime and Coastguard Agency define squat como afundamento dinâmico e/ou alteração de trim causada pelo avanço do navio através da água, com redução da folga sob a quilha e aumento aparente do calado. A orientação destaca o risco para navios que operam com pequena folga em canais rasos ou confinados. A seção 5.1 também registra que reduzir a velocidade diminui o afundamento por squat. Assim, C é a única compatível com a definição; A ignora o movimento vertical, B confunde squat com alteração estática por carga, D inverte a influência da velocidade e E contradiz a relação direta com a folga sob a quilha.",
+      "source": {
+        "author": "UK MARITIME AND COASTGUARD AGENCY",
+        "title": "MGN 199 (M) Amendment 1 — Danger of interaction",
+        "edition": "Amendment 1; published 3 November 2026",
+        "locator": "§3.1 — Squat; conferência complementar §5.1 — Interaction in Narrow Channels",
+        "url": "https://www.gov.uk/government/publications/mgn-199-m-amendment-1-danger-of-interaction/mgn-199-m-amendment-1-danger-of-interaction"
+      },
+      "tags": [
+        "Efeitos ambientais, águas rasas e interações",
+        "Folga sob a quilha",
+        "squat",
+        "under-keel clearance",
+        "mgn-199",
+        "mgn-199::s3",
+        "pna-v3",
+        "pna-v3::ch9-s13"
+      ],
+      "taxonomy": {
+        "subject_id": "I",
+        "subject_slug": "manobrabilidade",
+        "bibliography_id": "mgn-199",
+        "chapter_id": "mgn-199::s3",
+        "topic_id": "I-mgn-199-s3-5-46-folga-sob-a-quilha",
+        "subtopic_id": null
+      },
+      "tracking": {
+        "subject_slug": "manobrabilidade",
+        "work": {
+          "id": "mgn-199",
+          "title": "UK MCA — MGN 199 (M) Amendment 1: Danger of interaction",
+          "author": "UK Maritime and Coastguard Agency"
+        },
+        "chapter": {
+          "id": "mgn-199::s3",
+          "number": "s3",
+          "title": "Section 3 — Squat",
+          "label": "Section 3 — Squat"
+        },
+        "section": "§3.1 — Squat",
+        "module": "5. Efeitos ambientais, águas rasas e interações",
+        "topic": {
+          "id": "I-mgn-199-s3-5-46-folga-sob-a-quilha",
+          "title": "Folga sob a quilha"
+        }
+      },
+      "provenance": {
+        "technical_audit": {
+          "baseline_commit": "ed166b3cab90597c527b286c8fe526d873f1260d",
+          "reason": "individual-source-audit-man1748",
+          "reviewed_on": "2026-12-25",
+          "method": "official-primary-guidance-direct-review",
+          "supporting_sources": [
+            {
+              "author": "UK Maritime and Coastguard Agency",
+              "title": "MGN 199 (M) Amendment 1 — Danger of interaction",
+              "locator": "§5.1 — low speed lessens sinkage due to squat",
+              "url": "https://www.gov.uk/government/publications/mgn-199-m-amendment-1-danger-of-interaction/mgn-199-m-amendment-1-danger-of-interaction"
+            }
+          ]
+        }
+      }
+    }
+  ]
+}

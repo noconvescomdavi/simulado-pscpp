@@ -1,0 +1,76 @@
+{
+  "questions": [
+    {
+      "id": "MAN-1780",
+      "question": "Segundo Lewis, qual grandeza caracteriza diretamente o estol de um leme?",
+      "options": [
+        {
+          "key": "A",
+          "text": "O ângulo geométrico de deflexão do leme, independentemente da direção do escoamento incidente."
+        },
+        {
+          "key": "B",
+          "text": "A velocidade do navio, que por si só determina um valor fixo de sustentação máxima."
+        },
+        {
+          "key": "C",
+          "text": "A pressão hidrostática, cujo aumento provoca necessariamente separação do escoamento."
+        },
+        {
+          "key": "D",
+          "text": "A rotação do propulsor, mesmo quando não há alteração do escoamento sobre o leme."
+        },
+        {
+          "key": "E",
+          "text": "O ângulo de ataque do escoamento sobre o leme: ao atingir o ângulo crítico, ocorre descontinuidade no crescimento da sustentação, que passa a diminuir."
+        }
+      ],
+      "correct_answer": "E",
+      "explanation": "Lewis define stall como uma descontinuidade mais ou menos abrupta na curva de sustentação em função do ângulo de ataque. À medida que o ângulo de ataque aumenta, a separação no lado de sucção avança pela corda; no ângulo crítico, o crescimento da sustentação ou força normal sofre uma descontinuidade e a sustentação começa a diminuir. O ângulo geométrico de deflexão do leme não deve ser tratado como sinônimo automático do ângulo de ataque do escoamento local.",
+      "source": {
+        "author": "LEWIS, Edward V. (ed.)",
+        "title": "Principles of Naval Architecture, Volume III",
+        "edition": "Second Revision; arquivo original da Biblioteca identificado como 1988",
+        "locator": "Chapter IX, §14.2 — Flow Around a Ship's Rudder, printed pp.293–294 (PDF pp.302–303)."
+      },
+      "tracking": {
+        "subject_slug": "manobrabilidade",
+        "work": {
+          "id": "pna-v3",
+          "title": "LEWIS — Principles of Naval Architecture, Volume III",
+          "author": "LEWIS, Edward V."
+        },
+        "chapter": {
+          "id": "pna-v3::ch9-s14",
+          "number": "ch9-s14",
+          "title": "Chapter IX — Section 14: Hydrodynamics of Control Surfaces",
+          "label": "Chapter IX — Section 14: Hydrodynamics of Control Surfaces"
+        },
+        "section": "Chapter IX, §14.2 — Flow Around a Ship's Rudder",
+        "module": "3. Superfícies de controle - lemes",
+        "topic": {
+          "id": "I-pna-v3-ch9-s14-3-24-angulo-de-leme",
+          "title": "Ângulo de leme"
+        }
+      },
+      "provenance": {
+        "method": "individual-source-audit",
+        "technical_audit": {
+          "audit_id": "PSCPP-MAN-1780-PNA3-20261227",
+          "reviewed_on": "2026-12-27",
+          "baseline_main_sha": "ed166b3cab90597c527b286c8fe526d873f1260d",
+          "canonical_blob_sha": "7d91a960b5901e1595e723d0382ddd3693616a62",
+          "primary_source": {
+            "work": "Lewis, Principles of Naval Architecture, Volume III, Second Revision",
+            "section": "Chapter IX §14.2 — Flow Around a Ship's Rudder",
+            "printed_pages": "293–294",
+            "pdf_pages": "302–303"
+          },
+          "answer_uniqueness": "E é a única alternativa que identifica o ângulo de ataque do escoamento como variável da curva de sustentação e descreve a descontinuidade e a queda de sustentação no ângulo crítico. As demais confundem deflexão geométrica, velocidade, pressão hidrostática ou rotação do propulsor com a definição de estol.",
+          "duplicate_review": "Comparação dirigida com MAN-1781 (esteira do propulsor), MAN-1784 (estol), MAN-1785 e MAN-1786; varredura semântica integral permanece pendente.",
+          "serving_scope": "Override editorial por ID; gabarito e identidade/taxonomia canônicos preservados."
+        }
+      }
+    }
+  ]
+}

@@ -1,0 +1,123 @@
+{
+  "questions": [
+    {
+      "id": "MAN-1762",
+      "subject": "Manobrabilidade do Navio",
+      "module": "1. Resistência do navio e métodos de obtenção",
+      "topic_code": "1.4",
+      "topic": "Número de Reynolds",
+      "difficulty": "Difícil",
+      "style": "Assertivas I–IV",
+      "question_type": "Assertivas I–IV",
+      "question": "Com base em Larsson e Raven, analise as afirmativas sobre o número de Reynolds e a similitude de escoamentos em modelos de navios:\nI) O número de Reynolds relaciona os efeitos inerciais e viscosos e aparece nos parâmetros adimensionais das equações governantes do escoamento.\nII) O número de Reynolds mede diretamente a potência transmitida pelo eixo propulsor.\nIII) Para reproduzir corretamente os efeitos da viscosidade em ensaios de modelos, a igualdade do número de Reynolds entre modelo e navio é requisito de similaridade.\nIV) Em ensaios com modelo geometricamente menor, no mesmo fluido, é possível manter simultaneamente os números de Reynolds e Froude do navio apenas ajustando a velocidade do modelo.",
+      "options": [
+        {
+          "key": "A",
+          "text": "Apenas as afirmativas I e II são verdadeiras."
+        },
+        {
+          "key": "B",
+          "text": "Apenas as afirmativas I e III são verdadeiras."
+        },
+        {
+          "key": "C",
+          "text": "Apenas as afirmativas II e IV são verdadeiras."
+        },
+        {
+          "key": "D",
+          "text": "Apenas as afirmativas III e IV são verdadeiras."
+        },
+        {
+          "key": "E",
+          "text": "As afirmativas I, II, III e IV são verdadeiras."
+        }
+      ],
+      "correct_answer": "B",
+      "explanation": "I é verdadeira: a Eq. (3.11), Rn = UL/ν, define Reynolds e o texto o identifica como parâmetro dos efeitos viscosos nas equações de Navier–Stokes; fisicamente, expressa a razão entre efeitos inerciais e viscosos. II é falsa: potência no eixo não é definida por Reynolds. III é verdadeira: §3.3.1 exige igualdade de Reynolds para reproduzir corretamente os efeitos da viscosidade. IV é falsa: §3.3.2 explica que, com modelo menor no mesmo fluido, não se conseguem satisfazer simultaneamente Reynolds e Froude apenas ajustando a velocidade; na prática preserva-se Froude e corrigem-se os efeitos de escala associados a Reynolds. Portanto, somente I e III são verdadeiras.",
+      "source": {
+        "author": "LARSSON, Lars; RAVEN, Hoyte C.",
+        "title": "Ship Resistance and Flow",
+        "edition": "2010",
+        "locator": "Chapter 3, §3.2, Eq. (3.11), página impressa 11 (PDF p.28); §3.3.1, páginas impressas 11–12 (PDF pp.28–29); §3.3.2, página impressa 12 (PDF p.29).",
+        "url": "https://drive.google.com/file/d/13HdSKrNRXnV7T2tuKRleVVt7VTYmY7iZ/view"
+      },
+      "tags": [
+        "Resistência do navio e métodos de obtenção",
+        "Número de Reynolds",
+        "número de reynolds",
+        "manobrabilidade",
+        "larsson-resistance",
+        "larsson-resistance::ch3",
+        "numero-de-reynolds",
+        "similitude",
+        "assertivas-i-iv"
+      ],
+      "taxonomy": {
+        "subject_id": "I",
+        "subject_slug": "manobrabilidade",
+        "bibliography_id": "larsson-resistance",
+        "chapter_id": "larsson-resistance::ch3",
+        "topic_id": "I-larsson-resistance-ch3-1-4-numero-de-reynolds",
+        "subtopic_id": null
+      },
+      "tracking": {
+        "subject_slug": "manobrabilidade",
+        "work": {
+          "id": "larsson-resistance",
+          "title": "LARSSON & RAVEN — Ship Resistance and Flow",
+          "author": "LARSSON, Lars; RAVEN, Hoyte C."
+        },
+        "chapter": {
+          "id": "larsson-resistance::ch3",
+          "number": "ch3",
+          "title": "Chapter 3",
+          "label": "Chapter 3"
+        },
+        "section": "§3.2 — Proof of Similarity; §3.3.1 — Summary of Requirements; §3.3.2 — The Dilemma in Model Testing",
+        "module": "1. Resistência do navio e métodos de obtenção",
+        "topic": {
+          "id": "I-larsson-resistance-ch3-1-4-numero-de-reynolds",
+          "title": "Número de Reynolds"
+        }
+      },
+      "provenance": {
+        "method": "individual-source-audit",
+        "rewrite_reason": "remove-redundant-assertions-and-false-power-claim; distinguish-Reynolds-viscous-similarity-from-Froude-model-scaling",
+        "technical_audit": {
+          "audit_id": "PSCPP-MAN-1762-20261225",
+          "reviewed_on": "2026-12-25",
+          "baseline_main_sha": "ed166b3cab90597c527b286c8fe526d873f1260d",
+          "canonical_blob_sha": "7d91a960b5901e1595e723d0382ddd3693616a62",
+          "primary_source": {
+            "author": "LARSSON, Lars; RAVEN, Hoyte C.",
+            "title": "Ship Resistance and Flow",
+            "edition": "2010",
+            "url": "https://drive.google.com/file/d/13HdSKrNRXnV7T2tuKRleVVt7VTYmY7iZ/view",
+            "locator": "Chapter 3, §3.2 Eq. (3.11), printed p.11/PDF p.28; §3.3.1 printed pp.11–12/PDF pp.28–29; §3.3.2 printed p.12/PDF p.29"
+          },
+          "fields_reviewed": [
+            "enunciado",
+            "assertivas I–IV",
+            "alternativas A–E",
+            "gabarito",
+            "justificativa",
+            "obra",
+            "edição",
+            "seção",
+            "página",
+            "equação",
+            "taxonomia",
+            "catálogo",
+            "resposta única"
+          ],
+          "evidence": "PDF original da Biblioteca consultado visualmente e em texto nas páginas 28–29. Eq. (3.11) define Rn=UL/ν; §3.3.1 afirma que Reynolds deve ser igual entre escalas para representar viscosidade; §3.3.2 descreve a impossibilidade prática de satisfazer simultaneamente Reynolds e Froude em modelo menor no mesmo fluido.",
+          "related_ids_checked": [
+            "MAN-1760",
+            "MAN-1761"
+          ],
+          "result": "source-verified-correction-prepared; runtime-tests-pending"
+        }
+      }
+    }
+  ]
+}

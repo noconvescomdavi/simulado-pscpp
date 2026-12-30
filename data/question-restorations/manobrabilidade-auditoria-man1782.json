@@ -1,0 +1,132 @@
+{
+  "audit": {
+    "batch": "Manobrabilidade — revisão individual MAN-1782",
+    "audit_id": "PSCPP-MAN-1782-PNA3-20261227",
+    "reviewed_on": "2026-12-27",
+    "baseline_main_sha": "ed166b3cab90597c527b286c8fe526d873f1260d",
+    "canonical_bank_path": "data/questions/manobrabilidade.json",
+    "canonical_bank_blob_sha": "7d91a960b5901e1595e723d0382ddd3693616a62",
+    "primary_source": "LEWIS, Edward V. (ed.). Principles of Naval Architecture, Volume III, Second Revision / 3rd edition, 1989. Chapter IX, §14.7.",
+    "source_access": "PDF original da Biblioteca lido diretamente nas páginas PDF 318–320 (impressas 309–311).",
+    "records": [
+      {
+        "id": "MAN-1782",
+        "answer_before": "B",
+        "answer_after": "B",
+        "source_locator": "Chapter IX, §14.7, printed p.310 (PDF p.319); Fig. 143, printed p.309 (PDF p.318).",
+        "technical_audit": {
+          "audit_id": "PSCPP-MAN-1782-PNA3-20261227",
+          "reviewed_on": "2026-12-27",
+          "baseline_main_sha": "ed166b3cab90597c527b286c8fe526d873f1260d",
+          "canonical_blob_sha": "7d91a960b5901e1595e723d0382ddd3693616a62",
+          "primary_source": {
+            "work": "Lewis (ed.), Principles of Naval Architecture, Volume III, Second Revision / 3rd edition, 1989",
+            "section": "Chapter IX, §14.7 — Influence of Fixed Structure and Flapped Control Surfaces",
+            "printed_pages": "309–310",
+            "pdf_pages": "318–319"
+          },
+          "answer_uniqueness": "A alternativa B é a única que declara o efeito de reduzir o torque no leme por meio de área de compensação à vante da linha de centro da madre; os demais distratores tratam de funções ou efeitos distintos.",
+          "duplicate_review": "Busca literal no banco canônico por “área de compensação”, “balance area” e “forward of the centerline of the stock”: 0 registros relacionados encontrados para análise; correspondência literal da alternativa correta proposta: 0. A busca é lexical e não equivale a certificação de ausência de duplicatas semânticas.",
+          "serving_scope": "Override editorial no banco de cadernos; ID, gabarito, módulo, topic_code, tópico, dificuldade, estilo, taxonomia, tracking e estados canônicos preservados."
+        }
+      }
+    ]
+  },
+  "questions": [
+    {
+      "id": "MAN-1782",
+      "subject": "Manobrabilidade do Navio",
+      "module": "3. Superfícies de controle - lemes",
+      "topic_code": "3.26",
+      "topic": "Leme compensado",
+      "difficulty": "Médio",
+      "style": "Conceitual",
+      "question": "Em um leme cuja parte móvel incorpora uma área de compensação à vante da linha de centro da madre, qual é a finalidade hidrodinâmica dessa área?",
+      "options": [
+        {
+          "key": "A",
+          "text": "Eliminar a necessidade de uma máquina do leme, pois a compensação fornece o torque de acionamento."
+        },
+        {
+          "key": "B",
+          "text": "Reduzir o torque exercido sobre o leme, ao posicionar parte da área móvel à vante da linha de centro da madre."
+        },
+        {
+          "key": "C",
+          "text": "Aumentar o torque na madre, deslocando para ré a resultante das pressões hidrodinâmicas."
+        },
+        {
+          "key": "D",
+          "text": "Impedir a geração de sustentação lateral pela parte móvel durante a deflexão."
+        },
+        {
+          "key": "E",
+          "text": "Converter a superfície de controle em um propulsor independente, capaz de gerar empuxo longitudinal."
+        }
+      ],
+      "correct_answer": "B",
+      "explanation": "Lewis descreve que, no arranjo prático, a parte móvel do leme pode incorporar uma área de compensação à vante da linha de centro da madre, com a finalidade de reduzir o torque no leme. A compensação não elimina a máquina do leme nem a força lateral: modifica o equilíbrio dos momentos hidrodinâmicos em torno da madre. A alternativa B expressa esse efeito; A confunde redução de torque com eliminação do acionamento, C inverte o efeito descrito, D nega a função de controle do leme e E confunde uma superfície de controle com um dispositivo propulsor.",
+      "source": {
+        "author": "LEWIS, Edward V.",
+        "title": "Principles of Naval Architecture, Volume III",
+        "edition": "Second Revision / 3rd edition, 1989",
+        "locator": "Chapter IX — Controllability, §14.7, “Influence of Fixed Structure and Flapped Control Surfaces”, printed p.310 (PDF p.319); Fig. 143, printed p.309 (PDF p.318)."
+      },
+      "tags": [
+        "Superfícies de controle - lemes",
+        "Leme compensado",
+        "leme compensado",
+        "manobrabilidade",
+        "pna-v3",
+        "pna-v3::ch9-s14",
+        "leme-compensado"
+      ],
+      "taxonomy": {
+        "subject_id": "I",
+        "subject_slug": "manobrabilidade",
+        "bibliography_id": "pna-v3",
+        "chapter_id": "pna-v3::ch9-s14",
+        "topic_id": "I-pna-v3-ch9-s14-3-26-leme-compensado",
+        "subtopic_id": null
+      },
+      "tracking": {
+        "subject_slug": "manobrabilidade",
+        "work": {
+          "id": "pna-v3",
+          "title": "LEWIS — Principles of Naval Architecture, Volume III",
+          "author": "LEWIS, Edward V."
+        },
+        "chapter": {
+          "id": "pna-v3::ch9-s14",
+          "number": "ch9-s14",
+          "title": "Chapter IX — Section 14: Hydrodynamics of Control Surfaces",
+          "label": "Chapter IX — Section 14: Hydrodynamics of Control Surfaces"
+        },
+        "section": "Chapter IX — Section 14: Hydrodynamics of Control Surfaces",
+        "module": "3. Superfícies de controle - lemes",
+        "topic": {
+          "id": "I-pna-v3-ch9-s14-3-26-leme-compensado",
+          "title": "Leme compensado"
+        }
+      },
+      "provenance": {
+        "method": "individual-source-audit",
+        "technical_audit": {
+          "audit_id": "PSCPP-MAN-1782-PNA3-20261227",
+          "reviewed_on": "2026-12-27",
+          "baseline_main_sha": "ed166b3cab90597c527b286c8fe526d873f1260d",
+          "canonical_blob_sha": "7d91a960b5901e1595e723d0382ddd3693616a62",
+          "primary_source": {
+            "work": "Lewis (ed.), Principles of Naval Architecture, Volume III, Second Revision / 3rd edition, 1989",
+            "section": "Chapter IX, §14.7 — Influence of Fixed Structure and Flapped Control Surfaces",
+            "printed_pages": "309–310",
+            "pdf_pages": "318–319"
+          },
+          "answer_uniqueness": "A alternativa B é a única que declara o efeito de reduzir o torque no leme por meio de área de compensação à vante da linha de centro da madre; os demais distratores tratam de funções ou efeitos distintos.",
+          "duplicate_review": "Busca literal no banco canônico por “área de compensação”, “balance area” e “forward of the centerline of the stock”: 0 registros relacionados encontrados para análise; correspondência literal da alternativa correta proposta: 0. A busca é lexical e não equivale a certificação de ausência de duplicatas semânticas.",
+          "serving_scope": "Override editorial no banco de cadernos; ID, gabarito, módulo, topic_code, tópico, dificuldade, estilo, taxonomia, tracking e estados canônicos preservados."
+        }
+      }
+    }
+  ]
+}

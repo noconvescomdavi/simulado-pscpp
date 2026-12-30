@@ -1,0 +1,248 @@
+{
+  "audit": {
+    "batch": "Manobrabilidade MAN-1788–MAN-1789",
+    "audit_id": "PSCPP-MAN-159",
+    "reviewed_on": "2026-12-30",
+    "baseline_main_sha": "ed166b3cab90597c527b286c8fe526d873f1260d",
+    "canonical_bank_path": "data/questions/manobrabilidade.json",
+    "canonical_bank_blob_sha": "7d91a960b5901e1595e723d0382ddd3693616a62",
+    "source_files": [
+      {
+        "title": "IMO Resolution MSC.137(76) — Standards for Ship Manoeuvrability",
+        "edition": "Adopted 4 December 2002",
+        "url": "https://navcen.uscg.gov/sites/default/files/pdf/marcomms/imo/msc_resolutions/Resolution%20MSC.137%2876%29.pdf",
+        "checked_locators": [
+          "Annex 6 §§4.2.5–4.2.6.3, pp.3–4",
+          "Annex 6 §§4.2.6.2 e 4.2.7, p.4"
+        ],
+        "evidence": "§4.2.5 defines the zig-zag test; §4.2.6 specifies the 10°/10° sequence including third execute; §4.2.7 defines first overshoot as additional heading deviation after second execute."
+      }
+    ],
+    "records": [
+      {
+        "id": "MAN-1788",
+        "answer_before": "C",
+        "answer_after": "C",
+        "locator": "Annex 6 §§4.2.5–4.2.6.3, pp.3–4",
+        "result": "source-verified-editorial-correction"
+      },
+      {
+        "id": "MAN-1789",
+        "answer_before": "D",
+        "answer_after": "D",
+        "locator": "Annex 6 §§4.2.6.2 e 4.2.7, p.4",
+        "result": "source-verified-editorial-correction"
+      }
+    ],
+    "preservation": [
+      "IDs and gabaritos preserved",
+      "module, topic_code, taxonomy and tracking preserved",
+      "no explicit activity or quarantine override",
+      "canonical bank and separate Simulado PSCPP bank not altered",
+      "user data and history not altered"
+    ],
+    "semantic_duplicate_review": {
+      "status": "targeted-semantic-rewrite",
+      "note": "MAN-1788 is now a third-execute decision scenario; MAN-1789 is a numeric first-overshoot calculation, unlike MAN-1734/1735's general definitions. Full bank-wide semantic review remains pending."
+    }
+  },
+  "questions": [
+    {
+      "id": "MAN-1788",
+      "subject": "Manobrabilidade do Navio",
+      "module": "4. Controlabilidade e padrões de manobrabilidade",
+      "topic_code": "4.32",
+      "topic": "Zigue-zague",
+      "difficulty": "Difícil",
+      "style": "Conceitual",
+      "question": "Em um ensaio zig-zag 10°/10°, o navio parte de rumo 000°. Após o segundo execute, alcança 10° de desvio para o bordo oposto ao rumo inicial. Qual ação corresponde ao terceiro execute previsto pela Resolução MSC.137(76)?",
+      "options": [
+        {
+          "key": "A",
+          "text": "Inverter o leme por intervalo fixo de tempo, independentemente da mudança de rumo."
+        },
+        {
+          "key": "B",
+          "text": "Aguardar uma mudança de rumo de 20° para então executar a primeira inversão."
+        },
+        {
+          "key": "C",
+          "text": "Após o segundo execute, quando o navio alcançar 10° de desvio para o lado oposto do rumo original, inverter novamente o leme para 10° ao bordo inicial."
+        },
+        {
+          "key": "D",
+          "text": "Manter 10° de leme até completar uma guinada de 180°, sem reversão."
+        },
+        {
+          "key": "E",
+          "text": "Executar uma curva contínua com 35° de leme, sem usar ângulos de desvio predeterminados."
+        }
+      ],
+      "correct_answer": "C",
+      "explanation": "O terceiro execute ocorre quando, após a inversão do segundo execute, o navio alcança 10° de rumo para o lado oposto do rumo original; nessa condição, o leme é novamente invertido para 10° ao bordo inicial. A definição geral do ensaio e a sequência 10°/10° constam do Annex 6 §§4.2.5 e 4.2.6.1–4.2.6.3.",
+      "source": {
+        "author": "INTERNATIONAL MARITIME ORGANIZATION (IMO)",
+        "title": "Resolution MSC.137(76) — Standards for Ship Manoeuvrability",
+        "edition": "Adopted 4 December 2002",
+        "locator": "Annex 6 §§4.2.5–4.2.6.3, pp.3–4"
+      },
+      "tags": [
+        "Controlabilidade e padrões de manobrabilidade",
+        "Zigue-zague",
+        "zigue-zague",
+        "manobrabilidade",
+        "msc137",
+        "msc137::annex6"
+      ],
+      "taxonomy": {
+        "subject_id": "I",
+        "subject_slug": "manobrabilidade",
+        "bibliography_id": "msc137",
+        "chapter_id": "msc137::annex6",
+        "topic_id": "I-msc137-annex6-4-32-zigue-zague",
+        "subtopic_id": null
+      },
+      "tracking": {
+        "subject_slug": "manobrabilidade",
+        "work": {
+          "id": "msc137",
+          "title": "IMO Resolution MSC.137(76) — Standards for Ship Manoeuvrability",
+          "author": "INTERNATIONAL MARITIME ORGANIZATION (IMO)"
+        },
+        "chapter": {
+          "id": "msc137::annex6",
+          "number": "annex6",
+          "title": "Annex 6 – Standards for Ship Manoeuvrability",
+          "label": "Annex 6 – Standards for Ship Manoeuvrability"
+        },
+        "section": "Annex 6 §§4.2.5–4.2.6.3",
+        "module": "4. Controlabilidade e padrões de manobrabilidade",
+        "topic": {
+          "id": "I-msc137-annex6-4-32-zigue-zague",
+          "title": "Zigue-zague"
+        }
+      },
+      "provenance": {
+        "source_audit": {
+          "audit_id": "PSCPP-MAN-159",
+          "reviewed_on": "2026-12-30",
+          "primary_source": "IMO Resolution MSC.137(76), Annex 6.",
+          "evidence": "O terceiro execute ocorre quando, após a inversão do segundo execute, o navio alcança 10° de rumo para o lado oposto do rumo original; nessa condição, o leme é novamente invertido para 10° ao bordo inicial. A definição geral do ensaio e a sequência 10°/10° constam do Annex 6 §§4.2.5 e 4.2.6.1–4.2.6.3.",
+          "checks": [
+            "enunciado",
+            "cinco alternativas",
+            "resposta única",
+            "gabarito",
+            "justificativa",
+            "edição",
+            "item normativo",
+            "taxonomia",
+            "tracking",
+            "duplicidade semântica dirigida contra MAN-1734/MAN-1735",
+            "preservação de atividade e quarentena"
+          ],
+          "result": "source-verified-editorial-correction"
+        }
+      }
+    },
+    {
+      "id": "MAN-1789",
+      "subject": "Manobrabilidade do Navio",
+      "module": "4. Controlabilidade e padrões de manobrabilidade",
+      "topic_code": "4.33",
+      "topic": "Primeiro sobressinal",
+      "difficulty": "Fácil",
+      "style": "Conceitual",
+      "question": "Durante um ensaio zig-zag 10°/10°, o segundo execute ocorre quando o rumo atinge 10° a boreste do rumo original. Após a inversão do leme, o navio ainda guina até 17° a boreste antes de começar a retornar. Qual é o primeiro ângulo de sobressinal?",
+      "options": [
+        {
+          "key": "A",
+          "text": "10°, que é o desvio usado para comandar a primeira inversão do leme."
+        },
+        {
+          "key": "B",
+          "text": "17°, correspondente ao rumo máximo observado em relação ao rumo original."
+        },
+        {
+          "key": "C",
+          "text": "3°, calculados pela diferença entre 10° e 7°."
+        },
+        {
+          "key": "D",
+          "text": "7°, correspondentes ao desvio adicional além dos 10° de rumo no instante do segundo execute."
+        },
+        {
+          "key": "E",
+          "text": "27°, soma do desvio de 10° no segundo execute com o rumo máximo de 17°."
+        }
+      ],
+      "correct_answer": "D",
+      "explanation": "O primeiro ângulo de sobressinal é o desvio adicional de rumo após o segundo execute. Como a guinada prossegue de 10° até 17° a boreste, o sobressinal é 17° − 10° = 7°. O Annex 6 §4.2.7 define a grandeza; o §4.2.6.2 identifica o segundo execute como a primeira inversão do leme após o desvio de 10° do rumo original.",
+      "source": {
+        "author": "INTERNATIONAL MARITIME ORGANIZATION (IMO)",
+        "title": "Resolution MSC.137(76) — Standards for Ship Manoeuvrability",
+        "edition": "Adopted 4 December 2002",
+        "locator": "Annex 6 §§4.2.6.2 e 4.2.7, p.4"
+      },
+      "tags": [
+        "Controlabilidade e padrões de manobrabilidade",
+        "Primeiro sobressinal",
+        "primeiro sobressinal",
+        "manobrabilidade",
+        "msc137",
+        "msc137::annex6",
+        "primeiro-sobressinal"
+      ],
+      "taxonomy": {
+        "subject_id": "I",
+        "subject_slug": "manobrabilidade",
+        "bibliography_id": "msc137",
+        "chapter_id": "msc137::annex6",
+        "topic_id": "I-msc137-annex6-4-33-primeiro-sobressinal",
+        "subtopic_id": null
+      },
+      "tracking": {
+        "subject_slug": "manobrabilidade",
+        "work": {
+          "id": "msc137",
+          "title": "IMO Resolution MSC.137(76) — Standards for Ship Manoeuvrability",
+          "author": "INTERNATIONAL MARITIME ORGANIZATION (IMO)"
+        },
+        "chapter": {
+          "id": "msc137::annex6",
+          "number": "annex6",
+          "title": "Annex 6 – Standards for Ship Manoeuvrability",
+          "label": "Annex 6 – Standards for Ship Manoeuvrability"
+        },
+        "section": "Annex 6 §§4.2.6.2 e 4.2.7",
+        "module": "4. Controlabilidade e padrões de manobrabilidade",
+        "topic": {
+          "id": "I-msc137-annex6-4-33-primeiro-sobressinal",
+          "title": "Primeiro sobressinal"
+        }
+      },
+      "provenance": {
+        "source_audit": {
+          "audit_id": "PSCPP-MAN-159",
+          "reviewed_on": "2026-12-30",
+          "primary_source": "IMO Resolution MSC.137(76), Annex 6.",
+          "evidence": "O primeiro ângulo de sobressinal é o desvio adicional de rumo após o segundo execute. Como a guinada prossegue de 10° até 17° a boreste, o sobressinal é 17° − 10° = 7°. O Annex 6 §4.2.7 define a grandeza; o §4.2.6.2 identifica o segundo execute como a primeira inversão do leme após o desvio de 10° do rumo original.",
+          "checks": [
+            "enunciado",
+            "cinco alternativas",
+            "resposta única",
+            "gabarito",
+            "justificativa",
+            "edição",
+            "item normativo",
+            "taxonomia",
+            "tracking",
+            "duplicidade semântica dirigida contra MAN-1734/MAN-1735",
+            "preservação de atividade e quarentena"
+          ],
+          "result": "source-verified-editorial-correction"
+        }
+      }
+    }
+  ]
+}

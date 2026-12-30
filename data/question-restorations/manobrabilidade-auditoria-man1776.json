@@ -1,0 +1,106 @@
+{
+  "questions": [
+    {
+      "id": "MAN-1776",
+      "subject": "Manobrabilidade do Navio",
+      "module": "2. Propulsão do navio e propulsores",
+      "topic_code": "2.20",
+      "topic": "Propulsores contra-rotativos",
+      "difficulty": "Difícil",
+      "style": "Aplicação conceitual",
+      "question": "Qual é a principal justificativa hidrodinâmica para empregar dois propulsores coaxiais que giram em sentidos opostos?",
+      "options": [
+        {
+          "key": "A",
+          "text": "Recuperar grande parte da energia rotacional remanescente no escoamento da hélice de vante, reduzindo perdas rotacionais e podendo aumentar a eficiência propulsiva."
+        },
+        {
+          "key": "B",
+          "text": "Eliminar integralmente a esteira do casco e toda a resistência viscosa do navio, independentemente das condições de operação."
+        },
+        {
+          "key": "C",
+          "text": "Aumentar deliberadamente a energia rotacional deixada no escoamento pela hélice de vante, para elevar o empuxo da hélice de ré."
+        },
+        {
+          "key": "D",
+          "text": "Fazer as duas hélices girarem no mesmo sentido, de modo que seus torques de reação se somem no eixo propulsor."
+        },
+        {
+          "key": "E",
+          "text": "Dispensar engrenagens, eixos coaxiais e sistemas de vedação, simplificando a instalação em comparação com uma hélice única."
+        }
+      ],
+      "correct_answer": "A",
+      "explanation": "No arranjo contra-rotativo, as hélices coaxiais giram em sentidos opostos. A hélice de ré trabalha no escoamento rotacional produzido pela hélice de vante e pode recuperar grande parte dessa energia, reduzindo a parcela de energia que permanece na rotação da esteira. Lewis relata maior eficiência propulsiva em comparação com arranjos de hélice única nos ensaios discutidos, mas ressalta o custo de peso e complexidade de engrenagens, eixos coaxiais e vedação. A alternativa A descreve o fundamento hidrodinâmico. B exagera ao prometer eliminar toda a esteira e resistência; C inverte o objetivo; D contradiz a rotação oposta; E contradiz as desvantagens mecânicas expressamente indicadas.",
+      "source": {
+        "author": "LEWIS, Edward V. (ed.)",
+        "title": "Principles of Naval Architecture, Volume II: Resistance, Propulsion and Vibration",
+        "edition": "Second Revision (third edition), 1988",
+        "locator": "Chapter VI — Propulsion, §10.7 Tandem and Contrarotating Propellers, printed p.233 (PDF p.242)."
+      },
+      "tags": [
+        "Propulsão do navio e propulsores",
+        "Propulsores contra-rotativos",
+        "contra-rotating propellers",
+        "energia rotacional da esteira",
+        "pna-v2",
+        "pna-v2::ch6-s10"
+      ],
+      "taxonomy": {
+        "subject_id": "I",
+        "subject_slug": "manobrabilidade",
+        "bibliography_id": "pna-v2",
+        "chapter_id": "pna-v2::ch6-s10",
+        "topic_id": "I-pna-v2-ch6-s10-2-20-propulsores-contra-rotativos",
+        "subtopic_id": null
+      },
+      "tracking": {
+        "subject_slug": "manobrabilidade",
+        "work": {
+          "id": "pna-v2",
+          "title": "LEWIS — Principles of Naval Architecture, Volume II",
+          "author": "LEWIS, Edward V."
+        },
+        "chapter": {
+          "id": "pna-v2::ch6-s10",
+          "number": "ch6-s10",
+          "title": "Chapter VI – Propulsion — Section 10: Other propulsion devices",
+          "label": "Chapter VI – Propulsion — Section 10: Other propulsion devices"
+        },
+        "section": "§10.7 Tandem and Contrarotating Propellers",
+        "module": "2. Propulsão do navio e propulsores",
+        "topic": {
+          "id": "I-pna-v2-ch6-s10-2-20-propulsores-contra-rotativos",
+          "title": "Propulsores contra-rotativos"
+        }
+      },
+      "provenance": {
+        "method": "individual-primary-source-audit",
+        "rewrite_reason": "replace-generic-stem-and-non-discriminating-distractors-with-source-specific-hydrodynamic-purpose",
+        "technical_audit": {
+          "audit_id": "PSCPP-MAN-1776-20261226",
+          "reviewed_on": "2026-12-26",
+          "baseline_main_sha": "ed166b3cab90597c527b286c8fe526d873f1260d",
+          "canonical_blob_sha": "7d91a960b5901e1595e723d0382ddd3693616a62",
+          "primary_source": {
+            "author": "Edward V. Lewis (ed.)",
+            "title": "Principles of Naval Architecture, Volume II",
+            "publisher": "Society of Naval Architects and Marine Engineers",
+            "edition": "Second Revision (third edition), 1988",
+            "section": "Chapter VI, §10.7 Tandem and Contrarotating Propellers",
+            "printed_pages": "233–234",
+            "pdf_pages": "242–243",
+            "source_access": "Library PDF pages 242–243 read directly. Printed p.233 states that the contrarotating arrangement regains most rotational energy in the wake and reports lower power in the cited model comparison; the same passage identifies added weight and complexity of gearing, coaxial shafting and sealing."
+          },
+          "answer_uniqueness": "Only A states recovery of rotational energy from the forward propeller's wake. B overstates the effect; C reverses it; D contradicts counter-rotation; E contradicts the stated mechanical disadvantages.",
+          "duplicate_review": {
+            "finding": "Distinct from MAN-1772 (controllable-pitch propeller), MAN-1773 (general hull-propeller interaction), MAN-1774 (thrust deduction) and MAN-1775 (quasi-propulsive efficiency decomposition). This is the specific hydrodynamic purpose and trade-off of a contrarotating arrangement.",
+            "scope": "Compared the immediately adjacent propulsion items in the current canonical bank; not a full-bank duplicate certification."
+          },
+          "serving_scope": "Editorial override on canonical MAN-1776. Preserve canonical ID, answer A, module, topic_code, learner history and activity state."
+        }
+      }
+    }
+  ]
+}
