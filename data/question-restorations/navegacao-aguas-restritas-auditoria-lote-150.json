@@ -1,0 +1,53 @@
+{
+  "questions": [
+    {
+      "id": "NAR-1820",
+      "topic": "GLONASS e sistemas GNSS",
+      "question": "Com base em Navegação: a Ciência e a Arte — Volume III, associe cada lacuna ao conceito correto e assinale a sequência adequada:\n(I) sistema global de navegação por satélite desenvolvido pela Rússia = ______\n(II) conjunto de dados orbitais de menor precisão, útil para aquisição e planejamento = ______\n(III) transmissão enganosa que procura fazer o receptor calcular posição ou tempo falsos = ______\n(IV) sistema global de navegação por satélite desenvolvido pela China = ______\n(V) capacidade de indicar de forma confiável a validade da solução de navegação = ______",
+      "options": [
+        {"key":"A","text":"spoofing — almanaque — GLONASS — BeiDou — integridade"},
+        {"key":"B","text":"almanaque — GLONASS — spoofing — integridade — BeiDou"},
+        {"key":"C","text":"GLONASS — almanaque — spoofing — BeiDou — integridade"},
+        {"key":"D","text":"BeiDou — spoofing — almanaque — GLONASS — integridade"},
+        {"key":"E","text":"integridade — BeiDou — spoofing — almanaque — GLONASS"}
+      ],
+      "correct_answer": "C",
+      "explanation": "A sequência é GLONASS, almanaque, spoofing, BeiDou e integridade; somente a alternativa C preserva a ordem das cinco lacunas.",
+      "source": {"author":"Altineu Pires Miguens","title":"Navegação: a Ciência e a Arte — Volume III","edition":"1ª Revisão, 2026","locator":"Capítulo 37"},
+      "provenance": {"technical_audit":{"baseline_commit":"c82063a736d28b2af473be35e60012b339461a61","reason":"individual-source-audit-nar-lote-150","reviewed_on":"2026-12-31"}}
+    },
+    {
+      "id": "NAR-1824",
+      "topic": "isóbata e marcações de segurança",
+      "question": "Com base em Navegação: a Ciência e a Arte — Volume I, associe cada lacuna ao conceito correto e assinale a sequência adequada:\n(I) linha de igual profundidade adotada como limite compatível com o calado e a margem de segurança = ______\n(II) linha paralela à derrota exibida no radar para monitorar o afastamento de uma referência ou perigo = ______\n(III) direção-limite que separa o setor seguro do setor perigoso para um objeto = ______\n(IV) marcação-limite usada para confirmar que o navio permanece pelo lado seguro de um perigo = ______\n(V) acompanhamento repetido do limite, em vez de depender de uma única observação = ______",
+      "options": [
+        {"key":"A","text":"parallel index — isóbata de segurança — marcação de segurança — clearing bearing — monitoramento contínuo"},
+        {"key":"B","text":"isóbata de segurança — parallel index — clearing bearing — marcação de segurança — monitoramento contínuo"},
+        {"key":"C","text":"marcação de segurança — parallel index — isóbata de segurança — clearing bearing — monitoramento contínuo"},
+        {"key":"D","text":"clearing bearing — marcação de segurança — parallel index — isóbata de segurança — monitoramento contínuo"},
+        {"key":"E","text":"monitoramento contínuo — clearing bearing — marcação de segurança — parallel index — isóbata de segurança"}
+      ],
+      "correct_answer": "B",
+      "explanation": "A sequência correta é isóbata de segurança, parallel index, clearing bearing, marcação de segurança e monitoramento contínuo. As definições de clearing bearing e marcação de segurança foram explicitamente separadas para evitar ambiguidade.",
+      "source": {"author":"Altineu Pires Miguens","title":"Navegação: a Ciência e a Arte — Volume I","edition":"2ª Revisão, 2023","locator":"Capítulo 7"},
+      "provenance": {"technical_audit":{"baseline_commit":"c82063a736d28b2af473be35e60012b339461a61","reason":"individual-source-audit-nar-lote-150","reviewed_on":"2026-12-31"}}
+    },
+    {
+      "id": "NAR-1825",
+      "topic": "display e monitoramento no ECDIS",
+      "question": "Com base na Resolution MSC.530(106)/Rev.1, coloque V (verdadeiro) ou F (falso) nas proposições e assinale a sequência correta:\n( ) As apresentações de movimento verdadeiro ou relativo e a estabilização pela água ou pelo fundo alteram a interpretação dos vetores no display.\n( ) O ECDIS deve indicar o uso de escala maior que a compilação dos dados ou a existência de dado mais detalhado disponível.\n( ) O planejamento de rota deve permitir segmentos retos e curvos e verificar a derrota contra perigos e áreas especiais.\n( ) O monitoramento de rota deve considerar sensores, limites, alertas e confirmação da posição por meio independente.\n( ) A apresentação depurada pode ser usada sem verificar os alertas e os limites mínimos de segurança.",
+      "options": [
+        {"key":"A","text":"( V ) ( V ) ( F ) ( V ) ( F )"},
+        {"key":"B","text":"( V ) ( F ) ( V ) ( F ) ( V )"},
+        {"key":"C","text":"( F ) ( V ) ( V ) ( V ) ( F )"},
+        {"key":"D","text":"( V ) ( V ) ( V ) ( V ) ( F )"},
+        {"key":"E","text":"( F ) ( V ) ( F ) ( V ) ( V )"}
+      ],
+      "correct_answer": "D",
+      "explanation": "As quatro primeiras proposições são verdadeiras; a quinta é falsa porque a apresentação depurada não substitui a verificação de alertas e limites de segurança. A sequência correta é V–V–V–V–F.",
+      "source": {"author":"International Maritime Organization","title":"Performance standards for ECDIS — Resolution MSC.530(106)/Rev.1","edition":"2024 (arquivo fornecido)","locator":"Anexo, section 5 — Display of system database information"},
+      "provenance": {"technical_audit":{"baseline_commit":"c82063a736d28b2af473be35e60012b339461a61","reason":"individual-source-audit-nar-lote-150","reviewed_on":"2026-12-31"}}
+    }
+  ]
+}
+
