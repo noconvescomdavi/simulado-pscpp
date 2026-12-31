@@ -1,6 +1,6 @@
 'use client';
 
-import { useEffect } from 'react';
+import { createElement, useEffect, useRef } from 'react';
 import { usePathname } from 'next/navigation';
 import design from '../../data/site/editor-design.json';
 
@@ -158,7 +158,37 @@ function applyBlocks(blocks){const signature=JSON.stringify(blocks||[]);const ex
 }
 function applyMotion(node,motion){if(!node||!motion)return;node.dataset.estMotionHover=motion.hover||"none";if(motion.trigger==="scroll"&&motion.entrance&&motion.entrance!=="none"){node.dataset.estMotionEntrance="none";node.style.opacity="0";const io=new IntersectionObserver(entries=>{for(const e of entries){if(e.isIntersecting){node.style.opacity="";node.dataset.estMotionEntrance=motion.entrance;io.disconnect()}}},{threshold:.16});io.observe(node)}else node.dataset.estMotionEntrance=motion.entrance||"none";node.style.setProperty("--est-motion-duration",Math.max(80,Number(motion.duration)||500)+"ms");node.style.setProperty("--est-motion-delay",Math.max(0,Number(motion.delay)||0)+"ms");if(motion.click&&motion.click!=="none"&&!node.dataset.estMotionClickBound){node.dataset.estMotionClickBound="1";node.addEventListener("click",()=>{const frames=motion.click==="shake"?[{transform:"translateX(0)"},{transform:"translateX(-6px)"},{transform:"translateX(6px)"},{transform:"translateX(0)"}]:motion.click==="pop"?[{transform:"scale(1)"},{transform:"scale(1.08)"},{transform:"scale(1)"}]:[{transform:"scale(1)"},{transform:"scale(.96)"},{transform:"scale(1)"}];node.animate(frames,{duration:320,easing:"ease-out"})})}}
 function sanitizeHtml(html){const parser=new DOMParser();const doc=parser.parseFromString(String(html||""),"text/html");doc.querySelectorAll("script,iframe,object,embed,link,style").forEach(n=>n.remove());doc.querySelectorAll("*").forEach(n=>Array.from(n.attributes).forEach(a=>{if(/^on/i.test(a.name)||(/^(href|src)$/i.test(a.name)&&/^(javascript|vbscript|data:text\/html)/i.test(a.value)))n.removeAttribute(a.name)}));return doc.body.innerHTML}
-function applyCustomCode(code){let style=document.getElementById("estibordo-custom-page-css");if(!style){style=document.createElement("style");style.id="estibordo-custom-page-css";document.head.appendChild(style)}const css=String(code?.css||"");if(style.textContent!==css)style.textContent=css;let root=document.querySelector("[data-estibordo-custom-html]");if(!root){root=document.createElement("div");root.dataset.estibordoCustomHtml="true";(document.querySelector("main")||document.body).appendChild(root)}const html=sanitizeHtml(code?.html||"");if(root.dataset.signature!==html){root.dataset.signature=html;root.innerHTML=html}}
+function applyCustomCode(code, mount) {
+  const css = String(code?.css || "");
+  let style = document.getElementById("estibordo-custom-page-css");
+  if (css) {
+    if (!style) {
+      style = document.createElement("style");
+      style.id = "estibordo-custom-page-css";
+      document.head.appendChild(style);
+    }
+    if (style.textContent !== css) style.textContent = css;
+  } else {
+    style?.remove();
+  }
+
+  if (!mount) return;
+  const html = sanitizeHtml(code?.html || "");
+  let root = mount.querySelector("[data-estibordo-custom-html]");
+  if (!html.trim()) {
+    root?.remove();
+    return;
+  }
+  if (!root) {
+    root = document.createElement("div");
+    root.dataset.estibordoCustomHtml = "true";
+    mount.appendChild(root);
+  }
+  if (root.dataset.signature !== html) {
+    root.dataset.signature = html;
+    root.innerHTML = html;
+  }
+}
 function applyPageSettings(settings){
   if(!settings||typeof settings!=="object")return;
   if(settings.background){document.body.style.background=settings.background}
@@ -194,11 +224,12 @@ function applyFavicon(url) {
 
 export default function SiteDesignRuntime() {
   const pathname=usePathname();
-  useEffect(() => {let activeDesign=design;try{const params=new URLSearchParams(location.search);if(params.get("estibordoDraft")==="1"){const draft=localStorage.getItem("estibordo-preview:"+location.pathname);if(draft)activeDesign=JSON.parse(draft)}}catch{}const run = () => {if (window.location.pathname.startsWith('/admin/editor')) return;setBreakpoints(activeDesign?.global?.breakpoints||{});ACTIVE_COMPONENTS=Object.fromEntries((activeDesign?.global?.blockComponents||[]).map(c=>[c.id,c]));ACTIVE_SYMBOLS=Object.fromEntries((activeDesign?.global?.elementSymbols||[]).map(c=>[c.id,c]));ACTIVE_COLLECTIONS=activeDesign?.global?.collections||{};ACTIVE_VECTORS=Object.fromEntries((activeDesign?.global?.vectorAssets||[]).map(c=>[c.id,c]));applyDesignSystem(activeDesign?.global?.designSystem||{});applyRecord(activeDesign?.global?.elements || {});const routeKey=document.querySelector("[data-estibordo-not-found]")?"/__404":window.location.pathname;const page=activeDesign?.pages?.[routeKey]||{};
+  const customHtmlMount=useRef(null);
+  useEffect(() => {let activeDesign=design;try{const params=new URLSearchParams(location.search);if(params.get("estibordoDraft")==="1"){const draft=localStorage.getItem("estibordo-preview:"+location.pathname);if(draft)activeDesign=JSON.parse(draft)}}catch{}const run = () => {if (window.location.pathname.startsWith('/admin/editor')) {applyCustomCode({},customHtmlMount.current);return;}setBreakpoints(activeDesign?.global?.breakpoints||{});ACTIVE_COMPONENTS=Object.fromEntries((activeDesign?.global?.blockComponents||[]).map(c=>[c.id,c]));ACTIVE_SYMBOLS=Object.fromEntries((activeDesign?.global?.elementSymbols||[]).map(c=>[c.id,c]));ACTIVE_COLLECTIONS=activeDesign?.global?.collections||{};ACTIVE_VECTORS=Object.fromEntries((activeDesign?.global?.vectorAssets||[]).map(c=>[c.id,c]));applyDesignSystem(activeDesign?.global?.designSystem||{});applyRecord(activeDesign?.global?.elements || {});const routeKey=document.querySelector("[data-estibordo-not-found]")?"/__404":window.location.pathname;const page=activeDesign?.pages?.[routeKey]||{};
       applyRecord(page.elements || {});
       applyBlocks(page.blocks || []);
       applyPageSettings(page.settings || {});
-      applyCustomCode(page.customCode||{});
+      applyCustomCode(page.customCode||{},customHtmlMount.current);
       applyFavicon(design?.global?.favicon);
     };
 
@@ -207,7 +238,8 @@ export default function SiteDesignRuntime() {
     return () => {window.removeEventListener("resize",run);window.removeEventListener("message",onMessage);};
   }, [pathname]);
 
-  return null;
+  // React owns the stable host; only its contents are managed by the editor.
+  return createElement('div', {ref:customHtmlMount, 'data-estibordo-custom-html-host':true, style:{display:'contents'}});
 }
 
 const EDITOR_BLOCK_CSS = `
