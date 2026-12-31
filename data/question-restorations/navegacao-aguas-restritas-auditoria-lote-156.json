@@ -1,0 +1,97 @@
+{
+  "questions": [
+    {
+      "id": "NAR-1704",
+      "subject": "navegacao-aguas-restritas",
+      "module": "Cobertura bibliográfica — Navegação em Águas Restritas",
+      "topic": "regras especiais",
+      "difficulty": "Difícil",
+      "style": "Sequência V/F",
+      "question_type": "Sequência V/F",
+      "taxonomy": {
+        "subject_id": "III",
+        "subject_slug": "navegacao-aguas-restritas",
+        "bibliography_id": "colreg",
+        "chapter_id": "colreg::part-A",
+        "topic_id": "III-colreg-part-A-regras-especiais",
+        "subtopic_id": null
+      },
+      "tracking": {
+        "subject_slug": "navegacao-aguas-restritas",
+        "work": {
+          "id": "colreg",
+          "title": "IMO COLREG — Consolidated Edition 2018",
+          "author": "International Maritime Organization"
+        },
+        "chapter": {
+          "id": "colreg::part-A",
+          "number": "part-A",
+          "title": "Part A",
+          "label": "Part A"
+        },
+        "section": "Part A",
+        "module": "Cobertura bibliográfica — Navegação em Águas Restritas",
+        "topic": {
+          "id": "III-colreg-part-A-regras-especiais",
+          "title": "regras especiais"
+        }
+      },
+      "source": {
+        "author": "International Maritime Organization",
+        "title": "COLREG — International Regulations for Preventing Collisions at Sea",
+        "edition": "Consolidated Edition 2018",
+        "locator": "Part A"
+      },
+      "tags": [
+        "navegacao-aguas-restritas",
+        "colreg",
+        "colreg::part-A",
+        "regras-especiais",
+        "cobertura-v2",
+        "pscpp-style-v3",
+        "pscpp-refinement-v3"
+      ],
+      "provenance": {
+        "method": "individual-source-audit",
+        "derived_from_question_ids": [
+          "NAR-1572",
+          "NAR-1573",
+          "NAR-1574",
+          "NAR-1575"
+        ],
+        "benchmark": "PSCPP/DPC 2006, 2008, 2011, 2012 e 2023",
+        "replaces_question_id": "NAR-1704",
+        "refinement_reason": "residual-medium-quality-flag",
+        "reviewed_on": "2026-12-31",
+        "baseline_commit": "67a41cd78f7d09977d6e4e96b79ecc86de5175aa",
+        "reason": "individual-source-audit-nar-lote-156"
+      },
+      "topic_code": "PSCPP.REF.VF.0014",
+      "question": "Com base em “COLREG — International Regulations for Preventing Collisions at Sea”, coloque V (verdadeiro) ou F (falso) nas afirmativas e assinale a opção correta:\n( ) No contexto de “regras especiais”, a associação “prática marinheira” é tecnicamente aplicável.\n( ) Sobre “esquema de separação de tráfego”, é correto afirmar: embarcação a vela — Embarcação pescando com equipamento que restringe sua manobrabilidade, conforme a definição das regras.\n( ) Sobre “responsabilidade”, é correto afirmar: Princípio segundo o qual o cumprimento literal não exime navio, armador, comandante ou tripulação das consequências de negligência.\n( ) No contexto de “prática marinheira”, a associação “prática marinheira” é tecnicamente aplicável.",
+      "options": [
+        {
+          "key": "A",
+          "text": "( V ) ( V ) ( F ) ( F )"
+        },
+        {
+          "key": "B",
+          "text": "( V ) ( F ) ( V ) ( F )"
+        },
+        {
+          "key": "C",
+          "text": "( V ) ( F ) ( V ) ( V )"
+        },
+        {
+          "key": "D",
+          "text": "( F ) ( V ) ( F ) ( V )"
+        },
+        {
+          "key": "E",
+          "text": "( V ) ( V ) ( V ) ( V )"
+        }
+      ],
+      "correct_answer": "C",
+      "explanation": "A primeira proposição é verdadeira; a segunda é falsa porque a definição apresentada corresponde a embarcação pescando, não a embarcação a vela; a terceira e a quarta são verdadeiras. Sequência V,F,V,V."
+    }
+  ]
+}
