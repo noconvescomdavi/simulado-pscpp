@@ -1,0 +1,104 @@
+{
+  "questions": [
+    {
+      "id": "NAR-1825",
+      "subject": "III — Navegação em Águas Restritas",
+      "module": "5. Equipamentos e sistemas integrados do passadiço",
+      "topic": "Display base e standard display",
+      "difficulty": "Difícil",
+      "style": "Sequência V/F (5 itens)",
+      "question_type": "Sequência V/F (5 itens)",
+      "taxonomy": {
+        "subject_id": "III",
+        "subject_slug": "navegacao-aguas-restritas",
+        "bibliography_id": "nav-doc-5",
+        "chapter_id": "nav-doc-5::integral",
+        "topic_id": "III-nav-doc-5-integral-nar-eqp-157-5-display-base-e-standard-display",
+        "subtopic_id": null
+      },
+      "tracking": {
+        "subject_slug": "navegacao-aguas-restritas",
+        "work": {
+          "id": "nav-doc-5",
+          "title": "IMO Resolution MSC.530(106)",
+          "author": "INTERNATIONAL MARITIME ORGANIZATION"
+        },
+        "chapter": {
+          "id": "nav-doc-5::integral",
+          "number": "integral",
+          "title": "Publicação indicada — sem recorte adicional no Anexo 2-B",
+          "label": "Publicação indicada — sem recorte adicional no Anexo 2-B"
+        },
+        "section": "Publicação indicada — sem recorte adicional no Anexo 2-B",
+        "module": "5. Equipamentos e sistemas integrados do passadiço",
+        "topic": {
+          "id": "III-nav-doc-5-integral-nar-eqp-157-5-display-base-e-standard-display",
+          "title": "Display base e standard display"
+        }
+      },
+      "source": {
+        "author": "INTERNATIONAL MARITIME ORGANIZATION",
+        "title": "Performance standards for ECDIS — Resolution MSC.530(106)/Rev.1",
+        "edition": "2024 (arquivo fornecido)",
+        "locator": "Anexo, section 5 — Display of system database information"
+      },
+      "tags": [
+        "eqp",
+        "display-base-e-standard-display",
+        "programa-01",
+        "programa-16",
+        "programa-22",
+        "programa-31",
+        "programa-36",
+        "navegacao-aguas-restritas",
+        "nav-doc-5",
+        "nav-doc-5::integral",
+        "pscpp-cleanup-v8",
+        "cleanup-vf-5"
+      ],
+      "provenance": {
+        "method": "individual-source-audit",
+        "derived_from_question_ids": [
+          "NAR-0785",
+          "NAR-0790",
+          "NAR-0796",
+          "NAR-0802",
+          "NAR-0808"
+        ],
+        "benchmark": "PSCPP/DPC 2006, 2008, 2011, 2012 e 2023",
+        "replaces_question_id": "NAR-1825",
+        "cleanup_reason": "medium-audit-flag-v8",
+        "reviewed_on": "2027-01-01",
+        "baseline_commit": "563d8364681d32868492501e391dac7be1914b49",
+        "reason": "source-and-sequence-audit-nar-lote-182-ecdis",
+        "source_file_id": "1EOPCs3UUWHm56TKe0hrgmtZU4CWWEqV4"
+      },
+      "topic_code": "PSCPP.V8.VF5.00002",
+      "question": "Com base em “Performance standards for ECDIS — Resolution MSC.530(106)/Rev.1”, coloque V (verdadeiro) ou F (falso) nas proposições e assinale a sequência correta:\n( ) Sobre “Display base e standard display”, considere a seguinte proposição: O requisito deve ser entendido assim: Apresentações de movimento verdadeiro ou relativo e estabilização pela água ou fundo mudam a interpretação dos vetores.\n( ) Sobre “Escala e overscale”, considere a seguinte proposição: O requisito deve ser entendido assim: ECDIS deve indicar quando a tela usa escala maior que a compilação dos dados ou quando existe dado mais detalhado disponível.\n( ) Sobre “Planejamento de rota no ECDIS”, considere a seguinte proposição: ECDIS deve permitir planejar segmentos retos e curvos e verificar a derrota contra perigos e áreas especiais.\n( ) Sobre “Monitoramento de rota no ECDIS”, considere a seguinte proposição: Confirmar sensores, limites e alertas e cruzar posição por meio independente.\n( ) Sobre “Alertas e indicações ECDIS”, considere a seguinte proposição: A omissão pode levar a navegar com apresentação depurada além do mínimo seguro.",
+      "options": [
+        {
+          "key": "A",
+          "text": "( V ) ( V ) ( F ) ( V ) ( F )"
+        },
+        {
+          "key": "B",
+          "text": "( V ) ( F ) ( V ) ( F ) ( V )"
+        },
+        {
+          "key": "C",
+          "text": "( F ) ( V ) ( V ) ( V ) ( F )"
+        },
+        {
+          "key": "D",
+          "text": "( V ) ( V ) ( V ) ( F ) ( F )"
+        },
+        {
+          "key": "E",
+          "text": "( V ) ( V ) ( V ) ( V ) ( V )"
+        }
+      ],
+      "correct_answer": "E",
+      "explanation": "As cinco proposições são verdadeiras, portanto a alternativa correta é E. O ECDIS deve indicar escala/overscale, permitir planejamento e verificação da derrota, apoiar o monitoramento com sensores, limites e alertas, e manter a apresentação mínima segura; os modos de movimento e estabilização alteram a interpretação dos vetores. A chave C e as alternativas originais não continham a sequência (V)(V)(V)(V)(V)."
+    }
+  ]
+}
