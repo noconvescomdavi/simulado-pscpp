@@ -1,0 +1,97 @@
+{
+  "questions": [
+    {
+      "id": "NAR-1728",
+      "subject": "navegacao-aguas-restritas",
+      "module": "Cobertura bibliográfica — Navegação em Águas Restritas",
+      "topic": "projeção de Mercator",
+      "difficulty": "Difícil",
+      "style": "Sequência V/F",
+      "question_type": "Sequência V/F",
+      "taxonomy": {
+        "subject_id": "III",
+        "subject_slug": "navegacao-aguas-restritas",
+        "bibliography_id": "miguens-v1",
+        "chapter_id": "miguens-v1::ch2",
+        "topic_id": "III-miguens-v1-ch2-projecao-de-mercator",
+        "subtopic_id": null
+      },
+      "tracking": {
+        "subject_slug": "navegacao-aguas-restritas",
+        "work": {
+          "id": "miguens-v1",
+          "title": "MIGUENS — Navegação: a Ciência e a Arte, Volume I",
+          "author": "Altineu Pires Miguens"
+        },
+        "chapter": {
+          "id": "miguens-v1::ch2",
+          "number": "ch2",
+          "title": "Capítulo 2",
+          "label": "Capítulo 2"
+        },
+        "section": "Capítulo 2",
+        "module": "Cobertura bibliográfica — Navegação em Águas Restritas",
+        "topic": {
+          "id": "III-miguens-v1-ch2-projecao-de-mercator",
+          "title": "projeção de Mercator"
+        }
+      },
+      "source": {
+        "author": "Altineu Pires Miguens",
+        "title": "Navegação: a Ciência e a Arte — Volume I",
+        "edition": "2ª Revisão, 2023",
+        "locator": "Capítulo 2"
+      },
+      "tags": [
+        "navegacao-aguas-restritas",
+        "miguens-v1",
+        "miguens-v1::ch2",
+        "projecao-de-mercator",
+        "cobertura-v2",
+        "pscpp-style-v4",
+        "formato-pscpp-vf-v4"
+      ],
+      "provenance": {
+        "method": "individual-source-audit",
+        "derived_from_question_ids": [
+          "NAR-1123",
+          "NAR-1126",
+          "NAR-1129",
+          "NAR-1132"
+        ],
+        "benchmark": "PSCPP/DPC 2006, 2008, 2011, 2012 e 2023",
+        "replaces_question_id": "NAR-1728",
+        "rewrite_reason": "residual-medium-quality-v4",
+        "reviewed_on": "2027-01-01",
+        "baseline_commit": "7dfc257babd151b5e3ceb21a65b85f38ca656fb3",
+        "reason": "individual-source-audit-nar-lote-166-justification-detail"
+      },
+      "topic_code": "PSCPP.V4.VF.00005",
+      "question": "Com base em “Navegação: a Ciência e a Arte — Volume I”, julgue as proposições a seguir e assinale a sequência correta:\n( ) Sobre “projeção de Mercator”, considere a proposição: projeção de Mercator — Projeção conforme amplamente empregada em cartas náuticas, na qual loxodromias aparecem como linhas retas.\n( ) Sobre “datum geodésico”, considere a proposição: datum geodésico — Referencial matemático e geodésico ao qual as coordenadas da carta estão vinculadas.\n( ) Sobre “rosa dos ventos”, considere a proposição: latitude — Coordenada angular medida a leste ou oeste do meridiano de origem.\n( ) Sobre “atualização da carta”, considere a proposição: carta de maior escala — Incorporação de correções e avisos para manter as informações náuticas vigentes.",
+      "options": [
+        {
+          "key": "A",
+          "text": "( V ) ( V ) ( F ) ( F )"
+        },
+        {
+          "key": "B",
+          "text": "( V ) ( F ) ( V ) ( F )"
+        },
+        {
+          "key": "C",
+          "text": "( F ) ( V ) ( F ) ( V )"
+        },
+        {
+          "key": "D",
+          "text": "( F ) ( F ) ( V ) ( V )"
+        },
+        {
+          "key": "E",
+          "text": "( V ) ( V ) ( V ) ( V )"
+        }
+      ],
+      "correct_answer": "A",
+      "explanation": "A alternativa A é a correta: I é verdadeira, pois a projeção de Mercator é conforme e representa loxodromias como retas; II é verdadeira, pois datum geodésico é o referencial ao qual as coordenadas se vinculam; III é falsa, pois latitude é medida ao norte ou sul do Equador, enquanto a medida leste/oeste do meridiano de origem é longitude; IV é falsa, pois atualização da carta é a incorporação de correções e avisos, não a definição de carta de maior escala."
+    }
+  ]
+}
