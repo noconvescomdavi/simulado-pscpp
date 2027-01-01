@@ -1,0 +1,102 @@
+{
+  "questions": [
+    {
+      "id": "NAR-1805",
+      "subject": "III — Navegação em Águas Restritas",
+      "module": "5. Equipamentos e sistemas integrados do passadiço",
+      "topic": "ENC e base do sistema",
+      "difficulty": "Difícil",
+      "style": "Sequência V/F",
+      "question_type": "Sequência V/F",
+      "taxonomy": {
+        "subject_id": "III",
+        "subject_slug": "navegacao-aguas-restritas",
+        "bibliography_id": "nav-doc-5",
+        "chapter_id": "nav-doc-5::integral",
+        "topic_id": "III-nav-doc-5-integral-nar-eqp-155-2-enc-e-base-do-sistema",
+        "subtopic_id": null
+      },
+      "tracking": {
+        "subject_slug": "navegacao-aguas-restritas",
+        "work": {
+          "id": "nav-doc-5",
+          "title": "IMO Resolution MSC.530(106)",
+          "author": "INTERNATIONAL MARITIME ORGANIZATION"
+        },
+        "chapter": {
+          "id": "nav-doc-5::integral",
+          "number": "integral",
+          "title": "Publicação indicada — sem recorte adicional no Anexo 2-B",
+          "label": "Publicação indicada — sem recorte adicional no Anexo 2-B"
+        },
+        "section": "Publicação indicada — sem recorte adicional no Anexo 2-B",
+        "module": "5. Equipamentos e sistemas integrados do passadiço",
+        "topic": {
+          "id": "III-nav-doc-5-integral-nar-eqp-155-2-enc-e-base-do-sistema",
+          "title": "ENC e base do sistema"
+        }
+      },
+      "source": {
+        "author": "INTERNATIONAL MARITIME ORGANIZATION",
+        "title": "Performance standards for ECDIS — Resolution MSC.530(106)/Rev.1",
+        "edition": "2024 (arquivo fornecido)",
+        "locator": "Anexo, sections 3 and 4 — Definitions, provision and updating"
+      },
+      "tags": [
+        "eqp",
+        "enc-e-base-do-sistema",
+        "programa-03",
+        "programa-16",
+        "programa-22",
+        "programa-29",
+        "programa-31",
+        "programa-36",
+        "navegacao-aguas-restritas",
+        "nav-doc-5",
+        "nav-doc-5::integral",
+        "pscpp-style-v4",
+        "formato-pscpp-vf-v4"
+      ],
+      "provenance": {
+        "method": "individual-source-audit",
+        "derived_from_question_ids": [
+          "NAR-0772",
+          "NAR-0776",
+          "NAR-0780",
+          "NAR-0783"
+        ],
+        "benchmark": "PSCPP/DPC 2006, 2008, 2011, 2012 e 2023",
+        "reviewed_on": "2027-01-01",
+        "baseline_commit": "e1ce8cfb76e637942eaf0b3a0455e470a258117c",
+        "reason": "individual-source-audit-nar-lote-178-ecdis-source-detail",
+        "source_file_id": "1EOPCs3UUWHm56TKe0hrgmtZU4CWWEqV4"
+      },
+      "topic_code": "PSCPP.V4.VF.10008",
+      "question": "Com base em “Performance standards for ECDIS — Resolution MSC.530(106)/Rev.1”, julgue as proposições a seguir e assinale a sequência correta:\n( ) No tópico “ENC e base do sistema”, a resposta tecnicamente correta é “Testar transferência, cobertura, energia e competência da equipe antes da viagem.”.\n( ) Sobre “RCDS e carta raster”, considere a proposição: No modo raster, a RNC é imagem oficial georreferenciada e não oferece todas as funções vetoriais da ENC.\n( ) Sobre “RCDS e carta raster”, considere a proposição: O requisito deve ser entendido assim: Discriminação em distância e em azimute determina se alvos próximos aparecem separados.\n( ) Sobre “Display base e standard display”, considere a proposição: A omissão pode levar a navegar com apresentação depurada além do mínimo seguro.",
+      "options": [
+        {
+          "key": "A",
+          "text": "( V ) ( V ) ( F ) ( F )"
+        },
+        {
+          "key": "B",
+          "text": "( V ) ( F ) ( V ) ( F )"
+        },
+        {
+          "key": "C",
+          "text": "( F ) ( V ) ( F ) ( V )"
+        },
+        {
+          "key": "D",
+          "text": "( F ) ( F ) ( V ) ( V )"
+        },
+        {
+          "key": "E",
+          "text": "( V ) ( V ) ( V ) ( V )"
+        }
+      ],
+      "correct_answer": "C",
+      "explanation": "A sequência é (F) (V) (F) (V), alternativa C. I é falsa porque a preparação do ECDIS não se reduz à frase apresentada; a resolução exige sistema com base de dados oficial, atualização e testes das funções relevantes. II é verdadeira: em RCDS, a RNC é uma carta raster oficial georreferenciada, sem todas as funções vetoriais da ENC. III é falsa: discriminação em distância e azimute é requisito de separação de alvos/sensores, não definição de RCDS. IV é verdadeira: o display base não é suficiente para navegação segura, enquanto o standard display é o mínimo para planejamento e monitoramento de rota. Fonte primária: MSC.530(106)/Rev.1, definições e provisão/atualização."
+    }
+  ]
+}
