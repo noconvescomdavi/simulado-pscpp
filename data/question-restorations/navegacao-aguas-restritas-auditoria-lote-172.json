@@ -1,0 +1,96 @@
+{
+  "questions": [
+    {
+      "id": "NAR-1800",
+      "subject": "navegacao-aguas-restritas",
+      "module": "Cobertura bibliográfica — Navegação em Águas Restritas",
+      "topic": "GLONASS",
+      "difficulty": "Difícil",
+      "style": "Assinale a incorreta",
+      "question_type": "Assinale a incorreta",
+      "taxonomy": {
+        "subject_id": "III",
+        "subject_slug": "navegacao-aguas-restritas",
+        "bibliography_id": "miguens-v3-nav",
+        "chapter_id": "miguens-v3-nav::ch37",
+        "topic_id": "III-miguens-v3-nav-ch37-glonass",
+        "subtopic_id": null
+      },
+      "tracking": {
+        "subject_slug": "navegacao-aguas-restritas",
+        "work": {
+          "id": "miguens-v3-nav",
+          "title": "MIGUENS — Navegação: a Ciência e a Arte, Volume III",
+          "author": "Altineu Pires Miguens"
+        },
+        "chapter": {
+          "id": "miguens-v3-nav::ch37",
+          "number": "ch37",
+          "title": "Capítulo 37",
+          "label": "Capítulo 37"
+        },
+        "section": "Capítulo 37",
+        "module": "Cobertura bibliográfica — Navegação em Águas Restritas",
+        "topic": {
+          "id": "III-miguens-v3-nav-ch37-glonass",
+          "title": "GLONASS"
+        }
+      },
+      "source": {
+        "author": "Altineu Pires Miguens",
+        "title": "Navegação: a Ciência e a Arte — Volume III",
+        "edition": "1ª Revisão, 2026",
+        "locator": "Capítulo 37"
+      },
+      "tags": [
+        "navegacao-aguas-restritas",
+        "miguens-v3-nav",
+        "miguens-v3-nav::ch37",
+        "glonass",
+        "cobertura-v2",
+        "pscpp-style-v4",
+        "formato-pscpp-incorreta-v4"
+      ],
+      "provenance": {
+        "method": "individual-source-audit",
+        "derived_from_question_ids": [
+          "NAR-1423",
+          "NAR-1426",
+          "NAR-1429",
+          "NAR-1432",
+          "NAR-1435"
+        ],
+        "benchmark": "PSCPP/DPC 2006, 2008, 2011, 2012 e 2023",
+        "reviewed_on": "2027-01-01",
+        "baseline_commit": "f2b7b128d0fef93c97cc590e87c5e5d4b3843942",
+        "reason": "individual-source-audit-nar-lote-172-justification-detail"
+      },
+      "topic_code": "PSCPP.V4.INC.10003",
+      "question": "Considerando o conteúdo de “Navegação: a Ciência e a Arte — Volume III” (Capítulo 37), assinale a alternativa INCORRETA:",
+      "options": [
+        {
+          "key": "A",
+          "text": "Sobre “GLONASS”, considere a proposição: GLONASS — Sistema global de navegação por satélite desenvolvido pela Rússia."
+        },
+        {
+          "key": "B",
+          "text": "Sobre “pseudodistância”, considere a proposição: pseudodistância — Medida de distância aparente obtida do tempo de propagação do sinal e usada no cálculo da posição."
+        },
+        {
+          "key": "C",
+          "text": "Sobre “geometria dos satélites”, considere a proposição: jamming — Transmissão enganosa que procura fazer o receptor calcular posição ou tempo falsos."
+        },
+        {
+          "key": "D",
+          "text": "Sobre “jamming”, considere a proposição: jamming — Interferência intencional ou não que reduz ou impede a recepção dos sinais de satélite."
+        },
+        {
+          "key": "E",
+          "text": "Sobre “GPS”, considere a proposição: GPS — Sistema GNSS dos Estados Unidos baseado em constelação de satélites e sinais de radionavegação."
+        }
+      ],
+      "correct_answer": "C",
+      "explanation": "A alternativa C é a incorreta: a definição apresentada é de spoofing, não de geometria dos satélites. A identifica o GLONASS; B define pseudodistância; D define jamming como interferência que reduz ou impede a recepção; e E identifica corretamente o GPS."
+    }
+  ]
+}
