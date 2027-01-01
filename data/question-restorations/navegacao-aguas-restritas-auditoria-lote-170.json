@@ -1,0 +1,98 @@
+{
+  "questions": [
+    {
+      "id": "NAR-1796",
+      "subject": "navegacao-aguas-restritas",
+      "module": "Cobertura bibliográfica — Navegação em Águas Restritas",
+      "topic": "integridade",
+      "difficulty": "Difícil",
+      "style": "Assinale a incorreta",
+      "question_type": "Assinale a incorreta",
+      "taxonomy": {
+        "subject_id": "III",
+        "subject_slug": "navegacao-aguas-restritas",
+        "bibliography_id": "miguens-v3-nav",
+        "chapter_id": "miguens-v3-nav::ch37",
+        "topic_id": "III-miguens-v3-nav-ch37-integridade",
+        "subtopic_id": null
+      },
+      "tracking": {
+        "subject_slug": "navegacao-aguas-restritas",
+        "work": {
+          "id": "miguens-v3-nav",
+          "title": "MIGUENS — Navegação: a Ciência e a Arte, Volume III",
+          "author": "Altineu Pires Miguens"
+        },
+        "chapter": {
+          "id": "miguens-v3-nav::ch37",
+          "number": "ch37",
+          "title": "Capítulo 37",
+          "label": "Capítulo 37"
+        },
+        "section": "Capítulo 37",
+        "module": "Cobertura bibliográfica — Navegação em Águas Restritas",
+        "topic": {
+          "id": "III-miguens-v3-nav-ch37-integridade",
+          "title": "integridade"
+        }
+      },
+      "source": {
+        "author": "Altineu Pires Miguens",
+        "title": "Navegação: a Ciência e a Arte — Volume III",
+        "edition": "1ª Revisão, 2026",
+        "locator": "Capítulo 37"
+      },
+      "tags": [
+        "navegacao-aguas-restritas",
+        "miguens-v3-nav",
+        "miguens-v3-nav::ch37",
+        "integridade",
+        "cobertura-v2",
+        "pscpp-style-v3",
+        "pscpp-refinement-v3"
+      ],
+      "provenance": {
+        "method": "individual-source-audit",
+        "derived_from_question_ids": [
+          "NAR-1431",
+          "NAR-1432",
+          "NAR-1433",
+          "NAR-1434",
+          "NAR-1435"
+        ],
+        "benchmark": "PSCPP/DPC 2006, 2008, 2011, 2012 e 2023",
+        "replaces_question_id": "NAR-1796",
+        "refinement_reason": "residual-medium-quality-flag",
+        "reviewed_on": "2027-01-01",
+        "baseline_commit": "b882d5a945d80d54cf279a8171c88b721da87c55",
+        "reason": "individual-source-audit-nar-lote-170-justification-detail"
+      },
+      "topic_code": "PSCPP.REF.INC.0031",
+      "question": "Durante um briefing técnico, Com base no conteúdo de “Navegação: a Ciência e a Arte — Volume III”, em Capítulo 37, marque a alternativa INCORRETA:",
+      "options": [
+        {
+          "key": "A",
+          "text": "No contexto de “GNSS”, a associação “GNSS” é tecnicamente aplicável."
+        },
+        {
+          "key": "B",
+          "text": "Sobre “jamming”, é correto afirmar: jamming — Interferência intencional ou não que reduz ou impede a recepção dos sinais de satélite."
+        },
+        {
+          "key": "C",
+          "text": "Sobre “spoofing”, é correto afirmar: Transmissão enganosa que procura fazer o receptor calcular posição ou tempo falsos."
+        },
+        {
+          "key": "D",
+          "text": "No contexto de “integridade”, a associação “efemérides” é tecnicamente aplicável."
+        },
+        {
+          "key": "E",
+          "text": "Sobre “GPS”, é correto afirmar: GPS — Sistema GNSS dos Estados Unidos baseado em constelação de satélites e sinais de radionavegação."
+        }
+      ],
+      "correct_answer": "D",
+      "explanation": "A alternativa D é a incorreta: efemérides são dados orbitais usados no cálculo da posição, não a definição de integridade. A é verdadeira porque GNSS é o conjunto de sistemas globais; B define corretamente jamming; C define spoofing como transmissão enganosa que produz posição ou tempo falsos; e E identifica corretamente o GPS como o sistema GNSS dos Estados Unidos."
+    }
+  ]
+}
