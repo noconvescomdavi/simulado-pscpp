@@ -1,0 +1,20 @@
+{
+  "questions": [
+    {
+      "id": "NAR-1810",
+      "topic": "dados meteorológicos e apreciação da passagem",
+      "question": "De acordo com Bridge Team Management: a practical guide, analise as afirmativas e assinale a opção correta:\nI) O wheel-over point antecipa a guinada para que o navio complete a curva dentro do corredor seguro.\nII) Vento, visibilidade, pressão e estado do mar influenciam rota, velocidade e recursos de passadiço.\nIII) A utilização da mesma fonte por dois mostradores, por si só, garante que um erro comum seja detectado.\nIV) Antes de lançar a derrota, devem ser confirmadas cobertura, escala, datum, edição e correções das cartas oficiais.",
+      "options": [
+        {"key": "A", "text": "Apenas as afirmativas I e II são verdadeiras."},
+        {"key": "B", "text": "Apenas as afirmativas I, II e IV são verdadeiras."},
+        {"key": "C", "text": "Apenas as afirmativas II e III são verdadeiras."},
+        {"key": "D", "text": "Apenas as afirmativas III e IV são verdadeiras."},
+        {"key": "E", "text": "As afirmativas I, II, III e IV são verdadeiras."}
+      ],
+      "correct_answer": "B",
+      "explanation": "I, II e IV são verdadeiras; III é falsa porque dois mostradores com a mesma fonte podem reproduzir o mesmo erro e não constituem verificação independente.",
+      "source": {"author": "A. J. Swift; T. J. Bailey", "title": "Bridge Team Management: a practical guide", "edition": "2. ed., 2004", "locator": "Chapter 2"},
+      "provenance": {"technical_audit": {"baseline_commit": "7fb34528707d54751f0a7bcf2d9244061f50e9e6", "reason": "restore-effective-composition-after-lote-180-regression-nar-lote-194", "reviewed_on": "2027-01-02"}}
+    }
+  ]
+}
