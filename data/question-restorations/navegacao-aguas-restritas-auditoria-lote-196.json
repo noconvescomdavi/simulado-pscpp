@@ -1,0 +1,25 @@
+{
+  "questions": [
+    {
+      "id": "NAR-1808",
+      "subject": "III — Navegação em Águas Restritas",
+      "module": "1. Planejamento da navegação em águas restritas",
+      "topic": "posição estimada e velocidades",
+      "difficulty": "Difícil",
+      "style": "V/F",
+      "question_type": "V/F",
+      "question": "Com base em Navegação: a Ciência e a Arte — Volume I, julgue as proposições e assinale a sequência correta:\n( ) Posição estimada é calculada a partir de posição anterior, rumo, velocidade, tempo e efeitos conhecidos ou estimados.\n( ) Velocidade na água é a velocidade da embarcação relativamente à massa d’água.\n( ) Set da corrente é a direção para a qual a corrente desloca a embarcação; drift é a intensidade ou velocidade desse deslocamento.\n( ) Velocidade no fundo é a direção comandada para orientar o movimento da embarcação.",
+      "options": [
+        {"key": "A", "text": "( V ) ( V ) ( F ) ( F )"},
+        {"key": "B", "text": "( V ) ( F ) ( V ) ( F )"},
+        {"key": "C", "text": "( F ) ( V ) ( F ) ( V )"},
+        {"key": "D", "text": "( F ) ( F ) ( V ) ( V )"},
+        {"key": "E", "text": "( V ) ( V ) ( V ) ( V )"}
+      ],
+      "correct_answer": "A",
+      "explanation": "I e II são verdadeiras. III é falsa porque a direção da corrente é o set; drift designa sua intensidade ou velocidade. IV é falsa porque velocidade no fundo é uma grandeza vetorial de movimento relativo ao fundo, não a direção comandada. A sequência correta é V, V, F, F, alternativa A.",
+      "source": {"author": "Altineu Pires Miguens", "title": "Navegação: a Ciência e a Arte — Volume I", "edition": "2ª Revisão, 2023", "locator": "definições de posição estimada, corrente, set/drift e velocidades; capítulos 1 e 5"},
+      "provenance": {"technical_audit": {"baseline_commit": "e70ff37978d70f33acea4f2931f1b6fdc991aaa8", "reason": "correct-set-drift-confusion-and-restore-unique-vf-key-nar-lote-196", "reviewed_on": "2027-01-02"}}
+    }
+  ]
+}
