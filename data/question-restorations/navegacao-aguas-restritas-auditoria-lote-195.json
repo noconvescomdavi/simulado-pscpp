@@ -1,0 +1,25 @@
+{
+  "questions": [
+    {
+      "id": "NAR-1809",
+      "subject": "III — Navegação em Águas Restritas",
+      "module": "5. Equipamentos e sistemas integrados do passadiço",
+      "topic": "Alarmes operacionais radar",
+      "difficulty": "Difícil",
+      "style": "Assinale a incorreta",
+      "question_type": "Assinale a incorreta",
+      "question": "Considerando a Resolution MSC.192(79), seção 5.29 — Operational Alarms, assinale a alternativa INCORRETA:",
+      "options": [
+        {"key": "A", "text": "Quando CPA e TCPA calculados ficam abaixo dos limites definidos, deve ser emitido alarme e o alvo deve ser claramente indicado."},
+        {"key": "B", "text": "A associação automática entre AIS e radar sempre elimina alvos pequenos ocultados por chuva, mar ou costa."},
+        {"key": "C", "text": "Se um alvo radar acompanhado for perdido, o sistema deve alertar o operador e manter indicada a última posição do alvo."},
+        {"key": "D", "text": "Se houver zona de aquisição/ativação definida pelo usuário, um alvo que nela entre deve ser identificado e gerar alarme."},
+        {"key": "E", "text": "Os limites predefinidos de CPA/TCPA aplicados a alvos radar e AIS devem ser idênticos."}
+      ],
+      "correct_answer": "B",
+      "explanation": "B é incorreta. A associação AIS-radar evita a apresentação de dois símbolos para o mesmo alvo físico; ela não garante a detecção de alvos pequenos em chuva, mar ou junto à costa. As alternativas A, C, D e E correspondem aos requisitos de alarmes operacionais da seção 5.29 da MSC.192(79).",
+      "source": {"author": "International Maritime Organization", "title": "Revised performance standards for radar equipment — Resolution MSC.192(79)", "edition": "2004", "locator": "Anexo, sections 5.29.1–5.29.5 e 5.30"},
+      "provenance": {"technical_audit": {"baseline_commit": "b1a3d18c4aa7cd12c65bc3f9b1b58605254ab7fe", "reason": "replace-self-referential-options-with-source-aligned-radar-alarm-statements-nar-lote-195", "reviewed_on": "2027-01-02"}}
+    }
+  ]
+}
