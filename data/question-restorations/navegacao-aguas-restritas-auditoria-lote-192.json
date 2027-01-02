@@ -1,0 +1,23 @@
+{
+  "questions": [
+    {
+      "id": "NAR-1812",
+      "subject": "III — Navegação em Águas Restritas",
+      "module": "Cobertura bibliográfica — Navegação em Águas Restritas",
+      "topic": "rumo verdadeiro",
+      "difficulty": "Difícil",
+      "style": "Assinale a incorreta",
+      "question_type": "Assinale a incorreta",
+      "taxonomy": {"subject_id":"III","subject_slug":"navegacao-aguas-restritas","bibliography_id":"miguens-v1","chapter_id":"miguens-v1::ch3","topic_id":"III-miguens-v1-ch3-rumo-verdadeiro","subtopic_id":null},
+      "tracking": {"subject_slug":"navegacao-aguas-restritas","work":{"id":"miguens-v1","title":"MIGUENS — Navegação: a Ciência e a Arte, Volume I","author":"Altineu Pires Miguens"},"chapter":{"id":"miguens-v1::ch3","number":"ch3","title":"Capítulo 3","label":"Capítulo 3"},"section":"Capítulo 3","module":"Cobertura bibliográfica — Navegação em Águas Restritas","topic":{"id":"III-miguens-v1-ch3-rumo-verdadeiro","title":"rumo verdadeiro"}},
+      "source": {"author":"Altineu Pires Miguens","title":"Navegação: a Ciência e a Arte — Volume I","edition":"2ª Revisão, 2023","locator":"Capítulo 3 — conversão de rumos, declinação, desvio da agulha e agulha giroscópica"},
+      "tags": ["navegacao-aguas-restritas","miguens-v1","miguens-v1::ch3","rumo-verdadeiro","cobertura-v2","pscpp-style-v4","formato-pscpp-incorreta-v4"],
+      "provenance": {"method":"individual-source-audit","derived_from_question_ids":["NAR-1153","NAR-1156","NAR-1159","NAR-1162","NAR-1165"],"benchmark":"PSCPP/DPC 2006, 2008, 2011, 2012 e 2023","technical_audit":{"baseline_commit":"554c45c0df728f37553478667249587861530cd4","reason":"replace-tautological-options-nar-lote-192","reviewed_on":"2027-01-02"}},
+      "topic_code": "PSCPP.V4.INC.10015",
+      "question": "Considerando o conteúdo de “Navegação: a Ciência e a Arte — Volume I” (Capítulo 3), assinale a alternativa INCORRETA sobre referências de norte e conversão de rumos:",
+      "options": [{"key":"A","text":"O rumo verdadeiro é contado a partir do norte verdadeiro até a direção da proa, no sentido horário de 000° a 360°."},{"key":"B","text":"A declinação magnética relaciona o norte verdadeiro ao norte magnético e entra na conversão entre rumo magnético e rumo verdadeiro, com o sinal correspondente."},{"key":"C","text":"O desvio da agulha depende, entre outros fatores, dos ferros de bordo e da proa; sua tabela permite converter o rumo da agulha em rumo magnético."},{"key":"D","text":"A conversão entre rumo da agulha, rumo magnético e rumo verdadeiro exige conservar a convenção de sinais de declinação e desvio para não inverter o resultado."},{"key":"E","text":"A agulha giroscópica se orienta pelo norte magnético; por isso sua leitura é diretamente um rumo magnético, sem relação com o norte verdadeiro."}],
+      "correct_answer": "E",
+      "explanation": "A alternativa E é a incorreta. A agulha giroscópica fornece referência giroscópica associada ao norte verdadeiro (com os erros próprios do instrumento), não ao norte magnético; portanto sua leitura não é, por definição, um rumo magnético. A–D descrevem as referências de norte, a dependência do desvio em relação à proa e a necessidade de aplicar corretamente os sinais na conversão de rumos do Capítulo 3.",
+    }
+  ]
+}
